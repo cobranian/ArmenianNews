@@ -1503,6 +1503,22 @@
     "hash": "d3817603295b",
     "lastCallAt": "2026-11-28T17:06:09.759Z"
   },
+  "https://med.news.am/en/news/43242": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Conversation reports that persistently high blood sugar may increase the risk of developing frozen shoulder, also known as adhesive capsulitis. Research indicates the risk is particularly high among people with diabetes, with a 2014 study finding nearly a third of type 1 diabetes participants had experienced the condition. A 2024 UK Biobank study analyzing nearly 380,000 participants suggested prolonged high blood sugar itself contributes to development. One possible mechanism involves sugars chemically cross-linking collagen fibers, making tissues stiffer and less elastic."
+    },
+    "url": "https://med.news.am/en/news/43242",
+    "lang": "en",
+    "source": "newsam",
+    "title": "The Conversation: High blood sugar may increase the risk of frozen shoulder",
+    "image": "https://med.news.am/static/news/b/2026/11/42272.jpg",
+    "rubric": "societe",
+    "date": "2026-11-28T18:34:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "96af155149d1",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
   "https://med.news.am/hy/news/43233": {
     "attempts": 1,
     "resumes": {
@@ -1610,6 +1626,22 @@
     "checkedAt": "2026-11-28T17:06:09.759Z",
     "hash": "c873c673d6a2",
     "lastCallAt": "2026-11-28T17:06:09.759Z"
+  },
+  "https://med.news.am/hy/news/43242": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "The Conversation-ի հոդվածը տեղեկացնում է, որ արյան մեջ շաքարի երկարատև բարձր մակարդակը կարող է մեծացնել ադգեզիվ կապսուլիտի, կամ «սառած ուսի», առաջացման ռիսկը։ Բրիտանական UK Biobank-ի գրեթե 380 հազար մասնակիցների տվյալների վերլուծությունը 2024 թվականին ապացուցել է սա, օգտագործելով գլյուկոզայի երկարաժամկետ ազդեցությունը գնահատելու գենետիկական առանձնահատկությունները։ Հնարավոր մեխանիզմներից մեկը կապված է շաքարների և կոլագենի քիմիական ռեակցիայով, որը կոշտացնում է հյուսվածքները։ Գտվել է նաև գենետիկական կապ WNT7B գենի հարևանությամբ, որը կապված է նաև Դյուպյուիտրենի կոնտրակտուրայի հետ։"
+    },
+    "url": "https://med.news.am/hy/news/43242",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "The Conversation. Արյան մեջ շաքարի բարձր մակարդակը կարող է մեծացնել «սառած ուսի» առաջացման ռիսկը",
+    "image": "https://med.news.am/static/news/b/2026/11/42272.jpg",
+    "rubric": "societe",
+    "date": "2026-11-28T18:34:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "59dc45f67699",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
   },
   "https://med.news.am/ru/news/43233": {
     "attempts": 1,
@@ -1720,6 +1752,22 @@
     "checkedAt": "2026-11-28T17:06:09.759Z",
     "hash": "6ba564075544",
     "lastCallAt": "2026-11-28T17:06:09.759Z"
+  },
+  "https://med.news.am/ru/news/43242": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Постоянно повышенный уровень сахара в крови повышает риск развития «замороженного плеча» (адгезивного капсулита), пишет The Conversation со ссылкой на исследования. Заболевание, характеризующееся болью и постепенной потерей подвижности руки, встречается у 2–5% людей, чаще в 40–60 лет и у женщин. Анализ данных почти 380 тысяч участников UK Biobank (2024 г.) подтвердил, что длительная гипергликемия сама по себе способствует развитию патологии. Возможный механизм связан с гликированием коллагена: сахара связывают коллагеновые волокна, делая ткани менее эластичными. Также выявлена генетическая связь «замороженного плеча» с контрактурой Дюпюитрена и участком ДНК у гена WNT7B."
+    },
+    "url": "https://med.news.am/ru/news/43242",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "The Conversation: Высокий уровень сахара в крови может повышать риск «замороженного плеча»",
+    "image": "https://med.news.am/static/news/b/2026/11/42272.jpg",
+    "rubric": "societe",
+    "date": "2026-11-28T18:34:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "ebbd893a9b7a",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
   },
   "https://news.am/hy/news/1077716": {
     "attempts": 1,
@@ -2315,6 +2363,52 @@
     "hash": "e9a7c2921362",
     "lastCallAt": "2026-11-28T18:29:48.851Z"
   },
+  "https://news.am/hy/news/1077833": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Գերմանիայում Մյունսթերի տեղամասային դատարանը նոյեմբերի 27-ին Նիդեռլանդների քաղաքացի Ստեֆան Վեյկամպին, որը հայտնի է որպես «Հիտլերի նմանակ», ատելություն հրահրելու համար դատապարտել է ութ ամսվա պայմանական ազատազրկման՝ երեք տարվա փորձաշրջանով։ Նա պետք է վճարի 1000 եվրո Հյուսիսային Հռենոս-Վեսթֆալիա երկրամասի բյուջե։ Դատավորները հիմք են դրել նրա 2025 թվականի հուլիսի նեոնացիստական ցույցի ժամանակ տված հարցազրույցում՝ որտեղ նա Հիտլերին անվանել է «հանճար» և «հրաշք», նշելով, որ խոսքի ազատության սահմանները խախտվել են։ Վեյկամպը դատավարության ընթացքում էլ իր հայացքներից չհրաժարվել է։ Դատավճիռը դեռ օրինական ուժի մեջ չէ։"
+    },
+    "url": "https://news.am/hy/news/1077833",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գերմանիայում «Հիտլերի նմանակին» ատելություն հրահրելու համար դատապարտել են ութ ամսվա պայմանական ազատազրկման",
+    "image": "https://news.am/storage/media/26/11/28/QJqWMNQbeyCghXNv.webp",
+    "rubric": "societe",
+    "date": "2026-11-28T18:38:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "75a9c1f96d43",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
+  "https://news.am/hy/news/1077834": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Բուլղարիայի ռազմաօդային ուժերի «Սպարտան» ռազմատրանսպորտային ինքնաթիռը պատրաստվում է թռչել Ֆրանսիայի Մարսել քաղաք՝ նոյեմբերի 26-ին «Վելոդրոմ» մարզադաշտում «Օլիմպիկ» և «Լևսկի» թիմերի խաղից առաջ տեղի ունեցած բախումների հետևանքով տուժած 11 բուլղարացի երկրպագուներին տրանսպորտավորելու համար։ Վեց տուժածները հիվանդանոցներ են տեղափոխվել, իսկ երեքը նոյեմբերի 28-ի դրությամբ դեռևս հիվանդանոցներում էին։ Ինքնաթիռի մեկնությունը կախված է տուժածների առողջական վիճակից և բժշկական մասնագետների թույլտվությունից։ Ֆրանսիայի դատախազությունը երկու հետաքննություն է սկսել ենթադրյալ բռնության և ատելության հնարավոր հրահրման փաստերով։"
+    },
+    "url": "https://news.am/hy/news/1077834",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Երկրպագուների բախումներ Մարսելում․ Բուլղարիան ինքնաթիռ է պատրաստում տուժածներին տարհանելու համար",
+    "image": "https://news.am/storage/media/26/11/28/umwfKURyKMaVH9da.webp",
+    "rubric": "societe",
+    "date": "2026-11-28T18:53:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "7ec06fe05b53",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
+  "https://news.am/hy/news/1077837": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1077837",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Նեթանյահուն պատրաստ է հանուն միասնության կառավարության Այզենկոտի հետ փոխատեղմամբ երկրորդը ստանձնել վարչապետի պաշտոնը",
+    "image": "https://news.am/storage/media/26/10/23/KwuRIUu0XFHqSF5o.webp",
+    "rubric": "politique",
+    "date": "2026-11-28T19:24:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "34df4be57aed",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
   "https://news.am/hy/news/1077840": {
     "attempts": 1,
     "resumes": {},
@@ -2328,6 +2422,18 @@
     "checkedAt": "2026-11-28T18:29:48.851Z",
     "hash": "f553d8f08b8a",
     "lastCallAt": "2026-11-28T18:29:48.851Z"
+  },
+  "https://news.am/hy/news/1077846": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1077846",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Խորհրդարանական ընդդիմությունը կքվեարկի հանրաքվե անցկացնելու օգտին. Փաշինյան",
+    "image": "https://news.am/storage/media/26/11/28/MlT6rB4DFDdHGOsy.webp",
+    "rubric": "politique",
+    "date": "2026-11-28T18:33:23.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z"
   },
   "https://news.am/ru/news/1077722": {
     "attempts": 1,
@@ -2899,6 +3005,54 @@
     "hash": "b0b25f4a7896",
     "lastCallAt": "2026-11-28T18:29:48.851Z"
   },
+  "https://news.am/ru/news/1077833": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Участковый суд Мюнстера 27 ноября приговорил гражданина Нидерландов Стефана Вейкампа, известного как «двойник Гитлера», к восьми месяцам лишения свободы условно с испытательным сроком три года за разжигание ненависти. Поводом стали его высказывания во время интервью на полях неонацистской демонстрации в июле 2025 года, когда он публично восхвалял Адольфа Гитлера. Суд также обязал Вейкампа выплатить 1000 евро в бюджет земли Северный Рейн — Вестфалия. Приговор пока не вступил в законную силу."
+    },
+    "url": "https://news.am/ru/news/1077833",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Двойника Гитлера» приговорили в Германии к восьми месяцам условно за разжигание ненависти",
+    "image": "https://news.am/storage/media/26/11/28/QJqWMNQbeyCghXNv.webp",
+    "rubric": "societe",
+    "date": "2026-11-28T18:38:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "5cf459ed2bca",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
+  "https://news.am/ru/news/1077834": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Болгария готовит военно-транспортный самолёт ВВС «Спартан» для эвакуации пострадавших болельщиков из французского Марселя. Столкновения произошли 26 ноября перед матчем Лиги Европы между «Олимпик Марсель» и софийским «Левски» на стадионе «Велодром». По данным властей, пострадали 11 граждан Болгарии: шестеро госпитализированы, трое всё ещё в больницах на 28 ноября. Вылёт самолёта зависит от состояния пострадавших и разрешения врачей на перелёт. Французская прокуратура возбудила два расследования по фактам насилия и возможного разжигания ненависти."
+    },
+    "url": "https://news.am/ru/news/1077834",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Столкновения болельщиков в Марселе: Болгария готовит самолёт для эвакуации пострадавших",
+    "image": "https://news.am/storage/media/26/11/28/umwfKURyKMaVH9da.webp",
+    "rubric": "societe",
+    "date": "2026-11-28T18:53:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "b458821c4c8b",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
+  "https://news.am/ru/news/1077837": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Премьер-министр Израиля Биньямин Нетаньяху заявил о готовности занять второе место в ротации с лидером партии «Яшар» Гади Айзенкотом ради создания правительства национального единства. Президент Ицхак Герцог поручил сформировать кабинет Айзенкоту, который стремится создать коалицию без участия действующего премьера. Нетаньяху призвал к немедленным переговорам, но резко выступил против включения в правительство арабских партий «Объединённый список» и РААМ, обвинив их в поддержке терроризма и угрозе безопасности страны. Одновременно он пообещал достичь соглашения с ультраортодоксальными партиями по вопросу призыва их сторонников на военную службу."
+    },
+    "url": "https://news.am/ru/news/1077837",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Нетаньяху готов стать вторым премьером в ротации с Айзенкотом ради правительства единства",
+    "image": "https://news.am/storage/media/26/10/23/KwuRIUu0XFHqSF5o.webp",
+    "rubric": "politique",
+    "date": "2026-11-28T19:24:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "d0f8a4ab030e",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
   "https://news.am/ru/news/1077840": {
     "attempts": 1,
     "resumes": {
@@ -2914,6 +3068,18 @@
     "checkedAt": "2026-11-28T18:29:48.851Z",
     "hash": "40aec08bd10f",
     "lastCallAt": "2026-11-28T18:29:48.851Z"
+  },
+  "https://news.am/ru/news/1077846": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1077846",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Пашинян: Парламентская оппозиция проголосует за проведение референдума",
+    "image": "https://news.am/storage/media/26/11/28/MlT6rB4DFDdHGOsy.webp",
+    "rubric": "politique",
+    "date": "2026-11-28T18:33:23.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z"
   },
   "https://soyarmenio.com/analistas-armenios-de-harvard-proyectan-cuatro-escenarios-para-rusia-hasta-2030-y-alertan-riesgos-para-armenia/": {
     "attempts": 1,
@@ -3183,6 +3349,70 @@
     "hash": "0c2b503ac249",
     "lastCallAt": "2026-11-28T18:29:48.851Z"
   },
+  "https://sport.news.am/arm/news/170546/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իտալիայի Ա Սերիայի 13-րդ տուրում «Ինտերը» կընդունի «Ջենոային»։ Գլխավոր մարզիչ Կրիստիան Կիվուն հրապարակել է մեկնարկային կազմը, որտեղ Հենրիխ Մխիթարյանը պահեստայինների թվում է։ «Ինտերի» մեկնարկային կազմը՝ Պրովեդել, Բիսեկ, Ականջի, Աուգուստո, Դիուֆ, Բարելա, Սուչիչ, Ջոնս, Դիմարկո, Մարտինես, Տյուրամ։ Հանդիպումը կմեկնարկի Երեւանի ժամանակով 23:45-ին։"
+    },
+    "url": "https://sport.news.am/arm/news/170546/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Ինտերի» մեկնարկային կազմը",
+    "image": "https://sport.news.am/static/news/s/2026/11/170546.jpg",
+    "rubric": "sports",
+    "date": "2026-11-28T18:55:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "a31875985443",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
+  "https://sport.news.am/arm/news/170547/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իտալիայի Ա Սերիայի 13-րդ տուրում «Լացիոն» թիմը Թուրինում՝ «Տորինոյի» դաշտում 2:1 հաշվով հաղթեց։ Գոլերը գրանցեցին դանիացի պաշտպան Օլիվեր Նիլսենը (42-րդ րոպե) և դանիացի հարձակվող Գուստավ Իսակսենը (44-րդ րոպե)։ «Տորինոյի» միակ գոլը գրանցեց Չե Ադամսը (62-րդ րոպե)։ «Լացիոն» 35 միավորով առաջնորդում է մրցաշարային աղյուսակը, իսկ «Տորինոն» 14 միավորով զբաղեցնում է 13-րդ տեղը։"
+    },
+    "url": "https://sport.news.am/arm/news/170547/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Լացիոն» հաղթեց Նիլսենի եւ Իսակսենի գոլերի շնորհիվ",
+    "image": "https://sport.news.am/static/news/s/2026/11/170547.jpg",
+    "rubric": "sports",
+    "date": "2026-11-28T18:54:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "0617bb26acb0",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
+  "https://sport.news.am/eng/news/170544/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "At the World Para Powerlifting Championships in Bahrain, Armenia won two gold medals. Anna Khachatryan debuted internationally, lifting 39 kg to win the junior world title in the under-55 kg category. Khoren Tsaturyan from Gyumri became youth world champion in the under-65 kg category with successful lifts of 145, 148, and 149 kg. Artur Babayan and Rafael Hamazaspyan each earned silver medals in their respective divisions."
+    },
+    "url": "https://sport.news.am/eng/news/170544/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Para-weightlifting World Championships: Armenia wins 2 gold medals",
+    "image": "https://sport.news.am/static/news/s/2026/11/170544.jpg",
+    "rubric": "sports",
+    "date": "2026-11-28T17:23:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "17a674612d59",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
+  "https://sport.news.am/eng/news/170545/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "In the 15th round of the Armenian Premier League on November 28, Noah defeated BKMA 4–0 at home. Ghanaian forward Bryan Odei scored a brace, while Portuguese forward Helder Ferreira and Armenian midfielder Gor Manvelyan also scored. Noah leads the league table with 40 points, while BKMA sits in 10th place with 12 points."
+    },
+    "url": "https://sport.news.am/eng/news/170545/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Noah thrash BKMA (video)",
+    "image": "https://sport.news.am/static/news/s/2026/11/170545.jpg",
+    "rubric": "sports",
+    "date": "2026-11-28T17:59:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "ac6cb6c2f8fd",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
   "https://sport.news.am/rus/news/170535/": {
     "attempts": 1,
     "resumes": {
@@ -3294,6 +3524,38 @@
     "checkedAt": "2026-11-28T18:29:48.851Z",
     "hash": "cbcc55ab000c",
     "lastCallAt": "2026-11-28T18:29:48.851Z"
+  },
+  "https://sport.news.am/rus/news/170546/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В рамках 13-го тура итальянской Серии А «Интер» примет «Дженоа». Матч начнётся 28 ноября в 23:45 по ереванскому времени. Бывший капитан сборной Армении Генрих Мхитарян не вошёл в стартовый состав и остался на скамейке запасных. В заявке миланского клуба: Проведель, Биссек, Аканджи, Карлос, Диуф, Барелла, Сучич, Джонс, Димарко, Лаутаро, Тюрам."
+    },
+    "url": "https://sport.news.am/rus/news/170546/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Объявлен стартовый состав «Интера»",
+    "image": "https://sport.news.am/static/news/s/2026/11/170546.jpg",
+    "rubric": "sports",
+    "date": "2026-11-28T18:55:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "b4ce927c9f55",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
+  },
+  "https://sport.news.am/rus/news/170547/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В матче 13-го тура итальянской Серии А римский «Лацио» в Турине обыграл «Торино» со счётом 2:1. Голы за победителей забили Оливер Нильсен на 42-й минуте и Густав Исаксен на 44-й. За «Торино» отличился Че Адамс на 62-й минуте. После победы «Лацио» возглавил турнирную таблицу с 35 очками, а «Торино» с 14 баллами занимает 13-е место."
+    },
+    "url": "https://sport.news.am/rus/news/170547/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Лацио» победил благодаря голам Нильсена и Исаксена",
+    "image": "https://sport.news.am/static/news/s/2026/11/170547.jpg",
+    "rubric": "sports",
+    "date": "2026-11-28T18:54:00.000Z",
+    "checkedAt": "2026-11-28T19:29:47.170Z",
+    "hash": "9a35d273bc80",
+    "lastCallAt": "2026-11-28T19:29:47.170Z"
   },
   "https://style.news.am/arm/news/117344/": {
     "attempts": 1,
