@@ -3983,7 +3983,12 @@ html.js .reveal.is-visible {
     padding: 8px 0;
     max-height: 0;
     overflow: hidden;
-    transition: max-height 0.32s var(--ease);
+    /* Replié, le menu reste dans le DOM : sans `visibility: hidden`, Tab
+       parcourait ses cinq liens et le bouton du thème, invisibles. La
+       visibilité bascule APRÈS la fermeture (délai de 0.32s), et dès
+       l'ouverture : l'animation reste entière dans les deux sens. */
+    visibility: hidden;
+    transition: max-height 0.32s var(--ease), visibility 0s linear 0.32s;
   }
   /* Plafond de la transition, pas une hauteur voulue : il doit dépasser le
      menu ouvert, sinon le dernier lien est rogné sans le moindre signe.
@@ -3991,6 +3996,8 @@ html.js .reveal.is-visible {
      thème : ~300px, sous le plafond de 400 qui garde une vraie marge. */
   .nav__links.is-open {
     max-height: 400px;
+    visibility: visible;
+    transition: max-height 0.32s var(--ease), visibility 0s;
   }
   /* En bloc : en ligne, les 14px de rembourrage ne s'empilaient pas et les
      cibles se chevauchaient (27px d'un lien à l'autre, mesuré à 390px).
