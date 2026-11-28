@@ -13,6 +13,7 @@ import { pickUne } from './newsFeed.js'
 import { UneGrid } from './components/UneGrid.jsx'
 import { UpdatedStamp } from './components/UpdatedStamp.jsx'
 import { CultureCases } from './components/CultureCases.jsx'
+import { pickCultureCases } from './cultureCases.js'
 import { VideoStrip } from './components/VideoStrip.jsx'
 import { BriefLead } from './components/BriefLead.jsx'
 import { contentLang } from './newsLangs.js'
@@ -60,10 +61,11 @@ export default function App() {
       ) : view === 'news' ? (
         <NewsPage />
       ) : (
-        // L'accueil « à la RTS » (spec 2026-11-28, § 2, retouches du 28 nov.) :
-        // la une (le h1 de la page, avec l'âge de l'instantané), la brève de/it,
-        // l'agenda, les quatre derniers articles Culture et leurs vidéos, puis
-        // les réseaux. Ni barre des rubriques ni fil par source : les deux
+        // L'accueil « à la RTS » (spec 2026-11-28, § 2, retouches du 28 nov.,
+        // vagues 1 et 2) : la une (le h1 de la page, avec l'âge de
+        // l'instantané), la brève de/it, la culture en vidéo, l'agenda, les
+        // réseaux, puis les quatre cases Culture tout en bas — quatre articles
+        // que la bande ne montre pas déjà (src/cultureCases.js). Ni barre des rubriques ni fil par source : les deux
         // vivent sur la vue Actualités (NewsPage), que la une et la nav lient.
         // Plus de héros (la marque vit dans la barre) ni de section Radio (la
         // radio permanente la remplace ; /radio/ garde son lecteur).
@@ -78,10 +80,10 @@ export default function App() {
           </div>
           {/* de/it lisent le fil français : leur brève passe en tête. */}
           {contentLang(lang) !== lang && <BriefLead />}
-          <Agenda />
-          <CultureCases items={(TEASER[lang] ?? []).slice(0, 4)} />
           <VideoStrip videos={VIDEOS[lang] ?? []} />
+          <Agenda />
           <SocialSection />
+          <CultureCases items={pickCultureCases(TEASER[lang] ?? [], VIDEOS[lang] ?? [])} />
         </main>
       )}
       <Footer />

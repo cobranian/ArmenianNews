@@ -14,8 +14,10 @@ const app = lire('../src/App.jsx')
 // Le bloc de l'accueil : la dernière branche du choix de vue.
 const home = app.slice(app.indexOf("view === 'news'"))
 
-test('l’accueil monte, dans l’ordre, la une, la brève, l’agenda, la Culture, ses vidéos, les réseaux', () => {
-  const tags = ['<UneGrid', '<BriefLead', '<Agenda />', '<CultureCases', '<VideoStrip', '<SocialSection />']
+// Vague 2 des retouches (28 nov.) : les vidéos remontent sous la brève, les
+// cases Culture descendent tout en bas, juste avant le pied de page.
+test('l’accueil monte, dans l’ordre, la une, la brève, les vidéos, l’agenda, les réseaux, la Culture', () => {
+  const tags = ['<UneGrid', '<BriefLead', '<VideoStrip', '<Agenda />', '<SocialSection />', '<CultureCases']
   const pos = tags.map((s) => home.indexOf(s))
   for (const [i, p] of pos.entries()) assert.ok(p > 0, `absent : ${tags[i]}`)
   assert.deepEqual([...pos].sort((a, b) => a - b), pos)
@@ -55,6 +57,18 @@ test('« La culture en vidéo » garde ses flèches sur téléphone', () => {
   assert.doesNotMatch(css, /\.videos__arrows\s*\{\s*display:\s*none/)
 })
 
+// Vague 2 : le lecteur plein écran garde ‹ › sur téléphone (dans la bande du
+// bas, hors de la vidéo), à 44 px.
+test('lecteur vidéo : flèches ‹ › visibles sur téléphone', () => {
+  const css = lire('../src/styles/global.css')
+  assert.doesNotMatch(css, /\.vp__nav\s*\{\s*display:\s*none/)
+  // Le bloc téléphone du lecteur commence à son .vp__top en dégradé.
+  const at = css.search(/\.vp__top \{\s+background: linear-gradient/)
+  assert.ok(at > 0)
+  const phone = css.slice(at)
+  assert.match(phone, /\.vp__nav \{[^}]*bottom: calc\(6px[^}]*width: 44px;[^}]*height: 44px;/)
+})
+
 test('la une de l’accueil est le h1 de la page, avec son horodatage', () => {
   assert.match(home, /<UneGrid[^>]*as="h1"/)
   assert.match(home, /<UpdatedStamp iso=\{meta\.generatedAt\} \/>/)
@@ -71,8 +85,11 @@ test('/radio/ garde son lecteur', () => {
   assert.match(lire('../src/components/RadioPage.jsx'), /<Radio more=\{false\}/)
 })
 
-test('les cases Culture : quatre articles, lien vers l’index', () => {
-  assert.match(home, /<CultureCases items=\{[^}]*\.slice\(0, 4\)\} \/>/)
+test('les cases Culture : quatre articles hors des cinq premières vidéos, lien vers l’index', () => {
+  assert.match(home, /<CultureCases items=\{pickCultureCases\(TEASER\[lang\] \?\? \[\], VIDEOS\[lang\] \?\? \[\]\)\} \/>/)
+  assert.match(app, /import \{ pickCultureCases \} from '\.\/cultureCases\.js'/)
+  // Les cases ferment l'accueil : rien entre elles et la fin de <main>.
+  assert.match(home, /<CultureCases[^\n]*\/>\s*<\/main>/)
   const cc = lire('../src/components/CultureCases.jsx')
   assert.match(cc, /culturePath\(lang\)/)
   assert.match(cc, /cultureImagePath\(/)
