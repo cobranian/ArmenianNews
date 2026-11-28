@@ -4839,6 +4839,25 @@ html:lang(hy) .brief-nav__brand {
 .brief-nav__links a:focus-visible {
   color: var(--apricot-ink);
 }
+/* Sur téléphone, le bouton radio rejoint la marque sur la première ligne :
+   dans .brief-nav__tools, à côté des sept pastilles de langue (~315px), il
+   ne tenait pas dans 350px et prenait une rangée à lui seul (mesuré à
+   390px). `display: contents` en fait un élément de la bande, que `order`
+   place après la marque ; les liens puis les langues suivent. */
+@media (max-width: 640px) {
+  .brief-nav__tools {
+    display: contents;
+  }
+  .brief-nav .nav__radio {
+    order: 1;
+  }
+  .brief-nav__links {
+    order: 2;
+  }
+  .brief-nav .lang {
+    order: 3;
+  }
+}
 .brief {
   max-width: 46rem;
   padding-block: 40px 64px;
@@ -5548,7 +5567,24 @@ img.culture-thumb {
   box-shadow: inset 0 -1px 0 var(--line);
 }
 /* Sur ordinateur la barre passe à la ligne si elle ne tient pas (colonne
-   étroite des pages Culture et résumé) ; sur téléphone, elle défile. */
+   étroite des pages Culture et résumé) ; sur téléphone, elle défile.
+
+   Le point précède CHAQUE rubrique, et la liste est décalée à gauche de la
+   largeur d'un point (4px + 2 × 14px) dans un conteneur qui rogne : le point
+   de tête de chaque rangée tombe hors champ. Avec `li + li::before`, la
+   deuxième rangée d'une barre repliée commençait par un point orphelin
+   (« • Culture • Sports • Opinion », page résumé à 1280px). */
+@media (min-width: 761px) {
+  .rubricbar {
+    overflow: hidden;
+  }
+  .rubricbar__list {
+    margin-left: -32px;
+  }
+  html:lang(hy) .rubricbar__list {
+    margin-left: -24px;
+  }
+}
 @media (max-width: 760px) {
   .rubricbar__list {
     flex-wrap: nowrap;
@@ -5560,13 +5596,16 @@ img.culture-thumb {
   .rubricbar__list::-webkit-scrollbar {
     display: none;
   }
+  .rubricbar__list li:first-child::before {
+    display: none;
+  }
 }
 .rubricbar__list li {
   display: flex;
   align-items: center;
   flex: none;
 }
-.rubricbar__list li + li::before {
+.rubricbar__list li::before {
   content: '';
   width: 4px;
   height: 4px;
@@ -5578,7 +5617,7 @@ img.culture-thumb {
 /* Les libellés arméniens sont les plus longs : à 14px d'écart la barre
    débordait de 68px à la largeur plafond (--maxw), « Կարծիք » caché sans
    indice. 10px la fait tenir (mesuré à 1280px). */
-html:lang(hy) .rubricbar__list li + li::before {
+html:lang(hy) .rubricbar__list li::before {
   margin: 0 10px;
 }
 .rubricbar__link {
