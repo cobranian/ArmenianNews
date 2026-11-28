@@ -102,14 +102,13 @@ export function VideoStrip({ videos }) {
                 )}
                 <span className="vcard__text">
                   <span className="vcard__title">{v.title}</span>
-                  {v.seconds != null && (
-                    <span className="vcard__pill">
-                      <span className="vcard__play" aria-hidden="true">
-                        ▶
-                      </span>
-                      {t('video.duration').replace('{s}', v.seconds)}
-                    </span>
-                  )}
+                  {/* Pas de durée : les 252 fiches de culture-videos.json disent
+                      toutes PT44S, ce qui est faux pour certaines (Gorky dure
+                      50 s). Décision de Nareg du 28 nov. 2026 : « ▶ » seul tant
+                      que les durées ne sont pas mesurées sur les vraies vidéos. */}
+                  <span className="vcard__pill" aria-hidden="true">
+                    <span className="vcard__play">▶</span>
+                  </span>
                 </span>
               </button>
             </li>
