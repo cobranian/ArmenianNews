@@ -119,7 +119,12 @@ const ok = (cond, label) => {
 const browser = await puppeteer.launch({
   executablePath,
   headless: 'new',
-  args: ['--no-sandbox', '--autoplay-policy=no-user-gesture-required'],
+  // HardwareMediaKeyHandling coupé : sous Windows, ce Chrome s'inscrivait
+  // aux commandes média du système, qui lui envoyaient par moments une
+  // action « pause » (mesuré : pause() appelée par le gestionnaire
+  // mediaSession du moteur, à un instant quelconque du parcours) — une radio
+  // coupée par la machine, pas par la navigation.
+  args: ['--no-sandbox', '--autoplay-policy=no-user-gesture-required', '--disable-features=HardwareMediaKeyHandling'],
 })
 
 async function serve(outDir, port) {
@@ -141,6 +146,21 @@ async function openTab(origin, viewport) {
     if (/\[softnav\]/.test(text)) state.softnavWarnings.push(text)
     else if (m.type() === 'error' && !/Failed to load resource/.test(text)) state.errors.push(text)
     else if (/\[hydratation\]|\[app\]/.test(text)) state.errors.push(text)
+  })
+  // Qui a mis la radio en pause ? La pile de chaque pause(), et les
+  // événements des <audio>, pour le diagnostic d'un échec.
+  await tab.evaluateOnNewDocument(() => {
+    window.__radioLog = []
+    const pause = HTMLMediaElement.prototype.pause
+    HTMLMediaElement.prototype.pause = function (...a) {
+      if (this.dataset?.id === 'softnav-probe') window.__radioLog.push(`pause() ${new Error().stack.split(String.fromCharCode(10)).slice(2, 7).join(' < ')}`)
+      return pause.apply(this, a)
+    }
+    for (const ev of ['pause', 'ended', 'error', 'emptied', 'stalled', 'abort']) {
+      document.addEventListener(ev, (e) => {
+        if (e.target?.dataset?.id === 'softnav-probe') window.__radioLog.push(`${ev} @${e.target.currentTime.toFixed(1)} ${e.target.error?.message ?? ''}`)
+      }, true)
+    }
   })
   await tab.setRequestInterception(true)
   tab.on('request', (req) => {
@@ -197,6 +217,8 @@ async function stepOk(tab, state, label, exp, before) {
   const s = await snapshot(tab)
   const warn = state.softnavWarnings.splice(0)
   const errs = state.errors.splice(0)
+  const log = await tab.evaluate(() => (window.__radioLog ?? []).splice(0))
+  if (s.paused || !s.found) for (const l of log) console.error(`      ${l}`)
   ok(
     s.origin === before.origin && s.found && !s.paused && s.t > before.t && s.bars === 1 && s.title === exp.title && s.lang === exp.lang && !warn.length && !errs.length,
     `${label} — radio ${s.found ? (s.paused ? 'EN PAUSE' : 'en lecture') : 'PERDUE'} (t ${before.t?.toFixed(1)} → ${s.t?.toFixed(1)})` +
