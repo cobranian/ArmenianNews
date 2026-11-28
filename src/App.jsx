@@ -6,6 +6,7 @@ import { hashId } from './hashId.js'
 import { viewFromPath } from '../sites.config.js'
 import { Nav } from './components/Nav.jsx'
 import TEASER from 'virtual:culture-teaser'
+import VIDEOS from 'virtual:culture-videos'
 import meta from './data/meta.json'
 import { articlesFor } from './newsSources.js'
 import { pickUne } from './newsFeed.js'
@@ -13,6 +14,7 @@ import { RubricBar } from './components/RubricBar.jsx'
 import { UneGrid } from './components/UneGrid.jsx'
 import { UpdatedStamp } from './components/UpdatedStamp.jsx'
 import { CultureCases } from './components/CultureCases.jsx'
+import { VideoStrip } from './components/VideoStrip.jsx'
 import { News } from './components/News.jsx'
 import { BriefLead } from './components/BriefLead.jsx'
 import { contentLang } from './newsLangs.js'
@@ -78,7 +80,7 @@ export default function App() {
             />
           </div>
           <CultureCases items={(TEASER[lang] ?? []).slice(0, 4)} />
-          {/* T6 */}
+          <VideoStrip videos={VIDEOS[lang] ?? []} />
           {/* de/it lisent le fil français : leur brève passe en tête. */}
           {contentLang(lang) !== lang && <BriefLead />}
           <News />

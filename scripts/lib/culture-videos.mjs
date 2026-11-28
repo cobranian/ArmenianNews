@@ -77,3 +77,36 @@ export function videoLd(video, lang, pageUrl, site) {
     publisher: { '@id': `${site.host}/#organization` },
   }
 }
+
+// La durée ISO-8601 d'un Short (`PT44S`, `PT1M5S`) en secondes, pour la
+// pastille « ▶ 44 s » de l'accueil. Le même motif que cleanVideo : rien
+// d'autre (heures, décimales) ne passe la validation, donc rien d'autre ici.
+export function durationSeconds(iso) {
+  const m = /^PT(?:(\d+)M)?(\d+)S$/.exec(iso ?? '')
+  return m ? Number(m[1] ?? 0) * 60 + Number(m[2]) : null
+}
+
+// La bande « La culture en vidéo » d'une langue (vite.config.js, module
+// virtuel `virtual:culture-videos`) : les vidéos de CETTE langue dont
+// l'article est publié dans cette langue (`loadCulture` ne garde que les
+// langues valides) — une vidéo sans article publié mènerait le lecteur vers
+// un texte absent. De la plus récente à la plus ancienne ; le slug départage.
+// `image` est un booléen : la carte pose elle-même cultureImagePath.
+export function videosFor(videos, articles, lang) {
+  const bySlug = new Map(articles.map((a) => [a.slug, a]))
+  const out = []
+  for (const [slug, langs] of Object.entries(videos ?? {})) {
+    const v = langs?.[lang]
+    const a = bySlug.get(slug)
+    if (!v || !a?.langs?.[lang]) continue
+    out.push({
+      slug,
+      youtube: v.youtube,
+      title: v.title,
+      uploadDate: v.uploadDate,
+      seconds: durationSeconds(v.duration),
+      image: Boolean(a.image),
+    })
+  }
+  return out.sort((x, y) => y.uploadDate.localeCompare(x.uploadDate) || x.slug.localeCompare(y.slug))
+}
