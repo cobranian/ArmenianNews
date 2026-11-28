@@ -33,7 +33,9 @@ export const needSpoken = (shortFr, frDate) =>
   spokenRequired(frDate)
 // Limite d'un titre YouTube, mot-dièse compris.
 export const YT_TITLE_MAX = 100
-export const TRACK_IDS = ['mazia', 'sergo', 'otar']
+// Pistes ACCEPTÉES dans short.fr.json (mazia, otar : les Shorts publiés) ;
+// celles que le modèle PROPOSE sont dans TRACK_THEMES (culture-prompts.mjs).
+export const TRACK_IDS = ['mazia', 'sergo', 'otar', 'atlas', 'medina', 'echoes', 'whispers']
 // Repris de video/scripts/describe.mjs (title = `${ytTitle} ${HASH[lang]}`).
 export const HASHTAG = { fr: '#Arménie', en: '#Armenia', hy: '#Հայաստան', ru: '#Армения', de: '#Armenien', it: '#Armenia', es: '#Armenia' }
 

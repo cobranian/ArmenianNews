@@ -26,7 +26,7 @@ const culture = path.resolve(root, '../src/data/culture')
 const dataDir = path.join(root, 'src/shorts/data')
 const musicPath = path.join(root, 'src/shorts/music.json')
 const LANGS = ['fr', 'en', 'hy', 'ru', 'de', 'it', 'es']
-const TRACK_IDS = ['mazia', 'sergo', 'otar']
+const TRACK_IDS = ['mazia', 'sergo', 'otar', 'atlas', 'medina', 'echoes', 'whispers']
 
 const slugs = (await readdir(culture, { withFileTypes: true }))
   .filter((d) => d.isDirectory() && existsSync(path.join(culture, d.name, 'short.fr.json')))
