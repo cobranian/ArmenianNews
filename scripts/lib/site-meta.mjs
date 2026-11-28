@@ -6,7 +6,7 @@
 // sinon les pages divergent — et une divergence dans les hreflang les fait
 // silencieusement ignorer par Google.
 import { readFileSync } from 'node:fs'
-import { SITES, socialFor, ALL_LANGS, urlFor, pageUrl, xDefaultFor, briefUrl, cultureUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
+import { SITES, socialFor, ALL_LANGS, urlFor, pageUrl, articleUrl, xDefaultFor, briefUrl, cultureUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
 import { AGENDA_PAYS_STRINGS } from '../../src/agendaPaysStrings.js'
 import { countryLabel } from '../../src/worldPlace.js'
 import { eventLd } from '../../src/agendaEvents.js'
@@ -246,10 +246,10 @@ function composeHead({ site, lang, url, title, description, keywords, alternates
     `<meta name="twitter:title" content="${attr(title)}" />`,
     `<meta name="twitter:description" content="${attr(description)}" />`,
     `<meta name="twitter:image" content="${image}" />`,
-    '',
-    '<!-- Données structurées (schema.org) -->',
-    `<script type="application/ld+json">${ldScript(graph)}</script>`,
   )
+  // `graph` null : aucune donnée structurée (pages résumé, noindex).
+  if (graph)
+    lines.push('', '<!-- Données structurées (schema.org) -->', `<script type="application/ld+json">${ldScript(graph)}</script>`)
 
   const body = lines.map((l) => (l ? `    ${l}` : '')).join('\n')
   return `    ${META_START}\n${body}\n    ${META_END}`
@@ -460,6 +460,23 @@ export function cultureHeadFor({ siteId, lang, slug = null, article = null, bySl
     graph,
     robots,
     ogImage,
+  })
+}
+
+// L'en-tête d'une page résumé d'article (scripts/lib/article-pages.mjs) :
+// noindex, follow, canonical sur soi, AUCUN hreflang (un résumé est propre à
+// une langue) et aucune donnée structurée — le titre est celui d'un tiers.
+export function articleHeadFor({ siteId, lang, id, title, description }) {
+  const site = SITES[siteId]
+  if (!site) throw new Error(`site inconnu : ${siteId}`)
+  return composeHead({
+    site, lang, url: articleUrl(lang, id),
+    title: withBrand(title, site.brand),
+    description,
+    alternates: [],
+    ogType: 'article',
+    graph: null,
+    robots: 'noindex, follow',
   })
 }
 

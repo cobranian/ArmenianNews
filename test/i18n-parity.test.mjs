@@ -5,6 +5,7 @@ import { ALL_LANGS } from '../sites.config.js'
 import { SEO, VIEW_SEO, OG_LOCALE } from '../src/seo.js'
 import { BRIEF_STRINGS } from '../src/briefStrings.js'
 import { CULTURE_STRINGS } from '../src/cultureStrings.js'
+import { ARTICLE_STRINGS } from '../src/articleStrings.js'
 import { RUBRIC_LABELS } from '../src/rubricLabels.js'
 import { COUNTRIES, countryLabel } from '../src/worldPlace.js'
 import { relativeAge } from '../src/relativeTime.js'
@@ -36,6 +37,7 @@ const tables = {
   'VIEW_SEO.news': VIEW_SEO.news,
   BRIEF_STRINGS,
   CULTURE_STRINGS,
+  ARTICLE_STRINGS,
   RUBRIC_LABELS,
 }
 
@@ -159,4 +161,13 @@ test('aucun ß dans les chaînes allemandes', () => {
   assert.ok(valeursDe('de').length > 100, 'bloc de lu comme texte : trop peu de valeurs')
   for (const s of de) assert.doesNotMatch(s, /ß/, s)
   assert.doesNotMatch(BLOCS.de, /ß/, 'un ß dans le bloc STRINGS.de')
+})
+
+// La barre de rubriques des pages résumé (Node) redit news.une / news.rubrics de
+// i18n.jsx (React) : les deux barres doivent porter les mêmes mots.
+test('ARTICLE_STRINGS.une / rubrics égalent news.une / news.rubrics', () => {
+  for (const l of LANGUES) {
+    assert.equal(ARTICLE_STRINGS[l].une, valeur(l, 'news.une'), `une ${l}`)
+    assert.equal(ARTICLE_STRINGS[l].rubrics, valeur(l, 'news.rubrics'), `rubrics ${l}`)
+  }
 })

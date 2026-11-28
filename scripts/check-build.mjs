@@ -19,7 +19,7 @@
 import { access, readdir, readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, NEWS_RUBRICS, NEWS_SLUGS, NEWS_RUBRIC_SLUGS, reactPages, pageUrl, urlFor, pathFor, newsUrl, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
+import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, NEWS_RUBRICS, NEWS_SLUGS, NEWS_RUBRIC_SLUGS, reactPages, pageUrl, urlFor, pathFor, newsUrl, newsPath, articleUrl, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
 import { loadCulture } from './lib/culture-load.mjs'
 import { cultureLangsBySlug, cultureAlternates } from './lib/culture-links.mjs'
 import { evenementComplet, evenementsAVenir } from '../src/agendaEvents.js'
@@ -621,6 +621,41 @@ function langBarProblem(html, expected, lang) {
       await access(path.join(root, rel)).catch(() => { console.error(`✗ sitemap → ${rel} absent`); bad++ })
     }
     console.log(`✓ dist/${site.id} : ${n} pages Agenda par pays contrôlées`)
+  }
+}
+
+// Les pages résumé des articles : tout dossier de la vue actualités qui n'est
+// pas une rubrique. Jugées sur ce que le build a ÉCRIT (la liste change chaque
+// heure) : langue, noindex, canonical sur soi, aucun hreflang ni JSON-LD,
+// absente du sitemap, mesure d'audience. Au moins une page par langue.
+{
+  for (const site of Object.values(SITES)) {
+    const sitemap = await readFile(path.join(root, 'dist', site.id, 'sitemap.xml'), 'utf-8').catch(() => '')
+    let n = 0
+    for (const { lang } of site.pages) {
+      const reserved = new Set(Object.values(NEWS_RUBRIC_SLUGS[lang]).map((v) => v.replace(/\/$/, '')))
+      const base = path.join('dist', site.id, newsPath(lang).replace(/^\//, ''))
+      const dirs = (await readdir(path.join(root, base), { withFileTypes: true }).catch(() => []))
+        .filter((d) => d.isDirectory() && !reserved.has(d.name))
+      if (!dirs.length) { console.error(`✗ ${base} — aucune page résumé`); bad++ }
+      for (const d of dirs) {
+        const rel = path.join(base, d.name, 'index.html')
+        const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
+        const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
+        if (!html) { fail('absent'); continue }
+        n++
+        const url = articleUrl(lang, d.name)
+        if (!html.includes(`<html lang="${lang}">`)) fail(`<html lang="${lang}"> manquant`)
+        if (!html.includes('<meta name="robots" content="noindex, follow" />')) fail('noindex, follow manquant')
+        if (!html.includes(`<link rel="canonical" href="${url}" />`)) fail('canonical')
+        if (!html.includes(`data-article="${d.name}"`)) fail('data-article')
+        if (/<link rel="alternate" hreflang=/.test(html)) fail('hreflang présent')
+        if (html.includes('application/ld+json')) fail('JSON-LD présent')
+        if (sitemap.includes(`<loc>${url}</loc>`)) fail('listée au sitemap')
+        for (const [label, ok] of analyticsChecks(site, html)) if (!ok) fail(label)
+      }
+    }
+    console.log(`✓ dist/${site.id} : ${n} pages résumé contrôlées`)
   }
 }
 

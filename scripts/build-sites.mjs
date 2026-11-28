@@ -28,6 +28,8 @@ import { feedFor } from './lib/feed.mjs'
 import { loadBriefs, cssHrefFrom, writeBriefPages } from './lib/brief-pages.mjs'
 import { loadCulture, unpublishedLine } from './lib/culture-load.mjs'
 import { writeCulturePages } from './lib/culture-pages.mjs'
+import { writeArticlePages } from './lib/article-pages.mjs'
+import { readArchive } from './lib/article-resumes.mjs'
 import { writeAgendaPaysPages } from './lib/agenda-pays.mjs'
 import { loadCultureVideos } from './lib/culture-videos.mjs'
 import { evenementsAVenir, paysDeLAgenda } from '../src/agendaEvents.js'
@@ -178,6 +180,16 @@ async function writeCulture(site, culture, videos, seoTitles) {
   console.log(`  → dist/${site.id} : ${n} pages Culture`)
 }
 
+// Les pages résumé des articles du fil : HTML statiques, noindex, hors sitemap.
+// L'archive des résumés n'est lue qu'ICI (jamais depuis src/ : elle gonflerait
+// le bundle). Voir scripts/lib/article-pages.mjs.
+async function writeArticles(site, news, archive) {
+  const dist = path.join(root, 'dist', site.id)
+  const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
+  const n = await writeArticlePages(site, dist, { news, archive, now: Date.now(), cssHref: cssHrefFrom(built) })
+  console.log(`  → dist/${site.id} : ${n} pages résumé`)
+}
+
 // Les pages Agenda par pays : HTML statiques, comme Culture. Voir
 // scripts/lib/agenda-pays.mjs.
 async function writeAgendaPays(site, pays) {
@@ -222,6 +234,8 @@ const stamp = await lastmod()
 const briefs = await loadBriefs(path.join(root, 'src/data/briefs'))
 const culture = await loadCulture(CULTURE_DIR)
 const pays = await loadAgendaPays()
+const news = JSON.parse(await readFile(path.join(root, 'src/data/news.json'), 'utf-8'))
+const archive = await readArchive(new URL('../src/data/article-resumes/', import.meta.url))
 const videos = await loadCultureVideos(path.join(root, 'src/data/culture-videos.json'))
 // Titres courts des articles Culture trop longs (cultureHeadFor). Absent ou
 // illisible = titres complets, jamais un build cassé.
@@ -237,6 +251,7 @@ for (const site of Object.values(SITES)) {
   await copyStandalone(site)
   await writeBriefs(site, briefs)
   await writeCulture(site, culture, videos, seoTitles)
+  await writeArticles(site, news, archive)
   await writeAgendaPays(site, pays)
   await writeSeoFiles(site, stamp, briefs, culture, pays, videos)
 }

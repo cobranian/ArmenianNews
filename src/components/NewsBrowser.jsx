@@ -8,6 +8,8 @@ import { groupByRubric, DEFAULT_RUBRIC } from '../rubrics.js'
 import { SOURCE_NAMES, contentLang } from '../newsLangs.js'
 import { useClientNow } from '../useClientNow.js'
 import { cardImage } from '../cardImage.js'
+import { articleId } from '../articleId.js'
+import { articlePath } from '../../sites.config.js'
 
 // L'image d'une carte (proxy wsrv, Worker ArmRadio ou hotlink) : la règle vit
 // dans src/cardImage.js, partagée avec les cartes de la vue news.
@@ -32,7 +34,10 @@ const useNow = useClientNow
 // A card with no usable image — or one that fails to load — falls back to a
 // deterministic Armenian motif so every card always paints.
 function ArticleCard({ item, catLabel, showImage = true, source, now }) {
-  const { t, formatAge, formatDate } = useI18n()
+  const { t, lang, formatAge, formatDate } = useI18n()
+  // Le titre et la vignette mènent à la page résumé interne ; le lien « lire la
+  // suite » devient le lien secondaire, externe, nommé d'après la source.
+  const internal = articlePath(lang, articleId(item.url))
   const [broken, setBroken] = useState(false)
   const hasPhoto = showImage && !!item.image && !broken
   const seed = hash(item.url || item.title || '')
@@ -46,8 +51,7 @@ function ArticleCard({ item, catLabel, showImage = true, source, now }) {
           Lighthouse SEO comptait 70 liens sans texte distinct par accueil. */}
       <a
         className={`card__media${hasPhoto ? '' : ' card__media--motif'}`}
-        href={item.url}
-        rel="noopener noreferrer"
+        href={internal}
         aria-hidden="true"
         tabIndex={-1}
         style={hasPhoto ? undefined : { '--c1': theme.c1, '--c2': theme.c2, '--ink': theme.ink }}
@@ -70,7 +74,7 @@ function ArticleCard({ item, catLabel, showImage = true, source, now }) {
         {catLabel && <span className="card__section">{catLabel}</span>}
       </a>
       <div className="card__body">
-        <a className="card__title" href={item.url} rel="noopener noreferrer">
+        <a className="card__title" href={internal}>
           {item.title || t('news.empty')}
         </a>
         {/* « Lire la suite » × 70 sur une page : des liens au texte identique
@@ -82,7 +86,7 @@ function ArticleCard({ item, catLabel, showImage = true, source, now }) {
           rel="noopener noreferrer"
           aria-label={item.title ? `${t('news.readmore')} — ${item.title}` : undefined}
         >
-          {t('news.readmore')}
+          {SOURCE_NAMES[source] ?? t('news.readmore')}
         </a>
         {/* L'âge de la dépêche, sous l'appel à l'action. C'est un <time> et non
             un <span> pour une raison concrète : `npm run prerender` cuit le DOM
