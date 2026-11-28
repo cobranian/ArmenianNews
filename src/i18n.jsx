@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo } from 'react'
+import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { LANGS, langFromPath } from '../sites.config.js'
 import { SITE_ID } from './site.js'
 import { hyLongDate, hyMonthAbbr, hyWeekdayTime } from './hyDate.js'
@@ -2100,6 +2100,8 @@ const LOCALES = { fr: 'fr-FR', de: 'de-CH', it: 'it-CH', en: 'en-GB', hy: 'hy-AM
 
 const LanguageContext = createContext(null)
 
+const readLang = () => langFromPath(SITE_ID, typeof location !== 'undefined' ? location.pathname : '/')
+
 export function LanguageProvider({ children }) {
   // La langue vient de l'URL, jamais de localStorage.
   //
@@ -2112,9 +2114,16 @@ export function LanguageProvider({ children }) {
   //
   // Ce qu'on perd — « le site se souvient de ma langue » — est repris par
   // l'URL, qui se met en favori, revient dans l'historique et se partage.
-  const lang = useMemo(() => {
-    const path = typeof location !== 'undefined' ? location.pathname : '/'
-    return langFromPath(SITE_ID, path)
+  //
+  // Lue au MONTAGE : la navigation sans rechargement (src/softnav.js) remonte
+  // l'App après avoir poussé l'URL visée, elle lit donc la bonne langue. La
+  // barre radio, elle, ne se remonte jamais : son fournisseur relit l'URL à
+  // l'événement `softnav` (même valeur pour celui de l'App, qui n'en fait rien).
+  const [lang, setLang] = useState(readLang)
+  useEffect(() => {
+    const onNav = () => setLang(readLang())
+    addEventListener('softnav', onNav)
+    return () => removeEventListener('softnav', onNav)
   }, [])
 
   useEffect(() => {

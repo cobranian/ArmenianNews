@@ -2,12 +2,11 @@
 // Liens simples vers les pages de partage des réseaux (src/share.js) ;
 // Instagram, qui n'en a pas, est un bouton que public/share.js anime (feuille
 // de partage du téléphone, sinon copie du lien) — masqué sans JavaScript
-// (.share__copy, html.js). La page doit donc charger '/share.js'.
+// (.share__copy, html.js). La page doit donc charger '/share.js' : pageShell
+// (static-shell.mjs) le charge sur toutes les pages statiques.
 // Jumelle React : src/components/ShareBar.jsx (même balisage, mêmes classes).
 import { SHARE_NETWORKS, SHARE_NAMES, SHARE_ICONS, SHARE_STRINGS, shareHref } from '../../src/share.js'
 import { esc } from './static-shell.mjs'
-
-export const SHARE_SCRIPT = '/share.js'
 
 export function shareBarHtml(lang, { url, title }) {
   const s = SHARE_STRINGS[lang]

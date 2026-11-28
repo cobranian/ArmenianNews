@@ -551,7 +551,10 @@ export function beaconTag(siteId) {
   // Le beacon n'est pas chargé en dur : /cf-init.js le charge, sauf sur un
   // navigateur écarté par `?mesure=non` (Cloudflare n'a aucun filtre côté
   // tableau de bord). Le jeton reste dans la page, sur la balise du chargeur.
-  return `<script src="/cf-init.js" data-cf-beacon='{"token": "${token}"}'></script>`
+  // `"spa": true` : la navigation sans rechargement (src/softnav.js) change
+  // l'URL par history.pushState, et sans ce drapeau le beacon ne compterait
+  // que la première page de la visite.
+  return `<script src="/cf-init.js" data-cf-beacon='{"token": "${token}", "spa": true}'></script>`
 }
 
 // Les deux balises GA4 de cette vitrine, ou '' si elle n'a pas d'ID — mieux vaut

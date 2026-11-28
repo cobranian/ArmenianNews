@@ -25,7 +25,7 @@ import { sitemapFor, robotsFor } from './lib/sitemap.mjs'
 import { notFoundHtml } from './lib/not-found.mjs'
 import { llmsFor } from './lib/llms.mjs'
 import { feedFor } from './lib/feed.mjs'
-import { loadBriefs, cssHrefFrom, writeBriefPages } from './lib/brief-pages.mjs'
+import { loadBriefs, cssHrefFrom, jsHrefFrom, writeBriefPages } from './lib/brief-pages.mjs'
 import { loadCulture, unpublishedLine } from './lib/culture-load.mjs'
 import { writeCulturePages } from './lib/culture-pages.mjs'
 import { writeArticlePages } from './lib/article-pages.mjs'
@@ -165,7 +165,7 @@ async function lastmod() {
 async function writeBriefs(site, briefs) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
-  const n = await writeBriefPages(site, dist, briefs, cssHrefFrom(built))
+  const n = await writeBriefPages(site, dist, briefs, cssHrefFrom(built), jsHrefFrom(built))
   console.log(`  → dist/${site.id} : ${n} pages de brève`)
 }
 
@@ -176,7 +176,7 @@ const CULTURE_DIR = path.join(root, 'src/data/culture')
 async function writeCulture(site, culture, videos, seoTitles) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
-  const n = await writeCulturePages(site, dist, culture, cssHrefFrom(built), CULTURE_DIR, Date.now(), videos, seoTitles)
+  const n = await writeCulturePages(site, dist, culture, cssHrefFrom(built), CULTURE_DIR, Date.now(), videos, seoTitles, jsHrefFrom(built))
   console.log(`  → dist/${site.id} : ${n} pages Culture`)
 }
 
@@ -186,7 +186,7 @@ async function writeCulture(site, culture, videos, seoTitles) {
 async function writeArticles(site, news, archive) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
-  const n = await writeArticlePages(site, dist, { news, archive, now: Date.now(), cssHref: cssHrefFrom(built) })
+  const n = await writeArticlePages(site, dist, { news, archive, now: Date.now(), cssHref: cssHrefFrom(built), jsHref: jsHrefFrom(built) })
   console.log(`  → dist/${site.id} : ${n} pages résumé`)
 }
 
@@ -195,7 +195,7 @@ async function writeArticles(site, news, archive) {
 async function writeAgendaPays(site, pays) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
-  const n = await writeAgendaPaysPages(site, dist, pays, cssHrefFrom(built))
+  const n = await writeAgendaPaysPages(site, dist, pays, cssHrefFrom(built), jsHrefFrom(built))
   console.log(`  → dist/${site.id} : ${n} pages Agenda par pays`)
 }
 

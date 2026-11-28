@@ -47,7 +47,7 @@ test('page datée : contenu, échappement, liens, veille/lendemain', () => {
   const list = [b('fr', '2026-10-17'), b('fr', '2026-10-16'), b('fr', '2026-10-15')]
   const html = briefPageHtml({ siteId: 'ch', lang: 'fr', brief: list[1], list, byDate: briefLangsByDate({ fr: list }), cssHref: CSS })
   assert.ok(html.startsWith('<!doctype html>'))
-  assert.ok(html.includes('<html lang="fr">'))
+  assert.ok(html.includes('<html lang="fr" data-softnav>'))
   assert.ok(html.includes(`<link rel="stylesheet" href="${CSS}">`))
   assert.ok(html.includes('vendredi 16 octobre 2026'))
   assert.ok(html.includes('Titre &quot;1&quot; &lt;script&gt;'))
@@ -99,7 +99,7 @@ test('index : dernière brève + archive ; vide : message d’attente', () => {
   assert.ok(html.includes('data-brief="index"'))
   const empty = briefIndexHtml({ siteId: 'org', lang: 'ru', list: [], byDate: new Map(), cssHref: CSS })
   assert.ok(empty.includes('Первая сводка появится завтра утром.'))
-  assert.ok(empty.includes('<html lang="ru">'))
+  assert.ok(empty.includes('<html lang="ru" data-softnav>'))
 })
 
 test('writeBriefPages : chaque vitrine ne bâtit que ses langues', async () => {
@@ -265,5 +265,5 @@ test('partage : page datée et index visent la page datée, jamais /breve/', () 
   // Sans brève, rien à partager.
   const empty = briefIndexHtml({ siteId: 'org', lang: 'ru', list: [], byDate: new Map(), cssHref: CSS })
   assert.ok(!empty.includes('class="share"'))
-  assert.ok(!empty.includes('/share.js'))
+  assert.ok(!empty.includes('data-share-url'))
 })

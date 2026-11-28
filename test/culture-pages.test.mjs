@@ -31,7 +31,7 @@ async function fixture() {
 test('page article : texte échappé, Markdown rendu, image créditée, sources, IA', async () => {
   const { list } = await fixture()
   const html = cultureArticleHtml({ siteId: 'ch', lang: 'fr', article: list[0], list, bySlug: cultureLangsBySlug(list), cssHref: CSS, now: NOW })
-  assert.ok(html.includes('<html lang="fr">'))
+  assert.ok(html.includes('<html lang="fr" data-softnav>'))
   assert.ok(html.includes('Komitas &lt;script&gt;'))
   assert.ok(!html.includes('<script>alert'))
   assert.ok(html.includes('<strong>gras</strong>'))
@@ -165,9 +165,9 @@ test('writeCulturePages : langues de la vitrine seulement, images copiées', asy
   // (encore) d'article : leur index existe, vide, donc noindex. + la page de la
   // rubrique « musique » en fr.
   assert.equal(await writeCulturePages(SITES.ch, ch, list, CSS, dir, NOW), 6)
-  assert.match(await readFile(path.join(ch, 'culture/index.html'), 'utf-8'), /<html lang="fr">/)
+  assert.match(await readFile(path.join(ch, 'culture/index.html'), 'utf-8'), /<html lang="fr" data-softnav>/)
   const de = await readFile(path.join(ch, 'de/kultur/index.html'), 'utf-8')
-  assert.match(de, /<html lang="de">/)
+  assert.match(de, /<html lang="de" data-softnav>/)
   assert.ok(de.includes('noindex, follow'))
   await access(path.join(ch, 'it/cultura/index.html'))
   await assert.rejects(access(path.join(ch, 'de/kultur/komitas/index.html')))

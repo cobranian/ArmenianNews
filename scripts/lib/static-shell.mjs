@@ -32,16 +32,34 @@ function radioButton(label) {
   return `<button type="button" class="nav__radio" data-radio-toggle="" aria-label="${l}" title="${l}"><span class="nav__radio-dot" aria-hidden="true"></span><span class="nav__radio-label" aria-hidden="true">${l}</span><svg class="nav__radio-icon" viewBox="0 0 12 12" aria-hidden="true"><path class="nav__radio-play" d="M3 1.5v9l7.5-4.5z"></path><path class="nav__radio-pause" d="M2.5 1.5H5v9H2.5zM7 1.5h2.5v9H7z"></path></svg></button>`
 }
 
-export function pageShell({ siteId, lang, head, cssHref, body, langHrefs = null, scripts = [] }) {
+// Les scripts délégués sur `document` (rien ne s'y attache à un élément) :
+// chargés sur TOUTES les pages qui portent la coque, React comprises
+// (index.html). Une page arrivée par la navigation sans rechargement
+// (src/softnav.js) ne réexécute aucun <script> : ceux dont elle a besoin
+// doivent déjà tourner. Ailleurs, ils ne trouvent rien et ne font rien.
+export const DELEGATED_SCRIPTS = ['/share.js', '/culture-keys.js']
+
+// La coque des pages statiques. `jsHref` est le script module du build (lu
+// dans index.html par jsHrefFrom) : il monte la barre radio dans #radio-bar et
+// démarre la navigation sans rechargement — `data-softnav` sur <html> dit à
+// cette navigation que la page peut être servie par échange de contenu. La 404,
+// les cartes lien*.html et /play/ ne passent pas par ici et ne le portent pas.
+//
+// `current` : la section de la barre que la page représente ('culture',
+// 'news', 'agenda'), marquée comme dans Nav.jsx — aria-current="page" si la
+// page EST cette section (`currentPage`), "true" si elle en est une sous-page
+// (un article, une rubrique, un pays).
+export function pageShell({ siteId, lang, head, cssHref, jsHref = null, body, langHrefs = null, current = null, currentPage = false }) {
   const s = BRIEF_STRINGS[lang]
   // La MÊME liste, dans le même ordre, que la barre de l'accueil
   // (src/navLinks.js) ; la marque ramène à l'accueil de la langue — pas de
   // lien « Accueil » en plus.
+  const mark = currentPage ? 'page' : 'true'
   const nav = navLinks(lang)
-    .map(([href, label]) => `<a href="${href}">${esc(label)}</a>`)
+    .map(([href, label, target]) => `<a href="${href}"${target === current ? ` aria-current="${mark}"` : ''}>${esc(label)}</a>`)
     .join('')
   return `<!doctype html>
-<html lang="${lang}">
+<html lang="${lang}" data-softnav>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -53,6 +71,7 @@ export function pageShell({ siteId, lang, head, cssHref, body, langHrefs = null,
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script src="/theme-init.js"></script>
     <link rel="stylesheet" href="${cssHref}">
+    ${jsHref ? `<script type="module" crossorigin src="${jsHref}"></script>` : ''}
   </head>
   <body class="brief-body">
     <header class="brief-nav">
@@ -66,7 +85,8 @@ export function pageShell({ siteId, lang, head, cssHref, body, langHrefs = null,
       </div>
     </header>
 ${body}
-    ${scripts.map((src) => `<script src="${src}" defer></script>`).join('')}
+    <div id="radio-bar"></div>
+    ${DELEGATED_SCRIPTS.map((src) => `<script src="${src}" defer></script>`).join('')}
     ${beaconTag(siteId)}
   </body>
 </html>

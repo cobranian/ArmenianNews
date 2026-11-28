@@ -161,7 +161,7 @@ export function readAlsoPicks(article, list) {
 // de chaque langue, jamais à une traduction qui n'existe pas.
 export const articleLangHrefs = () => langHrefsFor(ALL_LANGS, newsUrl, null)
 
-export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref }) {
+export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref, jsHref = null }) {
   const s = ARTICLE_STRINGS[lang]
   const resume = archive[article.url]?.resumes?.[lang]
   const summary = typeof resume === 'string' && resume.trim() ? resume.trim() : null
@@ -190,24 +190,24 @@ export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref
     </main>`
   const description = summary ? [...summary].slice(0, 200).join('') : `${article.title} — ${src}`
   const head = articleHeadFor({ siteId, lang, id: article.id, title: article.title, description })
-  return pageShell({ siteId, lang, head, cssHref, body, langHrefs: articleLangHrefs() })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: articleLangHrefs(), current: 'news' })
 }
 
 // Les pages d'une langue : { id, path, html }.
-export function articlePagesFor(siteId, lang, { news, archive = {}, now = Date.now(), cssHref = '/assets/x.css', log = console } = {}) {
+export function articlePagesFor(siteId, lang, { news, archive = {}, now = Date.now(), cssHref = '/assets/x.css', jsHref = null, log = console } = {}) {
   const list = pageArticles(lang, { news, archive, now, log })
   return list.map((article) => ({
     id: article.id,
     path: articlePath(lang, article.id),
-    html: articleHtml({ siteId, lang, article, list, archive, cssHref }),
+    html: articleHtml({ siteId, lang, article, list, archive, cssHref, jsHref }),
   }))
 }
 
-export async function writeArticlePages(site, dist, { news, archive, now = Date.now(), cssHref, log = console }) {
+export async function writeArticlePages(site, dist, { news, archive, now = Date.now(), cssHref, jsHref = null, log = console }) {
   let n = 0
   const langs = site.pages.map((p) => p.lang).filter((l) => siteOf(l) === site.id)
   for (const lang of langs) {
-    for (const p of articlePagesFor(site.id, lang, { news, archive, now, cssHref, log })) {
+    for (const p of articlePagesFor(site.id, lang, { news, archive, now, cssHref, jsHref, log })) {
       const dir = path.join(dist, p.path.replace(/^\/|\/$/g, ''))
       await mkdir(dir, { recursive: true })
       await writeFile(path.join(dir, 'index.html'), p.html, 'utf-8')

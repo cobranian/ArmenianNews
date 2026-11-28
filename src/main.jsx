@@ -1,19 +1,18 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import App from './App.jsx'
 import { LanguageProvider } from './i18n.jsx'
 import { RadioBar } from './components/RadioBar.jsx'
 import { PRERENDERING } from './renderClock.js'
+import { startSoftnav } from './softnav.js'
 import './styles/global.css'
 
+// La COQUE de toutes les pages qui portent html[data-softnav] — les vues React
+// comme les pages statiques (scripts/lib/static-shell.mjs) : la barre radio,
+// la navigation sans rechargement, et l'application React quand la page a un
+// #root. L'App vit dans un morceau à part (src/mountApp.js), chargé seulement
+// là où il sert.
+const loadApp = () => import('./mountApp.js')
 const root = document.getElementById('root')
-const app = (
-  <React.StrictMode>
-    <LanguageProvider>
-      <App />
-    </LanguageProvider>
-  </React.StrictMode>
-)
 
 // Une page prérendue (npm run prerender) arrive avec son HTML : React le
 // REPREND au lieu de le jeter. Avec createRoot, le navigateur n'affichait rien
@@ -26,41 +25,39 @@ const app = (
 // le HTML cuit : au moindre texte divergent, React 18 abandonne et refait toute
 // la racine — on retombe sur l'ancien coût. Tout ce qui varie entre le prérendu
 // et la visite (l'heure, le thème, la largeur d'écran) doit donc attendre le
-// montage : voir src/renderClock.js. `onRecoverableError` est la seule trace
-// d'un écart en production, et scripts/hydration-check.mjs la compte.
+// montage : voir src/renderClock.js.
 if (PRERENDERING) {
   // Le prérendu (scripts/prerender.mjs) ne photographie plus la page montée :
   // ce DOM-là a déjà subi les effets (classes posées, états mis à jour) et
   // perd les séparateurs <!-- --> entre textes voisins — deux raisons pour que
   // l'hydratation diverge. renderToString produit exactement le premier rendu
-  // qu'hydrateRoot attend. Import dynamique : un chunk à part, que seul le
-  // navigateur du build télécharge.
-  import('react-dom/server').then(({ renderToString }) => {
-    root.innerHTML = renderToString(app)
-    document.documentElement.dataset.prerendered = 'ok'
-  })
-} else if (root.hasChildNodes()) {
-  ReactDOM.hydrateRoot(root, app, {
-    onRecoverableError(error) {
-      console.warn('[hydratation]', error?.message ?? error)
-    },
-  })
+  // qu'hydrateRoot attend. Ni barre radio ni navigation : on ne cuit que #root.
+  loadApp().then(({ prerender }) => prerender(root))
 } else {
-  ReactDOM.createRoot(root).render(app)
-}
+  const app = root ? loadApp().then(({ mount }) => mount(root, { hydrate: root.hasChildNodes() })) : null
 
-// La barre radio permanente : une SECONDE racine, dans #radio-bar, hors de
-// #root. Jamais prérendue (scripts/prerender.mjs ne cuit que #root) ni
-// hydratée — createRoot, côté client seulement. Le moteur radio qu'elle
-// construit attache ses deux <audio> sous #radio-bar : ils survivent à tout
-// ce qui arrive à la page.
-const bar = document.getElementById('radio-bar')
-if (bar && !PRERENDERING) {
-  ReactDOM.createRoot(bar).render(
-    <React.StrictMode>
-      <LanguageProvider>
-        <RadioBar />
-      </LanguageProvider>
-    </React.StrictMode>,
-  )
+  // La barre radio permanente : une SECONDE racine, dans #radio-bar, hors de
+  // #root. Jamais prérendue ni hydratée — createRoot, côté client seulement.
+  // Le moteur radio qu'elle construit attache ses deux <audio> sous
+  // #radio-bar : la navigation sans rechargement n'y touche jamais, ils
+  // survivent donc à tout ce qui arrive à la page.
+  const bar = document.getElementById('radio-bar')
+  if (bar) {
+    ReactDOM.createRoot(bar).render(
+      <React.StrictMode>
+        <LanguageProvider>
+          <RadioBar />
+        </LanguageProvider>
+      </React.StrictMode>,
+    )
+  }
+
+  // La navigation sans rechargement : seulement sur une page qui porte la
+  // coque entière (data-softnav ET #radio-bar).
+  if (bar && document.documentElement.hasAttribute('data-softnav')) {
+    startSoftnav({
+      app,
+      mount: (el) => loadApp().then(({ mount }) => mount(el)),
+    })
+  }
 }

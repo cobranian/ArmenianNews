@@ -13,7 +13,7 @@ import { ALL_LANGS, CULTURE_RUBRICS, culturePath, cultureUrl, cultureRubricPath,
 import { CULTURE_STRINGS } from '../../src/cultureStrings.js'
 import { cultureHeadFor, cultureRubricHeadFor } from './site-meta.mjs'
 import { focusY, objectPosition } from './culture-focus.mjs'
-import { shareBarHtml, SHARE_SCRIPT } from './share-html.mjs'
+import { shareBarHtml } from './share-html.mjs'
 import { cultureLangsBySlug, rubriqueOf } from './culture-links.mjs'
 import { longDate } from './brief-links.mjs'
 import { renderMarkdown } from './culture-markdown.mjs'
@@ -176,7 +176,7 @@ function translatedFrom(lang, slug) {
   return `<p class="culture__translated"><a href="${cultureUrl('fr', slug)}" hreflang="fr">${esc(label)}</a></p>`
 }
 
-export function cultureArticleHtml({ siteId, lang, article, list, bySlug, cssHref, now = Date.now(), videos = {}, seoTitles = {} }) {
+export function cultureArticleHtml({ siteId, lang, article, list, bySlug, cssHref, jsHref = null, now = Date.now(), videos = {}, seoTitles = {} }) {
   const s = CULTURE_STRINGS[lang]
   const a = article.langs[lang]
   const video = videoFor(videos, article.slug, lang)
@@ -213,13 +213,14 @@ ${renderMarkdown(a.body)}
     lang,
     head,
     cssHref,
+    jsHref,
     body,
     langHrefs: cultureLangHrefs(article.slug, bySlug),
-    scripts: ['/culture-keys.js', SHARE_SCRIPT],
+    current: 'culture',
   })
 }
 
-export function cultureIndexHtml({ siteId, lang, list, bySlug, cssHref }) {
+export function cultureIndexHtml({ siteId, lang, list, bySlug, cssHref, jsHref = null }) {
   const s = CULTURE_STRINGS[lang]
   const items = list.filter((x) => x.langs[lang])
   const content = items.length
@@ -232,13 +233,13 @@ export function cultureIndexHtml({ siteId, lang, list, bySlug, cssHref }) {
       ${content}
     </main>`
   const head = cultureHeadFor({ siteId, lang, bySlug, robots: items.length ? null : 'noindex, follow' })
-  return pageShell({ siteId, lang, head, cssHref, body, langHrefs: cultureLangHrefs(null, bySlug) })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: cultureLangHrefs(null, bySlug), current: 'culture', currentPage: true })
 }
 
 // L'index filtré par rubrique : les mêmes cartes que l'index, restreintes à la
 // rubrique. noindex, follow, hors sitemap (cultureRubricHeadFor) : un doublon
 // partiel de l'index n'a rien à faire dans un moteur de recherche.
-export function cultureRubricHtml({ siteId, lang, rubric, list, bySlug, cssHref }) {
+export function cultureRubricHtml({ siteId, lang, rubric, list, bySlug, cssHref, jsHref = null }) {
   const s = CULTURE_STRINGS[lang]
   const items = list.filter((x) => x.langs[lang] && rubriqueOf(x) === rubric)
   const body = `    <main class="container culture" data-culture="rubrique" data-rubrique="${rubric}">
@@ -248,12 +249,12 @@ export function cultureRubricHtml({ siteId, lang, rubric, list, bySlug, cssHref 
       <ul class="culture-list">${items.map(card(lang)).join('')}</ul>
     </main>`
   const head = cultureRubricHeadFor({ siteId, lang, rubric })
-  return pageShell({ siteId, lang, head, cssHref, body, langHrefs: cultureLangHrefs(null, bySlug) })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: cultureLangHrefs(null, bySlug), current: 'culture' })
 }
 
 // Les pages d'UNE vitrine : seulement ses langues. Les images ne sont copiées
 // que pour les articles publiés dans au moins une de ses langues.
-export async function writeCulturePages(site, dist, articles, cssHref, srcDir, now = Date.now(), videos = {}, seoTitles = {}) {
+export async function writeCulturePages(site, dist, articles, cssHref, srcDir, now = Date.now(), videos = {}, seoTitles = {}, jsHref = null) {
   const bySlug = cultureLangsBySlug(articles)
   let n = 0
   const put = async (rel, html) => {
@@ -264,13 +265,13 @@ export async function writeCulturePages(site, dist, articles, cssHref, srcDir, n
   }
   const langs = site.pages.map((p) => p.lang).filter((l) => siteOf(l) === site.id)
   for (const lang of langs) {
-    await put(culturePath(lang), cultureIndexHtml({ siteId: site.id, lang, list: articles, bySlug, cssHref }))
+    await put(culturePath(lang), cultureIndexHtml({ siteId: site.id, lang, list: articles, bySlug, cssHref, jsHref }))
     for (const rubric of rubricsOf(lang, articles))
-      await put(cultureRubricPath(lang, rubric), cultureRubricHtml({ siteId: site.id, lang, rubric, list: articles, bySlug, cssHref }))
+      await put(cultureRubricPath(lang, rubric), cultureRubricHtml({ siteId: site.id, lang, rubric, list: articles, bySlug, cssHref, jsHref }))
     for (const article of articles.filter((a) => a.langs[lang]))
       await put(
         culturePath(lang, article.slug),
-        cultureArticleHtml({ siteId: site.id, lang, article, list: articles, bySlug, cssHref, now, videos, seoTitles }),
+        cultureArticleHtml({ siteId: site.id, lang, article, list: articles, bySlug, cssHref, jsHref, now, videos, seoTitles }),
       )
   }
   for (const a of articles) {

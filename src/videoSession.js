@@ -36,6 +36,15 @@ export function routePopstate(shared = SHARED) {
   shared.active?.popstate()
 }
 
+// Le lecteur tient-il l'historique ? Ouvert (son entrée est la courante), ou
+// fermé mais son history.back() pas encore arrivé. Dans les deux cas une
+// navigation sans rechargement (src/softnav.js) qui pousserait sa propre
+// entrée se ferait défaire par ce retour : elle cède alors la place à la
+// navigation classique.
+export function videoHistoryBusy(shared = SHARED) {
+  return shared.active !== null || shared.selfBacks > 0
+}
+
 export function createVideoSession({
   dispatch,
   history,

@@ -217,7 +217,9 @@ export function Agenda() {
   // recharger la page ne la rouvrirait pas.
   const closeBox = () => {
     if (box?.fromLink && /^#e-[0-9a-z]+$/.test(location.hash)) {
-      history.replaceState(null, '', location.pathname + location.search)
+      // L'état de l'entrée est gardé : la navigation sans rechargement y range
+      // sa clé et la position de défilement (src/softnav.js).
+      history.replaceState(history.state, '', location.pathname + location.search)
     }
     setBox(null)
   }

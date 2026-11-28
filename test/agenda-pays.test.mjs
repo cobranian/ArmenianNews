@@ -57,7 +57,7 @@ const pays = paysDeLAgenda([
 
 test('une page indexable : canonical, hreflang des six langues, Event, liens croisés', () => {
   const html = agendaPaysHtml({ siteId: 'ch', lang: 'fr', key: 'switzerland', events: pays.get('switzerland'), pays, cssHref: '/assets/x.css' })
-  assert.ok(html.includes('<html lang="fr">'))
+  assert.ok(html.includes('<html lang="fr" data-softnav>'))
   assert.ok(html.includes('<link rel="canonical" href="https://armenieinfo.ch/agenda/suisse/" />'))
   assert.ok(!html.includes('name="robots"'))
   const alts = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => m[1])

@@ -24,7 +24,8 @@ import { loadCulture } from './lib/culture-load.mjs'
 import { cultureLangsBySlug, cultureAlternates } from './lib/culture-links.mjs'
 import { evenementComplet, evenementsAVenir } from '../src/agendaEvents.js'
 import { agendaGuardChecks } from './lib/agenda-guard.mjs'
-import { loadBriefs, briefLangHrefs } from './lib/brief-pages.mjs'
+import { loadBriefs, briefLangHrefs, jsHrefFrom } from './lib/brief-pages.mjs'
+import { assetsOf } from '../src/softnavRules.js'
 import { cultureLangHrefs, rubricsOf } from './lib/culture-pages.mjs'
 import { agendaPaysAlternates } from './lib/site-meta.mjs'
 
@@ -109,6 +110,31 @@ const NEWS_LOC = new RegExp(
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 let bad = 0
+
+// La coque de la navigation sans rechargement (src/softnav.js), sur chaque page
+// qu'elle peut servir — vues React ET pages statiques : html[data-softnav], un
+// seul #radio-bar (la barre radio et ses <audio> y vivent : deux, et le moteur
+// n'en servirait qu'un), et le script module de CE build. Une page statique
+// sans lui n'aurait pas de radio à l'arrivée directe ; avec celui d'un autre
+// build, la navigation la refuserait (sameVersion) et rechargerait à chaque
+// clic — dans les deux cas sans la moindre erreur visible. Rien ici ne dépend
+// du prérendu : le contrôle vaut aux deux stades (CI et poste de travail).
+const BUILD_JS = {}
+for (const site of Object.values(SITES)) {
+  try {
+    BUILD_JS[site.id] = jsHrefFrom(await readFile(path.join(root, 'dist', site.id, 'index.html'), 'utf-8'))
+  } catch (err) {
+    console.error(`✗ dist/${site.id}/index.html — ${err.message}`)
+    bad++
+  }
+}
+function shellChecks(site, html) {
+  return [
+    ['html[data-softnav]', /<html\b[^>]*\sdata-softnav[\s>=]/.test(html)],
+    ['un seul #radio-bar', (html.match(/id="radio-bar"/g) || []).length === 1],
+    [`script module du build (${BUILD_JS[site.id]})`, !!BUILD_JS[site.id] && assetsOf(html).js === BUILD_JS[site.id]],
+  ]
+}
 
 // Le plugin `agendaEventsJsonLd` (vite.config.js) n'injecte son @graph que s'il
 // a des événements à baliser. On lit le même fichier avec le même filtre pour
@@ -212,6 +238,7 @@ for (const site of Object.values(SITES)) {
       // ce contrôle est le seul à voir le fichier réellement déployé.
       ...agendaGuardChecks(view, html, { agendaAttendu, agendaAVenir }),
       ...analyticsChecks(site, html),
+      ...shellChecks(site, html),
       // Même mode d'échec pour la vérification Search Console : une page portant
       // le jeton de l'autre vitrine se déploie sans erreur et ne valide jamais.
       [
@@ -267,6 +294,9 @@ for (const site of Object.values(SITES)) {
     const kos = [
       [`<html lang="${primaryLang(site.id)}">`, nf.includes(`<html lang="${primaryLang(site.id)}">`)],
       ['noindex', /<meta name="robots" content="noindex/.test(nf)],
+      // Jamais servie par la navigation sans rechargement : un lien cassé
+      // doit charger la vraie 404 (statut compris), pas l'échanger.
+      ['pas de data-softnav', !nf.includes('data-softnav')],
       // Mesurée comme le reste de la vitrine : sans balise, les visiteurs
       // arrivés par un lien cassé seraient invisibles, sans aucun signe.
       ['ID GA de la vitrine', !site.gaMeasurementId || nf.includes(`data-ga-id="${site.gaMeasurementId}"`)],
@@ -356,6 +386,7 @@ for (const site of Object.values(SITES)) {
         // en concurrent de la page qu'elle annonce. Le partage social n'en a
         // pas besoin : Facebook et WhatsApp lisent l'Open Graph, pas robots.
         ['noindex', /<meta name="robots" content="noindex/.test(lien)],
+        ['pas de data-softnav', !lien.includes('data-softnav')],
         // Les six balises, pas la seule `og:image`. Ces pages sont des HTML
         // complets hors du bundle : `site-meta.mjs` ne les voit pas, donc le
         // bloc complet qu'il pose sur les pages React n'y arrive JAMAIS
@@ -523,7 +554,8 @@ function langBarProblem(html, expected, lang) {
         const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
         const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
         if (!html) { fail('absent'); continue }
-        if (!html.includes(`<html lang="${lang}">`)) fail(`<html lang="${lang}"> manquant`)
+        if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
         if (!html.includes(`<link rel="canonical" href="${briefUrl(lang, date)}" />`)) fail('canonical')
         const got = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]])
         if (JSON.stringify(got) !== JSON.stringify(briefAlternates(date, byDate, lang))) fail('hreflang')
@@ -556,7 +588,8 @@ function langBarProblem(html, expected, lang) {
         const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
         const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
         if (!html) { fail('absent'); continue }
-        if (!html.includes(`<html lang="${lang}">`)) fail(`<html lang="${lang}"> manquant`)
+        if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
         if (!html.includes(`<link rel="canonical" href="${cultureUrl(lang, slug)}" />`)) fail('canonical')
         const got = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]])
         if (JSON.stringify(got) !== JSON.stringify(cultureAlternates(slug, bySlug, lang))) fail('hreflang')
@@ -586,6 +619,7 @@ function langBarProblem(html, expected, lang) {
           continue
         }
         if (!html) { fail('absente'); continue }
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
         if (!html.includes('<meta name="robots" content="noindex, follow" />')) fail('noindex, follow manquant')
         if (!html.includes(`<link rel="canonical" href="${cultureRubricUrl(lang, r)}" />`)) fail('canonical')
         if (html.includes('<link rel="alternate" hreflang')) fail('hreflang inattendu')
@@ -620,7 +654,8 @@ function langBarProblem(html, expected, lang) {
         const key = html.match(/data-agenda-pays="([a-z]+)"/)?.[1]
         if (!key) { fail('data-agenda-pays absent'); continue }
         const url = `${urlFor(lang, 'agenda')}${d.name}/`
-        if (!html.includes(`<html lang="${lang}">`)) fail(`<html lang="${lang}"> manquant`)
+        if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
         if (!html.includes(`<link rel="canonical" href="${url}" />`)) fail('canonical')
         const got = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]])
         if (JSON.stringify(got) !== JSON.stringify(agendaPaysAlternates(key))) fail('hreflang')
@@ -663,7 +698,8 @@ function langBarProblem(html, expected, lang) {
         if (!html) { fail('absent'); continue }
         n++
         const url = articleUrl(lang, d.name)
-        if (!html.includes(`<html lang="${lang}">`)) fail(`<html lang="${lang}"> manquant`)
+        if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
         if (!html.includes('<meta name="robots" content="noindex, follow" />')) fail('noindex, follow manquant')
         if (!html.includes(`<link rel="canonical" href="${url}" />`)) fail('canonical')
         if (!html.includes(`data-article="${d.name}"`)) fail('data-article')

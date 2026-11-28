@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-softnav>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -89,6 +89,15 @@
     <!-- set saved day/night theme before paint to avoid a flash -->
     <script src="/theme-init.js"></script>
     <script type="module" src="/src/main.jsx"></script>
+    <!-- `data-softnav` (sur <html>) : la page peut être servie par la
+         navigation sans rechargement (src/softnav.js), qui échange le contenu
+         sans jamais réexécuter un script. Les deux scripts délégués des
+         pages statiques (partage, flèches de Culture) sont donc chargés ICI
+         aussi : une page statique atteinte depuis une vue React doit les
+         trouver déjà en marche. Liste : DELEGATED_SCRIPTS,
+         scripts/lib/static-shell.mjs. -->
+    <script src="/share.js" defer></script>
+    <script src="/culture-keys.js" defer></script>
     <!-- Cloudflare Web Analytics (sans cookie, RGPD-friendly). Le domaine du
          script et celui d'envoi des données sont autorisés dans la CSP de
          firebase.json (script-src / connect-src).
