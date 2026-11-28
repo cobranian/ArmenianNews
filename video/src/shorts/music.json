@@ -48,6 +48,20 @@
       "author": "djovan",
       "license": "Pixabay Content License",
       "url": "https://pixabay.com/music/world-whispers-of-the-atlas-422843/"
+    },
+    "folk": {
+      "file": "music/poorartistt-armenian-folk.mp3",
+      "title": "armenian folk",
+      "author": "PoorArtistt",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/music/acoustic-group-armenian-folk-no-copyright-music-342904/"
+    },
+    "elegy": {
+      "file": "music/samuelfjohanns-mystic-elegy.mp3",
+      "title": "Mystic Elegy",
+      "author": "SamuelFJohanns",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/music/ambient-mystic-elegy-258703/"
     }
   },
   "BY_SLUG": {
@@ -91,11 +105,11 @@
   "SUGGESTED": {
     "alphabet-armenien": "atlas",
     "matenadaran-et-les-manuscrits-enlumines": "whispers",
-    "khatchkar": "atlas",
+    "khatchkar": "elegy",
     "komitas": "atlas",
-    "monastere-de-tatev": "atlas",
-    "monastere-de-khor-virap-au-pied-du-mont-ararat": "atlas",
-    "gregoire-ier-l-illuminateur-et-la-christianisation-de-l-armenie": "atlas",
+    "monastere-de-tatev": "elegy",
+    "monastere-de-khor-virap-au-pied-du-mont-ararat": "elegy",
+    "gregoire-ier-l-illuminateur-et-la-christianisation-de-l-armenie": "elegy",
     "congregation-des-peres-mekhitaristes-de-venise-et-vienne": "atlas",
     "site-archeologique-de-zvartnots": "atlas",
     "ani": "echoes",
@@ -104,7 +118,7 @@
     "tigrane-le-grand-et-l-empire-armenien": "echoes",
     "royaume-armenien-de-cilicie": "echoes",
     "epopee-de-david-de-sassoun": "echoes",
-    "forteresse-d-erebouni-et-la-fondation-d-erevan": "echoes",
+    "forteresse-d-erebouni-et-la-fondation-d-erevan": "atlas",
     "forteresse-medievale-d-amberd": "echoes",
     "royaume-antique-d-urartu": "echoes",
     "moise-de-khorene-le-pere-de-l-historiographie-armenienne": "whispers",
@@ -116,14 +130,14 @@
     "temple-paien-de-garni": "sergo",
     "arshile-gorky-pionnier-armeno-americain-de-l-expressionnisme-abstrait": "whispers",
     "charles-aznavour": "medina",
-    "kochari": "medina",
-    "lavash": "medina",
+    "kochari": "folk",
+    "lavash": "folk",
     "cave-viticole-d-areni-1": "medina",
-    "fete-paienne-et-chretienne-de-vardavar": "medina",
-    "art-du-tapis-armenien": "medina",
-    "khorovats-et-la-tradition-du-barbecue-armenien": "medina",
-    "martiros-sarian-maitre-de-la-peinture-moderne-armenienne": "whispers",
-    "hovhannes-toumanian-le-poete-national-armenien": "whispers",
+    "fete-paienne-et-chretienne-de-vardavar": "folk",
+    "art-du-tapis-armenien": "folk",
+    "khorovats-et-la-tradition-du-barbecue-armenien": "folk",
+    "martiros-sarian-maitre-de-la-peinture-moderne-armenienne": "medina",
+    "hovhannes-toumanian-le-poete-national-armenien": "medina",
     "william-saroyan-et-la-memoire-armenienne-en-litterature": "whispers"
   }
 }

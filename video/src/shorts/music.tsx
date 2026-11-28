@@ -17,7 +17,7 @@ import { interpolate, staticFile, useVideoConfig } from 'remotion'
 import { Audio } from '@remotion/media'
 import music from './music.json'
 
-export type TrackId = 'mazia' | 'sergo' | 'otar' | 'atlas' | 'medina' | 'echoes' | 'whispers'
+export type TrackId = 'mazia' | 'sergo' | 'otar' | 'atlas' | 'medina' | 'echoes' | 'whispers' | 'folk' | 'elegy'
 
 export type Track = {
   file: string
@@ -33,7 +33,8 @@ export type Track = {
 // pierre, monastères, alphabet), echoes = épique, solennel (batailles,
 // royaumes), medina = doux, chaleureux (table, danse, fêtes, artisanat),
 // whispers = oud seul, calme, méditatif (écrivains, poètes, peintres,
-// manuscrits, cinéma), sergo = duduk (le duduk, Djivan Gasparyan, quelques
+// manuscrits, cinéma), folk = vie populaire (table, danse, fêtes, artisanat), elegy = recueillie
+// (foi, monastères, khatchkars, mémoire), sergo = duduk (le duduk, Djivan Gasparyan, quelques
 // autres). mazia et otar ne sont plus proposées mais restent : les vidéos
 // déjà publiées les créditent.
 export const TRACKS = music.TRACKS as Record<TrackId, Track>
@@ -45,7 +46,7 @@ export const TRACKS = music.TRACKS as Record<TrackId, Track>
 // BY_SLUG est une COPIE : sync.mjs la réécrit à chaque `npm test` / rendu depuis
 // src/data/culture/<slug>/short.fr.json#music, qui seul fait foi (les vidéos
 // publiées gardent leur piste). music.json#SUGGESTED est le classement par
-// ambiance sur atlas / echoes / medina / sergo : il n'est lu par aucun rendu,
+// ambiance sur atlas / echoes / medina / whispers / folk / elegy / sergo : il n'est lu par aucun rendu,
 // il sert à choisir `music` d'un short.fr.json qu'on retouche avant rendu.
 const BY_SLUG = music.BY_SLUG as Record<string, TrackId>
 

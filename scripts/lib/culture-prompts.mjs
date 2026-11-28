@@ -103,10 +103,12 @@ export function buildDraftMessages({ topic, entity = null, sources, facts = [], 
 // n'y sont plus : elles restent valides dans short.fr.json (TRACK_IDS) pour les
 // Shorts déjà publiés, mais un nouveau Short ne les reçoit plus.
 export const TRACK_THEMES = {
-  atlas: 'ample, arménien (foi, pierre, monastères, alphabet, manuscrits, Komitas)',
+  atlas: 'ample, arménien (foi, pierre, architecture, alphabet, manuscrits, Komitas)',
   echoes: 'épique, solennel (batailles, royaumes, forteresses, empires, historiens)',
-  medina: 'doux, chaleureux (table, danse, fêtes, artisanat, chanson populaire)',
+  medina: 'doux, chaleureux (chanson, vin, peintres et poètes lumineux, art de vivre)',
   whispers: 'calme, méditatif, oud seul (écrivains, poètes, peintres, manuscrits, cinéma)',
+  folk: 'vie populaire, vivante (table, danse, fêtes, artisanat, villages)',
+  elegy: 'recueilli, solennel (foi, monastères, khatchkars, mémoire, calme)',
   sergo: 'duduk (le duduk et ses maîtres, la musique arménienne traditionnelle)',
 }
 

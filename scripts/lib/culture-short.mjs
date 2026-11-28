@@ -35,7 +35,7 @@ export const needSpoken = (shortFr, frDate) =>
 export const YT_TITLE_MAX = 100
 // Pistes ACCEPTÉES dans short.fr.json (mazia, otar : les Shorts publiés) ;
 // celles que le modèle PROPOSE sont dans TRACK_THEMES (culture-prompts.mjs).
-export const TRACK_IDS = ['mazia', 'sergo', 'otar', 'atlas', 'medina', 'echoes', 'whispers']
+export const TRACK_IDS = ['mazia', 'sergo', 'otar', 'atlas', 'medina', 'echoes', 'whispers', 'folk', 'elegy']
 // Repris de video/scripts/describe.mjs (title = `${ytTitle} ${HASH[lang]}`).
 export const HASHTAG = { fr: '#Arménie', en: '#Armenia', hy: '#Հայաստան', ru: '#Армения', de: '#Armenien', it: '#Armenia', es: '#Armenia' }
 
