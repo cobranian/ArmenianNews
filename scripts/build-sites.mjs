@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url'
 // LANGS vient de sites.config.js, PAS de src/i18n.jsx : Node ne sait pas
 // parser .jsx (ERR_UNKNOWN_FILE_EXTENSION), et ce script tourne sous Node.
 // C'est la raison pour laquelle la liste a été déplacée à Task 1.
-import { SITES, ALL_LANGS, ALL_VIEWS, LANGS, pathFor, feedPath } from '../sites.config.js'
+import { SITES, ALL_LANGS, LANGS, reactPages, feedPath } from '../sites.config.js'
 import { applyAnalytics, replaceMeta } from './lib/site-meta.mjs'
 import { stripAgendaLd } from './lib/agenda-ld.mjs'
 import { sitemapFor, robotsFor } from './lib/sitemap.mjs'
@@ -86,6 +86,9 @@ function viteBuild(siteId) {
 // par Vite (la racine du site, dans sa langue de tête) ; toutes les autres sont
 // dérivées du HTML BÂTI, qui seul porte les hachages d'assets.
 //
+// Les sous-pages de rubrique de la vue news (/actualites/politique/…) en sont
+// aussi : même bundle, head propre à la rubrique (reactPages, sites.config.js).
+//
 // Une page de vue perd en plus le @graph Event de l'agenda : il vit hors des
 // sentinelles, donc la copie l'emporterait sur une page qui n'affiche aucun
 // événement. Voir scripts/lib/agenda-ld.mjs.
@@ -93,17 +96,14 @@ async function derivePages(site) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
 
-  for (const page of site.pages) {
-    for (const view of ALL_VIEWS) {
-      const rel = pathFor(page.lang, view)
-      if (rel === '/') continue // celle-là sort de Vite
-      const dir = path.join(dist, rel.replace(/^\/|\/$/g, ''))
-      await mkdir(dir, { recursive: true })
-      let html = replaceMeta(built, { siteId: site.id, lang: page.lang, view })
-      if (view !== 'home') html = stripAgendaLd(html)
-      await writeFile(path.join(dir, 'index.html'), html, 'utf-8')
-      console.log(`  → dist/${site.id}${rel}index.html (${page.lang}, ${view})`)
-    }
+  for (const { lang, view, rubric, path: rel } of reactPages(site.id)) {
+    if (rel === '/') continue // celle-là sort de Vite
+    const dir = path.join(dist, rel.replace(/^\/|\/$/g, ''))
+    await mkdir(dir, { recursive: true })
+    let html = replaceMeta(built, { siteId: site.id, lang, view, rubric })
+    if (view !== 'home') html = stripAgendaLd(html)
+    await writeFile(path.join(dir, 'index.html'), html, 'utf-8')
+    console.log(`  → dist/${site.id}${rel}index.html (${lang}, ${view}${rubric ? `/${rubric}` : ''})`)
   }
 }
 

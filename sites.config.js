@@ -304,6 +304,20 @@ export const LANG_URL = Object.fromEntries(
 // La page servie à un visiteur dont aucune langue ne correspond.
 export const X_DEFAULT = LANG_URL.en
 
+// La vue « actualités » (fil complet, sous-pages de rubrique, pages résumé).
+// Posée dans VIEWS (`news`) ; la table vit à part parce que ses sous-pages
+// (rubriques, résumés) en dérivent aussi. Mêmes règles de slug que VIEWS :
+// latin, slash final. Déclarée AVANT VIEWS, qui la référence.
+export const NEWS_SLUGS = {
+  fr: 'actualites/',
+  de: 'nachrichten/',
+  it: 'notizie/',
+  en: 'news/',
+  es: 'noticias/',
+  hy: 'news/',
+  ru: 'news/',
+}
+
 // Les VUES — la seconde dimension d'une page, à côté de la langue.
 //
 // Une page est un triplet (vitrine, langue, vue). `home` existait déjà sans
@@ -351,6 +365,9 @@ export const VIEWS = {
   games: {
     slugs: { fr: 'jeux/', de: 'spiele/', it: 'giochi/', en: 'games/', es: 'juegos/', hy: 'games/', ru: 'games/' },
   },
+  // Actualités : le fil complet (« À la une »), et sous lui une page par
+  // rubrique (NEWS_RUBRIC_SLUGS) — voir newsRubricFromPath et reactPages.
+  news: { slugs: NEWS_SLUGS },
 }
 
 // Un slug sans ses slashes de bord. Sert à COMPARER (viewFromPath) là où
@@ -377,24 +394,12 @@ export function pathFor(lang, view = 'home') {
   return urlFor(lang, view).slice(host.length)
 }
 
-// La vue « actualités » (fil complet, sous-pages de rubrique, pages résumé).
-// Table À PART, hors de VIEWS, tant que la vue n'a pas sa route, son VIEW_SEO,
-// son SANS_AGENDA, son lien de pied de page, sa 404 et son llms : poser
-// VIEWS.news = { slugs: NEWS_SLUGS } est l'affaire de la tâche qui les apporte.
-// Même règles de slug que VIEWS : latin, slash final.
-export const NEWS_SLUGS = {
-  fr: 'actualites/',
-  de: 'nachrichten/',
-  it: 'notizie/',
-  en: 'news/',
-  es: 'noticias/',
-  hy: 'news/',
-  ru: 'news/',
-}
-
-// Le slug de chaque rubrique commune (src/rubrics.js), par langue. Aucun ne
-// peut avoir la forme d'un id d'article (10 caractères [0-9a-z]) : la page
-// résumé d'un article vit au même niveau que les sous-pages de rubrique.
+// Le slug de chaque rubrique commune (src/rubrics.js), par langue. La page
+// résumé d'un article vit au même niveau que les sous-pages de rubrique, et un
+// slug PEUT avoir la forme d'un id d'article (10 caractères [0-9a-z]) :
+// « wirtschaft » (de/economie) en est un. LA RUBRIQUE A TOUJOURS PRIORITÉ sur
+// l'id, au routage (newsRubricFromPath, viewFromPath) comme à la génération des
+// pages ; test/news-feed.test.mjs vérifie qu'aucun id réel ne vaut un slug.
 const RUBRIC_SLUGS_EN = {
   armenie: 'armenia/', politique: 'politics/', economie: 'economy/', monde: 'world/',
   societe: 'society/', diaspora: 'diaspora/', culture: 'culture/', sports: 'sports/', opinion: 'opinion/',
@@ -454,6 +459,30 @@ export function newsRubricFromPath(siteId, pathname) {
   const sub = rest.slice(slug.length)
   const hit = Object.entries(NEWS_RUBRIC_SLUGS[lang] ?? {}).find(([, v]) => v === sub)
   return hit ? hit[0] : null
+}
+
+// Les rubriques qui ont une sous-page, dans l'ordre de src/rubrics.js
+// (RUBRICS) — test/news-view.test.mjs garde l'égalité.
+export const NEWS_RUBRICS = Object.keys(NEWS_RUBRIC_SLUGS.fr)
+
+// L'URL d'une page React : une vue, ou une sous-page de rubrique de `news`.
+export function pageUrl(lang, view = 'home', rubric = null) {
+  if (rubric === null) return urlFor(lang, view)
+  if (view !== 'news') throw new Error(`la vue ${view} n'a pas de rubrique`)
+  return newsUrl(lang, rubric)
+}
+
+// Toutes les pages React d'une vitrine — chaque (langue, vue), puis les neuf
+// sous-pages de rubrique de chaque langue. LA liste que parcourent la
+// dérivation (build-sites), le prérendu, `npm run check` et hydration-check :
+// une boucle sur ALL_VIEWS seule oublierait les rubriques, en silence.
+export function reactPages(siteId) {
+  const site = SITES[siteId]
+  if (!site) throw new Error(`site inconnu : ${siteId}`)
+  return site.pages.flatMap(({ lang }) => [
+    ...ALL_VIEWS.map((view) => ({ lang, view, rubric: null, path: pathFor(lang, view) })),
+    ...NEWS_RUBRICS.map((rubric) => ({ lang, view: 'news', rubric, path: newsPath(lang, rubric) })),
+  ])
 }
 
 // La brève quotidienne (scripts/lib/brief-pages.mjs). Ce n'est PAS une vue :
@@ -592,7 +621,9 @@ export function viewFromPath(siteId, pathname) {
   const rest = normSlug(norm.slice(base.length))
   if (!rest) return 'home'
   const hit = ALL_VIEWS.find((v) => normSlug(VIEWS[v].slugs[lang]) === rest)
-  return hit ?? 'home'
+  if (hit) return hit
+  // Une sous-page de rubrique est la vue news (NewsPage lit la rubrique).
+  return newsRubricFromPath(siteId, pathname) ? 'news' : 'home'
 }
 
 // x-default doit suivre la vue : sur /radio il pointe sur le /radio anglais,

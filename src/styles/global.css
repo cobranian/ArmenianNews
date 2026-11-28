@@ -5574,3 +5574,323 @@ img.culture-thumb {
   white-space: nowrap;
   border: 0;
 }
+
+/* ------------------------------------------------------------------
+   Vue « Actualités » (NewsPage) : barre des rubriques, grille « À la
+   une » façon RTS (UneGrid), liste chronologique (NewsList). Chaque
+   font-family est suivie de son font-size-adjust (pieges-rendu.md).
+   ------------------------------------------------------------------ */
+.newspage {
+  padding-top: clamp(20px, 4vw, 40px);
+}
+
+/* La barre des rubriques. Sur téléphone elle défile à l'horizontale DANS
+   son propre conteneur : `min-width: 0` sur la liste, sinon elle
+   élargirait la page (voir « un titre d'étagère ne doit jamais élargir la
+   page »). */
+.rubricbar {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: clamp(20px, 4vw, 36px);
+}
+.rubricbar__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.rubricbar__link {
+  display: inline-block;
+  padding: 10px 0;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  white-space: nowrap;
+}
+.rubricbar__link:hover {
+  color: var(--apricot-ink);
+}
+.rubricbar__link.is-current {
+  color: var(--apricot-ink);
+  border-bottom-color: var(--apricot);
+}
+@media (max-width: 760px) {
+  .rubricbar__list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .rubricbar__list::-webkit-scrollbar {
+    display: none;
+  }
+}
+@media (pointer: coarse) {
+  .rubricbar__link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+/* La grille « À la une ». Bureau : trois colonnes, la grande carte sur
+   deux colonnes et deux rangs, deux cartes à sa droite, puis une rangée
+   de trois. */
+.une__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-bottom: 20px;
+}
+.une__heading {
+  font-size: clamp(1.9rem, 4.6vw, 3rem);
+  color: var(--text);
+  margin: 0;
+}
+.une__stamp {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.une__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 28px);
+}
+.une__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: border-color 0.2s var(--ease);
+}
+.une__card:hover {
+  border-color: var(--line-apricot);
+}
+.une__card--lead {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.une__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--surface-raised);
+}
+.une__card--lead .une__media {
+  flex: 1;
+  min-height: 0;
+}
+.une__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease);
+}
+.une__card:hover .une__media img {
+  transform: scale(1.03);
+}
+.une__media--motif {
+  background: linear-gradient(135deg, var(--c1, var(--basalt-4)), var(--c2, var(--basalt)));
+}
+.une__motif {
+  position: absolute;
+  inset: 0;
+  width: 46%;
+  height: 46%;
+  margin: auto;
+  color: var(--ink, var(--apricot));
+  opacity: 0.9;
+}
+.une__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px 16px;
+}
+.une__card--lead .une__body {
+  padding: 18px 22px 22px;
+}
+.une__rubric {
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--apricot-ink);
+}
+.une__title {
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.22;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.une__card--lead .une__title {
+  font-size: clamp(1.35rem, 2.6vw, 2rem);
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+.une__title a {
+  color: var(--text);
+}
+/* Un seul lien par carte (le titre), étendu à toute la carte. */
+.une__title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.une__card:hover .une__title a,
+.une__title a:focus-visible {
+  color: var(--apricot-ink-strong);
+}
+.une__card:focus-within {
+  outline: 2px solid var(--apricot);
+  outline-offset: 2px;
+}
+.une__title a:focus-visible {
+  outline: none;
+}
+.une__meta,
+.newslist__meta {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+/* Tablette : deux colonnes, la grande carte sur toute la largeur. */
+@media (max-width: 960px) {
+  .une__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .une__card--lead {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+}
+
+/* Téléphone : la grande carte, puis une liste — titre à gauche, vignette
+   carrée à droite. */
+@media (max-width: 640px) {
+  .une__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .une__card--lead {
+    margin-bottom: 8px;
+  }
+  .une__card:not(.une__card--lead) {
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 14px;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--line);
+    padding: 14px 0;
+  }
+  .une__card:not(.une__card--lead) .une__media {
+    flex: 0 0 88px;
+    width: 88px;
+    aspect-ratio: 1 / 1;
+  }
+  .une__card:not(.une__card--lead) .une__body {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+  }
+  .une__card:not(.une__card--lead) .une__title {
+    font-size: 1rem;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+  }
+}
+
+/* La liste chronologique. */
+.newslist {
+  margin-top: clamp(36px, 6vw, 64px);
+}
+.newslist__heading {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  color: var(--text);
+  margin: 0 0 8px;
+}
+.newslist__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.newslist__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.newslist__rubric {
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--apricot-ink);
+}
+.newslist__title {
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+.newslist__title a {
+  color: var(--text);
+}
+.newslist__title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.newslist__item:hover .newslist__title a {
+  color: var(--apricot-ink-strong);
+}
+
+.newspage__empty p:not(.viewpage__back) {
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  color: var(--text-soft);
+  margin: 14px 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .une__media img,
+  .une__card {
+    transition: none;
+  }
+  .une__card:hover .une__media img {
+    transform: none;
+  }
+}

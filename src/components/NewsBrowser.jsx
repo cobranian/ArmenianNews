@@ -7,41 +7,10 @@ import { TAB_ORDER, shelvesFor } from '../newsSources.js'
 import { groupByRubric, DEFAULT_RUBRIC } from '../rubrics.js'
 import { SOURCE_NAMES, contentLang } from '../newsLangs.js'
 import { useClientNow } from '../useClientNow.js'
+import { cardImage } from '../cardImage.js'
 
-// The wsrv.nl image CDN: fetched server-side, resized, re-served with CORS.
-// Sources reach it for TWO different reasons, and only the first is a blocker.
-//
-// 1. armenews.com serves only heavy full-size originals AND its WAF ORB-blocks
-//    hotlinked images — without wsrv those cards have no picture at all.
-// 2. Armenpress is reachable directly, and was hotlinked for that reason. It is
-//    proxied anyway, on WEIGHT: measured 2026-08-04 in production, its 70
-//    thumbnails were 623 Ko each and 40,7 Mo together — 61 % of a page that
-//    downloaded 67 Mo, for cards a few hundred pixels wide. Through wsrv the
-//    same image drops to ~71 Ko. Nothing about the source changed; what changed
-//    is that somebody measured.
-//
-// A wsrv outage degrades to the deterministic Armenian motif (ArticleCard's
-// onError), not to broken images — which is what makes reason 2 an acceptable
-// trade on the DEFAULT, prerendered tab.
-const wsrv = (url, w = 640) =>
-  `https://wsrv.nl/?url=${encodeURIComponent(url)}&w=${w}&output=jpg&q=80`
-
-// ArmRadio (en/hy/ru.armradio.am) 503s hotlinked images from the browser —
-// Cloudflare hotlink protection — and wsrv.nl can't fetch them either. The one
-// path that reaches these hosts is the armradio Cloudflare Worker (it already
-// relays their REST API from inside Cloudflare). Route each card image through
-// its ?img= mode; anything not a recognised armradio media URL is left as-is.
-const ARMRADIO_PROXY = 'https://armradio-proxy.cobranian.workers.dev'
-const armradioImg = (url) => {
-  try {
-    const u = new URL(url)
-    const lang = u.host.match(/^(en|hy|ru)\.armradio\.am$/)?.[1]
-    if (!lang || !u.pathname.startsWith('/wp-content/uploads/')) return url
-    return `${ARMRADIO_PROXY}/?lang=${lang}&img=${encodeURIComponent(u.pathname + u.search)}`
-  } catch {
-    return url
-  }
-}
+// L'image d'une carte (proxy wsrv, Worker ArmRadio ou hotlink) : la règle vit
+// dans src/cardImage.js, partagée avec les cartes de la vue news.
 
 // Une seule horloge pour tout le navigateur d'actualités, et c'est le point :
 // un intervalle par carte ferait cent minuteurs sur un onglet, pour cent
@@ -62,19 +31,13 @@ const useNow = useClientNow
 // One article card, sized to sit inside a shelf track (see .card in CSS).
 // A card with no usable image — or one that fails to load — falls back to a
 // deterministic Armenian motif so every card always paints.
-function ArticleCard({ item, catLabel, showImage = true, proxy = false, armProxy = false, now }) {
+function ArticleCard({ item, catLabel, showImage = true, source, now }) {
   const { t, formatAge, formatDate } = useI18n()
   const [broken, setBroken] = useState(false)
   const hasPhoto = showImage && !!item.image && !broken
   const seed = hash(item.url || item.title || '')
   const theme = THEMES[seed % THEMES.length]
-  const src = hasPhoto
-    ? armProxy
-      ? armradioImg(item.image)
-      : proxy
-        ? wsrv(item.image)
-        : item.image
-    : undefined
+  const src = hasPhoto ? cardImage(source, item.image) : undefined
   return (
     <article className="card">
       {/* Même cible que le titre juste en dessous : hors de l'arbre
@@ -164,8 +127,6 @@ function buildSources(t, lang) {
     brand: SOURCE_NAMES.armenpress,
     live: true,
     images: true,
-    // Sur le poids, pas sur un blocage — voir le commentaire de `wsrv`.
-    proxy: true,
     cats: shelvesFor('armenpress', lang)
       .filter((s) => s.articles?.length)
       .map((s) => ({ key: s.categoryKey, label: t(`apcats.${s.categoryKey}`), articles: s.articles })),
@@ -175,7 +136,6 @@ function buildSources(t, lang) {
     brand: SOURCE_NAMES.armradio,
     live: true,
     images: true,
-    armProxy: true,
     cats: shelvesFor('armradio', lang)
       .filter((s) => s.articles?.length)
       .map((s) => ({ key: s.categoryKey, label: t(`armcats.${s.categoryKey}`), articles: s.articles })),
@@ -194,7 +154,6 @@ function buildSources(t, lang) {
     brand: SOURCE_NAMES.armenews,
     live: false,
     images: true,
-    proxy: true,
     cats: shelvesFor('armenews', lang)
       .filter((s) => s.articles?.length)
       .map((s) => ({ key: s.categoryKey, label: t(`namcats.${s.categoryKey}`), articles: s.articles })),
@@ -204,7 +163,6 @@ function buildSources(t, lang) {
     brand: SOURCE_NAMES.artzakank,
     live: false,
     images: true,
-    proxy: true,
     cats: shelvesFor('artzakank', lang)
       .filter((s) => s.articles?.length)
       .map((s) => ({ key: s.categoryKey, label: t(`azkcats.${s.categoryKey}`), articles: s.articles })),
@@ -214,7 +172,6 @@ function buildSources(t, lang) {
     brand: SOURCE_NAMES.armenieinfotv,
     live: false,
     images: true,
-    proxy: true,
     cats: shelvesFor('armenieinfotv', lang)
       .filter((s) => s.articles?.length)
       .map((s) => ({ key: s.categoryKey, label: t(`aitcats.${s.categoryKey}`), articles: s.articles })),
@@ -492,8 +449,7 @@ export function NewsBrowser() {
                 item={a}
                 catLabel={a.catLabel}
                 showImage={source.images}
-                proxy={source.proxy}
-                armProxy={source.armProxy}
+                source={source.id}
                 now={now}
               />
             ))}

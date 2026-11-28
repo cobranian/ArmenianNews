@@ -259,6 +259,383 @@ VIEW_SEO.games = {
   },
 }
 
+// La vue « Actualités » : le fil complet, « À la une » en tête. Aucun nombre
+// (ni rédactions, ni rubriques) : les comptes vieilliraient en silence.
+VIEW_SEO.news = {
+  fr: {
+    title: 'Actualités arméniennes',
+    description:
+      'L’actualité arménienne, mise à jour chaque heure : politique, économie, société, diaspora, culture et sport, des rédactions d’Arménie et de la diaspora.',
+  },
+  de: {
+    title: 'Armenische Nachrichten',
+    description:
+      'Armenische Nachrichten, stündlich aktualisiert: Politik, Wirtschaft, Gesellschaft, Diaspora, Kultur und Sport, aus Redaktionen in Armenien und der Diaspora.',
+  },
+  it: {
+    title: 'Notizie armene',
+    description:
+      'Le notizie armene aggiornate ogni ora: politica, economia, società, diaspora, cultura e sport, dalle redazioni dell’Armenia e della diaspora.',
+  },
+  en: {
+    title: 'Armenian news',
+    description:
+      'Armenian news updated every hour: politics, economy, society, diaspora, culture and sport, from newsrooms in Armenia and across the diaspora.',
+  },
+  hy: {
+    title: 'Հայկական լուրեր',
+    description:
+      'Հայկական լուրեր՝ թարմացվող ամեն ժամ․ քաղաքականություն, տնտեսություն, հասարակություն, սփյուռք, մշակույթ և սպորտ՝ Հայաստանի և սփյուռքի խմբագրություններից։',
+  },
+  ru: {
+    title: 'Армянские новости',
+    description:
+      'Армянские новости каждый час: политика, экономика, общество, диаспора, культура и спорт — из редакций Армении и диаспоры.',
+  },
+  es: {
+    title: 'Noticias armenias',
+    description:
+      'Noticias armenias actualizadas cada hora: política, economía, sociedad, diáspora, cultura y deporte, de las redacciones de Armenia y de la diáspora.',
+  },
+}
+
+// Les neuf sous-pages de rubrique de la vue « Actualités » (/actualites/politique/…).
+// Écrites À LA MAIN et non composées depuis RUBRIC_LABELS : neuf descriptions
+// tirées d'un même gabarit ne différeraient que d'un mot, des quasi-doublons
+// pour Google. Titres ≤ 45 caractères (60 avec la marque), descriptions ≤ 160,
+// sans nombre — test/news-view.test.mjs.
+export const NEWS_RUBRIC_SEO = {
+  fr: {
+    armenie: {
+      title: 'Actualité de l’Arménie',
+      description:
+        'L’actualité de l’Arménie heure par heure : Erevan, les régions, le gouvernement et la vie du pays, depuis les rédactions arméniennes et francophones.',
+    },
+    politique: {
+      title: 'Politique arménienne',
+      description:
+        'La politique arménienne au jour le jour : gouvernement, parlement, élections, opposition et relations avec les voisins, mise à jour chaque heure.',
+    },
+    economie: {
+      title: 'Économie arménienne',
+      description:
+        'L’économie de l’Arménie : entreprises, énergie, commerce, emploi, investissements et budget, d’après les rédactions arméniennes, chaque heure.',
+    },
+    monde: {
+      title: 'L’Arménie et le monde',
+      description:
+        'L’Arménie face au monde : diplomatie, Caucase du Sud, Russie, Europe, Iran et Turquie, les dépêches internationales mises à jour chaque heure.',
+    },
+    societe: {
+      title: 'Société arménienne',
+      description:
+        'La société arménienne : éducation, santé, justice, environnement et vie quotidienne en Arménie, depuis les rédactions du pays, chaque heure.',
+    },
+    diaspora: {
+      title: 'Diaspora arménienne',
+      description:
+        'Les nouvelles de la diaspora arménienne en France, en Suisse et dans le monde : communautés, mémoire, commémorations et initiatives.',
+    },
+    culture: {
+      title: 'Culture arménienne',
+      description:
+        'La culture arménienne dans l’actualité : musique, cinéma, littérature, patrimoine, expositions et festivals, en Arménie et dans la diaspora.',
+    },
+    sports: {
+      title: 'Sport arménien',
+      description:
+        'Le sport arménien : football, échecs, lutte, haltérophilie et athlètes arméniens en compétition, résultats et nouvelles mis à jour chaque heure.',
+    },
+    opinion: {
+      title: 'Opinions et analyses arméniennes',
+      description:
+        'Tribunes, éditoriaux et analyses sur l’Arménie et sa diaspora, publiés par les rédactions arméniennes et rassemblés chaque heure.',
+    },
+  },
+  de: {
+    armenie: {
+      title: 'Nachrichten aus Armenien',
+      description:
+        'Aktuelles aus Armenien Stunde für Stunde: Jerewan, die Regionen, die Regierung und das Leben im Land, aus armenischen Redaktionen.',
+    },
+    politique: {
+      title: 'Armenische Politik',
+      description:
+        'Armenische Politik im Überblick: Regierung, Parlament, Wahlen, Opposition und Beziehungen zu den Nachbarn, stündlich aktualisiert.',
+    },
+    economie: {
+      title: 'Armenische Wirtschaft',
+      description:
+        'Die Wirtschaft Armeniens: Unternehmen, Energie, Handel, Arbeit, Investitionen und Haushalt, aus armenischen Redaktionen, stündlich.',
+    },
+    monde: {
+      title: 'Armenien und die Welt',
+      description:
+        'Armenien in der Welt: Diplomatie, Südkaukasus, Russland, Europa, Iran und Türkei – internationale Meldungen, stündlich aktualisiert.',
+    },
+    societe: {
+      title: 'Gesellschaft in Armenien',
+      description:
+        'Die armenische Gesellschaft: Bildung, Gesundheit, Justiz, Umwelt und Alltag in Armenien, aus den Redaktionen des Landes, stündlich.',
+    },
+    diaspora: {
+      title: 'Armenische Diaspora',
+      description:
+        'Nachrichten aus der armenischen Diaspora in der Schweiz, in Europa und weltweit: Gemeinden, Erinnerung, Gedenkfeiern und Initiativen.',
+    },
+    culture: {
+      title: 'Armenische Kultur',
+      description:
+        'Armenische Kultur aktuell: Musik, Film, Literatur, Kulturerbe, Ausstellungen und Festivals, in Armenien und in der Diaspora.',
+    },
+    sports: {
+      title: 'Armenischer Sport',
+      description:
+        'Armenischer Sport: Fussball, Schach, Ringen, Gewichtheben und armenische Athleten im Wettkampf – Ergebnisse und Meldungen, stündlich.',
+    },
+    opinion: {
+      title: 'Armenische Meinungen und Analysen',
+      description:
+        'Kommentare, Leitartikel und Analysen zu Armenien und seiner Diaspora, von armenischen Redaktionen veröffentlicht und stündlich gesammelt.',
+    },
+  },
+  it: {
+    armenie: {
+      title: 'Notizie dall’Armenia',
+      description:
+        'Le notizie dall’Armenia ora per ora: Erevan, le regioni, il governo e la vita del paese, dalle redazioni armene.',
+    },
+    politique: {
+      title: 'Politica armena',
+      description:
+        'La politica armena giorno per giorno: governo, parlamento, elezioni, opposizione e rapporti con i vicini, aggiornata ogni ora.',
+    },
+    economie: {
+      title: 'Economia armena',
+      description:
+        'L’economia dell’Armenia: imprese, energia, commercio, lavoro, investimenti e bilancio, dalle redazioni armene, ogni ora.',
+    },
+    monde: {
+      title: 'L’Armenia e il mondo',
+      description:
+        'L’Armenia nel mondo: diplomazia, Caucaso meridionale, Russia, Europa, Iran e Turchia, le notizie internazionali aggiornate ogni ora.',
+    },
+    societe: {
+      title: 'Società armena',
+      description:
+        'La società armena: istruzione, sanità, giustizia, ambiente e vita quotidiana in Armenia, dalle redazioni del paese, ogni ora.',
+    },
+    diaspora: {
+      title: 'Diaspora armena',
+      description:
+        'Le notizie della diaspora armena in Svizzera, in Europa e nel mondo: comunità, memoria, commemorazioni e iniziative.',
+    },
+    culture: {
+      title: 'Cultura armena',
+      description:
+        'La cultura armena in primo piano: musica, cinema, letteratura, patrimonio, mostre e festival, in Armenia e nella diaspora.',
+    },
+    sports: {
+      title: 'Sport armeno',
+      description:
+        'Lo sport armeno: calcio, scacchi, lotta, sollevamento pesi e atleti armeni in gara, risultati e notizie aggiornati ogni ora.',
+    },
+    opinion: {
+      title: 'Opinioni e analisi armene',
+      description:
+        'Commenti, editoriali e analisi sull’Armenia e la sua diaspora, pubblicati dalle redazioni armene e raccolti ogni ora.',
+    },
+  },
+  en: {
+    armenie: {
+      title: 'News from Armenia',
+      description:
+        'News from Armenia hour by hour: Yerevan, the regions, the government and life across the country, from Armenian newsrooms.',
+    },
+    politique: {
+      title: 'Armenian politics',
+      description:
+        'Armenian politics day by day: government, parliament, elections, the opposition and relations with neighbours, updated every hour.',
+    },
+    economie: {
+      title: 'Armenian economy',
+      description:
+        'The Armenian economy: business, energy, trade, jobs, investment and the budget, from Armenian newsrooms, updated every hour.',
+    },
+    monde: {
+      title: 'Armenia and the world',
+      description:
+        'Armenia in the world: diplomacy, the South Caucasus, Russia, Europe, Iran and Turkey, international news updated every hour.',
+    },
+    societe: {
+      title: 'Armenian society',
+      description:
+        'Armenian society: education, health, justice, the environment and everyday life in Armenia, from the country’s newsrooms, every hour.',
+    },
+    diaspora: {
+      title: 'Armenian diaspora news',
+      description:
+        'News from the Armenian diaspora in the United States, Europe and worldwide: communities, memory, commemorations and initiatives.',
+    },
+    culture: {
+      title: 'Armenian culture',
+      description:
+        'Armenian culture in the news: music, film, literature, heritage, exhibitions and festivals, in Armenia and across the diaspora.',
+    },
+    sports: {
+      title: 'Armenian sports',
+      description:
+        'Armenian sports: football, chess, wrestling, weightlifting and Armenian athletes in competition, with results and news every hour.',
+    },
+    opinion: {
+      title: 'Armenian opinion and analysis',
+      description:
+        'Op-eds, editorials and analysis on Armenia and its diaspora, published by Armenian newsrooms and gathered every hour.',
+    },
+  },
+  hy: {
+    armenie: {
+      title: 'Լուրեր Հայաստանից',
+      description:
+        'Հայաստանի լուրերը ժամ առ ժամ՝ Երևան, մարզեր, կառավարություն և երկրի կյանքը՝ հայկական խմբագրություններից։',
+    },
+    politique: {
+      title: 'Հայաստանի քաղաքականություն',
+      description:
+        'Հայաստանի քաղաքական կյանքը՝ կառավարություն, խորհրդարան, ընտրություններ, ընդդիմություն և հարաբերություններ հարևանների հետ, ամեն ժամ։',
+    },
+    economie: {
+      title: 'Հայաստանի տնտեսություն',
+      description:
+        'Հայաստանի տնտեսությունը՝ ձեռնարկություններ, էներգետիկա, առևտուր, աշխատանք, ներդրումներ և բյուջե՝ հայկական խմբագրություններից, ամեն ժամ։',
+    },
+    monde: {
+      title: 'Հայաստանը և աշխարհը',
+      description:
+        'Հայաստանն աշխարհում՝ դիվանագիտություն, Հարավային Կովկաս, Ռուսաստան, Եվրոպա, Իրան և Թուրքիա․ միջազգային լուրեր՝ ամեն ժամ։',
+    },
+    societe: {
+      title: 'Հայաստանի հասարակություն',
+      description:
+        'Հայ հասարակությունը՝ կրթություն, առողջապահություն, արդարադատություն, շրջակա միջավայր և առօրյա կյանք Հայաստանում, ամեն ժամ։',
+    },
+    diaspora: {
+      title: 'Հայկական սփյուռք',
+      description:
+        'Լուրեր հայկական սփյուռքից՝ համայնքներ, հիշողություն, ոգեկոչումներ և նախաձեռնություններ ամբողջ աշխարհում։',
+    },
+    culture: {
+      title: 'Հայկական մշակույթ',
+      description:
+        'Հայկական մշակույթի լուրեր՝ երաժշտություն, կինո, գրականություն, ժառանգություն, ցուցահանդեսներ և փառատոններ Հայաստանում և սփյուռքում։',
+    },
+    sports: {
+      title: 'Հայկական սպորտ',
+      description:
+        'Հայկական սպորտ՝ ֆուտբոլ, շախմատ, ըմբշամարտ, ծանրամարտ և հայ մարզիկները մրցումներում՝ արդյունքներ և լուրեր ամեն ժամ։',
+    },
+    opinion: {
+      title: 'Կարծիքներ և վերլուծություններ',
+      description:
+        'Հոդվածներ, խմբագրականներ և վերլուծություններ Հայաստանի և սփյուռքի մասին՝ հայկական խմբագրություններից, հավաքված ամեն ժամ։',
+    },
+  },
+  ru: {
+    armenie: {
+      title: 'Новости Армении',
+      description:
+        'Новости Армении час за часом: Ереван, регионы, правительство и жизнь страны — из армянских редакций.',
+    },
+    politique: {
+      title: 'Политика Армении',
+      description:
+        'Политическая жизнь Армении: правительство, парламент, выборы, оппозиция и отношения с соседями, обновляется каждый час.',
+    },
+    economie: {
+      title: 'Экономика Армении',
+      description:
+        'Экономика Армении: компании, энергетика, торговля, занятость, инвестиции и бюджет — из армянских редакций, каждый час.',
+    },
+    monde: {
+      title: 'Армения и мир',
+      description:
+        'Армения в мире: дипломатия, Южный Кавказ, Россия, Европа, Иран и Турция — международные новости, обновляемые каждый час.',
+    },
+    societe: {
+      title: 'Общество Армении',
+      description:
+        'Армянское общество: образование, здравоохранение, правосудие, экология и повседневная жизнь в Армении, каждый час.',
+    },
+    diaspora: {
+      title: 'Армянская диаспора',
+      description:
+        'Новости армянской диаспоры в России и по всему миру: общины, память, памятные даты и инициативы.',
+    },
+    culture: {
+      title: 'Армянская культура',
+      description:
+        'Новости армянской культуры: музыка, кино, литература, наследие, выставки и фестивали в Армении и в диаспоре.',
+    },
+    sports: {
+      title: 'Армянский спорт',
+      description:
+        'Армянский спорт: футбол, шахматы, борьба, тяжёлая атлетика и армянские спортсмены на соревнованиях — результаты и новости каждый час.',
+    },
+    opinion: {
+      title: 'Мнения и аналитика',
+      description:
+        'Колонки, редакционные статьи и аналитика об Армении и её диаспоре — из армянских редакций, собранные каждый час.',
+    },
+  },
+  es: {
+    armenie: {
+      title: 'Noticias de Armenia',
+      description:
+        'Las noticias de Armenia hora a hora: Ereván, las regiones, el gobierno y la vida del país, desde las redacciones armenias.',
+    },
+    politique: {
+      title: 'Política armenia',
+      description:
+        'La política armenia día a día: gobierno, parlamento, elecciones, oposición y relaciones con los vecinos, actualizada cada hora.',
+    },
+    economie: {
+      title: 'Economía armenia',
+      description:
+        'La economía de Armenia: empresas, energía, comercio, empleo, inversiones y presupuesto, desde las redacciones armenias, cada hora.',
+    },
+    monde: {
+      title: 'Armenia y el mundo',
+      description:
+        'Armenia en el mundo: diplomacia, Cáucaso Sur, Rusia, Europa, Irán y Turquía, las noticias internacionales actualizadas cada hora.',
+    },
+    societe: {
+      title: 'Sociedad armenia',
+      description:
+        'La sociedad armenia: educación, salud, justicia, medio ambiente y vida cotidiana en Armenia, desde las redacciones del país, cada hora.',
+    },
+    diaspora: {
+      title: 'Diáspora armenia',
+      description:
+        'Noticias de la diáspora armenia en Argentina, América Latina y el mundo: comunidades, memoria, conmemoraciones e iniciativas.',
+    },
+    culture: {
+      title: 'Cultura armenia',
+      description:
+        'La cultura armenia en la actualidad: música, cine, literatura, patrimonio, exposiciones y festivales, en Armenia y en la diáspora.',
+    },
+    sports: {
+      title: 'Deporte armenio',
+      description:
+        'El deporte armenio: fútbol, ajedrez, lucha, halterofilia y atletas armenios en competición, con resultados y noticias cada hora.',
+    },
+    opinion: {
+      title: 'Opinión y análisis armenios',
+      description:
+        'Columnas, editoriales y análisis sobre Armenia y su diáspora, publicados por las redacciones armenias y reunidos cada hora.',
+    },
+  },
+}
+
 // Codes de locale Open Graph, un par langue.
 export const OG_LOCALE = {
   fr: 'fr_FR',

@@ -7,6 +7,7 @@
 import news from './data/news.json'
 
 import { TAB_ORDER, feedFor } from './newsLangs.js'
+import { newsArticles } from './newsFeed.js'
 
 export { TAB_ORDER }
 
@@ -24,4 +25,10 @@ export function visibleSources(lang) {
   return (TAB_ORDER[lang] || TAB_ORDER.fr).filter((id) =>
     shelvesFor(id, lang).some((s) => s.articles?.length),
   )
+}
+
+// Le fil à plat d'une langue (src/newsFeed.js), sur le news.json allégé de la
+// vitrine : la vue news et sa grille « À la une » le lisent.
+export function articlesFor(lang) {
+  return newsArticles(news, lang)
 }

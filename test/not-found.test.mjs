@@ -28,7 +28,7 @@ for (const site of Object.values(SITES)) {
 
   test(`404 ${site.id} : mène aux trois vues de chaque langue du site`, () => {
     for (const page of site.pages) {
-      for (const view of ['home', 'radio', 'agenda']) {
+      for (const view of ['home', 'news', 'radio', 'agenda']) {
         const href = pathFor(page.lang, view)
         assert.ok(html.includes(`href="${href}"`), `lien vers ${href}`)
       }

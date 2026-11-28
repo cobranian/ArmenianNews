@@ -6,11 +6,11 @@
 // sinon les pages divergent — et une divergence dans les hreflang les fait
 // silencieusement ignorer par Google.
 import { readFileSync } from 'node:fs'
-import { SITES, socialFor, ALL_LANGS, urlFor, xDefaultFor, briefUrl, cultureUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
+import { SITES, socialFor, ALL_LANGS, urlFor, pageUrl, xDefaultFor, briefUrl, cultureUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
 import { AGENDA_PAYS_STRINGS } from '../../src/agendaPaysStrings.js'
 import { countryLabel } from '../../src/worldPlace.js'
 import { eventLd } from '../../src/agendaEvents.js'
-import { SEO, VIEW_SEO, OG_LOCALE } from '../../src/seo.js'
+import { SEO, VIEW_SEO, NEWS_RUBRIC_SEO, OG_LOCALE } from '../../src/seo.js'
 import { BRIEF_STRINGS } from '../../src/briefStrings.js'
 import { CULTURE_STRINGS } from '../../src/cultureStrings.js'
 import { briefAlternates, longDate } from './brief-links.mjs'
@@ -255,7 +255,10 @@ function composeHead({ site, lang, url, title, description, keywords, alternates
   return `    ${META_START}\n${body}\n    ${META_END}`
 }
 
-export function headFor({ siteId, lang, view = 'home' }) {
+// `rubric` : une sous-page de rubrique de la vue news (/actualites/politique/).
+// Ses chaînes viennent de NEWS_RUBRIC_SEO, son canonical et ses sept hreflang
+// citent la MÊME rubrique, et x-default sa version anglaise — comme une vue.
+export function headFor({ siteId, lang, view = 'home', rubric = null }) {
   const site = SITES[siteId]
   if (!site) throw new Error(`site inconnu : ${siteId}`)
   if (!SEO[lang]) throw new Error(`langue sans chaînes SEO : ${lang}`)
@@ -263,16 +266,19 @@ export function headFor({ siteId, lang, view = 'home' }) {
   if (view !== 'home' && !VIEW_SEO[view]?.[lang]) {
     throw new Error(`vue ${view} sans chaînes SEO en ${lang}`)
   }
-
-  const url = urlFor(lang, view)
+  if (rubric !== null && !NEWS_RUBRIC_SEO[lang]?.[rubric]) {
+    throw new Error(`rubrique ${rubric} sans chaînes SEO en ${lang}`)
+  }
+  // pageUrl refuse une rubrique hors de la vue news.
+  const url = pageUrl(lang, view, rubric)
+  const seo = rubric !== null ? NEWS_RUBRIC_SEO[lang][rubric] : VIEW_SEO[view]?.[lang]
   // L'accueil mène par la marque (elle est le sujet) ; une page de vue mène par
   // le mot-clé (la marque n'est pas encore cherchée, et Google tronque la fin).
   const title =
     view === 'home'
       ? `${site.brand} · ${SEO[lang].tagline}`
-      : `${VIEW_SEO[view][lang].title} · ${site.brand}`
-  const description =
-    view === 'home' ? SEO[lang].description : VIEW_SEO[view][lang].description
+      : `${seo.title} · ${site.brand}`
+  const description = view === 'home' ? SEO[lang].description : seo.description
   // `keywords` reste celui de l'ACCUEIL sur toute vue : ce meta n'a plus aucune
   // incidence sur le classement Google depuis 2009, donc lui composer une
   // variante par vue serait de l'entretien pour un signal mort. Décision du
@@ -287,8 +293,8 @@ export function headFor({ siteId, lang, view = 'home' }) {
   return composeHead({
     site, lang, url, title, description, keywords,
     alternates: [
-      ...ALL_LANGS.map((l) => [l, urlFor(l, view)]),
-      ['x-default', xDefaultFor(view)],
+      ...ALL_LANGS.map((l) => [l, pageUrl(l, view, rubric)]),
+      ['x-default', rubric !== null ? pageUrl('en', view, rubric) : xDefaultFor(view)],
     ],
     ogType: 'website',
     graph: siteGraph(site, lang),
@@ -561,19 +567,19 @@ export function applyAnalytics(html, siteId) {
 const setLang = (html, lang) => html.replace(/<html\s+lang="[^"]*"/, `<html lang="${lang}"`)
 
 // Pour le HTML SOURCE (index.html du dépôt), qui porte les marqueurs.
-export function applyMeta(html, { siteId, lang, view = 'home' }) {
+export function applyMeta(html, { siteId, lang, view = 'home', rubric = null }) {
   if (!html.includes(META_MARKER)) {
     throw new Error(`marqueur ${META_MARKER} absent du HTML — page sans métadonnées, refus`)
   }
   return applyAnalytics(setLang(html, lang), siteId).replace(
     META_MARKER,
-    headFor({ siteId, lang, view }).trimStart(),
+    headFor({ siteId, lang, view, rubric }).trimStart(),
   )
 }
 
 // Pour le HTML DÉJÀ BÂTI, qui porte les sentinelles. Idempotent : rejouable
 // autant de fois que voulu sur son propre résultat.
-export function replaceMeta(html, { siteId, lang, view = 'home' }) {
+export function replaceMeta(html, { siteId, lang, view = 'home', rubric = null }) {
   const from = html.indexOf(META_START)
   const to = html.indexOf(META_END)
   if (from === -1 || to === -1 || to < from) {
@@ -581,6 +587,6 @@ export function replaceMeta(html, { siteId, lang, view = 'home' }) {
       `sentinelles ${META_START}…${META_END} absentes — HTML non bâti par applyMeta, refus`,
     )
   }
-  const head = headFor({ siteId, lang, view }).trimStart()
+  const head = headFor({ siteId, lang, view, rubric }).trimStart()
   return setLang(html.slice(0, from) + head + html.slice(to + META_END.length), lang)
 }

@@ -33,13 +33,14 @@ const tables = {
   'VIEW_SEO.agenda': VIEW_SEO.agenda,
   'VIEW_SEO.about': VIEW_SEO.about,
   'VIEW_SEO.games': VIEW_SEO.games,
+  'VIEW_SEO.news': VIEW_SEO.news,
   BRIEF_STRINGS,
   CULTURE_STRINGS,
   RUBRIC_LABELS,
 }
 
 test('les vues de VIEW_SEO sont toutes couvertes ci-dessus', () => {
-  assert.deepEqual(Object.keys(VIEW_SEO).sort(), ['about', 'agenda', 'games', 'radio'])
+  assert.deepEqual(Object.keys(VIEW_SEO).sort(), ['about', 'agenda', 'games', 'news', 'radio'])
 })
 
 test('chaque module plat porte les mêmes clés que fr, dans chaque langue', () => {

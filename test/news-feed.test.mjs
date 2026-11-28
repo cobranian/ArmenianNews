@@ -126,7 +126,7 @@ test('newsRubricFromPath', () => {
   assert.equal(newsRubricFromPath('ch', '/radio/'), null)
 })
 
-test('viewFromPath : la vue news (Task 2 pose VIEWS.news)', { skip: !VIEWS.news }, () => {
+test('viewFromPath : une sous-page de rubrique est la vue news', () => {
   assert.equal(viewFromPath('org', '/hy/news/politics/'), 'news')
 })
 
@@ -147,7 +147,8 @@ test('slugs : slash final, aucun slug de rubrique ne vaut un id réel', () => {
 
 test('slugs : news ne heurte ni une vue, ni la brève, ni Culture', () => {
   for (const l of ALL_LANGS) {
-    for (const v of ALL_VIEWS) assert.notEqual(VIEWS[v].slugs[l], NEWS_SLUGS[l], `${l}/${v}`)
+    assert.equal(VIEWS.news.slugs[l], NEWS_SLUGS[l])
+    for (const v of ALL_VIEWS.filter((x) => x !== 'news')) assert.notEqual(VIEWS[v].slugs[l], NEWS_SLUGS[l], `${l}/${v}`)
     assert.notEqual(BRIEF_SLUGS[l], NEWS_SLUGS[l])
     assert.notEqual(CULTURE_SLUGS[l], NEWS_SLUGS[l])
   }

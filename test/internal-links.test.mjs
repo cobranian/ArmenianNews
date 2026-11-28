@@ -15,12 +15,14 @@ const i18n = lire('../src/i18n.jsx')
 test('le pied de page lie les trois pages du site, dans la langue de la page', () => {
   const src = lire('../src/components/Footer.jsx')
   assert.match(src, /pathFor\(lang, 'home'\)/)
+  assert.match(src, /pathFor\(lang, 'news'\)/)
   assert.match(src, /pathFor\(lang, 'radio'\)/)
   assert.match(src, /pathFor\(lang, 'agenda'\)/)
   assert.match(src, /className="footer__pages"/)
   // Les ancres portent le <title> des vues, pas un libellé maison.
   assert.match(src, /VIEW_SEO\.radio\[lang\]\.title/)
   assert.match(src, /VIEW_SEO\.agenda\[lang\]\.title/)
+  assert.match(src, /VIEW_SEO\.news\[lang\]\.title/)
 })
 
 test('hors de l’accueil, la nav mène aux pages piliers et non aux ancres', () => {

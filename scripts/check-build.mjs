@@ -19,7 +19,7 @@
 import { access, readdir, readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, urlFor, pathFor, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
+import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, NEWS_RUBRICS, NEWS_SLUGS, NEWS_RUBRIC_SLUGS, reactPages, pageUrl, urlFor, pathFor, newsUrl, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
 import { loadCulture } from './lib/culture-load.mjs'
 import { cultureLangsBySlug, cultureAlternates } from './lib/culture-links.mjs'
 import { evenementComplet, evenementsAVenir } from '../src/agendaEvents.js'
@@ -98,6 +98,15 @@ const SECTION_LOC = new RegExp(
 const AGENDA_SLUGS = [...new Set(Object.values(VIEWS.agenda.slugs))].map((x) => x.slice(0, -1))
 const PAYS_LOC = new RegExp(`<loc>[^<]*/(${AGENDA_SLUGS.join('|')})/[a-z0-9-]+/</loc>`)
 
+// Une sous-page de rubrique de la vue news : un slug de rubrique SOUS le slug
+// de la vue (/actualites/politique/, /hy/news/politics/). Comptée à part, comme
+// PAYS_LOC : le slug seul est la vue, que le décompte des vues garde.
+const unique = (xs) => [...new Set(xs)].map((x) => x.slice(0, -1))
+const NEWS_LOC = new RegExp(
+  `<loc>[^<]*/(${unique(Object.values(NEWS_SLUGS)).join('|')})/` +
+    `(${unique(Object.values(NEWS_RUBRIC_SLUGS).flatMap((t) => Object.values(t))).join('|')})/</loc>`,
+)
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 let bad = 0
 
@@ -136,108 +145,108 @@ const { agendaAttendu, agendaAVenir } = await (async () => {
   }
 })()
 
+// Chaque page React : les vues ET les sous-pages de rubrique de la vue news
+// (reactPages) — mêmes contrôles, canonical et hreflang de LA rubrique.
 for (const site of Object.values(SITES)) {
-  for (const page of site.pages) {
-    for (const view of ALL_VIEWS) {
-      const dir = pathFor(page.lang, view).replace(/^\//, '')
-      const rel = path.join('dist', site.id, dir, 'index.html')
-      let html
-      try {
-        html = await readFile(path.join(root, rel), 'utf-8')
-      } catch {
-        console.error(`✗ ${rel} — absent`)
-        bad++
-        continue
-      }
+  for (const { lang, view, rubric, path: pagePath } of reactPages(site.id)) {
+    const dir = pagePath.replace(/^\//, '')
+    const rel = path.join('dist', site.id, dir, 'index.html')
+    let html
+    try {
+      html = await readFile(path.join(root, rel), 'utf-8')
+    } catch {
+      console.error(`✗ ${rel} — absent`)
+      bad++
+      continue
+    }
 
-      // Compter, pas seulement constater la présence. Un `includes` ne distingue
-      // pas « présent une fois » de « présent trois fois » — or le mode d'échec
-      // qui compte ici est justement la DUPLICATION : si replaceMeta cessait
-      // d'être idempotent, chaque page accumulerait plusieurs blocs <head>, donc
-      // plusieurs canonical et plusieurs jeux de hreflang. C'est pire que rien :
-      // Google n'arbitre pas, il écarte.
-      const count = (re) => (html.match(re) || []).length
+    // Compter, pas seulement constater la présence. Un `includes` ne distingue
+    // pas « présent une fois » de « présent trois fois » — or le mode d'échec
+    // qui compte ici est justement la DUPLICATION : si replaceMeta cessait
+    // d'être idempotent, chaque page accumulerait plusieurs blocs <head>, donc
+    // plusieurs canonical et plusieurs jeux de hreflang. C'est pire que rien :
+    // Google n'arbitre pas, il écarte.
+    const count = (re) => (html.match(re) || []).length
 
-      const checks = [
-        [`<html lang="${page.lang}">`, html.includes(`<html lang="${page.lang}"`)],
-        ['un seul <html>', count(/<html\s/g) === 1],
-        [
-          `canonical ${urlFor(page.lang, view)}`,
-          html.includes(`rel="canonical" href="${urlFor(page.lang, view)}" />`),
-        ],
-        ['un seul canonical', count(/rel="canonical"/g) === 1],
-        [
-          // Le formulaire d'inscription : seulement si la liste de la langue
-          // de la page a un compte. Vu après prérendu (avant, la racine est
-          // vide : la garde ne peut alors pas échouer).
-          'formulaire newsletter : seulement si la liste de cette langue a un compte',
-          !html.includes('footer__newsletter') || newsletterAction(site.id, page.lang) !== null,
-        ],
-        [`og:site_name "${site.brand}"`, html.includes(`og:site_name" content="${site.brand}"`)],
-        ['un seul og:site_name', count(/og:site_name"/g) === 1],
-        ['un seul <title>', count(/<title>/g) === 1],
-        [
-          `les ${ALL_LANGS.length} hreflang, réciproques ET de la bonne vue`,
-          ALL_LANGS.every((l) => html.includes(`hreflang="${l}" href="${urlFor(l, view)}"`)),
-        ],
-        [
-          `${ALL_LANGS.length + 1} alternate exactement (${ALL_LANGS.length} langues + x-default)`,
-          count(/rel="alternate" hreflang=/g) === ALL_LANGS.length + 1,
-        ],
-        ['x-default', html.includes('hreflang="x-default"')],
-        ['une seule paire de sentinelles', count(/<!--SITE_META:START-->/g) === 1],
-        ['theme-color préservé, une fois', count(/name="theme-color"/g) === 1],
-        // Le @graph du PLUGIN est injecté hors des sentinelles, donc dérivé
-        // avec le reste du HTML par défaut : sans retrait explicite (voir
-        // scripts/lib/agenda-ld.mjs), il se recopierait dans toutes les pages
-        // dérivées. Il ne doit vivre QUE sur l'accueil — /agenda/ pose le sien
-        // (le composant, exact et filtré) et un second graphe y dupliquerait
-        // les entités ; /radio/ n'affiche aucun événement. La garde porte sur
-        // l'ATTRIBUT du plugin, pas sur la chaîne "@type":"Event" : cette
-        // dernière est légitime sur /agenda/ (posée par le composant) et ne
-        // permettrait donc pas de distinguer « le bon graphe » du « graphe du
-        // plugin recopié à tort ». Logique isolée dans
-        // scripts/lib/agenda-guard.mjs, testée par test/agenda-guard.test.mjs
-        // — aucun autre lint ni test unitaire ne lit le ld+json du build, donc
-        // ce contrôle est le seul à voir le fichier réellement déployé.
-        ...agendaGuardChecks(view, html, { agendaAttendu, agendaAVenir }),
-        ...analyticsChecks(site, html),
-        // Même mode d'échec pour la vérification Search Console : une page portant
-        // le jeton de l'autre vitrine se déploie sans erreur et ne valide jamais.
-        [
-          site.gscToken ? `vérification GSC ${site.id}` : 'sans balise GSC',
-          site.gscToken
-            ? count(new RegExp(`content="${site.gscToken}"`, 'g')) === 1
-            : !html.includes('google-site-verification'),
-        ],
-        [
-          'aucun jeton GSC étranger',
-          Object.values(SITES)
-            .filter((s) => s.id !== site.id && s.gscToken)
-            .every((s) => !html.includes(s.gscToken)),
-        ],
-        // Même famille de piège : la carte de partage porte la marque ET la
-        // langue du domaine. Une page du .org annonçant la carte du .ch se
-        // déploie sans erreur et sert un aperçu français sous un titre anglais.
-        [
-          `og:image ${site.ogImage}`,
-          html.includes(`content="${site.host}${site.ogImage}"`),
-        ],
-        [
-          'aucune carte de partage étrangère',
-          Object.values(SITES)
-            .filter((s) => s.id !== site.id)
-            .every((s) => !html.includes(s.ogImage)),
-        ],
-      ]
+    const checks = [
+      [`<html lang="${lang}">`, html.includes(`<html lang="${lang}"`)],
+      ['un seul <html>', count(/<html\s/g) === 1],
+      [
+        `canonical ${pageUrl(lang, view, rubric)}`,
+        html.includes(`rel="canonical" href="${pageUrl(lang, view, rubric)}" />`),
+      ],
+      ['un seul canonical', count(/rel="canonical"/g) === 1],
+      [
+        // Le formulaire d'inscription : seulement si la liste de la langue
+        // de la page a un compte. Vu après prérendu (avant, la racine est
+        // vide : la garde ne peut alors pas échouer).
+        'formulaire newsletter : seulement si la liste de cette langue a un compte',
+        !html.includes('footer__newsletter') || newsletterAction(site.id, lang) !== null,
+      ],
+      [`og:site_name "${site.brand}"`, html.includes(`og:site_name" content="${site.brand}"`)],
+      ['un seul og:site_name', count(/og:site_name"/g) === 1],
+      ['un seul <title>', count(/<title>/g) === 1],
+      [
+        `les ${ALL_LANGS.length} hreflang, réciproques ET de la bonne vue`,
+        ALL_LANGS.every((l) => html.includes(`hreflang="${l}" href="${pageUrl(l, view, rubric)}"`)),
+      ],
+      [
+        `${ALL_LANGS.length + 1} alternate exactement (${ALL_LANGS.length} langues + x-default)`,
+        count(/rel="alternate" hreflang=/g) === ALL_LANGS.length + 1,
+      ],
+      ['x-default', html.includes('hreflang="x-default"')],
+      ['une seule paire de sentinelles', count(/<!--SITE_META:START-->/g) === 1],
+      ['theme-color préservé, une fois', count(/name="theme-color"/g) === 1],
+      // Le @graph du PLUGIN est injecté hors des sentinelles, donc dérivé
+      // avec le reste du HTML par défaut : sans retrait explicite (voir
+      // scripts/lib/agenda-ld.mjs), il se recopierait dans toutes les pages
+      // dérivées. Il ne doit vivre QUE sur l'accueil — /agenda/ pose le sien
+      // (le composant, exact et filtré) et un second graphe y dupliquerait
+      // les entités ; /radio/ n'affiche aucun événement. La garde porte sur
+      // l'ATTRIBUT du plugin, pas sur la chaîne "@type":"Event" : cette
+      // dernière est légitime sur /agenda/ (posée par le composant) et ne
+      // permettrait donc pas de distinguer « le bon graphe » du « graphe du
+      // plugin recopié à tort ». Logique isolée dans
+      // scripts/lib/agenda-guard.mjs, testée par test/agenda-guard.test.mjs
+      // — aucun autre lint ni test unitaire ne lit le ld+json du build, donc
+      // ce contrôle est le seul à voir le fichier réellement déployé.
+      ...agendaGuardChecks(view, html, { agendaAttendu, agendaAVenir }),
+      ...analyticsChecks(site, html),
+      // Même mode d'échec pour la vérification Search Console : une page portant
+      // le jeton de l'autre vitrine se déploie sans erreur et ne valide jamais.
+      [
+        site.gscToken ? `vérification GSC ${site.id}` : 'sans balise GSC',
+        site.gscToken
+          ? count(new RegExp(`content="${site.gscToken}"`, 'g')) === 1
+          : !html.includes('google-site-verification'),
+      ],
+      [
+        'aucun jeton GSC étranger',
+        Object.values(SITES)
+          .filter((s) => s.id !== site.id && s.gscToken)
+          .every((s) => !html.includes(s.gscToken)),
+      ],
+      // Même famille de piège : la carte de partage porte la marque ET la
+      // langue du domaine. Une page du .org annonçant la carte du .ch se
+      // déploie sans erreur et sert un aperçu français sous un titre anglais.
+      [
+        `og:image ${site.ogImage}`,
+        html.includes(`content="${site.host}${site.ogImage}"`),
+      ],
+      [
+        'aucune carte de partage étrangère',
+        Object.values(SITES)
+          .filter((s) => s.id !== site.id)
+          .every((s) => !html.includes(s.ogImage)),
+      ],
+    ]
 
-      const failed = checks.filter(([, ok]) => !ok).map(([name]) => name)
-      if (failed.length) {
-        console.error(`✗ ${rel}\n    ${failed.join('\n    ')}`)
-        bad += failed.length
-      } else {
-        console.log(`✓ ${rel} (${page.lang}, ${view})`)
-      }
+    const failed = checks.filter(([, ok]) => !ok).map(([name]) => name)
+    if (failed.length) {
+      console.error(`✗ ${rel}\n    ${failed.join('\n    ')}`)
+      bad += failed.length
+    } else {
+      console.log(`✓ ${rel} (${lang}, ${view}${rubric ? `/${rubric}` : ''})`)
     }
   }
 }
@@ -394,16 +403,27 @@ for (const site of Object.values(SITES)) {
   // compte ici que les entrées de vue.
   const vues = xml
     .split('<url>')
-    .filter((b) => !SECTION_LOC.test(b) && !PAYS_LOC.test(b))
+    .filter((b) => !SECTION_LOC.test(b) && !PAYS_LOC.test(b) && !NEWS_LOC.test(b))
     .join('<url>')
   const urls = (vues.match(/<url>/g) || []).length
   const dates = (vues.match(/<lastmod>/g) || []).length
   const alts = (vues.match(/xhtml:link/g) || []).length
   const attendu = site.pages.length * ALL_VIEWS.length
+  // Les sous-pages de rubrique : toutes indexables, donc toutes listées, et
+  // chacune avec ses 7 hreflang + x-default de LA MÊME rubrique.
+  const rubriques = xml.split('<url>').filter((b) => NEWS_LOC.test(b))
+  const rubAttendu = site.pages.length * NEWS_RUBRICS.length
+  const rubLocs = site.pages.flatMap((p) => NEWS_RUBRICS.map((r) => newsUrl(p.lang, r)))
   const checks = [
     [`${attendu} <url>`, urls === attendu],
     [`${attendu} <lastmod>`, dates === attendu],
     [`${attendu * (ALL_LANGS.length + 1)} xhtml:link`, alts === attendu * (ALL_LANGS.length + 1)],
+    [`${rubAttendu} sous-pages de rubrique`, rubriques.length === rubAttendu],
+    ['chaque sous-page de rubrique listée', rubLocs.every((u) => xml.includes(`<loc>${u}</loc>`))],
+    [
+      `${ALL_LANGS.length + 1} xhtml:link par sous-page de rubrique`,
+      rubriques.every((b) => (b.match(/xhtml:link/g) || []).length === ALL_LANGS.length + 1),
+    ],
     ['host du site dans les <loc>', xml.includes(`<loc>${site.host}/`)],
   ]
   const rates = checks.filter(([, ok]) => !ok).map(([n]) => n)
