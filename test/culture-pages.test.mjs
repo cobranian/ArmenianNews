@@ -153,7 +153,8 @@ test('writeCulturePages : langues de la vitrine seulement, images copiées', asy
   const dist = await mkdtemp(path.join(tmpdir(), 'dist-'))
   const n = await writeCulturePages(SITES.org, dist, list, CSS, dir, NOW)
   // .org : index en/es/hy/ru (4, celui d'es vide donc noindex) + komitas en/hy/ru (3) + duduk en/hy (2)
-  assert.equal(n, 9)
+  // + la page de la rubrique « musique » en en/hy/ru (3, noindex).
+  assert.equal(n, 12)
   await access(path.join(dist, 'hy/culture/komitas/index.html'))
   await access(path.join(dist, 'culture/komitas/image.jpg'))
   await access(path.join(dist, 'culture/komitas/image.webp'))
@@ -161,8 +162,9 @@ test('writeCulturePages : langues de la vitrine seulement, images copiées', asy
   await assert.rejects(access(path.join(dist, 'culture/duduk/image.jpg')))
   const ch = await mkdtemp(path.join(tmpdir(), 'dist-'))
   // .ch : index fr/de/it (3) + komitas fr + duduk fr. de/it n'ont pas
-  // (encore) d'article : leur index existe, vide, donc noindex.
-  assert.equal(await writeCulturePages(SITES.ch, ch, list, CSS, dir, NOW), 5)
+  // (encore) d'article : leur index existe, vide, donc noindex. + la page de la
+  // rubrique « musique » en fr.
+  assert.equal(await writeCulturePages(SITES.ch, ch, list, CSS, dir, NOW), 6)
   assert.match(await readFile(path.join(ch, 'culture/index.html'), 'utf-8'), /<html lang="fr">/)
   const de = await readFile(path.join(ch, 'de/kultur/index.html'), 'utf-8')
   assert.match(de, /<html lang="de">/)
@@ -184,7 +186,7 @@ test('événement invalide : ignoré sans exception (date numérique, URL non ht
     await writeArticle(dir, 'komitas', { m: meta('komitas', { agendaEvent: bad }) })
     const list = await loadCulture(dir, silent)
     const dist = await mkdtemp(path.join(tmpdir(), 'dist-'))
-    assert.equal(await writeCulturePages(SITES.ch, dist, list, CSS, dir, NOW), 4, JSON.stringify(bad))
+    assert.equal(await writeCulturePages(SITES.ch, dist, list, CSS, dir, NOW), 5, JSON.stringify(bad))
     const html = await readFile(path.join(dist, 'culture/komitas/index.html'), 'utf-8')
     assert.ok(!html.includes('culture__event'), JSON.stringify(bad))
     assert.ok(!html.includes('javascript:'))

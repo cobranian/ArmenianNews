@@ -84,7 +84,7 @@ test('teaserFor : trois plus récents par langue, langue absente exclue', async 
   const t = teaserFor(await loadCulture(dir, silent()), ['fr', 'ru'])
   assert.deepEqual(t.fr.map((x) => x.slug), ['e', 'd', 'c'])
   assert.deepEqual(t.ru.map((x) => x.slug), ['d', 'c', 'b'])
-  assert.deepEqual(Object.keys(t.fr[0]).sort(), ['date', 'description', 'focus', 'image', 'slug', 'title'])
+  assert.deepEqual(Object.keys(t.fr[0]).sort(), ['date', 'description', 'focus', 'image', 'rubrique', 'slug', 'title'])
 })
 
 // Le carrousel de l'accueil n'a plus de limite (vite.config.js passe

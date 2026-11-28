@@ -19,13 +19,13 @@
 import { access, readdir, readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, NEWS_RUBRICS, NEWS_SLUGS, NEWS_RUBRIC_SLUGS, reactPages, pageUrl, urlFor, pathFor, newsUrl, newsPath, articleUrl, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
+import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, NEWS_RUBRICS, NEWS_SLUGS, NEWS_RUBRIC_SLUGS, reactPages, pageUrl, urlFor, pathFor, newsUrl, newsPath, articleUrl, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, CULTURE_RUBRICS, cultureRubricUrl, cultureRubricPath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
 import { loadCulture } from './lib/culture-load.mjs'
 import { cultureLangsBySlug, cultureAlternates } from './lib/culture-links.mjs'
 import { evenementComplet, evenementsAVenir } from '../src/agendaEvents.js'
 import { agendaGuardChecks } from './lib/agenda-guard.mjs'
 import { loadBriefs, briefLangHrefs } from './lib/brief-pages.mjs'
-import { cultureLangHrefs } from './lib/culture-pages.mjs'
+import { cultureLangHrefs, rubricsOf } from './lib/culture-pages.mjs'
 import { agendaPaysAlternates } from './lib/site-meta.mjs'
 
 // Les contrôles d'audience (GA4 + beacon Cloudflare) d'une page de la vitrine
@@ -572,6 +572,24 @@ function langBarProblem(html, expected, lang) {
             await access(img).catch(() => fail(`image.${ext} absente de dist`))
           }
         }
+      }
+      // Les pages filtrées par rubrique : écrites pour les rubriques qui ont un
+      // article dans cette langue (et pour elles seules), noindex + follow,
+      // canonical sur soi, sans hreflang, jamais au sitemap.
+      const full = rubricsOf(lang, culture)
+      for (const r of CULTURE_RUBRICS) {
+        const rel = path.join('dist', site.id, cultureRubricPath(lang, r).replace(/^\//, ''), 'index.html')
+        const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
+        const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
+        if (!full.includes(r)) {
+          if (html) fail('rubrique sans article dans cette langue : page à ne pas écrire')
+          continue
+        }
+        if (!html) { fail('absente'); continue }
+        if (!html.includes('<meta name="robots" content="noindex, follow" />')) fail('noindex, follow manquant')
+        if (!html.includes(`<link rel="canonical" href="${cultureRubricUrl(lang, r)}" />`)) fail('canonical')
+        if (html.includes('<link rel="alternate" hreflang')) fail('hreflang inattendu')
+        if (sitemap.includes(`<loc>${cultureRubricUrl(lang, r)}</loc>`)) fail('présente au sitemap (noindex)')
       }
     }
   }

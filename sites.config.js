@@ -542,6 +542,52 @@ export function culturePath(lang, slug = null) {
   return cultureUrl(lang, slug).slice(SITES[siteOf(lang)].host.length)
 }
 
+// Les rubriques Culture : sept, fermées. L'id est celui de meta.json
+// (`rubrique`) ; le slug est traduit comme ceux de CULTURE_SLUGS, et porte son
+// slash final. Les pages /culture/<rubrique>/ vivent au niveau des articles :
+// un article dont le slug vaut un slug de rubrique (dans n'importe quelle
+// langue) serait écrasé, d'où le refus de culture-validate (CULTURE_RUBRIC_SLUG_SET).
+export const CULTURE_RUBRICS = ['histoire', 'patrimoine', 'musique', 'litterature', 'arts', 'cinema', 'traditions']
+const CULTURE_RUBRIC_SLUGS_EN = {
+  histoire: 'history/', patrimoine: 'heritage/', musique: 'music/', litterature: 'literature/',
+  arts: 'arts/', cinema: 'cinema/', traditions: 'traditions/',
+}
+export const CULTURE_RUBRIC_SLUGS = {
+  fr: {
+    histoire: 'histoire/', patrimoine: 'patrimoine/', musique: 'musique/', litterature: 'litterature/',
+    arts: 'arts/', cinema: 'cinema/', traditions: 'traditions/',
+  },
+  de: {
+    histoire: 'geschichte/', patrimoine: 'erbe/', musique: 'musik/', litterature: 'literatur/',
+    arts: 'kunst/', cinema: 'kino/', traditions: 'traditionen/',
+  },
+  it: {
+    histoire: 'storia/', patrimoine: 'patrimonio/', musique: 'musica/', litterature: 'letteratura/',
+    arts: 'arti/', cinema: 'cinema/', traditions: 'tradizioni/',
+  },
+  en: CULTURE_RUBRIC_SLUGS_EN,
+  hy: CULTURE_RUBRIC_SLUGS_EN,
+  ru: CULTURE_RUBRIC_SLUGS_EN,
+  es: {
+    histoire: 'historia/', patrimoine: 'patrimonio/', musique: 'musica/', litterature: 'literatura/',
+    arts: 'artes/', cinema: 'cine/', traditions: 'tradiciones/',
+  },
+}
+// Tous les slugs de rubrique, sans slash, toutes langues confondues.
+export const CULTURE_RUBRIC_SLUG_SET = new Set(
+  Object.values(CULTURE_RUBRIC_SLUGS).flatMap((m) => Object.values(m)).map((x) => x.slice(0, -1)),
+)
+
+export function cultureRubricUrl(lang, rubric) {
+  const slug = CULTURE_RUBRIC_SLUGS[lang]?.[rubric]
+  if (!slug) throw new Error(`rubrique Culture inconnue : ${lang}/${rubric}`)
+  return cultureUrl(lang) + slug
+}
+
+export function cultureRubricPath(lang, rubric) {
+  return culturePath(lang) + CULTURE_RUBRIC_SLUGS[lang][rubric]
+}
+
 // Le flux RSS d'une langue (scripts/lib/feed.mjs) : feed.xml sous la page de
 // la langue — /feed.xml, /de/feed.xml, /hy/feed.xml. Un fichier statique, donc
 // sans slash final.

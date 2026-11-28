@@ -9,12 +9,12 @@
  */
 import { copyFile, mkdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
-import { ALL_LANGS, culturePath, cultureUrl, cultureImagePath, langHrefsFor, siteOf } from '../../sites.config.js'
+import { ALL_LANGS, CULTURE_RUBRICS, culturePath, cultureUrl, cultureRubricPath, cultureImagePath, langHrefsFor, siteOf } from '../../sites.config.js'
 import { CULTURE_STRINGS } from '../../src/cultureStrings.js'
-import { cultureHeadFor } from './site-meta.mjs'
+import { cultureHeadFor, cultureRubricHeadFor } from './site-meta.mjs'
 import { focusY, objectPosition } from './culture-focus.mjs'
 import { shareBarHtml, SHARE_SCRIPT } from './share-html.mjs'
-import { cultureLangsBySlug } from './culture-links.mjs'
+import { cultureLangsBySlug, rubriqueOf } from './culture-links.mjs'
 import { longDate } from './brief-links.mjs'
 import { renderMarkdown } from './culture-markdown.mjs'
 import { esc, pageShell } from './static-shell.mjs'
@@ -48,6 +48,27 @@ function thumb(x) {
 
 const card = (lang) => (x) =>
   `<li class="culture-card"><a href="${culturePath(lang, x.slug)}">${thumb(x)}<span class="culture-card__title">${esc(x.langs[lang].title)}</span><span class="culture-card__desc">${esc(x.langs[lang].description)}</span></a></li>`
+
+// Les rubriques qui ont au moins un article dans la langue, dans l'ordre de
+// CULTURE_RUBRICS : une rubrique vide n'a ni lien ni page (writeCulturePages).
+export const rubricsOf = (lang, list) =>
+  CULTURE_RUBRICS.filter((r) => list.some((x) => x.langs[lang] && rubriqueOf(x) === r))
+
+// La barre des rubriques Culture : les classes de la barre Actualités
+// (.rubricbar, global.css) pour que les deux se lisent pareil. `current` :
+// 'tous', une rubrique, ou null (article sans rubrique : rien de courant).
+function rubricBar(lang, list, current) {
+  const s = CULTURE_STRINGS[lang]
+  const rubrics = rubricsOf(lang, list)
+  if (!rubrics.length) return ''
+  const item = (id, href, label) =>
+    `<li><a class="rubricbar__link${id === current ? ' is-current' : ''}" href="${href}"${id === current ? ' aria-current="page"' : ''}>${esc(label)}</a></li>`
+  const items = [
+    item('tous', culturePath(lang), s.all),
+    ...rubrics.map((r) => item(r, cultureRubricPath(lang, r), s[`rubric_${r}`])),
+  ]
+  return `<nav class="rubricbar" aria-label="${esc(s.rubricsLabel)}"><ul class="rubricbar__list">${items.join('')}</ul></nav>`
+}
 
 // Le sélecteur de langue : le même article dans l'autre langue s'il y est
 // traduit, sinon l'index Culture de cette langue (cultureAlternates ne cite
@@ -164,6 +185,7 @@ export function cultureArticleHtml({ siteId, lang, article, list, bySlug, cssHre
     .map((x) => `<li><a href="${esc(x.url)}" rel="noopener">${esc(x.title ?? x.url)}</a>${sourceLabel(x)}</li>`)
     .join('')
   const body = `    <main class="container culture" data-culture="${article.slug}">
+      ${rubricBar(lang, list, rubriqueOf(article))}
       <p class="culture__kicker"><a href="${culturePath(lang)}">${esc(s.title)}</a></p>
       <h1 class="culture__title">${esc(a.title)}</h1>
       <p class="culture__date"><time datetime="${a.date}">${esc(longDate(lang, a.date))}</time></p>
@@ -206,9 +228,26 @@ export function cultureIndexHtml({ siteId, lang, list, bySlug, cssHref }) {
   const body = `    <main class="container culture" data-culture="index">
       <h1 class="culture__title">${esc(s.title)}</h1>
       <p class="culture__intro">${esc(s.description)}</p>
+      ${rubricBar(lang, list, 'tous')}
       ${content}
     </main>`
   const head = cultureHeadFor({ siteId, lang, bySlug, robots: items.length ? null : 'noindex, follow' })
+  return pageShell({ siteId, lang, head, cssHref, body, langHrefs: cultureLangHrefs(null, bySlug) })
+}
+
+// L'index filtré par rubrique : les mêmes cartes que l'index, restreintes à la
+// rubrique. noindex, follow, hors sitemap (cultureRubricHeadFor) : un doublon
+// partiel de l'index n'a rien à faire dans un moteur de recherche.
+export function cultureRubricHtml({ siteId, lang, rubric, list, bySlug, cssHref }) {
+  const s = CULTURE_STRINGS[lang]
+  const items = list.filter((x) => x.langs[lang] && rubriqueOf(x) === rubric)
+  const body = `    <main class="container culture" data-culture="rubrique" data-rubrique="${rubric}">
+      <h1 class="culture__title">${esc(s.title)}</h1>
+      <p class="culture__intro">${esc(s[`rubric_${rubric}`])}</p>
+      ${rubricBar(lang, list, rubric)}
+      <ul class="culture-list">${items.map(card(lang)).join('')}</ul>
+    </main>`
+  const head = cultureRubricHeadFor({ siteId, lang, rubric })
   return pageShell({ siteId, lang, head, cssHref, body, langHrefs: cultureLangHrefs(null, bySlug) })
 }
 
@@ -226,6 +265,8 @@ export async function writeCulturePages(site, dist, articles, cssHref, srcDir, n
   const langs = site.pages.map((p) => p.lang).filter((l) => siteOf(l) === site.id)
   for (const lang of langs) {
     await put(culturePath(lang), cultureIndexHtml({ siteId: site.id, lang, list: articles, bySlug, cssHref }))
+    for (const rubric of rubricsOf(lang, articles))
+      await put(cultureRubricPath(lang, rubric), cultureRubricHtml({ siteId: site.id, lang, rubric, list: articles, bySlug, cssHref }))
     for (const article of articles.filter((a) => a.langs[lang]))
       await put(
         culturePath(lang, article.slug),

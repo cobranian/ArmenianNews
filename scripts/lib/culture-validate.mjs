@@ -8,7 +8,7 @@
 // illisible. Une traduction absente ou périmée retire seulement sa langue.
 // Une NOTE n'est jamais bloquante : elle concerne une langue facultative
 // (de, it), que culture-check imprime sans échouer.
-import { ALL_LANGS, CULTURE_SLUG } from '../../sites.config.js'
+import { ALL_LANGS, CULTURE_SLUG, CULTURE_RUBRICS, CULTURE_RUBRIC_SLUG_SET } from '../../sites.config.js'
 import { parseFrontMatter, bodyHash } from './culture-markdown.mjs'
 import { isFreeLicense } from './culture-license.mjs'
 import { validateShort, shortHash, parseShortJson, shortReference, shortReferenceOf, needSpoken } from './culture-short.mjs'
@@ -137,8 +137,17 @@ function checkShorts({ slug, texts, shorts, videos, langs, errors, notes }) {
   return { out, frRef }
 }
 
-export function validateArticle({ slug, meta, texts, images, shorts, videos }) {
+// `strict` : culture:check (les PR). Le build, lui, ne casse jamais pour une
+// rubrique : absente ou inconnue, l'article reste publié, sous « Tous les
+// articles » seulement — d'où une note. Le brouillon du jour la choisit lui-même
+// (culture-draft.mjs), donc le contrôle strict ne bloque pas la publication.
+export function validateArticle({ slug, meta, texts, images, shorts, videos, strict = false }) {
   if (!CULTURE_SLUG.test(slug ?? '')) return { errors: [`slug invalide : ${slug}`], notes: [], langs: {}, shorts: {}, frShort: null }
+  // /culture/<rubrique>/ et /culture/<article>/ sont au même niveau : un article
+  // dont le slug vaut un slug de rubrique (dans n'importe quelle langue)
+  // serait écrasé par la page filtrée.
+  if (CULTURE_RUBRIC_SLUG_SET.has(slug))
+    return { errors: [`slug « ${slug} » réservé à une rubrique Culture`], notes: [], langs: {}, shorts: {}, frShort: null }
   const fatal = []
   const errors = []
   if (!meta || meta.slug !== slug) fatal.push('meta.json absent, illisible ou de slug incohérent')
@@ -170,6 +179,8 @@ export function validateArticle({ slug, meta, texts, images, shorts, videos }) {
   const hash = bodyHash(fr.body)
   const frLinks = linkTargets(fr.body)
   const notes = []
+  if (!CULTURE_RUBRICS.includes(meta.rubrique))
+    (strict ? errors : notes).push(`meta.json : rubrique ${meta.rubrique == null ? 'absente' : `inconnue (${meta.rubrique})`} — une parmi ${CULTURE_RUBRICS.join(', ')}`)
   for (const l of TRANSLATED) {
     const optional = OPTIONAL.includes(l)
     const report = optional ? notes : errors

@@ -6,7 +6,7 @@
 // sinon les pages divergent — et une divergence dans les hreflang les fait
 // silencieusement ignorer par Google.
 import { readFileSync } from 'node:fs'
-import { SITES, socialFor, ALL_LANGS, urlFor, pageUrl, articleUrl, xDefaultFor, briefUrl, cultureUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
+import { SITES, socialFor, ALL_LANGS, urlFor, pageUrl, articleUrl, xDefaultFor, briefUrl, cultureUrl, cultureRubricUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
 import { AGENDA_PAYS_STRINGS } from '../../src/agendaPaysStrings.js'
 import { countryLabel } from '../../src/worldPlace.js'
 import { eventLd } from '../../src/agendaEvents.js'
@@ -460,6 +460,26 @@ export function cultureHeadFor({ siteId, lang, slug = null, article = null, bySl
     graph,
     robots,
     ogImage,
+  })
+}
+
+// L'en-tête d'une page Culture filtrée par rubrique (/culture/musique/) :
+// noindex, follow, canonical sur soi, AUCUN hreflang (la page n'existe que
+// dans les langues qui ont un article de la rubrique) et aucune donnée
+// structurée — elle ne fait que refiltrer l'index.
+export function cultureRubricHeadFor({ siteId, lang, rubric }) {
+  const site = SITES[siteId]
+  if (!site) throw new Error(`site inconnu : ${siteId}`)
+  const s = CULTURE_STRINGS[lang]
+  if (!s) throw new Error(`pas de chaînes Culture en ${lang}`)
+  return composeHead({
+    site, lang, url: cultureRubricUrl(lang, rubric),
+    title: `${s[`rubric_${rubric}`]} · ${s.title} · ${site.brand}`,
+    description: s.description,
+    alternates: [],
+    ogType: 'website',
+    graph: null,
+    robots: 'noindex, follow',
   })
 }
 
