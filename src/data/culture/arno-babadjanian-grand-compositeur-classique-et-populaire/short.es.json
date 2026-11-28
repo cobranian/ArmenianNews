@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Arno Babajanian",
+      "title": "En el jardín de niños",
+      "text": "Mientras se divierte al piano en un jardín de niños, su talento atrae de inmediato la atención de Aram Jachaturián.",
+      "spoken": "En el jardín de niños, su juego atrae a Aram Jachaturián.",
+      "big": false
+    },
+    {
+      "eyebrow": "Moscú · Fraternidad",
+      "title": "El Poderoso Grupo",
+      "text": "Con Aleksandr Arutiunián, Edvard Mirzoyán y Ghazaros Saryán, forma en Moscú el «Poderoso Grupo Armenio».",
+      "spoken": "Con sus colegas, forma el célebre «Poderoso Grupo Armenio».",
+      "big": false
+    },
+    {
+      "eyebrow": "Música de cámara",
+      "title": "1952",
+      "text": "Su Trío con piano en fa sostenido menor es grabado junto al célebre violinista David Óistraj.",
+      "spoken": "En 1952, su Trío con piano es grabado junto a David Óistraj.",
+      "big": true
+    },
+    {
+      "eyebrow": "Dedicatorias ilustres",
+      "title": "Para Rostropóvich",
+      "text": "Admirado por Dmitri Shostakóvich, concibe en 1962 su Concierto para violonchelo para su amigo Mstislav Rostropóvich.",
+      "spoken": "En 1962, dedica su Concierto para violonchelo a Mstislav Rostropóvich.",
+      "big": false
+    },
+    {
+      "eyebrow": "Música de cine",
+      "title": "Un himno a Ereván",
+      "text": "En 1958, su música para «La canción del primer amor» cosecha un éxito inmenso y se vuelve un himno para la capital.",
+      "spoken": "En 1958, su música de cine se convierte en un himno a la capital.",
+      "big": false
+    },
+    {
+      "eyebrow": "Triunfo mundial",
+      "title": "1973",
+      "text": "Su canción «Ferris wheel», o «La rueda de la fortuna», gana el primer premio del concurso mundial de Tokio.",
+      "spoken": "En 1973, «La rueda de la fortuna» gana el concurso mundial de Tokio.",
+      "big": true
+    },
+    {
+      "eyebrow": "Ereván · Memoria",
+      "title": "Una estatua al teclado",
+      "text": "En el centro de Ereván, una estatua al teclado y una sala de conciertos perpetúan la obra luminosa de Babajanian.",
+      "spoken": "En el centro de Ereván, una estatua al teclado honra su memoria.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Arno Babajanian",
+  "ytTitle": "Arno Babajanian: el maestro armenio entre lo clásico y lo popular",
+  "ytLead": "Virtuoso elogiado por Shostakóvich, Arno Babajanian marcó la música armenia con obras maestras y melodías populares. Del Trío con piano a sus grandes éxitos de cine, redescubra a este compositor excepcional.",
+  "sourceHash": "25ad9ce61365c6a0d12bbf05eaf4f62a867306dd038518b87ffa379679ef2d4a",
+  "model": "gemini-flash-latest"
+}
