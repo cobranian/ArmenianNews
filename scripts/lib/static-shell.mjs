@@ -29,8 +29,13 @@ function langSwitch(siteId, lang, langHrefs) {
 // donc il n'a besoin d'aucun script propre à la page.
 function radioButton(label) {
   const l = esc(label)
-  return `<button type="button" class="nav__radio" data-radio-toggle="" aria-label="${l}" title="${l}"><span class="nav__radio-dot" aria-hidden="true"></span><span class="nav__radio-label" aria-hidden="true">${l}</span><svg class="nav__radio-icon" viewBox="0 0 12 12" aria-hidden="true"><path class="nav__radio-play" d="M3 1.5v9l7.5-4.5z"></path><path class="nav__radio-pause" d="M2.5 1.5H5v9H2.5zM7 1.5h2.5v9H7z"></path></svg></button>`
+  return `<button type="button" class="nav__radio" data-radio-toggle="" aria-pressed="false" aria-label="${l}" title="${l}"><span class="nav__radio-dot" aria-hidden="true"></span><span class="nav__radio-label" aria-hidden="true">${l}</span><svg class="nav__radio-icon" viewBox="0 0 12 12" aria-hidden="true"><path class="nav__radio-play" d="M3 1.5v9l7.5-4.5z"></path><path class="nav__radio-pause" d="M2.5 1.5H5v9H2.5zM7 1.5h2.5v9H7z"></path></svg></button>`
 }
+
+// La barre radio et ses deux conteneurs, comme dans index.html : la vue React
+// (#radio-bar-ui) et les <audio> du moteur (#radio-bar-audio), que React ne
+// possède pas. scripts/check-build.mjs exige exactement cette coque.
+export const RADIO_BAR = '<div id="radio-bar"><div id="radio-bar-ui"></div><div id="radio-bar-audio"></div></div>'
 
 // Les scripts délégués sur `document` (rien ne s'y attache à un élément) :
 // chargés sur TOUTES les pages qui portent la coque, React comprises
@@ -90,7 +95,7 @@ export function pageShell({ siteId, lang, head, cssHref, jsHref = null, body, la
       </div>
     </header>
 ${body}
-    ${jsHref ? '<div id="radio-bar"></div>' : ''}
+    ${jsHref ? RADIO_BAR : ''}
     ${DELEGATED_SCRIPTS.map((src) => `<script src="${src}" defer></script>`).join('')}
     ${beaconTag(siteId)}
   </body>

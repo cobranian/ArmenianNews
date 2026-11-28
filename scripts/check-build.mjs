@@ -25,7 +25,8 @@ import { cultureLangsBySlug, cultureAlternates } from './lib/culture-links.mjs'
 import { evenementComplet, evenementsAVenir } from '../src/agendaEvents.js'
 import { agendaGuardChecks } from './lib/agenda-guard.mjs'
 import { loadBriefs, briefLangHrefs, jsHrefFrom } from './lib/brief-pages.mjs'
-import { assetsOf } from '../src/softnavRules.js'
+import { appChunkOf, assetsOf } from '../src/softnavRules.js'
+import { entryCoupling, entryGraph } from './lib/entry-graph.mjs'
 import { cultureLangHrefs, rubricsOf } from './lib/culture-pages.mjs'
 import { agendaPaysAlternates } from './lib/site-meta.mjs'
 
@@ -120,18 +121,38 @@ let bad = 0
 // clic — dans les deux cas sans la moindre erreur visible. Rien ici ne dépend
 // du prérendu : le contrôle vaut aux deux stades (CI et poste de travail).
 const BUILD_JS = {}
+const APP_JS = {}
+const NEWS_STAMP = JSON.parse(await readFile(path.join(root, 'src/data/news.json'), 'utf-8')).generatedAt
 for (const site of Object.values(SITES)) {
   try {
-    BUILD_JS[site.id] = jsHrefFrom(await readFile(path.join(root, 'dist', site.id, 'index.html'), 'utf-8'))
+    const index = await readFile(path.join(root, 'dist', site.id, 'index.html'), 'utf-8')
+    BUILD_JS[site.id] = jsHrefFrom(index)
+    APP_JS[site.id] = appChunkOf(index)
+    if (!APP_JS[site.id]) throw new Error('morceau App (link[data-app]) introuvable')
   } catch (err) {
     console.error(`✗ dist/${site.id}/index.html — ${err.message}`)
     bad++
+    continue
   }
+  // L'entrée de la coque ne dépend pas des données (vite.config.js, preloadApp ;
+  // scripts/lib/entry-graph.mjs) : ni le nom du morceau App ni news.json dans
+  // son graphe. Sinon son hachage suit chaque instantané horaire — toutes les
+  // pages statiques redéployées chaque heure, et la première navigation après
+  // chaque déploiement rechargée (radio coupée). Aucun autre contrôle ne le voit.
+  const assets = path.join(root, 'dist', site.id, 'assets')
+  const graph = await entryGraph(path.basename(BUILD_JS[site.id]), (f) => readFile(path.join(assets, f), 'utf-8').catch(() => null))
+  const why = entryCoupling(graph, { appChunk: path.basename(APP_JS[site.id]), dataMarks: [NEWS_STAMP] })
+  for (const w of why) console.error(`✗ dist/${site.id} — entrée liée aux données : ${w}`)
+  bad += why.length
 }
+const RADIO_BAR_SHELL = /<div id="radio-bar">\s*<div id="radio-bar-ui"><\/div>\s*<div id="radio-bar-audio"><\/div>\s*<\/div>/
 function shellChecks(site, html) {
   return [
     ['html[data-softnav]', /<html\b[^>]*\sdata-softnav[\s>=]/.test(html)],
     ['un seul #radio-bar', (html.match(/id="radio-bar"/g) || []).length === 1],
+    // Les deux conteneurs, à l'intérieur : la vue React et les <audio> du
+    // moteur — un <audio> rangé sous une racine React peut en être retiré.
+    ['#radio-bar = #radio-bar-ui + #radio-bar-audio', RADIO_BAR_SHELL.test(html)],
     [`script module du build (${BUILD_JS[site.id]})`, !!BUILD_JS[site.id] && assetsOf(html).js === BUILD_JS[site.id]],
   ]
 }
@@ -241,7 +262,8 @@ for (const site of Object.values(SITES)) {
       ...shellChecks(site, html),
       // Le morceau App annoncé dans le <head> (plugin preloadApp, vite.config.js) :
       // sans lui l'hydratation attend un aller-retour de plus, sans erreur.
-      ['modulepreload du morceau App', /<link[^>]+rel="modulepreload"[^>]+\/assets\/mountApp-[^"]+\.js"/.test(html)],
+      // C'est aussi l'adresse d'où main.jsx et softnav chargent l'App (data-app).
+      [`morceau App du build (${APP_JS[site.id]})`, !!APP_JS[site.id] && appChunkOf(html) === APP_JS[site.id]],
       // Même mode d'échec pour la vérification Search Console : une page portant
       // le jeton de l'autre vitrine se déploie sans erreur et ne valide jamais.
       [

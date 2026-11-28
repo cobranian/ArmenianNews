@@ -499,6 +499,13 @@ pour lire chaque écart en clair (React n'avertit qu'une fois par page). Les
 prérendu ne doit plus y ajouter `is-visible`. **Le LCP « simulé » de Lighthouse (~10 s)
 est un artefact** de ce site — mesurez avec `--throttling-method=devtools`.
 
+**Le script d'entrée ne doit jamais nommer le morceau App** (il porte
+`news.json`). Un `import('./mountApp.js')` dans `main.jsx` changeait l'entrée à
+chaque instantané : 1 596 fichiers sur 2 053 du .ch redéployés chaque heure, et
+la première navigation après chaque déploiement rechargée, radio coupée — sans
+une erreur (mesuré le 28 nov. 2026). L'App se charge depuis `<link data-app>`
+(`preloadApp`, `vite.config.js`) ; `npm run check` garde le graphe de l'entrée.
+
 **La navigation est sans rechargement (`src/softnav.js`), et ses deux pièges
 ne se voient qu'au son.** Un clic interne charge la page en arrière-plan et
 échange le contenu sans toucher à `#radio-bar`. (1) **Une page hors coque

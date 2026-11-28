@@ -89,7 +89,7 @@ function fakeDoc() {
       created.push(el)
       return el
     },
-    getElementById: (id) => (id === 'radio-bar' ? { appendChild: (el) => appended.push(el) } : null),
+    getElementById: (id) => (id === 'radio-bar-audio' ? { appendChild: (el) => appended.push(el) } : null),
     querySelectorAll: (sel) => (sel === '[data-radio-toggle]' ? buttons : []),
   })
   return doc
@@ -148,7 +148,7 @@ test('état initial : celui du prérendu, rien de créé avant le premier appel'
   assert.equal(doc.created.length, 0)
 })
 
-test('deux éléments audio, créés une seule fois, attachés à #radio-bar', async () => {
+test('deux éléments audio, créés une seule fois, rangés dans #radio-bar-audio', async () => {
   const { engine, doc } = make()
   await engine.play()
   engine.pause()
@@ -329,6 +329,28 @@ test('le bouton de l’en-tête : un clic délégué bascule, l’état se refl�
   // Un clic ailleurs ne fait rien.
   doc.emit('click', { target: { closest: () => null } })
   assert.equal(engine.getState().playing, false)
+})
+
+test('le bouton de l’en-tête : reflété à la création du moteur et après chaque navigation sans rechargement', async () => {
+  // Un bouton déjà dans la page quand le moteur naît.
+  const doc = fakeDoc()
+  const win = fakeTarget()
+  const first = fakeButton()
+  doc.buttons.push(first)
+  const engine = createEngine({ doc, win, mediaSession: fakeMediaSession(), fetch: () => new Promise(() => {}), ua: DESKTOP, timers })
+  assert.equal(first.attrs['aria-pressed'], 'false')
+  await engine.play()
+  assert.equal(first.attrs['aria-pressed'], 'true')
+  // La navigation remplace l'en-tête : le bouton neuf n'a pas vu le
+  // changement d'état — `softnav` le rattrape.
+  doc.buttons.length = 0
+  const fresh = fakeButton()
+  doc.buttons.push(fresh)
+  assert.equal(fresh.attrs['aria-pressed'], undefined)
+  win.emit('softnav')
+  assert.equal(fresh.attrs['aria-pressed'], 'true')
+  assert.ok(fresh.classes.has('is-playing'))
+  assert.equal(doc.created.length, 2, 'aucun <audio> de plus')
 })
 
 test('getState est stable tant que rien ne change (useSyncExternalStore)', async () => {

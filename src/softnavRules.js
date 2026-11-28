@@ -34,6 +34,21 @@ export function assetsOf(html) {
   return { css: css ? css[1] : null, js: js ? js[1] : null }
 }
 
+// L'adresse du morceau App d'une page React : le <link rel="modulepreload"
+// data-app> que pose le plugin preloadApp (vite.config.js). L'entrée de la
+// coque ne l'importe jamais par son nom — ce nom change à chaque instantané
+// des données, et l'entrée changerait avec lui. null : pas d'App (page
+// statique) ou page d'un autre build.
+export function appChunkOf(html) {
+  for (const m of html.matchAll(/<link\b[^>]*>/gi)) {
+    const tag = m[0]
+    if (!/\sdata-app[\s=>]/.test(tag) || !/rel="modulepreload"/.test(tag)) continue
+    const href = tag.match(/href="([^"]+\.js)"/)
+    if (href) return href[1]
+  }
+  return null
+}
+
 // Même version du site ? Un déploiement entre deux clics change les hachages :
 // la page reçue chargerait une feuille que le document courant n'a pas, et
 // notre code ne serait plus le sien. Le moindre écart = rechargement complet.

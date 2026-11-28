@@ -100,9 +100,10 @@ export function Nav({ view = 'home' }) {
           {/* « Radio en direct » : AUCUN gestionnaire React. La radio permanente
               l'écoute par délégation sur document (même bouton, même attribut
               sur les pages statiques : scripts/lib/static-shell.mjs), et pose
-              aria-pressed quand elle joue — la CSS montre alors ⏸ au lieu de ▶.
+              aria-pressed (false au rendu) à chaque changement d'état et après
+              chaque navigation sans rechargement — la CSS montre ⏸ au lieu de ▶.
               Sous 960px, l'icône seule : le nom reste dans aria-label. */}
-          <button type="button" className="nav__radio" data-radio-toggle="" aria-label={radioLive} title={radioLive}>
+          <button type="button" className="nav__radio" data-radio-toggle="" aria-pressed="false" aria-label={radioLive} title={radioLive}>
             <span className="nav__radio-dot" aria-hidden="true" />
             <span className="nav__radio-label" aria-hidden="true">
               {radioLive}

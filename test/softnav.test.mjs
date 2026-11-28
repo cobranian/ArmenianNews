@@ -9,7 +9,7 @@
 // jamais une page cassée.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { eligible, assetsOf, sameVersion, headPatch } from '../src/softnavRules.js'
+import { eligible, assetsOf, sameVersion, headPatch, appChunkOf } from '../src/softnavRules.js'
 import { pageShell } from '../scripts/lib/static-shell.mjs'
 import { notFoundHtml } from '../scripts/lib/not-found.mjs'
 import { beaconTag } from '../scripts/lib/site-meta.mjs'
@@ -70,6 +70,26 @@ test('softnav : versions différentes ⇒ rechargement', () => {
   assert.equal(sameVersion(page('a', 'b'), '<html><head><link rel="stylesheet" href="/assets/index-a.css"></head></html>'), false)
 })
 
+// Le morceau App porte news.json : son nom change à chaque instantané. Il ne
+// fait pas la version du site — sinon chaque déploiement horaire ferait
+// recharger la première navigation (radio coupée) — et l'App de la page
+// reçue se charge depuis SA balise data-app.
+const reactPage = (js, app) =>
+  page('a', js).replace('</head>', `<link rel="modulepreload" crossorigin href="/assets/i18n-s.js"><link rel="modulepreload" crossorigin href="/assets/mountApp-${app}.js" data-app></head>`)
+
+test("appChunkOf : l'adresse du morceau App, lue dans la page", () => {
+  assert.equal(appChunkOf(reactPage('b', 'v1')), '/assets/mountApp-v1.js')
+  assert.equal(appChunkOf('<link rel="modulepreload" data-app="" href="/assets/mountApp-x.js">'), '/assets/mountApp-x.js', 'attribut sérialisé par le DOM')
+  assert.equal(appChunkOf(page('a', 'b')), null, 'page statique')
+  assert.equal(appChunkOf('<link rel="modulepreload" href="/assets/mountApp-x.js">'), null, 'sans data-app')
+  assert.equal(appChunkOf('<link rel="stylesheet" data-app href="/assets/x.js">'), null, 'pas un modulepreload')
+})
+
+test("softnav : un nouvel instantané des données n'est pas une autre version", () => {
+  assert.equal(sameVersion(reactPage('b', 'v1'), reactPage('b', 'v2')), true, 'seul le morceau App diffère')
+  assert.equal(sameVersion(reactPage('b', 'v1'), reactPage('z', 'v1')), false, 'la coque a changé')
+})
+
 const head = (canon, alts, extra = '') => `<!doctype html><html lang="${alts}"><head>
 <meta charset="UTF-8" />
 <meta name="theme-color" content="#100f0d" />
@@ -125,6 +145,8 @@ test('pageShell : la coque de la navigation douce', () => {
   const html = shell()
   assert.match(html, /<html lang="fr" data-softnav>/)
   assert.equal(html.match(/id="radio-bar"/g)?.length, 1)
+  // La vue React et les <audio> du moteur, chacun son conteneur.
+  assert.ok(html.includes('<div id="radio-bar"><div id="radio-bar-ui"></div><div id="radio-bar-audio"></div></div>'))
   assert.ok(html.includes('<script type="module" crossorigin src="/assets/index-bbb.js"></script>'))
   assert.deepEqual(assetsOf(html), { css: '/assets/index-aaa.css', js: '/assets/index-bbb.js' })
   // Les deux scripts délégués sur document, sur TOUTES les pages : ils doivent
@@ -261,14 +283,19 @@ function fakeBrowser(start = `${H}/`) {
   // `gate` : l'attente de swap avant de toucher au document (le démontage de
   // l'App précédente, dans le vrai swap). `honorAlive: false` imite un swap qui
   // ne relirait pas alive() après cette attente.
-  const ctl = { gate: null, honorAlive: true }
-  const swap = async ({ url, html, alive, commit }) => {
+  // `stall` : 'before' / 'after' — une attente qui ne se résout JAMAIS (le
+  // démontage, le montage de l'App), bornée par within() comme dans le vrai.
+  const ctl = { gate: null, honorAlive: true, stall: null }
+  const never = () => new Promise(() => {})
+  const swap = async ({ url, html, alive, commit, within }) => {
     if (ctl.gate) await ctl.gate
+    if (ctl.stall === 'before') await within(never())
     if (ctl.honorAlive && alive && !alive()) return
     doc.title = html.match(/<title>([^<]*)<\/title>/)?.[1] ?? doc.title
     commit()
     shown.url = url
     shown.swaps.push(url)
+    if (ctl.stall === 'after') await within(never())
   }
   return {
     location, history, entries, go, fetch, calls, timers: fakeTimers, fire, shown, assigned, titles, swap, doc, ctl,
@@ -352,6 +379,54 @@ test('createSoftnav : un chargement qui ne répond jamais finit en navigation cl
   await q
   assert.equal(b.shown.url, `${H}/radio/`)
   assert.ok(FETCH_TIMEOUT_MS >= 3000 && FETCH_TIMEOUT_MS <= 15000)
+})
+
+test('createSoftnav : un démontage qui ne finit jamais, avant commit ⇒ navigation classique, rien n’a bougé', async () => {
+  const b = fakeBrowser()
+  const nav = softnavOn(b)
+  b.ctl.stall = 'before'
+  const p = nav.navigate(`${H}/culture/`)
+  b.calls[0].respond()
+  await settle()
+  assert.deepEqual(b.assigned, [], 'pas avant le délai')
+  b.fire()
+  await p
+  assert.deepEqual(b.assigned, [`${H}/culture/`])
+  assert.equal(b.location.href, `${H}/`, 'historique intact')
+  assert.equal(b.shown.swaps.length, 0)
+  // La file n'est pas bloquée.
+  b.ctl.stall = null
+  const q = nav.navigate(`${H}/radio/`)
+  b.calls[1].respond()
+  await q
+  assert.equal(b.shown.url, `${H}/radio/`)
+})
+
+test('createSoftnav : un montage qui ne finit jamais, après commit ⇒ la page visée rechargée', async () => {
+  const b = fakeBrowser()
+  const nav = softnavOn(b)
+  b.ctl.stall = 'after'
+  const p = nav.navigate(`${H}/culture/`)
+  b.calls[0].respond()
+  await settle()
+  assert.equal(b.location.href, `${H}/culture/`, 'commit fait')
+  assert.deepEqual(b.assigned, [])
+  b.fire()
+  await p
+  assert.deepEqual(b.assigned, [`${H}/culture/`])
+  // Retour aussi : une attente bornée, puis assign de l'URL de l'entrée.
+  const b2 = fakeBrowser(`${H}/w/`)
+  const nav2 = softnavOn(b2)
+  const r = nav2.navigate(`${H}/x/`)
+  b2.calls[0].respond()
+  await r
+  b2.ctl.stall = 'before'
+  const back = nav2.popstate(b2.go(-1))
+  b2.calls[1].respond()
+  await settle()
+  b2.fire()
+  await back
+  assert.deepEqual(b2.assigned, [`${H}/w/`])
 })
 
 test('createSoftnav : un clic plus récent abandonne le précédent', async () => {

@@ -4,6 +4,7 @@ import { LanguageProvider } from './i18n.jsx'
 import { RadioBar } from './components/RadioBar.jsx'
 import { PRERENDERING } from './renderClock.js'
 import { startSoftnav } from './softnav.js'
+import { appChunkOf } from './softnavRules.js'
 import './styles/global.css'
 
 // La COQUE de toutes les pages qui portent html[data-softnav] — les vues React
@@ -11,7 +12,17 @@ import './styles/global.css'
 // la navigation sans rechargement, et l'application React quand la page a un
 // #root. L'App vit dans un morceau à part (src/mountApp.js), chargé seulement
 // là où il sert.
-const loadApp = () => import('./mountApp.js')
+//
+// JAMAIS import('./mountApp.js') ici : ce morceau porte news.json, son nom
+// haché change à chaque instantané, et l'écrire dans l'entrée ferait changer
+// l'entrée avec lui — toutes les pages statiques à chaque déploiement, et
+// sameVersion en échec à la première navigation qui suit (voir preloadApp,
+// vite.config.js). Son adresse se lit dans la page : la balise data-app du
+// document, ou celle de la page reçue par la navigation sans rechargement.
+// `npm run dev` n'a pas de balise : le module source.
+const DEV_APP = import.meta.env.DEV ? `${import.meta.env.BASE_URL}src/mountApp.js` : null
+const loadApp = (href = appChunkOf(document.head.innerHTML) ?? DEV_APP) =>
+  href ? import(/* @vite-ignore */ new URL(href, location.href).href) : Promise.reject(new Error('morceau App introuvable dans la page'))
 const root = document.getElementById('root')
 
 // Une page prérendue (npm run prerender) arrive avec son HTML : React le
@@ -46,14 +57,16 @@ if (PRERENDERING) {
         })
     : null
 
-  // La barre radio permanente : une SECONDE racine, dans #radio-bar, hors de
-  // #root. Jamais prérendue ni hydratée — createRoot, côté client seulement.
-  // Le moteur radio qu'elle construit attache ses deux <audio> sous
-  // #radio-bar : la navigation sans rechargement n'y touche jamais, ils
-  // survivent donc à tout ce qui arrive à la page.
+  // La barre radio permanente : une SECONDE racine, dans #radio-bar-ui (sous
+  // #radio-bar, hors de #root). Jamais prérendue ni hydratée — createRoot, côté
+  // client seulement. Le moteur radio qu'elle construit range ses deux <audio>
+  // dans #radio-bar-audio, à côté, que React ne possède pas : la navigation
+  // sans rechargement ne touche jamais #radio-bar, ils survivent donc à tout ce
+  // qui arrive à la page.
   const bar = document.getElementById('radio-bar')
-  if (bar) {
-    ReactDOM.createRoot(bar).render(
+  const barUi = document.getElementById('radio-bar-ui')
+  if (bar && barUi) {
+    ReactDOM.createRoot(barUi).render(
       <React.StrictMode>
         <LanguageProvider>
           <RadioBar />
@@ -64,10 +77,12 @@ if (PRERENDERING) {
 
   // La navigation sans rechargement : seulement sur une page qui porte la
   // coque entière (data-softnav ET #radio-bar).
-  if (bar && document.documentElement.hasAttribute('data-softnav')) {
+  if (bar && barUi && document.documentElement.hasAttribute('data-softnav')) {
     startSoftnav({
       app,
-      mount: (el) => loadApp().then(({ mount }) => mount(el)),
+      // L'App de la page REÇUE (son morceau, lu dans son HTML) : après un
+      // instantané, c'est le morceau neuf, sur les mêmes React, i18n et moteur.
+      mount: (el, href) => loadApp(href ?? DEV_APP).then(({ mount }) => mount(el)),
     })
   }
 }

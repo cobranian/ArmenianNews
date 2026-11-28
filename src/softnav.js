@@ -29,7 +29,7 @@
 // moment-là — d'où le titre posé AVANT pushState, et dès le popstate quand la
 // page est en cache. Un envoi manuel compterait double. Le beacon Cloudflare
 // suit l'historique grâce à `"spa": true` (beaconTag, scripts/lib/site-meta.mjs).
-import { assetsOf, eligible, headPatch, sameVersion } from './softnavRules.js'
+import { appChunkOf, assetsOf, eligible, headPatch, sameVersion } from './softnavRules.js'
 import { videoHistoryBusy } from './videoSession.js'
 
 // Au-delà, le réseau est jugé perdu : navigation classique, que le navigateur
@@ -70,12 +70,19 @@ export function createPageCache({ max = CACHE_MAX, ttl = CACHE_TTL_MS, now = Dat
   }
 }
 
-// L'orchestration. `swap({url, html, y, alive, commit})` fait l'échange DOM et
+// L'orchestration. `swap({url, html, y, alive, commit, within})` fait l'échange DOM et
 // appelle `commit()` à l'instant où l'historique doit changer (titre posé, App
 // pas encore montée). `alive()` dit si l'échange est toujours voulu : swap le
 // relit APRÈS sa dernière attente (le démontage de l'App précédente) et AVANT
 // de toucher au document — un Retour ou un clic arrivé pendant cette attente
 // ne doit pas voir son URL recouverte par le contenu d'une autre page.
+//
+// `within(p)` borne chacune de ses attentes (le démontage de l'App, son
+// montage) au même délai que le chargement : sans borne, une promesse qui ne
+// se résout jamais bloquerait la file des échanges, donc toute navigation
+// suivante. Le délai dépassé lève Fallback : avant commit(), rien n'a bougé ;
+// après, l'URL est déjà celle de la page visée — dans les deux cas la
+// navigation classique (assign) la recharge entière.
 //
 // Les CHARGEMENTS sont concurrents : chaque navigation abandonne la précédente
 // (AbortController) et porte son délai. Seuls les ÉCHANGES passent un par un,
@@ -154,6 +161,15 @@ export function createSoftnav({
     return page
   }
 
+  // Une attente bornée par le délai de navigation.
+  function within(p) {
+    let timer
+    const timeout = new Promise((_, reject) => {
+      timer = timers.setTimeout(() => reject(new Fallback('délai dépassé')), timeoutMs)
+    })
+    return Promise.race([p, timeout]).finally(() => timers.clearTimeout(timer))
+  }
+
   async function fetchPage(url, ctrl) {
     let timer
     const timeout = new Promise((_, reject) => {
@@ -186,6 +202,7 @@ export function createSoftnav({
       html,
       y,
       alive,
+      within,
       commit: () => {
         committed = true
         doCommit()
@@ -271,18 +288,22 @@ export function startSoftnav({ app = null, mount }) {
 
   // L'échange DOM. Tout ce qui peut refuser la page le fait AVANT de toucher
   // au document.
-  async function swap({ url, html, y, alive = () => true, commit }) {
+  async function swap({ url, html, y, alive = () => true, commit, within = (p) => p }) {
     const doc = new DOMParser().parseFromString(html, 'text/html')
     if (!doc.documentElement.hasAttribute('data-softnav')) throw new Fallback('page sans data-softnav')
     if (!sameVersion(ASSETS, html)) throw new Fallback('autre version du site')
+    // #radio-bar est gardé ENTIER : la vue React (#radio-bar-ui) et les
+    // <audio> du moteur (#radio-bar-audio) traversent l'échange.
     const bar = document.getElementById('radio-bar')
     if (!bar || bar.parentNode !== document.body) throw new Fallback('#radio-bar introuvable')
+    if (!bar.querySelector('#radio-bar-audio')) throw new Fallback('#radio-bar-audio introuvable')
 
     // 2. L'App démontée, s'il y en a une. Son montage peut être encore en
     // cours : on l'attend, PUIS on vérifie que l'échange est toujours voulu —
     // c'est la dernière attente avant de toucher au document ; tout ce qui
-    // suit, jusqu'à commit(), est synchrone. Abandonné ici, rien n'a bougé.
-    const u = unmount ? await unmount.catch(() => null) : null
+    // suit, jusqu'à commit(), est synchrone. Abandonné ici, rien n'a bougé —
+    // y compris si cette attente dépasse le délai (Fallback, puis assign).
+    const u = unmount ? await within(unmount.catch(() => null)) : null
     if (!alive()) return
     unmount = null
     u?.()
@@ -320,11 +341,14 @@ export function startSoftnav({ app = null, mount }) {
     commit()
 
     // 6. L'App, si la page en a une : montée APRÈS l'historique, pour que
-    // langue, vue et rubrique se lisent dans la nouvelle URL.
+    // langue, vue et rubrique se lisent dans la nouvelle URL. Le morceau App
+    // est celui de la page REÇUE (sa balise data-app) : après un instantané
+    // des données, le neuf. Un montage qui échoue ou dépasse le délai :
+    // l'historique a déjà changé, la navigation classique recharge la page.
     const el = document.getElementById('root')
     if (el) {
-      unmount = mount(el)
-      await unmount
+      unmount = mount(el, appChunkOf(html))
+      await within(unmount)
     }
     // La barre radio change de langue avec la page (LanguageProvider écoute).
     dispatchEvent(new Event('softnav'))

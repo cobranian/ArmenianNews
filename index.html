@@ -84,8 +84,12 @@
   <body>
     <div id="root"></div>
     <!-- La barre radio permanente (src/main.jsx, src/components/RadioBar.jsx) :
-         hors de #root, jamais prérendue, et ses <audio> n'en sortent jamais. -->
-    <div id="radio-bar"></div>
+         hors de #root, jamais prérendue. Deux conteneurs : #radio-bar-ui, que
+         possède la racine React de la barre, et #radio-bar-audio, où le moteur
+         (src/radio/engine.js) range ses deux <audio> — jamais dans un nœud que
+         React possède. La navigation sans rechargement garde #radio-bar
+         entier. -->
+    <div id="radio-bar"><div id="radio-bar-ui"></div><div id="radio-bar-audio"></div></div>
     <!-- set saved day/night theme before paint to avoid a flash -->
     <script src="/theme-init.js"></script>
     <script type="module" src="/src/main.jsx"></script>

@@ -16,8 +16,10 @@
  *   5. clic sur un article Culture (statique) ;
  *   6. Retour jusqu'à l'accueil.
  * À chaque étape : le MÊME <audio> (marqué par dataset.id), en lecture, son
- * currentTime croissant, le même document (performance.timeOrigin), le titre
- * et <html lang> de la page sur disque, aucune erreur console, aucun
+ * currentTime croissant, rangé dans #radio-bar-audio (hors de la racine React
+ * de la barre), le bouton « Radio en direct » de l'en-tête NEUF en
+ * aria-pressed="true" (l'en-tête est remplacé à chaque échange), le même
+ * document (performance.timeOrigin), le titre et <html lang> de la page sur disque, aucune erreur console, aucun
  * « [softnav] navigation classique » ; au Retour, la position de défilement
  * rendue à ±5 px.
  * Puis : changement de langue sur la même vitrine (la radio continue) ; en
@@ -25,7 +27,10 @@
  * chargement qui ne répond jamais finit en navigation classique après le
  * délai. Enfin un FAUX DÉPLOIEMENT : une copie de dist/<site> dans un dossier
  * temporaire, où une page porte une autre feuille CSS — le clic vers elle doit
- * recharger (nouveau document).
+ * recharger (nouveau document) ; et un FAUX INSTANTANÉ : la même page n'y
+ * change que de morceau App (ce que fait un déploiement horaire des données)
+ * — le clic doit rester une navigation douce, radio en lecture, l'App montée
+ * depuis le morceau neuf.
  *
  * Aucun réseau : les flux radio sont remplacés par un WAV muet servi par le
  * script (interception Puppeteer des requêtes média), et toute requête hors du
@@ -178,10 +183,13 @@ async function openTab(origin, viewport) {
 
 const snapshot = (tab) =>
   tab.evaluate(() => {
-    const a = [...document.querySelectorAll('#radio-bar audio')].find((x) => x.dataset.id === 'softnav-probe')
+    const a = [...document.querySelectorAll('#radio-bar-audio audio')].find((x) => x.dataset.id === 'softnav-probe')
+    const toggles = document.querySelectorAll('[data-radio-toggle]')
     return {
       origin: performance.timeOrigin,
-      found: !!a && a.isConnected,
+      found: !!a && a.isConnected && a.parentElement.id === 'radio-bar-audio',
+      toggles: toggles.length,
+      pressed: [...toggles].filter((b) => b.getAttribute('aria-pressed') === 'true').length,
       paused: a ? a.paused : null,
       t: a ? a.currentTime : null,
       bars: document.querySelectorAll('#radio-bar').length,
@@ -220,8 +228,9 @@ async function stepOk(tab, state, label, exp, before) {
   const log = await tab.evaluate(() => (window.__radioLog ?? []).splice(0))
   if (s.paused || !s.found) for (const l of log) console.error(`      ${l}`)
   ok(
-    s.origin === before.origin && s.found && !s.paused && s.t > before.t && s.bars === 1 && s.title === exp.title && s.lang === exp.lang && !warn.length && !errs.length,
+    s.origin === before.origin && s.found && !s.paused && s.t > before.t && s.bars === 1 && s.toggles >= 1 && s.pressed === s.toggles && s.title === exp.title && s.lang === exp.lang && !warn.length && !errs.length,
     `${label} — radio ${s.found ? (s.paused ? 'EN PAUSE' : 'en lecture') : 'PERDUE'} (t ${before.t?.toFixed(1)} → ${s.t?.toFixed(1)})` +
+      `, bouton de l'en-tête ${s.pressed}/${s.toggles} en aria-pressed="true"` +
       `${s.origin === before.origin ? '' : ', DOCUMENT RECHARGÉ'}` +
       `${s.title === exp.title ? '' : `, titre « ${s.title} » ≠ « ${exp.title} »`}` +
       `${s.lang === exp.lang ? '' : `, lang ${s.lang} ≠ ${exp.lang}`}` +
@@ -260,7 +269,7 @@ async function scenario(site, origin, dir, width) {
     const playing = await tab
       .waitForFunction(
         () => {
-          const a = [...document.querySelectorAll('#radio-bar audio')].find((x) => !x.paused && x.currentTime > 0.3)
+          const a = [...document.querySelectorAll('#radio-bar-audio audio')].find((x) => !x.paused && x.currentTime > 0.3)
           if (a) a.dataset.id = 'softnav-probe'
           return !!a
         },
@@ -440,6 +449,63 @@ async function fakeDeploy(site, width) {
   }
 }
 
+// Le faux INSTANTANÉ : le déploiement horaire ne change que les données, donc
+// que le morceau App (il porte news.json) — la page de rubrique d'une copie de
+// dist/<site> annonce un morceau App renommé. Le clic doit rester une
+// navigation douce (un seul document, radio en lecture), et monter l'App
+// depuis le morceau de la page REÇUE, sur les mêmes morceaux partagés.
+async function fakeSnapshot(site, width) {
+  const lang = primaryLang(site.id)
+  const tmp = mkdtempSync(path.join(os.tmpdir(), `softnav-snap-${site.id}-`))
+  const dir = path.join(tmp, site.id)
+  cpSync(path.join(root, 'dist', site.id), dir, { recursive: true })
+  const rub = newsPath(lang, 'politique')
+  const file = path.join(dir, rub, 'index.html')
+  const html = readFileSync(file, 'utf8')
+  const app = html.match(/<link[^>]+href="(\/assets\/mountApp-[^"]+\.js)"[^>]*data-app/)?.[1]
+  const served = await serve(dir, 4180)
+  try {
+    if (!ok(!!app, `faux instantané : morceau App (data-app) trouvé dans ${rub}`)) return
+    const next = app.replace(/\.js$/, '-snap.js')
+    cpSync(path.join(dir, app), path.join(dir, next))
+    writeFileSync(file, html.replaceAll(app, next))
+    const { ctx, tab, state } = await openTab(served.origin, width.viewport)
+    try {
+      await tab.goto(served.origin + langPath(site.id, lang), { waitUntil: 'networkidle0' })
+      await tab.waitForSelector('.rbar__play', { timeout: 10000 })
+      await tab.click('.rbar__play')
+      const playing = await tab
+        .waitForFunction(() => [...document.querySelectorAll('#radio-bar-audio audio')].some((x) => !x.paused && x.currentTime > 0.3), { timeout: 15000 })
+        .then(() => true, () => false)
+      const o = await tab.evaluate(() => performance.timeOrigin)
+      ok(playing && (await clickHref(tab, rub)), `faux instantané : radio en lecture, lien vers ${rub}`)
+      const mounted = await tab
+        .waitForFunction((p) => location.pathname === p && !!document.querySelector('#root [data-view="news"]'), { timeout: 15000 }, rub)
+        .then(() => true, () => false)
+      await new Promise((r) => setTimeout(r, 600))
+      const s = await tab.evaluate(
+        (n) => ({
+          origin: performance.timeOrigin,
+          loaded: performance.getEntriesByType('resource').some((e) => e.name.endsWith(n)),
+          playing: [...document.querySelectorAll('#radio-bar-audio audio')].some((x) => !x.paused),
+        }),
+        next,
+      )
+      const warn = state.softnavWarnings.splice(0)
+      const errs = state.errors.splice(0)
+      ok(
+        mounted && s.origin === o && state.docs === 1 && s.loaded && s.playing && !warn.length && !errs.length,
+        `faux instantané : navigation douce (${state.docs} document${state.docs > 1 ? 's' : ''}, morceau ${s.loaded ? 'neuf chargé' : 'NEUF NON CHARGÉ'}, radio ${s.playing ? 'en lecture' : 'COUPÉE'}${warn.length ? `, ${warn.join(' | ')}` : ''}${errs.length ? `, erreurs : ${errs.slice(0, 3).join(' | ')}` : ''})`,
+      )
+    } finally {
+      await ctx.close().catch(() => {})
+    }
+  } finally {
+    await served.close()
+    rmSync(tmp, { recursive: true, force: true })
+  }
+}
+
 try {
   for (const site of Object.values(SITES)) {
     const dir = path.join(root, 'dist', site.id)
@@ -454,6 +520,8 @@ try {
     }
     console.log(`\n${site.id} — faux déploiement`)
     await fakeDeploy(site, WIDTHS[0])
+    console.log(`\n${site.id} — faux instantané des données`)
+    await fakeSnapshot(site, WIDTHS[0])
   }
 } finally {
   await browser.close()

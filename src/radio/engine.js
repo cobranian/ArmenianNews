@@ -7,7 +7,8 @@ import { NOW_PLAYING_URL, POLL_MS, songFrom } from '../nowPlaying.js'
  * Jusqu'ici la lecture vivait dans le composant Radio.jsx, donc dans l'arbre
  * de la page : quitter la page (ou démonter le composant) coupait le flux. Le
  * moteur la sort de React. Les deux éléments audio sont créés au premier
- * appel, attachés sous #radio-bar (hors de #root, que l'hydratation possède),
+ * appel, rangés dans #radio-bar-audio (sous #radio-bar, hors de #root que
+ * possède l'hydratation, et hors de #radio-bar-ui que possède la barre React),
  * et JAMAIS détruits — un MediaElementSource ne se crée qu'une fois par
  * élément : refaire l'élément perdrait le graphe du spectre.
  *
@@ -218,7 +219,9 @@ export function createEngine({
   // --- Éléments audio (créés au premier appel, jamais détruits) -----------
   function ensureEls() {
     if (cors) return
-    const host = doc.getElementById('radio-bar') || doc.body
+    // Un conteneur que React ne possède pas : un nœud ajouté sous une racine
+    // React peut être retiré par elle au prochain rendu.
+    const host = doc.getElementById('radio-bar-audio') || doc.body
     // CORS element: crossOrigin lets the analyser read the stream (spectrum)
     cors = doc.createElement('audio')
     cors.crossOrigin = 'anonymous'
@@ -724,6 +727,12 @@ export function createEngine({
   }
 
   poseActions()
+  // Les boutons de l'en-tête que ne voit aucun changement d'état : ceux déjà
+  // dans la page à la création du moteur, et ceux d'une page arrivée par la
+  // navigation sans rechargement (src/softnav.js émet `softnav` une fois l'App
+  // montée) — sans quoi l'en-tête neuf montre ▶ pendant que la radio joue.
+  reflect()
+  win?.addEventListener('softnav', reflect)
   win?.addEventListener('radio:duck', (e) => api.duck(e?.detail || 'video'))
   win?.addEventListener('radio:unduck', (e) => api.unduck(e?.detail || 'video'))
   doc?.addEventListener('click', (e) => {
