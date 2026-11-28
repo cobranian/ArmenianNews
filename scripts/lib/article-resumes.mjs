@@ -12,7 +12,7 @@ import { strayWords, allowedWords, frenchWords } from './brief-script.mjs'
 import { ENDPOINT } from './classify-rubrics.mjs'
 import { LANG_NAMES, parseResumeReply, sourceHash, resumeModels } from './agenda-resumes.mjs'
 import { extractArticleText, fetchArticle, isNoResumeUrl } from './article-text.mjs'
-import { TAB_ORDER, feedFor, SOURCE_NAMES } from '../../src/newsLangs.js'
+import { TAB_ORDER, EXTRA_FEEDS, feedFor, SOURCE_NAMES } from '../../src/newsLangs.js'
 import { rubricOf } from '../../src/rubrics.js'
 
 export const ARCHIVE_DAYS = 30
@@ -142,11 +142,12 @@ export async function writeArchive(dir, archive, now = new Date()) {
 
 // Un article français est résumé aussi en allemand et en italien (CONTENT_LANG),
 // et, par décision du 28 nov. 2026, ceux de l'édition anglaise des sources de
-// DE_IT_SOURCES_EN : /de/ et /it/ n'ont que 4 articles Armenpress français par
+// EXTRA_FEEDS (src/newsLangs.js) : /de/ et /it/ n'ont que 4 articles Armenpress français par
 // jour contre ~23 en anglais. Même appel au modèle, deux langues de plus.
-export const DE_IT_SOURCES_EN = ['armenpress']
+// Une édition est résumée pour de/it dès que EXTRA_FEEDS de l'une des deux la lit.
+const extraEditions = ['de', 'it'].flatMap((l) => EXTRA_FEEDS[l] ?? [])
 export const summaryLangs = (lang, source) =>
-  lang === 'fr' || (lang === 'en' && DE_IT_SOURCES_EN.includes(source)) ? [lang, 'de', 'it'] : [lang]
+  lang === 'fr' || extraEditions.some(([s, l]) => s === source && l === lang) ? [lang, 'de', 'it'] : [lang]
 
 const missingLangs = (a, entry) => summaryLangs(a.lang, a.source).filter((l) => !entry?.resumes?.[l])
 

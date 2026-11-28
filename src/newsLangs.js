@@ -89,6 +89,16 @@ export const CONTENT_LANG = { de: 'fr', it: 'fr' }
 TAB_ORDER.de = TAB_ORDER.fr
 TAB_ORDER.it = TAB_ORDER.fr
 
+// Des éditions SUPPLÉMENTAIRES qu'une langue lit en plus de son fil : /de/ et
+// /it/ n'ont que 4 articles Armenpress français par jour contre ~23 en
+// anglais. [source, langue de l'édition]. Décide de trois choses : le fil de
+// l'accueil (newsFeed.js), les langues de résumé des articles et ce
+// que le bundle du .ch embarque (lightData).
+export const EXTRA_FEEDS = {
+  de: [['armenpress', 'en']],
+  it: [['armenpress', 'en']],
+}
+
 // La langue dans laquelle le CONTENU est lu pour une langue d'interface.
 export function contentLang(lang) {
   return CONTENT_LANG[lang] ?? lang

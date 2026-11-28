@@ -73,10 +73,19 @@ test('le plugin lightData est branché dans vite.config.js sur les deux fichiers
   assert.match(src, /plugins:\s*\[[^\]]*lightData\(\)/)
 })
 
-test('newsForLangs : le .ch servi en fr/de/it embarque exactement le news.json du .ch seul', () => {
+test('newsForLangs : le .ch embarque le fr seul, plus Armenpress en (EXTRA_FEEDS)', () => {
   const news = JSON.parse(lire('../src/data/news.json'))
-  assert.equal(
-    JSON.stringify(newsForLangs(news, ['fr', 'de', 'it'], TAB_ORDER)),
-    JSON.stringify(newsForLangs(news, ['fr'], TAB_ORDER)),
-  )
+  const extra = [['armenpress', 'en']]
+  const ch = newsForLangs(news, ['fr'], TAB_ORDER, extra)
+  assert.deepEqual(Object.keys(ch.armenpress).sort(), ['en', 'fr'])
+  // Rien d'autre que cette édition en plus.
+  const { armenpress: a, ...reste } = ch
+  const { armenpress: b, ...resteSeul } = newsForLangs(news, ['fr'], TAB_ORDER)
+  assert.equal(JSON.stringify(reste), JSON.stringify(resteSeul))
+  assert.equal(JSON.stringify(a.fr), JSON.stringify(b.fr))
+})
+
+test('newsForLangs : sans extra, comportement inchangé', () => {
+  assert.deepEqual(newsForLangs(NEWS, ['fr'], TAB, []), newsForLangs(NEWS, ['fr'], TAB))
+  assert.deepEqual(newsForLangs(NEWS, ['fr'], TAB, [['armenpress', 'en']]).armenpress, { fr: [1], en: [2] })
 })

@@ -377,6 +377,85 @@ export function pathFor(lang, view = 'home') {
   return urlFor(lang, view).slice(host.length)
 }
 
+// La vue « actualités » (fil complet, sous-pages de rubrique, pages résumé).
+// Table À PART, hors de VIEWS, tant que la vue n'a pas sa route, son VIEW_SEO,
+// son SANS_AGENDA, son lien de pied de page, sa 404 et son llms : poser
+// VIEWS.news = { slugs: NEWS_SLUGS } est l'affaire de la tâche qui les apporte.
+// Même règles de slug que VIEWS : latin, slash final.
+export const NEWS_SLUGS = {
+  fr: 'actualites/',
+  de: 'nachrichten/',
+  it: 'notizie/',
+  en: 'news/',
+  es: 'noticias/',
+  hy: 'news/',
+  ru: 'news/',
+}
+
+// Le slug de chaque rubrique commune (src/rubrics.js), par langue. Aucun ne
+// peut avoir la forme d'un id d'article (10 caractères [0-9a-z]) : la page
+// résumé d'un article vit au même niveau que les sous-pages de rubrique.
+const RUBRIC_SLUGS_EN = {
+  armenie: 'armenia/', politique: 'politics/', economie: 'economy/', monde: 'world/',
+  societe: 'society/', diaspora: 'diaspora/', culture: 'culture/', sports: 'sports/', opinion: 'opinion/',
+}
+export const NEWS_RUBRIC_SLUGS = {
+  fr: {
+    armenie: 'armenie/', politique: 'politique/', economie: 'economie/', monde: 'monde/',
+    societe: 'societe/', diaspora: 'diaspora/', culture: 'culture/', sports: 'sports/', opinion: 'opinion/',
+  },
+  de: {
+    armenie: 'armenien/', politique: 'politik/', economie: 'wirtschaft/', monde: 'welt/',
+    societe: 'gesellschaft/', diaspora: 'diaspora/', culture: 'kultur/', sports: 'sport/', opinion: 'meinung/',
+  },
+  it: {
+    armenie: 'armenia/', politique: 'politica/', economie: 'economia/', monde: 'mondo/',
+    societe: 'societa/', diaspora: 'diaspora/', culture: 'cultura/', sports: 'sport/', opinion: 'opinione/',
+  },
+  en: RUBRIC_SLUGS_EN,
+  hy: RUBRIC_SLUGS_EN,
+  ru: RUBRIC_SLUGS_EN,
+  es: {
+    armenie: 'armenia/', politique: 'politica/', economie: 'economia/', monde: 'mundo/',
+    societe: 'sociedad/', diaspora: 'diaspora/', culture: 'cultura/', sports: 'deportes/', opinion: 'opinion/',
+  },
+}
+
+export function newsUrl(lang, rubric = null) {
+  const slug = NEWS_SLUGS[lang]
+  if (!slug) throw new Error(`pas de vue actualités en ${lang}`)
+  if (rubric === null) return LANG_URL[lang] + slug
+  const sub = NEWS_RUBRIC_SLUGS[lang]?.[rubric]
+  if (!sub) throw new Error(`rubrique inconnue : ${rubric}`)
+  return LANG_URL[lang] + slug + sub
+}
+
+export function newsPath(lang, rubric = null) {
+  return newsUrl(lang, rubric).slice(SITES[siteOf(lang)].host.length)
+}
+
+// La page résumé d'un article : `newsPath(lang) + id + '/'`.
+export function articleUrl(lang, id) {
+  return newsUrl(lang) + `${id}/`
+}
+
+export function articlePath(lang, id) {
+  return articleUrl(lang, id).slice(SITES[siteOf(lang)].host.length)
+}
+
+// La rubrique qu'un chemin désigne comme sous-page de la vue actualités, ou
+// null (accueil, vue elle-même, page résumé, autre vue).
+export function newsRubricFromPath(siteId, pathname) {
+  const lang = langFromPath(siteId, pathname)
+  const norm = pathname.endsWith('/') ? pathname : `${pathname}/`
+  const rest = norm.slice(langPath(siteId, lang).length)
+  const slug = NEWS_SLUGS[lang]
+  if (!slug || !rest.startsWith(slug)) return null
+  const sub = rest.slice(slug.length)
+  const hit = Object.entries(NEWS_RUBRIC_SLUGS[lang] ?? {}).find(([, v]) => v === sub)
+  return hit ? hit[0] : null
+}
+
 // La brève quotidienne (scripts/lib/brief-pages.mjs). Ce n'est PAS une vue :
 // pas de route React, pas de prérendu — des HTML statiques écrits au build,
 // une page par jour et par langue. D'où une table à part, mais les mêmes
