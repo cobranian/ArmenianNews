@@ -34,7 +34,17 @@ if (PRERENDERING) {
   // qu'hydrateRoot attend. Ni barre radio ni navigation : on ne cuit que #root.
   loadApp().then(({ prerender }) => prerender(root))
 } else {
-  const app = root ? loadApp().then(({ mount }) => mount(root, { hydrate: root.hasChildNodes() })) : null
+  // Un morceau App qui ne se charge pas (réseau coupé, déploiement entre deux
+  // requêtes) laisse la page prérendue lisible : on le dit, sans rejet non
+  // traité. La navigation suivante retentera le chargement.
+  const app = root
+    ? loadApp()
+        .then(({ mount }) => mount(root, { hydrate: root.hasChildNodes() }))
+        .catch((err) => {
+          console.warn('[app] montage impossible :', err?.message ?? err)
+          return null
+        })
+    : null
 
   // La barre radio permanente : une SECONDE racine, dans #radio-bar, hors de
   // #root. Jamais prérendue ni hydratée — createRoot, côté client seulement.

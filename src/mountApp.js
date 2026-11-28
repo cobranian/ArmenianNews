@@ -29,6 +29,7 @@ import { flushSync } from 'react-dom'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import App from './App.jsx'
 import { LanguageProvider } from './i18n.jsx'
+import { freshMount } from './renderClock.js'
 
 const tree = () => createElement(StrictMode, null, createElement(LanguageProvider, null, createElement(App)))
 
@@ -43,6 +44,10 @@ export function mount(el, { hydrate = false } = {}) {
       },
     })
   } else {
+    // Ce montage est un premier rendu à lui seul : vrai thème, heure réelle
+    // (src/renderClock.js) — sinon Nav partirait en thème sombre et l'âge des
+    // dépêches à l'heure du premier document, puis sauteraient au montage.
+    freshMount()
     root = createRoot(el)
     flushSync(() => root.render(tree()))
   }

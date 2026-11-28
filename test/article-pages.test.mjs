@@ -81,7 +81,7 @@ test('noindex, follow ; canonical sur soi ; aucun hreflang ni JSON-LD', () => {
   assert.ok(p.html.includes(`<link rel="canonical" href="${articleUrl('fr', articleId(U(10)))}" />`))
   assert.ok(!/hreflang="[^"]*" href=/.test(p.html.replace(/<div class="lang"[\s\S]*?<\/div>/, '')))
   assert.ok(!p.html.includes('application/ld+json'))
-  assert.ok(p.html.includes('<html lang="fr" data-softnav>'))
+  assert.ok(p.html.includes('<html lang="fr">'))
 })
 
 test('la barre de langue renvoie à l’actualité de chaque langue', () => {

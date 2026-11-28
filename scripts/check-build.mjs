@@ -239,6 +239,9 @@ for (const site of Object.values(SITES)) {
       ...agendaGuardChecks(view, html, { agendaAttendu, agendaAVenir }),
       ...analyticsChecks(site, html),
       ...shellChecks(site, html),
+      // Le morceau App annoncé dans le <head> (plugin preloadApp, vite.config.js) :
+      // sans lui l'hydratation attend un aller-retour de plus, sans erreur.
+      ['modulepreload du morceau App', /<link[^>]+rel="modulepreload"[^>]+\/assets\/mountApp-[^"]+\.js"/.test(html)],
       // Même mode d'échec pour la vérification Search Console : une page portant
       // le jeton de l'autre vitrine se déploie sans erreur et ne valide jamais.
       [

@@ -42,8 +42,13 @@ export const DELEGATED_SCRIPTS = ['/share.js', '/culture-keys.js']
 // La coque des pages statiques. `jsHref` est le script module du build (lu
 // dans index.html par jsHrefFrom) : il monte la barre radio dans #radio-bar et
 // démarre la navigation sans rechargement — `data-softnav` sur <html> dit à
-// cette navigation que la page peut être servie par échange de contenu. La 404,
-// les cartes lien*.html et /play/ ne passent pas par ici et ne le portent pas.
+// cette navigation que la page peut être servie par échange de contenu. Les
+// trois vont ensemble : sans `jsHref` (un test qui ne bâtit rien), ni
+// data-softnav ni #radio-bar — une page annoncée échangeable sans le script qui
+// fait jouer la radio n'aurait pas de barre en arrivée directe, et la marge
+// basse réservée pour elle resterait vide. scripts/check-build.mjs exige les
+// trois sur chaque page bâtie. La 404, les cartes lien*.html et /play/ ne
+// passent pas par ici et ne les portent pas.
 //
 // `current` : la section de la barre que la page représente ('culture',
 // 'news', 'agenda'), marquée comme dans Nav.jsx — aria-current="page" si la
@@ -59,7 +64,7 @@ export function pageShell({ siteId, lang, head, cssHref, jsHref = null, body, la
     .map(([href, label, target]) => `<a href="${href}"${target === current ? ` aria-current="${mark}"` : ''}>${esc(label)}</a>`)
     .join('')
   return `<!doctype html>
-<html lang="${lang}" data-softnav>
+<html lang="${lang}"${jsHref ? ' data-softnav' : ''}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -85,7 +90,7 @@ export function pageShell({ siteId, lang, head, cssHref, jsHref = null, body, la
       </div>
     </header>
 ${body}
-    <div id="radio-bar"></div>
+    ${jsHref ? '<div id="radio-bar"></div>' : ''}
     ${DELEGATED_SCRIPTS.map((src) => `<script src="${src}" defer></script>`).join('')}
     ${beaconTag(siteId)}
   </body>

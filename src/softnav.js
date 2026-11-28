@@ -5,13 +5,19 @@
 // pages statiques confondues. Chaque page garde sa vraie URL et son vrai HTML :
 // Google, les partages et un rechargement voient exactement ce qu'ils voyaient.
 //
-// Les règles (quel clic, quelle page, quelle balise du <head>) sont dans
-// src/softnavRules.js, testées. Ici, seulement le DOM.
+// Trois étages :
+//   - src/softnavRules.js : les règles pures (quel clic, quelle page, quelle
+//     balise du <head>) ;
+//   - createSoftnav (ici) : l'orchestration — chargements, délai, abandon,
+//     file des échanges, Retour / Avancer —, sans DOM, avec fetch, history,
+//     location et minuteries injectés : test/softnav.test.mjs la pilote ;
+//   - startSoftnav (ici) : le branchement au vrai document, et l'échange DOM.
 //
 // REPLI : au moindre doute, location.assign(url) — la navigation classique.
-// Réponse non 200, page sans html[data-softnav] (404, cartes lien*.html,
-// /play/), autre version du site (un déploiement entre deux clics), exception.
-// Le pire cas est la radio coupée, jamais une page cassée.
+// Réponse non 200, autre origine, délai dépassé (FETCH_TIMEOUT_MS), page sans
+// html[data-softnav] (404, cartes lien*.html, /play/), autre version du site
+// (un déploiement entre deux clics), exception. Le pire cas est la radio
+// coupée, jamais une page fausse ou figée.
 //
 // LE LECTEUR VIDÉO tient l'historique tant qu'il est ouvert (son entrée, puis
 // son history.back() différé : src/videoSession.js). Une entrée poussée ici
@@ -20,30 +26,83 @@
 //
 // GA4 : aucun page_view envoyé d'ici. La mesure améliorée « changements
 // d'historique » de GA4 compte chaque pushState, et lit document.title à ce
-// moment-là — d'où le titre posé AVANT pushState. Un envoi manuel compterait
-// double. Le beacon Cloudflare suit l'historique grâce à `"spa": true`
-// (beaconTag, scripts/lib/site-meta.mjs).
+// moment-là — d'où le titre posé AVANT pushState, et dès le popstate quand la
+// page est en cache. Un envoi manuel compterait double. Le beacon Cloudflare
+// suit l'historique grâce à `"spa": true` (beaconTag, scripts/lib/site-meta.mjs).
 import { assetsOf, eligible, headPatch, sameVersion } from './softnavRules.js'
 import { videoHistoryBusy } from './videoSession.js'
 
-const keyOf = (href) => {
-  const u = new URL(href, location.href)
+// Au-delà, le réseau est jugé perdu : navigation classique, que le navigateur
+// sait mieux attendre (et afficher) que nous.
+export const FETCH_TIMEOUT_MS = 8000
+// Le cache des pages reçues, pour Retour / Avancer : petit et périssable — le
+// fil change toutes les heures, un Retour vers une page vieille de plus de
+// CACHE_TTL_MS la recharge.
+export const CACHE_MAX = 10
+export const CACHE_TTL_MS = 5 * 60 * 1000
+
+export class Fallback extends Error {}
+
+export const keyOf = (href, base) => {
+  const u = new URL(href, base)
   return u.origin + u.pathname + u.search
 }
 
-class Fallback extends Error {}
+export function createPageCache({ max = CACHE_MAX, ttl = CACHE_TTL_MS, now = Date.now } = {}) {
+  const pages = new Map() // clé → { html, title, at }, du plus ancien au plus récent
+  return {
+    get(k) {
+      const e = pages.get(k)
+      if (!e) return null
+      pages.delete(k)
+      if (now() - e.at > ttl) return null
+      pages.set(k, e)
+      return e
+    },
+    set(k, html, title) {
+      pages.delete(k)
+      pages.set(k, { html, title, at: now() })
+      while (pages.size > max) pages.delete(pages.keys().next().value)
+    },
+    get size() {
+      return pages.size
+    },
+  }
+}
 
-export function startSoftnav({ app = null, mount }) {
-  const ASSETS = assetsOf(document.documentElement.outerHTML)
-  const cache = new Map() // url (sans ancre) → HTML reçu
-  const scrolls = new Map() // clé d'entrée d'historique → scrollY au départ
-  let unmount = app // Promise<() => void> | null
-  let current = keyOf(location.href)
+// L'orchestration. `swap({url, html, y, commit})` fait l'échange DOM et appelle
+// `commit()` à l'instant où l'historique doit changer (titre posé, App pas
+// encore montée).
+//
+// Les CHARGEMENTS sont concurrents : chaque navigation abandonne la précédente
+// (AbortController) et porte son délai. Seuls les ÉCHANGES passent un par un,
+// et un échange vérifie au moment de s'exécuter qu'il est toujours le dernier
+// demandé et que l'URL est toujours la sienne — l'URL et le contenu ne peuvent
+// pas diverger, même sur Retour puis Avancer rapprochés.
+export function createSoftnav({
+  fetch,
+  history,
+  location,
+  swap,
+  assign,
+  scrollY = () => 0,
+  setTitle = () => {},
+  // Des fonctions, pas les méthodes du navigateur posées dans un objet :
+  // `timers.setTimeout(…)` appellerait window.setTimeout avec this = timers
+  // (« Illegal invocation »), et chaque clic tomberait en repli.
+  timers = { setTimeout: (fn, ms) => setTimeout(fn, ms), clearTimeout: (id) => clearTimeout(id) },
+  now = Date.now,
+  timeoutMs = FETCH_TIMEOUT_MS,
+  cache = createPageCache({ now }),
+  warn = (...a) => console.warn(...a),
+}) {
+  // La seule trace d'un repli : la page se recharge, rien d'autre ne le dit.
+  const fallback = (err) => warn('[softnav] navigation classique :', err?.message ?? err)
+  const here = () => location.href
+  const origin = () => new URL(here()).origin
+  let current = keyOf(here()) // la page AFFICHÉE
   let entry = 0
-  let seq = 0
-  let queue = Promise.resolve()
-
-  const newKey = () => `${Date.now().toString(36)}-${++entry}`
+  const newKey = () => `${now().toString(36)}-${++entry}`
   // Chaque entrée d'historique a sa clé ; `shownKey` est celle de l'entrée
   // affichée, dont on garde la position de défilement en la quittant.
   const keyed = () => {
@@ -51,25 +110,135 @@ export function startSoftnav({ app = null, mount }) {
     if (!state.key) history.replaceState({ ...state, softnav: true, key: newKey(), y: state.y ?? 0 }, '')
     return history.state.key
   }
-  history.scrollRestoration = 'manual'
   let shownKey = keyed()
+  const scrolls = new Map()
 
-  async function fetchPage(url) {
-    const res = await fetch(url, { credentials: 'same-origin' })
-    if (res.status !== 200) throw new Fallback(`statut ${res.status}`)
-    if (!/text\/html/.test(res.headers.get('content-type') ?? 'text/html')) throw new Fallback('pas du HTML')
-    const html = await res.text()
-    // L'URL finale (Firebase redirige /radio vers /radio/, /events/ vers
-    // /agenda/ sur le .ch) : c'est elle qu'on inscrira dans l'historique.
-    const finalUrl = res.url || url
-    cache.set(keyOf(finalUrl), html)
-    return { html, finalUrl }
+  let seq = 0
+  let inflight = null
+  let queue = Promise.resolve()
+
+  // Une navigation de plus : la précédente est abandonnée.
+  function begin() {
+    inflight?.abort()
+    const ctrl = new AbortController()
+    inflight = ctrl
+    const my = ++seq
+    return { ctrl, stale: () => my !== seq }
   }
 
-  // L'échange lui-même. `push` : une nouvelle entrée d'historique (clic) ;
-  // sinon l'entrée est déjà la courante (popstate). Tout ce qui peut refuser la
-  // page le fait AVANT de toucher au document.
-  async function swap(url, html, { push, y = null }) {
+  function enqueue(job) {
+    const p = queue.then(job)
+    queue = p.catch(() => {})
+    return p
+  }
+
+  async function load(url, signal) {
+    const res = await fetch(url, { credentials: 'same-origin', signal })
+    if (res.status !== 200) throw new Fallback(`statut ${res.status}`)
+    if (!/text\/html/.test(res.headers?.get?.('content-type') ?? 'text/html')) throw new Fallback('pas du HTML')
+    // L'URL finale (Firebase redirige /radio vers /radio/, /events/ vers
+    // /agenda/ sur le .ch) : c'est elle qu'on inscrira dans l'historique —
+    // jamais une autre origine.
+    const finalUrl = new URL(res.url || url, here()).href
+    if (new URL(finalUrl).origin !== origin()) throw new Fallback('autre origine')
+    const html = await res.text()
+    const page = { html, finalUrl, title: headPatch('', html).title }
+    cache.set(keyOf(finalUrl), html, page.title)
+    return page
+  }
+
+  async function fetchPage(url, ctrl) {
+    let timer
+    const timeout = new Promise((_, reject) => {
+      timer = timers.setTimeout(() => {
+        ctrl.abort()
+        reject(new Fallback('délai dépassé'))
+      }, timeoutMs)
+    })
+    try {
+      return await Promise.race([load(url, ctrl.signal), timeout])
+    } finally {
+      timers.clearTimeout(timer)
+    }
+  }
+
+  function commit(mode, url, key) {
+    if (mode === 'push') history.pushState({ softnav: true, key: newKey(), y: 0 }, '', url)
+    else if (mode === 'replace') history.replaceState({ ...history.state, softnav: true, key: keyed(), y: 0 }, '', url)
+    current = keyOf(here())
+    shownKey = mode === 'pop' ? key : history.state?.key
+  }
+
+  // Un clic.
+  function navigate(url) {
+    // 1. La position de l'entrée qu'on quitte, dans son history.state.
+    const leaving = keyed()
+    scrolls.set(leaving, scrollY())
+    history.replaceState({ ...history.state, y: scrollY() }, '')
+    const { ctrl, stale } = begin()
+    const hash = new URL(url, here()).hash
+    return (async () => {
+      try {
+        const page = await fetchPage(url, ctrl)
+        if (stale()) return
+        const target = hash && !page.finalUrl.includes('#') ? page.finalUrl + hash : page.finalUrl
+        // Un lien vers la page affichée (sans ancre) la rafraîchit, sans
+        // doubler l'entrée d'historique.
+        const mode = !hash && keyOf(target) === current ? 'replace' : 'push'
+        await enqueue(async () => {
+          if (stale()) return
+          await swap({ url: target, html: page.html, y: null, commit: () => commit(mode, target) })
+        })
+      } catch (err) {
+        if (stale()) return
+        fallback(err)
+        assign(url)
+      }
+    })()
+  }
+
+  // Retour / Avancer. Toujours une navigation de plus (elle abandonne celle en
+  // cours) ; l'échange, s'il en faut un, se décide au moment de s'exécuter.
+  function popstate(state) {
+    const href = here()
+    const k = keyOf(href)
+    const { ctrl, stale } = begin()
+    const cached = k === current ? null : cache.get(k)
+    if (k !== current) {
+      scrolls.set(shownKey, scrollY())
+      if (cached?.title != null) setTitle(cached.title)
+    } else {
+      // Une entrée de la même page (une ancre, l'entrée du lecteur vidéo).
+      shownKey = state?.key ?? shownKey
+    }
+    const pending = k !== current && !cached ? fetchPage(href, ctrl) : null
+    pending?.catch(() => {})
+    return enqueue(async () => {
+      if (stale() || keyOf(here()) !== k || k === current) return
+      try {
+        const page = cached ?? (await (pending ?? fetchPage(href, ctrl)))
+        if (stale()) return
+        const y = scrolls.get(state?.key) ?? state?.y ?? null
+        await swap({ url: href, html: page.html, y, commit: () => commit('pop', href, state?.key) })
+      } catch (err) {
+        if (stale()) return
+        fallback(err)
+        assign(href)
+      }
+    })
+  }
+
+  return { navigate, popstate, keyed, get current() { return current } }
+}
+
+// Le branchement au vrai document.
+export function startSoftnav({ app = null, mount }) {
+  const ASSETS = assetsOf(document.documentElement.outerHTML)
+  let unmount = app // Promise<() => void> | null
+
+  // L'échange DOM. Tout ce qui peut refuser la page le fait AVANT de toucher
+  // au document.
+  async function swap({ url, html, y, commit }) {
     const doc = new DOMParser().parseFromString(html, 'text/html')
     if (!doc.documentElement.hasAttribute('data-softnav')) throw new Fallback('page sans data-softnav')
     if (!sameVersion(ASSETS, html)) throw new Fallback('autre version du site')
@@ -113,13 +282,10 @@ export function startSoftnav({ app = null, mount }) {
     if (patch.lang) document.documentElement.lang = patch.lang
 
     // 5. L'historique, titre déjà posé (GA4 le lit à cet instant).
-    const hash = new URL(url, location.href).hash
-    if (push) history.pushState({ softnav: true, key: newKey(), y: 0 }, '', url)
-    current = keyOf(location.href)
-    shownKey = history.state?.key
+    commit()
 
-    // 6. L'App, si la page en a une : montée APRÈS pushState, pour que langue,
-    // vue et rubrique se lisent dans la nouvelle URL.
+    // 6. L'App, si la page en a une : montée APRÈS l'historique, pour que
+    // langue, vue et rubrique se lisent dans la nouvelle URL.
     const el = document.getElementById('root')
     if (el) {
       unmount = mount(el)
@@ -130,6 +296,7 @@ export function startSoftnav({ app = null, mount }) {
 
     // 7. Défiler : là où on avait quitté l'entrée (Retour), sinon vers
     // l'ancre, sinon en haut.
+    const hash = new URL(url, location.href).hash
     const target = hash && document.getElementById(decodeURIComponent(hash.slice(1)))
     if (y == null && target) target.scrollIntoView()
     else scrollTo(0, y ?? 0)
@@ -142,32 +309,32 @@ export function startSoftnav({ app = null, mount }) {
     }
   }
 
-  // Les échanges passent un par un : deux clics rapprochés ne mêlent jamais
-  // deux pages ; seul le dernier demandé est servi (`stale()` : un autre a été
-  // demandé depuis).
-  function run(job) {
-    const my = ++seq
-    const stale = () => my !== seq
-    queue = queue.then(() => (stale() ? null : job(stale))).catch(() => {})
-    return queue
-  }
+  const nav = createSoftnav({
+    fetch: (...a) => window.fetch(...a),
+    history: window.history,
+    location: window.location,
+    swap,
+    assign: (url) => window.location.assign(url),
+    scrollY: () => window.scrollY,
+    setTitle: (t) => {
+      document.title = t
+    },
+  })
 
-  function navigate(url) {
-    // 1. La position de l'entrée qu'on quitte, dans son history.state.
-    const key = keyed()
-    scrolls.set(key, scrollY)
-    history.replaceState({ ...history.state, y: scrollY }, '')
-    return run(async (stale) => {
-      try {
-        const { html, finalUrl } = await fetchPage(url)
-        if (stale()) return
-        const hash = new URL(url, location.href).hash
-        await swap(hash && !finalUrl.includes('#') ? finalUrl + hash : finalUrl, html, { push: true })
-      } catch {
-        location.assign(url)
-      }
-    })
-  }
+  // La restauration du navigateur est coupée (nous défilons nous-mêmes)… y
+  // compris au retour d'une navigation classique (/play/, un repli) ou d'un
+  // rechargement : la position quittée est donc rangée dans l'entrée au départ
+  // (pagehide), et rendue ici au démarrage, une fois l'App montée.
+  history.scrollRestoration = 'manual'
+  addEventListener('pagehide', () => {
+    try {
+      history.replaceState({ ...history.state, y: window.scrollY }, '')
+    } catch {
+      // Un navigateur qui refuse l'écriture à cet instant : position perdue.
+    }
+  })
+  const y0 = history.state?.y
+  if (y0 > 0) Promise.resolve(app).then(() => scrollTo(0, y0), () => scrollTo(0, y0))
 
   document.addEventListener('click', (e) => {
     if (e.defaultPrevented) return
@@ -183,31 +350,10 @@ export function startSoftnav({ app = null, mount }) {
     })
     if (!ok || videoHistoryBusy()) return
     e.preventDefault()
-    navigate(a.href)
+    nav.navigate(a.href)
   })
 
-  // Retour / Avancer : le même échange, depuis le HTML déjà reçu quand on l'a.
-  // Une entrée de la MÊME page (une ancre, l'entrée du lecteur vidéo) ne
-  // change pas de page : rien à faire ici — src/videoSession.js a son propre
-  // écouteur.
   addEventListener('popstate', (e) => {
-    const k = keyOf(location.href)
-    if (k === current) {
-      shownKey = e.state?.key ?? shownKey
-      return
-    }
-    scrolls.set(shownKey, scrollY)
-    const state = e.state ?? {}
-    shownKey = state.key
-    const url = location.href
-    run(async (stale) => {
-      try {
-        const html = cache.get(k) ?? (await fetchPage(url)).html
-        if (stale()) return
-        await swap(url, html, { push: false, y: scrolls.get(state.key) ?? state.y ?? null })
-      } catch {
-        location.assign(url)
-      }
-    })
+    nav.popstate(e.state)
   })
 }

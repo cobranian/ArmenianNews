@@ -15,6 +15,7 @@ import { notFoundHtml } from '../scripts/lib/not-found.mjs'
 import { beaconTag } from '../scripts/lib/site-meta.mjs'
 import { jsHrefFrom, cssHrefFrom } from '../scripts/lib/brief-pages.mjs'
 import { createShared, createVideoSession, routePopstate, videoHistoryBusy } from '../src/videoSession.js'
+import { createSoftnav, createPageCache, CACHE_MAX, CACHE_TTL_MS, FETCH_TIMEOUT_MS } from '../src/softnav.js'
 
 const O = 'https://armenianews.org'
 const click = (over = {}) => ({ href: `${O}/hy/news/`, base: `${O}/hy/`, target: '', download: false, button: 0, mods: false, ...over })
@@ -136,6 +137,16 @@ test('pageShell : la coque de la navigation douce', () => {
   assert.ok(html.indexOf('id="radio-bar"') < html.indexOf('/share.js'))
 })
 
+test('pageShell sans script module : ni data-softnav ni #radio-bar', () => {
+  const html = pageShell({ siteId: 'ch', lang: 'fr', head: '', cssHref: '/a.css', body: '<main></main>' })
+  assert.ok(html.includes('<html lang="fr">'))
+  assert.ok(!html.includes('data-softnav'))
+  assert.ok(!html.includes('radio-bar'))
+  assert.ok(!html.includes('type="module"'))
+  // Les scripts délégués restent : sans danger, et la page peut en avoir besoin.
+  assert.ok(html.includes('/share.js'))
+})
+
 test('pageShell : aria-current sur la section courante de la barre', () => {
   const base = { siteId: 'ch', lang: 'fr', head: '', cssHref: '/a.css', jsHref: '/a.js', body: '' }
   const culture = pageShell({ ...base, current: 'culture', currentPage: true })
@@ -186,4 +197,212 @@ test('softnav : jamais pendant que le lecteur vidéo tient l’historique', () =
   t.open()
   routePopstate(shared)
   assert.equal(videoHistoryBusy(shared), false)
+})
+
+// ---- L'orchestration (createSoftnav), sur un faux navigateur ----------------
+//
+// Les courses qui laisseraient une page fausse ou figée : Retour puis Avancer
+// rapprochés, un chargement qui ne répond jamais, deux clics rapprochés, un
+// Retour pendant un chargement. Invariant commun : à la fin, le contenu affiché
+// est celui de l'URL — ou bien la navigation classique a pris le relais.
+const H = 'https://armenieinfo.ch'
+const tick = () => new Promise((r) => setImmediate(r))
+const settle = async () => {
+  for (let i = 0; i < 10; i++) await tick()
+}
+
+function fakeBrowser(start = `${H}/`) {
+  const location = { href: start }
+  const entries = [{ url: start, state: null }]
+  let index = 0
+  const history = {
+    get state() {
+      return entries[index].state
+    },
+    pushState(state, _t, url) {
+      entries.splice(index + 1)
+      entries.push({ url: new URL(url, location.href).href, state })
+      index++
+      location.href = entries[index].url
+    },
+    replaceState(state, _t, url) {
+      entries[index] = { url: url ? new URL(url, location.href).href : entries[index].url, state }
+      location.href = entries[index].url
+    },
+  }
+  // Retour / Avancer : l'URL change, puis popstate (que le test transmet).
+  const go = (d) => {
+    index += d
+    location.href = entries[index].url
+    return entries[index].state
+  }
+  const calls = []
+  const fetch = (url, { signal }) =>
+    new Promise((resolve, reject) => {
+      calls.push({
+        url,
+        signal,
+        respond: (html = `<html><head><title>${url}</title></head></html>`, finalUrl = url) =>
+          resolve({ status: 200, url: finalUrl, headers: { get: () => 'text/html' }, text: async () => html }),
+      })
+      signal.addEventListener('abort', () => reject(new Error('AbortError')))
+    })
+  const timers = new Map()
+  let n = 0
+  const fakeTimers = {
+    setTimeout: (fn) => (timers.set(++n, fn), n),
+    clearTimeout: (id) => timers.delete(id),
+  }
+  const fire = () => [...timers.values()].forEach((fn) => fn())
+  const shown = { url: start, swaps: [] }
+  const assigned = []
+  const titles = []
+  const swap = async ({ url, commit }) => {
+    commit()
+    shown.url = url
+    shown.swaps.push(url)
+  }
+  return {
+    location, history, entries, go, fetch, calls, timers: fakeTimers, fire, shown, assigned, titles, swap,
+    assign: (u) => assigned.push(u),
+    setTitle: (x) => titles.push(x),
+  }
+}
+
+const softnavOn = (b) =>
+  createSoftnav({ fetch: b.fetch, history: b.history, location: b.location, swap: b.swap, assign: b.assign, timers: b.timers, setTitle: b.setTitle, warn: () => {} })
+
+test('createSoftnav : un clic pousse une entrée ; vers la page affichée, il la remplace', async () => {
+  const b = fakeBrowser()
+  const nav = softnavOn(b)
+  const p = nav.navigate(`${H}/culture/`)
+  b.calls[0].respond()
+  await p
+  assert.equal(b.location.href, `${H}/culture/`)
+  assert.equal(b.shown.url, `${H}/culture/`)
+  assert.equal(b.entries.length, 2)
+  const q = nav.navigate(`${H}/culture/`)
+  b.calls[1].respond()
+  await q
+  assert.equal(b.entries.length, 2, 'replaceState, pas une seconde entrée')
+  assert.equal(b.shown.swaps.length, 2)
+})
+
+test('createSoftnav : Retour puis Avancer rapprochés, le contenu suit l’URL', async () => {
+  const b = fakeBrowser(`${H}/w/`)
+  const nav = softnavOn(b)
+  const p = nav.navigate(`${H}/x/`)
+  b.calls[0].respond()
+  await p
+  // W est le premier document : jamais reçu par fetch, pas en cache.
+  const back = nav.popstate(b.go(-1)) // → W, chargement en cours
+  assert.equal(b.calls.length, 2)
+  const fwd = nav.popstate(b.go(+1)) // → X avant que W n'arrive
+  assert.equal(b.calls[1].signal.aborted, true, 'le chargement de W est abandonné')
+  b.calls[1].respond() // trop tard
+  await Promise.all([back, fwd])
+  await settle()
+  assert.equal(b.location.href, `${H}/x/`)
+  assert.equal(b.shown.url, `${H}/x/`, 'X affiché sous l’URL X')
+  assert.deepEqual(b.assigned, [])
+
+  // Variante : W arrive et s'échange AVANT l'Avancer — l'Avancer remet X.
+  const back2 = nav.popstate(b.go(-1))
+  b.calls[2].respond()
+  await back2
+  assert.equal(b.shown.url, `${H}/w/`)
+  await nav.popstate(b.go(+1)) // X est en cache
+  assert.equal(b.shown.url, `${H}/x/`)
+  assert.equal(b.location.href, `${H}/x/`)
+})
+
+test('createSoftnav : un chargement qui ne répond jamais finit en navigation classique', async () => {
+  const b = fakeBrowser()
+  const nav = softnavOn(b)
+  const p = nav.navigate(`${H}/culture/`)
+  await tick()
+  assert.deepEqual(b.assigned, [], 'pas avant le délai')
+  b.fire()
+  await p
+  assert.deepEqual(b.assigned, [`${H}/culture/`])
+  assert.equal(b.calls[0].signal.aborted, true)
+  assert.equal(b.shown.swaps.length, 0)
+  // Rien n'est bloqué : le clic suivant passe.
+  const q = nav.navigate(`${H}/radio/`)
+  b.calls[1].respond()
+  await q
+  assert.equal(b.shown.url, `${H}/radio/`)
+  assert.ok(FETCH_TIMEOUT_MS >= 3000 && FETCH_TIMEOUT_MS <= 15000)
+})
+
+test('createSoftnav : un clic plus récent abandonne le précédent', async () => {
+  const b = fakeBrowser()
+  const nav = softnavOn(b)
+  const pa = nav.navigate(`${H}/a/`)
+  const pb = nav.navigate(`${H}/b/`)
+  assert.equal(b.calls[0].signal.aborted, true)
+  b.calls[1].respond()
+  b.calls[0].respond() // après coup : ignoré
+  await Promise.all([pa, pb])
+  await settle()
+  assert.deepEqual(b.shown.swaps, [`${H}/b/`])
+  assert.equal(b.location.href, `${H}/b/`)
+  assert.deepEqual(b.assigned, [])
+})
+
+test('createSoftnav : Retour pendant un chargement', async () => {
+  const b = fakeBrowser(`${H}/w/`)
+  const nav = softnavOn(b)
+  const p = nav.navigate(`${H}/x/`)
+  b.calls[0].respond()
+  await p
+  const py = nav.navigate(`${H}/y/`) // en cours…
+  const back = nav.popstate(b.go(-1)) // … Retour vers W
+  assert.equal(b.calls[1].signal.aborted, true, 'Y abandonné')
+  b.calls[2].respond() // W
+  b.calls[1].respond() // Y, trop tard
+  await Promise.all([py, back])
+  await settle()
+  assert.equal(b.location.href, `${H}/w/`)
+  assert.equal(b.shown.url, `${H}/w/`)
+  assert.deepEqual(b.assigned, [])
+})
+
+test('createSoftnav : titre posé dès le popstate quand la page est en cache', async () => {
+  const b = fakeBrowser(`${H}/w/`)
+  const nav = softnavOn(b)
+  for (const u of ['x', 'y']) {
+    const p = nav.navigate(`${H}/${u}/`)
+    b.calls.at(-1).respond(`<html><head><title>Page ${u}</title></head></html>`)
+    await p
+  }
+  const back = nav.popstate(b.go(-1))
+  assert.deepEqual(b.titles, ['Page x'], 'synchrone, avant tout échange')
+  await back
+  assert.equal(b.shown.url, `${H}/x/`)
+})
+
+test('createSoftnav : redirection vers une autre origine ⇒ navigation classique', async () => {
+  const b = fakeBrowser()
+  const nav = softnavOn(b)
+  const p = nav.navigate(`${H}/x/`)
+  b.calls[0].respond('<html></html>', 'https://example.com/x/')
+  await p
+  assert.deepEqual(b.assigned, [`${H}/x/`])
+  assert.equal(b.shown.swaps.length, 0)
+})
+
+test('createPageCache : dix pages au plus, cinq minutes au plus', () => {
+  let t = 0
+  const c = createPageCache({ now: () => t })
+  for (let i = 0; i < 12; i++) c.set(`k${i}`, `h${i}`, null)
+  assert.equal(c.size, CACHE_MAX)
+  assert.equal(c.get('k0'), null, 'le plus ancien est sorti')
+  assert.equal(c.get('k11').html, 'h11')
+  c.get('k2') // relu : redevient récent
+  c.set('k12', 'h12', null)
+  assert.ok(c.get('k2'), 'LRU : relu, gardé')
+  assert.equal(c.get('k3'), null)
+  t = CACHE_TTL_MS + 1
+  assert.equal(c.get('k12'), null, 'périmé')
 })
