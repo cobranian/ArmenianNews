@@ -274,7 +274,7 @@ export function StationChips({ stationId, open, drum = true, id }) {
     itemRefs: chipRefs,
     ids: STATIONS.map((s) => s.id),
     activeId: stationId,
-    onSettle: (sid) => engine.pick(sid),
+    onSettle: (sid) => engine.settle(sid),
     enabled: drum && !open,
   })
 

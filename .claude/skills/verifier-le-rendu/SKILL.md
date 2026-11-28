@@ -83,7 +83,7 @@ npm run build
 npm run check    # les 28 pages, hreflang, sitemaps, cartes de partage
 ```
 
-Un **sixième** avertissement de lint est une régression, pas un détail.
+Un **quatrième** avertissement de lint est une régression, pas un détail.
 
 ## 5. Avant de pousser
 

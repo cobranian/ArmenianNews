@@ -339,8 +339,14 @@ body {
       <li>
         <!-- La page /radio/, plus l'ancre #direct : la section Radio a
              quitté l'accueil (barre radio permanente, 28 nov. 2026), et une
-             ancre absente retombe en haut de page sans rien signaler. -->
-        <a class="dest" href="https://armenieinfo.fr/radio/">
+             ancre absente retombe en haut de page sans rien signaler.
+             SEUL lien de cette carte écrit en armenieinfo.CH : la
+             redirection 301 de armenieinfo.fr PERD le chemin (mesuré :
+             curl -sI https://armenieinfo.fr/radio/ → location:
+             https://armenieinfo.ch, sans /radio/). Les ancres des autres
+             liens, elles, survivent à la redirection (le navigateur garde le
+             fragment) ; un chemin, non. -->
+        <a class="dest" href="https://armenieinfo.ch/radio/">
           <span class="dest__name">Radios en direct
             <!-- DIX-SEPT stations, pas une : Première chaîne, Im Radio, Arevik,
                  Culture, Mariam, Voice of Van, Lav, Fama, Yerevan Nights,

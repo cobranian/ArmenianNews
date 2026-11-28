@@ -314,8 +314,10 @@ export function createEngine({
 
   // `force` : lancer la lecture même à l'arrêt — c'est ce que veut un ⏭ pressé
   // sur l'écran de verrouillage. Un clic sur une puce, lui, ne lance rien.
-  function pick(id, force = false) {
-    ensureEls()
+  // `create` : faux pour le tambour (`settle`), qui ne crée pas les éléments
+  // audio sans geste ; sans eux, seule la station courante change.
+  function pick(id, force = false, create = true) {
+    if (create) ensureEls()
     // La station courante est lue dans l'état du moteur, pas dans celui d'une
     // vue : deux ⏭ pressés avant le rendu suivant liraient sinon la même
     // station, le second serait perdu — et `prev` désignerait le mauvais
@@ -692,6 +694,12 @@ export function createEngine({
       if (dir) skipDir = dir < 0 ? -1 : 1
       pick(id)
     }),
+    // Le tambour mobile qui s'immobilise (useSourceDrum → onSettle). Ce n'est
+    // pas forcément un geste : la roue s'arrête aussi sur la station qu'un ⏭
+    // ou un saut automatique vient de choisir. Donc PAS `byListener` (une
+    // vidéo ouverte garde son droit de rendre la radio), et pas de création
+    // d'éléments audio — exactement l'ancien `onSettle: pick`.
+    settle: (id) => pick(id, false, false),
     setVolume: (v) => set({ volume: v }),
     // Une vidéo s'ouvre : on coupe SEULEMENT si la radio jouait, et `unduck`
     // ne relance que ce que `duck` a coupé.
@@ -754,7 +762,7 @@ function getEngine() {
 }
 
 export const engine = Object.fromEntries(
-  ['getState', 'subscribe', 'play', 'pause', 'toggle', 'next', 'prev', 'pick', 'setVolume', 'duck', 'unduck', 'analyser', 'setTranslator'].map(
+  ['getState', 'subscribe', 'play', 'pause', 'toggle', 'next', 'prev', 'pick', 'settle', 'setVolume', 'duck', 'unduck', 'analyser', 'setTranslator'].map(
     (k) => [k, (...a) => getEngine()[k](...a)],
   ),
 )

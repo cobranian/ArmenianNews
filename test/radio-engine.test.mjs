@@ -253,6 +253,31 @@ test('duck puis unduck reprend la lecture ; à l’arrêt, unduck ne lance rien'
   assert.equal(doc.created.length, 2)
 })
 
+test('le tambour qui s’immobilise (settle) n’est pas un geste : la vidéo garde son droit', async () => {
+  const { engine, doc } = make()
+  // Avant tout geste : la station change, aucun <audio> n'est créé.
+  engine.settle('arevik')
+  assert.equal(engine.getState().stationId, 'arevik')
+  assert.equal(doc.created.length, 0)
+  engine.settle('public')
+  await engine.play()
+  engine.duck('video')
+  assert.equal(engine.getState().playing, false)
+  // La roue se pose sur la station courante (ou une autre) pendant la vidéo.
+  engine.settle('public')
+  engine.settle('arevik')
+  engine.unduck('video')
+  await settle()
+  assert.equal(engine.getState().playing, true, 'unduck relance : settle n’a pas vidé le duck')
+  assert.equal(engine.getState().stationId, 'arevik')
+  // Une puce cliquée, elle, est un geste : elle vide le duck.
+  engine.duck('video')
+  engine.pick('culture')
+  engine.unduck('video')
+  await settle()
+  assert.equal(engine.getState().playing, false)
+})
+
 test('next saute les stations hors antenne (stepStation)', async () => {
   const off = STATIONS.find((s) => s.id === 'im')
   off.offAir = true
