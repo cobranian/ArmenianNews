@@ -70,9 +70,12 @@ export function createPageCache({ max = CACHE_MAX, ttl = CACHE_TTL_MS, now = Dat
   }
 }
 
-// L'orchestration. `swap({url, html, y, commit})` fait l'échange DOM et appelle
-// `commit()` à l'instant où l'historique doit changer (titre posé, App pas
-// encore montée).
+// L'orchestration. `swap({url, html, y, alive, commit})` fait l'échange DOM et
+// appelle `commit()` à l'instant où l'historique doit changer (titre posé, App
+// pas encore montée). `alive()` dit si l'échange est toujours voulu : swap le
+// relit APRÈS sa dernière attente (le démontage de l'App précédente) et AVANT
+// de toucher au document — un Retour ou un clic arrivé pendant cette attente
+// ne doit pas voir son URL recouverte par le contenu d'une autre page.
 //
 // Les CHARGEMENTS sont concurrents : chaque navigation abandonne la précédente
 // (AbortController) et porte son délai. Seuls les ÉCHANGES passent un par un,
@@ -87,6 +90,7 @@ export function createSoftnav({
   assign,
   scrollY = () => 0,
   setTitle = () => {},
+  getTitle = () => null,
   // Des fonctions, pas les méthodes du navigateur posées dans un objet :
   // `timers.setTimeout(…)` appellerait window.setTimeout avec this = timers
   // (« Illegal invocation »), et chaque clic tomberait en repli.
@@ -111,6 +115,9 @@ export function createSoftnav({
     return history.state.key
   }
   let shownKey = keyed()
+  // Le titre de la page AFFICHÉE : un Retour pose le titre de la page en cache
+  // avant de savoir s'il l'échangera, et doit le rendre s'il ne le fait pas.
+  let shownTitle = getTitle()
   const scrolls = new Map()
 
   let seq = 0
@@ -167,6 +174,24 @@ export function createSoftnav({
     else if (mode === 'replace') history.replaceState({ ...history.state, softnav: true, key: keyed(), y: 0 }, '', url)
     current = keyOf(here())
     shownKey = mode === 'pop' ? key : history.state?.key
+    shownTitle = getTitle()
+  }
+
+  // Un échange, s'il est toujours voulu au moment de toucher au document.
+  // Rend true si l'historique a changé.
+  async function swapIf({ url, html, y, alive, commit: doCommit }) {
+    let committed = false
+    await swap({
+      url,
+      html,
+      y,
+      alive,
+      commit: () => {
+        committed = true
+        doCommit()
+      },
+    })
+    return committed
   }
 
   // Un clic.
@@ -182,12 +207,13 @@ export function createSoftnav({
         const page = await fetchPage(url, ctrl)
         if (stale()) return
         const target = hash && !page.finalUrl.includes('#') ? page.finalUrl + hash : page.finalUrl
-        // Un lien vers la page affichée (sans ancre) la rafraîchit, sans
-        // doubler l'entrée d'historique.
-        const mode = !hash && keyOf(target) === current ? 'replace' : 'push'
         await enqueue(async () => {
           if (stale()) return
-          await swap({ url: target, html: page.html, y: null, commit: () => commit(mode, target) })
+          // Un lien vers la page affichée (sans ancre) la rafraîchit, sans
+          // doubler l'entrée d'historique. Décidé ICI, dans la file : un
+          // échange qui la précédait a pu changer la page affichée.
+          const mode = !hash && keyOf(target) === current ? 'replace' : 'push'
+          await swapIf({ url: target, html: page.html, y: null, alive: () => !stale(), commit: () => commit(mode, target) })
         })
       } catch (err) {
         if (stale()) return
@@ -204,24 +230,31 @@ export function createSoftnav({
     const k = keyOf(href)
     const { ctrl, stale } = begin()
     const cached = k === current ? null : cache.get(k)
+    let early = null // le titre posé d'avance, s'il l'a été
     if (k !== current) {
       scrolls.set(shownKey, scrollY())
-      if (cached?.title != null) setTitle(cached.title)
+      if (cached?.title != null) setTitle((early = cached.title))
     } else {
       // Une entrée de la même page (une ancre, l'entrée du lecteur vidéo).
       shownKey = state?.key ?? shownKey
     }
     const pending = k !== current && !cached ? fetchPage(href, ctrl) : null
     pending?.catch(() => {})
+    const alive = () => !stale() && keyOf(here()) === k
+    // Pas d'échange : le titre posé d'avance est rendu à la page affichée —
+    // sauf si une navigation plus récente a déjà posé le sien.
+    const untitle = () => {
+      if (early != null && getTitle() === early && shownTitle != null) setTitle(shownTitle)
+    }
     return enqueue(async () => {
-      if (stale() || keyOf(here()) !== k || k === current) return
+      if (!alive() || k === current) return untitle()
       try {
         const page = cached ?? (await (pending ?? fetchPage(href, ctrl)))
-        if (stale()) return
+        if (!alive()) return untitle()
         const y = scrolls.get(state?.key) ?? state?.y ?? null
-        await swap({ url: href, html: page.html, y, commit: () => commit('pop', href, state?.key) })
+        if (!(await swapIf({ url: href, html: page.html, y, alive, commit: () => commit('pop', href, state?.key) }))) untitle()
       } catch (err) {
-        if (stale()) return
+        if (stale()) return untitle()
         fallback(err)
         assign(href)
       }
@@ -238,19 +271,21 @@ export function startSoftnav({ app = null, mount }) {
 
   // L'échange DOM. Tout ce qui peut refuser la page le fait AVANT de toucher
   // au document.
-  async function swap({ url, html, y, commit }) {
+  async function swap({ url, html, y, alive = () => true, commit }) {
     const doc = new DOMParser().parseFromString(html, 'text/html')
     if (!doc.documentElement.hasAttribute('data-softnav')) throw new Fallback('page sans data-softnav')
     if (!sameVersion(ASSETS, html)) throw new Fallback('autre version du site')
     const bar = document.getElementById('radio-bar')
     if (!bar || bar.parentNode !== document.body) throw new Fallback('#radio-bar introuvable')
 
-    // 2. L'App démontée, s'il y en a une (son démontage est synchrone).
-    if (unmount) {
-      const u = await unmount.catch(() => null)
-      unmount = null
-      u?.()
-    }
+    // 2. L'App démontée, s'il y en a une. Son montage peut être encore en
+    // cours : on l'attend, PUIS on vérifie que l'échange est toujours voulu —
+    // c'est la dernière attente avant de toucher au document ; tout ce qui
+    // suit, jusqu'à commit(), est synchrone. Abandonné ici, rien n'a bougé.
+    const u = unmount ? await unmount.catch(() => null) : null
+    if (!alive()) return
+    unmount = null
+    u?.()
 
     // 3. Le corps : tout sauf #radio-bar et les <script> (ceux du document
     // restent en marche ; ceux de la page reçue ne seraient pas exécutés). Les
@@ -319,6 +354,7 @@ export function startSoftnav({ app = null, mount }) {
     setTitle: (t) => {
       document.title = t
     },
+    getTitle: () => document.title,
   })
 
   // La restauration du navigateur est coupée (nous défilons nous-mêmes)… y

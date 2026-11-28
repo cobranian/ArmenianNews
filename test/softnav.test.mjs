@@ -257,20 +257,39 @@ function fakeBrowser(start = `${H}/`) {
   const shown = { url: start, swaps: [] }
   const assigned = []
   const titles = []
-  const swap = async ({ url, commit }) => {
+  const doc = { title: `Titre ${start}` }
+  // `gate` : l'attente de swap avant de toucher au document (le démontage de
+  // l'App précédente, dans le vrai swap). `honorAlive: false` imite un swap qui
+  // ne relirait pas alive() après cette attente.
+  const ctl = { gate: null, honorAlive: true }
+  const swap = async ({ url, html, alive, commit }) => {
+    if (ctl.gate) await ctl.gate
+    if (ctl.honorAlive && alive && !alive()) return
+    doc.title = html.match(/<title>([^<]*)<\/title>/)?.[1] ?? doc.title
     commit()
     shown.url = url
     shown.swaps.push(url)
   }
   return {
-    location, history, entries, go, fetch, calls, timers: fakeTimers, fire, shown, assigned, titles, swap,
+    location, history, entries, go, fetch, calls, timers: fakeTimers, fire, shown, assigned, titles, swap, doc, ctl,
     assign: (u) => assigned.push(u),
-    setTitle: (x) => titles.push(x),
+    setTitle: (x) => {
+      titles.push(x)
+      doc.title = x
+    },
+    getTitle: () => doc.title,
   }
 }
 
 const softnavOn = (b) =>
-  createSoftnav({ fetch: b.fetch, history: b.history, location: b.location, swap: b.swap, assign: b.assign, timers: b.timers, setTitle: b.setTitle, warn: () => {} })
+  createSoftnav({ fetch: b.fetch, history: b.history, location: b.location, swap: b.swap, assign: b.assign, timers: b.timers, setTitle: b.setTitle, getTitle: b.getTitle, warn: () => {} })
+
+// Une barrière qu'on lève à la main.
+const barrier = () => {
+  let open
+  const p = new Promise((r) => (open = r))
+  return { p, open }
+}
 
 test('createSoftnav : un clic pousse une entrée ; vers la page affichée, il la remplace', async () => {
   const b = fakeBrowser()
@@ -380,6 +399,74 @@ test('createSoftnav : titre posé dès le popstate quand la page est en cache', 
   assert.deepEqual(b.titles, ['Page x'], 'synchrone, avant tout échange')
   await back
   assert.equal(b.shown.url, `${H}/x/`)
+})
+
+// Le vrai swap attend le démontage de l'App précédente avant de toucher au
+// document. Un Avancer arrivé pendant cette attente ramène l'URL sur la page
+// affichée : l'échange vers X doit être abandonné, sinon X s'afficherait sous
+// l'URL de Y.
+test('createSoftnav : Retour puis Avancer pendant l’attente du swap, rien ne s’échange', async () => {
+  const b = fakeBrowser(`${H}/w/`)
+  const nav = softnavOn(b)
+  for (const u of ['x', 'y']) {
+    const p = nav.navigate(`${H}/${u}/`)
+    b.calls.at(-1).respond(`<html><head><title>Page ${u}</title></head></html>`)
+    await p
+  }
+  assert.equal(b.doc.title, 'Page y')
+  const gate = barrier()
+  b.ctl.gate = gate.p
+  const back = nav.popstate(b.go(-1)) // → X, en cache : swap entre dans son attente
+  await settle()
+  assert.equal(b.doc.title, 'Page x', 'titre posé d’avance')
+  const fwd = nav.popstate(b.go(+1)) // → Y, la page affichée
+  gate.open()
+  await Promise.all([back, fwd])
+  await settle()
+  assert.equal(b.location.href, `${H}/y/`)
+  assert.deepEqual(b.shown.swaps, [`${H}/x/`, `${H}/y/`], 'aucun échange de plus')
+  assert.equal(nav.current, `${H}/y/`)
+  assert.equal(b.doc.title, 'Page y', 'le titre de la page affichée est rendu')
+})
+
+// Le mode (push ou replace) se décide au moment de l'échange, pas à l'arrivée
+// de la page : un échange encore en cours devant dans la file peut changer la
+// page affichée entre les deux.
+test('createSoftnav : le mode se décide dans la file, sur la page affichée à ce moment', async () => {
+  const b = fakeBrowser()
+  const nav = softnavOn(b)
+  b.ctl.honorAlive = false
+  const gate = barrier()
+  b.ctl.gate = gate.p
+  const pa = nav.navigate(`${H}/x/`)
+  b.calls[0].respond()
+  await settle() // l'échange vers X attend devant la file
+  const pb = nav.navigate(`${H}/x/`)
+  b.calls[1].respond()
+  await settle() // la page arrive alors que X n'est pas encore affichée
+  gate.open()
+  await Promise.all([pa, pb])
+  await settle()
+  assert.equal(b.location.href, `${H}/x/`)
+  assert.equal(b.entries.length, 2, 'X une seule fois dans l’historique')
+})
+
+// Un Retour vers une page en cache pose son titre d'avance ; s'il est rendu
+// caduc avant l'échange, le titre de la page affichée revient.
+test('createSoftnav : Retour abandonné, le titre de la page affichée revient', async () => {
+  const b = fakeBrowser(`${H}/w/`)
+  const nav = softnavOn(b)
+  for (const u of ['x', 'y']) {
+    const p = nav.navigate(`${H}/${u}/`)
+    b.calls.at(-1).respond(`<html><head><title>Page ${u}</title></head></html>`)
+    await p
+  }
+  const back = nav.popstate(b.go(-1)) // titre « Page x » posé tout de suite
+  const fwd = nav.popstate(b.go(+1)) // retour à Y avant tout échange
+  await Promise.all([back, fwd])
+  await settle()
+  assert.deepEqual(b.shown.swaps, [`${H}/x/`, `${H}/y/`])
+  assert.equal(b.doc.title, 'Page y')
 })
 
 test('createSoftnav : redirection vers une autre origine ⇒ navigation classique', async () => {
