@@ -14,7 +14,7 @@
  *   - téléphone (390 px, pointer: coarse) ;
  *   - thème clair enregistré, horloge avancée de 3 h.
  * Une visite échoue si React signale un écart ([hydratation] dans la
- * console) ou si le titre du héros a été REMPLACÉ (nœud différent après
+ * console) ou si le h1 de la page (la une sur l’accueil) a été REMPLACÉ (nœud différent après
  * montage — la preuve que la racine a été refaite).
  *
  *   npm run hydration-check
@@ -98,16 +98,16 @@ try {
                   static now() { return RealDate.now() + shift }
                 }
               }
-              // Retient le titre du héros DÈS qu'il est analysé, avant tout script — par référence, sans attribut : un attribut ajouté serait lui-même un écart.
+              // Retient le h1 de la page — sur l'accueil, celui de la une (le héros n'existe plus) — DÈS qu'il est analysé, avant tout script — par référence, sans attribut : un attribut ajouté serait lui-même un écart.
               new MutationObserver((_, obs) => {
-                const h = document.querySelector('.hero__title, h1')
+                const h = document.querySelector('h1.une__heading, h1')
                 if (h) { window.__hydrationProbe = h; obs.disconnect() }
               }).observe(document, { childList: true, subtree: true })
             }, { theme: v.theme, shiftMs: v.shiftMs })
             await tab.goto(origin + rel, { waitUntil: 'networkidle0' })
             await new Promise((r) => setTimeout(r, 300))
             const kept = await tab.evaluate(
-              () => document.querySelector('.hero__title, h1') === window.__hydrationProbe,
+              () => document.querySelector('h1.une__heading, h1') === window.__hydrationProbe,
             )
             visits++
             if (warnings.length || !kept) {

@@ -25,11 +25,15 @@ test('le pied de page lie les trois pages du site, dans la langue de la page', (
   assert.match(src, /VIEW_SEO\.news\[lang\]\.title/)
 })
 
-test('hors de l’accueil, la nav mène aux pages piliers et non aux ancres', () => {
+// Depuis le nouvel accueil (28 nov. 2026), plus aucune ancre, même sur
+// l'accueil : la section Radio n'y est plus, et Actualités a sa page.
+test('la nav mène aux pages piliers et non aux ancres, sur toutes les pages', () => {
   const src = lire('../src/navLinks.js')
-  assert.match(src, /onHome \? '#direct' : pathFor\(lang, 'radio'\)/)
-  assert.match(src, /onHome \? '#agenda' : pathFor\(lang, 'agenda'\)/)
-  assert.match(lire('../src/components/Nav.jsx'), /navLinks\(lang, \{ home, onHome: view === 'home' \}\)/)
+  assert.match(src, /pathFor\(lang, 'news'\)/)
+  assert.match(src, /pathFor\(lang, 'radio'\)/)
+  assert.match(src, /pathFor\(lang, 'agenda'\)/)
+  assert.doesNotMatch(src, /'#/)
+  assert.match(lire('../src/components/Nav.jsx'), /navLinks\(lang\)/)
 })
 
 test('radio ⇄ agenda : chaque page pilier lie l’autre', () => {
@@ -53,9 +57,12 @@ test('les trois chaînes du maillage existent dans chaque langue', () => {
 test('les cartes d’actualité n’annoncent pas trois fois le même lien', () => {
   const src = lire('../src/components/NewsBrowser.jsx')
   // Le lien-image est retiré de l'arbre d'accessibilité et du parcours
-  // clavier ; le « Lire la suite » porte la cible en aria-label.
+  // clavier ; le lien de la source porte la cible en aria-label, qui
+  // COMMENCE par le texte visible (le nom de la source) : un nom accessible
+  // qui ne contient pas ce qu'on lit déroute la commande vocale (WCAG 2.5.3).
   assert.match(src, /className=\{`card__media[\s\S]{0,200}aria-hidden="true"[\s\S]{0,40}tabIndex=\{-1\}/)
-  assert.match(src, /className="card__more"[\s\S]{0,200}aria-label=\{item\.title \? `\$\{t\('news\.readmore'\)\}/)
+  assert.match(src, /className="card__more"[\s\S]{0,200}aria-label=\{item\.title \? `\$\{sourceName\} — \$\{item\.title\}`/)
+  assert.match(src, /\{sourceName\}\s*<\/a>/)
 })
 
 test('les cartes de l’agenda de l’accueil sont des h3 sous le h2 de section', () => {

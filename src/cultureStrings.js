@@ -1,7 +1,7 @@
 // Les chaînes de la section Culture, par langue.
 //
 // Module JS PLAT, lu par Node (culture-pages.mjs, site-meta.mjs, not-found.mjs)
-// ET par le bundle (Nav.jsx, Footer.jsx, CultureTeaser.jsx) — même raison que
+// ET par le bundle (Nav.jsx, Footer.jsx, CultureCases.jsx) — même raison que
 // src/briefStrings.js. Les textes hy et ru sont à faire relire une fois par un
 // lecteur de la langue (voir la spec).
 export const CULTURE_STRINGS = {

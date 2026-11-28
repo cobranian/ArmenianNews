@@ -26,6 +26,10 @@ export const BRIEF_STRINGS = {
     news: 'Actualités',
     games: 'Jeux',
     social: 'Réseaux',
+    // Le lien de la page /radio/ (barre de navigation) et le bouton de la
+    // radio permanente, dans les deux barres (Nav.jsx, static-shell.mjs).
+    radioNav: 'Radio',
+    radioLive: 'Radio en direct',
   },
   // « In Kürze » / « In breve » : le nom usuel d'une rubrique de brèves dans la
   // presse de langue allemande et italienne. Pas « Notizie » en italien, qui
@@ -50,6 +54,8 @@ export const BRIEF_STRINGS = {
     news: 'Nachrichten',
     games: 'Spiele',
     social: 'Social Media',
+    radioNav: 'Radio',
+    radioLive: 'Radio live',
   },
   it: {
     title: 'Il giorno in breve',
@@ -71,6 +77,8 @@ export const BRIEF_STRINGS = {
     news: 'Notizie',
     games: 'Giochi',
     social: 'Social',
+    radioNav: 'Radio',
+    radioLive: 'Radio in diretta',
   },
   en: {
     title: 'The daily brief',
@@ -92,6 +100,8 @@ export const BRIEF_STRINGS = {
     news: 'News',
     games: 'Games',
     social: 'Social',
+    radioNav: 'Radio',
+    radioLive: 'Live radio',
   },
   hy: {
     title: 'Օրվա ամփոփում',
@@ -113,6 +123,8 @@ export const BRIEF_STRINGS = {
     news: 'Լուրեր',
     games: 'Խաղեր',
     social: 'Ցանցեր',
+    radioNav: 'Ռադիո',
+    radioLive: 'Ուղիղ ռադիո',
   },
   ru: {
     title: 'Сводка дня',
@@ -134,6 +146,8 @@ export const BRIEF_STRINGS = {
     news: 'Новости',
     games: 'Игры',
     social: 'Соцсети',
+    radioNav: 'Радио',
+    radioLive: 'Радио в эфире',
   },
   es: {
     title: 'El resumen del día',
@@ -155,5 +169,7 @@ export const BRIEF_STRINGS = {
     news: 'Noticias',
     games: 'Juegos',
     social: 'Redes',
+    radioNav: 'Radio',
+    radioLive: 'Radio en vivo',
   },
 }

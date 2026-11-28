@@ -43,6 +43,9 @@ function ArticleCard({ item, catLabel, showImage = true, source, now }) {
   const seed = hash(item.url || item.title || '')
   const theme = THEMES[seed % THEMES.length]
   const src = hasPhoto ? cardImage(source, item.image) : undefined
+  // Le texte visible du lien externe. Son nom accessible COMMENCE par lui
+  // (WCAG 2.5.3) : « Lire la suite — … » ne contenait pas « Armenpress ».
+  const sourceName = SOURCE_NAMES[source] ?? t('news.readmore')
   return (
     <article className="card">
       {/* Même cible que le titre juste en dessous : hors de l'arbre
@@ -77,16 +80,17 @@ function ArticleCard({ item, catLabel, showImage = true, source, now }) {
         <a className="card__title" href={internal}>
           {item.title || t('news.empty')}
         </a>
-        {/* « Lire la suite » × 70 sur une page : des liens au texte identique
-            vers des cibles différentes. L'aria-label garde l'intitulé court
-            à l'écran et donne au lecteur d'écran — et au robot — la cible. */}
+        {/* Le même nom de source × 70 sur une page : des liens au texte
+            identique vers des cibles différentes. L'aria-label garde
+            l'intitulé court à l'écran et donne au lecteur d'écran — et au
+            robot — la cible. */}
         <a
           className="card__more"
           href={item.url}
           rel="noopener noreferrer"
-          aria-label={item.title ? `${t('news.readmore')} — ${item.title}` : undefined}
+          aria-label={item.title ? `${sourceName} — ${item.title}` : undefined}
         >
-          {SOURCE_NAMES[source] ?? t('news.readmore')}
+          {sourceName}
         </a>
         {/* L'âge de la dépêche, sous l'appel à l'action. C'est un <time> et non
             un <span> pour une raison concrète : `npm run prerender` cuit le DOM
