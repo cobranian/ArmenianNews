@@ -1175,7 +1175,7 @@ const STRINGS = {
     // « Armenia News »). Ne « corrigez » pas l'un des deux côtés seul en
     // croyant réparer une incohérence : les deux valeurs sont voulues.
     'site.title': 'Արմենիա Ինֆո',
-    'site.tagline': 'Հայկական կյանքի ժամային պատկեր՝ աշխարհից եւ Շվեյցարիայից',
+    'site.tagline': 'Հայկական կյանքի ժամային պատկեր՝ աշխարհից և Շվեյցարիայից',
     'site.snapshot': 'Պատկեր՝',
     'site.cadence': 'ամեն ժամ',
 
@@ -1243,7 +1243,7 @@ const STRINGS = {
     'news.originalLang': '',
 
     'agenda.title': 'Միջոցառումներ',
-    'agenda.subtitle': 'Հայկական միջոցառումներ աշխարհում եւ Շվեյցարիայում',
+    'agenda.subtitle': 'Հայկական միջոցառումներ աշխարհում և Շվեյցարիայում',
     'agenda.switzerland': 'Շվեյցարիա',
     'agenda.world': 'Աշխարհ',
     'agenda.country': 'Երկիր',
@@ -1325,7 +1325,7 @@ const STRINGS = {
     'sections.actualite': 'Լուրեր',
     'sections.societe': 'Հասարակություն',
     'sections.economie': 'Տնտեսություն',
-    'sections.arts-et-culture': 'Արվեստ եւ մշակույթ',
+    'sections.arts-et-culture': 'Արվեստ և մշակույթ',
     'sections.francophonie': 'Ֆրանսախոս Հայաստան',
     'sections.opinions': 'Կարծիքներ',
     'sections.region': 'Տարածաշրջան',
