@@ -33,6 +33,7 @@
     "prerender": "node scripts/prerender.mjs",
     "fonts-sync": "node scripts/fonts-sync.mjs",
     "hydration-check": "node scripts/hydration-check.mjs",
+    "softnav-check": "node scripts/softnav-check.mjs",
     "videos:add": "node scripts/videos-add.mjs",
     "reels:add": "node scripts/reels-add.mjs",
     "jeux:sync": "node scripts/jeux-sync.mjs",
