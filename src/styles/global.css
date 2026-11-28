@@ -2531,6 +2531,192 @@ html.js[data-theme='light'] .lang-fold__panel {
 }
 
 /* ============================================================
+   Barre radio permanente (RadioBar.jsx, monté dans #radio-bar).
+   Fixée en bas, présente même radio éteinte. Sa hauteur est réservée en
+   marge basse de <body> — sinon elle couvrirait la dernière ligne du pied de
+   page —, zone sûre du téléphone comprise. `:has(> #radio-bar)` : seules les
+   pages qui la portent (index.html) réservent la place ; les pages statiques
+   (brève, Culture) n'ont pas encore de barre.
+   La liste dépliée s'ouvre AU-DESSUS de la rangée, qui garde sa hauteur.
+   ============================================================ */
+:root {
+  --rbar-h: 60px;
+}
+body:has(> #radio-bar) {
+  padding-bottom: calc(var(--rbar-h) + env(safe-area-inset-bottom));
+}
+.rbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 90; /* sous le lecteur vidéo et la visionneuse (200) */
+  padding-bottom: env(safe-area-inset-bottom);
+  background: rgba(16, 15, 13, 0.9);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-top: 1px solid var(--line-strong);
+  color: var(--text);
+}
+[data-theme='light'] .rbar {
+  background: rgba(244, 237, 219, 0.92);
+}
+.rbar__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: var(--rbar-h);
+}
+.rbar__play,
+.rbar__next {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.rbar__play {
+  border: 0;
+  background: var(--apricot);
+  color: var(--on-apricot);
+}
+.rbar__play svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+.rbar__next {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--text);
+}
+.rbar__next:hover {
+  border-color: var(--line-apricot);
+}
+.rbar__next svg {
+  width: 13px;
+  height: 12px;
+  fill: currentColor;
+}
+.rbar__play:focus-visible,
+.rbar__next:focus-visible,
+.rbar__toggle:focus-visible {
+  outline: 2px solid var(--apricot-ink-strong);
+  outline-offset: 2px;
+}
+.rbar__info {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+.rbar__station {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.rbar__status {
+  min-height: 1.1em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+  color: var(--text-soft);
+}
+.rbar__live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: uppercase;
+  color: var(--apricot-ink);
+}
+.rbar__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blood);
+  animation: rbarPulse 1.6s ease-in-out infinite;
+}
+@keyframes rbarPulse {
+  50% {
+    opacity: 0.35;
+  }
+}
+.rbar__eq {
+  flex: none;
+  width: 56px;
+  height: 22px;
+}
+.rbar__toggle {
+  flex: none;
+  min-height: 40px;
+  padding: 0 4px;
+  background: none;
+  border: 0;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  color: var(--apricot-ink);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.rbar__panel {
+  max-height: min(50vh, 420px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 12px 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+.rbar__panel .radio__stations {
+  margin-top: 0;
+}
+@media (max-width: 640px) {
+  .rbar__row {
+    gap: 8px;
+  }
+  /* La place va au nom de la station : l'égaliseur se fait étroit. */
+  .rbar__eq {
+    width: 28px;
+  }
+  /* « Voir les 17 stations » sur une ligne prenait 164px à 390px : le nom de
+     la station tombait à « Première … ». Sur deux lignes, le nom respire. */
+  .rbar__toggle {
+    max-width: 9.5em;
+    white-space: normal;
+    text-align: right;
+    line-height: 1.3;
+  }
+}
+@media (pointer: coarse) {
+  .rbar__play,
+  .rbar__next {
+    width: 44px;
+    height: 44px;
+  }
+  .rbar__toggle {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rbar__dot {
+    animation: none;
+  }
+}
+
+/* ============================================================
    Vue /radio — page complète (titre, intro, fiches de station).
    Complète l'accueil : le lecteur (.radio-section, ci-dessus) est réutilisé
    tel quel, cette page n'ajoute que ce qui l'entoure.

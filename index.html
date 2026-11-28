@@ -83,6 +83,9 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- La barre radio permanente (src/main.jsx, src/components/RadioBar.jsx) :
+         hors de #root, jamais prérendue, et ses <audio> n'en sortent jamais. -->
+    <div id="radio-bar"></div>
     <!-- set saved day/night theme before paint to avoid a flash -->
     <script src="/theme-init.js"></script>
     <script type="module" src="/src/main.jsx"></script>

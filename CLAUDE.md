@@ -75,7 +75,7 @@ npm run prerender    # cuit les 35 pages avec Puppeteer (après npm run build) p
 npm run preview      # prévisualise dist/ch (la vitrine que sert armenie-info.web.app)
 npm run preview:org  # prévisualise dist/org
 npm test             # toute la suite (~855 tests), sans réseau
-npm run lint         # ESLint (config plate, eslint.config.js) — passe : 0 erreur, 5 avertissements connus
+npm run lint         # ESLint (config plate, eslint.config.js) — passe : 0 erreur, 3 avertissements connus
 npm run scrape       # rafraîchir src/data/{news,agenda,meta,instagram-feed}.json depuis les sources
 npm run ig-scrape    # rafraîchir le pool Instagram (local, Chrome connecté — jamais en CI)
 npm run newsletter -- plan --dry # aperçu local des deux lettres hebdomadaires (Buttondown ; procédure : README « Lettre et RSS »)
@@ -119,13 +119,11 @@ trois endroits : `src/` dans un navigateur, `scripts/` dans Node, et
 - **`.cache/` est ignoré** : il contient les profils Chrome connectés des scrapes
   manuels — du code d'extension tierce, pas le nôtre.
 
-**Les 5 avertissements restants sont connus et assumés** — ne les « corrigez »
-pas mécaniquement :
+**Les 3 avertissements restants sont connus et assumés** — ne les « corrigez »
+pas mécaniquement (il y en avait 5 : les deux `exhaustive-deps` de `Radio.jsx`
+sont partis avec son `useEffect` de démontage, quand les `<audio>` ont quitté
+le composant pour `src/radio/engine.js`) :
 
-- `Radio.jsx` (×2, `react-hooks/exhaustive-deps`) — le correctif que suggère la
-  règle (capturer `audioRef.current` au montage) **introduirait un bug** : ce
-  `useEffect` de démontage veut la référence au moment du démontage, pas celle
-  figée au montage.
 - `motifs.jsx` (×2) et `i18n.jsx` (×1, `react-refresh/only-export-components`) —
   ces fichiers exportent un composant **et** un hook ou des constantes. C'est le
   motif React standard pour un contexte ; l'avertissement ne concerne que le
@@ -315,7 +313,7 @@ sitemaps, cibles Firebase, ordre du sélecteur de langue, jeton d'audience.
 
   **Le nombre de radios est écrit en toutes lettres** dans ces cartes et dans
   les sept `radio.subtitle` (`t()` ne sait pas interpoler). Rien ne les relie
-  au tableau `STATIONS` de `Radio.jsx` : `test/radio-count.test.mjs` compte les
+  au tableau `STATIONS` de `src/radio/stations.js` : `test/radio-count.test.mjs` compte les
   stations et échoue si un texte diverge. Sans lui, une dix-huitième
   station ferait mentir ces textes en sept langues, en silence.
 - `scripts/build-sites.mjs` orchestre deux `vite build` (un par site, dans des
@@ -469,7 +467,7 @@ sans le moindre signe** — en ajouter un quand le flux en montre un nouveau. R�
 avant le slug corrige au passage une donnée fausse (un événement en Angleterre
 listé sous le slug `greece`). Ce module reste **volontairement un `.js` à part,
 pas dans `i18n.jsx`** : y ajouter un export non-composant ferait passer le lint
-de 5 à 6 avertissements `react-refresh` (voir la section lint) — même piège que
+de 3 à 4 avertissements `react-refresh` (voir la section lint) — même piège que
 `src/seo.js` et `src/site.js` ci-dessous. Ne le reconsolidez
 pas dans `i18n.jsx`. La table `PLACE_TO_COUNTRY` ne couvre que les lieux vus dans
 le flux ; un lieu non mappé forme sa propre clé, étiquetée depuis son texte brut.
@@ -1006,7 +1004,7 @@ de production servent toujours depuis la racine de leur domaine.
     signifie que le compte existe et qu'aucun encodeur n'y est connecté ; un
     mount inexistant répond 404. Un 401 n'est donc jamais une URL périmée — la
     chercher ailleurs est du temps perdu. Im Radio (août–octobre 2026) puis
-    Gospel en sont les cas : détail dans le commentaire `offAir` de `Radio.jsx`.
+    Gospel en sont les cas : détail dans le commentaire `offAir` de `src/radio/stations.js`.
   - **Le verdict est dans les octets, pas dans le code HTTP.** Un proxy devant
     un flux mort répond 200 avec un corps vide. `radio-check` attend le premier
     octet d'audio, puis raccroche.

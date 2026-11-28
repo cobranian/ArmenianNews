@@ -9,7 +9,7 @@ import { NOW_PLAYING_URL, songFrom } from '../src/nowPlaying.js'
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const read = (rel) => readFileSync(path.join(root, rel), 'utf-8')
 
-const radioSrc = read('src/components/Radio.jsx')
+const radioSrc = read('src/radio/stations.js')
 const STATIONS_BLOC = radioSrc.match(/const STATIONS = \[[\s\S]*?\n\]/)[0]
 // id → valeur brute de `stream` : une URL entre guillemets, ou une constante.
 const stationStreams = new Map(
@@ -20,7 +20,7 @@ const stationStreams = new Map(
 )
 const ids = [...STATIONS_BLOC.matchAll(/\bid:\s*'([^']+)'/g)].map((m) => m[1])
 
-// Une station ajoutée à Radio.jsx sans entrée dans le Worker n'afficherait
+// Une station ajoutée à src/radio/stations.js sans entrée dans le Worker n'afficherait
 // jamais de titre, sans que rien ne le signale.
 test('chaque station est lue par le Worker, ou écartée avec sa raison', () => {
   for (const id of ids) {
@@ -31,11 +31,11 @@ test('chaque station est lue par le Worker, ou écartée avec sa raison', () => 
   }
 })
 
-// STREAMS recopie les flux de Radio.jsx : un flux déplacé d'un seul côté
+// STREAMS recopie les flux de src/radio/stations.js : un flux déplacé d'un seul côté
 // (Im et Gospel ont déjà bougé) laisserait le Worker lire l'ancienne adresse,
 // et le titre disparaîtrait sans bruit. Une constante (MARIAM_PROXY…) désigne
 // un Worker audio : c'est alors son UPSTREAM qui doit concorder.
-test('chaque URL de STREAMS est celle que joue Radio.jsx', () => {
+test('chaque URL de STREAMS est celle que joue src/radio/stations.js', () => {
   for (const [id, url] of Object.entries(STREAMS)) {
     const s = stationStreams.get(id)
     assert.ok(s, `flux de « ${id} » introuvable dans STATIONS`)
@@ -44,7 +44,7 @@ test('chaque URL de STREAMS est celle que joue Radio.jsx', () => {
       continue
     }
     const proxy = radioSrc.match(new RegExp(`const ${s} = '([^']+)'`))?.[1]
-    assert.ok(proxy, `constante ${s} introuvable dans Radio.jsx`)
+    assert.ok(proxy, `constante ${s} introuvable dans src/radio/stations.js`)
     const worker = { MARIAM_PROXY: 'radio-mariam-worker.js', YERAZ_PROXY: 'radio-yeraz-worker.js' }[s]
     assert.ok(worker, `${s} : Worker audio inconnu de ce test`)
     const upstream = read(`proxy/${worker}`).match(/const UPSTREAM = '([^']+)'/)?.[1]

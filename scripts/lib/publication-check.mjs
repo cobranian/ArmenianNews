@@ -511,14 +511,14 @@ export function checkRadios(results, blocked = RADIO_CI_BLOCKED) {
         key: `radio-${r.id}-panne`,
         level: 'faire',
         text: `${r.id} : MUETTE — ${inerte(r.detail)}`,
-        action: `Radio ${r.id} muette : ${local} ; si elle le reste, la marquer \`offAir: true\` dans src/components/Radio.jsx`,
+        action: `Radio ${r.id} muette : ${local} ; si elle le reste, la marquer \`offAir: true\` dans src/radio/stations.js`,
       })
     else
       out.push({
         key: `radio-${r.id}-retour`,
         level: 'faire',
         text: `${r.id} : rediffuse alors qu'elle est marquée \`offAir\``,
-        action: `Radio ${r.id} de retour : retirer son \`offAir: true\` dans src/components/Radio.jsx`,
+        action: `Radio ${r.id} de retour : retirer son \`offAir: true\` dans src/radio/stations.js`,
       })
   }
   const silent = results.filter((r) => !r.vivant && !r.offAir && !blocked.has(r.id)).length

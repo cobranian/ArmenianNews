@@ -2,6 +2,7 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
 import { LanguageProvider } from './i18n.jsx'
+import { RadioBar } from './components/RadioBar.jsx'
 import { PRERENDERING } from './renderClock.js'
 import './styles/global.css'
 
@@ -46,4 +47,20 @@ if (PRERENDERING) {
   })
 } else {
   ReactDOM.createRoot(root).render(app)
+}
+
+// La barre radio permanente : une SECONDE racine, dans #radio-bar, hors de
+// #root. Jamais prérendue (scripts/prerender.mjs ne cuit que #root) ni
+// hydratée — createRoot, côté client seulement. Le moteur radio qu'elle
+// construit attache ses deux <audio> sous #radio-bar : ils survivent à tout
+// ce qui arrive à la page.
+const bar = document.getElementById('radio-bar')
+if (bar && !PRERENDERING) {
+  ReactDOM.createRoot(bar).render(
+    <React.StrictMode>
+      <LanguageProvider>
+        <RadioBar />
+      </LanguageProvider>
+    </React.StrictMode>,
+  )
 }

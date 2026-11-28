@@ -1,6 +1,6 @@
 /* La station d'après (dir = 1) ou d'avant (dir = -1) dans l'ordre de la liste,
  * pour les boutons ⏮ / ⏭ de l'écran de verrouillage (Media Session, voir
- * `Radio.jsx`). Elle saute les stations `offAir` et boucle aux deux bouts, comme
+ * `src/radio/engine.js`). Elle saute les stations `offAir` et boucle aux deux bouts, comme
  * le tambour mobile. Module plat, sans React, pour que Node puisse le tester.
  *
  * Renvoie l'id courant si aucune autre station n'est à l'antenne : rester sur

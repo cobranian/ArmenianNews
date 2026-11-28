@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useI18n } from '../i18n.jsx'
 import { listen, playerSrc } from '../ytBridge.js'
-import { windowVideoSession } from '../videoSession.js'
+import { videoKeyAction, windowVideoSession } from '../videoSession.js'
 
 // Le lecteur plein écran de « La culture en vidéo » (spec 2026-11-28, § 6),
 // sur le modèle de Lightbox.jsx : un calque en portail sur <body>, la page
@@ -11,8 +11,9 @@ import { windowVideoSession } from '../videoSession.js'
 // rangée de repères (un par vidéo, la courante en abricot). Sur téléphone :
 // plein cadre, repères en haut, glisser vers le haut ou le bas pour changer.
 //
-// Le clavier : ← → ↑ ↓ changent de vidéo, Échap ferme, Tab reste dans le
-// calque. Une touche pressée PENDANT que le focus est dans l'iframe va au
+// Le clavier : ← → ↑ ↓ changent de vidéo (pas avec Alt, Ctrl ou ⌘ : c'est
+// Précédent / Suivant du navigateur), Échap ferme, Tab reste dans le calque. Une
+// touche pressée PENDANT que le focus est dans l'iframe va au
 // lecteur YouTube (document d'une autre origine), pas à nous : c'est la
 // limite de tout lecteur intégré.
 //
@@ -48,16 +49,16 @@ export function VideoPlayer({ videos, index, onClose }) {
   const go = useCallback((d) => setCur((i) => Math.min(Math.max(i + d, 0), n - 1)), [n])
 
   // Ouverture : radio baissée, entrée d'historique, défilement de la page
-  // bloqué, focus sur la croix. Le bouton Retour ferme (popstate).
+  // bloqué, focus sur la croix. Le bouton Retour ferme (popstate, routé par
+  // src/videoSession.js). Démonté encore ouvert — la page a changé sous lui —,
+  // `release` rend la radio et retire l'entrée d'historique.
   useEffect(() => {
     session.open()
-    const onPop = () => session.popstate()
-    window.addEventListener('popstate', onPop)
     const prevOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     closeRef.current?.focus()
     return () => {
-      window.removeEventListener('popstate', onPop)
+      session.release()
       document.body.style.overflow = prevOverflow
     }
   }, [session])
@@ -73,16 +74,17 @@ export function VideoPlayer({ videos, index, onClose }) {
 
   useEffect(() => {
     const onKey = (e) => {
-      if (e.key === 'Escape') {
+      const action = videoKeyAction(e)
+      if (action === 'close') {
         e.preventDefault()
         session.close()
-      } else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+      } else if (action === 'next') {
         e.preventDefault()
         go(1)
-      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+      } else if (action === 'prev') {
         e.preventDefault()
         go(-1)
-      } else if (e.key === 'Tab') {
+      } else if (action === 'tab') {
         const f = focusables()
         if (!f.length) return
         const first = f[0]

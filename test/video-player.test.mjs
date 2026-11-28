@@ -10,13 +10,18 @@
 //     remonté ;
 //   - la radio reçoit `radio:duck` puis `radio:unduck` EXACTEMENT une fois
 //     chacun par ouverture, que la fermeture vienne de la croix, d'Échap ou
-//     du bouton Retour (popstate) — src/videoSession.js.
+//     du bouton Retour (popstate) — src/videoSession.js ;
+//   - un lecteur démonté encore ouvert rend la radio et son entrée
+//     d'historique, sans que le double montage de StrictMode ne ferme rien ;
+//   - le popstate de notre propre history.back() ne referme pas un lecteur
+//     rouvert entre-temps ;
+//   - Alt/Ctrl/⌘ + flèche reste au navigateur (Précédent / Suivant).
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { durationSeconds, videosFor } from '../scripts/lib/culture-videos.mjs'
 import { listen, playerSrc, YT_ORIGIN } from '../src/ytBridge.js'
-import { createVideoSession } from '../src/videoSession.js'
+import { createShared, createVideoSession, routePopstate, videoKeyAction } from '../src/videoSession.js'
 
 test('durationSeconds : PT44S → 44, PT1M5S → 65, mal formé → null', () => {
   assert.equal(durationSeconds('PT44S'), 44)
@@ -162,17 +167,27 @@ test('ytBridge : relance « listening » jusqu’à la première réponse, puis 
   assert.equal(env.timers.size, 0)
 })
 
-function fakeSession() {
+// `stack` imite l'historique : pushState empile, back dépile (le popstate,
+// lui, n'arrive que quand le test appelle routePopstate — comme en vrai, plus
+// tard). `deferred` retient les rappels différés de release().
+function fakeSession({ shared = createShared(), stack = [null], deferred = [] } = {}) {
   const events = []
   const pushed = []
   let backs = 0
   const closes = []
   const s = createVideoSession({
     dispatch: (type) => events.push(type),
-    history: { pushState: (st) => pushed.push(st), back: () => backs++ },
+    history: {
+      pushState: (st) => (pushed.push(st), stack.push(st)),
+      back: () => (backs++, stack.pop()),
+      state: () => stack[stack.length - 1],
+    },
     onClose: () => closes.push(true),
+    shared,
+    defer: (fn) => deferred.push(fn),
   })
-  return { s, events, pushed, closes, backs: () => backs }
+  const flush = () => deferred.splice(0).forEach((fn) => fn())
+  return { s, events, pushed, closes, backs: () => backs, flush, stack, shared }
 }
 
 test('videoSession : ouverture → radio:duck et une entrée d’historique, une seule fois', () => {
@@ -181,7 +196,8 @@ test('videoSession : ouverture → radio:duck et une entrée d’historique, une
   // StrictMode rejoue l'effet de montage : rien ne doit être doublé.
   s.open()
   assert.deepEqual(events, ['radio:duck'])
-  assert.deepEqual(pushed, [{ video: true }])
+  assert.equal(pushed.length, 1)
+  assert.ok(pushed[0].video, 'entrée marquée comme celle du lecteur')
 })
 
 test('videoSession : la croix ou Échap → radio:unduck une fois, et retour dans l’historique', () => {
@@ -214,6 +230,96 @@ test('videoSession : fermer sans avoir ouvert ne fait rien', () => {
   assert.deepEqual(events, [])
   assert.equal(backs(), 0)
   assert.equal(closes.length, 0)
+})
+
+test('videoSession : démonté encore ouvert → radio:unduck une fois, entrée d’historique retirée', () => {
+  const { s, events, closes, backs, flush, stack } = fakeSession()
+  s.open()
+  s.release()
+  flush()
+  assert.deepEqual(events, ['radio:duck', 'radio:unduck'])
+  assert.equal(backs(), 1)
+  assert.deepEqual(stack, [null])
+  assert.equal(closes.length, 0, 'la page a déjà changé : pas d’onClose')
+  s.release()
+  flush()
+  s.close()
+  s.popstate()
+  assert.deepEqual(events, ['radio:duck', 'radio:unduck'])
+})
+
+test('videoSession : StrictMode (open → release → open) ne ferme pas une session vivante', () => {
+  const { s, events, backs, flush } = fakeSession()
+  s.open()
+  s.release()
+  s.open()
+  flush()
+  assert.deepEqual(events, ['radio:duck'])
+  assert.equal(backs(), 0)
+  // Le vrai démontage, ensuite, ferme bien.
+  s.release()
+  flush()
+  assert.deepEqual(events, ['radio:duck', 'radio:unduck'])
+})
+
+test('videoSession : démonté après la croix, rien de plus ; entrée qui n’est plus la courante, laissée', () => {
+  const a = fakeSession()
+  a.s.open()
+  a.s.close()
+  a.s.release()
+  a.flush()
+  assert.deepEqual(a.events, ['radio:duck', 'radio:unduck'])
+  assert.equal(a.backs(), 1)
+
+  // La page a poussé sa propre entrée par-dessus : on ne la retire pas.
+  const b = fakeSession()
+  b.s.open()
+  b.stack.push({ page: 2 })
+  b.s.release()
+  b.flush()
+  assert.deepEqual(b.events, ['radio:duck', 'radio:unduck'])
+  assert.equal(b.backs(), 0)
+})
+
+test('videoSession : le popstate de notre propre retour ne referme pas un lecteur rouvert', () => {
+  const shared = createShared()
+  const stack = [null]
+  const one = fakeSession({ shared, stack })
+  one.s.open()
+  one.s.close() // history.back() : son popstate arrivera plus tard
+  const two = fakeSession({ shared, stack })
+  two.s.open()
+  routePopstate(shared) // le popstate tardif du retour de `one`
+  assert.deepEqual(two.events, ['radio:duck'], 'le second lecteur reste ouvert')
+  assert.equal(two.closes.length, 0)
+  routePopstate(shared) // un vrai Retour, ensuite
+  assert.deepEqual(two.events, ['radio:duck', 'radio:unduck'])
+  assert.equal(two.closes.length, 1)
+  // Plus personne d'ouvert : un Retour de plus ne fait rien.
+  routePopstate(shared)
+  assert.deepEqual(one.events, ['radio:duck', 'radio:unduck'])
+})
+
+test('videoKeyAction : Alt, Ctrl ou ⌘ + flèche reste au navigateur', () => {
+  assert.equal(videoKeyAction({ key: 'ArrowRight' }), 'next')
+  assert.equal(videoKeyAction({ key: 'ArrowDown' }), 'next')
+  assert.equal(videoKeyAction({ key: 'ArrowLeft' }), 'prev')
+  assert.equal(videoKeyAction({ key: 'ArrowUp' }), 'prev')
+  for (const mod of ['altKey', 'ctrlKey', 'metaKey']) {
+    assert.equal(videoKeyAction({ key: 'ArrowLeft', [mod]: true }), null, mod)
+    assert.equal(videoKeyAction({ key: 'ArrowRight', [mod]: true }), null, mod)
+  }
+  assert.equal(videoKeyAction({ key: 'Escape' }), 'close')
+  assert.equal(videoKeyAction({ key: 'Tab', shiftKey: true }), 'tab')
+  assert.equal(videoKeyAction({ key: 'a' }), null)
+})
+
+test('ytBridge : annonce « listening » dès le branchement, sans attendre load', () => {
+  const env = fakeEnv()
+  const f = fakeIframe()
+  listen(f, () => {}, env)
+  assert.equal(f.posted.length, 1)
+  assert.equal(JSON.parse(f.posted[0].msg).event, 'listening')
 })
 
 test('câblage : le module virtuel, l’accueil, le portail et la CSP', () => {

@@ -67,6 +67,10 @@ export function listen(iframe, onState, env = globalThis) {
   }
   iframe.addEventListener('load', onLoad)
   env.addEventListener('message', onMessage)
+  // Une fois dès le branchement : l'iframe peut avoir fini de charger AVANT
+  // que l'effet ne s'abonne à `load` (lecteur en cache), et ce `load`-là ne
+  // repartirait jamais.
+  announce()
   return () => {
     stopRetry()
     iframe.removeEventListener('load', onLoad)

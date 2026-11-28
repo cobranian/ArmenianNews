@@ -77,7 +77,7 @@ commit.
 ## 4. Les commandes qui doivent passer
 
 ```bash
-npm run lint     # 0 erreur, EXACTEMENT 5 avertissements connus (voir CLAUDE.md)
+npm run lint     # 0 erreur, EXACTEMENT 3 avertissements connus (voir CLAUDE.md)
 npm test         # toute la suite (~690 tests)
 npm run build
 npm run check    # les 28 pages, hreflang, sitemaps, cartes de partage
