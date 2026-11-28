@@ -166,6 +166,8 @@ export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref
   const resume = archive[article.url]?.resumes?.[lang]
   const summary = typeof resume === 'string' && resume.trim() ? resume.trim() : null
   const foreign = article.lang !== lang
+  // « Article original en français / anglais » (de/it) : à côté du bouton
+  // qui y mène (spec, § Données) — c'est le lien qu'elle qualifie.
   const origin = foreign ? (article.lang === 'fr' ? s.originalFr : article.lang === 'en' ? s.originalEn : null) : null
   const src = SOURCE_NAMES[article.source] ?? article.source
   const day = article.date?.match(DAY_ONLY)?.[0]
@@ -182,10 +184,9 @@ export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref
       ${crumbs(siteId, lang, article.rubric)}
       <h1 class="article__title"${itemLang}>${esc(article.title)}</h1>
       <p class="article__meta">${esc(src)}${day ? ` · <time datetime="${day}">${esc(longDate(lang, day))}</time>` : ''}</p>
-      ${origin ? `<p class="article__origin">${esc(origin)}</p>` : ''}
       ${img ? `<figure class="article__figure"><img src="${esc(img)}" alt="" referrerpolicy="no-referrer" decoding="async"><figcaption class="article__credit">${esc(CULTURE_STRINGS[lang].image)} : ${esc(src)}</figcaption></figure>` : ''}
       ${summary ? `<div class="article__summary"><p class="article__text">${esc(summary)}</p><p class="article__ai">${esc(s.aiNote)}</p></div>` : ''}
-      <p><a class="article__cta" href="${esc(article.url)}" rel="noopener">${esc(fill(s.readFull, { domain: domainOf(article.url) }))}</a></p>
+      <p class="article__read"><a class="article__cta" href="${esc(article.url)}" rel="noopener">${esc(fill(s.readFull, { domain: domainOf(article.url) }))}</a>${origin ? `<span class="article__origin">${esc(origin)}</span>` : ''}</p>
       ${more}
     </main>`
   const description = summary ? [...summary].slice(0, 200).join('') : `${article.title} — ${src}`

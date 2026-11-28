@@ -2698,6 +2698,37 @@ body:has(> #radio-bar) {
     text-align: right;
     line-height: 1.3;
   }
+  /* Dépliée, la bascule se réduit à son chevron : « Տեսնել ավելի քիչ » tenait
+     deux lignes et 100px à 390px, et le nom de la station, égaliseur en
+     marche, tombait en « Առաջին ծ… ». Le libellé reste le nom accessible du
+     bouton (même recette que .visually-hidden) ; la liste ouverte au-dessus
+     dit déjà ce que le chevron referme. */
+  /* Et un nom trop long pour une ligne passe sur deux, au lieu d'être rogné
+     (« Երիտասարդութեան ձայնը », 158px de place à 390px, égaliseur compris) :
+     deux lignes de nom et la ligne d'état tiennent dans --rbar-h. */
+  .rbar__station {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    white-space: normal;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .rbar.is-open .rbar__toggle {
+    min-width: 44px;
+    font-size: 1rem;
+    text-align: center;
+  }
+  .rbar.is-open .rbar__toggle-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
 }
 @media (pointer: coarse) {
   .rbar__play,
@@ -5639,6 +5670,14 @@ html:lang(hy) .rubricbar__list li::before {
   font-weight: 700;
   border-bottom-color: var(--apricot);
 }
+/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. Tracé VERS L'INTÉRIEUR :
+   la barre rogne (`overflow: hidden` dès 761px, `overflow-y: hidden` du
+   défileur sur téléphone), et un contour extérieur y était coupé net. */
+.rubricbar__link:focus-visible {
+  outline: 2px solid var(--apricot-ink-strong);
+  outline-offset: -2px;
+  border-radius: 3px;
+}
 @media (pointer: coarse) {
   .rubricbar__link {
     min-height: 44px;
@@ -6565,6 +6604,16 @@ html:lang(hy) .rubricbar__list li::before {
   font-size: 0.74rem;
   line-height: 1.5;
   color: var(--text-soft);
+  margin: 0;
+}
+/* Le bouton vers l'article et, à côté, la langue de l'original (de/it). */
+.article__read {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3em 0.9em;
+}
+.article__read .article__origin {
   margin: 0;
 }
 .article__cta {

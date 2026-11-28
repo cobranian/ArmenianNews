@@ -12,7 +12,7 @@ import { StationChips } from './Radio.jsx'
 // bascule « Voir les 17 stations » qui déplie la liste — les MÊMES puces que
 // la console de /radio/ (StationChips), à plat.
 //
-// Montée par main.jsx dans #radio-bar, HORS de #root, avec createRoot : elle
+// Montée par main.jsx dans #radio-bar-ui, HORS de #root, avec createRoot : elle
 // n'est jamais prérendue ni hydratée, et rien de ce qu'elle affiche ne peut
 // faire diverger l'hydratation de la page. C'est aussi elle qui construit le
 // moteur (en s'abonnant) et lui confie les noms traduits.
@@ -94,8 +94,11 @@ export function RadioBar() {
           aria-controls="rbar-stations"
           onClick={() => setOpen((v) => !v)}
         >
-          {open ? t('radio.stations.less') : t('radio.stations.all').replace('{n}', STATIONS.length)}
-          <span aria-hidden="true">{open ? ' ⌄' : ' ⌃'}</span>
+          {/* Dépliée, sur téléphone, la bascule n'affiche que son chevron (le
+              texte reste son nom accessible) : « Տեսնել ավելի քիչ » sur deux
+              lignes rognait le nom de la station à 390px (global.css). */}
+          <span className="rbar__toggle-text">{open ? t('radio.stations.less') : t('radio.stations.all').replace('{n}', STATIONS.length)}</span>
+          <span className="rbar__toggle-chev" aria-hidden="true">{open ? ' ⌄' : ' ⌃'}</span>
         </button>
       </div>
     </div>

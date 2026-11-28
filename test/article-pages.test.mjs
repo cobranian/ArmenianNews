@@ -59,6 +59,14 @@ test('/de/ du même article sans resumes.de : ni texte français ni mention, mai
   assert.ok(p.html.includes('<img '))
   assert.ok(p.html.includes(U(11)))
   assert.ok(p.html.includes(ARTICLE_STRINGS.de.originalFr))
+  // La mention de la langue originale est À CÔTÉ du bouton qui y mène, pas
+  // sous la ligne de métadonnées.
+  assert.match(
+    p.html,
+    new RegExp(`<p class="article__read"><a class="article__cta" [^>]*>[^<]*</a><span class="article__origin">${ARTICLE_STRINGS.de.originalFr}</span></p>`),
+  )
+  assert.ok(p.html.indexOf('article__origin') > p.html.indexOf('article__meta'))
+  assert.ok(!/<p class="article__origin">/.test(p.html))
   // avec resumes.de : le résumé allemand, jamais le français
   const q = page('de', U(10))
   assert.ok(q.html.includes('Die deutsche Zusammenfassung.'))
@@ -70,6 +78,7 @@ test('un article Armenpress en, sur /it/, porte originalEn et le résumé it', (
   const p = page('it', U(20, 'en'))
   assert.ok(p)
   assert.ok(p.html.includes(ARTICLE_STRINGS.it.originalEn))
+  assert.ok(p.html.indexOf('article__cta') < p.html.indexOf(ARTICLE_STRINGS.it.originalEn), 'après le bouton')
   assert.ok(p.html.includes('Riassunto italiano.'))
   assert.ok(!p.html.includes('English summary.'))
   assert.ok(p.html.includes('<h1 class="article__title" lang="en">'))
