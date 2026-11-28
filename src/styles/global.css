@@ -81,8 +81,8 @@
      texte courant elle ferait lire l'édition russe comme une
      retombée de la française, ce qui est exactement la plainte à
      laquelle ce bloc répond. Donc Literata (serif chaleureux, un
-     vrai cyrillique dessiné et une VRAIE italique — le titre du
-     héros en a besoin) plutôt que Georgia, la retombée système
+     vrai cyrillique dessiné et une VRAIE italique — la marque
+     de l'en-tête la compose) plutôt que Georgia, la retombée système
      d'avant, ou Playfair, dont la froideur didone se battrait avec
      l'abricot ; Golos Text (Paratype, dessiné POUR le russe,
      hauteur d'x proche de Hanken Grotesk) plutôt qu'Inter, le choix
@@ -102,8 +102,7 @@
      accents français restent dans la police de la marque.
 
      C'est pour cela qu'on ne fait pas ce travail en :lang().
-     Certaines lignes mêlent trois écritures — le surtitre du héros
-     « ՀԱՅԱՍՏԱՆ · ARMENIA · ARMÉNIE », les pastilles de langue
+     Certaines lignes mêlent trois écritures — les pastilles de langue
      « FR DE IT EN ՀԱՅ РУ » — et elles sont présentes sur TOUTES
      les pages : un :lang() ne peut pas être juste pour toutes à la
      fois. La pile, si. :lang() ne sert donc qu'aux réglages qui
@@ -133,11 +132,11 @@
      remplacement aurait réécrit le dessin latin en même temps qu'elle
      réparait les deux autres. Redéfini par :lang() plus bas.
 
-     Deux approches négatives échappent volontairement au facteur :
-     `.nav__brand` et `.hero__title`. Elles ne composent que le nom de la
-     marque — « Armenia News », « Arménie Info » —, donc du latin sur les
-     quatre pages : les mettre à l'échelle relâcherait le titre du héros en
-     arménien sans qu'aucun caractère arménien y figure. */
+     Une approche négative échappe volontairement au facteur : `.nav__brand`
+     (et `.brief-nav__brand`, son double des pages statiques). Elle ne compose
+     que le nom de la marque — « Armenia News », « Arménie Info » —, donc du
+     latin hors de /hy/ : la mettre à l'échelle relâcherait la marque en
+     russe sans qu'aucun caractère cyrillique y figure. */
   --track-scale: 1;
   --lh-display: 1.04;
 
@@ -312,9 +311,9 @@ img {
 
    La première était redondante (--font-body atteint déjà Noto Sans Armenian
    par la pile) et surchargeait tout sélecteur de spécificité ≤ (0,1,0) —
-   dont `.hero__title em`, dont elle emportait la famille : l'italique du
-   titre du héros tombait dans une SANS, oblique synthétisée par le
-   navigateur, au milieu d'un titre serif. La seconde plaçait Noto Serif
+   dont l'`em` italique du titre du héros d'alors (retiré le 28 nov. 2026),
+   dont elle emportait la famille : l'italique tombait dans une SANS,
+   oblique synthétisée par le navigateur, au milieu d'un titre serif. La seconde plaçait Noto Serif
    Armenian AVANT Fraunces ; comme les Noto arméniens portent aussi le latin,
    elle privait de la police de la marque tout le latin des titres de /hy/ —
    « Armenia News » compris, dans son propre en-tête. Les deux fautes étaient
@@ -349,8 +348,8 @@ html:lang(ru) {
    L'OUTIL. `font-size-adjust` est fait exactement pour ça : il ajuste la
    taille employée pour qu'un rapport métrique donné soit atteint, et il le
    fait POUR CHAQUE POLICE d'un même élément. C'est ce dernier point qui
-   compte ici : dans une ligne qui mêle trois écritures (le surtitre du héros,
-   la rangée de pastilles), chaque glyphe est ramené à la même hauteur sans
+   compte ici : dans une ligne qui mêle trois écritures (la rangée de
+   pastilles de langue), chaque glyphe est ramené à la même hauteur sans
    qu'on ait à découper la ligne en morceaux.
 
    LA RÉFÉRENCE EST LA MÉTRIQUE DE LA POLICE LATINE ELLE-MÊME, et c'est
@@ -3988,11 +3987,8 @@ html.js .reveal.is-visible {
   }
   /* Plafond de la transition, pas une hauteur voulue : il doit dépasser le
      menu ouvert, sinon le dernier lien est rogné sans le moindre signe.
-     Mesuré à 360px (pointer: coarse) avec sept liens (Jeux, 11 nov. 2026) :
-     scrollHeight 203px dans les sept langues — les liens sont en ligne, leur
-     rembourrage de 14px ne s'empile pas. Si un jour ils passent en bloc
-     (45px chacun), 7 × 45 + 16 = 331px : 400 garde une vraie marge dans les
-     deux cas. */
+     Cinq liens en bloc (45px chacun, 28 nov. 2026), plus la ligne du
+     thème : ~300px, sous le plafond de 400 qui garde une vraie marge. */
   .nav__links.is-open {
     max-height: 400px;
   }
@@ -4972,8 +4968,7 @@ html:lang(hy) .brief-nav__brand {
   }
 }
 
-/* === Culture (pages statiques, scripts/lib/culture-pages.mjs, et bloc
-   « À lire » de l'accueil, CultureTeaser.jsx) ===
+/* === Culture (pages statiques, scripts/lib/culture-pages.mjs) ===
    Convention du fichier : chaque font-family est suivie de son
    font-size-adjust. */
 .culture {

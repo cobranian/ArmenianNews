@@ -16,10 +16,10 @@ sont dans le grand commentaire du fichier, à la définition des jetons `--fsa-*
 
 Trois conséquences pratiques. **Une nouvelle règle qui pose une famille sans
 son réglage** héritera de celui d'un autre rôle et changera de taille sous une
-seule langue, en silence. **`.hero__title` et `.nav__brand` portent la
-référence latine en dur** et non le jeton, parce qu'ils ne composent que le nom
-de la marque : la valeur est écrite sur place car les deux sélecteurs sont
-redéfinis plus bas, où une règle groupée se ferait écraser à spécificité égale.
+seule langue, en silence. **`.nav__brand` porte la référence latine en
+dur** et non le jeton, parce qu'elle ne compose que le nom de la marque : la
+valeur est écrite sur place car le sélecteur est redéfini plus bas, où une
+règle groupée se ferait écraser à spécificité égale.
 Et **ne mesurez jamais une hauteur de capitale sur un rendu de 11px** : le
 rasteur y arrondit et exagère l'écart — c'est ce qui avait produit une
 sur-correction de 6 % sur la pastille arménienne.
@@ -43,14 +43,6 @@ immuable — **sur les deux cibles**, comme `headers`. `test/fonts.test.mjs`
 garde la cohérence des trois artefacts et l'absence de Google dans
 `index.html`. Les pages autonomes (`pages/lien*.html`) et `og-image.mjs`, eux,
 chargent encore Google Fonts : ce sont des HTML hors bundle, rarement servis.
-
-**`.hero__title` part de `opacity: 0.02`, pas de 0 — ne le « nettoyez »
-pas.** Chrome ignore pour le LCP tout élément peint à opacité 0 : à 0, le
-titre — le plus grand texte du premier écran — ne devenait candidat qu'au
-début de son fondu, et le LCP se re-déclenchait 650 ms après le premier
-rendu (mesuré 1,77 s → 2,42 s). À 0.02 il est invisible à l'œil mais compté
-dès le premier paint (mesuré après : un seul candidat, `hero__title`, au même
-instant que le FCP). Les autres éléments du héros gardent leur `rise` depuis 0.
 
 **Les deux tambours (mobile, ≤640px).** `src/components/useSourceDrum.js` est un
 hook générique : il pose sur des éléments l'angle (`--a`) et l'opacité (`--o`)

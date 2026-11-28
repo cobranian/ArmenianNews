@@ -12,7 +12,8 @@
  * sous-pages de rubrique de la vue news), quatre visites :
  *   - bureau, thème par défaut ;
  *   - téléphone (390 px, pointer: coarse) ;
- *   - thème clair enregistré, horloge avancée de 3 h.
+ *   - thème clair enregistré, horloge avancée de 3 h, fuseau de Tokyo ;
+ *   - bureau, fuseau de Los Angeles.
  * Une visite échoue si React signale un écart ([hydratation] dans la
  * console) ou si le h1 de la page (la une sur l’accueil) a été REMPLACÉ (nœud différent après
  * montage — la preuve que la racine a été refaite).

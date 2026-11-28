@@ -127,7 +127,7 @@ export function Agenda() {
     // Every country on the same footing, alphabetical by localized name.
     // Switzerland used to be pinned to the top; it now takes its alphabetical
     // place like the rest, so the menu carries the same world-first framing as
-    // the section subtitle and the Hero baseline.
+    // the section subtitle.
     //
     // The order is NOT the default selection — that is `useState` below, which
     // still opens on Switzerland. Sorting and defaulting are deliberately kept

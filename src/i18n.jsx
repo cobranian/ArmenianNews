@@ -13,9 +13,6 @@ export { LANGS }
 const STRINGS = {
   fr: {
     'site.title': 'Arménie Info',
-    'site.tagline': 'Un instantané horaire de la vie arménienne, du monde et de Suisse',
-    'site.snapshot': 'Instantané du',
-    'site.cadence': 'chaque heure',
 
     'nav.news': 'Actualités',
     'nav.radio': 'En direct',
@@ -339,12 +336,6 @@ const STRINGS = {
   // ailleurs (test/radio-count.test.mjs).
   de: {
     'site.title': 'Arménie Info',
-    'site.tagline': 'Eine stündliche Momentaufnahme des armenischen Lebens, aus der Welt und der Schweiz',
-    // « Stand vom », pas « Momentaufnahme vom » : le composé de 14 lettres
-    // élargissait la pastille de date du héros à 354px, coupée au bord à 360
-    // ET 390. « Stand vom » est la tournure allemande d'un horodatage.
-    'site.snapshot': 'Stand vom',
-    'site.cadence': 'stündlich',
     'nav.news': 'Nachrichten',
     'nav.radio': 'Live',
     'nav.agenda': 'Agenda',
@@ -613,9 +604,6 @@ const STRINGS = {
   // valeur restent entre apostrophes droites, que lisent les tests.
   it: {
     'site.title': 'Arménie Info',
-    'site.tagline': 'Un’istantanea oraria della vita armena, dal mondo e dalla Svizzera',
-    'site.snapshot': 'Istantanea del',
-    'site.cadence': 'ogni ora',
     'nav.news': 'Notizie',
     'nav.radio': 'In diretta',
     'nav.agenda': 'Eventi',
@@ -886,9 +874,6 @@ const STRINGS = {
     // translittération arménienne ou russe, qui rouvrirait la même
     // divergence marque/métadonnées sous une autre forme.
     'site.title': 'Armenia News',
-    'site.tagline': 'An hourly snapshot of Armenian life, from the world and Switzerland',
-    'site.snapshot': 'Snapshot of',
-    'site.cadence': 'hourly',
 
     'nav.news': 'News',
     'nav.radio': 'Live',
@@ -1186,26 +1171,23 @@ const STRINGS = {
     // Elle rend en Noto Serif Armenian : Fraunces n'a pas d'arménien, donc la
     // pile de --font-display y descend d'elle-même. Trois réglages de
     // global.css étaient justifiés par « la marque ne compose que du latin »
-    // et ont dû être rouverts pour cette seule langue — la taille apparente
-    // et l'approche de `.hero__title`/`.nav__brand`, plus l'italique du héros
-    // (Noto Serif Armenian n'en a pas, le navigateur la synthétisait en
-    // penché). Si vous repassez cette marque en latin, ces trois exceptions
-    // redeviennent inutiles.
+    // et ont dû être rouverts pour cette seule langue, sur `.nav__brand` —
+    // la taille apparente, l'approche et l'italique (les deux derniers aussi
+    // sur `.brief-nav__brand`, la barre des pages statiques) (Noto Serif Armenian n'en a pas, le
+    // navigateur la synthétisait en penché). Si vous repassez cette marque en
+    // latin, ces trois exceptions redeviennent inutiles.
     //
     // Cela déroge à la règle « la marque suit le domaine » que porte
     // sites.config.js, et il faut savoir ce que ça implique : `SITES[id].brand`
     // reste « Armenia News », et le <title> se composant `${brand} · ${tagline}`,
     // l'onglet du navigateur, l'og:title et le JSON-LD de /hy/ annoncent
     // toujours « Armenia News ». L'écart est donc entre le texte VU dans la
-    // page (nav, héros, pied) et les métadonnées. Il est assumé et demandé ;
+    // page (en-tête, pied) et les métadonnées. Il est assumé et demandé ;
     // pour l'effacer il faudrait une marque par langue dans sites.config.js,
     // ce qui touche le SEO et la carte de partage (un JPG cuit qui dit
     // « Armenia News »). Ne « corrigez » pas l'un des deux côtés seul en
     // croyant réparer une incohérence : les deux valeurs sont voulues.
     'site.title': 'Արմենիա Ինֆո',
-    'site.tagline': 'Հայկական կյանքի ժամային պատկեր՝ աշխարհից և Շվեյցարիայից',
-    'site.snapshot': 'Պատկեր՝',
-    'site.cadence': 'ամեն ժամ',
 
     'nav.news': 'Լուրեր',
     'nav.radio': 'Ուղիղ',
@@ -1502,9 +1484,6 @@ const STRINGS = {
     // News), pas la langue — voir sites.config.js et le commentaire jumeau
     // dans le bloc `en`.
     'site.title': 'Armenia News',
-    'site.tagline': 'Ежечасный снимок армянской жизни, со всего мира и из Швейцарии',
-    'site.snapshot': 'Снимок от',
-    'site.cadence': 'каждый час',
 
     'nav.news': 'Новости',
     'nav.radio': 'В эфире',
@@ -1804,9 +1783,6 @@ const STRINGS = {
   // Comme en/ru, la marque suit le domaine (.org = Armenia News).
   es: {
     'site.title': 'Armenia News',
-    'site.tagline': 'Una instantánea horaria de la vida armenia, del mundo y de Suiza',
-    'site.snapshot': 'Instantánea del',
-    'site.cadence': 'cada hora',
 
     'nav.news': 'Noticias',
     'nav.radio': 'En vivo',
