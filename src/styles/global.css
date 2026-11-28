@@ -4786,7 +4786,8 @@ html:lang(hy) .brief-nav__brand {
 .culture__figure--motif,
 .culture-thumb--motif,
 .ccase__motif,
-.vcard__motif {
+.vcard__motif,
+.une__media.culture-motif {
   background: repeating-linear-gradient(45deg, var(--line) 0 1px, transparent 1px 14px);
 }
 .culture__credit {
@@ -6111,8 +6112,23 @@ html:lang(hy) .rubricbar__list li::before {
     line-clamp: 2;
     overflow: hidden;
   }
+  /* Les flèches ‹ › (retouches du 28 nov., vague 2) : dans la bande du bas,
+     de part et d'autre de la consigne, HORS de l'iframe — ni sur la vidéo ni
+     sur les commandes du lecteur YouTube. 44 px, inactives aux bouts comme
+     sur ordinateur ; le glissement reste. */
   .vp__nav {
-    display: none;
+    top: auto;
+    bottom: calc(6px + env(safe-area-inset-bottom, 0px));
+    transform: none;
+    width: 44px;
+    height: 44px;
+    font-size: 1.4rem;
+  }
+  .vp__nav--prev {
+    left: calc(12px + env(safe-area-inset-left, 0px));
+  }
+  .vp__nav--next {
+    right: calc(12px + env(safe-area-inset-right, 0px));
   }
   .vp__rail {
     top: calc(78px + env(safe-area-inset-top, 0px));
@@ -6146,7 +6162,8 @@ html:lang(hy) .rubricbar__list li::before {
     bottom: 0;
     height: calc(56px + env(safe-area-inset-bottom, 0px));
     margin: 0;
-    padding: 0 20px env(safe-area-inset-bottom, 0px);
+    /* La place des deux flèches (44 px + 12 px de bord + 8 px d'air). */
+    padding: 0 64px env(safe-area-inset-bottom, 0px);
     font-family: var(--font-body);
     font-size-adjust: var(--fsa-body);
     font-size: 0.82rem;
@@ -6213,6 +6230,62 @@ html:lang(hy) .rubricbar__list li::before {
 @media (prefers-reduced-motion: reduce) {
   .newsmore__btn {
     transition: none;
+  }
+}
+
+/* === L'onglet Culture façon « une » (pages statiques, culture-pages.mjs) ===
+   Index, rubriques et page Vidéos reprennent la présentation des Actualités :
+   la barre (.rubricbar), la une (.une__*) et sa suite (.newsmore). Seuls le
+   conteneur, l'intro de l'index et la grille de vidéos sont propres ici. */
+.culture-une {
+  padding-block: clamp(20px, 4vw, 40px) 64px;
+}
+.culture-une__intro {
+  max-width: 46rem;
+  margin: -6px 0 20px;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--text-soft);
+}
+/* La suite au-delà des six premières cartes : masquée SOUS html.js seulement
+   (theme-init.js) — sans JavaScript, tout se lit, et le bouton, qui ne
+   ferait rien, disparaît (src/showMore.js). */
+html.js [data-more-hidden] {
+  display: none;
+}
+html:not(.js) [data-more-actions] {
+  display: none;
+}
+/* La page Vidéos : les cartes de la bande de l'accueil (.vcard), en grille —
+   cinq de front, trois sur tablette, deux sur téléphone. Ici des liens (vers
+   l'article, qui intègre la vidéo) : le texte clair fixe de la carte, même au
+   survol (`a:hover` passerait sinon le titre en abricot sur la photo). */
+.vgrid__list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.vgrid__list > li {
+  min-width: 0;
+}
+a.vcard,
+a.vcard:hover {
+  color: #f6efe0;
+}
+@media (max-width: 1000px) {
+  .vgrid__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .vgrid__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
 }
 

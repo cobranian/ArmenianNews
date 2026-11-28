@@ -5,6 +5,8 @@ import { RadioBar } from './components/RadioBar.jsx'
 import { PRERENDERING } from './renderClock.js'
 import { startSoftnav } from './softnav.js'
 import { appChunkOf } from './softnavRules.js'
+import { startShowMore } from './showMore.js'
+import { mountVideoIslands } from './videoIsland.js'
 import './styles/global.css'
 
 // La COQUE de toutes les pages qui portent html[data-softnav] — les vues React
@@ -75,14 +77,24 @@ if (PRERENDERING) {
     )
   }
 
+  // « Afficher plus » des pages statiques Culture : un écouteur sur document,
+  // posé une fois (src/showMore.js).
+  startShowMore()
+
   // La navigation sans rechargement : seulement sur une page qui porte la
-  // coque entière (data-softnav ET #radio-bar).
+  // coque entière (data-softnav ET #radio-bar). Elle (dé)monte aussi les îlots
+  // vidéo des pages statiques à chaque échange ; sans elle, ils sont montés
+  // une fois, ici.
+  const islands = () => mountVideoIslands(document)
   if (bar && barUi && document.documentElement.hasAttribute('data-softnav')) {
     startSoftnav({
       app,
       // L'App de la page REÇUE (son morceau, lu dans son HTML) : après un
       // instantané, c'est le morceau neuf, sur les mêmes React, i18n et moteur.
       mount: (el, href) => loadApp(href ?? DEV_APP).then(({ mount }) => mount(el)),
+      islands,
     })
+  } else {
+    islands()
   }
 }

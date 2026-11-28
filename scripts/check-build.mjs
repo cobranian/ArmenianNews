@@ -19,8 +19,10 @@
 import { access, readdir, readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, NEWS_RUBRICS, NEWS_SLUGS, NEWS_RUBRIC_SLUGS, reactPages, pageUrl, urlFor, pathFor, newsUrl, newsPath, articleUrl, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, CULTURE_RUBRICS, cultureRubricUrl, cultureRubricPath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
+import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, NEWS_RUBRICS, NEWS_SLUGS, NEWS_RUBRIC_SLUGS, reactPages, pageUrl, urlFor, pathFor, newsUrl, newsPath, articleUrl, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, CULTURE_RUBRICS, cultureRubricUrl, cultureRubricPath, cultureVideosUrl, cultureVideosPath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
 import { loadCulture } from './lib/culture-load.mjs'
+import { loadCultureVideos, videosFor } from './lib/culture-videos.mjs'
+import { parseVideoData } from '../src/videoData.js'
 import { cultureLangsBySlug, cultureAlternates } from './lib/culture-links.mjs'
 import { evenementComplet, evenementsAVenir } from '../src/agendaEvents.js'
 import { agendaGuardChecks } from './lib/agenda-guard.mjs'
@@ -603,6 +605,7 @@ function langBarProblem(html, expected, lang) {
 {
   const culture = await loadCulture(path.join(root, 'src/data/culture'), { warn: () => {} })
   const bySlug = cultureLangsBySlug(culture)
+  const cultureVideos = await loadCultureVideos(path.join(root, 'src/data/culture-videos.json'), { warn: () => {} })
   for (const site of Object.values(SITES)) {
     const other = Object.values(SITES).find((s) => s.id !== site.id).host
     const sitemap = await readFile(path.join(root, 'dist', site.id, 'sitemap.xml'), 'utf-8').catch(() => '')
@@ -649,6 +652,34 @@ function langBarProblem(html, expected, lang) {
         if (!html.includes(`<link rel="canonical" href="${cultureRubricUrl(lang, r)}" />`)) fail('canonical')
         if (html.includes('<link rel="alternate" hreflang')) fail('hreflang inattendu')
         if (sitemap.includes(`<loc>${cultureRubricUrl(lang, r)}</loc>`)) fail('présente au sitemap (noindex)')
+      }
+      // La page Vidéos : écrite si la langue a au moins une vidéo (et alors
+      // seulement), noindex + follow, canonical sur soi, sans hreflang ni
+      // JSON-LD, jamais au sitemap, la coque radio entière, et un îlot dont les
+      // données se relisent et comptent autant de vidéos que de cartes.
+      {
+        const expected = videosFor(cultureVideos, culture, lang)
+        const rel = path.join('dist', site.id, cultureVideosPath(lang).replace(/^\//, ''), 'index.html')
+        const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
+        const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
+        if (!expected.length) {
+          if (html) fail('aucune vidéo dans cette langue : page à ne pas écrire')
+        } else if (!html) {
+          fail('absente')
+        } else {
+          if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+          for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
+          if (!html.includes('<meta name="robots" content="noindex, follow" />')) fail('noindex, follow manquant')
+          if (!html.includes(`<link rel="canonical" href="${cultureVideosUrl(lang)}" />`)) fail('canonical')
+          if (html.includes('<link rel="alternate" hreflang')) fail('hreflang inattendu')
+          if (html.includes('application/ld+json')) fail('JSON-LD présent')
+          if (sitemap.includes(`<loc>${cultureVideosUrl(lang)}</loc>`)) fail('présente au sitemap (noindex)')
+          if (!html.includes('data-video-grid')) fail('îlot [data-video-grid] absent')
+          const data = parseVideoData(html.match(/<script type="application\/json" data-video-data="">([\s\S]*?)<\/script>/)?.[1])
+          const cards = (html.match(/ data-video-index="/g) || []).length
+          if (data.length !== expected.length || cards !== expected.length)
+            fail(`îlot : ${data.length} vidéos lisibles, ${cards} cartes, ${expected.length} attendues`)
+        }
       }
     }
   }

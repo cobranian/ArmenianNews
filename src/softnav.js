@@ -281,10 +281,14 @@ export function createSoftnav({
   return { navigate, popstate, keyed, get current() { return current } }
 }
 
-// Le branchement au vrai document.
-export function startSoftnav({ app = null, mount }) {
+// Le branchement au vrai document. `islands` (facultatif) monte les îlots
+// React des pages statiques (src/videoIsland.js) et rend leur démontage :
+// appelé au démarrage sur le premier document, puis à chaque échange — démonté
+// AVANT de toucher au corps, remonté sur la page reçue APRÈS l'historique.
+export function startSoftnav({ app = null, mount, islands = null }) {
   const ASSETS = assetsOf(document.documentElement.outerHTML)
   let unmount = app // Promise<() => void> | null
+  let unislands = islands ? islands() : null
 
   // L'échange DOM. Tout ce qui peut refuser la page le fait AVANT de toucher
   // au document.
@@ -307,6 +311,10 @@ export function startSoftnav({ app = null, mount }) {
     if (!alive()) return
     unmount = null
     u?.()
+    // Les îlots aussi (un lecteur vidéo ouvert, en portail sur <body>, rend la
+    // radio et son entrée d'historique en se démontant : videoSession.release).
+    unislands?.()
+    unislands = null
 
     // 3. Le corps : tout sauf #radio-bar et les <script> (ceux du document
     // restent en marche ; ceux de la page reçue ne seraient pas exécutés). Les
@@ -350,6 +358,8 @@ export function startSoftnav({ app = null, mount }) {
       unmount = mount(el, appChunkOf(html))
       await within(unmount)
     }
+    // Les îlots de la page reçue — y compris une page rendue par Retour.
+    unislands = islands ? islands() : null
     // La barre radio change de langue avec la page (LanguageProvider écoute).
     dispatchEvent(new Event('softnav'))
 

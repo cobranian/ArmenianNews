@@ -588,6 +588,37 @@ export function cultureRubricPath(lang, rubric) {
   return culturePath(lang) + CULTURE_RUBRIC_SLUGS[lang][rubric]
 }
 
+// La page « Vidéos » de Culture (scripts/lib/culture-pages.mjs, retouches du
+// 28 nov. 2026) : toutes les vidéos Culture de la langue, au même niveau que
+// les rubriques et les articles (/culture/videos/, /cultura/video/). Même
+// piège que les rubriques : un article de ce slug serait écrasé, d'où
+// CULTURE_RESERVED_SLUG_SET, que culture-validate refuse.
+export const CULTURE_VIDEOS_SLUGS = {
+  fr: 'videos/',
+  de: 'videos/',
+  it: 'video/',
+  en: 'videos/',
+  es: 'videos/',
+  hy: 'videos/',
+  ru: 'videos/',
+}
+// Tous les slugs qu'un article ne peut pas porter : rubriques et page Vidéos,
+// sans slash, toutes langues confondues.
+export const CULTURE_RESERVED_SLUG_SET = new Set([
+  ...CULTURE_RUBRIC_SLUG_SET,
+  ...Object.values(CULTURE_VIDEOS_SLUGS).map((x) => x.slice(0, -1)),
+])
+
+export function cultureVideosUrl(lang) {
+  const slug = CULTURE_VIDEOS_SLUGS[lang]
+  if (!slug) throw new Error(`pas de page Vidéos Culture en ${lang}`)
+  return cultureUrl(lang) + slug
+}
+
+export function cultureVideosPath(lang) {
+  return cultureVideosUrl(lang).slice(SITES[siteOf(lang)].host.length)
+}
+
 // Le flux RSS d'une langue (scripts/lib/feed.mjs) : feed.xml sous la page de
 // la langue — /feed.xml, /de/feed.xml, /hy/feed.xml. Un fichier statique, donc
 // sans slash final.

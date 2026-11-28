@@ -6,7 +6,7 @@
 // sinon les pages divergent — et une divergence dans les hreflang les fait
 // silencieusement ignorer par Google.
 import { readFileSync } from 'node:fs'
-import { SITES, socialFor, ALL_LANGS, urlFor, pageUrl, articleUrl, xDefaultFor, briefUrl, cultureUrl, cultureRubricUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
+import { SITES, socialFor, ALL_LANGS, urlFor, pageUrl, articleUrl, xDefaultFor, briefUrl, cultureUrl, cultureRubricUrl, cultureVideosUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
 import { AGENDA_PAYS_STRINGS } from '../../src/agendaPaysStrings.js'
 import { countryLabel } from '../../src/worldPlace.js'
 import { eventLd } from '../../src/agendaEvents.js'
@@ -475,6 +475,25 @@ export function cultureRubricHeadFor({ siteId, lang, rubric }) {
   return composeHead({
     site, lang, url: cultureRubricUrl(lang, rubric),
     title: `${s[`rubric_${rubric}`]} · ${s.title} · ${site.brand}`,
+    description: s.description,
+    alternates: [],
+    ogType: 'website',
+    graph: null,
+    robots: 'noindex, follow',
+  })
+}
+
+// La page « Vidéos » de Culture : même régime que les pages filtrées —
+// noindex, follow, canonical sur soi, sans hreflang ni données structurées
+// (ses vidéos sont déjà balisées sur leurs articles, videoLd).
+export function cultureVideosHeadFor({ siteId, lang }) {
+  const site = SITES[siteId]
+  if (!site) throw new Error(`site inconnu : ${siteId}`)
+  const s = CULTURE_STRINGS[lang]
+  if (!s) throw new Error(`pas de chaînes Culture en ${lang}`)
+  return composeHead({
+    site, lang, url: cultureVideosUrl(lang),
+    title: `${s.videos} · ${s.title} · ${site.brand}`,
     description: s.description,
     alternates: [],
     ogType: 'website',

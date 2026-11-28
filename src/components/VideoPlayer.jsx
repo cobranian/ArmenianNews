@@ -9,7 +9,8 @@ import { videoKeyAction, windowVideoSession } from '../videoSession.js'
 // reste derrière, fond assombri. La vidéo verticale part d'office ; en haut
 // le titre, le compteur « 6 sur 35 » et la croix ; ‹ › sur les côtés ; une
 // rangée de repères (un par vidéo, la courante en abricot). Sur téléphone :
-// plein cadre, repères en haut, glisser vers le haut ou le bas pour changer.
+// plein cadre, repères en haut, glisser vers le haut ou le bas pour changer,
+// ou ‹ › dans la bande du bas, hors de la vidéo (retouches du 28 nov.).
 //
 // Le clavier : ← → ↑ ↓ changent de vidéo (pas avec Alt, Ctrl ou ⌘ : c'est
 // Précédent / Suivant du navigateur), Échap ferme, Tab reste dans le calque. Une
@@ -64,7 +65,7 @@ export function VideoPlayer({ videos, index, onClose }) {
   }, [session])
 
   // Les éléments qu'on peut atteindre au clavier, dans l'ordre du DOM : la
-  // croix, ‹, le lecteur, ›. Une flèche masquée (téléphone) ou inactive (aux
+  // croix, ‹, le lecteur, ›. Une flèche masquée ou inactive (aux
   // bouts de la liste) n'en est pas.
   const focusables = useCallback(() => {
     const root = dialogRef.current

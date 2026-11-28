@@ -14,7 +14,10 @@
  *   3. clic sur la rubrique Politique → page de rubrique (React) ;
  *   4. clic sur Culture dans la barre → index Culture (statique) ;
  *   5. clic sur un article Culture (statique) ;
- *   6. Retour jusqu'à l'accueil.
+ *   5 bis. « Vidéos » dans la barre → page Vidéos (îlot) : une vidéo ouverte
+ *      coupe la radio, Échap la rend ; index Culture puis Retour, l’îlot
+ *      remonté une fois, la vidéo s’ouvre encore ;
+ *   6. Retour jusqu’à l’accueil.
  * À chaque étape : le MÊME <audio> (marqué par dataset.id), en lecture, son
  * currentTime croissant, rangé dans #radio-bar-audio (hors de la racine React
  * de la barre), le bouton « Radio en direct » de l'en-tête NEUF en
@@ -45,7 +48,7 @@ import { fileURLToPath } from 'node:url'
 import { preview } from 'vite'
 import puppeteer from 'puppeteer-core'
 import { findChrome } from './lib/chrome.mjs'
-import { SITES, newsPath, culturePath, pathFor, langPath, primaryLang, CULTURE_RUBRIC_SLUG_SET, NEWS_RUBRIC_SLUGS } from '../sites.config.js'
+import { SITES, newsPath, culturePath, cultureVideosPath, pathFor, langPath, primaryLang, CULTURE_RESERVED_SLUG_SET, NEWS_RUBRIC_SLUGS } from '../sites.config.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const executablePath = findChrome()
@@ -258,6 +261,47 @@ async function scrollAway(tab) {
   return tab.evaluate(() => Math.round(scrollY))
 }
 
+// Une vidéo de la page Vidéos, radio en lecture : l'îlot est monté UNE fois,
+// un clic sur la première carte ouvre le lecteur SANS quitter la page (le
+// lien de la carte vise l'article), la radio se coupe (radio:duck), Échap
+// ferme, la radio reprend d'elle-même (radio:unduck), le focus revient à la
+// carte. Le lecteur YouTube, lui, ne charge rien (requêtes coupées).
+async function videoRound(tab, state, label) {
+  const probe = () =>
+    tab.evaluate(() => {
+      const a = [...document.querySelectorAll('#radio-bar-audio audio')].find((x) => x.dataset.id === 'softnav-probe')
+      return {
+        hosts: document.querySelectorAll('[data-video-grid] [data-video-host]').length,
+        vp: document.querySelectorAll('.vp').length,
+        paused: a ? a.paused : null,
+        path: location.pathname,
+        focus: document.activeElement?.getAttribute('data-video-index') ?? null,
+      }
+    })
+  const p0 = await probe()
+  ok(p0.hosts === 1, `${label} : îlot monté une fois (${p0.hosts})`)
+  const clicked = await tab.evaluate(() => {
+    const c = document.querySelector('[data-video-grid] [data-video-index="0"]')
+    c?.click()
+    return !!c
+  })
+  await tab.waitForSelector('.vp', { timeout: 5000 }).catch(() => {})
+  await new Promise((r) => setTimeout(r, 700))
+  const p1 = await probe()
+  ok(clicked && p1.vp === 1 && p1.paused === true && p1.path === p0.path, `${label} : lecteur ouvert sur place, radio coupée (${JSON.stringify(p1)})`)
+  await tab.keyboard.press('Escape')
+  const resumed = await tab
+    .waitForFunction(() => {
+      const a = [...document.querySelectorAll('#radio-bar-audio audio')].find((x) => x.dataset.id === 'softnav-probe')
+      return !document.querySelector('.vp') && a && !a.paused
+    }, { timeout: 8000 })
+    .then(() => true, () => false)
+  await new Promise((r) => setTimeout(r, 900))
+  const p2 = await probe()
+  ok(resumed && p2.path === p0.path && p2.focus === '0', `${label} : Échap ferme, la radio reprend, focus sur la carte (${JSON.stringify(p2)})`)
+  state.softnavWarnings.splice(0)
+}
+
 async function scenario(site, origin, dir, width) {
   const lang = primaryLang(site.id)
   const { ctx, tab, state } = await openTab(origin, width.viewport)
@@ -321,7 +365,7 @@ async function scenario(site, origin, dir, width) {
           .map((a) => a.getAttribute('href'))
           .find((h) => h.startsWith(cp) && /^[a-z0-9-]+\/$/.test(h.slice(cp.length)) && !rubrics.includes(h.slice(cp.length, -1))) ?? null,
       cult,
-      [...CULTURE_RUBRIC_SLUG_SET],
+      [...CULTURE_RESERVED_SLUG_SET],
     )
     if (ok(!!article, `article Culture trouvé (${article})`)) {
       trail.push([cult, await scrollAway(tab)])
@@ -329,6 +373,31 @@ async function scenario(site, origin, dir, width) {
       exp = await arrive(tab, dir, article)
       before = await stepOk(tab, state, `index → article Culture ${article}`, exp, before)
       ok(await tab.evaluate(() => !!document.querySelector('nav.rubricbar')), 'article Culture : sa barre de rubriques')
+    }
+
+    // 5 bis. « Vidéos » dans la barre Culture → page Vidéos (statique, îlot
+    // React monté par l'entrée). Une vidéo ouverte coupe la radio, Échap la
+    // rend ; puis l'index, et Retour : l'îlot remonté, une seule fois, et le
+    // lecteur s'ouvre encore.
+    const vids = cultureVideosPath(lang)
+    const here = await tab.evaluate(() => location.pathname)
+    trail.push([here, await scrollAway(tab)])
+    if (ok(await clickHref(tab, vids), `lien Vidéos (${vids}) dans la barre Culture`)) {
+      exp = await arrive(tab, dir, vids)
+      before = await stepOk(tab, state, `${here} → page Vidéos ${vids}`, exp, before)
+      await videoRound(tab, state, 'page Vidéos')
+      before = await stepOk(tab, state, 'page Vidéos, après le lecteur', exp, before)
+      trail.push([vids, await scrollAway(tab)])
+      await clickHref(tab, cult)
+      exp = await arrive(tab, dir, cult)
+      before = await stepOk(tab, state, `page Vidéos → index Culture ${cult}`, exp, before)
+      const [, y] = trail.pop()
+      await tab.goBack()
+      exp = await arrive(tab, dir, vids)
+      before = await stepOk(tab, state, `Retour → ${vids}`, exp, before)
+      ok(Math.abs(before.y - y) <= 5, `Retour → ${vids} : défilement ${y} → ${before.y}`)
+      await videoRound(tab, state, 'page Vidéos après Retour')
+      before = await stepOk(tab, state, 'page Vidéos après Retour, après le lecteur', exp, before)
     }
 
     // 6. Retour jusqu'à l'accueil, position rendue.

@@ -8,7 +8,7 @@
 // illisible. Une traduction absente ou périmée retire seulement sa langue.
 // Une NOTE n'est jamais bloquante : elle concerne une langue facultative
 // (de, it), que culture-check imprime sans échouer.
-import { ALL_LANGS, CULTURE_SLUG, CULTURE_RUBRICS, CULTURE_RUBRIC_SLUG_SET } from '../../sites.config.js'
+import { ALL_LANGS, CULTURE_SLUG, CULTURE_RUBRICS, CULTURE_RUBRIC_SLUG_SET, CULTURE_RESERVED_SLUG_SET } from '../../sites.config.js'
 import { parseFrontMatter, bodyHash } from './culture-markdown.mjs'
 import { isFreeLicense } from './culture-license.mjs'
 import { validateShort, shortHash, parseShortJson, shortReference, shortReferenceOf, needSpoken } from './culture-short.mjs'
@@ -145,9 +145,11 @@ export function validateArticle({ slug, meta, texts, images, shorts, videos, str
   if (!CULTURE_SLUG.test(slug ?? '')) return { errors: [`slug invalide : ${slug}`], notes: [], langs: {}, shorts: {}, frShort: null }
   // /culture/<rubrique>/ et /culture/<article>/ sont au même niveau : un article
   // dont le slug vaut un slug de rubrique (dans n'importe quelle langue)
-  // serait écrasé par la page filtrée.
+  // serait écrasé par la page filtrée. Même règle pour la page Vidéos.
   if (CULTURE_RUBRIC_SLUG_SET.has(slug))
     return { errors: [`slug « ${slug} » réservé à une rubrique Culture`], notes: [], langs: {}, shorts: {}, frShort: null }
+  if (CULTURE_RESERVED_SLUG_SET.has(slug))
+    return { errors: [`slug « ${slug} » réservé à la page Vidéos de Culture`], notes: [], langs: {}, shorts: {}, frShort: null }
   const fatal = []
   const errors = []
   if (!meta || meta.slug !== slug) fatal.push('meta.json absent, illisible ou de slug incohérent')

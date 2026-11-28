@@ -519,6 +519,10 @@ part ailleurs** : ses deux `<audio>` sont attachés sous `#radio-bar`. Un
 `<audio>` créé dans un composant serait détruit avec lui à l'échange suivant :
 la radio se tairait en naviguant, sans erreur. `npm run softnav-check` joue le
 parcours avec un faux flux local et vérifie que le même `<audio>` joue encore.
+Un îlot React sur une page statique (la page Vidéos de Culture) se monte par
+l'option `islands` de `startSoftnav` (`src/videoIsland.js`), démonté avant
+chaque échange et remonté après, Retour compris : monté une seule fois au
+chargement, il mourrait au premier échange sans un mot.
 
 ## Données : ce qui est scrapé vs. curé à la main
 

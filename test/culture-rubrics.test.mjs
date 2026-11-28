@@ -15,7 +15,7 @@ import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
-  CULTURE_RUBRICS, CULTURE_RUBRIC_SLUGS, CULTURE_RUBRIC_SLUG_SET, cultureRubricUrl, cultureRubricPath, ALL_LANGS, SITES,
+  CULTURE_RUBRICS, CULTURE_RUBRIC_SLUGS, CULTURE_RUBRIC_SLUG_SET, CULTURE_RESERVED_SLUG_SET, cultureRubricUrl, cultureRubricPath, ALL_LANGS, SITES,
 } from '../sites.config.js'
 import { CULTURE_STRINGS } from '../src/cultureStrings.js'
 import { validateArticle } from '../scripts/lib/culture-validate.mjs'
@@ -83,7 +83,7 @@ test('les articles réels : aucun slug ne collisionne, tous ont une rubrique val
   const list = await loadCulture(dir, silent)
   assert.ok(list.length >= 36)
   for (const a of list) {
-    assert.ok(!CULTURE_RUBRIC_SLUG_SET.has(a.slug), a.slug)
+    assert.ok(!CULTURE_RESERVED_SLUG_SET.has(a.slug), a.slug)
     assert.ok(CULTURE_RUBRICS.includes(a.meta.rubrique), `${a.slug} : ${a.meta.rubrique}`)
   }
 })
