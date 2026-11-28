@@ -108,10 +108,11 @@ only `projects.default`.
 
 `npm run build` produces `dist/ch/` and `dist/org/` (with `dist/org/hy/` and
 `dist/org/ru/` derived from `dist/org/index.html`); `npm run check` validates
-all twelve pages — the four home pages above, plus their `/radio` and
-`/agenda`/`/events` siblings (see [`sites.config.js`](./sites.config.js) →
-`VIEWS`) — plus the two `sitemap.xml`/`robots.txt` pairs; `npm run
-prerender` bakes the snapshot's articles into all twelve. Deploying by hand takes
+every built page — the React pages (each language's home page and its other
+views, see [`sites.config.js`](./sites.config.js) → `VIEWS` and
+`reactPages`) and the static ones — plus the two `sitemap.xml`/`robots.txt`
+pairs; `npm run prerender` bakes the snapshot's articles into every React
+page. Deploying by hand takes
 two commands, because each site needs its own project **and its own
 credentials**:
 
@@ -272,8 +273,8 @@ npm test             # 162 tests: sites.config.js derivations, hreflang per view
 npm run lint
 npm run build        # builds both showcases into dist/ch/ and dist/org/
 npm run build:one    # a single Vite build into dist/ (troubleshooting only — not what ships)
-npm run check        # validates the 12 built pages (lang, canonical, reciprocal hreflang) + the 2 sitemap/robots pairs
-npm run prerender    # bakes all 12 pages with Puppeteer, after `npm run build`
+npm run check        # validates the built pages (lang, canonical, reciprocal hreflang) + the 2 sitemap/robots pairs
+npm run prerender    # bakes the React pages with Puppeteer, after `npm run build`
 npm run preview      # preview dist/ch (what armenie-info.web.app actually serves)
 npm run preview:org  # preview dist/org
 npm run screenshot   # after build: capture the Don Narek carousel into dist/ch/don-narek-{desktop,mobile}.png

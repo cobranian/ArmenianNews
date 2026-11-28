@@ -227,9 +227,12 @@ jobs:
       # in raw HTML instead of an empty #root.
       # Best-effort, like the screenshot: a prerender failure must never
       # block the deploy — worst case we ship the plain SPA, as before.
+      # timeout-minutes : un Chrome qui se fige ne doit pas tenir le job
+      # jusqu'à la limite de six heures (le déploiement attend derrière).
       - name: Prerender the React pages
         id: prerender
         continue-on-error: true
+        timeout-minutes: 15
         env:
           PUPPETEER_EXECUTABLE_PATH: ${{ steps.chrome.outputs.chrome-path }}
         run: npm run prerender
@@ -278,11 +281,11 @@ jobs:
             exit 0
           fi
           gh issue create \
-            --title "[prerender-down] Le prérendu échoue — les 12 pages partent sans texte" \
+            --title "[prerender-down] Le prérendu échoue — les pages React partent sans texte" \
             --assignee cobranian \
             --body "$(cat <<EOF
           L'étape \`npm run prerender\` a échoué. Le déploiement a continué (c'est
-          voulu), mais les douze pages sont servies en **SPA nue** : \`<div id="root"></div>\`
+          voulu), mais les pages React sont servies en **SPA nue** : \`<div id="root"></div>\`
           vide, donc **aucun texte d'article pour les moteurs de recherche**.
 
           Les lecteurs ne voient rien : React s'hydrate côté navigateur. Ce sont les
@@ -333,7 +336,7 @@ jobs:
           | while read -r n; do
               [ -n "$n" ] || continue
               echo "Prérendu revenu — fermeture de #$n"
-              gh issue close "$n" --comment "Prérendu revenu : les douze pages sont cuites. $RUN_URL"
+              gh issue close "$n" --comment "Prérendu revenu : les pages React sont cuites. $RUN_URL"
             done
 
       # IndexNow, premier temps : recopier les sitemaps EN LIGNE avant que le

@@ -60,7 +60,7 @@ Cinq choses à savoir avant d'y toucher, toutes payées une fois :
   défileur, et un défileur a un début et une fin. Les contournements connus
   triplent la liste dans le DOM — inacceptable ici, puisque ce sont les mêmes
   `<button role="tab">` qui servent de rail horizontal sur large écran et que
-  `npm run prerender` cuit dans les 28 pages. La roue est donc pilotée à la
+  `npm run prerender` cuit dans les pages React. La roue est donc pilotée à la
   main sur les éléments réels.
 - **Le repli sans JavaScript est porté par le CSS.** C'est le hook qui pose la
   classe `is-drum` ; son **absence** déclenche le repli (une liste plate,
@@ -153,7 +153,7 @@ toutes lettres, et « Voir les 12 stations » / « Показать все 12 р
   visible — jamais au montage, puisque la console est sous le pli. Combiné à
   `html { scroll-behavior: smooth }`, un appel dans un effet faisait glisser la
   page par-dessus le héros à chaque chargement : mesuré, `scrollY` 0 → 485px en
-  une seconde, sur les douze pages. Pour recentrer un élément dans un défileur,
+  une seconde, sur toutes les pages React. Pour recentrer un élément dans un défileur,
   **écrivez `scrollLeft` / `scrollTop` sur ce défileur** : par construction, cela
   ne peut bouger que lui.
 - **`visibility: hidden` retire de l'arbre d'accessibilité, `opacity: 0` non.**
