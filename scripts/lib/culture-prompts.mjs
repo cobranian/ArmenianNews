@@ -3,7 +3,7 @@
 // fournit AUCUNE URL publiée : sources, liens et événement sont ajoutés par
 // le code (leçon de la brève). Ses réponses sont des JSON qu'on extrait d'un
 // texte éventuellement enrobé (clôtures ```json, phrase d'introduction).
-import { SHORT_FACTS, SHORT_MAX_TEXT, SHORT_MAX_SPOKEN, YT_TITLE_MAX, TRACK_IDS, HASHTAG } from './culture-short.mjs'
+import { SHORT_FACTS, SHORT_MAX_TEXT, SHORT_MAX_SPOKEN, YT_TITLE_MAX, HASHTAG } from './culture-short.mjs'
 
 export const MAX_EXTRACT = 24000
 
@@ -99,11 +99,15 @@ export function buildDraftMessages({ topic, entity = null, sources, facts = [], 
 // Le texte du Short (src/data/culture/<slug>/short.fr.json), rédigé par un
 // appel À PART, après l'article et depuis lui seul : la vidéo ne fait jamais
 // échouer l'article, et elle ne peut dire que ce que l'article dit déjà.
-// Les thèmes des pistes : video/ (mazia, sergo, otar).
+// Les pistes que le modèle PROPOSE (video/src/shorts/music.json). mazia et otar
+// n'y sont plus : elles restent valides dans short.fr.json (TRACK_IDS) pour les
+// Shorts déjà publiés, mais un nouveau Short ne les reçoit plus.
 export const TRACK_THEMES = {
-  mazia: 'foi, écrit, pierre (églises, monastères, manuscrits, alphabet, khatchkars)',
-  sergo: 'histoire, batailles (rois, guerres, royaumes, résistances)',
-  otar: 'vie, fête, arts (musique, danse, cuisine, artisanat, artistes)',
+  atlas: 'ample, arménien (foi, pierre, monastères, alphabet, manuscrits, Komitas)',
+  echoes: 'épique, solennel (batailles, royaumes, forteresses, empires, historiens)',
+  medina: 'doux, chaleureux (table, danse, fêtes, artisanat, chanson populaire)',
+  whispers: 'calme, méditatif, oud seul (écrivains, poètes, peintres, manuscrits, cinéma)',
+  sergo: 'duduk (le duduk et ses maîtres, la musique arménienne traditionnelle)',
 }
 
 const SHORT_EXAMPLE = {
@@ -115,10 +119,10 @@ const SHORT_EXAMPLE = {
   outroTitle: 'Le duduk',
   ytTitle: "Le duduk, le hautbois d'abricotier qui faisait pleurer Khatchatourian",
   ytLead: "Taillé dans le bois d'abricotier, le duduk est un hautbois arménien à anche double, mentionné dès le Ve siècle. L'UNESCO l'a proclamé patrimoine culturel immatériel de l'humanité en 2005.",
-  music: 'otar',
+  music: 'sergo',
 }
 
-const SHORT_SHAPE = `{"facts": [{"eyebrow": "…", "title": "…", "text": "…", "spoken": "…", "big": false}, … ${SHORT_FACTS} faits], "outroTitle": "…", "ytTitle": "…", "ytLead": "…", "music": "${TRACK_IDS.join('|')}"}`
+const SHORT_SHAPE = `{"facts": [{"eyebrow": "…", "title": "…", "text": "…", "spoken": "…", "big": false}, … ${SHORT_FACTS} faits], "outroTitle": "…", "ytTitle": "…", "ytLead": "…", "music": "${Object.keys(TRACK_THEMES).join('|')}"}`
 // Le mot-dièse est ajouté au titre YouTube par le code : la limite le compte.
 const YT_TITLE_ROOM = YT_TITLE_MAX - HASHTAG.fr.length - 1
 
@@ -135,7 +139,7 @@ const SHORT_RULES = [
   '- outroTitle : le nom du sujet, court.',
   `- ytTitle : le titre YouTube, accrocheur et exact, ${YT_TITLE_ROOM} caractères au plus (le mot-dièse ${HASHTAG.fr} est ajouté ensuite).`,
   '- ytLead : deux phrases qui présentent le sujet.',
-  `- music : la piste dont le thème convient au sujet — ${TRACK_IDS.map((id) => `${id} : ${TRACK_THEMES[id]}`).join(' ; ')}.`,
+  `- music : la piste dont le thème convient au sujet — ${Object.entries(TRACK_THEMES).map(([id, theme]) => `${id} : ${theme}`).join(' ; ')}.`,
   '- Aucun lien, aucune URL, aucun mot-dièse.',
 ]
 

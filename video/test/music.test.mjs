@@ -6,12 +6,13 @@
 // récents recevaient le crédit et la licence d'otar dans reels:add).
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { mkdtempSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdtempSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { musicCredit, musicFor } from '../scripts/music.mjs'
 import { withCredit } from '../scripts/credit-pending.mjs'
+import { shareAlikeLicense } from '../../scripts/lib/youtube-meta.mjs'
 
 const music = JSON.parse(readFileSync(new URL('../src/shorts/music.json', import.meta.url)))
 
@@ -65,4 +66,52 @@ test('withCredit est idempotent', () => {
   const once = withCredit('Texte', 'ani')
   assert.equal(withCredit(once, 'ani'), once)
   assert.ok(once.startsWith('Texte\n\n♪ '))
+})
+
+// Les pistes Pixabay (28 nov. 2026) : licence propre, pas de BY-SA, fichiers
+// livrés, tous les articles classés. « History Documentary » (leberch) est
+// enregistrée Content ID : elle ne doit jamais revenir.
+test('chaque piste de TRACKS a son fichier dans public/music/', () => {
+  for (const [id, t] of Object.entries(music.TRACKS))
+    assert.ok(existsSync(new URL(`../public/${t.file}`, import.meta.url)), `${id} : ${t.file} absent`)
+})
+
+test('chaque valeur de BY_SLUG est une piste connue, et la piste History est exclue', () => {
+  for (const [slug, id] of Object.entries(music.BY_SLUG)) assert.ok(id in music.TRACKS, `${slug} → ${id}`)
+  assert.ok(!('history' in music.TRACKS))
+  assert.ok(!JSON.stringify(music).includes('leberch'))
+})
+
+test('chaque article Culture est classé dans BY_SLUG', () => {
+  const dir = new URL('../../src/data/culture/', import.meta.url)
+  const slugs = readdirSync(dir, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && existsSync(new URL(`${d.name}/fr.md`, dir)))
+    .map((d) => d.name)
+  assert.ok(slugs.length > 30)
+  for (const s of slugs) assert.ok(s in music.BY_SLUG, `BY_SLUG sans ${s}`)
+})
+
+test('le crédit d’une piste Pixabay : titre, auteur, licence, page — et aucune obligation BY-SA', () => {
+  for (const id of ['atlas', 'medina', 'echoes', 'whispers']) {
+    const t = music.TRACKS[id]
+    assert.equal(t.license, 'Pixabay Content License')
+    assert.ok(t.url.startsWith('https://pixabay.com/music/'))
+    assert.equal(shareAlikeLicense('CC BY 4.0', t.license), null)
+    assert.equal(shareAlikeLicense('CC BY-SA 3.0', t.license), 'CC BY-SA 3.0')
+  }
+  const dir = culture({ x: { music: 'atlas' } })
+  assert.equal(
+    musicCredit('x', { culture: dir }),
+    '♪ Atlas • Armenia — Vadim_Makes_Sound · Pixabay Content License · https://pixabay.com/music/orchestral-atlas-armenia-566009/',
+  )
+})
+
+test('SUGGESTED classe chaque article Culture sur une piste proposée (jamais mazia, otar, History)', () => {
+  const dir = new URL('../../src/data/culture/', import.meta.url)
+  const slugs = readdirSync(dir, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && existsSync(new URL(`${d.name}/fr.md`, dir)))
+    .map((d) => d.name)
+  for (const s of slugs) assert.ok(['atlas', 'echoes', 'medina', 'sergo', 'whispers'].includes(music.SUGGESTED[s]), `SUGGESTED sans ${s}`)
+  const counts = Object.values(music.SUGGESTED).reduce((c, id) => ({ ...c, [id]: (c[id] ?? 0) + 1 }), {})
+  for (const n of Object.values(counts)) assert.ok(n >= 5 && n <= 10, JSON.stringify(counts))
 })

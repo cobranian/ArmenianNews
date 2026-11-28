@@ -1,16 +1,23 @@
-// La musique des Shorts : une piste de duduk par thème, sous licence libre.
+// La musique des Shorts : une piste par thème, sous licence libre.
 // Les fichiers de public/music/ sont normalisés à ~-16 LUFS (ffmpeg loudnorm)
 // depuis les originaux de music-src/ (hors git) ; le premier silence de la
 // piste de Mazia est déjà coupé.
 //
 // Jamais un enregistrement du commerce : Content ID le revendiquerait et les
 // Reels partiraient muets. Le crédit va dans CHAQUE description (musicCredit).
+//
+// Pixabay (atlas, medina, echoes, whispers ; Pixabay Content License : usage commercial
+// libre, crédit non exigé mais donné). Le 28 nov. 2026, leurs pages Pixabay ne
+// montraient aucun badge « Content ID Registered » — une piste Pixabay peut
+// pourtant être revendiquée après coup : contester avec le lien de la page.
+// EXCLUE : « History Documentary » (leberch) — enregistrée Content ID, exclue
+// le 28 nov. 2026 ; ne pas la rajouter.
 import React from 'react'
 import { interpolate, staticFile, useVideoConfig } from 'remotion'
 import { Audio } from '@remotion/media'
 import music from './music.json'
 
-export type TrackId = 'mazia' | 'sergo' | 'otar'
+export type TrackId = 'mazia' | 'sergo' | 'otar' | 'atlas' | 'medina' | 'echoes' | 'whispers'
 
 export type Track = {
   file: string
@@ -22,16 +29,27 @@ export type Track = {
 
 // Les pistes et leur classement par slug vivent dans music.json : Node (scripts/)
 // les lit sans analyseur TSX. Les commentaires de choix musical y sont perdus ;
-// repères : mazia = ample (foi, écrit, pierre), sergo = sombre (histoire,
-// batailles, royaumes), otar = populaire (vie, fête, arts).
+// repères — proposées aux nouveaux articles : atlas = ample, arménien (foi,
+// pierre, monastères, alphabet), echoes = épique, solennel (batailles,
+// royaumes), medina = doux, chaleureux (table, danse, fêtes, artisanat),
+// whispers = oud seul, calme, méditatif (écrivains, poètes, peintres,
+// manuscrits, cinéma), sergo = duduk (le duduk, Djivan Gasparyan, quelques
+// autres). mazia et otar ne sont plus proposées mais restent : les vidéos
+// déjà publiées les créditent.
 export const TRACKS = music.TRACKS as Record<TrackId, Track>
 
 
-// Un slug absent tombe sur « otar » : un nouvel article a donc toujours une
-// musique, mais il vaut mieux le classer dans music.json en l'ajoutant.
+// Un slug absent tombe sur « sergo » (le duduk, neutre et sobre : il ne
+// contredit aucun sujet) : un nouvel article a donc toujours une musique, mais
+// il vaut mieux le classer dans music.json en l'ajoutant.
+// BY_SLUG est une COPIE : sync.mjs la réécrit à chaque `npm test` / rendu depuis
+// src/data/culture/<slug>/short.fr.json#music, qui seul fait foi (les vidéos
+// publiées gardent leur piste). music.json#SUGGESTED est le classement par
+// ambiance sur atlas / echoes / medina / sergo : il n'est lu par aucun rendu,
+// il sert à choisir `music` d'un short.fr.json qu'on retouche avant rendu.
 const BY_SLUG = music.BY_SLUG as Record<string, TrackId>
 
-export const trackFor = (slug: string): Track => TRACKS[BY_SLUG[slug] ?? 'otar']
+export const trackFor = (slug: string): Track => TRACKS[BY_SLUG[slug] ?? 'sergo']
 
 // Ligne de crédit pour la description YouTube / la légende du Reel.
 export const musicCredit = (slug: string) => {
