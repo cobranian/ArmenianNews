@@ -410,7 +410,7 @@ async function scenario(site, origin, dir, width) {
 
 // Le faux déploiement : une copie de dist/<site> où la page de rubrique
 // Politique porte une autre feuille CSS, comme si le site avait été republié
-// entre l'ouverture de l'accueil et le clic.
+// entre l'ouverture de « À la une » et le clic.
 async function fakeDeploy(site, width) {
   const lang = primaryLang(site.id)
   const tmp = mkdtempSync(path.join(os.tmpdir(), `softnav-${site.id}-`))
@@ -428,9 +428,12 @@ async function fakeDeploy(site, width) {
     writeFileSync(file, html.replaceAll(css, next))
     const { ctx, tab, state } = await openTab(served.origin, width.viewport)
     try {
-      await tab.goto(served.origin + langPath(site.id, lang), { waitUntil: 'networkidle0' })
+      // Départ de « À la une » (vue React, comme l'accueil) : depuis le 28 nov.
+      // 2026 l'accueil n'a plus de barre des rubriques, donc plus de lien vers
+      // une rubrique ; la barre de la vue Actualités en porte un.
+      await tab.goto(served.origin + newsPath(lang), { waitUntil: 'networkidle0' })
       const o = await tab.evaluate(() => performance.timeOrigin)
-      ok(await clickHref(tab, rub), `faux déploiement : lien vers ${rub} sur l'accueil`)
+      ok(await clickHref(tab, rub), `faux déploiement : lien vers ${rub} sur « À la une »`)
       const reloaded = await tab
         .waitForFunction((p, o0) => location.pathname === p && performance.timeOrigin !== o0 && !!document.querySelector('[data-view="news"]'), { timeout: 15000 }, rub, o)
         .then(() => true, () => false)
@@ -471,7 +474,10 @@ async function fakeSnapshot(site, width) {
     writeFileSync(file, html.replaceAll(app, next))
     const { ctx, tab, state } = await openTab(served.origin, width.viewport)
     try {
-      await tab.goto(served.origin + langPath(site.id, lang), { waitUntil: 'networkidle0' })
+      // Départ de « À la une » (vue React, comme l'accueil) : depuis le 28 nov.
+      // 2026 l'accueil n'a plus de barre des rubriques, donc plus de lien vers
+      // une rubrique ; la barre de la vue Actualités en porte un.
+      await tab.goto(served.origin + newsPath(lang), { waitUntil: 'networkidle0' })
       await tab.waitForSelector('.rbar__play', { timeout: 10000 })
       await tab.click('.rbar__play')
       const playing = await tab

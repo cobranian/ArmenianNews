@@ -44,14 +44,15 @@ garde la cohérence des trois artefacts et l'absence de Google dans
 `index.html`. Les pages autonomes (`pages/lien*.html`) et `og-image.mjs`, eux,
 chargent encore Google Fonts : ce sont des HTML hors bundle, rarement servis.
 
-**Les deux tambours (mobile, ≤640px).** `src/components/useSourceDrum.js` est un
+**Le tambour (mobile, ≤640px).** `src/components/useSourceDrum.js` est un
 hook générique : il pose sur des éléments l'angle (`--a`) et l'opacité (`--o`)
 qui les répartissent sur un **cylindre tournant à 360°, qui boucle** — après le
-dernier revient le premier, dans les deux sens. Deux appelants s'en servent :
+dernier revient le premier, dans les deux sens. Un seul appelant depuis le
+28 nov. 2026 (le fil par source de l'accueil, qui l'utilisait pour ses
+rubriques, a cédé la place à la barre des rubriques de la vue Actualités) :
 
 | Appelant | Ce qui tourne | État replié / déplié |
 |---|---|---|
-| `NewsBrowser.jsx` | jusqu'à 9 rubriques (une vide est masquée) | — |
 | `Radio.jsx` | les 17 stations | déplié = grille à plat, la roue s'éteint (`enabled: false`) |
 
 Cinq choses à savoir avant d'y toucher, toutes payées une fois :

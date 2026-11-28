@@ -17,7 +17,7 @@ import { Motif, hash, THEMES } from './motifs.jsx'
 //
 // L'âge part de l'heure du PRÉRENDU (useClientNow) et ne change qu'au montage :
 // un « 3 h » cuit contre un « 5 h » calculé ferait refaire toute la page.
-function UneCard({ a, lead, level, now }) {
+export function UneCard({ a, lead, level, now }) {
   const { t, lang, formatAge } = useI18n()
   const [broken, setBroken] = useState(false)
   const src = broken ? null : cardImage(a.source, a.image, lead ? 960 : 480)

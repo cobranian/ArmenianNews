@@ -2,8 +2,8 @@
 // forme de news.json, lisibles par Node.
 //
 // Module JS **plat**, comme `src/seo.js`, `src/site.js`, `src/worldPlace.js`,
-// `src/hyDate.js` et `src/agendaEvents.js`, et pour la même raison : `News.jsx`
-// doit compter les sources visibles sans importer `NewsBrowser.jsx`, et ajouter
+// `src/hyDate.js` et `src/agendaEvents.js`, et pour la même raison : le scraper
+// et les tests doivent lire TAB_ORDER sans importer `NewsBrowser.jsx`, et ajouter
 // un export non-composant à un `.jsx` ferait passer le lint de 5 à 6
 // avertissements `react-refresh` (voir CLAUDE.md, section Lint). Ne le
 // reconsolidez pas dans `NewsBrowser.jsx`. Sans import JSON : le scraper
@@ -126,7 +126,7 @@ const FEED_LANG = {
 }
 
 // Le nom de chaque rédaction, tel qu'affiché. Une seule source de vérité :
-// l'onglet (NewsBrowser.jsx) et la ligne « Sources » de la brève.
+// l'étagère (NewsBrowser.jsx), la carte (UneGrid.jsx) et la ligne « Sources » de la brève.
 export const SOURCE_NAMES = {
   armenpress: 'Armenpress',
   armradio: 'ArmRadio',

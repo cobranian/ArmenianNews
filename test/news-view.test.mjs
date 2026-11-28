@@ -120,7 +120,7 @@ test('la garde de l’agenda classe news comme une vue sans Event', () => {
 
 test('les chaînes de la vue existent dans chaque langue', () => {
   const i18n = lire('../src/i18n.jsx')
-  for (const key of ['news.une', 'news.latest', 'news.rubrics', 'news.empty.rubric', 'news.backToUne']) {
+  for (const key of ['news.une', 'news.latest', 'news.more', 'news.bySource', 'news.rubrics', 'news.empty.rubric', 'news.backToUne']) {
     const n = (i18n.match(new RegExp(`'${key.replace(/\./g, '\\.')}':`, 'g')) || []).length
     assert.equal(n, BLOC_LANGS.length, `${key} : ${n} déclaration(s)`)
   }
@@ -144,7 +144,12 @@ test('NewsPage pose data-rubric et lit la rubrique dans l’URL', () => {
   assert.match(src, /data-rubric=\{rubric \?\? 'une'\}/)
   // Les cartes mènent à la page résumé interne, pas à la source.
   assert.match(lire('../src/components/UneGrid.jsx'), /articlePath\(lang, a\.id\)/)
-  assert.match(lire('../src/components/NewsList.jsx'), /articlePath\(lang, a\.id\)/)
+  // La suite de la une réutilise la carte de la une (même cadre, même lien).
+  assert.match(src, /<NewsMore articles=\{rest\} \/>/)
+  assert.match(lire('../src/components/NewsMore.jsx'), /<UneCard /)
+  // Les étagères par source, filtrées sur la rubrique de la page.
+  assert.match(src, /<NewsBrowser rubric=\{rubric\} \/>/)
+  assert.match(lire('../src/components/NewsBrowser.jsx'), /sourceShelves\(buildSources\(t, lang\), rubric\)/)
   // Une seule règle d'image pour les cartes de l'accueil et de la vue.
   assert.match(lire('../src/components/UneGrid.jsx'), /cardImage\(/)
   assert.match(lire('../src/components/NewsBrowser.jsx'), /cardImage\(/)

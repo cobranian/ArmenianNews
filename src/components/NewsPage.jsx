@@ -6,16 +6,22 @@ import { articlesFor } from '../newsSources.js'
 import { pickUne, inRubric } from '../newsFeed.js'
 import { RubricBar } from './RubricBar.jsx'
 import { UneGrid } from './UneGrid.jsx'
-import { NewsList } from './NewsList.jsx'
+import { NewsMore } from './NewsMore.jsx'
+import { NewsBrowser } from './NewsBrowser.jsx'
 
 // La vue « Actualités » et ses neuf sous-pages de rubrique. La rubrique vient
 // de l'URL, comme la langue et la vue — lue une fois, au rendu : chaque
 // rubrique est un fichier HTML prérendu à part (reactPages, sites.config.js).
 //
 //   - « À la une » (rubric null) : la grille de pickUne (une rubrique au plus
-//     une fois), puis la liste du reste ;
+//     une fois) ;
 //   - une rubrique : la grille de ses six articles les plus récents avec image
-//     (sans la contrainte d'une rubrique par carte), puis la liste du reste.
+//     (sans la contrainte d'une rubrique par carte).
+//
+// Puis, dans les deux cas : la suite en cartes du même cadre (NewsMore, « Afficher
+// plus » — aucun article de la grille n'y revient), et les carrousels par
+// source filtrés sur la rubrique (NewsBrowser — une autre lecture, qui peut
+// répéter).
 //     Sans aucun article, un message et un lien vers « À la une » — la page
 //     reste indexable : son URL ne dépend pas du snapshot de l'heure.
 //
@@ -41,7 +47,8 @@ export function NewsPage() {
         {pool.length ? (
           <>
             <UneGrid articles={une} heading={heading} as="h1" />
-            <NewsList articles={rest} />
+            <NewsMore articles={rest} />
+            <NewsBrowser rubric={rubric} />
           </>
         ) : (
           <section className="newspage__empty">

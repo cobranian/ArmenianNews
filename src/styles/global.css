@@ -48,8 +48,9 @@
   --line-strong: rgba(243, 236, 219, 0.2);
   --line-apricot: rgba(242, 169, 59, 0.4);
 
-  /* La lueur de la bande du tambour de source (mobile, voir .newsfeed__tabwrap
-     sous 640px). Elle vaut son propre jeton et non une valeur en dur parce que
+  /* La lueur des touches de la radio (survol de .radio__step et
+     .radio-remote__key) — née pour le tambour de source, retiré le 28 nov.
+     2026. Elle vaut son propre jeton et non une valeur en dur parce que
      la bascule jour / nuit la redéfinit : sur papier, l'abricot clair
      disparaîtrait. */
   --drum-glow: rgba(242, 169, 59, 0.12);
@@ -1375,99 +1376,43 @@ html.js[data-theme='light'] .lang-fold__panel {
 }
 
 /* ============================================================
-   News feed — source tabs (ArmRadio / Courrier / Nouvelles
-   d'Arménie), each a stack of per-rubric .shelf carousels of
-   article .card items. See NewsBrowser.jsx.
+   Actualités par source (NewsBrowser.jsx, vue Actualités) : un
+   titre discret, puis une étagère .shelf de cartes .card par
+   source, filtrée sur la rubrique de la page. Plus d'onglets ni
+   de tambour depuis le 28 nov. 2026 : la barre des rubriques
+   (.rubricbar) en tient lieu.
    ============================================================ */
-.newsfeed {
+.bysource {
   display: flex;
   flex-direction: column;
+  gap: clamp(20px, 2.4vw, 30px);
+  margin-top: clamp(40px, 6vw, 72px);
 }
-/* --- source tabs: a masthead rail ---
-   Les sept marques sur DEUX RANGS CENTRÉS, toutes visibles, sans défilement.
-
-   La règle d'avant tenait à la ligne unique et faisait défiler quand elle ne
-   suffisait pas — « pas de second rang en dents de scie ». Elle reposait sur
-   une prémisse fausse : le conteneur est plafonné par `--maxw`, donc la ligne
-   unique ne suffit JAMAIS. Mesuré, en français : 1446px de marques pour 1128px
-   disponibles à 1200 comme à 1500px de fenêtre. Il manquait ~350px à toute
-   largeur d'écran, et le lecteur ne voyait que cinq rédactions sur sept — le
-   défaut même qu'on venait de réparer sur mobile, plus une barre de défilement
-   système de 14px, flèches comprises, posée au milieu d'une manchette.
-
-   L'écart entre marques est ÉLARGI, pas réduit, et c'est ce qui équilibre les
-   deux rangs : à 56px, cinq marques ne tiennent plus sur le premier rang, donc
-   la césure tombe en 4 + 3 au lieu de 5 + 2. Un écart large sied de toute façon
-   à une manchette.
-
-   La barre de défilement disparaît avec le défilement lui-même. Le filet du bas
-   reste sur le conteneur pour couvrir toute la largeur, et le marqueur abricot
-   de l'onglet actif se pose dessus. */
-.newsfeed__tabwrap {
-  margin-bottom: clamp(18px, 2.4vw, 28px);
-  border-bottom: 1px solid var(--line-strong);
+.bysource .shelf {
+  margin-bottom: 0;
 }
-.newsfeed__tabs {
+.bysource__head {
   display: flex;
   flex-wrap: wrap;
-  width: 100%;
-  justify-content: center;
-  /* 64px, et la valeur est MESURÉE, pas choisie à l'oeil. C'est elle qui place
-     la césure : les quatre langues n'ont pas les mêmes noms, donc pas les mêmes
-     largeurs. À 56px, l'anglais et l'arménien — dont les marques sont courtes
-     (ArmRadio, NEWS.am, Asbarez, CivilNet, Oragark) — faisaient tenir SIX
-     marques sur le premier rang et laissaient Oragark seul en dessous. À 64px,
-     re-mesuré à 1400px le 12 août 2026, après l'ajout d'Armenian Weekly :
-     fr 4+3, en 5+3, hy 5+2, ru cinq marques sur une seule ligne — le russe
-     n'ayant que cinq sources, il n'enveloppe pas du tout. Ne descendez pas
-     sous 64 sans revérifier les quatre.
-
-     Le chiffre anglais BOUGE avec le nombre d'onglets : il valait 5+2 à sept
-     marques et vaut 5+3 à huit. Ne le prenez pas pour une constante — c'est le
-     résultat d'une mesure, à refaire à chaque source ajoutée ou retirée.
-     Rappel : à 700px, fr et en passent tous deux à TROIS rangs (3+3+1 et
-     4+3+1). C'est un état accepté de ce rail, pas une régression.
-
-     Le coefficient est 5vw et non 4 : à 4vw le terme médian valait 56px sur un
-     écran de 1400px et le plafond n'était jamais atteint, donc l'anglais et
-     l'arménien restaient en 6+1. Il faut 5vw pour que 64 morde dès ~1280px,
-     c'est-à-dire sur les écrans réels. */
-  column-gap: clamp(14px, 5vw, 64px);
-  row-gap: 0;
+  align-items: baseline;
+  gap: 4px 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-strong);
 }
-.newsfeed__tab {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  flex: 0 0 auto;
-  padding: 10px 2px 15px;
-  margin-bottom: -1px;
-  background: none;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  cursor: pointer;
-  white-space: nowrap;
-  color: var(--text-faint);
-  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
-}
-.newsfeed__tab:hover {
+.bysource__heading {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.6vw, 1.6rem);
   color: var(--text);
-  border-bottom-color: var(--line-apricot);
 }
-.newsfeed__tab.is-active {
-  border-bottom-color: var(--apricot-ink);
-}
-.newsfeed__tab-brand {
-  font-family: var(--font-display);
-  font-size-adjust: var(--fsa-display);
-  font-size: clamp(1.15rem, 3vw, 1.5rem);
-  font-weight: 500;
-  letter-spacing: 0.01em;
-  color: inherit;
-}
-.newsfeed__tab.is-active .newsfeed__tab-brand {
-  color: var(--apricot-ink-strong);
-  font-weight: 600;
+.bysource__count,
+.bysource__note {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
 }
 .newsfeed__live-dot {
   width: 7px;
@@ -1488,270 +1433,8 @@ html.js[data-theme='light'] .lang-fold__panel {
   margin-left: 0.5em;
   vertical-align: middle;
 }
-/* --- active rubric panel: one carousel per source, stacked --- */
-.newsfeed__source {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(20px, 2.4vw, 30px);
-  animation: newsfeed-fade 0.4s var(--ease);
-}
-.newsfeed__source .shelf {
-  margin-bottom: 0;
-}
-/* « Artikel auf Französisch » (de/it) : une note sur TOUT le panneau, pas le
-   titre d'une étagère. Calée à gauche, elle se lisait comme une tête de
-   section orpheline sous un rail et un tambour centrés. */
-.newsfeed__source > .section__eyebrow {
-  text-align: center;
-}
-@keyframes newsfeed-fade {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: none; }
-}
-/* Le repère de position du tambour n'existe que sur mobile — sur large écran le
-   rail montre déjà toutes les marques d'un coup. */
-.newsfeed__dots {
-  display: none;
-}
 @media (prefers-reduced-motion: reduce) {
   .newsfeed__live-dot { animation: none; }
-  .newsfeed__source { animation: none; }
-}
-
-/* ============================================================
-   ≤640px — LE TAMBOUR DE SOURCE
-   Les sept marques sont gravées sur un cylindre qui tourne sur
-   un axe horizontal ; une bande de lumière abricot FIXE traverse
-   le milieu du cadre. Le nom qui passe dans la bande est le nom
-   actif : la sélection est l'éclairage, pas une bordure.
-
-   Le défaut réparé : en `overflow-x` sur 360px, deux marques et
-   demie sur sept étaient visibles, et rien ne disait que les
-   autres existaient.
-
-   TROIS CHOSES À NE PAS DÉFAIRE :
-
-   1. C'EST LE MÊME BALISAGE. Les mêmes <button role="tab"> dans
-      le même role="tablist" — seule la mise en forme change. Un
-      second arbre DOM partirait en double dans les douze pages
-      que cuit `npm run prerender`, et le tambour n'est pas ce que
-      Google doit lire.
-   2. `justify-content` DOIT repasser à flex-start. La règle de
-      base centre les onglets, ce qui est juste sur une ligne ;
-      en colonne débordante, un conteneur flex centré déborde des
-      DEUX côtés et le haut de la liste devient INATTEIGNABLE au
-      défilement — les deux premières sources seraient perdues.
-   3. Le fondu des bords passe par `mask-image`, jamais par un
-      dégradé vers la couleur de fond : le site a une bascule
-      jour / nuit, et un fond en dur mentirait sous l'un des deux.
-   ============================================================ */
-@media (max-width: 640px) {
-  .newsfeed__tabwrap {
-    position: relative;
-    overflow: visible;
-    margin-bottom: 0;
-    border-bottom: 0;
-  }
-  /* La bande. Trois couches en un seul fond : deux filets abricot, fondus aux
-     extrémités pour qu'ils ne touchent pas le bord de l'écran, et la lueur. */
-  .newsfeed__tabwrap::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    /* LA BANDE ÉCLAIRE LA PISTE, DONC ELLE FAIT SA LARGEUR.
-       Écrite `inset: 50% 0 auto`, elle prenait toute la largeur du conteneur
-       alors que la piste est plafonnée à 340px : au-delà de ~405px de fenêtre,
-       30 à 80px de filet abricot nu dépassaient de chaque côté des noms. Lu sur
-       un téléphone en paysage, cela ressemble à une bordure parasite à gauche
-       et à droite du sélecteur — le symptôme même qui a lancé cette revue. Les
-       deux valeurs doivent rester identiques à celles de .newsfeed__tabs. */
-    width: min(84%, 340px);
-    height: 44px;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    background:
-      linear-gradient(90deg, transparent, var(--line-apricot) 17%, var(--line-apricot) 83%, transparent)
-        top / 100% 1px no-repeat,
-      linear-gradient(90deg, transparent, var(--line-apricot) 17%, var(--line-apricot) 83%, transparent)
-        bottom / 100% 1px no-repeat,
-      radial-gradient(86% 130% at 50% 50%, var(--drum-glow), transparent 70%);
-  }
-  /* La piste : trois rangs de 44px visibles, le reste au-delà du masque. Le
-     `padding-block` d'un rang est ce qui permet à la PREMIÈRE et à la DERNIÈRE
-     marque de venir au centre — sans lui, l'aimantation ne les atteint pas. */
-  .newsfeed__tabs {
-    position: relative;
-    z-index: 1;
-    flex-direction: column;
-    /* OBLIGATOIRE depuis que la règle de base enveloppe. Une colonne de hauteur
-       fixe qui enveloppe passe en COLONNES : les rangs au-delà du troisième
-       partiraient sur le côté au lieu de se suivre, et le repli sans
-       JavaScript perdrait la moitié des sources. */
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    /* Le tambour ne va PAS bord à bord, et ce n'est pas esthétique : sur 132px
-       de haut, un défileur pleine largeur capture le geste de quiconque fait
-       défiler la page en posant le doigt là. Les marges laissent une gouttière
-       de part et d'autre où le glissement atteint la page. La cible tactile
-       reste ~300px de large sur 44px de haut — contre ~90 × 45 avant. */
-    width: min(84%, 340px);
-    min-width: 0;
-    margin-inline: auto;
-    height: 132px;
-    gap: 0;
-    padding-block: 44px;
-    overflow-x: hidden;
-    overflow-y: auto;
-    scroll-snap-type: y mandatory;
-    perspective: 560px;
-    perspective-origin: 50% 50%;
-    scrollbar-width: none;
-    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 19%, #000 81%, transparent);
-    mask-image: linear-gradient(to bottom, transparent, #000 19%, #000 81%, transparent);
-  }
-  .newsfeed__tabs::-webkit-scrollbar {
-    display: none;
-  }
-  .newsfeed__tab {
-    flex: 0 0 44px;
-    width: 100%;
-    height: 44px;
-    padding: 0 14px;
-    margin: 0;
-    justify-content: center;
-    border-bottom: 0;
-    scroll-snap-align: center;
-  }
-
-  /* --- LE CYLINDRE ---
-     `is-drum` est posée par useSourceDrum.js, jamais par le rendu React, et
-     c'est le mécanisme du repli : sans JavaScript la classe n'arrive pas, les
-     règles ci-dessus tiennent seules, et la colonne reste une liste plate,
-     défilante et aimantée. Utilisable, sans boucle.
-
-     Avec le JS, la roue prend la main : le défilement natif est coupé (il ne
-     sait pas recoudre son début à sa fin — c'est toute la raison de cette
-     réécriture), les rangs quittent le flux et viennent se poser sur un
-     cylindre. `--a`, l'angle de chacun, est écrit par le hook. */
-  .newsfeed__tabs.is-drum {
-    overflow: hidden;
-    padding-block: 0;
-    scroll-snap-type: none;
-    /* LE GESTE N'EST CONFISQUÉ QUE SUR LES NOMS, PAS SUR TOUTE LA PISTE.
-       `touch-action: none` est descendu sur les rangs (règle suivante). Poser
-       le doigt sur un nom fait tourner la roue ; le poser sur le fond de la
-       piste, au-dessus ou en dessous des noms, fait défiler la page — comme le
-       font déjà les gouttières latérales que laisse `width: min(84%, 340px)`.
-       Auparavant la piste entière capturait le geste sur 132px de haut, juste
-       au-dessus des carrousels : un pouce posé là faisait tourner la roue au
-       lieu de faire défiler, et changeait de source sans qu'on le demande.
-       `useSourceDrum` complète la règle côté JS en ignorant tout pointerdown
-       dont la cible EST la piste — sans quoi le navigateur panoramiquerait la
-       page pendant que la roue tourne. */
-    cursor: grab;
-  }
-  .newsfeed__tabs.is-drum:active {
-    cursor: grabbing;
-  }
-  /* Tous les rangs occupent la MÊME place — le milieu du cadre — et c'est la
-     rotation seule qui les répartit. `translateZ(-62px)` puis `translateZ(62px)`
-     encadrent la rotation : le premier recule le cylindre entier, le second
-     pose le rang sur sa surface. Sans le recul, le rang de face serait 62px
-     plus près de l'œil que le plan du cadre, donc agrandi par la perspective. */
-  /* LA ZONE DE GESTE ÉPOUSE LE NOM, PAS LA PISTE.
-     Le rang faisait toute la largeur de la piste alors que la marque, centrée,
-     en occupe moins de la moitié — donc un doigt posé n'importe où sur la
-     ligne confisquait le geste. En `width: fit-content` centré, le reste de la
-     piste redevient du fond, et le fond fait défiler la page. Avec les 27px
-     libres en haut et en bas, un pouce qui ne tombe pas sur un nom fait
-     maintenant défiler la page comme partout ailleurs. */
-  .newsfeed__tabs.is-drum .newsfeed__tab {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: calc(50% - 22px);
-    width: fit-content;
-    max-width: 100%;
-    margin-inline: auto;
-    /* C'est ICI que le geste est confisqué, et nulle part ailleurs. */
-    touch-action: none;
-    backface-visibility: hidden;
-    opacity: var(--o, 1);
-    transform: translateZ(-62px) rotateX(var(--a, 0deg)) translateZ(62px);
-  }
-  .newsfeed__tab:hover,
-  .newsfeed__tab.is-active {
-    border-bottom-color: transparent;
-  }
-  /* `--apricot-ink-strong` et NON `--line-apricot`, qui est le jeton des
-     FILETS : un abricot à 40 % d'alpha, fait pour poser une ligne discrète,
-     pas pour signaler un focus. Composité sur le fond il donne 2,48:1 en nuit
-     et 1,44:1 en jour, là où WCAG 2.2 (SC 1.4.11) demande 3:1 — et sur le
-     sélecteur de l'agenda il valait EXACTEMENT la couleur de la bordure déjà
-     présente au repos, soit 1,00:1 entre les deux états : prendre le focus au
-     clavier ne changeait rien de perceptible. `--apricot-ink-strong` donne
-     12,02:1 et 6,95:1, et il servait déjà à `.footer__contact a` — c'est le
-     seul des trois jetons abricot qui passe le seuil dans LES DEUX thèmes
-     (`--apricot` retombe à 2,47:1 en jour). Trois règles étaient concernées :
-     celle-ci, `.agenda-select:focus-within` et
-     `.radio__stations-toggle:focus-visible`. Ne les rebasculez pas sur un
-     jeton de filet pour « harmoniser » : un contour de focus n'est pas une
-     ligne de séparation. */
-  .newsfeed__tab:focus-visible {
-    outline: 2px solid var(--apricot-ink-strong);
-    outline-offset: -5px;
-    border-radius: 3px;
-  }
-  /* Une seule taille pour tous les rangs : l'éloignement en perspective rend
-     déjà les voisines plus petites. Ce qui marque l'active, c'est la lumière —
-     et l'approche, qui s'ouvre quand le nom entre dans la bande. */
-  .newsfeed__tab-brand {
-    font-size: 1.18rem;
-    max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    transition: letter-spacing 0.3s var(--ease), color 0.3s var(--ease);
-  }
-  .newsfeed__tab.is-active .newsfeed__tab-brand {
-    letter-spacing: 0.07em;
-  }
-  /* Sept points de 3px : le nombre de sources, enfin écrit quelque part. */
-  .newsfeed__dots {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-    height: 12px;
-    margin: 6px 0 clamp(22px, 3.5vw, 36px);
-  }
-  .newsfeed__dot {
-    width: 3px;
-    height: 3px;
-    border-radius: 50%;
-    background: var(--line-strong);
-    transition: background 0.3s var(--ease), transform 0.3s var(--ease);
-  }
-  .newsfeed__dot.is-on {
-    background: var(--apricot-ink);
-    transform: scale(1.7);
-  }
-}
-/* Mouvement réduit : la roue ne tourne plus et ne s'éloigne plus. Le fondu
-   d'opacité reste — il ne bouge pas, et c'est lui qui dit où est le centre. */
-@media (max-width: 640px) and (prefers-reduced-motion: reduce) {
-  /* La roue tourne toujours — c'est de la manipulation directe, le doigt mène.
-     Ce qu'on retire, c'est l'animation qui court toute seule après le geste :
-     `useSourceDrum` supprime l'approche progressive et pose le rang d'un coup
-     (voir SNAP_EASE). L'inclinaison reste : elle ne bouge pas, et c'est elle
-     qui dit où est le centre. */
-  .newsfeed__tabs {
-    scroll-behavior: auto;
-  }
-  .newsfeed__tab-brand,
-  .newsfeed__dot {
-    transition: none;
-  }
 }
 
 /* ============================================================
@@ -1804,7 +1487,7 @@ html.js[data-theme='light'] .lang-fold__panel {
 /* Le contour vit sur le CONTENEUR et non sur le `<select>` : celui-ci porte
    `outline: none` (voir plus bas) parce qu'un contour natif épouserait le
    champ nu et non la pastille arrondie. Le jeton, lui, est celui du focus et
-   non celui des filets — le raisonnement est à `.newsfeed__tab:focus-visible`. */
+   non celui des filets — le raisonnement est à `.rubricbar__link:focus-visible`. */
 .agenda-select:focus-within {
   outline: 2px solid var(--apricot-ink-strong);
   outline-offset: 2px;
@@ -2302,7 +1985,7 @@ html.js[data-theme='light'] .lang-fold__panel {
   border-radius: 50%;
   background: var(--apricot);
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. `--apricot` tenait en
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. `--apricot` tenait en
    nuit (8,69:1) et tombait à 2,23:1 en JOUR, sous le seuil de 3:1 : le défaut
    ne se voyait que dans un thème sur deux. */
 .radio__volume input[type='range']:focus-visible {
@@ -2521,7 +2204,7 @@ html.js[data-theme='light'] .lang-fold__panel {
     color: var(--apricot-ink);
     cursor: pointer;
   }
-  /* Jeton de focus, pas de filet — voir `.newsfeed__tab:focus-visible`. */
+  /* Jeton de focus, pas de filet — voir `.rubricbar__link:focus-visible`. */
   .radio__stations-toggle:focus-visible {
     outline: 2px solid var(--apricot-ink-strong);
     outline-offset: 2px;
@@ -2909,7 +2592,7 @@ body:has(> #radio-bar) {
 .radio-remote__key:active {
   background: var(--line-apricot);
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. Décalé vers
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. Décalé vers
    l'intérieur : la bascule coupe ce qui dépasse (overflow: hidden). */
 .radio-remote__key:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
@@ -3079,7 +2762,7 @@ body:has(> #radio-bar) {
     transform: translateX(4px);
   }
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. */
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. */
 .game__play:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
   outline-offset: 4px;
@@ -3588,7 +3271,7 @@ body:has(> #radio-bar) {
   color: var(--apricot-ink);
   cursor: pointer;
 }
-/* Jeton de focus, pas de filet — voir `.newsfeed__tab:focus-visible`. */
+/* Jeton de focus, pas de filet — voir `.rubricbar__link:focus-visible`. */
 .ig-accounts__toggle:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
   outline-offset: 2px;
@@ -3919,7 +3602,7 @@ body:has(> #radio-bar) {
 .privacy[open] > summary {
   color: var(--text-soft);
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. 2,47:1 en jour avant. */
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. 2,47:1 en jour avant. */
 .privacy > summary:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
   outline-offset: 4px;
@@ -4227,7 +3910,7 @@ html.js .reveal.is-visible {
   font: inherit;
   cursor: zoom-in;
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. 2,72:1 en jour avant. */
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. 2,72:1 en jour avant. */
 .fb-card:focus-visible,
 .ig-card:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
@@ -5565,7 +5248,8 @@ img.culture-thumb {
 
 /* ------------------------------------------------------------------
    Vue « Actualités » (NewsPage) : barre des rubriques, grille « À la
-   une » façon RTS (UneGrid), liste chronologique (NewsList). Chaque
+   une » façon RTS (UneGrid), sa suite (NewsMore), les étagères par source
+   (NewsBrowser, bloc « Actualités par source »). Chaque
    font-family est suivie de son font-size-adjust (pieges-rendu.md).
    ------------------------------------------------------------------ */
 .newspage {
@@ -5670,8 +5354,23 @@ html:lang(hy) .rubricbar__list li::before {
   font-weight: 700;
   border-bottom-color: var(--apricot);
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. Tracé VERS L'INTÉRIEUR :
-   la barre rogne (`overflow: hidden` dès 761px, `overflow-y: hidden` du
+/* JETON DE FOCUS DU SITE — les autres règles de focus y renvoient.
+   `--apricot-ink-strong` et NON `--line-apricot`, qui est le jeton des
+   FILETS : un abricot à 40 % d'alpha, fait pour poser une ligne discrète,
+   pas pour signaler un focus. Composité sur le fond il donne 2,48:1 en nuit
+   et 1,44:1 en jour, là où WCAG 2.2 (SC 1.4.11) demande 3:1 — et sur le
+   sélecteur de l'agenda il valait EXACTEMENT la couleur de la bordure déjà
+   présente au repos, soit 1,00:1 entre les deux états : prendre le focus au
+   clavier ne changeait rien de perceptible. `--apricot-ink-strong` donne
+   12,02:1 et 6,95:1, et il servait déjà à `.footer__contact a` — c'est le
+   seul des trois jetons abricot qui passe le seuil dans LES DEUX thèmes
+   (`--apricot` retombe à 2,47:1 en jour). Trois règles étaient concernées :
+   l'onglet de l'ancien fil par source (retiré le 28 nov. 2026),
+   `.agenda-select:focus-within` et `.radio__stations-toggle:focus-visible`. Ne les rebasculez pas sur un
+   jeton de filet pour « harmoniser » : un contour de focus n'est pas une
+   ligne de séparation.
+
+   Tracé VERS L'INTÉRIEUR : la barre rogne (`overflow: hidden` dès 761px, `overflow-y: hidden` du
    défileur sur téléphone), et un contour extérieur y était coupé net. */
 .rubricbar__link:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
@@ -5686,9 +5385,10 @@ html:lang(hy) .rubricbar__list li::before {
   }
 }
 
-/* L'accueil : la barre des rubriques sous la nav, la une juste après. */
+/* L'accueil : la une juste sous la nav (plus de barre des rubriques depuis
+   le 28 nov. 2026), avec le même retrait que le haut de la vue Actualités. */
 .home-une {
-  padding-top: clamp(4px, 1.5vw, 14px);
+  padding-top: clamp(20px, 4vw, 40px);
 }
 
 /* La grille « À la une ». Bureau : trois colonnes, la grande carte sur
@@ -5835,8 +5535,7 @@ html:lang(hy) .rubricbar__list li::before {
 .une__title a:focus-visible {
   outline: none;
 }
-.une__meta,
-.newslist__meta {
+.une__meta {
   margin: 0;
   font-family: var(--font-mono);
   font-size-adjust: var(--fsa-util);
@@ -6227,8 +5926,9 @@ html:lang(hy) .rubricbar__list li::before {
   }
 }
 /* Téléphone : environ deux cartes et un bout de la troisième, la rangée
-   déborde dans la gouttière du conteneur (comme les cases Culture), plus de
-   flèches — le doigt suffit. */
+   déborde dans la gouttière du conteneur (comme les cases Culture). Les
+   flèches restent (demande du 28 nov. 2026) : le doigt n'est pas le seul
+   geste, et sans elles rien ne dit que la bande continue. */
 @media (max-width: 640px) {
   .videos__track {
     grid-auto-columns: 44%;
@@ -6236,9 +5936,6 @@ html:lang(hy) .rubricbar__list li::before {
     margin-inline: calc(-1 * clamp(20px, 5vw, 56px));
     padding-inline: clamp(20px, 5vw, 56px);
     scroll-padding-inline: clamp(20px, 5vw, 56px);
-  }
-  .videos__arrows {
-    display: none;
   }
   .vcard__title {
     font-size: 0.95rem;
@@ -6472,52 +6169,51 @@ html:lang(hy) .rubricbar__list li::before {
   }
 }
 
-/* La liste chronologique. */
-.newslist {
-  margin-top: clamp(36px, 6vw, 64px);
+/* La suite de la une (NewsMore.jsx) : les cartes de .une__grid, sans grande
+   carte — rangées de trois, deux sur tablette, liste titre + vignette sur
+   téléphone (règles .une__card:not(.une__card--lead) ci-dessus). */
+.newsmore {
+  margin-top: clamp(16px, 2.4vw, 28px);
 }
-.newslist__heading {
-  font-size: clamp(1.4rem, 3vw, 1.9rem);
-  color: var(--text);
-  margin: 0 0 8px;
+@media (max-width: 640px) {
+  .newsmore {
+    margin-top: 0;
+  }
+  /* Sous la une, la liste continue : le filet de tête de la première carte
+     ajoutée suffit, pas de marge en plus. */
 }
-.newslist__items {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.newslist__item {
-  position: relative;
+.newsmore__actions {
   display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--line);
+  justify-content: center;
+  margin: clamp(20px, 3vw, 32px) 0 0;
 }
-.newslist__rubric {
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.64rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--apricot-ink);
-}
-.newslist__title {
-  font-size: 1.12rem;
-  font-weight: 500;
-  line-height: 1.25;
-}
-.newslist__title a {
+.newsmore__btn {
+  min-height: 44px;
+  padding: 10px 28px;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.95rem;
+  font-weight: 600;
   color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
 }
-.newslist__title a::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-}
-.newslist__item:hover .newslist__title a {
+.newsmore__btn:hover {
+  border-color: var(--apricot);
   color: var(--apricot-ink-strong);
+}
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. */
+.newsmore__btn:focus-visible {
+  outline: 2px solid var(--apricot-ink-strong);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .newsmore__btn {
+    transition: none;
+  }
 }
 
 .newspage__empty p:not(.viewpage__back) {

@@ -247,6 +247,39 @@ export function groupByRubric(sources, { cap = SHELF_CAP, map = RUBRIC_MAP } = {
   return out
 }
 
+// Les étagères par source de la vue Actualités : celles d'UNE rubrique commune
+// (sa part de groupByRubric), ou, pour « À la une » (`rubric` null), une
+// étagère par source toutes rubriques confondues — même tri (la dépêche la plus
+// fraîche en tête, dans l'étagère et entre étagères), même plafond, sans
+// doublon d'URL. Sans étagère : liste vide.
+export function sourceShelves(sources, rubric, { cap = SHELF_CAP, map = RUBRIC_MAP } = {}) {
+  const groups = groupByRubric(sources, { cap: Infinity, map })
+  const picked = rubric ? groups.filter((g) => g.key === rubric) : groups
+  const bySource = new Map()
+  for (const g of picked)
+    for (const { source, articles } of g.shelves) {
+      const shelf = bySource.get(source.id) ?? { source, articles: [], seen: new Set() }
+      for (const a of articles) {
+        // Un même article rangé sous deux rubriques d'origine ne paraît qu'une fois.
+        if (shelf.seen.has(a.url)) continue
+        shelf.seen.add(a.url)
+        shelf.articles.push(a)
+      }
+      bySource.set(source.id, shelf)
+    }
+  // L'ordre d'insertion suit TAB_ORDER au sein de chaque rubrique ; on le
+  // refait sur l'ordre reçu, pour que le départage reste celui de TAB_ORDER.
+  const order = sources.map((s) => s.id)
+  const shelves = [...bySource.values()]
+    .sort((x, y) => order.indexOf(x.source.id) - order.indexOf(y.source.id))
+    .map(({ source, articles }) => ({
+      source,
+      articles: articles.sort((x, y) => time(y) - time(x)).slice(0, cap),
+    }))
+  shelves.sort((x, y) => time(y.articles[0]) - time(x.articles[0]))
+  return shelves
+}
+
 // Les couples « source|rubrique d'origine » d'un news.json que `map` ignore.
 // Une source indexée par langue a un objet { lang: [étagères] }, les autres une
 // liste plate ; Courrier est indexé par `sectionKey`, les autres par

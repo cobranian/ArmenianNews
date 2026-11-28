@@ -10,12 +10,10 @@ import VIDEOS from 'virtual:culture-videos'
 import meta from './data/meta.json'
 import { articlesFor } from './newsSources.js'
 import { pickUne } from './newsFeed.js'
-import { RubricBar } from './components/RubricBar.jsx'
 import { UneGrid } from './components/UneGrid.jsx'
 import { UpdatedStamp } from './components/UpdatedStamp.jsx'
 import { CultureCases } from './components/CultureCases.jsx'
 import { VideoStrip } from './components/VideoStrip.jsx'
-import { News } from './components/News.jsx'
 import { BriefLead } from './components/BriefLead.jsx'
 import { contentLang } from './newsLangs.js'
 import { Agenda } from './components/Agenda.jsx'
@@ -62,16 +60,15 @@ export default function App() {
       ) : view === 'news' ? (
         <NewsPage />
       ) : (
-        // L'accueil « à la RTS » (spec 2026-11-28, § 2) : la barre des
-        // rubriques, la une (le h1 de la page, avec l'âge de l'instantané),
-        // les quatre derniers articles Culture, puis le reste du site. Plus de
-        // héros (la marque vit dans la barre) ni de section Radio (la radio
-        // permanente la remplace ; /radio/ garde son lecteur).
+        // L'accueil « à la RTS » (spec 2026-11-28, § 2, retouches du 28 nov.) :
+        // la une (le h1 de la page, avec l'âge de l'instantané), la brève de/it,
+        // l'agenda, les quatre derniers articles Culture et leurs vidéos, puis
+        // les réseaux. Ni barre des rubriques ni fil par source : les deux
+        // vivent sur la vue Actualités (NewsPage), que la une et la nav lient.
+        // Plus de héros (la marque vit dans la barre) ni de section Radio (la
+        // radio permanente la remplace ; /radio/ garde son lecteur).
         <main>
           <div className="container home-une">
-            {/* « À la une » mène à la page Actualités : sur l'accueil il est
-                mis en valeur, sans aria-current — ce n'est pas cette page. */}
-            <RubricBar current="une" isPage={false} />
             <UneGrid
               articles={pickUne(articlesFor(lang))}
               heading={t('news.une')}
@@ -79,12 +76,11 @@ export default function App() {
               stamp={<UpdatedStamp iso={meta.generatedAt} />}
             />
           </div>
-          <CultureCases items={(TEASER[lang] ?? []).slice(0, 4)} />
-          <VideoStrip videos={VIDEOS[lang] ?? []} />
           {/* de/it lisent le fil français : leur brève passe en tête. */}
           {contentLang(lang) !== lang && <BriefLead />}
-          <News />
           <Agenda />
+          <CultureCases items={(TEASER[lang] ?? []).slice(0, 4)} />
+          <VideoStrip videos={VIDEOS[lang] ?? []} />
           <SocialSection />
         </main>
       )}

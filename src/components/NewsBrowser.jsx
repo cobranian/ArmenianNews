@@ -1,10 +1,9 @@
-import { useRef, useState } from 'react'
+import { useState } from 'react'
 import { useI18n } from '../i18n.jsx'
 import { Carousel } from './Carousel.jsx'
-import { useSourceDrum } from './useSourceDrum.js'
 import { Motif, hash, THEMES } from './motifs.jsx'
-import { TAB_ORDER, shelvesFor } from '../newsSources.js'
-import { groupByRubric, DEFAULT_RUBRIC } from '../rubrics.js'
+import { TAB_ORDER, shelvesFor, visibleSources } from '../newsSources.js'
+import { sourceShelves } from '../rubrics.js'
 import { SOURCE_NAMES, contentLang } from '../newsLangs.js'
 import { useClientNow } from '../useClientNow.js'
 import { cardImage } from '../cardImage.js'
@@ -124,9 +123,8 @@ function ArticleCard({ item, catLabel, showImage = true, source, now }) {
 // English news feed; fr/ru/hy = his column). CivilNet publishes a full edition in
 // each of the four, so it appears in all four too.
 //
-// SEO note: NewsBrowser renders only the active tab, which is now the Armenia
-// rubric (DEFAULT_RUBRIC): its shelves, from several sources, are what the
-// prerender bakes into the HTML for crawlers. All of it is in the page's
+// SEO note: each news page (« À la une » and every rubric) prerenders its own
+// shelves, filtered on its rubric (sourceShelves). All of it is in the page's
 // language, since each language only shows the sources that publish in it
 // (shelves are ordered by freshest dispatch, see groupByRubric).
 function buildSources(t, lang) {
@@ -329,141 +327,57 @@ function buildSources(t, lang) {
     .filter((s) => s && s.cats.length)
 }
 
-export function NewsBrowser() {
+// Les carrousels par source de la vue Actualités, sous la grille : une étagère
+// par source (la plus fraîche en tête), filtrée sur la rubrique de la page —
+// sur « À la une » (`rubric` null), toutes rubriques. Plus d'onglets ni de
+// tambour : la barre des rubriques (RubricBar) en tête de la vue en tient lieu,
+// chaque rubrique ayant sa propre URL. Le bandeau compte les sources que le
+// rail rend vraiment (visibleSources) — un compte dérivé ne ment pas.
+export function NewsBrowser({ rubric = null }) {
   const { t, lang } = useI18n()
-  // Les sources se construisent comme avant (marque, drapeaux d'image,
-  // rubriques d'origine par langue) puis se recomposent en rubriques communes :
-  // un onglet par rubrique, une étagère par source dans chacune. TAB_ORDER
-  // décide toujours de la présence des SOURCES ; les étagères, elles, sont
-  // triées par fraîcheur (groupByRubric), comme les onglets par src/rubrics.js.
-  const rubrics = groupByRubric(buildSources(t, lang))
+  const shelves = sourceShelves(buildSources(t, lang), rubric)
   const now = useNow()
-  const tabRefs = useRef({})
-  const trackRef = useRef(null)
-  const [activeKey, setActiveKey] = useState(DEFAULT_RUBRIC)
-  // Repli sur la première rubrique non vide : une langue sans « Arménie » ne
-  // doit jamais ouvrir sur un panneau vide.
-  const active = rubrics.find((r) => r.key === activeKey) || rubrics[0]
-
-  // Sous 640px, ce même tablist devient un tambour vertical (voir
-  // useSourceDrum). Appelé inconditionnellement — les hooks ne se sautent pas —
-  // et inerte tant que la piste n'existe pas.
-  useSourceDrum({
-    trackRef,
-    itemRefs: tabRefs,
-    ids: rubrics.map((r) => r.key),
-    activeId: active?.key,
-    onSettle: setActiveKey,
-  })
-
-  if (!rubrics.length) return null
-
-  // Roving-tab entre les rubriques. Les flèches VERTICALES ne valent que dans
-  // le tambour (≤640px) : sur le rail horizontal, Flèche bas doit faire
-  // défiler la page, pas changer de rubrique.
-  const onKeyDown = (e) => {
-    const vertical =
-      typeof window.matchMedia === 'function' &&
-      window.matchMedia('(max-width: 640px)').matches
-    const i = rubrics.findIndex((r) => r.key === active.key)
-    let next = null
-    if (e.key === 'ArrowRight' || (vertical && e.key === 'ArrowDown'))
-      next = (i + 1) % rubrics.length
-    else if (e.key === 'ArrowLeft' || (vertical && e.key === 'ArrowUp'))
-      next = (i - 1 + rubrics.length) % rubrics.length
-    else if (e.key === 'Home') next = 0
-    else if (e.key === 'End') next = rubrics.length - 1
-    if (next == null) return
-    e.preventDefault()
-    setActiveKey(rubrics[next].key)
-    tabRefs.current[rubrics[next].key]?.focus()
-  }
-
-  const panelId = `newsfeed-panel-${active.key}`
-
+  if (!shelves.length) return null
+  const read = contentLang(lang)
   return (
-    <div className="newsfeed">
-      <div className="newsfeed__tabwrap">
-      <div
-        className="newsfeed__tabs"
-        role="tablist"
-        aria-label={t('news.title')}
-        ref={trackRef}
-      >
-        {rubrics.map((r) => {
-          const isActive = r.key === active.key
-          return (
-            <button
-              key={r.key}
-              ref={(el) => (tabRefs.current[r.key] = el)}
-              type="button"
-              role="tab"
-              id={`newsfeed-tab-${r.key}`}
-              aria-selected={isActive}
-              aria-controls={isActive ? panelId : undefined}
-              tabIndex={isActive ? 0 : -1}
-              className={`newsfeed__tab ${isActive ? 'is-active' : ''}`}
-              onClick={() => setActiveKey(r.key)}
-              onKeyDown={onKeyDown}
-            >
-              <span className="newsfeed__tab-brand">{t(`rubric.${r.key}`)}</span>
-            </button>
-          )
-        })}
+    <section
+      className="bysource"
+      aria-labelledby="bysource-title"
+      lang={read !== lang ? read : undefined}
+    >
+      <div className="bysource__head" lang={read !== lang ? lang : undefined}>
+        <h2 id="bysource-title" className="bysource__heading">
+          {t('news.bySource')}
+        </h2>
+        <p className="bysource__count">{t('news.sources').replace('{n}', visibleSources(lang).length)}</p>
+        {read !== lang && <p className="bysource__note">{t('news.originalLang')}</p>}
       </div>
-      </div>
-
-      {/* Le repère du tambour, mobile seulement (display:none au-dessus de
-          640px). `aria-hidden` : aria-selected dit déjà « onglet 3 sur 9 ». */}
-      <div className="newsfeed__dots" aria-hidden="true">
-        {rubrics.map((r) => (
-          <span
-            key={r.key}
-            className={`newsfeed__dot${r.key === active.key ? ' is-on' : ''}`}
-          />
-        ))}
-      </div>
-
-      <section
-        className="newsfeed__source"
-        role="tabpanel"
-        id={panelId}
-        aria-labelledby={`newsfeed-tab-${active.key}`}
-        key={active.key}
-        lang={contentLang(lang) !== lang ? contentLang(lang) : undefined}
-      >
-        {contentLang(lang) !== lang && (
-          <p className="section__eyebrow" lang={lang}>
-            {t('news.originalLang')}
-          </p>
-        )}
-        {active.shelves.map(({ source, articles }) => (
-          <Carousel
-            key={source.id}
-            // Le titre est un nœud (marque + point « en direct ») : `label`
-            // nomme alors les flèches, voir Carousel.jsx.
-            label={source.live ? `${source.brand} — ${t('browser.live')}` : source.brand}
-            title={
-              <>
-                {source.brand}
-                {source.live && <span className="newsfeed__live-dot" aria-hidden="true" />}
-              </>
-            }
-            reveal={false}
-          >
-            {articles.map((a, i) => (
-              <ArticleCard
-                key={a.url || i}
-                item={a}
-                catLabel={a.catLabel}
-                showImage={source.images}
-                source={source.id}
-                now={now}
-              />
-            ))}
-          </Carousel>
-        ))}
-      </section>
-    </div>
+      {shelves.map(({ source, articles }) => (
+        <Carousel
+          key={source.id}
+          // Le titre est un nœud (marque + point « en direct ») : `label`
+          // nomme alors les flèches, voir Carousel.jsx.
+          label={source.live ? `${source.brand} — ${t('browser.live')}` : source.brand}
+          title={
+            <>
+              {source.brand}
+              {source.live && <span className="newsfeed__live-dot" aria-hidden="true" />}
+            </>
+          }
+          reveal={false}
+        >
+          {articles.map((a, i) => (
+            <ArticleCard
+              key={a.url || i}
+              item={a}
+              catLabel={a.catLabel}
+              showImage={source.images}
+              source={source.id}
+              now={now}
+            />
+          ))}
+        </Carousel>
+      ))}
+    </section>
   )
 }

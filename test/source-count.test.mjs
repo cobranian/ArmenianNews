@@ -35,8 +35,8 @@ const MOTS = {
 // branches du ternaire.)
 //
 // Il vit désormais dans `src/newsLangs.js` — un module JS plat — et non plus
-// dans NewsBrowser.jsx : `News.jsx` doit compter les sources pour son bandeau
-// sans importer le composant, et un export non-composant dans un `.jsx`
+// dans NewsBrowser.jsx : le scraper et les tests doivent le lire sans importer
+// le composant, et un export non-composant dans un `.jsx`
 // coûterait un 6e avertissement de lint (voir CLAUDE.md, section Lint). On le
 // lit toujours COMME DU TEXTE, faute de mieux : ce module importe news.json, et
 // Node refuse un import JSON sans attribut d'import.
@@ -80,8 +80,8 @@ test('les cartes de liens annoncent le nombre de rédactions de leur langue', ()
   }
 })
 
-// Le bandeau de la section Actualités compte désormais les sources au lieu de
-// les nommer en dur (voir News.jsx). Le compte étant dérivé, il ne peut plus
+// Le bandeau des étagères par source compte désormais les sources au lieu de
+// les nommer en dur (voir NewsBrowser.jsx, vue Actualités). Le compte étant dérivé, il ne peut plus
 // mentir — mais la CHAÎNE qui l'accueille, elle, le peut de deux façons, et
 // toutes deux sont silencieuses :
 //
