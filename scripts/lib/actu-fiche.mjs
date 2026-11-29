@@ -6,6 +6,28 @@ import { numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 
 export const TEMPLATES = ['keyNumber', 'map', 'photos', 'tally', 'compare']
 
+// Le thème visuel du sujet : liste fermée, dans cet ordre.
+export const THEMES = ['politique', 'diplomatie', 'securite', 'societe', 'economie', 'culture', 'sport', 'sante', 'meteo', 'sciences', 'elections', 'diaspora']
+
+// Repli quand le modèle ne donne pas de thème : la rubrique du sujet.
+export const RUBRIC_THEME = {
+  armenie: 'societe',
+  politique: 'politique',
+  economie: 'economie',
+  monde: 'diplomatie',
+  societe: 'societe',
+  diaspora: 'diaspora',
+  culture: 'culture',
+  sports: 'sport',
+  opinion: 'politique',
+}
+
+/** Thème de la fiche : le sien s'il est connu, sinon celui de sa rubrique, sinon « societe ». */
+export function themeOf(fiche) {
+  if (THEMES.includes(fiche?.theme)) return fiche.theme
+  return RUBRIC_THEME[fiche?.rubric] ?? 'societe'
+}
+
 // Espaces repliés, guillemets et apostrophes typographiques ramenés au droit ; la casse compte.
 const norm = s =>
   String(s ?? '')
@@ -16,6 +38,7 @@ const norm = s =>
 
 const EXEMPLE = {
   title: 'Titre factuel en français, 70 caractères au plus',
+  theme: 'politique',
   sources: [{ id: 'a1' }, { id: 'a3' }],
   facts: [
     {
@@ -54,6 +77,8 @@ export function fichePrompt(topic) {
         "- tally et compare : toutes les « values » viennent d'UN SEUL et même fait cité (des grandeurs comparables, mesurées ensemble).\n" +
         '- Deux scènes ne citent jamais le même ensemble de factIds, et deux scènes du même gabarit ne montrent jamais les mêmes valeurs.\n' +
         '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
+        `- « theme » : un seul parmi ${THEMES.join(', ')} : le thème visuel du sujet.
+` +
         '- Au moins 3 faits contiennent un nombre ou un lieu. « title » : français, 70 caractères au plus.\n' +
         'Réponds uniquement par du JSON de cette forme (exemple) :\n' +
         JSON.stringify(EXEMPLE),
@@ -114,6 +139,9 @@ export function parseFiche(reply, topic) {
   const title = str(data.title).trim()
   if (!title) problems.push('titre absent')
   else if ([...title].length > 70) problems.push(`titre trop long (${[...title].length} caractères, 70 au plus)`)
+
+  const rawTheme = str(data.theme).trim()
+  if (rawTheme && !THEMES.includes(rawTheme)) problems.push(`thème inconnu : « ${rawTheme} » (attendu : ${THEMES.join(', ')})`)
 
   // Sources : celles que le modèle déclare, PLUS celle de chaque fait (ajoutées plus bas).
   const sources = []
@@ -188,6 +216,18 @@ export function parseFiche(reply, topic) {
     for (const n of arr(names)) if (!placeNames.has(n)) problems.push(`${label} : lieu « ${n} » absent de places`)
   }
 
+  // Une scène map/photos a toujours une liste de lieux : absente → [], autre chose qu'une liste → problème.
+  const outScenes = scenes.map((sc, i) => {
+    if (!sc || typeof sc !== 'object') return sc
+    if (sc.places === undefined || sc.places === null) {
+      return sc.template === 'map' || sc.template === 'photos' ? { ...sc, places: [] } : sc
+    }
+    if (!Array.isArray(sc.places) || sc.places.some(p => typeof p !== 'string')) {
+      problems.push(`scène ${i + 1} (${sc.template}) : places doit être une liste de noms`)
+    }
+    return sc
+  })
+
   const seenFacts = new Map()
   const seenValues = new Map()
   scenes.forEach((sc, i) => {
@@ -238,12 +278,13 @@ export function parseFiche(reply, topic) {
       key: topic.key,
       rubric: topic.rubric,
       title,
+      theme: THEMES.includes(rawTheme) ? rawTheme : themeOf({ rubric: topic.rubric }),
       sources,
       // Tout le groupe d'articles, même ceux qu'aucun fait ne cite : usedToday les écarte des passes suivantes.
       articleUrls: topic.articles.map(a => a.url).filter(Boolean),
       facts,
       places,
-      scenes,
+      scenes: outScenes,
     },
     problems: [],
   }

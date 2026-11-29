@@ -9,8 +9,8 @@ import { STAGE, ramp } from '../Frame'
 import { TemplateProps } from './common'
 
 /** Les photos qu'une scène montre : au plus 4, dans l'ordre de ses lieux. */
-export const scenePhotos = (fiche: Fiche, places: string[]): FichePhoto[] =>
-  places
+export const scenePhotos = (fiche: Fiche, places?: string[]): FichePhoto[] =>
+  (places ?? [])
     // Sans auteur ou sans licence, une photo n'est pas montrée du tout (R11) : ni carte, ni crédit.
     .map((p) => fiche.photos?.find((x) => x.place === p && x.src && x.author?.trim() && x.license?.trim()))
     .filter((x): x is FichePhoto => Boolean(x))
@@ -28,9 +28,9 @@ const layout = (n: number): [number, number, number, number][] => {
 export const Photos: React.FC<TemplateProps<Extract<FicheScene, { template: 'photos' }>>> = ({ scene, fiche, lang, dir, at }) => {
   const f = useCurrentFrame()
   const { fps } = useVideoConfig()
-  const photos = scenePhotos(fiche, scene.places)
+  const photos = scenePhotos(fiche, scene.places ?? [])
   const boxes = layout(photos.length)
-  const without = scene.places.filter((p) => !photos.some((x) => x.place === p))
+  const without = (scene.places ?? []).filter((p) => !photos.some((x) => x.place === p))
   const enter = (name: string, i: number) => {
     const label = placeLabel(findPlace(fiche, name), name, lang)
     return Math.max(2, Math.min(at(label) ?? Infinity, at(name) ?? Infinity, 8 + i * 14) - 4)

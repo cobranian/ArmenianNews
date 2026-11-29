@@ -16,6 +16,7 @@ export type FicheScene =
 export type Fiche = {
   key: string
   rubric?: string
+  theme?: string
   title: string
   label?: string
   date: string
@@ -88,7 +89,8 @@ const digits = (s: string) => s.replace(/\D/g, '')
 /** Image où un mot de la phrase `scene` correspond à `text` (nom de lieu : début ou fin du
  *  mot, pour « d'Achtarak » et « Аштараке » ; nombre : mêmes chiffres). null si absent. */
 export const wordFrame = (words: Word[], scene: number, text: string): number | null => {
-  const isNum = /^\d[\d.,\s]*$/.test(text.trim()) // « \s » couvre les espaces insécables
+  const isNum = /^\d[\d.,\s]*$/.test(text.trim())
+ // « \s » couvre les espaces insécables
   const key = isNum ? digits(text) : fold(text.split(/[\s(]/)[0] ?? '')
   if (!key) return null
   const w = words.find((x) => {

@@ -4,7 +4,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { TEMPLATES, fichePrompt, parseFiche } from '../scripts/lib/actu-fiche.mjs'
+import { TEMPLATES, THEMES, themeOf, fichePrompt, parseFiche } from '../scripts/lib/actu-fiche.mjs'
 
 const topic = JSON.parse(readFileSync(new URL('./fixtures/actu-elections-topic.json', import.meta.url), 'utf8'))
 const text = id => topic.articles.find(a => a.id === id).text
@@ -188,4 +188,29 @@ test('citation : 5 mots arméniens suffisent, 25 caractères aussi', () => {
   f.facts[3] = { ...f.facts[3], text: '2 communes votent à la majoritaire.', quote: '10-ում համամասնական, 2-ում էլ մեծամասնական' }
   assert.ok(text('a2').includes(f.facts[3].quote))
   assert.deepEqual(parse(f).problems.filter(p => /trop courte/.test(p)), [])
+})
+
+test('thème : valide, inconnu, repli sur la rubrique', () => {
+  const f = valide()
+  f.theme = 'meteo'
+  assert.equal(parse(f).fiche.theme, 'meteo')
+  casse(f => { f.theme = 'astrologie' }, /thème inconnu/)
+  const g = valide()
+  const r = parseFiche(JSON.stringify(g), { ...topic, rubric: 'sports' })
+  assert.equal(r.fiche.theme, 'sport')
+  assert.equal(THEMES.length, 12)
+})
+
+test('places : toujours une liste sur map/photos', () => {
+  const f = valide()
+  delete f.scenes[5].places
+  const r = parse(f)
+  assert.deepEqual(r.problems, [])
+  assert.deepEqual(r.fiche.scenes[5].places, [])
+  casse(f => { f.scenes[5].places = 'Erevan' }, /places doit être une liste/)
+})
+
+test('themeOf : repli et priorité', () => {
+  assert.equal(themeOf({ rubric: 'inconnue' }), 'societe')
+  assert.equal(themeOf({ theme: 'sport', rubric: 'politique' }), 'sport')
 })
