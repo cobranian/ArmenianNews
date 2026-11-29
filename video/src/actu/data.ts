@@ -44,8 +44,18 @@ export const loadActu = async (dir: string, lang: string): Promise<ActuData> => 
     getJson<Script>(dir, `script.${lang}.json`),
     getJson<Word[]>(dir, `words.${lang}.json`),
   ])
-  if (!words.length) throw new Error(`${dir}/words.${lang}.json est vide`)
+  checkActu(dir, { fiche, script, words })
   return { fiche, script, words }
+}
+
+/** Refuse tôt, en clair, ce qui ferait planter le minutage plus loin (interpolate sur une
+ *  plage vide) : chaque scène et le générique doivent avoir au moins un mot. */
+export const checkActu = (dir: string, { fiche, script, words }: ActuData) => {
+  if (!script.outro) throw new Error(`${dir} : script sans outro`)
+  if (!words.length) throw new Error(`${dir} : words vide`)
+  const n = fiche.scenes.length
+  for (let i = 0; i < n; i++) if (!words.some((w) => w.scene === i)) throw new Error(`${dir} : scène ${i} sans mot`)
+  if (!words.some((w) => w.scene === n)) throw new Error(`${dir} : générique sans mot`)
 }
 
 // ───────────────────────── Minutage ─────────────────────────
@@ -53,14 +63,14 @@ export const msToFrame = (ms: number) => Math.round((ms / 1000) * FPS)
 export const totalFrames = (words: Word[]) => Math.ceil(((words[words.length - 1].endMs + 3000) / 1000) * FPS)
 
 /** Débuts des scènes (les n scènes de la fiche, puis la fin) : premier mot − 5 images, la
- *  scène 0 à 0, la fin pile sur son premier mot. Toujours croissants, même si une scène
- *  n'a aucun mot (elle hérite alors du début de la précédente). */
+ *  scène 0 à 0, la fin pile sur son premier mot. Strictement croissants (écart ≥ 1 image),
+ *  même si deux premiers mots tombent à moins de 5 images l'un de l'autre. */
 export const sceneStarts = (words: Word[], n: number): number[] => {
   const starts: number[] = []
   for (let i = 0; i <= n; i++) {
     const w = words.find((x) => x.scene === i)
     let s = i === 0 ? 0 : w ? msToFrame(w.startMs) - (i === n ? 0 : 5) : (starts[i - 1] ?? 0)
-    s = Math.max(s, starts[i - 1] ?? 0)
+    if (i > 0) s = Math.max(s, starts[i - 1] + 1) // strictement croissant : jamais de plage vide
     starts.push(s)
   }
   return starts

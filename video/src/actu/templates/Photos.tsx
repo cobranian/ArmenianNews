@@ -11,7 +11,8 @@ import { TemplateProps } from './common'
 /** Les photos qu'une scène montre : au plus 4, dans l'ordre de ses lieux. */
 export const scenePhotos = (fiche: Fiche, places: string[]): FichePhoto[] =>
   places
-    .map((p) => fiche.photos?.find((x) => x.place === p && x.src))
+    // Sans auteur ou sans licence, une photo n'est pas montrée du tout (R11) : ni carte, ni crédit.
+    .map((p) => fiche.photos?.find((x) => x.place === p && x.src && x.author?.trim() && x.license?.trim()))
     .filter((x): x is FichePhoto => Boolean(x))
     .slice(0, 4)
 
@@ -65,7 +66,7 @@ export const Photos: React.FC<TemplateProps<Extract<FicheScene, { template: 'pho
               {placeLabel(findPlace(fiche, p.place), p.place, lang)}
             </div>
             <div style={{ position: 'absolute', left: 24, right: 20, bottom: 12, fontFamily: F.sans, fontSize: big ? 20 : 16, color: 'rgba(241,232,212,0.75)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-              {p.author ?? '?'} · {p.license ?? '?'} · Wikimedia Commons
+              {p.author} · {p.license} · Wikimedia Commons
             </div>
           </div>
         )

@@ -7,7 +7,8 @@ import { BRAND, Captions as CaptionMode, Fiche, Word, creditDate, headerDate, pr
 
 export const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const
 export const ease = Easing.bezier(0.16, 1, 0.3, 1)
-export const ramp = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], { ...clamp, easing: ease })
+// Plage vide ou inversée : marche franche plutôt qu'une exception d'interpolate.
+export const ramp = (f: number, a: number, b: number) => (b <= a ? (f >= a ? 1 : 0) : interpolate(f, [a, b], [0, 1], { ...clamp, easing: ease }))
 
 // Zone d'image : sous l'en-tête, au-dessus du titre de scène et des sous-titres.
 export const STAGE = { top: 190, h: 1040 }
@@ -120,7 +121,7 @@ export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license
   if (fiche.scenes.some((s) => s.template === 'map')) lines.push('Carte : Natural Earth · Wikidata')
   const seen = new Set<string>()
   for (const p of photosUsed) {
-    const line = `${p.author ?? 'Auteur inconnu'} · ${p.license ?? 'licence inconnue'} · Wikimedia Commons`
+    const line = `${p.author} · ${p.license} · Wikimedia Commons`
     if (!seen.has(line)) lines.push(line)
     seen.add(line)
   }
