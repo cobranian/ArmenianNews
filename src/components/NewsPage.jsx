@@ -4,10 +4,10 @@ import { SITE_ID } from '../site.js'
 import { newsRubricFromPath, newsPath } from '../../sites.config.js'
 import { articlesFor } from '../newsSources.js'
 import { pickUne, inRubric } from '../newsFeed.js'
+import { contentLang } from '../newsLangs.js'
 import { RubricBar } from './RubricBar.jsx'
 import { UneGrid } from './UneGrid.jsx'
 import { NewsMore } from './NewsMore.jsx'
-import { NewsBrowser } from './NewsBrowser.jsx'
 
 // La vue « Actualités » et ses neuf sous-pages de rubrique. La rubrique vient
 // de l'URL, comme la langue et la vue — lue une fois, au rendu : chaque
@@ -19,11 +19,14 @@ import { NewsBrowser } from './NewsBrowser.jsx'
 //     (sans la contrainte d'une rubrique par carte).
 //
 // Puis, dans les deux cas : la suite en cartes du même cadre (NewsMore, « Afficher
-// plus » — aucun article de la grille n'y revient), et les carrousels par
-// source filtrés sur la rubrique (NewsBrowser — une autre lecture, qui peut
-// répéter).
+// plus » — aucun article de la grille n'y revient, et tous les autres articles
+// du fil de la rubrique y passent, sans plafond). Plus de carrousels par source
+// depuis le 29 nov. 2026 : barre, une, suite — c'est tout.
 //     Sans aucun article, un message et un lien vers « À la une » — la page
 //     reste indexable : son URL ne dépend pas du snapshot de l'heure.
+//
+// de/it lisent le fil français : la mention « Articles en français » passe
+// sous le titre de la une (l'emplacement de l'âge de l'instantané sur l'accueil).
 //
 // `data-rubric` n'est pas décoratif : scripts/prerender.mjs le lit pour refuser
 // de cuire « À la une » dans le fichier d'une rubrique (jumelle de data-view).
@@ -39,6 +42,7 @@ export function NewsPage() {
   const inUne = new Set(une.map((a) => a.id))
   const rest = pool.filter((a) => !inUne.has(a.id))
   const heading = rubric ? t(`rubric.${rubric}`) : t('news.une')
+  const note = contentLang(lang) !== lang ? t('news.originalLang') : null
 
   return (
     <main className="viewpage newspage" data-rubric={rubric ?? 'une'}>
@@ -46,9 +50,8 @@ export function NewsPage() {
         <RubricBar current={rubric ?? 'une'} />
         {pool.length ? (
           <>
-            <UneGrid articles={une} heading={heading} as="h1" />
+            <UneGrid articles={une} heading={heading} as="h1" stamp={note} />
             <NewsMore articles={rest} />
-            <NewsBrowser rubric={rubric} />
           </>
         ) : (
           <section className="newspage__empty">

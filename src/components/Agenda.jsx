@@ -100,7 +100,12 @@ function EventCard({ ev, place, onOpen }) {
   )
 }
 
-export function Agenda() {
+// `more` : le lien vers /agenda/ sous le carrousel — faux sur la vue agenda
+// elle-même, qui ne se lie pas à soi (même prop que Radio.jsx sur /radio/).
+// `fromHash` : ouvrir la visionneuse sur l'événement d'une ancre partagée
+// (/#e-…) — faux sur la vue agenda, où la même ancre désigne l'événement de la
+// liste complète (son <li id>, AgendaPage.jsx) et y fait défiler.
+export function Agenda({ more = true, fromHash = true }) {
   const { t, lang, formatDayNum, formatMonthAbbr, formatWeekdayTime } = useI18n()
 
   // Bucket every event under a canonical country key — Switzerland straight from
@@ -200,7 +205,7 @@ export function Agenda() {
   // état initial qui en dépendrait casserait l'hydratation. Ancre inconnue
   // (événement passé, retiré) : l'accueil s'affiche normalement.
   useEffect(() => {
-    const m = /^#(e-[0-9a-z]+)$/.exec(location.hash)
+    const m = fromHash && /^#(e-[0-9a-z]+)$/.exec(location.hash)
     if (!m) return
     for (const key of Object.keys(groups)) {
       const index = groups[key].findIndex((ev) => eventAnchor(ev) === m[1])
@@ -286,11 +291,13 @@ export function Agenda() {
             profondeur. Son TEXTE porte la requête ; aucun nombre dedans, le
             compte d'événements bouge à chaque scrape horaire — voir Radio.jsx
             pour le même motif appliqué à /radio/. */}
-        <p className="section__more">
-          <a href={pathFor(lang, 'agenda')}>
-            {t('agenda.more')} <span aria-hidden="true">→</span>
-          </a>
-        </p>
+        {more && (
+          <p className="section__more">
+            <a href={pathFor(lang, 'agenda')}>
+              {t('agenda.more')} <span aria-hidden="true">→</span>
+            </a>
+          </p>
+        )}
       </div>
 
       {box && (

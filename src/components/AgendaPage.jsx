@@ -6,12 +6,20 @@ import { evenementsAVenir, eventAnchor, PAYS_INDEX_MIN } from '../agendaEvents.j
 import { agendaJsonLd } from '../jsonld.js'
 import { useClientClock } from '../useClientNow.js'
 import { VIEW_SEO } from '../seo.js'
+import { Agenda } from './Agenda.jsx'
+import { SectionHead } from './SectionHead.jsx'
 import agenda from '../data/agenda.json'
 
-// La vue /agenda : la liste COMPLÈTE, groupée par pays, là où l'accueil ne
-// montre qu'un pays à la fois dans un carrousel. C'est cette différence qui
-// évite le doublon entre les deux pages — avec l'introduction, que l'accueil
-// n'a pas, et le canonical propre à chacune.
+// La vue /agenda : sous le titre, le carrousel de l'accueil (Agenda : un pays à
+// la fois, sélecteur, visionneuse, résumés), puis la liste COMPLÈTE, groupée
+// par pays, sous son propre titre. Ce ne sont pas les mêmes événements deux
+// fois à la suite : le carrousel n'en montre qu'un pays, la liste les montre
+// tous — et c'est la liste qui distingue cette page de l'accueil (avec
+// l'introduction et le canonical propre à chacune).
+//
+// Un seul graphe `Event` : celui de cette page (agendaJsonLd, plus bas). Le
+// carrousel n'en pose aucun — sur l'accueil, c'est le plugin du build qui
+// l'écrit dans le <head>, et `stripAgendaLd` le retire des pages dérivées.
 export function AgendaPage() {
   const { t, lang, formatDate } = useI18n()
   // L'heure du prérendu au premier rendu, la réelle au montage : un événement
@@ -51,46 +59,55 @@ export function AgendaPage() {
         </p>
       </div>
 
-      {parPays.map(([cle, evs]) => (
-        <section className="section" id={cle} key={cle}>
-          <div className="container">
-            <h2 className="section__title">
-              <span aria-hidden="true">{countryFlag(cle)}</span>{' '}
-              {/* Le lien vers la page du pays, seulement si elle est
-                  indexable : même seuil que le build (PAYS_INDEX_MIN). La
-                  règle est monotone, donc un lien rendu après le build vise
-                  toujours une page bâtie — voir src/agendaEvents.js. */}
-              {COUNTRIES[cle] && evs.length >= PAYS_INDEX_MIN ? (
-                <a href={agendaCountryPath(lang, cle)}>{countryLabel(cle, lang)}</a>
-              ) : (
-                countryLabel(cle, lang)
-              )}
-            </h2>
-            <ul className="agenda-list">
-              {evs.map((ev) => (
-                // Une ancre par événement (eventAnchor, src/agendaEvents.js) :
-                // /agenda/#e-… mène droit à lui. Les partages, eux, visent
-                // l'accueil, qui ouvre la visionneuse (Agenda.jsx).
-                <li key={ev.url} id={eventAnchor(ev)}>
-                  {/* Toute date passe par les formateurs du contexte : Intl ne
-                      résout pas hy-AM dans un navigateur. `formatDate` prend la
-                      chaîne ISO telle quelle — PAS un objet Date (voir sa
-                      signature dans i18n.jsx : `formatDate = (iso) => …`). */}
-                  <time className="agenda-list__date" dateTime={ev.date}>
-                    {formatDate(ev.date)}
-                  </time>
-                  <h3 className="agenda-list__title">
-                    <a href={ev.url} rel="noopener noreferrer">
-                      {ev.title}
-                    </a>
-                  </h3>
-                  <p className="agenda-list__where">{placeLabel(ev.location, lang)}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      ))}
+      {/* Ni lien vers soi-même, ni visionneuse ouverte par l'ancre : ici,
+          /agenda/#e-… mène à l'événement de la liste (App rejoue l'ancre). */}
+      <Agenda more={false} fromHash={false} />
+
+      <section className="agenda-all">
+        <div className="container agenda-all__head">
+          <SectionHead title={t('agenda.more')} />
+        </div>
+        {parPays.map(([cle, evs]) => (
+          <section className="section" id={cle} key={cle}>
+            <div className="container">
+              <h3 className="section__title">
+                <span aria-hidden="true">{countryFlag(cle)}</span>{' '}
+                {/* Le lien vers la page du pays, seulement si elle est
+                    indexable : même seuil que le build (PAYS_INDEX_MIN). La
+                    règle est monotone, donc un lien rendu après le build vise
+                    toujours une page bâtie — voir src/agendaEvents.js. */}
+                {COUNTRIES[cle] && evs.length >= PAYS_INDEX_MIN ? (
+                  <a href={agendaCountryPath(lang, cle)}>{countryLabel(cle, lang)}</a>
+                ) : (
+                  countryLabel(cle, lang)
+                )}
+              </h3>
+              <ul className="agenda-list">
+                {evs.map((ev) => (
+                  // Une ancre par événement (eventAnchor, src/agendaEvents.js) :
+                  // /agenda/#e-… mène droit à lui. Les partages, eux, visent
+                  // l'accueil, qui ouvre la visionneuse (Agenda.jsx).
+                  <li key={ev.url} id={eventAnchor(ev)}>
+                    {/* Toute date passe par les formateurs du contexte : Intl ne
+                        résout pas hy-AM dans un navigateur. `formatDate` prend la
+                        chaîne ISO telle quelle — PAS un objet Date (voir sa
+                        signature dans i18n.jsx : `formatDate = (iso) => …`). */}
+                    <time className="agenda-list__date" dateTime={ev.date}>
+                      {formatDate(ev.date)}
+                    </time>
+                    <h4 className="agenda-list__title">
+                      <a href={ev.url} rel="noopener noreferrer">
+                        {ev.title}
+                      </a>
+                    </h4>
+                    <p className="agenda-list__where">{placeLabel(ev.location, lang)}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ))}
+      </section>
 
       <div className="container">
         <p className="viewpage__back">

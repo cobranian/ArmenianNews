@@ -120,7 +120,7 @@ test('la garde de l’agenda classe news comme une vue sans Event', () => {
 
 test('les chaînes de la vue existent dans chaque langue', () => {
   const i18n = lire('../src/i18n.jsx')
-  for (const key of ['news.une', 'news.latest', 'news.more', 'news.bySource', 'news.rubrics', 'news.empty.rubric', 'news.backToUne']) {
+  for (const key of ['news.une', 'news.latest', 'news.more', 'news.rubrics', 'news.empty.rubric', 'news.backToUne']) {
     const n = (i18n.match(new RegExp(`'${key.replace(/\./g, '\\.')}':`, 'g')) || []).length
     assert.equal(n, BLOC_LANGS.length, `${key} : ${n} déclaration(s)`)
   }
@@ -147,12 +147,13 @@ test('NewsPage pose data-rubric et lit la rubrique dans l’URL', () => {
   // La suite de la une réutilise la carte de la une (même cadre, même lien).
   assert.match(src, /<NewsMore articles=\{rest\} \/>/)
   assert.match(lire('../src/components/NewsMore.jsx'), /<UneCard /)
-  // Les étagères par source, filtrées sur la rubrique de la page.
-  assert.match(src, /<NewsBrowser rubric=\{rubric\} \/>/)
-  assert.match(lire('../src/components/NewsBrowser.jsx'), /sourceShelves\(buildSources\(t, lang\), rubric\)/)
+  // Plus de carrousels par source (29 nov. 2026) : barre, une, suite.
+  assert.doesNotMatch(src, /NewsBrowser|<Carousel\b|ArticleCard/)
+  // de/it : la mention « Articles en français » sous le titre de la une.
+  assert.match(src, /contentLang\(lang\) !== lang \? t\('news\.originalLang'\)/)
+  assert.match(src, /<UneGrid articles=\{une\} heading=\{heading\} as="h1" stamp=\{note\} \/>/)
   // Une seule règle d'image pour les cartes de l'accueil et de la vue.
   assert.match(lire('../src/components/UneGrid.jsx'), /cardImage\(/)
-  assert.match(lire('../src/components/NewsBrowser.jsx'), /cardImage\(/)
 })
 
 test('le sitemap liste 7 × (1 + 9) entrées news par vitrine… réparties par vitrine, 8 alternates chacune', () => {

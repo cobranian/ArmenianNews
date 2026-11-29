@@ -652,20 +652,19 @@ de production servent toujours depuis la racine de leur domaine.
 - **Pièges par source** (récolte Instagram, dates du Courrier et
   d'ArménieInfo.tv, titres Armenpress, ArmRadio ru et son Worker) : skill
   `toucher-une-source`.
-- **Les onglets du fil sont des RUBRIQUES, pas des sources.** Neuf rubriques
-  communes (`RUBRICS`, `src/rubrics.js`) ; dans chacune, une étagère par
-  source, **la plus fraîche en tête** (Armenpress compris, voulu) ;
-  **`TAB_ORDER`** (`src/newsLangs.js`) ne fait que départager les égalités et
-  décide toujours quelle source paraît sous quelle langue — une source absente de
+- **Le fil est rangé par RUBRIQUES, pas par sources.** Neuf rubriques
+  communes (`RUBRICS`, `src/rubrics.js`), une sous-page chacune de la vue
+  Actualités (barre, une, « Afficher plus » : toutes sources mêlées, la plus
+  récente en tête — plus d'étagère par source depuis le 29 nov. 2026) ;
+  **`TAB_ORDER`** (`src/newsLangs.js`) décide quelle source paraît sous quelle langue — une source absente de
   `TAB_ORDER` n'apparaît nulle part, et seul `test/source-count.test.mjs` le
   remarque. **`RUBRIC_MAP`** replie chaque rubrique d'origine sur une rubrique
   commune ; une rubrique d'origine nouvelle doit y être déclarée, sinon elle
   tombe en silence dans Arménie — `test/rubric-map.test.mjs` la confronte au
   dernier instantané — en CI ce test est sauté (il gèlerait le job horaire,
   `npm test` précédant le scrape) : ajoutez l'entrée `RUBRIC_MAP` dans le même
-  commit que la rubrique du scraper, le seul signe est `✗ rubric:` au log. Seul l'onglet actif (Arménie) est prérendu ; chaque
+  commit que la rubrique du scraper, le seul signe est `✗ rubric:` au log. Chaque
   langue ne montrant que ses sources, le HTML reste dans la langue de la page.
-  Ne réintroduisez pas d'onglet hors-langue sans mesurer ce qu'il prérend.
 
   **Les fils fourre-tout (`{ mixed }`) sont classés au scrape par un modèle
   gratuit OpenRouter** (`scripts/lib/classify-rubrics.mjs`, secret

@@ -55,14 +55,17 @@ test('les trois chaînes du maillage existent dans chaque langue', () => {
 })
 
 test('les cartes d’actualité n’annoncent pas trois fois le même lien', () => {
-  const src = lire('../src/components/NewsBrowser.jsx')
-  // Le lien-image est retiré de l'arbre d'accessibilité et du parcours
-  // clavier ; le lien de la source porte la cible en aria-label, qui
-  // COMMENCE par le texte visible (le nom de la source) : un nom accessible
-  // qui ne contient pas ce qu'on lit déroute la commande vocale (WCAG 2.5.3).
-  assert.match(src, /className=\{`card__media[\s\S]{0,200}aria-hidden="true"[\s\S]{0,40}tabIndex=\{-1\}/)
-  assert.match(src, /className="card__more"[\s\S]{0,200}aria-label=\{item\.title \? `\$\{sourceName\} — \$\{item\.title\}`/)
-  assert.match(src, /\{sourceName\}\s*<\/a>/)
+  // Depuis le 29 nov. 2026 la seule carte d'actualité React est UneCard (la
+  // une et sa suite) : l'ancienne carte d'étagère (NewsBrowser.jsx) est partie
+  // avec les carrousels par source. Même invariant : UN lien par carte, le
+  // titre — l'image n'est pas un second lien (elle serait sans texte), et la
+  // ligne de la source n'est pas un lien au texte répété d'une carte à l'autre.
+  const src = lire('../src/components/UneGrid.jsx')
+  const card = src.slice(src.indexOf('export function UneCard'), src.indexOf('export function UneGrid'))
+  assert.ok(card.length > 0, 'UneCard introuvable')
+  assert.equal((card.match(/<a\b/g) || []).length, 1, 'une carte de la une porte un seul lien')
+  assert.match(card, /<div\s+className=\{`une__media/)
+  assert.match(card, /<Title className="une__title"[^>]*>\s*<a href=\{articlePath\(lang, a\.id\)\}>/)
 })
 
 test('les cartes de l’agenda de l’accueil sont des h3 sous le h2 de section', () => {

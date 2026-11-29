@@ -3,10 +3,10 @@
 //
 // Module JS **plat**, comme `src/seo.js`, `src/site.js`, `src/worldPlace.js`,
 // `src/hyDate.js` et `src/agendaEvents.js`, et pour la même raison : le scraper
-// et les tests doivent lire TAB_ORDER sans importer `NewsBrowser.jsx`, et ajouter
-// un export non-composant à un `.jsx` ferait passer le lint de 5 à 6
-// avertissements `react-refresh` (voir CLAUDE.md, section Lint). Ne le
-// reconsolidez pas dans `NewsBrowser.jsx`. Sans import JSON : le scraper
+// et les tests doivent lire TAB_ORDER sans importer de composant, et ajouter
+// un export non-composant à un `.jsx` ferait monter le lint d'un
+// avertissement `react-refresh` (voir CLAUDE.md, section Lint). Ne le
+// reconsolidez pas dans un `.jsx`. Sans import JSON : le scraper
 // (scripts/lib/brief-select.mjs) doit lire TAB_ORDER, et src/newsSources.js
 // importe news.json — Node refuse un import JSON sans attribut ;
 // newsSources.js ré-exporte d'ici.
@@ -14,8 +14,8 @@
 // Il porte aussi la CONNAISSANCE DE LA FORME des données, en un seul endroit :
 // certaines sources sont indexées par langue dans `news.json`, les autres sont
 // une liste plate. Ce savoir était auparavant recopié source par source dans
-// `buildSources` ; l'y laisser aurait obligé le compteur du bandeau à le
-// recopier une fois de plus, et deux copies d'une même règle finissent toujours
+// `buildSources` (l'ancien navigateur par source, retiré le 29 nov. 2026) ;
+// l'y laisser aurait obligé le fil à plat à le recopier, et deux copies d'une même règle finissent toujours
 // par diverger — c'est exactement ce qui était arrivé au filtre de l'agenda.
 
 // L'ordre des onglets, par langue. Il est ÉCRIT À LA MAIN : il était auparavant
@@ -126,7 +126,7 @@ const FEED_LANG = {
 }
 
 // Le nom de chaque rédaction, tel qu'affiché. Une seule source de vérité :
-// l'étagère (NewsBrowser.jsx), la carte (UneGrid.jsx) et la ligne « Sources » de la brève.
+// la carte (UneGrid.jsx), la page résumé et la ligne « Sources » de la brève.
 export const SOURCE_NAMES = {
   armenpress: 'Armenpress',
   armradio: 'ArmRadio',

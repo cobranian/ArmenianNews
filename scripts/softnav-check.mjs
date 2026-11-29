@@ -302,6 +302,25 @@ async function videoRound(tab, state, label) {
   state.softnavWarnings.splice(0)
 }
 
+// La barre de rubriques (src/rubricBarScroll.js) : sur téléphone, l'entrée
+// courante doit être DANS le champ du conteneur après la navigation ; sur
+// ordinateur, la barre ne défile pas (scrollLeft 0). La page, elle, ne bouge
+// pas à cause de la barre : stepOk contrôle déjà le défilement vertical.
+async function barShowsCurrent(tab, width, label) {
+  const m = await tab.evaluate(() => {
+    const list = document.querySelector('.rubricbar__list')
+    const cur = list?.querySelector('[aria-current="page"]')
+    if (!list || !cur) return null
+    const l = list.getBoundingClientRect()
+    const c = cur.getBoundingClientRect()
+    return { inside: c.left >= l.left - 1 && c.right <= l.right + 1, scrollLeft: Math.round(list.scrollLeft), text: cur.textContent.trim() }
+  })
+  if (!m) return ok(false, `${label} : barre de rubriques ou entrée courante introuvable`)
+  return width.name === '390'
+    ? ok(m.inside, `${label} : « ${m.text} » visible dans la barre (scrollLeft ${m.scrollLeft})`)
+    : ok(m.inside && m.scrollLeft === 0, `${label} : barre à plat, « ${m.text} » visible`)
+}
+
 async function scenario(site, origin, dir, width) {
   const lang = primaryLang(site.id)
   const { ctx, tab, state } = await openTab(origin, width.viewport)
@@ -350,6 +369,7 @@ async function scenario(site, origin, dir, width) {
     exp = await arrive(tab, dir, rub)
     before = await stepOk(tab, state, `résumé → rubrique ${rub}`, exp, before)
     ok(await tab.evaluate(() => !!document.querySelector('#root [data-view="news"]')), 'page de rubrique : vue React montée')
+    await barShowsCurrent(tab, width, `rubrique ${rub}`)
 
     // 4. Culture dans la barre → index Culture (statique).
     const cult = culturePath(lang)
@@ -385,6 +405,7 @@ async function scenario(site, origin, dir, width) {
     if (ok(await clickHref(tab, vids), `lien Vidéos (${vids}) dans la barre Culture`)) {
       exp = await arrive(tab, dir, vids)
       before = await stepOk(tab, state, `${here} → page Vidéos ${vids}`, exp, before)
+      await barShowsCurrent(tab, width, 'page Vidéos')
       await videoRound(tab, state, 'page Vidéos')
       before = await stepOk(tab, state, 'page Vidéos, après le lecteur', exp, before)
       trail.push([vids, await scrollAway(tab)])

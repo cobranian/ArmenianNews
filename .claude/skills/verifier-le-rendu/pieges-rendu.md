@@ -49,7 +49,8 @@ hook générique : il pose sur des éléments l'angle (`--a`) et l'opacité (`--
 qui les répartissent sur un **cylindre tournant à 360°, qui boucle** — après le
 dernier revient le premier, dans les deux sens. Un seul appelant depuis le
 28 nov. 2026 (le fil par source de l'accueil, qui l'utilisait pour ses
-rubriques, a cédé la place à la barre des rubriques de la vue Actualités) :
+rubriques, a cédé la place à la barre des rubriques de la vue Actualités ;
+ses carrousels par source sont partis le 29 nov.) :
 
 | Appelant | Ce qui tourne | État replié / déplié |
 |---|---|---|

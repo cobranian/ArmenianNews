@@ -6,6 +6,7 @@ import { PRERENDERING } from './renderClock.js'
 import { startSoftnav } from './softnav.js'
 import { appChunkOf } from './softnavRules.js'
 import { startShowMore } from './showMore.js'
+import { startRubricBarScroll } from './rubricBarScroll.js'
 import { mountVideoIslands } from './videoIsland.js'
 import './styles/global.css'
 
@@ -80,6 +81,11 @@ if (PRERENDERING) {
   // « Afficher plus » des pages statiques Culture : un écouteur sur document,
   // posé une fois (src/showMore.js).
   startShowMore()
+
+  // Les barres de rubriques qui défilent sur téléphone : l'entrée courante
+  // ramenée dans le champ, au chargement et après chaque navigation sans
+  // rechargement (src/rubricBarScroll.js).
+  startRubricBarScroll({ app })
 
   // La navigation sans rechargement : seulement sur une page qui porte la
   // coque entière (data-softnav ET #radio-bar). Elle (dé)monte aussi les îlots

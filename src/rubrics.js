@@ -29,9 +29,6 @@ export const RUBRICS = [
 
 export const DEFAULT_RUBRIC = 'armenie'
 
-// Cartes par étagère (une étagère = une source dans une rubrique).
-export const SHELF_CAP = 12
-
 const mixed = (d) => ({ mixed: d })
 
 export const RUBRIC_MAP = {
@@ -204,80 +201,6 @@ export function rubricOf(sourceId, key, article, map = RUBRIC_MAP) {
 export function mixedDefault(sourceId, key, map = RUBRIC_MAP) {
   const v = map[sourceId]?.[key]
   return v && typeof v === 'object' ? v.mixed : null
-}
-
-// Horodatage d'un article ; un article non daté (ou mal daté) part en dernier.
-const time = (a) => {
-  const t = Date.parse(a.date)
-  return Number.isNaN(t) ? -Infinity : t
-}
-
-// Les sources (forme de buildSources, NewsBrowser.jsx) recomposées en
-// rubriques : pour chaque rubrique, une étagère par source, la rédaction à la
-// dépêche la plus récente en tête — Armenpress compris, c'est voulu. L'ordre
-// des sources reçu (TAB_ORDER) ne fait plus que départager deux étagères à
-// égalité ou sans date. Il est figé à l'instantané : prérendu et navigateur
-// lisent le même JSON, donc le même ordre. Une source fusionne toutes ses
-// rubriques d'origine qui mènent à la même rubrique commune (NEWS.am business
-// + economics), sans doublon d'URL. Chaque carte garde le libellé de sa
-// rubrique d'origine (`catLabel`). Rubrique ou étagère vide : absente.
-export function groupByRubric(sources, { cap = SHELF_CAP, map = RUBRIC_MAP } = {}) {
-  const out = []
-  for (const key of RUBRICS) {
-    const shelves = []
-    for (const source of sources) {
-      const seen = new Set()
-      const items = []
-      for (const c of source.cats || [])
-        for (const a of c.articles || []) {
-          if (!a?.url || seen.has(a.url)) continue
-          if (rubricOf(source.id, c.key, a, map) !== key) continue
-          seen.add(a.url)
-          items.push({ ...a, catLabel: c.label })
-        }
-      if (!items.length) continue
-      // Stable : deux non datés gardent leur ordre (NaN vaut 0 pour sort).
-      items.sort((x, y) => time(y) - time(x))
-      shelves.push({ source, articles: items.slice(0, cap) })
-    }
-    // Stable : à égalité, l'ordre de TAB_ORDER tient.
-    shelves.sort((x, y) => time(y.articles[0]) - time(x.articles[0]))
-    if (shelves.length) out.push({ key, shelves })
-  }
-  return out
-}
-
-// Les étagères par source de la vue Actualités : celles d'UNE rubrique commune
-// (sa part de groupByRubric), ou, pour « À la une » (`rubric` null), une
-// étagère par source toutes rubriques confondues — même tri (la dépêche la plus
-// fraîche en tête, dans l'étagère et entre étagères), même plafond, sans
-// doublon d'URL. Sans étagère : liste vide.
-export function sourceShelves(sources, rubric, { cap = SHELF_CAP, map = RUBRIC_MAP } = {}) {
-  const groups = groupByRubric(sources, { cap: Infinity, map })
-  const picked = rubric ? groups.filter((g) => g.key === rubric) : groups
-  const bySource = new Map()
-  for (const g of picked)
-    for (const { source, articles } of g.shelves) {
-      const shelf = bySource.get(source.id) ?? { source, articles: [], seen: new Set() }
-      for (const a of articles) {
-        // Un même article rangé sous deux rubriques d'origine ne paraît qu'une fois.
-        if (shelf.seen.has(a.url)) continue
-        shelf.seen.add(a.url)
-        shelf.articles.push(a)
-      }
-      bySource.set(source.id, shelf)
-    }
-  // L'ordre d'insertion suit TAB_ORDER au sein de chaque rubrique ; on le
-  // refait sur l'ordre reçu, pour que le départage reste celui de TAB_ORDER.
-  const order = sources.map((s) => s.id)
-  const shelves = [...bySource.values()]
-    .sort((x, y) => order.indexOf(x.source.id) - order.indexOf(y.source.id))
-    .map(({ source, articles }) => ({
-      source,
-      articles: articles.sort((x, y) => time(y) - time(x)).slice(0, cap),
-    }))
-  shelves.sort((x, y) => time(y.articles[0]) - time(x.articles[0]))
-  return shelves
 }
 
 // Les couples « source|rubrique d'origine » d'un news.json que `map` ignore.

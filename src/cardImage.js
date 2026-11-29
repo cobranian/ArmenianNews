@@ -1,6 +1,5 @@
 // L'URL d'image d'une carte d'article, selon sa source — UNE règle pour les
-// cartes du navigateur d'actualités (NewsBrowser) et celles de la vue news
-// (UneGrid, NewsMore). Module JS PLAT : la règle ne doit exister qu'une fois.
+// cartes de l'accueil et de la vue news (UneGrid, NewsMore). Module JS PLAT : la règle ne doit exister qu'une fois.
 //
 // Une image servie telle quelle (hotlink) s'affiche avec
 // referrerPolicy="no-referrer" : le CDN d'ArmRadio, entre autres, refuse une
