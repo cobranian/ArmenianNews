@@ -60,3 +60,10 @@ test('R8 : nombres en lettres (fr, en)', async () => {
   assert.deepEqual(numberWords('one new vote', 'en'), [])
   assert.deepEqual(numberWords('cinquante', 'ru'), [])
 })
+test('R8 bis : quatre-vingts et « 3 cents » sont des nombres en lettres', async () => {
+  const { numberWords } = await import('../scripts/lib/actu-numbers.mjs')
+  assert.deepEqual(numberWords('quatre-vingts électeurs', 'fr'), ['quatre-vingts'])
+  assert.deepEqual(numberWords('quatre-vingt électeurs', 'fr'), ['quatre-vingt'])
+  assert.deepEqual(numberWords('3 cents électeurs', 'fr'), ['cents'])
+  assert.deepEqual(numberWords('3 millions', 'fr'), [])
+})

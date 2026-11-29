@@ -42,10 +42,10 @@ export function unbackedNumbers(text, backed) {
 // « un/une/one » (articles) et « neuf » (aussi « new ») sont exclus ; million/milliard/mille/thousand…
 // juste après un nombre en chiffres (« 3 millions ») sont des unités, pas des nombres.
 const WORDS = {
-  fr: 'deux trois quatre cinq six sept huit dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf vingt trente quarante cinquante soixante septante huitante nonante cent cents mille million millions milliard milliards',
+  fr: 'deux trois quatre cinq six sept huit dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf vingt vingts trente quarante cinquante soixante septante huitante nonante cent cents mille million millions milliard milliards',
   en: 'two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million millions billion billions',
 }
-const UNITS = new Set(['million', 'millions', 'milliard', 'milliards', 'billion', 'billions', 'mille', 'thousand', 'hundred', 'cent', 'cents'])
+const UNITS = new Set(['million', 'millions', 'milliard', 'milliards', 'billion', 'billions', 'mille', 'thousand', 'hundred'])
 const LEX = Object.fromEntries(Object.entries(WORDS).map(([l, w]) => [l, new Set(w.split(' '))]))
 const foldWord = w => w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
 
