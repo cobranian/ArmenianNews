@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:23:32.522Z",
+  "generatedAt": "2026-11-29T17:23:38.290Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Ավարտվել է ՏԻՄ ընտրությունների քվեարկությունը. ԿԸՀ-ն սկսել է ձայների հաշվարկը 317 տեղամասերում",
+            "url": "https://hy.armradio.am/archives/773590",
+            "date": "2026-11-29T16:12:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/933120550_1587265080093551_4231166550208001893_n-768x512.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "ՏԻՄ ընտրություններ. ընտրողների մասնակցության ցուցանիշները՝ ժամը 17:00-ի դրությամբ",
             "url": "https://hy.armradio.am/archives/773581",
             "date": "2026-11-29T14:30:26.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-11-29T04:00:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2025/03/MHM0159903-768x483.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Ծառատունկ՝ «Հաղթանակի» զբոսայգում",
-            "url": "https://hy.armradio.am/archives/773521",
-            "date": "2026-11-28T14:48:13.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/tcaratunk-768x449.jpg",
-            "category": "Հասարակություն"
           }
         ]
       },
@@ -1375,11 +1375,11 @@
         "categoryKey": "world",
         "articles": [
           {
-            "title": "Իսրայելում կոալիցիոն բանակցություններ. Այզենկոտը հակված չէ միանալ Նեթանյահուին",
+            "title": "Կոալիցիոն բանակցություններ՝ Իսրայելում. Այզենկոտը հակված չէ միանալ Նեթանյահուին",
             "url": "https://hy.armradio.am/archives/773586",
             "date": "2026-11-29T15:43:49.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/11/G6QOK3PLNJLOTHCONXHCEVEBOI-300x200.avif",
-            "category": "Կարևոր"
+            "category": "Միջազգային"
           },
           {
             "title": "«Կանգ առնել այնտեղ, որտեղ հիմա գտնվում ենք». Զելենսկին առաջարկում է հրադադար շփման գծով",
@@ -2193,11 +2193,11 @@
           "rubric": "monde"
         },
         {
-          "title": "L’Ukraine et l’Estonie entendent renforcer leur coopération avec l’Azerbaïdjan",
-          "url": "https://www.armenews.com/lukraine-et-lestonie-entendent-renforcer-leur-cooperation-avec-lazerbaidjan/",
+          "title": "Robert Kotcharian : Sous le couvert de la paix, Pashinyan tente de consolider son régime autoritaire au niveau constitutionnel et de pérenniser son autocratie",
+          "url": "https://www.armenews.com/robert-kotcharian-projet-de-nouvelle-constitution-vise-a-consolider-le-pouvoir-de-pachinian/",
           "date": "2026-11-29T07:30:10.000Z",
-          "image": "https://www.armenews.com/wp-content/uploads/2026/11/Capture-decran-2026-11-29-a-08.24.52.png",
-          "rubric": "monde"
+          "image": "https://www.armenews.com/wp-content/uploads/2026/11/Capture-decran-2026-11-29-a-07.14.00.png",
+          "rubric": "politique"
         }
       ]
     },
@@ -3183,6 +3183,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Première médaille d’or au championnat du monde d’haltérophilie : Anna Khachatryan sacrée championne junior",
+          "url": "https://armenieinfo.tv/premiere-medaille-dor-au-championnat-du-monde-dhalterophilie-anna-khachatryan-sacree-championne-junior/",
+          "date": "2026-11-29T16:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/visuel-54307-maj.jpg",
+          "rubric": "sports"
+        },
+        {
           "title": "Le Fonds Arménien Hayastan lance sa campagne annuelle de collecte de fonds",
           "url": "https://armenieinfo.tv/le-fonds-armenien-hayastan-lance-sa-campagne-annuelle-de-collecte-de-fonds/",
           "date": "2026-11-29T11:30:00.000Z",
@@ -3244,13 +3251,6 @@
           "date": "2026-11-27T12:00:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1795660485-1015.jpg",
           "rubric": "economie"
-        },
-        {
-          "title": "« Inapte à présider » : Plus de 40 ONG s’opposent à la candidature de l’Azerbaïdjan pour diriger l’OSCE",
-          "url": "https://armenieinfo.tv/inapte-a-presider-plus-de-40-ong-sopposent-a-la-candidature-de-lazerbaidjan-pour-diriger-losce/",
-          "date": "2026-11-27T11:00:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1795660534-6468.jpg",
-          "rubric": "politique"
         }
       ]
     }
@@ -9587,6 +9587,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "«Ականատեսը» քվեարկության ընթացքում արձանագրել է ընտրողների ուղղորդման դեպքեր և այլ խախտումներ",
+            "url": "https://civilnet.am/hy/news/1015709",
+            "date": "2026-11-29T17:09:20.000Z",
+            "image": "https://civilnet.am/wp-content/uploads/2025/10/akanates.jpg"
+          },
+          {
             "title": "Ընտրություններն ավարտվեցին. սկսվել է ձայների հաշվարկը",
             "url": "https://civilnet.am/hy/news/1015708",
             "date": "2026-11-29T16:00:22.000Z",
@@ -9639,12 +9645,6 @@
             "url": "https://civilnet.am/hy/news/1015697",
             "date": "2026-11-28T11:30:09.000Z",
             "image": "https://civilnet.am/storage/media/26/11/28/mibEICXSagjfV43v.webp"
-          },
-          {
-            "title": "Վահրամ Խորխոռունու սպանության գործով քրեական հետապնդում է հարուցվել նախկին գլխավոր դատախազի նկատմամբ",
-            "url": "https://civilnet.am/hy/news/1015695",
-            "date": "2026-11-28T09:01:04.000Z",
-            "image": "https://civilnet.am/storage/media/26/11/28/QEdPTNzdMCdUyaBa.webp"
           }
         ]
       },
@@ -10603,6 +10603,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Raphinha's hat-trick helps Barcelona to a 5-1 victory (video)",
+            "url": "https://sport.news.am/eng/news/170562/",
+            "date": "2026-11-29T17:10:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/11/170562.jpg"
+          },
+          {
             "title": "Ani Amiraghyan wins ITF W15 tournament in Turkey",
             "url": "https://sport.news.am/eng/news/170558/",
             "date": "2026-11-29T12:37:00.000Z",
@@ -10655,12 +10661,6 @@
             "url": "https://sport.news.am/eng/news/170512/",
             "date": "2026-11-27T11:45:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/11/170512.jpg"
-          },
-          {
-            "title": "Premier League: Matchweek 12 to kick off",
-            "url": "https://sport.news.am/eng/news/170517/",
-            "date": "2026-11-27T10:40:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/11/170517.jpg"
           }
         ]
       },
@@ -11133,6 +11133,24 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Ժամը 20․00-ի դրությամբ ՏԻՄ ընտրությունների ընթացքում ենթադրյալ իրավախախտումների վերաբերյալ ստացվել է 27 հաղորդում",
+            "url": "https://news.am/hy/news/1077967",
+            "date": "2026-11-29T17:13:55.000Z",
+            "image": "https://news.am/storage/media/26/11/29/cpcjvPu4iPOkzLBx.webp"
+          },
+          {
+            "title": "Առաջին թվերը Կապանից. հաղթում է Գեւորգ Փարսյանը",
+            "url": "https://news.am/hy/news/1077964",
+            "date": "2026-11-29T17:01:18.000Z",
+            "image": "https://news.am/storage/media/26/09/29/iJ7qxNANWlGT8yxt.webp"
+          },
+          {
+            "title": "Շվեյցարացիները քվեարկել են զենքի արտահանման սահմանափակումների մեղմացման օգտին․ Ուկրաինան դուրս է մնացել գործընկերների ցանկից",
+            "url": "https://news.am/hy/news/1077944",
+            "date": "2026-11-29T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/11/25/i192UygxS7WpYABR.webp"
+          },
+          {
             "title": "Ժամը 20:00-ին փակվել են բոլոր 317 ընտրական տեղամասերը. մեկնարկել է ձայների հաշվարկը",
             "url": "https://news.am/hy/news/1077959",
             "date": "2026-11-29T16:27:58.000Z",
@@ -11173,24 +11191,6 @@
             "url": "https://news.am/hy/news/1077925",
             "date": "2026-11-29T14:55:00.000Z",
             "image": "https://news.am/storage/media/26/10/25/wgwz0cSk2bKurM73.jfif"
-          },
-          {
-            "title": "Ակտիվ քվեարկություն Սևանում ու Ամասիայում. մասնակցության արդյունքները ժամը 18.00–ի դրությամբ",
-            "url": "https://news.am/hy/news/1077930",
-            "date": "2026-11-29T14:25:52.000Z",
-            "image": "https://news.am/storage/media/26/11/29/PlLC141KFypiciRY.webp"
-          },
-          {
-            "title": "Բոսնիա և Հերցեգովինան արտաքսել է իրանցի չորս դիվանագետի՝ լրտեսության մեջ կասկածելու պատճառով",
-            "url": "https://news.am/hy/news/1077921",
-            "date": "2026-11-29T14:25:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/PvVJ5hZ5Z0PpUMVR.webp"
-          },
-          {
-            "title": "Corriere della Sera. Մելոնին Զելենսկուն հայտարարել է, որ մինչև կոկորդը կուշտ է Ուկրաինայի գործողություններից",
-            "url": "https://news.am/hy/news/1077920",
-            "date": "2026-11-29T14:10:00.000Z",
-            "image": "https://news.am/storage/media/26/05/20/sE9GaKZqlbDOc2JM.webp"
           }
         ]
       },
@@ -11265,6 +11265,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Ռաֆինյայի հեթ-տրիկը նպաստեց «Բարսելոնայի» հաղթանակին՝ 5:1 (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170562/",
+            "date": "2026-11-29T17:10:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/11/170562.jpg"
+          },
+          {
+            "title": "«Փյունիկը» պարտության մատնեց «Արարատին» (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170561/",
+            "date": "2026-11-29T16:55:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/11/170561.jpg"
+          },
+          {
             "title": "«Նապոլին» միավորներ կորցրեց",
             "url": "https://sport.news.am/arm/news/170560/",
             "date": "2026-11-29T15:59:00.000Z",
@@ -11311,18 +11323,6 @@
             "url": "https://sport.news.am/arm/news/170548/",
             "date": "2026-11-29T05:08:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/11/170548.jpg"
-          },
-          {
-            "title": "Մադրիդի «Ռեալը» պարտվեց «Ալավեսին» (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/170553/",
-            "date": "2026-11-28T21:55:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/11/170553.jpg"
-          },
-          {
-            "title": "«Ինտերն» ուժեղ էր «Ջենոայից»՝ 4:0 (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/170552/",
-            "date": "2026-11-28T21:44:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/11/170552.jpg"
           }
         ]
       },
@@ -11330,6 +11330,12 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Իրանական ռիալն ընկել է պատմական նվազագույնի՝ մոտենալով մեկ դոլարի դիմաց երեք միլիոնի շեմին",
+            "url": "https://news.am/hy/news/1077948",
+            "date": "2026-11-29T17:07:00.000Z",
+            "image": "https://news.am/storage/media/26/11/29/hwK3gdboKVxygaSv.webp"
+          },
           {
             "title": "«Աշխատանք, հաց, ազատություն». հազարավոր մարդիկ Ստամբուլում բողոքի ցույց են անցկացրել գների աճի դեմ",
             "url": "https://news.am/hy/news/1077946",
@@ -11383,12 +11389,6 @@
             "url": "https://news.am/hy/news/1077819",
             "date": "2026-11-28T16:21:00.000Z",
             "image": "https://news.am/storage/media/26/11/28/hEYVxrFzghHijoYb.webp"
-          },
-          {
-            "title": "Բունդեսթագը նվազեցրել է էլեկտրաէներգիայի հարկը, խմիչքներում շաքարի հարկ սահմանել և բարձրացրել թունդ ալկոհոլի ակցիզները",
-            "url": "https://news.am/hy/news/1077792",
-            "date": "2026-11-28T12:39:00.000Z",
-            "image": "https://news.am/storage/media/26/11/13/47hLYz6jZVb6awjQ.webp"
           }
         ]
       },
@@ -11396,6 +11396,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "Անահիտ Հակոբյանի փայլուն ելույթը՝ «Ну-ка, все вместе» նախագծում, «Մոնթե» ֆիլմւ մեծ էկրաններին, Եվա Բաղդասարյանի 32-ամյակը. Instagram-ը՝ այս շաբաթ",
+            "url": "https://style.news.am/arm/news/117362/",
+            "date": "2026-11-29T16:30:00.000Z",
+            "image": "https://style.news.am/static/news/s/2026/11/117362.jpg"
+          },
           {
             "title": "«Հյուսած ամուսինը». երբ հասարակությունը չամուսնացած կանանց հասցնում է ծայրահեղ քայլերի",
             "url": "https://style.news.am/arm/news/117356/",
@@ -11449,12 +11455,6 @@
             "url": "https://style.news.am/arm/news/117359/",
             "date": "2026-11-28T17:07:00.000Z",
             "image": "https://style.news.am/static/news/s/2026/11/117359.jpg"
-          },
-          {
-            "title": "«Հայաստանում սիրում են մեծ շուքով հայտնվել: Մեզ խորթ է զուսպ լինելը»․ Աննա Սաթյանը՝ օծանելիքի, հայկական բույրերի և սեփական հաճույքի համար բույր ընտրելու մշակույթի մասին",
-            "url": "https://style.news.am/arm/news/117352/",
-            "date": "2026-11-28T15:27:00.000Z",
-            "image": "https://style.news.am/static/news/s/2026/11/117352.jpg"
           }
         ]
       },
@@ -11529,6 +11529,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Ինչպես է ուղեղը եզրահանգումներ անում անծանոթի մասին․ բացահայտվել է հիպոկամպի առանցքային դերը",
+            "url": "https://med.news.am/hy/news/43250",
+            "date": "2026-11-29T16:53:00.000Z",
+            "image": "https://med.news.am/static/news/b/2024/10/37069.jpg"
+          },
+          {
             "title": "Science Advances. Մի սպիտակուց օգնում է բակտերիաներին սնվել, բայց միաժամանակ ճանապարհ է բացում տոքսինների և հակաբիոտիկների առջև",
             "url": "https://med.news.am/hy/news/43249",
             "date": "2026-11-29T14:36:00.000Z",
@@ -11581,12 +11587,6 @@
             "url": "https://med.news.am/hy/news/43240",
             "date": "2026-11-28T14:43:00.000Z",
             "image": "https://med.news.am/static/news/b/2026/03/40749.jpg"
-          },
-          {
-            "title": "Ինչու են որոշ մարդիկ սպասվածից շատ ավելի բարձրահասակ կամ կարճահասակ. հետազոտությունը հասակի հետ կապված 207 գեն է բացահայտել",
-            "url": "https://med.news.am/hy/news/43239",
-            "date": "2026-11-28T12:31:00.000Z",
-            "image": "https://med.news.am/static/news/b/2018/09/19348.jpg"
           }
         ]
       },
@@ -11594,6 +11594,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Թուրքիայի հյուսիսարևելքում ուկրաինական հարվածային անօդաչու թռչող սարք է ընկել և պայթել",
+            "url": "https://news.am/hy/news/1077958",
+            "date": "2026-11-29T16:27:21.000Z",
+            "image": "https://news.am/storage/media/26/11/29/n5vIGG0QTgEk8CYt.webp"
+          },
           {
             "title": "Ալագյազ-Արթիկ ճանապարհին «Mercedes»-ը մխրճվել է քարով բարձված «Զիլ» բեռնատարի հետնամասի մեջ․ կա զոհ",
             "url": "https://news.am/hy/news/1077952",
@@ -11647,12 +11653,6 @@
             "url": "https://news.am/hy/news/1077903",
             "date": "2026-11-29T11:52:00.000Z",
             "image": "https://news.am/storage/media/26/11/29/9lKAEOiP0lfOrOrh.webp"
-          },
-          {
-            "title": "Վրաստանում 6 կգ թմրանյութով ծանրոց են առգրավել․ կասկածյալին ցմահ ազատազրկում է սպառնում",
-            "url": "https://news.am/hy/news/1077889",
-            "date": "2026-11-29T10:36:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/t2heJ5gquWzeMnvf.webp"
           }
         ]
       },
@@ -11795,6 +11795,24 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Первые цифры из Капана: побеждает Геворг Парсян",
+            "url": "https://news.am/ru/news/1077964",
+            "date": "2026-11-29T17:01:18.000Z",
+            "image": "https://news.am/storage/media/26/09/29/iJ7qxNANWlGT8yxt.webp"
+          },
+          {
+            "title": "Швейцарцы проголосовали за смягчение оружейных ограничений — Украина исключена из списка партнеров",
+            "url": "https://news.am/ru/news/1077944",
+            "date": "2026-11-29T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/11/25/i192UygxS7WpYABR.webp"
+          },
+          {
+            "title": "В 20:00 закрылись все 317 избирательных участков: начался подсчёт голосов",
+            "url": "https://news.am/ru/news/1077959",
+            "date": "2026-11-29T16:27:58.000Z",
+            "image": "https://news.am/storage/media/26/11/29/y6C4ifia1Ft59h3j.webp"
+          },
+          {
             "title": "Президент Чехии Петр Павел заявил о готовности баллотироваться на второй срок",
             "url": "https://news.am/ru/news/1077941",
             "date": "2026-11-29T16:21:00.000Z",
@@ -11835,24 +11853,6 @@
             "url": "https://news.am/ru/news/1077930",
             "date": "2026-11-29T14:25:52.000Z",
             "image": "https://news.am/storage/media/26/11/29/PlLC141KFypiciRY.webp"
-          },
-          {
-            "title": "Босния и Герцеговина выслала четырёх иранских дипломатов, заявив о подозрениях в шпионаже",
-            "url": "https://news.am/ru/news/1077921",
-            "date": "2026-11-29T14:25:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/PvVJ5hZ5Z0PpUMVR.webp"
-          },
-          {
-            "title": "Corriere della Sera: Мелони заявила Зеленскому, что сыта по горло действиями Украины",
-            "url": "https://news.am/ru/news/1077920",
-            "date": "2026-11-29T14:10:00.000Z",
-            "image": "https://news.am/storage/media/26/05/20/sE9GaKZqlbDOc2JM.webp"
-          },
-          {
-            "title": "Демократы намерены вызвать шестерых министров Трампа на слушания в Конгрессе",
-            "url": "https://news.am/ru/news/1077915",
-            "date": "2026-11-29T13:24:00.000Z",
-            "image": "https://news.am/storage/media/26/11/13/znruAd7juK4vGyP0.webp"
           }
         ]
       },
@@ -11927,6 +11927,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Крупная победа «Барселоны», Рафинья оформил хет-трик (видео)",
+            "url": "https://sport.news.am/rus/news/170562/",
+            "date": "2026-11-29T17:10:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/11/170562.jpg"
+          },
+          {
             "title": "Ани Амирагян - победительница турнира ITF W15 в Турции",
             "url": "https://sport.news.am/rus/news/170558/",
             "date": "2026-11-29T12:37:00.000Z",
@@ -11979,12 +11985,6 @@
             "url": "https://sport.news.am/rus/news/170549/",
             "date": "2026-11-28T19:37:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/11/170549.jpg"
-          },
-          {
-            "title": "Объявлен стартовый состав «Интера»",
-            "url": "https://sport.news.am/rus/news/170546/",
-            "date": "2026-11-28T18:55:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/11/170546.jpg"
           }
         ]
       },
@@ -11992,6 +11992,12 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "Иранский риал рухнул до рекордного минимума, приблизившись к отметке в три миллиона за доллар",
+            "url": "https://news.am/ru/news/1077948",
+            "date": "2026-11-29T17:07:00.000Z",
+            "image": "https://news.am/storage/media/26/11/29/hwK3gdboKVxygaSv.webp"
+          },
           {
             "title": "«Работа, хлеб, свобода»: Тысячи человек вышли на акцию протеста в Стамбуле из-за роста цен",
             "url": "https://news.am/ru/news/1077946",
@@ -12045,12 +12051,6 @@
             "url": "https://news.am/ru/news/1077792",
             "date": "2026-11-28T12:39:00.000Z",
             "image": "https://news.am/storage/media/26/11/13/47hLYz6jZVb6awjQ.webp"
-          },
-          {
-            "title": "Адвокат: В чем общественный интерес — забрать ЭСА, а потом решить, что с ней делать?",
-            "url": "https://news.am/ru/news/1077782",
-            "date": "2026-11-28T09:51:00.000Z",
-            "image": "https://i.ytimg.com/vi/5pbECj7TAXg/hqdefault.jpg"
           }
         ]
       },
@@ -12191,6 +12191,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Как мозг делает выводы о незнакомом: выявлена ключевая роль гиппокампа",
+            "url": "https://med.news.am/ru/news/43250",
+            "date": "2026-11-29T16:53:00.000Z",
+            "image": "https://med.news.am/static/news/b/2024/10/37069.jpg"
+          },
+          {
             "title": "Science Advances: Один белок помогает бактериям питаться, но одновременно открывает путь токсинам и антибиотикам",
             "url": "https://med.news.am/ru/news/43249",
             "date": "2026-11-29T14:36:00.000Z",
@@ -12243,12 +12249,6 @@
             "url": "https://med.news.am/ru/news/43240",
             "date": "2026-11-28T14:43:00.000Z",
             "image": "https://med.news.am/static/news/b/2026/03/40749.jpg"
-          },
-          {
-            "title": "Почему одни люди намного выше или ниже ожидаемого: исследование выявило 207 связанных с ростом генов",
-            "url": "https://med.news.am/ru/news/43239",
-            "date": "2026-11-28T12:31:00.000Z",
-            "image": "https://med.news.am/static/news/b/2018/09/19348.jpg"
           }
         ]
       },
