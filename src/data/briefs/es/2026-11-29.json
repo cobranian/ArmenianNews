@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-29",
+  "lang": "es",
+  "generatedAt": "2026-11-29T03:29:50.601Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "El primer ministro Nikol Pashinyan anunció planes para el sector nuclear y criticó un acto público en Ereván, mientras Armenia y Georgia firman un acuerdo de cooperación jurídica y la sociedad civil de ambos países dialoga con Azerbaiyán.",
+  "topics": [
+    {
+      "title": "Planes nucleares y crítica a acto público de Pashinyan",
+      "text": "El primer ministro Nikol Pashinyan prevé definir en 2027 una nueva unidad nuclear y extender hasta 2036 la vida útil de la central actual. Además, criticó la actuación con fusiles durante el estreno de una película sobre Monte Melkonian en Ereván.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-seleccion-nueva-unidad-nuclear-2027/",
+          "title": "Pashinyan prevé definir en 2027 una nueva unidad nuclear y extiende hasta 2036 la vida útil de la actual en Armenia"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-estreno-pelicula-monte-melkonian/",
+          "title": "Pashinyan critica actuación con fusiles en estreno de película sobre Monte Melkonian en Ereván"
+        }
+      ]
+    },
+    {
+      "title": "Cooperación jurídica entre Armenia y Georgia",
+      "text": "Armenia y Georgia firmaron un programa de cooperación jurídica para el período 2027-2028, fortaleciendo los lazos institucionales entre ambos países vecinos.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-georgia-cooperacion-juridica-2027-2028/",
+          "title": "Armenia y Georgia firman programa de cooperación jurídica para 2027-2028"
+        }
+      ]
+    },
+    {
+      "title": "Diálogo de sociedad civil entre Armenia y Azerbaiyán",
+      "text": "Representantes de la sociedad civil de Armenia y Azerbaiyán debatieron sobre paz y cooperación en un encuentro celebrado en Dilijan.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-azerbaiyan-debate-paz-dilijan/",
+          "title": "Sociedad civil de Armenia y Azerbaiyán debate paz y cooperación en Dilijan"
+        }
+      ]
+    },
+    {
+      "title": "Escenarios para Rusia y riesgos para Armenia",
+      "text": "Analistas armenios de Harvard proyectaron cuatro escenarios para Rusia hasta 2030 y alertaron sobre los riesgos que estos plantean para Armenia.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/analistas-armenios-de-harvard-proyectan-cuatro-escenarios-para-rusia-hasta-2030-y-alertan-riesgos-para-armenia/",
+          "title": "Analistas armenios de Harvard proyectan cuatro escenarios para Rusia hasta 2030 y alertan riesgos para Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Tensión diplomática entre Turquía y Georgia",
+      "text": "Se registró tensión diplomática entre Turquía y Georgia tras choques con hinchas del Besiktas en Batumi.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tension-turquia-georgia-besiktas-batumi/",
+          "title": "Tensión diplomática entre Turquía y Georgia tras choques con hinchas del Besiktas en Batumi"
+        }
+      ]
+    },
+    {
+      "title": "Iniciativas económicas y sociales en Armenia",
+      "text": "El Fondo Panarmenio Hayastan lanzó la campaña «Armenia entre nosotros» para financiar proyectos clave. Además, Armenia pondrá en marcha en enero de 2027 un programa de empleo para personas con discapacidad.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/fondo-panarmenio-hayastan-armenia-entre-nosotros/",
+          "title": "Fondo Panarmenio Hayastan lanza la campaña «Armenia entre nosotros» para financiar proyectos clave"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/empleo-personas-discapacidad-armenia-enero-2027/",
+          "title": "Armenia pondrá en marcha el programa de empleo para personas con discapacidad en enero de 2027"
+        }
+      ]
+    },
+    {
+      "title": "Estudio sobre microbioma de abejas melíferas",
+      "text": "Científicos estudian el microbioma de la abeja melífera y hallaron bacterias clave en otoño, aportando nuevos conocimientos sobre la salud de estos polinizadores.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/cientificos-armenios-microbioma-abeja-melifera/",
+          "title": "Científicos estudian el microbioma de la abeja melífera y hallan bacterias clave en otoño"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-29",
+  "lang": "de",
+  "generatedAt": "2026-11-29T03:29:50.601Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über wirtschaftliche Prognosen, kulturelle Förderungen, politische Analysen sowie gesellschaftliche und sportliche Ereignisse.",
+  "topics": [
+    {
+      "title": "Wirtschaftswachstum 2026 bei 5,6 % erwartet",
+      "text": "Trotz externer Risiken gehen die Prognosen für Armenien von einem Wachstum von 5,6 Prozent im Jahr 2026 aus. Die Regierung setzt zudem auf eine stärkere Präsenz einheimischer Produkte zu den Feiertagen.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/consommons-armenien-les-produits-armeniens-devraient-etre-particulierement-presents-sur-les-tables-des-fetes-en-armenie-et-dans-la-diaspora-affirme-arayik-harutyunyan/",
+          "title": "« Consommons arménien ! » : Les produits arméniens devraient être particulièrement présents sur les tables des fêtes, en Arménie et dans la diaspora affirme Arayik Harutyunyan"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/les-previsions-de-croissance-de-larmenie-tablent-a-56-pour-2026-malgre-les-risques-externes/",
+          "title": "Les prévisions de croissance de l’Arménie tablent à 5,6 % pour 2026, malgré les risques externes"
+        }
+      ]
+    },
+    {
+      "title": "US-Fonds unterstützt Erhalt von Manuskripten im Matenadaran",
+      "text": "Der US-Botschafterfonds für Kulturerhalt finanziert die Konservierung einzigartiger Handschriften im Matenadaran in Jerewan. Gleichzeitig wurde Harutyun Khachatryan als Präsident des Filmemacherverbands wiedergewählt.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-fonds-des-ambassadeurs-americains-pour-la-preservation-du-patrimoine-culturel-a-soutenu-la-preservation-de-manuscrits-uniques-conserves-au-matenadaran-derevan/",
+          "title": "Le Fonds des ambassadeurs américains pour la préservation du patrimoine culturel a soutenu la préservation de manuscrits uniques conservés au Matenadaran d’Erevan"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/harutyun-khachatryan-reelu-president-de-lunion-des-cineastes-darmenie/",
+          "title": "Harutyun Khachatryan réélu président de l’Union des cinéastes d’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Verfassungsdebatte und TRIPP-Projekt im Fokus",
+      "text": "Analyst Gor Abrahamian weist die Oppositionsvorwürfe einer «alijewischen» Verfassung zurück. Politologe Nerses Kopalian sieht im TRIPP-Projekt einen Weg aus der Blockade Armeniens.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36323/",
+          "title": "Constitution : l’analyste Gor Abrahamian juge infondée l’étiquette « aliévienne » de l’opposition"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36310/",
+          "title": "Selon le politologue Nerses Kopalian, le projet TRIPP doit aider l’Arménie à sortir de son blocus"
+        }
+      ]
+    },
+    {
+      "title": "Gesundheitsexpo und Schmerzmedizin-Kongress in Jerewan",
+      "text": "In der Hauptstadt finden parallel eine Internationale Gesundheitsausstellung und ein Kongress zur Schmerzmedizin statt. In der Haftanstalt Armavir werden indes Missstände bei der medizinischen Versorgung gemeldet.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/deux-evenements-majeurs-a-erevan-expo-internationale-de-la-sante-et-congres-sur-la-medecine-de-la-douleur/",
+          "title": "Deux événements majeurs à Erevan : Expo Internationale de la Santé et Congrès sur la Médecine de la Douleur"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/un-detenu-couvert-de-pustules-maintenu-en-cellule-une-personne-transgenre-privee-de-soins-des-alertes-a-la-prison-darmavir/",
+          "title": "« Un détenu couvert de pustules maintenu en cellule, une personne transgenre privée de soins » : des alertes à la prison d’Armavir"
+        }
+      ]
+    },
+    {
+      "title": "Armenisches Eiskunstlaufpaar gewinnt Bronze in Japan",
+      "text": "Karina Akopova und Nikita Rakhmani holten beim NHK Trophy in Japan die Bronzemedaille. Youri Djorkaeff wird Anfang Dezember Vertreter armenischer Fussballclubs treffen.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/djorkaeff-rencontrera-les-representants-des-clubs-de-football-armeniens-debut-decembre/",
+          "title": "Djorkaeff rencontrera les représentants des clubs de football arméniens début décembre"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-couple-karina-akopova-nikita-rakhmani-armenie-remporte-la-medaille-de-bronze-lors-dune-competition-internationale-de-patinage-artistique-trophee-nhk-au-japon/",
+          "title": "Le couple Karina Akopova/Nikita Rakhmani (Arménie) remporte la médaille de bronze lors d’une compétition internationale de patinage artistique Trophée NHK au Japon"
+        }
+      ]
+    },
+    {
+      "title": "Religiöses Fest und Ausstellung der Heiligen Lanze in Etschmiadsin",
+      "text": "Der Heilige Stuhl von Etschmiadsin beging das Fest der ersten armenischen Propheten. Dabei wurde die Heilige Lanze (Geghard) in der Kerzenhalle ausgestellt.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-saint-siege-detchmiadzine-a-celebre-la-fete-des-premiers-prophetes-armeniens-le-saint-geghard-la-sainte-lance-a-ete-expose-dans-la-salle-de-priere-aux-chandelles-du-saint-siege/",
+          "title": "Le Saint-Siège d’Etchmiadzine a célébré la fête des premiers prophètes Arméniens. Le « Saint Geghard » (la Sainte Lance) a été exposé dans la salle de prière aux chandelles du Saint-Siège"
+        }
+      ]
+    },
+    {
+      "title": "Gespräche über russischen Militärstützpunkt in Armenien",
+      "text": "Der armenische Premierminister und der russische Präsident werden über den russischen Militärstützpunkt in Armenien beraten. Garo Paylan thematisierte indes die demografischen Herausforderungen bei Artsakh-Forderungen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/garo-paylan-si-nous-revendiquons-lartsakh-90-millions-de-turcs-se-trouvent-dun-cote-10-millions-dazerbaidjanais-de-lautre-et-3-millions-darmeniens-ici-comment-devons-nous-combattre/",
+          "title": "Garo Paylan : Si nous revendiquons l’Artsakh, 90 millions de Turcs se trouvent d’un côté, 10 millions d’Azerbaïdjanais de l’autre, et 3 millions d’Arméniens ici. Comment devons-nous combattre ?"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-et-le-president-russe-discuteront-de-la-base-militaire-russe-en-armenie/",
+          "title": "Le Premier ministre arménien et le président russe discuteront de la base militaire russe en Arménie"
+        }
+      ]
+    }
+  ]
+}

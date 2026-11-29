@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-29",
+  "lang": "it",
+  "generatedAt": "2026-11-29T03:29:50.601Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna stampa odierna evidenzia temi politici, economici, culturali e sociali che coinvolgono l'Armenia e la sua diaspora.",
+  "topics": [
+    {
+      "title": "Dialogo armeno-russo sulla base militare",
+      "text": "Il Primo Ministro armeno e il Presidente russo discuteranno dello status della base militare russa in Armenia. L'incontro rientra nel quadro delle relazioni bilaterali in materia di sicurezza.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-et-le-president-russe-discuteront-de-la-base-militaire-russe-en-armenie/",
+          "title": "Le Premier ministre arménien et le président russe discuteront de la base militaire russe en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Prospettive di crescita economica per il 2026",
+      "text": "Le previsioni indicano una crescita del 5,6% per l'Armenia nel 2026, nonostante i rischi esterni. Le autorità confermano l'obiettivo di uno sviluppo sostenuto.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/les-previsions-de-croissance-de-larmenie-tablent-a-56-pour-2026-malgre-les-risques-externes/",
+          "title": "Les prévisions de croissance de l’Arménie tablent à 5,6 % pour 2026, malgré les risques externes"
+        }
+      ]
+    },
+    {
+      "title": "Campagna per il consumo di prodotti armeni",
+      "text": "Arayik Harutyunyan afferma che i prodotti armeni saranno particolarmente presenti sulle tavole delle festività, sia in Armenia che nella diaspora. L'iniziativa mira a sostenere l'economia nazionale.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/consommons-armenien-les-produits-armeniens-devraient-etre-particulierement-presents-sur-les-tables-des-fetes-en-armenie-et-dans-la-diaspora-affirme-arayik-harutyunyan/",
+          "title": "« Consommons arménien ! » : Les produits arméniens devraient être particulièrement présents sur les tables des fêtes, en Arménie et dans la diaspora affirme Arayik Harutyunyan"
+        }
+      ]
+    },
+    {
+      "title": "Preservazione dei manoscritti al Matenadaran",
+      "text": "Il Fondo degli Ambasciatori americani per la preservazione del patrimonio culturale ha sostenuto la conservazione di manoscritti unici custoditi al Matenadaran di Erevan. Il progetto rafforza la tutela della memoria storica armena.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-fonds-des-ambassadeurs-americains-pour-la-preservation-du-patrimoine-culturel-a-soutenu-la-preservation-de-manuscrits-uniques-conserves-au-matenadaran-derevan/",
+          "title": "Le Fonds des ambassadeurs américains pour la préservation du patrimoine culturel a soutenu la préservation de manuscrits uniques conservés au Matenadaran d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Rielezione alla guida dell'Unione dei cineasti",
+      "text": "Harutyun Khachatryan è stato rieletto presidente dell'Unione dei cineasti d'Armenia. La conferma consolida la sua leadership nel settore cinematografico nazionale.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/harutyun-khachatryan-reelu-president-de-lunion-des-cineastes-darmenie/",
+          "title": "Harutyun Khachatryan réélu président de l’Union des cinéastes d’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Medaglia di bronzo per la coppia armena di pattinaggio",
+      "text": "Karina Akopova e Nikita Rakhmani hanno conquistato il bronzo al Trofeo NHK in Giappone. Il risultato rappresenta un successo internazionale per il pattinaggio artistico armeno.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-couple-karina-akopova-nikita-rakhmani-armenie-remporte-la-medaille-de-bronze-lors-dune-competition-internationale-de-patinage-artistique-trophee-nhk-au-japon/",
+          "title": "Le couple Karina Akopova/Nikita Rakhmani (Arménie) remporte la médaille de bronze lors d’une compétition internationale de patinage artistique Trophée NHK au Japon"
+        }
+      ]
+    },
+    {
+      "title": "Allarmi sulle condizioni nelle carceri armene",
+      "text": "Segnalazioni denunciano un detenuto coperto di pustole lasciato in cella e una persona transgenere privata di cure nella prigione di Armavir. Le autorità competenti sono chiamate a intervenire.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/un-detenu-couvert-de-pustules-maintenu-en-cellule-une-personne-transgenre-privee-de-soins-des-alertes-a-la-prison-darmavir/",
+          "title": "« Un détenu couvert de pustules maintenu en cellule, une personne transgenre privée de soins » : des alertes à la prison d’Armavir"
+        }
+      ]
+    }
+  ]
+}
