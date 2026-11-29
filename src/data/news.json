@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:23:31.684Z",
+  "generatedAt": "2026-11-29T11:23:29.597Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,7 +1150,7 @@
         "categoryKey": "society",
         "articles": [
           {
-            "title": "Նոր կենսաչափական փաստաթղթերի ճանաչման հետ ընտրատեղամասերում տեխնիկական խնդիր չկա. պարզաբանում",
+            "title": "Նոր կենսաչափական փաստաթղթերի նույնականացման հետ կապված ընտրատեղամասերում տեխնիկական խնդիրներ չկան. պարզաբանում",
             "url": "https://hy.armradio.am/archives/773561",
             "date": "2026-11-29T10:20:19.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/11/%D5%BA%D5%A1%D6%80%D5%A6%D5%A1%D5%A2%D5%A1%D5%B6%D5%B8%D6%82%D5%B4-768x512.jpg",
@@ -2130,6 +2130,20 @@
       "categoryKey": "actualites",
       "articles": [
         {
+          "title": "Nouvelle tempête cyclonique en Arménie : fortes chutes de neige attendues ce soir et demain",
+          "url": "https://www.armenews.com/nouvelle-tempete-cyclonique-en-armenie-fortes-chutes-de-neige-attendues-ce-soir-et-demain/",
+          "date": "2026-11-29T10:33:11.000Z",
+          "image": "https://www.armenews.com/wp-content/uploads/2026/11/6889.webp",
+          "rubric": "armenie"
+        },
+        {
+          "title": "Ruben Rubinyan : Pour la première fois dans l’histoire de l’Arménie et de l’Azerbaïdjan, nous nous trouvons dans une situation où ni l’un ni l’autre n’est disposé à faire des concessions",
+          "url": "https://www.armenews.com/ruben-rubinyan-pour-la-premiere-fois-dans-lhistoire-de-larmenie-et-de-lazerbaidjan-nous-nous-trouvons-dans-une-situation-ou-ni-lun-ni-lautre-nest-dispose-a-faire-des-concessions/",
+          "date": "2026-11-29T10:25:11.000Z",
+          "image": "https://www.armenews.com/wp-content/uploads/2026/11/6789-1.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "L’Arménie espère obtenir des éclaircissements sur le choix de sa nouvelle centrale nucléaire en 2027",
           "url": "https://www.armenews.com/larmenie-espere-obtenir-des-eclaircissements-sur-le-choix-de-sa-nouvelle-centrale-nucleaire-en-2027/",
           "date": "2026-11-29T07:31:02.000Z",
@@ -2184,20 +2198,6 @@
           "date": "2026-11-29T07:30:07.000Z",
           "image": "https://www.armenews.com/wp-content/uploads/2026/11/64881.jpeg",
           "rubric": "opinion"
-        },
-        {
-          "title": "Basket : le président de la FFBB « affligé » par les propos du sélectionneur turc",
-          "url": "https://www.armenews.com/basket-le-president-de-la-ffbb-afflige-par-les-propos-du-selectionneur-turc/",
-          "date": "2026-11-29T07:30:06.000Z",
-          "image": "https://www.armenews.com/wp-content/uploads/2026/11/Capture-decran-2026-11-29-a-07.44.31.png",
-          "rubric": "sports"
-        },
-        {
-          "title": "Le vice-ministre de la Défense rend visite aux troupes dans les bases militaires",
-          "url": "https://www.armenews.com/le-vice-ministre-de-la-defense-rend-visite-aux-troupes-dans-les-bases-militaires/",
-          "date": "2026-11-29T06:28:31.000Z",
-          "image": "https://www.armenews.com/wp-content/uploads/2026/11/Capture-decran-2026-11-29-a-07.19.23.png",
-          "rubric": "politique"
         }
       ]
     },
@@ -3183,6 +3183,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Pachinian défend les modifications constitutionnelles permettant de retirer la citoyenneté",
+          "url": "https://armenieinfo.tv/pachinian-defend-les-modifications-constitutionnelles-permettant-de-retirer-la-citoyennete/",
+          "date": "2026-11-29T10:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1795919746-3173.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Le fonds de préservation des valeurs culturelles des ambassadeurs américains soutient la conservation de manuscrits uniques au Matenadaran",
           "url": "https://armenieinfo.tv/le-fonds-de-preservation-des-valeurs-culturelles-des-ambassadeurs-americains-soutient-la-conservation-de-manuscrits-uniques-au-matenadaran/",
           "date": "2026-11-29T09:30:00.000Z",
@@ -3243,13 +3250,6 @@
           "url": "https://armenieinfo.tv/a-erevan-rencontre-entre-les-representants-des-societes-civiles-dazerbaidjan-et-darmenie/",
           "date": "2026-11-27T10:00:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1795689219-9774.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Si Armen Grigorian avait une telle position, il aurait dû démissionner lors de l’adoption de la loi de l’UE, selon Pachinian",
-          "url": "https://armenieinfo.tv/si-armen-grigorian-avait-une-telle-position-il-aurait-du-demissionner-lors-de-ladoption-de-la-loi-de-lue-selon-pachinian/",
-          "date": "2026-11-27T09:00:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1795689227-9245.jpg",
           "rubric": "politique"
         }
       ]
@@ -4692,6 +4692,18 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Защитник прав человека выступила с обращением по случаю Международного дня женщин-правозащитниц",
+            "url": "https://armenpress.am/ru/article/1266915",
+            "date": "2026-11-29T10:50:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/11/29/lhTROeed0YsJuG4FXxCBZJ023W09OcKbFUTJupgn.webp"
+          },
+          {
+            "title": "На избирательных участках технических проблем с распознаванием новых биометрических документов нет. МВД",
+            "url": "https://armenpress.am/ru/article/1266914",
+            "date": "2026-11-29T10:48:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/11/29/vHhclwQ1ewz5kFlNE4ubOX99NoQcwdKBpf1KisAz.webp"
+          },
+          {
             "title": "В общине Берд Тавушской области будет задействована электрическая сирена",
             "url": "https://armenpress.am/ru/article/1266912",
             "date": "2026-11-29T09:39:00.000Z",
@@ -4738,18 +4750,6 @@
             "url": "https://armenpress.am/ru/article/1266899",
             "date": "2026-11-28T12:54:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/11/28/wSgO0vgSP7viJqhT5g0eNazrRyKV126kYRGwDN0U.webp"
-          },
-          {
-            "title": "Карен Брутян посетил воинские части Министерства обороны",
-            "url": "https://armenpress.am/ru/article/1266896",
-            "date": "2026-11-28T11:36:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/28/rhEoBCXFl38HId6JB0O3iTAVgycWzLTiqlpuPQ2L.webp"
-          },
-          {
-            "title": "В общинах Ашоцк и Амасия Ширакской области идут последние приготовления к выборам в органы местного самоуправления",
-            "url": "https://armenpress.am/ru/article/1266893",
-            "date": "2026-11-28T10:55:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/28/NaThxX9PdFAaTr84AM8Gy7XA5hPXsXwX1F8Ypztz.webp"
           }
         ]
       },
@@ -6921,6 +6921,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Andrea Bocelli y la Orquesta Sinfónica Estatal de Armenia actúan en la Pequeña Petra de Jordania",
+          "url": "https://soyarmenio.com/andrea-bocelli-orquesta-sinfonica-estatal-armenia-petra/",
+          "date": "2026-11-29T11:07:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/andrea-bocelli-armenia-768x512.jpg",
+          "rubric": "culture"
+        },
+        {
           "title": "Armenia aprueba nuevos procedimientos de licenciamiento para programas de formación profesional y fija su digitalización total para 2029",
           "url": "https://soyarmenio.com/armenia-licencias-formacion-profesional/",
           "date": "2026-11-29T10:07:00.000Z",
@@ -6982,13 +6989,6 @@
           "date": "2026-11-28T15:30:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2024/09/Apicultura-sostenible-1.jpg",
           "rubric": "societe"
-        },
-        {
-          "title": "Armenia y Georgia firman programa de cooperación jurídica para 2027-2028",
-          "url": "https://soyarmenio.com/armenia-georgia-cooperacion-juridica-2027-2028/",
-          "date": "2026-11-28T15:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/armenia-georgia-cooperacion-juridica-768x512.jpg",
-          "rubric": "politique"
         }
       ]
     },
@@ -7129,6 +7129,12 @@
       "label": "Cultura",
       "articles": [
         {
+          "title": "Andrea Bocelli y la Orquesta Sinfónica Estatal de Armenia actúan en la Pequeña Petra de Jordania",
+          "url": "https://soyarmenio.com/andrea-bocelli-orquesta-sinfonica-estatal-armenia-petra/",
+          "date": "2026-11-29T11:07:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/andrea-bocelli-armenia-768x512.jpg"
+        },
+        {
           "title": "Fondo de los Embajadores de Estados Unidos respalda la conservación de manuscritos en el Matenadaran",
           "url": "https://soyarmenio.com/fondo-embajadores-estados-unidos-matenadaran/",
           "date": "2026-11-29T06:06:00.000Z",
@@ -7181,12 +7187,6 @@
           "url": "https://soyarmenio.com/edicion-especial-libro-matenadaran-miel-4052/",
           "date": "2026-11-14T12:41:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/11/libro-matenadaran-miel-768x572.jpg"
-        },
-        {
-          "title": "Artistas de Armenia y Turquía se reúnen en Ereván para inaugurar la exposición colectiva NORARALIK",
-          "url": "https://soyarmenio.com/artistas-armenia-turquia-exposicion-noraralik/",
-          "date": "2026-11-10T14:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/artistas-Armenia-Turquia-768x432.jpg"
         }
       ]
     },
@@ -10735,6 +10735,12 @@
         "label": "NEWS.am Style",
         "articles": [
           {
+            "title": "“The Devil Walks Among Us”: Prominent British Historian Explains Why He Believes Satan Exists",
+            "url": "https://style.news.am/eng/news/117353/",
+            "date": "2026-11-29T10:37:00.000Z",
+            "image": "https://style.news.am/static/news/s/2026/11/117353.jpg"
+          },
+          {
             "title": "She Left Her Husband, Seduced a Millionaire and Became the Muse of Parisian Bohemia: The Scandalous Life of Armen Ohanian",
             "url": "https://style.news.am/eng/news/117357/",
             "date": "2026-11-29T08:22:00.000Z",
@@ -10787,12 +10793,6 @@
             "url": "https://style.news.am/eng/news/117345/",
             "date": "2026-11-28T08:12:00.000Z",
             "image": "https://style.news.am/static/news/s/2026/11/117345.jpg"
-          },
-          {
-            "title": "‘What Is Wrong with You?’ Donald Trump Jr. Slams Netflix Over Lesbian Kissing Scene Posted on Thanksgiving",
-            "url": "https://style.news.am/eng/news/117344/",
-            "date": "2026-11-28T07:20:00.000Z",
-            "image": "https://style.news.am/static/news/s/2026/11/117344.jpg"
           }
         ]
       },
@@ -10867,6 +10867,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Helsinki scientists develop technology to identify molecular abnormalities in dementia",
+            "url": "https://med.news.am/en/news/43247",
+            "date": "2026-11-29T10:39:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/09/41902.jpg"
+          },
+          {
             "title": "Gut: Salty snacks linked to increased risk of ulcerative colitis in adolescents",
             "url": "https://med.news.am/en/news/43246",
             "date": "2026-11-29T08:51:00.000Z",
@@ -10919,12 +10925,6 @@
             "url": "https://med.news.am/en/news/43237",
             "date": "2026-11-28T08:37:00.000Z",
             "image": "https://med.news.am/storage/media/26/11/16/pxC3N0ADFTofdgmg.webp"
-          },
-          {
-            "title": "Japanese scientists find a way to improve delivery of an anticancer drug to tumors",
-            "url": "https://med.news.am/en/news/43236",
-            "date": "2026-11-28T06:42:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/11/42234.jpg"
           }
         ]
       },
@@ -11133,6 +11133,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Արտաշարում ՔՊ-ի վստահված անձինք ընտրողներին դիմավորում էին ընտրատեղամասի մուտքի մոտ. Hetq.am",
+            "url": "https://news.am/hy/news/1077906",
+            "date": "2026-11-29T10:56:12.000Z",
+            "image": "https://news.am/storage/media/26/11/29/bTBLZKajAsFhRxX3.webp"
+          },
+          {
             "title": "Բանգլադեշում տապալված Շեյխ Հասինայի կողմնակիցները հրկիզումներ ու բախումներ են հրահրել․ մեկ մարդ զոհվել է",
             "url": "https://news.am/hy/news/1077887",
             "date": "2026-11-29T10:21:00.000Z",
@@ -11185,12 +11191,6 @@
             "url": "https://news.am/hy/news/1077877",
             "date": "2026-11-29T07:54:50.000Z",
             "image": "https://news.am/storage/media/26/11/29/PHIpIT1Z92gaAurq.webp"
-          },
-          {
-            "title": "Իսրայելի արաբական կուսակցության առաջնորդը ՀԱՄԱՍ-ն ահաբեկչական կազմակերպություն է ճանաչել",
-            "url": "https://news.am/hy/news/1077864",
-            "date": "2026-11-29T07:48:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/RNa4afIJGwx8uLKs.webp"
           }
         ]
       },
@@ -11331,6 +11331,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Ռուսաստանն ընդունել է վառելիքի պակասը և նախատեսում է ավելացնել ներմուծումը",
+            "url": "https://news.am/hy/news/1077896",
+            "date": "2026-11-29T11:07:00.000Z",
+            "image": "https://news.am/storage/media/26/10/16/XcQ7prgrKeQq8V7M.webp"
+          },
+          {
             "title": "Թրամփի ընտանիքի կրիպտոնախագիծը ճգնաժամի է բախվել․ թոքենը կորցրել է արժեքի 94%-ը",
             "url": "https://news.am/hy/news/1077883",
             "date": "2026-11-29T09:50:00.000Z",
@@ -11383,12 +11389,6 @@
             "url": "https://news.am/hy/news/1077782",
             "date": "2026-11-28T09:51:16.000Z",
             "image": "https://i.ytimg.com/vi/5pbECj7TAXg/hqdefault.jpg"
-          },
-          {
-            "title": "ԱՄՆ-ում 5,9 մլրդ դոլարի ակտիվներով բանկ է փակվել․ սա վերջին երկու տարվա խոշորագույն սնանկացումն է",
-            "url": "https://news.am/hy/news/1077759",
-            "date": "2026-11-28T09:06:00.000Z",
-            "image": "https://news.am/storage/media/26/11/28/g3W6zUpOyVQQrT2A.webp"
           }
         ]
       },
@@ -11396,6 +11396,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "«Սատանան շրջում է մեր մեջ»․ բրիտանացի հայտնի պատմաբանը բացատրել է, թե ինչու է հավատում Սատանայի գոյությանը",
+            "url": "https://style.news.am/arm/news/117353/",
+            "date": "2026-11-29T10:37:00.000Z",
+            "image": "https://style.news.am/static/news/s/2026/11/117353.jpg"
+          },
           {
             "title": "Հորդանանում Հայաստանի պետական սիմֆոնիկ նվագախումբը ելույթ ունեցավ Անդրեա Բոչելիի հետ. հաջորդ համերգն Աբու Դաբիում է",
             "url": "https://style.news.am/arm/news/117361/",
@@ -11449,12 +11455,6 @@
             "url": "https://style.news.am/arm/news/117349/",
             "date": "2026-11-28T12:28:00.000Z",
             "image": "https://style.news.am/static/news/s/2026/11/117349.jpg"
-          },
-          {
-            "title": "Մոնիկա Բելուչին 50 տարեկանում մարտահրավեր է նետել Հոլիվուդին․ «Բոնդի ամենատարեց աղջիկը» պատմել է մերկ տեսարանների և Մել Գիբսոնի հետ աշխատանքի մասին",
-            "url": "https://style.news.am/arm/news/117348/",
-            "date": "2026-11-28T11:14:00.000Z",
-            "image": "https://style.news.am/static/news/s/2026/11/117348.jpg"
           }
         ]
       },
@@ -11529,6 +11529,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Հելսինկիի գիտնականները դեմենցիայի դեպքում մոլեկուլային խանգարումները հայտնաբերելու տեխնոլոգիա են մշակել",
+            "url": "https://med.news.am/hy/news/43247",
+            "date": "2026-11-29T10:39:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/09/41902.jpg"
+          },
+          {
             "title": "Gut. Աղի խորտիկները կապված են դեռահասների շրջանում խոցային կոլիտի բարձր ռիսկի հետ",
             "url": "https://med.news.am/hy/news/43246",
             "date": "2026-11-29T08:51:00.000Z",
@@ -11581,12 +11587,6 @@
             "url": "https://med.news.am/hy/news/43237",
             "date": "2026-11-28T08:37:00.000Z",
             "image": "https://med.news.am/storage/media/26/11/16/pxC3N0ADFTofdgmg.webp"
-          },
-          {
-            "title": "Ճապոնացի գիտնականները հակաքաղցկեղային դեղամիջոցն ուռուցքին ավելի արդյունավետ հասցնելու միջոց են գտել",
-            "url": "https://med.news.am/hy/news/43236",
-            "date": "2026-11-28T06:42:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/11/42234.jpg"
           }
         ]
       },
@@ -11594,6 +11594,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Վրաստանում 6 կգ թմրանյութով ծանրոց են առգրավել․ կասկածյալին ցմահ ազատազրկում է սպառնում",
+            "url": "https://news.am/hy/news/1077889",
+            "date": "2026-11-29T10:36:00.000Z",
+            "image": "https://news.am/storage/media/26/11/29/t2heJ5gquWzeMnvf.webp"
+          },
           {
             "title": "Բանգլադեշում տապալված Շեյխ Հասինայի կողմնակիցները հրկիզումներ ու բախումներ են հրահրել․ մեկ մարդ զոհվել է",
             "url": "https://news.am/hy/news/1077887",
@@ -11647,12 +11653,6 @@
             "url": "https://news.am/hy/news/1077810",
             "date": "2026-11-28T13:26:31.000Z",
             "image": "https://news.am/storage/media/26/11/28/m9omAKMcZ5jVn3J8.webp"
-          },
-          {
-            "title": "Բաթումիում կայացած սկանդալային խաղից հետո իսրայելցի և թուրք երկրպագուները ծեծկռտուք են սարքել օդանավակայանում",
-            "url": "https://news.am/hy/news/1077799",
-            "date": "2026-11-28T12:13:53.000Z",
-            "image": "https://news.am/storage/media/26/11/28/vsehA3OFa3ExNnq4.webp"
           }
         ]
       },
@@ -11795,10 +11795,22 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Hetq.am: В Арташаре доверенные лица «Гражданского договора» встречали избирателей у входа на избирательный участок",
+            "url": "https://news.am/ru/news/1077906",
+            "date": "2026-11-29T10:56:12.000Z",
+            "image": "https://news.am/storage/media/26/11/29/bTBLZKajAsFhRxX3.webp"
+          },
+          {
             "title": "В Бангладеш сторонники свергнутой Шейх Хасины устроили поджоги и столкновения: один человек погиб",
             "url": "https://news.am/ru/news/1077887",
             "date": "2026-11-29T10:21:00.000Z",
             "image": "https://news.am/storage/media/26/11/29/bSo6S9VjJeHqHUWr.webp"
+          },
+          {
+            "title": "Карапетян — Пашиняну: Когда оппозиция не проголосует за алиевскую конституцию, готовы ли вы подать в отставку и уйти?",
+            "url": "https://news.am/ru/news/1077899",
+            "date": "2026-11-29T09:58:08.000Z",
+            "image": "https://news.am/storage/media/26/10/29/akUijD95HlgW6lp9.webp"
           },
           {
             "title": "Зеленский заявил о готовности Украины прекратить огонь по нынешней линии фронта",
@@ -11841,18 +11853,6 @@
             "url": "https://news.am/ru/news/1077877",
             "date": "2026-11-29T07:54:50.000Z",
             "image": "https://news.am/storage/media/26/11/29/PHIpIT1Z92gaAurq.webp"
-          },
-          {
-            "title": "Лидер арабской партии в Израиле признал ХАМАС террористической организацией",
-            "url": "https://news.am/ru/news/1077864",
-            "date": "2026-11-29T07:48:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/RNa4afIJGwx8uLKs.webp"
-          },
-          {
-            "title": "На 25 из 154 посещенных избирательных участков зафиксировано 29 нарушений: «Независимый наблюдатель»",
-            "url": "https://news.am/ru/news/1077874",
-            "date": "2026-11-29T07:35:19.000Z",
-            "image": "https://news.am/storage/media/26/08/21/DWi9CEpNjJ7mPy4q.webp"
           }
         ]
       },
@@ -11993,6 +11993,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Россия признала дефицит топлива и планирует увеличить импорт",
+            "url": "https://news.am/ru/news/1077896",
+            "date": "2026-11-29T11:07:00.000Z",
+            "image": "https://news.am/storage/media/26/10/16/XcQ7prgrKeQq8V7M.webp"
+          },
+          {
             "title": "Криптопроект семьи Трампа столкнулся с кризисом: токен потерял 94% стоимости",
             "url": "https://news.am/ru/news/1077883",
             "date": "2026-11-29T09:50:00.000Z",
@@ -12045,12 +12051,6 @@
             "url": "https://news.am/ru/news/1077759",
             "date": "2026-11-28T09:06:00.000Z",
             "image": "https://news.am/storage/media/26/11/28/g3W6zUpOyVQQrT2A.webp"
-          },
-          {
-            "title": "Вардеванян: Самвела Карапетяна невозможно заподозрить даже в злоупотреблении 64 драмами",
-            "url": "https://news.am/ru/news/1077773",
-            "date": "2026-11-28T08:40:00.000Z",
-            "image": "https://i.ytimg.com/vi/tryHRL9Nchc/hqdefault.jpg"
           }
         ]
       },
@@ -12058,6 +12058,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "«Дьявол ходит среди нас»: известный британский историк объяснил, почему верит в существование Сатаны",
+            "url": "https://style.news.am/rus/news/117353/",
+            "date": "2026-11-29T10:37:00.000Z",
+            "image": "https://style.news.am/static/news/s/2026/11/117353.jpg"
+          },
           {
             "title": "Сбежала от мужа, соблазнила миллионершу и стала музой парижской богемы: скандальная жизнь Армен Оганян",
             "url": "https://style.news.am/rus/news/117357/",
@@ -12111,12 +12117,6 @@
             "url": "https://style.news.am/rus/news/117346/",
             "date": "2026-11-28T09:07:00.000Z",
             "image": "https://style.news.am/static/news/s/2026/11/117346.jpg"
-          },
-          {
-            "title": "Николь Шерзингер разорвала помолвку после семи лет отношений —кто стал инициатором расставания",
-            "url": "https://style.news.am/rus/news/117345/",
-            "date": "2026-11-28T08:12:00.000Z",
-            "image": "https://style.news.am/static/news/s/2026/11/117345.jpg"
           }
         ]
       },
@@ -12191,6 +12191,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Хельсинкские учёные разработали технологию для поиска молекулярных нарушений при деменции",
+            "url": "https://med.news.am/ru/news/43247",
+            "date": "2026-11-29T10:39:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/09/41902.jpg"
+          },
+          {
             "title": "Gut: Солёные закуски связаны с повышенным риском язвенного колита у подростков",
             "url": "https://med.news.am/ru/news/43246",
             "date": "2026-11-29T08:51:00.000Z",
@@ -12243,12 +12249,6 @@
             "url": "https://med.news.am/ru/news/43237",
             "date": "2026-11-28T08:37:00.000Z",
             "image": "https://med.news.am/storage/media/26/11/16/pxC3N0ADFTofdgmg.webp"
-          },
-          {
-            "title": "Японские ученые нашли способ улучшить доставку противоракового препарата к опухоли",
-            "url": "https://med.news.am/ru/news/43236",
-            "date": "2026-11-28T06:42:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/11/42234.jpg"
           }
         ]
       },
@@ -12256,6 +12256,12 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "В Грузии перехватили посылку с 6 кг наркотиков: подозреваемому грозит пожизненный срок",
+            "url": "https://news.am/ru/news/1077889",
+            "date": "2026-11-29T10:36:00.000Z",
+            "image": "https://news.am/storage/media/26/11/29/t2heJ5gquWzeMnvf.webp"
+          },
           {
             "title": "В Бангладеш сторонники свергнутой Шейх Хасины устроили поджоги и столкновения: один человек погиб",
             "url": "https://news.am/ru/news/1077887",
@@ -12309,12 +12315,6 @@
             "url": "https://news.am/ru/news/1077810",
             "date": "2026-11-28T13:26:31.000Z",
             "image": "https://news.am/storage/media/26/11/28/m9omAKMcZ5jVn3J8.webp"
-          },
-          {
-            "title": "После скандального матча в Батуми израильские и турецкие фанаты устроили драку в аэропорту",
-            "url": "https://news.am/ru/news/1077799",
-            "date": "2026-11-28T12:13:53.000Z",
-            "image": "https://news.am/storage/media/26/11/28/vsehA3OFa3ExNnq4.webp"
           }
         ]
       },
