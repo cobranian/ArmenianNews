@@ -4,7 +4,7 @@
 // chaque nombre affiché dans les faits. Toutes les anomalies sont rendues (en français), pas la première.
 import { numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 
-export const TEMPLATES = ['keyNumber', 'map', 'photos', 'tally', 'compare', 'locator']
+export const TEMPLATES = ['keyNumber', 'map', 'photos', 'tally', 'compare', 'locator', 'quote']
 
 // Le thème visuel du sujet : liste fermée, dans cet ordre.
 export const THEMES = ['politique', 'diplomatie', 'securite', 'societe', 'economie', 'culture', 'sport', 'sante', 'meteo', 'sciences', 'elections', 'diaspora']
@@ -76,6 +76,7 @@ export function fichePrompt(topic) {
         '- Chaque scène cite au moins un fait (factIds). Chaque « value » / « values » / « bubbles[].value » est un nombre présent dans les faits cités ; « places » ne contient que des noms de « places ». tally : 2 ou 3 values ; compare : exactement 2.\n' +
         "- tally et compare : toutes les « values » viennent d'UN SEUL et même fait cité (des grandeurs comparables, mesurées ensemble).\n" +
         '- Deux scènes ne citent jamais le même ensemble de factIds, et deux scènes du même gabarit ne montrent jamais les mêmes valeurs.\n' +
+        "- Gabarit quote (« d'après la source ») : cite EXACTEMENT 1 fait, sans « value », « values » ni « places » ; jamais en 1re scène ; à réserver à un propos ou une formulation de la source qui vaut d'être montrée.\n" +
         '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
         `- « theme » : un seul parmi ${THEMES.join(', ')} : le thème visuel du sujet.
 ` +
@@ -180,7 +181,7 @@ export function parseFiche(reply, topic) {
       if (!qn.has(n)) problems.push(`fait ${id} : le nombre ${n} n'est pas dans la citation`)
     }
     factNums.set(id, own)
-    facts.push({ id, text, sourceId: str(f.sourceId), quote })
+    facts.push({ id, text, sourceId: str(f.sourceId), quote, lang: a?.lang })
   }
 
   const places = arr(data.places)
@@ -268,6 +269,10 @@ export function parseFiche(reply, topic) {
         checkValue(`${label} bulle`, b?.value, nums)
         checkPlaces(label, [b?.place])
       }
+    }
+    if (sc.template === 'quote') {
+      if (new Set(ids).size !== 1) problems.push(`${label} : quote cite exactement 1 fait (${new Set(ids).size})`)
+      if (sc.value !== undefined || sc.values !== undefined || sc.bubbles !== undefined || arr(sc.places).length) problems.push(`${label} : quote est sans valeur ni lieu`)
     }
     if (sc.template === 'locator' && (arr(sc.places).length < 1 || arr(sc.places).length > 3)) problems.push(`${label} : locator demande de 1 à 3 lieux (${arr(sc.places).length})`)
     if (sc.places) checkPlaces(label, sc.places)

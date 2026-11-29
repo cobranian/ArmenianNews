@@ -24,7 +24,7 @@ const HABILLAGE = [
 ]
 const fr = () => ({
   lang: 'fr',
-  scenes: lignes.slice(0, -1).map((spoken, i) => ({ spoken, ...HABILLAGE[i], labels: [...HABILLAGE[i].labels] })),
+  scenes: lignes.slice(0, -1).map((spoken, i) => ({ spoken, ...HABILLAGE[i], labels: [...HABILLAGE[i].labels], quoteText: '' })),
   outro: { spoken: lignes.at(-1), kicker: 'Dépouillement dès 20 h' },
 })
 
@@ -198,4 +198,43 @@ test('locator : aucun libellé attendu', () => {
   const s = fr()
   s.scenes[1].labels = ['intrus']
   assert.ok(checkScript(s, f, places, 'fr').some(x => /libellé/.test(x)))
+})
+
+// « d'après la source » : quoteText = le fait en grand, dans la langue de la vidéo, quand l'extrait est étranger.
+const avecQuote = (lang, quoteText) => {
+  const f = structuredClone(fiche)
+  f.facts[4].lang = lang
+  f.scenes[5] = { template: 'quote', factIds: [f.facts[4].id] }
+  const s = fr()
+  s.scenes[5].labels = []
+  s.scenes[5].quoteText = quoteText
+  return { f, s }
+}
+test('quote : fait étranger exige quoteText, fait de la langue le refuse', () => {
+  let { f, s } = avecQuote('ru', "Le Contrat civil n'a pas de concurrent à Achtarak.")
+  assert.deepEqual(checkScript(s, f, places, 'fr'), [])
+  ;({ f, s } = avecQuote('ru', ''))
+  assert.ok(checkScript(s, f, places, 'fr').some(p => /scène 6.*quoteText.*vide/.test(p)))
+  ;({ f, s } = avecQuote('fr', 'Un texte de trop.'))
+  assert.ok(checkScript(s, f, places, 'fr').some(p => /scène 6.*quoteText.*même langue/.test(p)))
+  ;({ f, s } = avecQuote('fr', ''))
+  assert.deepEqual(checkScript(s, f, places, 'fr'), [])
+})
+test('quote : quoteText passe par les gardes de nombres et d\'alphabet', () => {
+  let { f, s } = avecQuote('ru', 'Le Contrat civil recueille 999 voix.')
+  assert.ok(checkScript(s, f, places, 'fr').some(p => /999/.test(p)))
+  ;({ f, s } = avecQuote('ru', 'Le Contrat civil vote dix fois.'))
+  assert.ok(checkScript(s, f, places, 'fr').some(p => /dix/.test(p)))
+  ;({ f, s } = avecQuote('ru', 'Le Contrat civil sans concurrent à Ашtарак.'))
+  assert.ok(checkScript(s, f, places, 'fr').some(p => /alphabet/.test(p)))
+})
+test('parseScript lit quoteText ; scriptPrompt le demande pour les scènes quote', () => {
+  const { f } = avecQuote('ru', 'x')
+  const rep = JSON.stringify({ scenes: [{ spoken: 'a', eyebrow: '', title: '', labels: [], quoteText: ' Bonjour ' }, { spoken: 'b' }], outro: { spoken: 'c', kicker: 'd' } })
+  const p = parseScript(rep, f, 'fr')
+  assert.equal(p.scenes[0].quoteText, 'Bonjour')
+  assert.equal(p.scenes[1].quoteText, '')
+  const m = scriptPrompt(f, places, 'fr')
+  assert.ok(m[0].content.includes('quoteText'))
+  assert.ok(m[1].content.includes('quote'))
 })

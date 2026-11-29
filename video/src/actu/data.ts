@@ -12,6 +12,7 @@ export type FicheScene =
   | { template: 'map'; places: string[]; bubbles?: { place: string; value: string }[]; factIds?: string[] }
   | { template: 'photos'; places: string[]; factIds?: string[] }
   | { template: 'locator'; places: string[]; factIds?: string[] }
+  | { template: 'quote'; factIds?: string[] }
   | { template: 'tally'; values: string[]; factIds?: string[] }
   | { template: 'compare'; values: string[]; places?: string[]; factIds?: string[] }
 export type Fiche = {
@@ -23,12 +24,13 @@ export type Fiche = {
   date: string
   sources: { id: string; url: string; source: string }[]
   scenes: FicheScene[]
+  facts?: { id: string; text: string; sourceId: string; quote: string; lang?: string }[]
   places?: Place[]
   photos?: FichePhoto[]
   /** Un fond illustré par scène (chemin sous public/) ou null. */
   backdrops?: (string | null)[]
 }
-export type ScriptScene = { spoken: string; eyebrow: string; title: string; labels: string[] }
+export type ScriptScene = { spoken: string; eyebrow: string; title: string; labels: string[]; quoteText?: string }
 export type Script = { lang: string; scenes: ScriptScene[]; outro: { spoken: string; kicker: string } }
 export type Word = { text: string; scene: number; startMs: number; endMs: number }
 

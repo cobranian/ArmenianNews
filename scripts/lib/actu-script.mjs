@@ -26,6 +26,12 @@ function expectedLabels(sc) {
   }
 }
 
+// Le fait d'une scène « quote » vient-il d'un article dans une AUTRE langue que la vidéo ? (lang absente : non.)
+function quoteEtrangere(sc, fiche, lang) {
+  const l = fiche.facts.find(f => f.id === sc?.factIds?.[0])?.lang
+  return Boolean(l) && l !== lang
+}
+
 export function scriptPrompt(fiche, places, lang) {
   const nom = LANG_NAME[lang] ?? lang
   const lieux = places.map(p => `- ${p.name} : écrire « ${p.labels?.[lang] ?? p.name} »`).join('\n')
@@ -35,12 +41,13 @@ export function scriptPrompt(fiche, places, lang) {
       const detail = [sc.value && `valeur ${sc.value}`, sc.values && `valeurs ${sc.values.join(' | ')}`, sc.places && `lieux ${sc.places.join(', ')}`]
         .filter(Boolean)
         .join(' ; ')
-      return `${i + 1}. ${sc.template}${detail ? ` (${detail})` : ''} — ${faits}`
+      const q = sc.template === 'quote' ? (quoteEtrangere(sc, fiche, lang) ? ' [quoteText à écrire]' : ' [quoteText vide]') : ''
+      return `${i + 1}. ${sc.template}${detail ? ` (${detail})` : ''}${q} — ${faits}`
     })
     .join('\n')
   const faits = fiche.facts.map(f => `- ${f.text}`).join('\n')
   const exemple = {
-    scenes: [{ spoken: '…', eyebrow: '…', title: '…', labels: ['…'] }],
+    scenes: [{ spoken: '…', eyebrow: '…', title: '…', labels: ['…'], quoteText: '' }],
     outro: { spoken: '…', kicker: '…' },
   }
   return [
@@ -56,6 +63,7 @@ export function scriptPrompt(fiche, places, lang) {
         `- Noms de lieux : exactement l'écriture donnée ci-dessous.\n` +
         `- Durée dite visée : ${MIN_S} à ${MAX_S} secondes, soit ${Math.round(MIN_S * rate(lang))} à ${Math.round(MAX_S * rate(lang))} caractères en tout.\n` +
         `- Par scène : spoken (la phrase dite), eyebrow (${MAX_EYEBROW} caractères au plus), title (${MAX_TITLE} au plus), labels (keyNumber 1 libellé, compare 2, tally autant que de valeurs, map et photos aucun).\n` +
+        `- Scène quote : l'extrait original est affiché par la vidéo ; « quoteText » = le fait cité, en ${nom}, fidèle et sans rien ajouter (une phrase) quand la scène porte [quoteText à écrire], chaîne vide quand elle porte [quoteText vide] ; chaîne vide pour toute autre scène. labels : aucun.\n` +
         `- outro : spoken (la phrase finale) et kicker (ligne du générique).\n` +
         `Réponds par UN objet JSON, sans autre texte : ${JSON.stringify(exemple)}`,
     },
@@ -88,6 +96,7 @@ export function parseScript(reply, fiche, lang) {
     eyebrow: str(sc?.eyebrow),
     title: str(sc?.title),
     labels: Array.isArray(sc?.labels) ? sc.labels.map(str) : [],
+    quoteText: str(sc?.quoteText),
   }))
   return { lang, scenes, outro: { spoken: str(data.outro.spoken), kicker: str(data.outro.kicker) } }
 }
@@ -121,6 +130,12 @@ export function checkScript(script, fiche, places, lang) {
     noter(où, s.eyebrow, `${où} (surtitre)`)
     noter(où, s.title, `${où} (titre)`)
     noter(où, s.labels.join(' '), `${où} (libellés)`)
+    const quoteText = s.quoteText ?? ''
+    if (fiche.scenes[i]?.template === 'quote') {
+      if (quoteEtrangere(fiche.scenes[i], fiche, lang) && !quoteText) problems.push(`${où} : quoteText vide, or l'extrait est dans une autre langue que la vidéo`)
+      if (!quoteEtrangere(fiche.scenes[i], fiche, lang) && quoteText) problems.push(`${où} : quoteText doit être vide, l'extrait est dans la même langue que la vidéo`)
+    } else if (quoteText) problems.push(`${où} : quoteText doit être vide hors d'une scène quote`)
+    noter(où, quoteText, `${où} (quoteText)`)
   })
   const outro = script?.outro ?? { spoken: '', kicker: '' }
   if (!outro.spoken) problems.push('générique : texte dit vide')
@@ -128,7 +143,7 @@ export function checkScript(script, fiche, places, lang) {
   noter('générique', outro.kicker, 'générique (ligne)')
 
   const dit = [...sc.map(s => s.spoken), outro.spoken].join(' ')
-  const tout = [...sc.flatMap(s => [s.spoken, s.eyebrow, s.title, ...s.labels]), outro.spoken, outro.kicker].join('\n')
+  const tout = [...sc.flatMap(s => [s.spoken, s.eyebrow, s.title, ...s.labels, s.quoteText ?? '']), outro.spoken, outro.kicker].join('\n')
   const alphabet = translationScriptProblem(tout, lang)
   if (alphabet) problems.push(`alphabet : ${alphabet}`)
 

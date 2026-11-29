@@ -226,3 +226,17 @@ test('locator : 1 lieu passe, 4 lieux refusés, accepté en accroche', async () 
   casse(g => { g.places.push({ name: 'Kapan' }, { name: 'Sevan' }); g.scenes[5] = { template: 'locator', factIds: ['f5'], places: ['Achtarak', 'Metsadzor', 'Kapan', 'Sevan'] } }, /scène 6.*locator.*1 à 3 lieux/)
   casse(g => { g.scenes[5] = { template: 'locator', factIds: ['f5'] } }, /scène 6.*locator.*1 à 3 lieux/)
 })
+
+// « d'après la source » : un seul fait, ni valeurs ni lieux, jamais en accroche ; les faits portent leur langue.
+test('quote : 1 fait passe, 2 faits refusés, jamais en 1re scène, faits avec lang', () => {
+  assert.ok(TEMPLATES.includes('quote'))
+  const f = valide()
+  f.scenes[5] = { template: 'quote', factIds: ['f5'] }
+  const r = parse(f)
+  assert.deepEqual(r.problems, [])
+  assert.ok(r.fiche.facts.every(x => x.lang === 'hy'))
+  casse(g => { g.scenes[5] = { template: 'quote', factIds: ['f5', 'f1'] } }, /scène 6.*quote.*1 fait/)
+  casse(g => { g.scenes[5] = { template: 'quote', factIds: ['f5'], values: ['3'] } }, /scène 6.*quote.*sans valeur/)
+  casse(g => { g.scenes[5] = { template: 'quote', factIds: ['f5'], places: ['Achtarak'] } }, /scène 6.*quote.*sans valeur/)
+  casse(g => { g.scenes[0] = { template: 'quote', factIds: ['f1'] } }, /1re scène/)
+})

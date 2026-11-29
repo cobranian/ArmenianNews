@@ -13,6 +13,7 @@ import { Compare } from './templates/Compare'
 import { KeyNumber } from './templates/KeyNumber'
 import { Locator } from './templates/Locator'
 import { MapScene } from './templates/MapScene'
+import { Quote } from './templates/Quote'
 import { Photos, scenePhotos } from './templates/Photos'
 import { Tally } from './templates/Tally'
 
@@ -39,6 +40,8 @@ const SceneBody: React.FC<{ index: number; props: Required<ActuProps>; start: nu
       return <MapScene {...common} scene={scene} />
     case 'locator':
       return <Locator {...common} scene={scene} />
+    case 'quote':
+      return <Quote {...common} scene={scene} />
     case 'photos':
       return <Photos {...common} scene={scene} />
     case 'tally':
