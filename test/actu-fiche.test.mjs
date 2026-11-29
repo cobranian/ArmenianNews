@@ -1,0 +1,116 @@
+// Garde : la fiche de « L'actualité en vidéo ». Logique pure, aucun réseau.
+// Fixture : les élections locales du 29 nov. 2026, résumés RÉELS (test/fixtures/actu-elections-topic.json).
+// Les citations sont des phrases arméniennes extraites par indice (sent), jamais retapées.
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { TEMPLATES, fichePrompt, parseFiche } from '../scripts/lib/actu-fiche.mjs'
+
+const topic = JSON.parse(readFileSync(new URL('./fixtures/actu-elections-topic.json', import.meta.url), 'utf8'))
+const text = id => topic.articles.find(a => a.id === id).text
+const sent = (id, i) => text(id).split('։').map(s => s.trim()).filter(Boolean)[i]
+
+function valide() {
+  return {
+    title: 'Élections locales : 12 communes votent',
+    sources: [{ id: 'a1' }, { id: 'a2' }, { id: 'a3' }],
+    facts: [
+      { id: 'f1', text: "12 communes d'Arménie élisent leurs autorités locales dans 317 bureaux, pour 233 494 électeurs.", sourceId: 'a3', quote: sent('a3', 0) },
+      { id: 'f2', text: "Achtarak compte le plus d'électeurs (49 000), Metsadzor le moins (73).", sourceId: 'a3', quote: sent('a3', 2) },
+      { id: 'f3', text: "3 signalements de violations présumées ont été reçus par le 112 du ministère de l'Intérieur.", sourceId: 'a2', quote: sent('a2', 0) },
+      { id: 'f4', text: '10 communes votent à la proportionnelle, 2 à la majoritaire.', sourceId: 'a2', quote: sent('a2', 4) },
+    ],
+    places: [
+      { name: 'Achtarak', province: 'Aragatsotn' },
+      { name: 'Metsadzor', province: 'Aragatsotn' },
+    ],
+    scenes: [
+      { template: 'keyNumber', factIds: ['f1'], value: '233 494' },
+      { template: 'map', factIds: ['f2'], places: ['Achtarak', 'Metsadzor'], bubbles: [{ place: 'Achtarak', value: '49 000' }, { place: 'Metsadzor', value: '73' }] },
+      { template: 'compare', factIds: ['f2'], values: ['49 000', '73'], places: ['Achtarak', 'Metsadzor'] },
+      { template: 'keyNumber', factIds: ['f3'], value: '3' },
+      { template: 'tally', factIds: ['f4'], values: ['10', '2'] },
+      { template: 'photos', factIds: ['f1'], places: ['Achtarak'] },
+    ],
+  }
+}
+const parse = f => parseFiche(JSON.stringify(f), topic)
+const casse = (mut, attendu) => {
+  const f = valide()
+  mut(f)
+  const r = parse(f)
+  assert.equal(r.fiche, null)
+  assert.ok(r.problems.some(p => attendu.test(p)), `${attendu} introuvable dans ${JSON.stringify(r.problems)}`)
+  return r
+}
+
+test('fixture : les phrases extraites existent', () => {
+  for (const [id, i] of [['a3', 0], ['a3', 2], ['a2', 0], ['a2', 4]]) assert.ok(sent(id, i), `${id}[${i}]`)
+})
+
+test('fiche valide : aucun problème, fiche complète', () => {
+  const r = parse(valide())
+  assert.deepEqual(r.problems, [])
+  assert.equal(r.fiche.key, 'elections-locales')
+  assert.equal(r.fiche.rubric, topic.rubric)
+  assert.equal(r.fiche.scenes.length, 6)
+  assert.deepEqual(r.fiche.sources[0], { id: 'a1', url: topic.articles[0].url, source: 'armenpress' })
+})
+
+test('JSON entouré de ```json``` toléré', () => {
+  const r = parseFiche('Voici :\n```json\n' + JSON.stringify(valide()) + '\n```', topic)
+  assert.deepEqual(r.problems, [])
+})
+
+test('JSON illisible', () => {
+  const r = parseFiche('pas du json', topic)
+  assert.equal(r.fiche, null)
+  assert.match(r.problems[0], /JSON illisible/)
+})
+
+test('citation absente du résumé', () => casse(f => { f.facts[0].quote = 'Une phrase inventée' }, /f1.*citation/))
+
+test('citation : espaces normalisés', () => {
+  const f = valide()
+  f.facts[0].quote = sent('a3', 0).replace(/ /g, '  ')
+  assert.deepEqual(parse(f).problems, [])
+})
+
+test('nombre inventé dans un fait', () => casse(f => { f.facts[0].text = f.facts[0].text.replace('233 494', '233 495') }, /f1.*233495/))
+
+test('factId inexistant', () => casse(f => { f.scenes[0].factIds = ['f99'] }, /f99/))
+test('scène sans fait', () => casse(f => { f.scenes[0].factIds = [] }, /scène 1.*aucun factId/))
+test('4 scènes', () => casse(f => { f.scenes = f.scenes.slice(0, 4) }, /4 scènes/))
+test('10 scènes', () => casse(f => { f.scenes = [...f.scenes, ...f.scenes.slice(0, 4)] }, /10 scènes/))
+test('1re scène photos', () => casse(f => { f.scenes.reverse() }, /1re scène/))
+test('valeur absente des faits', () => casse(f => { f.scenes[0].value = '999' }, /scène 1.*999/))
+test('valeur non numérique', () => casse(f => { f.scenes[0].value = 'beaucoup' }, /scène 1.*pas un nombre/))
+test('bulle : valeur et lieu contrôlés', () => {
+  casse(f => { f.scenes[1].bubbles[0].value = '5000' }, /scène 2.*5000/)
+  casse(f => { f.scenes[1].bubbles[0].place = 'Paris' }, /Paris/)
+})
+test('lieu inconnu dans une scène', () => casse(f => { f.scenes[5].places = ['Gyumri'] }, /Gyumri/))
+test('compare à 3 valeurs', () => casse(f => { f.scenes[2].values = ['1', '2', '3'] }, /scène 3.*3 valeurs/))
+test('sourceId inconnu', () => casse(f => { f.facts[0].sourceId = 'a9' }, /f1.*a9/))
+test('titre trop long', () => casse(f => { f.title = 'x'.repeat(71) }, /titre trop long/))
+test('moins de 3 faits avec nombre ou lieu', () => casse(f => {
+  f.facts = f.facts.slice(0, 2)
+  f.facts[1].text = 'Un fait sans chiffre ni lieu.'
+  f.scenes = [f.scenes[0], f.scenes[5], f.scenes[0], f.scenes[5], f.scenes[0]]
+}, /3 au moins/))
+
+test('tous les problèmes sont rendus, pas le premier', () => {
+  const f = valide()
+  f.facts[0].quote = 'inventée'
+  f.scenes[0].value = '999'
+  assert.ok(parse(f).problems.length >= 2)
+})
+
+test('fichePrompt : candidats, règles, exemple', () => {
+  const m = fichePrompt(topic)
+  assert.deepEqual(m.map(x => x.role), ['system', 'user'])
+  for (const a of topic.articles) assert.ok(m[1].content.includes(a.id) && m[1].content.includes(a.text))
+  for (const t of TEMPLATES) assert.ok(m[0].content.includes(t))
+  assert.match(m[0].content, /EXACTEMENT/)
+  assert.match(m[0].content, /chiffres/)
+})
