@@ -14,10 +14,10 @@ export const STYLE = 'calm, warm documentary narrator, clear diction, natural pa
 export const URL_TTS = 'https://generativelanguage.googleapis.com/v1beta/interactions'
 const ATTEMPTS = 3
 
-export function requestBody({ text, voice, model }) {
+export function requestBody({ text, voice, model, style = STYLE }) {
   return {
     model,
-    input: [{ type: 'user_input', content: [{ type: 'text', text, annotations: [{ type: 'speech_metadata', style: STYLE }] }] }],
+    input: [{ type: 'user_input', content: [{ type: 'text', text, annotations: [{ type: 'speech_metadata', style }] }] }],
     response_format: { type: 'audio' },
     generation_config: { speech_config: [{ voice }] },
   }
@@ -40,7 +40,7 @@ const excerpt = (body, apiKey) => {
 }
 
 // → { wav, model }. Rejette si les deux modèles échouent.
-export async function synthesize({ text, voice, fetch: doFetch = fetch, models = [PRIMARY, FALLBACK], sleep, apiKey = process.env.GEMINI_API_KEY }) {
+export async function synthesize({ text, voice, style, fetch: doFetch = fetch, models = [PRIMARY, FALLBACK], sleep, apiKey = process.env.GEMINI_API_KEY }) {
   const wait = sleep ?? ((ms) => new Promise((r) => setTimeout(r, ms)))
   let last = 'aucun essai'
   for (const model of models) {
@@ -50,7 +50,7 @@ export async function synthesize({ text, voice, fetch: doFetch = fetch, models =
         res = await doFetch(URL_TTS, {
           method: 'POST',
           headers: { 'x-goog-api-key': apiKey, 'Content-Type': 'application/json' },
-          body: JSON.stringify(requestBody({ text, voice, model })),
+          body: JSON.stringify(requestBody({ text, voice, model, style })),
         })
         body = await res.text()
       } catch (e) {
