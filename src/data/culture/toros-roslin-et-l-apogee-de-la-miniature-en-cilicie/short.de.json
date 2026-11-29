@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Toros Roslin",
+      "title": "Sieben Handschriften",
+      "text": "Sieben von Toros Roslin zwischen 1256 und 1268 signierte Handschriften sind erhalten und in alle Welt verstreut.",
+      "spoken": "Sieben von Toros Roslin zwischen 1256 und 1268 signierte Handschriften überlebten.",
+      "big": false
+    },
+    {
+      "eyebrow": "Kilikien · Hromgla",
+      "title": "Die Schreibwerkstatt",
+      "text": "In Hromgla, seit 1151 Sitz des Patriarchats, führte Roslin die Buchkunst zu unerreichter Virtuosität.",
+      "spoken": "Im Skriptorium von Hromgla führte Roslin die Buchmalerei zu ihrem Höhepunkt.",
+      "big": false
+    },
+    {
+      "eyebrow": "Herkunft des Namens",
+      "title": "«Kleine Rose»",
+      "text": "Dieser Name erinnert manche an einen Kreuzfahrer von 1096, andere an das mittelhochdeutsche Wort roeslin.",
+      "spoken": "Der Name deutet auf einen Kreuzfahrer von 1096 oder das Wort roeslin hin.",
+      "big": false
+    },
+    {
+      "eyebrow": "Kolophon von 1260",
+      "title": "Ein Meister als Priester",
+      "text": "1260 berichtet er von seinem Sohn: Da Mönche keine Familie gründeten, war Roslin wohl Priester.",
+      "spoken": "1260 erwähnt er seinen Sohn: Dieser Hinweis verrät, dass er Priester war.",
+      "big": false
+    },
+    {
+      "eyebrow": "Neue Ikonographie",
+      "title": "Mongolische Wächter",
+      "text": "In einer Geburtsszene von 1260 zeigt er Wächter als Mongolen, die Verbündeten von König Hethum I.",
+      "spoken": "In seiner Geburtsszene von 1260 malt er die Wächter mit mongolischen Zügen.",
+      "big": false
+    },
+    {
+      "eyebrow": "Arshile Gorky",
+      "title": "1944",
+      "text": "1944 verglich Arshile Gorky die Intensität von Roslins Kunst mit der Malerei der Renaissance.",
+      "spoken": "1944 verglich Arshile Gorky den Meister aus Kilikien mit der Renaissance.",
+      "big": true
+    },
+    {
+      "eyebrow": "Matenadaran in Eriwan",
+      "title": "3,4 Meter",
+      "text": "Seit 1967 wacht eine 3,4 Meter hohe Basaltstatue vor dem Eingang des Matenadaran in Eriwan.",
+      "spoken": "Seit 1967 wacht seine 3,4 Meter hohe Basaltstatue am Matenadaran in Eriwan.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Toros Roslin",
+  "ytTitle": "Toros Roslin, der Meister der kilikischen Buchmalerei",
+  "ytLead": "Im 13. Jahrhundert revolutionierte Toros Roslin in Hromgla die armenische Buchmalerei. Seine signierten Meisterwerke zählen zu den grössten Schätzen.",
+  "sourceHash": "9137b70c090f5db1c8d9a46ee22644efa0c07bc9b04916e11bd27b56bddc1d13",
+  "model": "gemini-flash-latest"
+}
