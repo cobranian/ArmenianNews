@@ -294,3 +294,22 @@ test('scenePhotoCounts : mêmes photos que le rendu', async () => {
   const g = { photos: ['A', 'B', 'C', 'D', 'E'].map((p, i) => ({ place: p, src: `p${i}.jpg`, author: 'x', license: 'y' })), scenes: [{ template: 'photos', places: ['A', 'B', 'C', 'D', 'E'] }] }
   assert.deepEqual(scenePhotoCounts(g), [4])
 })
+
+test('resolvePlace : la requête du pays (P17) en échec → lieu gardé, sans iso3', async () => {
+  const inner = isoFetch(ISO_ENTS, ISO_SEARCH)
+  const f = async (url) => {
+    const p = new URL(String(url)).searchParams
+    if (p.get('action') === 'wbgetentities' && p.get('ids') === 'Q29') return { ok: false, status: 500, json: async () => ({}) }
+    return inner(url)
+  }
+  const p = await resolvePlace({ name: 'Madrid', country: 'Espagne' }, f, { sleep })
+  assert.equal(p.qid, 'Q2807')
+  assert.ok(!('iso3' in p))
+})
+
+test('placeScenes : photos → locator ne garde que les lieux hors fenêtre', async () => {
+  const { placeScenes } = await import('../scripts/lib/actu-enrich.mjs')
+  const places = [{ name: 'Erevan', lat: 40.18, lon: 44.51 }, { name: 'Madrid', lat: 40.4, lon: -3.7 }]
+  const out = placeScenes(fiche([scene('photos', { places: ['Erevan', 'Madrid'] })]), places, [0])
+  assert.deepEqual(out.scenes[0].places, ['Madrid'])
+})

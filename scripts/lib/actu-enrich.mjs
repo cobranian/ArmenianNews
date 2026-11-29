@@ -48,7 +48,11 @@ async function iso3Of(chosen, isCountry, pace, fetchImpl) {
   const [q] = claimIds(chosen, 'P17')
   if (!q) return undefined
   if (q === ARMENIA) return 'ARM'
-  return isoOf((await getEntities([q], 'claims', ['en'], pace, fetchImpl))[q])
+  try {
+    return isoOf((await getEntities([q], 'claims', ['en'], pace, fetchImpl))[q])
+  } catch {
+    return undefined // le code est un plus : un échec réseau ne fait pas perdre le lieu
+  }
 }
 
 export async function resolvePlace({ name, province, country } = {}, fetchImpl = fetch, { sleep } = {}) {
@@ -156,7 +160,7 @@ export function mapsInWindow(fiche, places, proj = PROJ, margin = MAP_MARGIN) {
 const LOCATOR_MAX = 3
 const outsideFirst = (names, inside) => {
   const out = names.filter((n) => !inside(n))
-  const keep = new Set([...out, ...names.filter((n) => inside(n))].slice(0, LOCATOR_MAX))
+  const keep = new Set((out.length ? out : names).slice(0, LOCATOR_MAX))
   return names.filter((n) => keep.has(n))
 }
 

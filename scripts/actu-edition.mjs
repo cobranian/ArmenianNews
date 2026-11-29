@@ -133,8 +133,7 @@ async function doTopic(topic) {
     }
   }
   const applied = applyPlaces(fiche, places)
-  // une carte dont un lieu sort du fond de carte (Quito, Chicago…) devient une scène photos
-  fiche = mapsInWindow(applied.fiche, places)
+  fiche = applied.fiche
   const bad = [...applied.problems, ...sceneStructureProblems(fiche.scenes)]
   if (bad.length) return refuse('*', topic.key, `fiche sans lieux valides : ${[...new Set(bad)].join(' ; ')}`)
 

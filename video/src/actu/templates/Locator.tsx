@@ -58,7 +58,7 @@ export const Locator: React.FC<TemplateProps<Extract<FicheScene, { template: 'lo
   if (!found.length) return null
   const a = px(YEREVAN.lon, YEREVAN.lat)
   const targets = found.map(({ name, place }) => ({ name, place, p: px(place.lon, place.lat) }))
-  // Un lieu quasi confondu avec Erevan n'a ni arc ni repère propre (il se lit déjà sur le nom d'Erevan).
+  // Un lieu quasi confondu avec Erevan (Bakou, Tbilissi) garde son repère et son nom, mais pas d'arc.
   const far = targets.filter((t) => Math.hypot(t.p[0] - a[0], t.p[1] - a[1]) > 60)
   const start = fit([a], 60)
   // La boîte englobe Erevan, chaque lieu et le sommet de chaque arc ; la marge latérale laisse la place d'un nom
@@ -76,10 +76,10 @@ export const Locator: React.FC<TemplateProps<Extract<FicheScene, { template: 'lo
   const pulse = (f % 45) / 45
   const lit = new Map(targets.flatMap(({ place }, i) => (place.iso3 ? [[ISO_TO_ADM[place.iso3] ?? place.iso3, i] as [string, number]] : [])))
   const stagger = (i: number) => i * 8
-  const label = (p: [number, number], text: string, color: string, o: number, size: number) => (
+  const label = (p: [number, number], text: string, color: string, o: number, size: number, below = false) => (
     <text
       x={p[0]}
-      y={p[1] - 26 * k}
+      y={below ? p[1] + (26 + size) * k : p[1] - 26 * k}
       textAnchor="middle"
       fontFamily={F.sans}
       fontWeight={800}
@@ -107,14 +107,15 @@ export const Locator: React.FC<TemplateProps<Extract<FicheScene, { template: 'lo
           )
         })}
         <circle cx={a[0]} cy={a[1]} r={9 * k} fill={C.cream} />
-        {label(a, YEREVAN_LABEL[lang] ?? 'Erevan', C.cream, 1 - 0.3 * t, 34)}
-        {far.map(({ name, place, p }, i) => {
+        {label(a, YEREVAN_LABEL[lang] ?? 'Erevan', C.cream, 1 - 0.3 * t, 34, targets.some((q) => q.p[1] <= a[1] && Math.hypot(q.p[0] - a[0], q.p[1] - a[1]) < 150))}
+        {targets.map(({ name, place, p }, i) => {
+          const near = !far.some((q) => q.name === name)
           const pin = ramp(f, 66 + stagger(i), 80 + stagger(i))
           return (
             <g key={name}>
               <circle cx={p[0]} cy={p[1]} r={(14 + 40 * pulse) * k} fill="none" stroke={C.apricotBright} strokeWidth={3 * k} opacity={pin * (1 - pulse)} />
               <circle cx={p[0]} cy={p[1]} r={13 * pin * k} fill={C.apricotBright} />
-              {label(p, prettyText(placeLabel(place, name, lang), lang).toUpperCase(), C.apricotBright, pin, far.length > 1 ? 42 : 50)}
+              {label(p, prettyText(placeLabel(place, name, lang), lang).toUpperCase(), C.apricotBright, pin, targets.length > 1 ? 42 : 50, near)}
             </g>
           )
         })}
