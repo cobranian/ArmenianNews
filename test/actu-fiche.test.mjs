@@ -106,6 +106,32 @@ test('tous les problèmes sont rendus, pas le premier', () => {
   assert.ok(parse(f).problems.length >= 2)
 })
 
+test('valeur : un nombre inventé ne passe jamais', () => {
+  casse(f => { f.scenes[3].value = '3 sur 999' }, /scène 4.*999/)
+  casse(f => { f.scenes[0].value = '233 494 sur 500 000' }, /scène 1.*500 000/)
+  assert.deepEqual(parse(valide()).problems, [])
+})
+
+test('titre : nombre absent des faits rejeté', () => {
+  casse(f => { f.title = 'Élections locales : 15 communes, 900 000 électeurs' }, /titre.*nombre|titre :/)
+})
+
+test('lieu : mot entier, accents ignorés', () => {
+  const f = valide()
+  f.facts = [f.facts[0], f.facts[1], { id: 'f3', text: 'Le vote se tient à Achtarak.', sourceId: 'a3', quote: sent('a3', 0) }, { id: 'f9', text: 'Le pays est Arménie.', sourceId: 'a3', quote: sent('a3', 0) }]
+  f.places = [{ name: 'Achtarak' }, { name: 'Metsadzor' }]
+  f.facts[0].text = 'Fait sans chiffre.'
+  f.facts[1].text = 'Autre fait sans chiffre.'
+  f.scenes = [{ template: 'photos', factIds: ['f3'], places: ['Achtarak'] }, ...Array(5).fill({ template: 'photos', factIds: ['f3'], places: ['Achtarak'] })]
+  f.scenes[0] = { template: 'map', factIds: ['f3'], places: ['Achtarak'] }
+  // seul f3 (Achtarak) compte : 1 fait < 3
+  assert.ok(parse(f).problems.some(p => /1 fait/.test(p)))
+  f.places.push({ name: 'Armé' })
+  assert.ok(parse(f).problems.some(p => /1 fait/.test(p)), 'Armé ne doit pas valoir Arménie')
+  f.places.push({ name: 'armenie' })
+  assert.ok(parse(f).problems.some(p => /2 fait/.test(p)), 'armenie (sans accent) vaut Arménie')
+})
+
 test('fichePrompt : candidats, règles, exemple', () => {
   const m = fichePrompt(topic)
   assert.deepEqual(m.map(x => x.role), ['system', 'user'])

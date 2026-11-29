@@ -48,7 +48,7 @@ export function fichePrompt(topic) {
         'Règles :\n' +
         "- Chaque fait : « text » en FRANÇAIS, « sourceId » (id d'un article ci-dessous), « quote » = phrase copiée EXACTEMENT du résumé de cet article, dans sa langue, sans la modifier ni la traduire.\n" +
         '- Chaque nombre de « text » doit figurer, avec les MÊMES chiffres, dans « quote ». Écris tous les nombres en chiffres (« 12 », jamais « douze »).\n' +
-        "- « places » : lieux cités par les résumés, nom tel que Wikidata le connaît, « province » si les sources la donnent, « country » seulement si ce n'est pas l'Arménie.\n" +
+        "- « places » : lieux cités par les résumés, nom tel qu'écrit dans tes faits français (exonyme français : « Achtarak », « Erevan »), « province » si les sources la donnent, « country » seulement si ce n'est pas l'Arménie.\n" +
         `- Scènes : de 5 à 9, gabarits parmi ${TEMPLATES.join(', ')}. La 1re scène (l'accroche) est keyNumber, compare ou map.\n` +
         '- Chaque scène cite au moins un fait (factIds). Chaque « value » / « values » / « bubbles[].value » est un nombre présent dans les faits cités ; « places » ne contient que des noms de « places ». tally : 2 ou 3 values ; compare : exactement 2.\n' +
         '- Au moins 3 faits contiennent un nombre ou un lieu. « title » : français, 70 caractères au plus.\n' +
@@ -67,6 +67,29 @@ function parseJson(reply) {
   } catch {
     return null
   }
+}
+
+// Nombres d'un texte groupés par lecture : « 1,973 » rend {'1973','1.973'}, un seul nombre à deux lectures.
+function numberGroups(text) {
+  const set = numbersIn(text)
+  const joined = new Set()
+  const groups = []
+  for (const n of set) {
+    const j = /^\d{1,3}\.\d{3}$/.test(n) ? n.replace('.', '') : null
+    if (j && set.has(j)) {
+      joined.add(j)
+      groups.push([n, j])
+    }
+  }
+  for (const n of set) if (!joined.has(n) && !groups.some(g => g[0] === n)) groups.push([n])
+  return groups
+}
+
+// Insensible à la casse et aux accents, sur mots entiers (« Armé » n'est pas dans « Arménie »).
+const fold = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+function mentions(text, name) {
+  const esc = fold(name).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  return new RegExp(`(?<![\\p{L}\\p{N}])${esc}(?![\\p{L}\\p{N}])`, 'u').test(fold(text))
 }
 
 const arr = x => (Array.isArray(x) ? x : [])
@@ -129,8 +152,7 @@ export function parseFiche(reply, topic) {
 
   const withSignal = facts.filter(f => {
     if (numbersIn(f.text).size) return true
-    const t = f.text.toLowerCase()
-    return places.some(p => t.includes(p.name.toLowerCase()))
+    return places.some(p => mentions(f.text, p.name))
   }).length
   if (withSignal < 3) problems.push(`seulement ${withSignal} fait(s) avec un nombre ou un lieu (3 au moins)`)
 
@@ -140,10 +162,16 @@ export function parseFiche(reply, topic) {
     problems.push(`la 1re scène est « ${scenes[0].template} » : l'accroche doit être keyNumber, compare ou map`)
   }
 
+  // Chaque nombre de v doit être couvert (une des lectures d'un nombre ambigu suffit).
   const checkValue = (label, v, nums) => {
-    const vn = numbersIn(v)
-    if (!vn.size) problems.push(`${label} : « ${v} » n'est pas un nombre`)
-    else if (![...vn].some(n => nums.has(n))) problems.push(`${label} : le nombre « ${v} » n'est dans aucun fait cité`)
+    const gs = numberGroups(v)
+    if (!gs.length) problems.push(`${label} : « ${v} » n'est pas un nombre`)
+    else if (!gs.every(g => g.some(n => nums.has(n)))) problems.push(`${label} : le nombre « ${v} » n'est dans aucun fait cité`)
+  }
+  if (title) {
+    const all = new Set()
+    for (const s of factNums.values()) for (const n of s) all.add(n)
+    if (!numberGroups(title).every(g => g.some(n => all.has(n)))) problems.push(`titre : un nombre de « ${title} » n'est dans aucun fait`)
   }
   const checkPlaces = (label, names) => {
     for (const n of arr(names)) if (!placeNames.has(n)) problems.push(`${label} : lieu « ${n} » absent de places`)
