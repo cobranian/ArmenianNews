@@ -13,6 +13,9 @@ import { KeyNumber } from './templates/KeyNumber'
 import { MapScene } from './templates/MapScene'
 import { Photos, scenePhotos } from './templates/Photos'
 import { Tally } from './templates/Tally'
+import { Locator } from './templates/Locator'
+import { Quote } from './templates/Quote'
+import { Backdrop } from './Backdrop'
 
 export const ACTU_DEFAULT: ActuProps = { dir: 'actu-fixtures/elections', lang: 'fr', captions: 'mot' }
 
@@ -41,6 +44,10 @@ const SceneBody: React.FC<{ index: number; props: Required<ActuProps>; start: nu
       return <Tally {...common} scene={scene} />
     case 'compare':
       return <Compare {...common} scene={scene} />
+    case 'locator':
+      return <Locator {...common} scene={scene} />
+    case 'quote':
+      return <Quote {...common} scene={scene} />
     default:
       return null
   }
@@ -76,6 +83,16 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
         src={staticFile('music/vadim-makes-sound-atlas-armenia.mp3')}
         volume={(fr) => interpolate(fr, [0, 15, lastEnd, lastEnd + 45, total - 8, total], [0, 0.07, 0.07, 0.22, 0.22, 0], clamp)}
       />
+      {(fiche as { backdrops?: number }).backdrops ? (
+        <Backdrop
+          rubric={fiche.rubric ?? 'politique'}
+          count={(fiche as { backdrops?: number }).backdrops as number}
+          seedKey={fiche.key}
+          starts={starts.slice(0, n)}
+          ends={starts.slice(0, n).map((_, i) => end(i))}
+          skip={fiche.scenes.map((s) => s.template === 'locator' || s.template === 'map')}
+        />
+      ) : null}
       {fiche.scenes.map((s, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={Math.max(1, end(i) - starts[i] + FADE)} layout="none" name={`${i + 1} · ${s.template}`}>
           <Fade dur={end(i) - starts[i]}>
