@@ -13,3 +13,6 @@ dist
 
 # worktrees isolés créés pour l'exécution des plans
 .claude/worktrees/
+
+video/public/actu-data/
+video/out/
