@@ -86,3 +86,25 @@ test('motifs.json : aucune scène répétée entre thèmes (unicité globale, ca
   assert.equal(all.filter((m) => /ballot box/.test(m)).length, 1)
   assert.ok(all.every((m) => !/\ba goalkeeper gloves\b/.test(m)))
 })
+
+test('buildManifest : garde une entrée dont le candidat a disparu si son fichier publié existe et que le choix n\'est pas false', () => {
+  const e = (id) => ({ file: `actu-backdrops/politique/${id}-a.jpg`, theme: 'politique', id, motif: 'm', validated: '2026-11-01' })
+  const old = [e('politique-01'), e('politique-02'), e('politique-03'), e('politique-04')]
+  const kept = [{ theme: 'politique', id: 'politique-01', name: 'politique-01-a.jpeg' }]
+  const choices = { 'politique-01-a.jpeg': true, 'politique-03-a.jpeg': false }
+  // 02 : sur disque ; 03 : rejeté depuis ; 04 : fichier publié absent
+  const published = (f) => !f.includes('politique-04')
+  const m = buildManifest(kept, motifs, old, '2026-11-30', { choices, published })
+  assert.deepEqual(m.map((x) => x.id), ['politique-01', 'politique-02'])
+  assert.equal(m[1].validated, '2026-11-01')
+})
+
+test('limite de dépense : seul HTTP 429 arrête le lot, code de sortie 3', async () => {
+  const { isSpendLimit, SPEND_LIMIT_LINE, SPEND_LIMIT_EXIT } = await import('../scripts/backdrops-lib.mjs')
+  assert.equal(isSpendLimit('HTTP 429 {"error":{}}'), true)
+  assert.equal(isSpendLimit('HTTP 500 x'), false)
+  assert.equal(isSpendLimit("pas d'image"), false)
+  assert.equal(isSpendLimit(undefined), false)
+  assert.equal(SPEND_LIMIT_EXIT, 3)
+  assert.equal(SPEND_LIMIT_LINE, '✗ limite de dépense Google (429) : arrêt — reprendre plus tard')
+})

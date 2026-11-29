@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { STYLE, PRICE_USD, CAP_USD, MODEL, plannedJobs, affordable } from './backdrops-lib.mjs'
+import { STYLE, PRICE_USD, CAP_USD, MODEL, plannedJobs, affordable, isSpendLimit, SPEND_LIMIT_LINE, SPEND_LIMIT_EXIT } from './backdrops-lib.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const DIR = join(ROOT, 'backdrops')
@@ -65,9 +65,9 @@ console.log(`${todo.length} image(s) à générer sur ${jobs.length} manquante(s
 if (dry) process.exit(0)
 
 const key = apiKey()
-let next = 0, done = 0
+let next = 0, done = 0, limited = false
 async function worker() {
-  while (next < todo.length) {
+  while (!limited && next < todo.length) {
     const job = todo[next++]
     const r = await generate(key, job.motif).catch((e) => ({ error: e.message }))
     if (r.billed) {
@@ -77,7 +77,11 @@ async function worker() {
       console.log(`✗ ${job.name} : réponse sans image (comptée)`)
       continue
     }
-    if (r.error) { console.log(`✗ ${job.name} (${r.error})`); continue }
+    if (r.error) {
+      console.log(`✗ ${job.name} (${r.error})`)
+      if (isSpendLimit(r.error)) limited = true // plus aucun travail neuf ; les requêtes déjà parties finissent
+      continue
+    }
     const dir = join(DIR, 'candidates', job.theme)
     mkdirSync(dir, { recursive: true })
     writeFileSync(join(dir, job.name), toJpeg(r.data, r.mime))
@@ -88,3 +92,7 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: PARALLEL }, worker))
+if (limited) {
+  console.log(SPEND_LIMIT_LINE)
+  process.exit(SPEND_LIMIT_EXIT)
+}

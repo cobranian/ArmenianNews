@@ -313,3 +313,53 @@ test('placeScenes : photos → locator ne garde que les lieux hors fenêtre', as
   const out = placeScenes(fiche([scene('photos', { places: ['Erevan', 'Madrid'] })]), places, [0])
   assert.deepEqual(out.scenes[0].places, ['Madrid'])
 })
+
+// Rangs Wikidata : un P17 `deprecated` est ignoré, un `preferred` passe avant un `normal`.
+test('resolvePlace : iso3 ignore les P17 dépréciés et préfère le rang preferred', async () => {
+  const rk = (id, rank) => [{ rank, mainsnak: { datavalue: { value: { id } } } }]
+  const ents = {
+    ...ISO_ENTS,
+    Q29: { ...ISO_ENTS.Q29, claims: { ...ISO_ENTS.Q29.claims, P298: [{ rank: 'deprecated', mainsnak: { datavalue: { value: 'XXX' } } }, ...claim('ESP')] } },
+    Q31: { id: 'Q31', labels: lab({ fr: 'Belgique', en: 'Belgium' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q31'), P31: item('Q6256'), P298: claim('BEL') } },
+    Q90: { id: 'Q90', labels: lab({ fr: 'Frontville', en: 'Frontville' }), descriptions: {}, claims: { P625: claim(coord), P17: [...rk('Q78', 'deprecated'), ...rk('Q31', 'normal'), ...rk('Q29', 'preferred')] } },
+    Q91: { id: 'Q91', labels: lab({ fr: 'Seulville', en: 'Seulville' }), descriptions: {}, claims: { P625: claim(coord), P17: rk('Q29', 'deprecated') } },
+  }
+  const search = { ...ISO_SEARCH, Frontville: ['Q90'], Seulville: ['Q91'] }
+  const a = await resolvePlace({ name: 'Frontville', country: 'X' }, isoFetch(ents, search), { sleep })
+  assert.equal(a.iso3, 'ESP')
+  const b = await resolvePlace({ name: 'Seulville', country: 'X' }, isoFetch(ents, search), { sleep })
+  assert.ok(!('iso3' in b))
+  const c = await resolvePlace({ name: 'Espagne', country: 'Espagne' }, isoFetch(ents, search), { sleep })
+  assert.equal(c.iso3, 'ESP') // le P298 déprécié XXX est écarté
+})
+
+// Chaîne complète : une scène photos sans lieux (places: [] après parseFiche) survit et reçoit un fond.
+test('chaîne parseFiche → applyPlaces → scenePhotoCounts → placeScenes → pickBackdrops : photos sans lieux gardée', async () => {
+  const { scenePhotoCounts, placeScenes } = await import('../scripts/lib/actu-enrich.mjs')
+  const { pickBackdrops } = await import('../scripts/lib/actu-backdrops.mjs')
+  const fiche = {
+    places: [{ name: 'Achtarak' }],
+    photos: [],
+    scenes: [
+      { template: 'keyNumber', factIds: ['f1'] },
+      { template: 'map', factIds: ['f2'], places: ['Achtarak'] },
+      { template: 'photos', factIds: ['f3'], places: [] },
+      { template: 'tally', factIds: ['f4'] },
+      { template: 'quote', factIds: ['f5'] },
+    ],
+  }
+  const places = [{ name: 'Achtarak', lat: 40.3, lon: 44.3, labels: {} }]
+  const { fiche: f, problems } = applyPlaces(fiche, places)
+  assert.deepEqual(problems, [])
+  assert.equal(f.scenes.length, 5)
+  const counts = scenePhotoCounts(f)
+  const placed = placeScenes(f, places, counts)
+  const bank = [{ file: 'actu-backdrops/politique/politique-01-a.jpg', theme: 'politique' }, { file: 'actu-backdrops/politique/politique-02-a.jpg', theme: 'politique' }, { file: 'actu-backdrops/politique/politique-03-a.jpg', theme: 'politique' }, { file: 'actu-backdrops/politique/politique-04-a.jpg', theme: 'politique' }]
+  const files = pickBackdrops({ scenes: placed.scenes, photoCounts: counts, theme: 'politique', bank })
+  assert.equal(placed.scenes[2].template, 'photos')
+  assert.ok(files[2], 'la scène photos sans lieux reçoit un fond illustré')
+  assert.equal(files[1], null)
+  // et une photos dont tous les lieux sont non résolus tombe toujours
+  const g = applyPlaces({ ...fiche, scenes: fiche.scenes.map((s, i) => (i === 2 ? { ...s, places: ['Inconnu'] } : s)) }, places)
+  assert.equal(g.fiche.scenes.length, 4)
+})

@@ -42,10 +42,15 @@ async function getEntities(ids, props, languages, pace, fetchImpl) {
 
 // Code ISO 3 (P298) : celui du pays lui-même, sinon celui de son pays (P17) ; absent si Wikidata ne le dit pas.
 // Le planisphère « situer » éclaire ce pays-là : jamais deviné depuis un nom.
-const isoOf = (e) => (e?.claims?.P298 ?? []).map((c) => c.mainsnak?.datavalue?.value).find((v) => /^[A-Z]{3}$/.test(v ?? ''))
+// Rangs Wikidata : les énoncés `deprecated` sont ignorés, `preferred` passe avant `normal`.
+const ranked = (e, p) => {
+  const all = (e?.claims?.[p] ?? []).filter((c) => c.rank !== 'deprecated')
+  return [...all.filter((c) => c.rank === 'preferred'), ...all.filter((c) => c.rank !== 'preferred')]
+}
+const isoOf = (e) => ranked(e, 'P298').map((c) => c.mainsnak?.datavalue?.value).find((v) => /^[A-Z]{3}$/.test(v ?? ''))
 async function iso3Of(chosen, isCountry, pace, fetchImpl) {
   if (isCountry) return isoOf(chosen)
-  const [q] = claimIds(chosen, 'P17')
+  const q = ranked(chosen, 'P17').map((c) => c.mainsnak?.datavalue?.value?.id).find(Boolean)
   if (!q) return undefined
   if (q === ARMENIA) return 'ARM'
   try {
@@ -118,7 +123,8 @@ export function applyPlaces(fiche, places) {
   const ok = new Set(places.map((p) => p.name))
   const scenes = []
   for (const s of fiche.scenes) {
-    if (!s.places) {
+    // Une scène sans lieux (photos sans lieu : elle recevra un fond illustré) passe telle quelle.
+    if (!s.places || (s.template === 'photos' && !s.places.length)) {
       scenes.push(s)
       continue
     }

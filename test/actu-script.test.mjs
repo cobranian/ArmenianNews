@@ -4,7 +4,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { RATE, MIN_S, MAX_S, scriptPrompt, parseScript, checkScript } from '../scripts/lib/actu-script.mjs'
+import { RATE, MIN_S, MAX_S, MAX_QUOTE, scriptPrompt, parseScript, checkScript } from '../scripts/lib/actu-script.mjs'
 
 const lire = n => readFileSync(new URL(`./fixtures/${n}`, import.meta.url), 'utf8')
 const fiche = JSON.parse(lire('actu-elections-fiche.json'))
@@ -237,4 +237,13 @@ test('parseScript lit quoteText ; scriptPrompt le demande pour les scènes quote
   const m = scriptPrompt(f, places, 'fr')
   assert.ok(m[0].content.includes('quoteText'))
   assert.ok(m[1].content.includes('quote'))
+})
+
+test('quoteText : plafonné à MAX_QUOTE caractères, limite dite au modèle', () => {
+  const ok = 'Le Contrat civil recueille la majorité à Achtarak. '.repeat(2).slice(0, MAX_QUOTE).trim()
+  let { f, s } = avecQuote('ru', ok)
+  assert.ok(!checkScript(s, f, places, 'fr').some(p => /trop long/.test(p)))
+  ;({ f, s } = avecQuote('ru', ok + ' Le Contrat civil recueille la majorité à Achtarak encore.'))
+  assert.ok(checkScript(s, f, places, 'fr').some(p => /scène 6.*quoteText trop long.*140/.test(p)))
+  assert.ok(scriptPrompt(f, places, 'fr')[0].content.includes(`${MAX_QUOTE} caractères au plus`))
 })

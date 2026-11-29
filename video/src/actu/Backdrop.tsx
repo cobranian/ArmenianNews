@@ -12,8 +12,8 @@ const Layer: React.FC<{ src: string; dur: number; seed: number }> = ({ src, dur,
   const dx = (seed % 2 ? 1 : -1) * 24 * p
   return (
     <AbsoluteFill style={{ opacity: o }}>
-      <Img src={src} style={{ width: '100%', height: '100%', objectFit: 'cover', scale: `${s}`, translate: `${dx}px 0` }} />
-      <AbsoluteFill style={{ background: 'linear-gradient(rgba(16,15,13,0.72), rgba(16,15,13,0.62) 30%, rgba(16,15,13,0.85) 58%, rgba(16,15,13,0.97))' }} />
+      <Img src={src} style={{ width: '100%', height: '100%', objectFit: 'cover', scale: `${s}`, translate: `${dx}px 0`, filter: 'blur(3px) saturate(0.85)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(rgba(16,15,13,0.78), rgba(16,15,13,0.80) 30%, rgba(16,15,13,0.88) 58%, rgba(16,15,13,0.97))' }} />
     </AbsoluteFill>
   )
 }

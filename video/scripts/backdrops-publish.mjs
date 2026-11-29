@@ -25,7 +25,7 @@ for (const k of keptFiles(choices)) {
 }
 const old = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : []
 mkdirSync(dirname(MANIFEST), { recursive: true })
-writeFileSync(MANIFEST, JSON.stringify(buildManifest(out, motifs, old, new Date().toISOString().slice(0, 10)), null, 1) + '\n')
+writeFileSync(MANIFEST, JSON.stringify(buildManifest(out, motifs, old, new Date().toISOString().slice(0, 10), { choices, published: (f) => existsSync(join(ROOT, 'public', f)) }), null, 1) + '\n')
 console.log(`${out.length} fond(s) publié(s) dans public/actu-backdrops/, manifeste réécrit.`)
 console.log("À lancer par Nareg (non exécuté ici) :")
 console.log(`gh release upload actu-fonds-1 ${out.map((k) => `video/public/${publishedPath(k)}`).join(' ')} --clobber`)

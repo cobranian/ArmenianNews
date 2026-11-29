@@ -109,3 +109,12 @@ test('usedToday : toutes les URL du groupe (articleUrls), même celles qu’aucu
   const u = usedToday([{ key: 'k1', fiche: { sources: [{ url: 'https://x/1' }], articleUrls: ['https://x/1', 'https://x/3'] } }])
   assert.deepEqual([...u.urls].sort(), ['https://x/1', 'https://x/3'])
 })
+
+test('candidates : lang suit la clé qui a fourni le texte (résumé de repli dans une autre langue)', () => {
+  const c = candidates({
+    'https://x/5': { title: 'T5', source: 'civilnet', lang: 'ru', rubric: 'monde', resumes: { fr: 'FR cinq' } },
+    'https://x/6': { title: 'T6', source: 'armenpress', lang: 'fr', rubric: 'monde', resumes: { fr: 'FR six', en: 'EN six' } },
+  })
+  assert.deepEqual(c.map(x => x.lang), ['fr', 'fr'])
+  assert.equal(c[0].text, 'FR cinq')
+})

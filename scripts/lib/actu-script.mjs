@@ -12,6 +12,7 @@ export const MIN_S = 35
 export const MAX_S = 75
 const MAX_EYEBROW = 28
 const MAX_TITLE = 60
+export const MAX_QUOTE = 140
 
 const LANG_NAME = { fr: 'français', de: 'allemand', it: 'italien', en: 'anglais', es: 'espagnol', hy: 'arménien', ru: 'russe' }
 const rate = lang => RATE[lang] ?? DEFAULT_RATE
@@ -63,7 +64,7 @@ export function scriptPrompt(fiche, places, lang) {
         `- Noms de lieux : exactement l'écriture donnée ci-dessous.\n` +
         `- Durée dite visée : ${MIN_S} à ${MAX_S} secondes, soit ${Math.round(MIN_S * rate(lang))} à ${Math.round(MAX_S * rate(lang))} caractères en tout.\n` +
         `- Par scène : spoken (la phrase dite), eyebrow (${MAX_EYEBROW} caractères au plus), title (${MAX_TITLE} au plus), labels (keyNumber 1 libellé, compare 2, tally autant que de valeurs, map et photos aucun).\n` +
-        `- Scène quote : l'extrait original est affiché par la vidéo ; « quoteText » = le fait cité, en ${nom}, fidèle et sans rien ajouter (une phrase) quand la scène porte [quoteText à écrire], chaîne vide quand elle porte [quoteText vide] ; chaîne vide pour toute autre scène. labels : aucun.\n` +
+        `- Scène quote : l'extrait original est affiché par la vidéo ; « quoteText » = le fait cité, en ${nom}, fidèle et sans rien ajouter (une phrase, ${MAX_QUOTE} caractères au plus) quand la scène porte [quoteText à écrire], chaîne vide quand elle porte [quoteText vide] ; chaîne vide pour toute autre scène. labels : aucun.\n` +
         `- outro : spoken (la phrase finale) et kicker (ligne du générique).\n` +
         `Réponds par UN objet JSON, sans autre texte : ${JSON.stringify(exemple)}`,
     },
@@ -135,6 +136,7 @@ export function checkScript(script, fiche, places, lang) {
       if (quoteEtrangere(fiche.scenes[i], fiche, lang) && !quoteText) problems.push(`${où} : quoteText vide, or l'extrait est dans une autre langue que la vidéo`)
       if (!quoteEtrangere(fiche.scenes[i], fiche, lang) && quoteText) problems.push(`${où} : quoteText doit être vide, l'extrait est dans la même langue que la vidéo`)
     } else if (quoteText) problems.push(`${où} : quoteText doit être vide hors d'une scène quote`)
+    if ([...quoteText].length > MAX_QUOTE) problems.push(`${où} : quoteText trop long (${[...quoteText].length} caractères, ${MAX_QUOTE} au plus)`)
     noter(où, quoteText, `${où} (quoteText)`)
   })
   const outro = script?.outro ?? { spoken: '', kicker: '' }

@@ -8,9 +8,11 @@ export function candidates(day) {
   const out = []
   for (const [url, e] of Object.entries(day ?? {})) {
     const r = e?.resumes ?? {}
-    const text = r[e?.lang] || Object.values(r).find(Boolean)
+    // `lang` suit la clé qui a fourni le texte : un résumé de repli est dans SA langue, pas celle de l'article.
+    const key = r[e?.lang] ? e.lang : Object.keys(r).find((k) => r[k])
+    const text = key && r[key]
     if (!text) continue
-    out.push({ id: `a${out.length + 1}`, url, source: e.source, lang: e.lang, rubric: e.rubric, title: e.title, text })
+    out.push({ id: `a${out.length + 1}`, url, source: e.source, lang: key, rubric: e.rubric, title: e.title, text })
   }
   return out
 }
