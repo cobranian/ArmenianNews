@@ -1,0 +1,109 @@
+// « L'actualité en vidéo » : les lieux de la fiche deviennent coordonnées + libellés des 7 langues
+// (Wikidata), et chaque lieu cherche sa photo libre (Commons, via P18). Aucune image IA, aucune
+// photo de presse. Le réseau passe par fetchImpl ; la pause entre appels est injectable (tests).
+import { getJson, api, fetchCommonsCandidates } from './culture-sources.mjs'
+
+const LANGS = ['fr', 'de', 'it', 'en', 'es', 'hy', 'ru']
+const SEARCH_LANGS = ['fr', 'en', 'hy'] // le nom de la fiche est un exonyme français (R6)
+const PAUSE_MS = 300 // Wikidata limite les rafales
+const ARMENIA = 'Q399'
+
+const realSleep = (ms) => new Promise((r) => setTimeout(r, ms))
+const fold = (s) =>
+  String(s ?? '')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+
+// Le premier appel part tout de suite, chacun des suivants après une pause.
+function paced(sleep = realSleep) {
+  let first = true
+  return async (fn) => {
+    if (!first) await sleep(PAUSE_MS)
+    first = false
+    return fn()
+  }
+}
+
+const claimIds = (e, p) => (e?.claims?.[p] ?? []).map((c) => c.mainsnak?.datavalue?.value?.id).filter(Boolean)
+
+async function getEntities(ids, props, languages, pace, fetchImpl) {
+  const j = await pace(() =>
+    getJson(
+      api('www.wikidata.org', { action: 'wbgetentities', ids: ids.join('|'), props, languages: languages.join('|') }),
+      fetchImpl,
+    ),
+  )
+  return j?.entities ?? {}
+}
+
+export async function resolvePlace({ name, province, country } = {}, fetchImpl = fetch, { sleep } = {}) {
+  const pace = paced(sleep)
+  for (const language of SEARCH_LANGS) {
+    const s = await pace(() =>
+      getJson(
+        api('www.wikidata.org', { action: 'wbsearchentities', search: name, language, uselang: language, type: 'item', limit: '7' }),
+        fetchImpl,
+      ),
+    )
+    const ids = (s?.search ?? []).map((r) => r.id)
+    if (!ids.length) continue
+    const ents = await getEntities(ids, 'labels|descriptions|claims', LANGS, pace, fetchImpl)
+    // Coordonnées exigées ; Arménie par défaut (un « country » explicite lève ce filtre).
+    const cands = ids
+      .map((id) => ents[id])
+      .filter((e) => e?.claims?.P625 && (country || claimIds(e, 'P17').includes(ARMENIA)))
+    if (!cands.length) continue
+    let chosen = cands[0]
+    if (province && cands.length > 1) {
+      const want = fold(province)
+      const parents = [...new Set(cands.flatMap((e) => claimIds(e, 'P131')))]
+      const pl = parents.length ? await getEntities(parents, 'labels', ['fr', 'en'], pace, fetchImpl) : {}
+      const hit = (e) =>
+        [
+          ...Object.values(e.descriptions ?? {}).map((d) => d.value),
+          ...claimIds(e, 'P131').flatMap((q) => Object.values(pl[q]?.labels ?? {}).map((l) => l.value)),
+        ].some((t) => fold(t).includes(want))
+      chosen = cands.find(hit)
+      if (!chosen) continue // homonymes sans la province : langue suivante, puis null
+    }
+    const v = (l) => chosen.labels?.[l]?.value
+    const labels = Object.fromEntries(LANGS.map((l) => [l, v(l) ?? v('en') ?? name]))
+    const c = chosen.claims.P625[0].mainsnak.datavalue.value
+    const image = chosen.claims.P18?.[0]?.mainsnak?.datavalue?.value
+    return { name, qid: chosen.id, lat: c.latitude, lon: c.longitude, labels, ...(image ? { image } : {}) }
+  }
+  return null
+}
+
+export async function photosFor(places, fetchImpl = fetch, { max = 4, sleep } = {}) {
+  const pace = paced(sleep)
+  const out = []
+  for (const p of places) {
+    if (out.length >= max) break
+    if (!p.image) continue
+    const found = await pace(() => fetchCommonsCandidates({ files: [p.image], limit: 3 }, fetchImpl))
+    const c = found.find((x) => !/^see above/i.test(x.author) && !/collage/i.test(x.file))
+    if (c) out.push({ place: p.name, file: c.file, thumbUrl: c.thumbUrl, author: c.author, license: c.license, commonsUrl: c.commonsUrl })
+  }
+  return out
+}
+
+// Retire des scènes les lieux non résolus ; une scène map/photos/compare privée de ses lieux tombe.
+export function applyPlaces(fiche, places) {
+  const ok = new Set(places.map((p) => p.name))
+  const scenes = []
+  for (const s of fiche.scenes) {
+    if (!s.places) {
+      scenes.push(s)
+      continue
+    }
+    const kept = s.places.filter((n) => ok.has(n))
+    if (s.template === 'compare' ? kept.length < 2 : !kept.length) continue
+    const next = { ...s, places: kept }
+    if (s.bubbles) next.bubbles = s.bubbles.filter((b) => ok.has(b.place))
+    scenes.push(next)
+  }
+  const problems = scenes.length < 5 ? ['trop peu de scènes après résolution des lieux'] : []
+  return { fiche: { ...fiche, places: (fiche.places ?? []).filter((p) => ok.has(p.name)), scenes }, problems }
+}

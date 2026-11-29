@@ -1,0 +1,146 @@
+// Garde : un lieu de la fiche devient (qid, coordonnées, libellés des 7 langues) sans jamais
+// confondre deux homonymes, et une photo Commons sans auteur propre ou en collage est écartée.
+// Aucun réseau : fetchImpl rend des réponses enregistrées.
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { resolvePlace, photosFor, applyPlaces } from '../scripts/lib/actu-enrich.mjs'
+
+const sleep = async () => {}
+const json = (o) => ({ ok: true, json: async () => o })
+const claim = (v) => [{ mainsnak: { datavalue: { value: v } } }]
+const item = (id) => claim({ id })
+const coord = { latitude: 40.1, longitude: 44.4 }
+const lab = (o) => Object.fromEntries(Object.entries(o).map(([l, v]) => [l, { language: l, value: v }]))
+
+const ENTITIES = {
+  Q138684251: { id: 'Q138684251', labels: lab({ fr: 'Baghramyan', en: 'Baghramyan', hy: 'Բաղրամյան' }), descriptions: lab({ en: 'municipality in Armavir Province' }), claims: { P625: claim(coord), P17: item('Q399'), P131: item('Q2') } },
+  Q2669970: { id: 'Q2669970', labels: lab({ fr: 'Baghramyan', en: 'Baghramyan' }), descriptions: lab({ en: 'village in Ararat Province' }), claims: { P625: claim(coord), P17: item('Q399'), P131: item('Q3') } },
+  Q1: { id: 'Q1', labels: lab({ fr: 'Kapan', en: 'Kapan', ru: 'Капан' }), descriptions: lab({ en: 'town' }), claims: { P625: claim(coord), P17: item('Q399'), P18: claim('Kapan collage.jpg') } },
+  Q9: { id: 'Q9', labels: lab({ fr: 'Parisot' }), descriptions: {}, claims: { P17: item('Q142') } },
+  Q2: { id: 'Q2', labels: lab({ en: 'Armavir Province', fr: 'Armavir' }) },
+  Q3: { id: 'Q3', labels: lab({ en: 'Ararat Province', fr: 'Ararat' }) },
+}
+const SEARCH = { Baghramyan: ['Q2669970', 'Q138684251'], Kapan: ['Q1'], Parisot: ['Q9'] }
+
+function fake(log = []) {
+  return async (url) => {
+    const u = new URL(String(url))
+    log.push(u)
+    const p = u.searchParams
+    if (p.get('action') === 'wbsearchentities') {
+      const ids = p.get('language') === 'fr' ? (SEARCH[p.get('search')] ?? []) : []
+      return json({ search: ids.map((id) => ({ id })) })
+    }
+    if (p.get('action') === 'wbgetentities') {
+      const ids = p.get('ids').split('|')
+      return json({ entities: Object.fromEntries(ids.map((i) => [i, ENTITIES[i]])) })
+    }
+    return json({ query: { pages: [] } })
+  }
+}
+
+test('Baghramyan + province Armavir choisit l’entité d’Armavir parmi deux homonymes', async () => {
+  const p = await resolvePlace({ name: 'Baghramyan', province: 'Armavir' }, fake(), { sleep })
+  assert.equal(p.qid, 'Q138684251')
+  assert.equal(p.lat, 40.1)
+  assert.equal(p.lon, 44.4)
+})
+
+test('province Ararat choisit l’autre', async () => {
+  const p = await resolvePlace({ name: 'Baghramyan', province: 'Ararat' }, fake(), { sleep })
+  assert.equal(p.qid, 'Q2669970')
+})
+
+test('libellés des 7 langues, repli en puis nom de la fiche', async () => {
+  const p = await resolvePlace({ name: 'Kapan' }, fake(), { sleep })
+  assert.deepEqual(Object.keys(p.labels).sort(), ['de', 'en', 'es', 'fr', 'hy', 'it', 'ru'])
+  assert.equal(p.labels.ru, 'Капан')
+  assert.equal(p.labels.de, 'Kapan') // repli sur en
+  assert.equal(p.image, 'Kapan collage.jpg')
+  const q = await resolvePlace({ name: 'Baghramyan', province: 'Ararat' }, fake(), { sleep })
+  assert.equal(q.labels.hy, 'Baghramyan') // ni hy ; repli sur en
+})
+
+test('nom introuvable, hors Arménie ou sans coordonnées → null', async () => {
+  assert.equal(await resolvePlace({ name: 'Introuvable' }, fake(), { sleep }), null)
+  assert.equal(await resolvePlace({ name: 'Parisot' }, fake(), { sleep }), null)
+})
+
+test('plusieurs homonymes dont aucun ne porte la province → null', async () => {
+  assert.equal(await resolvePlace({ name: 'Baghramyan', province: 'Syunik' }, fake(), { sleep }), null)
+})
+
+test('la recherche essaie fr puis en puis hy', async () => {
+  const log = []
+  await resolvePlace({ name: 'Introuvable' }, fake(log), { sleep })
+  const langs = log.filter((u) => u.searchParams.get('action') === 'wbsearchentities').map((u) => u.searchParams.get('language'))
+  assert.deepEqual(langs, ['fr', 'en', 'hy'])
+})
+
+test('pause entre appels', async () => {
+  let n = 0
+  await resolvePlace({ name: 'Kapan' }, fake(), { sleep: async () => { n++ } })
+  assert.ok(n >= 1)
+})
+
+const page = (title, author) => ({
+  title,
+  imageinfo: [{ thumburl: 'https://x/t.jpg', url: 'https://x/o.jpg', width: 2000, height: 1000, mime: 'image/jpeg', descriptionurl: 'https://commons/' + title, extmetadata: { Artist: { value: author }, LicenseShortName: { value: 'CC BY-SA 4.0' } } }],
+})
+
+test('photosFor écarte les collages et « See above »', async () => {
+  const places = [
+    { name: 'Kapan', image: 'Kapan collage.jpg' },
+    { name: 'Gyumri', image: 'Gyumri.jpg' },
+    { name: 'Vanadzor', image: 'Vanadzor.jpg' },
+    { name: 'Sans image' },
+  ]
+  const f = async (url) => {
+    const t = new URL(String(url)).searchParams.get('titles')
+    if (t.includes('collage')) return json({ query: { pages: [page('File:Kapan collage.jpg', 'Bob')] } })
+    if (t.includes('Gyumri')) return json({ query: { pages: [page('File:Gyumri.jpg', 'See above')] } })
+    return json({ query: { pages: [page('File:Vanadzor.jpg', 'Alice')] } })
+  }
+  const out = await photosFor(places, f, { sleep })
+  assert.equal(out.length, 1)
+  assert.equal(out[0].place, 'Vanadzor')
+  assert.equal(out[0].author, 'Alice')
+  assert.equal(out[0].license, 'CC BY-SA 4.0')
+  assert.ok(out[0].commonsUrl)
+})
+
+test('photosFor respecte max', async () => {
+  const places = ['A', 'B', 'C'].map((n) => ({ name: n, image: n + '.jpg' }))
+  const f = async (u) => json({ query: { pages: [page(new URL(String(u)).searchParams.get('titles'), 'Al')] } })
+  const out = await photosFor(places, f, { max: 2, sleep })
+  assert.equal(out.length, 2)
+})
+
+const scene = (template, extra = {}) => ({ template, factIds: ['f1'], ...extra })
+const PL = (n) => ({ name: n, qid: 'Q' + n, lat: 1, lon: 2, labels: {} })
+const fiche = (scenes) => ({ title: 'T', places: [{ name: 'A' }, { name: 'B' }], scenes })
+
+test('applyPlaces supprime une scène photos sans lieu, retire les lieux non résolus', () => {
+  const f = fiche([
+    scene('keyNumber', { value: '1' }),
+    scene('map', { places: ['A', 'B'], bubbles: [{ place: 'A', value: '1' }, { place: 'B', value: '2' }] }),
+    scene('photos', { places: ['B'] }),
+    scene('tally', { values: ['1', '2'] }),
+    scene('compare', { values: ['1', '2'], places: ['A', 'B'] }),
+    scene('keyNumber', { value: '3' }),
+  ])
+  const { fiche: out, problems } = applyPlaces(f, [PL('A')])
+  assert.deepEqual(out.scenes.map((s) => s.template), ['keyNumber', 'map', 'tally', 'keyNumber'])
+  assert.deepEqual(out.scenes[1].places, ['A'])
+  assert.deepEqual(out.scenes[1].bubbles, [{ place: 'A', value: '1' }])
+  assert.equal(problems.length, 1)
+  assert.match(problems[0], /trop peu de scènes après résolution des lieux/)
+  assert.equal(f.scenes.length, 6) // entrée intacte
+})
+
+test('applyPlaces : tout résolu, aucun problème', () => {
+  const f = fiche([scene('keyNumber', { value: '1' }), scene('map', { places: ['A'] }), scene('photos', { places: ['A'] }), scene('tally', { values: ['1', '2'] }), scene('compare', { values: ['1', '2'], places: ['A', 'B'] })])
+  const { problems, fiche: out } = applyPlaces(f, [PL('A'), PL('B')])
+  assert.deepEqual(problems, [])
+  assert.equal(out.scenes.length, 5)
+})
