@@ -20,6 +20,7 @@
     "culture:backfill": "node --env-file-if-exists=.env scripts/culture-backfill.mjs",
     "culture:check": "node scripts/culture-check.mjs",
     "culture:status": "node scripts/culture-status.mjs",
+    "actu:edition": "node scripts/actu-edition.mjs",
     "scrape": "node --env-file-if-exists=.env scripts/scrape.mjs",
     "brief": "node scripts/brief.mjs",
     "ig-scrape": "node scripts/ig-scrape.mjs",

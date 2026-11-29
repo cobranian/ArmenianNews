@@ -1,0 +1,175 @@
+/**
+ * « L'actualité en vidéo » : l'édition du jour, en local.
+ *
+ *   node scripts/actu-edition.mjs --date 2026-11-29 [--lang fr,en] [--max 10] [--dry]
+ *
+ * Pour chaque sujet retenu : video/public/actu-data/<date>/<key>/{fiche.json, script.<lang>.json, photos/<n>.jpg}
+ * (ignoré par git). Chaque refus : « ✗ actu-video/<lang> : <key> — <raison> » (lang * = tout le sujet).
+ * Clés : GEMINI_API_KEY / OPENROUTER_API_KEY, depuis l'environnement ou le .env de la racine.
+ */
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics } from './lib/actu-topics.mjs'
+import { fichePrompt, parseFiche, sceneStructureProblems } from './lib/actu-fiche.mjs'
+import { resolvePlace, photosFor, applyPlaces } from './lib/actu-enrich.mjs'
+import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
+import { chatResilient } from './lib/culture-llm.mjs'
+import { downloadImage } from './lib/culture-sources.mjs'
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+try {
+  process.loadEnvFile(path.join(root, '.env'))
+} catch {
+  // pas de .env : l'environnement suffit
+}
+
+const args = process.argv.slice(2)
+const opt = (n, d) => (args.includes(`--${n}`) ? args[args.indexOf(`--${n}`) + 1] : d)
+const date = opt('date', new Date().toISOString().slice(0, 10))
+const langs = opt('lang', 'fr').split(',').map(s => s.trim()).filter(Boolean)
+const max = Number(opt('max', 10))
+const dry = args.includes('--dry')
+
+const sticky = {}
+let written = 0
+let refused = 0
+const refuse = (lang, key, why) => {
+  refused++
+  console.log(`✗ actu-video/${lang} : ${key} — ${why}`)
+}
+const ask = async (messages, temperature = 0.2) => (await chatResilient({ messages, temperature, sticky })).text
+const errMsg = e => String(e?.message ?? e).split('\n')[0].slice(0, 200)
+
+const day = JSON.parse(await readFile(path.join(root, 'src/data/article-resumes', `${date}.json`), 'utf-8'))
+const outDay = path.join(root, 'video/public/actu-data', date)
+
+// Libellés déjà traités ce jour-là.
+const done = []
+try {
+  for (const d of await readdir(outDay)) {
+    try {
+      done.push(JSON.parse(await readFile(path.join(outDay, d, 'fiche.json'), 'utf-8')).label)
+    } catch {
+      // dossier sans fiche
+    }
+  }
+} catch {
+  // rien encore
+}
+
+const cands = candidates(day)
+console.log(`actu-video : ${cands.length} candidat(s) le ${date}, ${done.length} sujet(s) déjà traité(s)`)
+let clusters
+try {
+  clusters = parseClusters(await ask(clusterPrompt(cands, done.filter(Boolean))), cands)
+} catch (e) {
+  console.log(`✗ actu-video/* : regroupement — ${errMsg(e)}`)
+  process.exit(1)
+}
+const topics = rankTopics(dedupeClusters(clusters), cands, { max })
+console.log(`actu-video : ${topics.length} sujet(s) retenu(s)`)
+for (const t of topics) {
+  const nSrc = new Set(t.articles.map(a => a.source)).size
+  console.log(`  - ${t.key} [${t.rubric}] ${t.label} (${t.articles.length} articles, ${nSrc} sources)`)
+}
+if (dry) process.exit(0)
+
+for (const topic of topics) {
+  try {
+    await doTopic(topic)
+  } catch (e) {
+    refuse('*', topic.key, errMsg(e))
+  }
+}
+
+async function doTopic(topic) {
+  // 1. fiche (un second essai si elle est refusée)
+  let fiche = null
+  let problems = []
+  for (let essai = 0; essai < 2 && !fiche; essai++) {
+    ;({ fiche, problems } = parseFiche(await ask(fichePrompt(topic)), topic))
+  }
+  if (!fiche) return refuse('*', topic.key, `fiche refusée : ${problems.slice(0, 4).join(' ; ')}`)
+
+  // 2. lieux
+  const places = []
+  for (const p of fiche.places) {
+    try {
+      const r = await resolvePlace(p, fetch)
+      if (r) places.push(r)
+      else console.log(`  (lieu non résolu : ${p.name})`)
+    } catch (e) {
+      console.log(`  (lieu ${p.name} : ${errMsg(e)})`)
+    }
+  }
+  const applied = applyPlaces(fiche, places)
+  fiche = applied.fiche
+  const bad = [...applied.problems, ...sceneStructureProblems(fiche.scenes)]
+  if (bad.length) return refuse('*', topic.key, `fiche sans lieux valides : ${[...new Set(bad)].join(' ; ')}`)
+
+  // 3. photos des lieux des scènes « photos »
+  const photoPlaces = [...new Set(fiche.scenes.filter(s => s.template === 'photos').flatMap(s => s.places ?? []))]
+    .map(n => places.find(p => p.name === n))
+    .filter(Boolean)
+  const dir = path.join(outDay, topic.key)
+  const photos = []
+  let found = []
+  try {
+    found = await photosFor(photoPlaces, fetch, { max: 4 })
+  } catch (e) {
+    console.log(`  (photos ${topic.key} : ${errMsg(e)})`)
+  }
+  for (const ph of found) {
+    try {
+      const buf = await downloadImage(ph.thumbUrl, fetch)
+      const n = photos.length + 1
+      await mkdir(path.join(dir, 'photos'), { recursive: true })
+      await writeFile(path.join(dir, 'photos', `${n}.jpg`), buf)
+      photos.push({ ...ph, src: `photos/${n}.jpg` })
+    } catch (e) {
+      console.log(`  (photo ${ph.place} : ${errMsg(e)})`)
+    }
+  }
+  // une scène « photos » sans aucune photo téléchargée tombe
+  const withPhoto = new Set(photos.map(p => p.place))
+  fiche = {
+    ...fiche,
+    scenes: fiche.scenes.filter(s => s.template !== 'photos' || (s.places ?? []).some(n => withPhoto.has(n))),
+  }
+  const after = sceneStructureProblems(fiche.scenes)
+  if (after.length) return refuse('*', topic.key, `sans photos : ${after.join(' ; ')}`)
+
+  // 4. scripts
+  const scripts = {}
+  for (const lang of langs) {
+    try {
+      let script = null
+      let probs = []
+      for (let essai = 0; essai < 2; essai++) {
+        script = parseScript(await ask(scriptPrompt(fiche, places, lang), 0.4), fiche, lang)
+        probs = script ? checkScript(script, fiche, places, lang) : ['réponse illisible']
+        if (!probs.length) break
+      }
+      if (probs.length) refuse(lang, topic.key, probs.slice(0, 4).join(' ; '))
+      else scripts[lang] = script
+    } catch (e) {
+      refuse(lang, topic.key, errMsg(e))
+    }
+  }
+  if (!Object.keys(scripts).length) return // rien d'écrit : tout est déjà refusé
+
+  await mkdir(dir, { recursive: true })
+  await writeFile(
+    path.join(dir, 'fiche.json'),
+    JSON.stringify({ ...fiche, label: topic.label, date, places, photos }, null, 2) + '\n',
+  )
+  for (const [lang, s] of Object.entries(scripts)) {
+    await writeFile(path.join(dir, `script.${lang}.json`), JSON.stringify(s, null, 2) + '\n')
+    written++
+  }
+  console.log(`✓ actu-video : ${topic.key} (${Object.keys(scripts).join(', ')}, ${photos.length} photo(s))`)
+}
+
+console.log(`actu-video : ${written} sujet(s) × langue(s) écrit(s), ${refused} refusé(s)`)
+process.exit(written ? 0 : 1)

@@ -140,3 +140,12 @@ test('fichePrompt : candidats, règles, exemple', () => {
   assert.match(m[0].content, /EXACTEMENT/)
   assert.match(m[0].content, /chiffres/)
 })
+
+test('sceneStructureProblems : 5 à 9 scènes, accroche keyNumber | compare | map', async () => {
+  const { sceneStructureProblems } = await import('../scripts/lib/actu-fiche.mjs')
+  const mk = (...t) => t.map(template => ({ template }))
+  assert.deepEqual(sceneStructureProblems(mk('map', 'tally', 'tally', 'photos', 'tally')), [])
+  assert.equal(sceneStructureProblems(mk('map', 'tally', 'tally', 'photos')).length, 1)
+  assert.equal(sceneStructureProblems(mk('photos', 'tally', 'tally', 'photos', 'tally')).length, 1)
+  assert.equal(sceneStructureProblems(undefined).length, 1)
+})

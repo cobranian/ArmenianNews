@@ -76,6 +76,17 @@ function mentions(text, name) {
   return new RegExp(`(?<![\\p{L}\\p{N}])${esc}(?![\\p{L}\\p{N}])`, 'u').test(fold(text))
 }
 
+/** Contrôle de structure seul (nombre de scènes, accroche) : resservi après applyPlaces. */
+export function sceneStructureProblems(scenes) {
+  const problems = []
+  const sc = Array.isArray(scenes) ? scenes : []
+  if (sc.length < 5 || sc.length > 9) problems.push(`${sc.length} scènes (5 à 9 attendues)`)
+  if (sc[0] && !['keyNumber', 'compare', 'map'].includes(sc[0].template)) {
+    problems.push(`la 1re scène est « ${sc[0].template} » : l'accroche doit être keyNumber, compare ou map`)
+  }
+  return problems
+}
+
 const arr = x => (Array.isArray(x) ? x : [])
 const str = x => (typeof x === 'string' ? x : '')
 
@@ -141,10 +152,7 @@ export function parseFiche(reply, topic) {
   if (withSignal < 3) problems.push(`seulement ${withSignal} fait(s) avec un nombre ou un lieu (3 au moins)`)
 
   const scenes = arr(data.scenes)
-  if (scenes.length < 5 || scenes.length > 9) problems.push(`${scenes.length} scènes (5 à 9 attendues)`)
-  if (scenes[0] && !['keyNumber', 'compare', 'map'].includes(scenes[0].template)) {
-    problems.push(`la 1re scène est « ${scenes[0].template} » : l'accroche doit être keyNumber, compare ou map`)
-  }
+  problems.push(...sceneStructureProblems(scenes))
 
   // Chaque nombre de v doit être couvert (une des lectures d'un nombre ambigu suffit).
   const checkValue = (label, v, nums) => {

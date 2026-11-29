@@ -78,3 +78,13 @@ test('clusterPrompt : contient les ids, les libellés déjà faits, le format', 
   for (const x of c) assert.ok(user.includes(x.id))
   assert.match(m.map(x => x.content).join('\n'), /"clusters"/)
 })
+
+test('dedupeClusters : un article réclamé deux fois ne reste que dans le premier groupe', async () => {
+  const { dedupeClusters } = await import('../scripts/lib/actu-topics.mjs')
+  const r = dedupeClusters([
+    { ids: ['a1', 'a2'], label: 'A' },
+    { ids: ['a2', 'a3'], label: 'B' },
+    { ids: ['a1'], label: 'C' },
+  ])
+  assert.deepEqual(r, [{ ids: ['a1', 'a2'], label: 'A' }, { ids: ['a3'], label: 'B' }])
+})

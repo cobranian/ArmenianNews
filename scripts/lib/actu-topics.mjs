@@ -96,3 +96,15 @@ export function rankTopics(clusters, cands, { max = 10, perRubric = 3 } = {}) {
   }
   return out
 }
+
+/** Un article réclamé par deux groupes ne nourrit qu'UN sujet : le premier groupe l'emporte ; un groupe vidé tombe. */
+export function dedupeClusters(clusters) {
+  const seen = new Set()
+  const out = []
+  for (const cl of clusters) {
+    const ids = cl.ids.filter(i => !seen.has(i))
+    for (const i of ids) seen.add(i)
+    if (ids.length) out.push({ ...cl, ids })
+  }
+  return out
+}
