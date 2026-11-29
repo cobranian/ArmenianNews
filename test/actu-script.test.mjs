@@ -60,6 +60,27 @@ test('R8 : un nombre en lettres est refusé dans chaque champ', () => {
   assert.ok(checkScript(s, fiche, places, 'fr').some(x => x.startsWith('scène 2 : nombre en lettres « Quinze »')))
 })
 
+test('R10 : nombre ambigu refusé en fr/de/it/es, pas en en/ru/hy', () => {
+  const avec = (lang, texte) => {
+    const s = fr()
+    s.lang = lang
+    s.scenes[0].spoken = texte
+    return checkScript(s, fiche, places, lang)
+  }
+  const amb = p => p.filter(x => /nombre ambigu/.test(x))
+  const p = avec('fr', 'En Arménie, 233,494 citoyens votent aujourd’hui pour leurs élus locaux.')
+  assert.ok(p.some(x => x.startsWith('scène 1 : nombre ambigu « 233,494 » — écrire 233 494 (espace) ou 1,9 (décimale courte)')), JSON.stringify(p))
+  assert.deepEqual(amb(avec('fr', '233 494 citoyens votent aujourd’hui.')), [])
+  assert.deepEqual(amb(avec('fr', '1,5 million de drams.')), [])
+  assert.deepEqual(amb(avec('en', '233,494 voters')), [])
+  for (const l of ['de', 'it', 'es']) assert.equal(amb(avec(l, '233,494 x')).length, 1, l)
+  const t = fr()
+  t.scenes[2].title = '12.000'
+  t.outro.kicker = '1,973'
+  const q = amb(checkScript(t, fiche, places, 'fr'))
+  assert.equal(q.length, 2, JSON.stringify(q))
+})
+
 test('un nombre absent de la fiche est cité', () => {
   const s = fr()
   s.scenes[0].spoken = s.scenes[0].spoken.replace('233 494', '233 495')

@@ -67,3 +67,8 @@ test('R8 bis : quatre-vingts et « 3 cents » sont des nombres en lettres', asyn
   assert.deepEqual(numberWords('3 cents électeurs', 'fr'), ['cents'])
   assert.deepEqual(numberWords('3 millions', 'fr'), [])
 })
+test('R10 : ambiguousNumbers', async () => {
+  const { ambiguousNumbers } = await import('../scripts/lib/actu-numbers.mjs')
+  assert.deepEqual(ambiguousNumbers('233,494 citoyens, 12.000 et 1,973'), ['233,494', '12.000', '1,973'])
+  assert.deepEqual(ambiguousNumbers('233 494 et 1,5 million et 1.234.567 et 3,14'), [])
+})

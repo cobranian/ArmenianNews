@@ -29,6 +29,13 @@ export function numbersIn(text) {
   return out
 }
 
+/** Nombres AMBIGUS (un seul groupe `\d{1,3}[.,]\d{3}` : « 233,494 », « 12.000 »), tels qu'écrits — milliers ou décimale ? */
+export function ambiguousNumbers(text) {
+  const out = []
+  for (const m of String(text ?? '').matchAll(RE)) if (m[1] && readings(m).length === 2) out.push(m[0])
+  return out
+}
+
 /** Les nombres de `text`, tels qu'écrits, dont AUCUNE lecture n'est dans `backed` (chaque nombre doit être couvert). */
 export function unbackedNumbers(text, backed) {
   const out = []

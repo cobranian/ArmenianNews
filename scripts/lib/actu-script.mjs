@@ -1,7 +1,7 @@
 // Le texte d'UNE langue de « L'actualité en vidéo » : prompt, lecture de la réponse, contrôles.
 // Rien n'est relu par un humain avant publication : checkScript est la dernière garde. Logique pure, aucun réseau.
 // Aucun nombre dit ou affiché qui ne soit dans la fiche ; aucun alphabet de travers ; durée tenue.
-import { numberWords, numbersIn, unbackedNumbers } from './actu-numbers.mjs'
+import { ambiguousNumbers, numberWords, numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 import { translationScriptProblem } from './brief-script.mjs'
 
 // Débit de la voix, en caractères (espaces compris) par seconde.
@@ -100,6 +100,9 @@ export function checkScript(script, fiche, places, lang) {
   const backed = new Set()
   for (const f of fiche.facts) for (const n of numbersIn(f.text)) backed.add(n)
   const noter = (où, texte, champ = où) => {
+    if (['fr', 'de', 'it', 'es'].includes(lang)) {
+      for (const n of ambiguousNumbers(texte)) problems.push(`${où} : nombre ambigu « ${n} » — écrire 233 494 (espace) ou 1,9 (décimale courte)`)
+    }
     for (const w of numberWords(texte, lang)) problems.push(`${où} : nombre en lettres « ${w} » — écrire en chiffres`)
     for (const n of unbackedNumbers(texte, backed)) problems.push(`${champ} : le nombre « ${n} » n'est dans aucun fait de la fiche`)
   }
