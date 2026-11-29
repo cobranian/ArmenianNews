@@ -36,7 +36,7 @@ export const CULTURE_STRINGS = {
     // La page « Vidéos » de Culture (CULTURE_VIDEOS_SLUGS) et son entrée dans la barre.
     videos: 'Vidéos',
     // Le bouton de la suite des cartes (index et rubriques), comme news.more.
-    more: 'Afficher plus',
+    more: 'Afficher plus de contenus',
     // Mention portée sous le titre d'une traduction que personne ne relit
     // (de, it). Vide ailleurs : la page ne l'affiche pas.
     translatedFrom: '',
@@ -72,7 +72,7 @@ export const CULTURE_STRINGS = {
     rubric_cinema: 'Kino',
     rubric_traditions: 'Traditionen',
     videos: 'Videos',
-    more: 'Mehr anzeigen',
+    more: 'Weitere Inhalte anzeigen',
     translatedFrom: 'Aus dem Französischen übersetzt',
   },
   it: {
@@ -104,7 +104,7 @@ export const CULTURE_STRINGS = {
     rubric_cinema: 'Cinema',
     rubric_traditions: 'Tradizioni',
     videos: 'Video',
-    more: 'Mostra altro',
+    more: 'Mostra altri contenuti',
     translatedFrom: 'Tradotto dal francese',
   },
   en: {
@@ -136,7 +136,7 @@ export const CULTURE_STRINGS = {
     rubric_cinema: 'Cinema',
     rubric_traditions: 'Traditions',
     videos: 'Videos',
-    more: 'Show more',
+    more: 'Show more content',
     translatedFrom: '',
   },
   hy: {
@@ -168,7 +168,7 @@ export const CULTURE_STRINGS = {
     rubric_cinema: 'Կինո',
     rubric_traditions: 'Ավանդույթներ',
     videos: 'Տեսանյութեր',
-    more: 'Ցույց տալ ավելին',
+    more: 'Ցուցադրել ավելի շատ նյութեր',
     translatedFrom: '',
   },
   ru: {
@@ -200,7 +200,7 @@ export const CULTURE_STRINGS = {
     rubric_cinema: 'Кино',
     rubric_traditions: 'Традиции',
     videos: 'Видео',
-    more: 'Показать ещё',
+    more: 'Показать больше материалов',
     translatedFrom: '',
   },
   es: {
@@ -232,7 +232,7 @@ export const CULTURE_STRINGS = {
     rubric_cinema: 'Cine',
     rubric_traditions: 'Tradiciones',
     videos: 'Vídeos',
-    more: 'Mostrar más',
+    more: 'Mostrar más contenidos',
     translatedFrom: '',
   },
 }

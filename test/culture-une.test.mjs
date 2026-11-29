@@ -62,7 +62,7 @@ test('index : barre, puis la une (grande carte + cinq), puis la suite — six vi
   assert.deepEqual(got.slice(0, 12).map(([, h]) => h), Array(12).fill(false))
   assert.equal((html.match(/une__card--lead/g) || []).length, 1, 'une seule grande carte')
   assert.ok(main.indexOf('une__card--lead') < main.indexOf('class="newsmore"'))
-  assert.match(html, /<button type="button" class="newsmore__btn" data-more-btn="">Afficher plus<\/button>/)
+  assert.match(html, /<button type="button" class="newsmore__btn" data-more-btn="">Afficher plus de contenus<\/button>/)
   // La rubrique Culture en abricot (.une__rubric), et l'image de l'article.
   assert.match(html, /<span class="une__rubric">Musique<\/span>/)
   assert.ok(html.includes('src="/culture/a0/image.webp"'))

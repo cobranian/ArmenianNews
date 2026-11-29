@@ -5988,7 +5988,11 @@ html:lang(hy) .rubricbar__list li::before {
 .newsmore__actions {
   display: flex;
   justify-content: center;
-  margin: clamp(20px, 3vw, 32px) 0 0;
+  /* Bande propre au bouton : même espace au-dessus (dernière carte) et
+     au-dessous (pied de page) — en padding, que rien ne fusionne ni ne
+     rogne. Le bouton ne doit jamais toucher le filet du pied. */
+  margin: 0;
+  padding: clamp(40px, 6vw, 72px) 0;
 }
 .newsmore__btn {
   min-height: 44px;
