@@ -2,7 +2,9 @@
 //   node video/scripts/backdrops-generate.mjs [--theme t] [--max n] [--dry]
 // Reprenable : un candidat déjà sur disque n'est jamais refait, et spend.json (dépense cumulée)
 // est incrémenté après CHAQUE image écrite. Une réponse sans image : `✗ <nom>`, non comptée.
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { STYLE, PRICE_USD, CAP_USD, MODEL, plannedJobs, affordable } from './backdrops-lib.mjs'
@@ -29,7 +31,17 @@ async function generate(key, motif) {
   const j = await res.json().catch(() => ({}))
   if (!res.ok) return { error: `HTTP ${res.status} ${JSON.stringify(j).slice(0, 160)}` }
   const p = (j.candidates?.[0]?.content?.parts ?? []).find((x) => x.inlineData)
-  return p ? { data: Buffer.from(p.inlineData.data, 'base64') } : { error: "pas d'image" }
+  // 200 sans image : facturée quand même, d'où `billed`.
+  return p ? { data: Buffer.from(p.inlineData.data, 'base64'), mime: p.inlineData.mimeType } : { error: "pas d'image", billed: true }
+}
+
+/** Les noms restent en .jpeg : un PNG renvoyé est converti avant d'être écrit. */
+function toJpeg(data, mime) {
+  if (!/png/i.test(mime ?? '')) return data
+  const tmp = join(tmpdir(), `fond-${process.pid}-${Math.random().toString(36).slice(2)}`)
+  writeFileSync(tmp + '.png', data)
+  try { execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp + '.png', '-q:v', '2', tmp + '.jpeg']); return readFileSync(tmp + '.jpeg') }
+  finally { rmSync(tmp + '.png', { force: true }); rmSync(tmp + '.jpeg', { force: true }) }
 }
 
 const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined }
@@ -58,10 +70,17 @@ async function worker() {
   while (next < todo.length) {
     const job = todo[next++]
     const r = await generate(key, job.motif).catch((e) => ({ error: e.message }))
+    if (r.billed) {
+      spend.usd = Math.round((spend.usd + PRICE_USD) * 1e6) / 1e6
+      spend.billedEmpty = (spend.billedEmpty ?? 0) + 1
+      writeFileSync(SPEND, JSON.stringify(spend))
+      console.log(`✗ ${job.name} : réponse sans image (comptée)`)
+      continue
+    }
     if (r.error) { console.log(`✗ ${job.name} (${r.error})`); continue }
     const dir = join(DIR, 'candidates', job.theme)
     mkdirSync(dir, { recursive: true })
-    writeFileSync(join(dir, job.name), r.data)
+    writeFileSync(join(dir, job.name), toJpeg(r.data, r.mime))
     spend.usd = Math.round((spend.usd + PRICE_USD) * 1e6) / 1e6
     spend.images += 1
     writeFileSync(SPEND, JSON.stringify(spend))

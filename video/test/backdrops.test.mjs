@@ -79,3 +79,10 @@ test('fetchBackdrops : saute le présent, un échec ne coupe pas la suite', asyn
   assert.match(logs[0], /^✗ fond a-02-a\.jpg/)
   assert.ok(urls[0].startsWith('https://github.com/cobranian/ArmenianNews/releases/download/actu-fonds-1/'))
 })
+
+test('motifs.json : aucune scène répétée entre thèmes (unicité globale, casse ignorée)', () => {
+  const all = Object.values(motifs).flat().map((m) => m.motif.toLowerCase())
+  assert.equal(new Set(all).size, all.length)
+  assert.equal(all.filter((m) => /ballot box/.test(m)).length, 1)
+  assert.ok(all.every((m) => !/\ba goalkeeper gloves\b/.test(m)))
+})
