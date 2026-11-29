@@ -88,3 +88,18 @@ test('dedupeClusters : un article réclamé deux fois ne reste que dans le premi
   ])
   assert.deepEqual(r, [{ ids: ['a1', 'a2'], label: 'A' }, { ids: ['a3'], label: 'B' }])
 })
+
+test('clusterPrompt : les mises à jour d\'un événement forment un seul groupe, suites des sujets faits exclues', () => {
+  const sys = clusterPrompt(candidates(day), ['X'])[0].content
+  assert.match(sys, /mises à jour successives d'UN événement forment UN SEUL groupe/)
+  assert.match(sys, /par événement, jamais par angle/)
+  assert.match(sys, /exclut aussi ses suites/)
+})
+
+test('usedToday / withoutUsed : URLs des fiches du jour retirées des candidats, clés réservées', async () => {
+  const { usedToday, withoutUsed } = await import('../scripts/lib/actu-topics.mjs')
+  const u = usedToday([{ key: 'k1', fiche: { sources: [{ url: 'https://x/1' }] } }, { key: 'k2', fiche: {} }])
+  assert.deepEqual([...u.keys], ['k1', 'k2'])
+  assert.deepEqual([...u.urls], ['https://x/1'])
+  assert.deepEqual(withoutUsed(candidates(day), u.urls).map(c => c.url), ['https://x/2'])
+})

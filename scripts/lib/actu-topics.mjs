@@ -23,6 +23,8 @@ export function clusterPrompt(cands, done = []) {
       role: 'system',
       content:
         'Tu regroupes des articles de presse qui décrivent le MÊME fait, le même jour. ' +
+        "Les mises à jour successives d'UN événement forment UN SEUL groupe : ouverture, décomptes horaires, participation, incidents, résultats, réactions — regroupe par événement, jamais par angle. " +
+        "Un événement déjà traité aujourd'hui (libellés ci-dessous) exclut aussi ses suites. " +
         "Un article peut n'appartenir à aucun groupe. N'invente aucun id : n'utilise que ceux de la liste. " +
         'Donne à chaque groupe un libellé court et factuel, en français. ' +
         'Réponds uniquement par du JSON : {"clusters":[{"ids":["a1","a7"],"label":"…"}]}',
@@ -107,4 +109,20 @@ export function dedupeClusters(clusters) {
     if (ids.length) out.push({ ...cl, ids })
   }
   return out
+}
+
+/** Fiches du jour déjà écrites → { urls, keys } (sources utilisées, dossiers pris). Pur : l'appelant lit les fichiers. */
+export function usedToday(entries) {
+  const urls = new Set()
+  const keys = new Set()
+  for (const { key, fiche } of entries) {
+    if (key) keys.add(key)
+    for (const s of fiche?.sources ?? []) if (s?.url) urls.add(s.url)
+  }
+  return { urls, keys }
+}
+
+/** Candidats privés des articles déjà utilisés (les ids sont conservés tels quels). */
+export function withoutUsed(cands, urls) {
+  return cands.filter(c => !urls.has(c.url))
 }

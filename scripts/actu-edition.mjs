@@ -10,7 +10,7 @@
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics } from './lib/actu-topics.mjs'
+import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, usedToday, withoutUsed } from './lib/actu-topics.mjs'
 import { fichePrompt, parseFiche, sceneStructureProblems } from './lib/actu-fiche.mjs'
 import { resolvePlace, photosFor, applyPlaces } from './lib/actu-enrich.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
@@ -46,10 +46,13 @@ const outDay = path.join(root, 'video/public/actu-data', date)
 
 // Libellés déjà traités ce jour-là.
 const done = []
+const entries = []
 try {
   for (const d of await readdir(outDay)) {
     try {
-      done.push(JSON.parse(await readFile(path.join(outDay, d, 'fiche.json'), 'utf-8')).label)
+      const fiche = JSON.parse(await readFile(path.join(outDay, d, 'fiche.json'), 'utf-8'))
+      entries.push({ key: d, fiche })
+      done.push(fiche.label)
     } catch {
       // dossier sans fiche
     }
@@ -57,9 +60,11 @@ try {
 } catch {
   // rien encore
 }
+const used = usedToday(entries)
 
-const cands = candidates(day)
-console.log(`actu-video : ${cands.length} candidat(s) le ${date}, ${done.length} sujet(s) déjà traité(s)`)
+const all = candidates(day)
+const cands = withoutUsed(all, used.urls)
+console.log(`actu-video : ${cands.length} candidat(s) le ${date} (${all.length - cands.length} déjà utilisé(s)), ${done.length} sujet(s) déjà traité(s)`)
 let clusters
 try {
   clusters = parseClusters(await ask(clusterPrompt(cands, done.filter(Boolean))), cands)
@@ -67,7 +72,11 @@ try {
   console.log(`✗ actu-video/* : regroupement — ${errMsg(e)}`)
   process.exit(1)
 }
-const topics = rankTopics(dedupeClusters(clusters), cands, { max })
+const topics = []
+for (const t of rankTopics(dedupeClusters(clusters), cands, { max })) {
+  if (used.keys.has(t.key)) refuse('*', t.key, "déjà traité aujourd'hui")
+  else topics.push(t)
+}
 console.log(`actu-video : ${topics.length} sujet(s) retenu(s)`)
 for (const t of topics) {
   const nSrc = new Set(t.articles.map(a => a.source)).size
