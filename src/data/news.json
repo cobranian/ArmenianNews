@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:23:33.241Z",
+  "generatedAt": "2026-11-29T19:23:32.494Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1075,6 +1075,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Վարչապետի հարցազրույցը Հանրային հեռուստաընկերությանը",
+            "url": "https://hy.armradio.am/archives/773610",
+            "date": "2026-11-29T19:14:52.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/13A2500-768x512.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "«Հանձնառությունից դեպի գործողություն». Ֆրանսիայի Սենատում քննարկվել է Հայաստան–Ֆրանսիա–Սփյուռք եռակողմ գործակցությունը",
             "url": "https://hy.armradio.am/archives/773568",
             "date": "2026-11-29T12:13:15.000Z",
@@ -1136,19 +1143,26 @@
             "date": "2026-11-26T15:40:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/11/MHM0167491-768x514.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Հայաստանը կդիմի ԵԱՏՄ դատարան, բայց ՌԴ հետ կշփվի բարեկամաբար․ Մոսկվայում կքննարկվի նաև TRIPP–ը",
-            "url": "https://hy.armradio.am/archives/773180",
-            "date": "2026-11-26T14:57:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-TRIPP-%D0%B3%D0%B5%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%80%D0%B8%D1%81%D0%BA%D0%B8-%D0%B8-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5-%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B8-1024x576-1-768x432-1-300x169.jpg",
-            "category": "Կարևոր"
           }
         ]
       },
       {
         "categoryKey": "society",
         "articles": [
+          {
+            "title": "Վարչապետը ներկա է գտնվել Հանրային հեռուստաընկերության հիմնադրման և հայկական հեռուստատեսության 70-ամյակին նվիրված միջոցառմանը",
+            "url": "https://hy.armradio.am/archives/773604",
+            "date": "2026-11-29T19:06:32.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/13A3079-768x512.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "ՏԻՄ ընտրությունների քվեարկության օրը ԿԸՀ-ն ստացել է 8 դիմում",
+            "url": "https://hy.armradio.am/archives/773601",
+            "date": "2026-11-29T18:30:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/387220637_713071524179582_2178954864030720861_n_12-12-2025-1536x1026-1-768x513.jpg",
+            "category": "Կարևոր"
+          },
           {
             "title": "ԿԸՀ-ն հրապարակել է ՏԻՄ ընտրությունների մասնակցության վերջնական ցուցանիշները՝ ժամը 20:00-ի դրությամբ",
             "url": "https://hy.armradio.am/archives/773597",
@@ -1203,20 +1217,6 @@
             "url": "https://hy.armradio.am/archives/773558",
             "date": "2026-11-29T08:45:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/11/935906715_1700185098116001_594114198842233232_n-768x512.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Ամենաբարձր մասնակցությունը՝ Մեծաձորում, ամենացածրը՝ Մեծամորում. ԿԸՀ տվյալները՝ ժամը 11:00-ի դրությամբ",
-            "url": "https://hy.armradio.am/archives/773552",
-            "date": "2026-11-29T08:20:02.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/933122032_1586618453491547_7560631101930390716_n-768x512.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Երիտասարդները ԿԸՀ-ի հետ մշտադիտարկում են ՏԻՄ ընտրությունների քվեարկության ընթացքը",
-            "url": "https://hy.armradio.am/archives/773543",
-            "date": "2026-11-29T06:50:52.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/QIP-Shot-Screen-3873-300x235.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -2193,11 +2193,11 @@
           "rubric": "monde"
         },
         {
-          "title": "L’Ukraine et l’Estonie entendent renforcer leur coopération avec l’Azerbaïdjan",
-          "url": "https://www.armenews.com/lukraine-et-lestonie-entendent-renforcer-leur-cooperation-avec-lazerbaidjan/",
+          "title": "Robert Kotcharian : Sous le couvert de la paix, Pashinyan tente de consolider son régime autoritaire au niveau constitutionnel et de pérenniser son autocratie",
+          "url": "https://www.armenews.com/robert-kotcharian-projet-de-nouvelle-constitution-vise-a-consolider-le-pouvoir-de-pachinian/",
           "date": "2026-11-29T07:30:10.000Z",
-          "image": "https://www.armenews.com/wp-content/uploads/2026/11/Capture-decran-2026-11-29-a-08.24.52.png",
-          "rubric": "monde"
+          "image": "https://www.armenews.com/wp-content/uploads/2026/11/Capture-decran-2026-11-29-a-07.14.00.png",
+          "rubric": "politique"
         }
       ]
     },
@@ -3183,6 +3183,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Harutyun Khachatryan réélu président de l’Union des cinéastes d’Arménie",
+          "url": "https://armenieinfo.tv/harutyun-khachatryan-reelu-president-de-lunion-des-cineastes-darmenie/",
+          "date": "2026-11-29T18:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/visuel-54501-maj.jpg",
+          "rubric": "culture"
+        },
+        {
           "title": "ISU Grand Prix 2026 NHK Trophy : Le couple sportif arménien remporte la médaille de bronze",
           "url": "https://armenieinfo.tv/isu-grand-prix-2026-nhk-trophy-le-couple-sportif-armenien-remporte-la-medaille-de-bronze/",
           "date": "2026-11-29T17:30:00.000Z",
@@ -3244,13 +3251,6 @@
           "date": "2026-11-28T11:00:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1795833134-5505.jpg",
           "rubric": "societe"
-        },
-        {
-          "title": "Le Premier ministre arménien et le président russe discuteront de la base militaire russe en Arménie",
-          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-et-le-president-russe-discuteront-de-la-base-militaire-russe-en-armenie/",
-          "date": "2026-11-28T10:04:11.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1795833139-1843.jpg",
-          "rubric": "politique"
         }
       ]
     }
@@ -4215,6 +4215,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Վարչապետը ներկա է գտնվել Հանրային հեռուստաընկերության հիմնադրման և հայկական հեռուստատեսության 70-ամյակին նվիրված տոնական միջոցառմանը",
+            "url": "https://armenpress.am/hy/article/1266918",
+            "date": "2026-11-29T18:55:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/11/29/hgFpDU6ttmtehOcrbymm8LErPgJfKY12E4ACbAG5.webp"
+          },
+          {
             "title": "ՏԻՄ ընտրությունների ընթացքում ստացվել է ենթադրյալ իրավախախտումների 11 հաղորդում. ՆԳՆ",
             "url": "https://armenpress.am/hy/article/1266917",
             "date": "2026-11-29T13:22:00.000Z",
@@ -4267,12 +4273,6 @@
             "url": "https://armenpress.am/hy/article/1266909",
             "date": "2026-11-28T17:43:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/11/28/hsWoJRGUZ1bk8KVqqGqua7TlPgPQ4k44eCrdPKmL.webp"
-          },
-          {
-            "title": "Հայաստանի կինոգործիչների միությունն ամփոփեց 2022-2026 թվականներին կատարած աշխատանքը",
-            "url": "https://armenpress.am/hy/article/1266905",
-            "date": "2026-11-28T13:23:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/28/7GNJa88cKjq1oJADNcawEuAXRqn1VrqU4VaVjny3.webp"
           }
         ]
       },
@@ -9587,6 +9587,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Փաշինյանը բացառում է Ադրբեջանի նոր նախապայմանները հանրաքվեի դրական ելքից հետո",
+            "url": "https://civilnet.am/hy/news/1015711",
+            "date": "2026-11-29T18:56:47.000Z",
+            "image": "https://civilnet.am/storage/media/26/11/29/Z7AdzTLuM2hn6Oap.webp"
+          },
+          {
             "title": "«Ականատեսը» քվեարկության ընթացքում արձանագրել է ընտրողների ուղղորդման դեպքեր և այլ խախտումներ",
             "url": "https://civilnet.am/hy/news/1015709",
             "date": "2026-11-29T17:09:20.000Z",
@@ -9639,12 +9645,6 @@
             "url": "https://civilnet.am/hy/news/1015698",
             "date": "2026-11-28T11:46:04.000Z",
             "image": "https://civilnet.am/storage/media/26/11/28/YXGfVHsNBWbJcYEg.webp"
-          },
-          {
-            "title": "Նոր Սահմանադրության նախագիծը մեծ ցատկ է դեպի սուլթանատ․ Քոչարյան",
-            "url": "https://civilnet.am/hy/news/1015697",
-            "date": "2026-11-28T11:30:09.000Z",
-            "image": "https://civilnet.am/storage/media/26/11/28/mibEICXSagjfV43v.webp"
           }
         ]
       },
@@ -10603,6 +10603,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Arsenal and Manchester City draw (video)",
+            "url": "https://sport.news.am/eng/news/170563/",
+            "date": "2026-11-29T18:28:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/11/170563.jpg"
+          },
+          {
             "title": "Raphinha's hat-trick helps Barcelona to a 5-1 victory (video)",
             "url": "https://sport.news.am/eng/news/170562/",
             "date": "2026-11-29T17:10:00.000Z",
@@ -10655,12 +10661,6 @@
             "url": "https://sport.news.am/eng/news/170529/",
             "date": "2026-11-27T14:30:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/11/170529.jpg"
-          },
-          {
-            "title": "French Championship: Matchweek 12 to kick off",
-            "url": "https://sport.news.am/eng/news/170512/",
-            "date": "2026-11-27T11:45:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/11/170512.jpg"
           }
         ]
       },
@@ -11133,6 +11133,30 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Մոջթաբա Խամենեին ճանաչել են մարջա՝ աստվածաբան, որի կրոնական որոշումներին հետևում են շիաները",
+            "url": "https://news.am/hy/news/1077969",
+            "date": "2026-11-29T19:24:00.000Z",
+            "image": "https://news.am/storage/media/26/05/10/o7DS7Wi73OgNT5Lf.webp"
+          },
+          {
+            "title": "Դեմոկրատ նահանգապետն ամերիկացիներին կոչ է արել երեխաների համար Թրամփի հաշիվներ բացել՝ անկախ ԱՄՆ նախագահի նկատմամբ վերաբերմունքից",
+            "url": "https://news.am/hy/news/1077966",
+            "date": "2026-11-29T19:09:00.000Z",
+            "image": "https://news.am/storage/media/26/07/04/oigPKbpVCs8peicl.webp"
+          },
+          {
+            "title": "Կապանում Գեւորգ Փարսյանը նախնական տվյալով բացարձակ առաջատար է՝ ավելի քան 84 տոկոս քվեով",
+            "url": "https://news.am/hy/news/1077984",
+            "date": "2026-11-29T19:03:58.000Z",
+            "image": "https://news.am/storage/media/26/11/29/nVyUt7zBLshvP5rp.webp"
+          },
+          {
+            "title": "Հայաստանում ռուսական ռազմաբազայի կարիքը չենք տեսնում. Փաշինյան",
+            "url": "https://news.am/hy/news/1077983",
+            "date": "2026-11-29T18:52:00.000Z",
+            "image": "https://news.am/storage/media/26/11/28/MlT6rB4DFDdHGOsy.webp"
+          },
+          {
             "title": "Փաշինյանը 6 ձայն չի ստանալու․ «Ուժեղ Հայաստան»-ից վստահեցնում են՝ մերժելու են սահմանադրական հանրաքվեի նախաձեռնությանը",
             "url": "https://news.am/hy/news/1077979",
             "date": "2026-11-29T18:28:31.000Z",
@@ -11167,30 +11191,6 @@
             "url": "https://news.am/hy/news/1077964",
             "date": "2026-11-29T17:01:18.000Z",
             "image": "https://news.am/storage/media/26/09/29/iJ7qxNANWlGT8yxt.webp"
-          },
-          {
-            "title": "Շվեյցարացիները քվեարկել են զենքի արտահանման սահմանափակումների մեղմացման օգտին․ Ուկրաինան դուրս է մնացել գործընկերների ցանկից",
-            "url": "https://news.am/hy/news/1077944",
-            "date": "2026-11-29T16:36:00.000Z",
-            "image": "https://news.am/storage/media/26/11/25/i192UygxS7WpYABR.webp"
-          },
-          {
-            "title": "Ժամը 20:00-ին փակվել են բոլոր 317 ընտրական տեղամասերը. մեկնարկել է ձայների հաշվարկը",
-            "url": "https://news.am/hy/news/1077959",
-            "date": "2026-11-29T16:27:58.000Z",
-            "image": "https://news.am/storage/media/26/11/29/y6C4ifia1Ft59h3j.webp"
-          },
-          {
-            "title": "Չեխիայի նախագահ Պետր Պավելը հայտարարել է երկրորդ ժամկետի համար առաջադրվելու պատրաստակամության մասին",
-            "url": "https://news.am/hy/news/1077941",
-            "date": "2026-11-29T16:21:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/KG3XFaS6rmb2ADAY.webp"
-          },
-          {
-            "title": "Ազգային միասնության կառավարություն ձևավորելու շուրջ Նեթանյահուի և Այզենկոտի բանակցությունները ձախողվել են",
-            "url": "https://news.am/hy/news/1077939",
-            "date": "2026-11-29T15:56:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/AeG3Qora40rhfoxC.webp"
           }
         ]
       },
@@ -11265,6 +11265,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Ռոման» ուժեղ էր «Մոնցայից»՝ 4:0 (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170564/",
+            "date": "2026-11-29T18:56:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/11/170564.jpg"
+          },
+          {
             "title": "«Արսենալն» ու «Մանչեսթեր Սիթին» հաղթողին չպարզեցին (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/170563/",
             "date": "2026-11-29T18:28:00.000Z",
@@ -11317,12 +11323,6 @@
             "url": "https://sport.news.am/arm/news/170555/",
             "date": "2026-11-29T06:57:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/11/170555.jpg"
-          },
-          {
-            "title": "Հայկ Մարտիրոսյան․ Ես շատ հայրենասեր եմ, իմ ամենամեծ նպատակն է՝ ներկայացնել իմ երկիրը",
-            "url": "https://sport.news.am/arm/news/170554/",
-            "date": "2026-11-29T06:02:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/11/170554.jpg"
           }
         ]
       },
@@ -11330,6 +11330,18 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Դեմոկրատ նահանգապետն ամերիկացիներին կոչ է արել երեխաների համար Թրամփի հաշիվներ բացել՝ անկախ ԱՄՆ նախագահի նկատմամբ վերաբերմունքից",
+            "url": "https://news.am/hy/news/1077966",
+            "date": "2026-11-29T19:09:00.000Z",
+            "image": "https://news.am/storage/media/26/07/04/oigPKbpVCs8peicl.webp"
+          },
+          {
+            "title": "Հասեթ․ ԱՄՆ-ն կարող է խստացնել Nvidia-ի չիպերի Չինաստան արտահանման սահմանափակումները",
+            "url": "https://news.am/hy/news/1077963",
+            "date": "2026-11-29T18:38:00.000Z",
+            "image": "https://news.am/storage/media/26/11/29/7npkT3fWQY73WINq.webp"
+          },
           {
             "title": "Նովակ․ ՕՊԵԿ+-ի «յոթնյակի» ձևաչափը դադարեցնում է աշխատանքը՝ նավթի արդյունահանման կրճատման պարտավորությունները կատարելուց հետո",
             "url": "https://news.am/hy/news/1077957",
@@ -11377,18 +11389,6 @@
             "url": "https://news.am/hy/news/1077849",
             "date": "2026-11-28T20:42:16.000Z",
             "image": "https://news.am/storage/media/26/06/02/xhatcrk8lybjfhmF.webp"
-          },
-          {
-            "title": "Գերմանիայի գազապահեստարանների լցվածության մակարդակը նվազել է մինչև 54,5 տոկոս",
-            "url": "https://news.am/hy/news/1077842",
-            "date": "2026-11-28T20:25:00.000Z",
-            "image": "https://news.am/storage/media/26/09/30/KUDKfGKdXUUgiOLG.webp"
-          },
-          {
-            "title": "Ֆրանսիայում ակցիաներ են անցկացվել կանանց նկատմամբ բռնության և կյանքի թանկացման դեմ",
-            "url": "https://news.am/hy/news/1077839",
-            "date": "2026-11-28T19:54:00.000Z",
-            "image": "https://news.am/storage/media/26/11/28/cm8nkTQwSHpnRcEz.webp"
           }
         ]
       },
@@ -11529,6 +11529,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Գիտնականները գտել են գլխուղեղի ամենաագրեսիվ ուռուցքներից մեկի աճի մեխանիզմն արգելափակելու միջոց",
+            "url": "https://med.news.am/hy/news/43251",
+            "date": "2026-11-29T18:45:00.000Z",
+            "image": "https://med.news.am/static/news/b/2022/06/31831.jpg"
+          },
+          {
             "title": "Ինչպես է ուղեղը եզրահանգումներ անում անծանոթի մասին․ բացահայտվել է հիպոկամպի առանցքային դերը",
             "url": "https://med.news.am/hy/news/43250",
             "date": "2026-11-29T16:53:00.000Z",
@@ -11581,12 +11587,6 @@
             "url": "https://med.news.am/hy/news/43241",
             "date": "2026-11-28T16:36:00.000Z",
             "image": "https://med.news.am/static/news/b/2024/12/37477.jpg"
-          },
-          {
-            "title": "JAMA Network Open. Ինֆարկտի և ինսուլտի ռիսկի առաջին նշանները կարելի է հայտնաբերել դրանց առաջացումից 30 տարի առաջ",
-            "url": "https://med.news.am/hy/news/43240",
-            "date": "2026-11-28T14:43:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/03/40749.jpg"
           }
         ]
       },
@@ -11795,6 +11795,30 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Моджтабу Хаменеи признали марджа — богословом, чьим религиозным решениям следуют шииты",
+            "url": "https://news.am/ru/news/1077969",
+            "date": "2026-11-29T19:24:00.000Z",
+            "image": "https://news.am/storage/media/26/05/10/o7DS7Wi73OgNT5Lf.webp"
+          },
+          {
+            "title": "Губернатор-демократ призвал американцев открывать детям счета Трампа, несмотря на отношение к президенту США",
+            "url": "https://news.am/ru/news/1077966",
+            "date": "2026-11-29T19:09:00.000Z",
+            "image": "https://news.am/storage/media/26/07/04/oigPKbpVCs8peicl.webp"
+          },
+          {
+            "title": "Пашинян: Армения не видит необходимости в российской военной базе",
+            "url": "https://news.am/ru/news/1077983",
+            "date": "2026-11-29T18:52:00.000Z",
+            "image": "https://news.am/storage/media/26/11/28/MlT6rB4DFDdHGOsy.webp"
+          },
+          {
+            "title": "Пашинян не получит 6 голосов: в «Сильной Армении» заверяют, что отклонят инициативу проведения конституционного референдума",
+            "url": "https://news.am/ru/news/1077979",
+            "date": "2026-11-29T18:28:31.000Z",
+            "image": "https://news.am/storage/media/26/11/29/R2KrTgN0kGG6Tu5S.webp"
+          },
+          {
             "title": "Глава Бюро нацбезопасности Польши призвал снять ограничения на перехват российских ракет",
             "url": "https://news.am/ru/news/1077962",
             "date": "2026-11-29T18:23:00.000Z",
@@ -11829,30 +11853,6 @@
             "url": "https://news.am/ru/news/1077944",
             "date": "2026-11-29T16:36:00.000Z",
             "image": "https://news.am/storage/media/26/11/25/i192UygxS7WpYABR.webp"
-          },
-          {
-            "title": "В 20:00 закрылись все 317 избирательных участков: начался подсчёт голосов",
-            "url": "https://news.am/ru/news/1077959",
-            "date": "2026-11-29T16:27:58.000Z",
-            "image": "https://news.am/storage/media/26/11/29/y6C4ifia1Ft59h3j.webp"
-          },
-          {
-            "title": "Президент Чехии Петр Павел заявил о готовности баллотироваться на второй срок",
-            "url": "https://news.am/ru/news/1077941",
-            "date": "2026-11-29T16:21:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/KG3XFaS6rmb2ADAY.webp"
-          },
-          {
-            "title": "Переговоры Нетаньяху и Айзенкота по созданию правительства национального единства провалились",
-            "url": "https://news.am/ru/news/1077939",
-            "date": "2026-11-29T15:56:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/AeG3Qora40rhfoxC.webp"
-          },
-          {
-            "title": "Эслами: МАГАТЭ не может требовать доступа к ядерным объектам Ирана, пока не осудит атаки США и Израиля",
-            "url": "https://news.am/ru/news/1077931",
-            "date": "2026-11-29T15:41:00.000Z",
-            "image": "https://news.am/storage/media/26/11/29/woLjBBJlZO5fcdS5.webp"
           }
         ]
       },
@@ -11927,6 +11927,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Рома» разгромила «Монцу» (видео)",
+            "url": "https://sport.news.am/rus/news/170564/",
+            "date": "2026-11-29T18:56:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/11/170564.jpg"
+          },
+          {
+            "title": "«Арсенал» и «Манчестер Сити» не выявили победителя (видео)",
+            "url": "https://sport.news.am/rus/news/170563/",
+            "date": "2026-11-29T18:28:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/11/170563.jpg"
+          },
+          {
             "title": "Крупная победа «Барселоны», Рафинья оформил хет-трик (видео)",
             "url": "https://sport.news.am/rus/news/170562/",
             "date": "2026-11-29T17:10:00.000Z",
@@ -11973,18 +11985,6 @@
             "url": "https://sport.news.am/rus/news/170552/",
             "date": "2026-11-28T21:44:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/11/170552.jpg"
-          },
-          {
-            "title": "Уверенная победа ПСЖ (видео)",
-            "url": "https://sport.news.am/rus/news/170551/",
-            "date": "2026-11-28T21:37:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/11/170551.jpg"
-          },
-          {
-            "title": "«Атлетико» оказался сильнее «Эльче» (видео)",
-            "url": "https://sport.news.am/rus/news/170550/",
-            "date": "2026-11-28T20:13:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/11/170550.jpg"
           }
         ]
       },
@@ -11992,6 +11992,18 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "Губернатор-демократ призвал американцев открывать детям счета Трампа, несмотря на отношение к президенту США",
+            "url": "https://news.am/ru/news/1077966",
+            "date": "2026-11-29T19:09:00.000Z",
+            "image": "https://news.am/storage/media/26/07/04/oigPKbpVCs8peicl.webp"
+          },
+          {
+            "title": "Хассет: США могут ужесточить ограничения на экспорт чипов Nvidia в Китай",
+            "url": "https://news.am/ru/news/1077963",
+            "date": "2026-11-29T18:38:00.000Z",
+            "image": "https://news.am/storage/media/26/11/29/7npkT3fWQY73WINq.webp"
+          },
           {
             "title": "Новак: Формат «семерки» ОПЕК+ прекращает работу после выполнения обязательств по сокращению добычи нефти",
             "url": "https://news.am/ru/news/1077957",
@@ -12039,18 +12051,6 @@
             "url": "https://news.am/ru/news/1077842",
             "date": "2026-11-28T20:25:00.000Z",
             "image": "https://news.am/storage/media/26/09/30/KUDKfGKdXUUgiOLG.webp"
-          },
-          {
-            "title": "Во Франции прошли акции против насилия над женщинами и роста стоимости жизни",
-            "url": "https://news.am/ru/news/1077839",
-            "date": "2026-11-28T19:54:00.000Z",
-            "image": "https://news.am/storage/media/26/11/28/cm8nkTQwSHpnRcEz.webp"
-          },
-          {
-            "title": "Иран сообщил о росте грузоперевозок через сухопутные границы и хороших отношениях с соседними странами",
-            "url": "https://news.am/ru/news/1077819",
-            "date": "2026-11-28T16:21:00.000Z",
-            "image": "https://news.am/storage/media/26/11/28/hEYVxrFzghHijoYb.webp"
           }
         ]
       },
@@ -12191,6 +12191,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Учёные нашли способ блокировать механизм роста одной из самых агрессивных опухолей мозга",
+            "url": "https://med.news.am/ru/news/43251",
+            "date": "2026-11-29T18:45:00.000Z",
+            "image": "https://med.news.am/static/news/b/2022/06/31831.jpg"
+          },
+          {
             "title": "Как мозг делает выводы о незнакомом: выявлена ключевая роль гиппокампа",
             "url": "https://med.news.am/ru/news/43250",
             "date": "2026-11-29T16:53:00.000Z",
@@ -12243,12 +12249,6 @@
             "url": "https://med.news.am/ru/news/43241",
             "date": "2026-11-28T16:36:00.000Z",
             "image": "https://med.news.am/static/news/b/2024/12/37477.jpg"
-          },
-          {
-            "title": "JAMA Network Open: Первые признаки риска инфаркта и инсульта можно обнаружить за 30 лет до их возникновения",
-            "url": "https://med.news.am/ru/news/43240",
-            "date": "2026-11-28T14:43:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/03/40749.jpg"
           }
         ]
       },
