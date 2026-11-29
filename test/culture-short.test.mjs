@@ -31,7 +31,7 @@ const check = (s, lang = 'fr') => validateShort(s, { lang, articleText: ARTICLE 
 
 test('constantes : longueur, pistes, mot-dièse des sept langues', () => {
   assert.equal(SHORT_MAX_TEXT, 130)
-  assert.deepEqual(TRACK_IDS, ['mazia', 'sergo', 'otar'])
+  assert.deepEqual(TRACK_IDS, ['mazia', 'sergo', 'otar', 'atlas', 'medina', 'echoes', 'whispers', 'folk', 'elegy'])
   assert.deepEqual(Object.keys(HASHTAG).sort(), ['de', 'en', 'es', 'fr', 'hy', 'it', 'ru'])
   assert.equal(HASHTAG.fr, '#Arménie')
 })
