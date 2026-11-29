@@ -3,7 +3,7 @@
  *
  *   node scripts/actu-edition.mjs --date 2026-11-29 [--lang fr,en] [--max 10] [--dry]
  *
- * Pour chaque sujet retenu : video/public/actu-data/<date>/<key>/{fiche.json, script.<lang>.json, photos/<n>.jpg}
+ * Pour chaque sujet dont au moins un script passe (rien n'est écrit sinon) : video/public/actu-data/<date>/<key>/{fiche.json, script.<lang>.json, photos/<n>.jpg}
  * (ignoré par git). Chaque refus : « ✗ actu-video/<lang> : <key> — <raison> » (lang * = tout le sujet).
  * Clés : GEMINI_API_KEY / OPENROUTER_API_KEY, depuis l'environnement ou le .env de la racine.
  */
@@ -12,7 +12,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, usedToday, withoutUsed } from './lib/actu-topics.mjs'
 import { fichePrompt, parseFiche, sceneStructureProblems } from './lib/actu-fiche.mjs'
-import { resolvePlace, photosFor, applyPlaces } from './lib/actu-enrich.mjs'
+import { resolvePlace, photosFor, applyPlaces, mapsInWindow } from './lib/actu-enrich.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
 import { downloadImage } from './lib/culture-sources.mjs'
@@ -113,7 +113,8 @@ async function doTopic(topic) {
     }
   }
   const applied = applyPlaces(fiche, places)
-  fiche = applied.fiche
+  // une carte dont un lieu sort du fond de carte (Quito, Chicago…) devient une scène photos
+  fiche = mapsInWindow(applied.fiche, places)
   const bad = [...applied.problems, ...sceneStructureProblems(fiche.scenes)]
   if (bad.length) return refuse('*', topic.key, `fiche sans lieux valides : ${[...new Set(bad)].join(' ; ')}`)
 
@@ -121,8 +122,10 @@ async function doTopic(topic) {
   const photoPlaces = [...new Set(fiche.scenes.filter(s => s.template === 'photos').flatMap(s => s.places ?? []))]
     .map(n => places.find(p => p.name === n))
     .filter(Boolean)
+  // Images gardées en mémoire : rien n'est écrit sur disque tant qu'aucun script n'est passé.
   const dir = path.join(outDay, topic.key)
   const photos = []
+  const buffers = []
   let found = []
   try {
     found = await photosFor(photoPlaces, fetch, { max: 4 })
@@ -131,23 +134,13 @@ async function doTopic(topic) {
   }
   for (const ph of found) {
     try {
-      const buf = await downloadImage(ph.thumbUrl, fetch)
-      const n = photos.length + 1
-      await mkdir(path.join(dir, 'photos'), { recursive: true })
-      await writeFile(path.join(dir, 'photos', `${n}.jpg`), buf)
-      photos.push({ ...ph, src: `photos/${n}.jpg` })
+      buffers.push(await downloadImage(ph.thumbUrl, fetch))
+      photos.push({ ...ph, src: `photos/${buffers.length}.jpg` })
     } catch (e) {
       console.log(`  (photo ${ph.place} : ${errMsg(e)})`)
     }
   }
-  // une scène « photos » sans aucune photo téléchargée tombe
-  const withPhoto = new Set(photos.map(p => p.place))
-  fiche = {
-    ...fiche,
-    scenes: fiche.scenes.filter(s => s.template !== 'photos' || (s.places ?? []).some(n => withPhoto.has(n))),
-  }
-  const after = sceneStructureProblems(fiche.scenes)
-  if (after.length) return refuse('*', topic.key, `sans photos : ${after.join(' ; ')}`)
+  // Une scène « photos » sans photo reste : le gabarit affiche alors le nom du lieu en grand.
 
   // 4. scripts
   const scripts = {}
@@ -169,6 +162,8 @@ async function doTopic(topic) {
   if (!Object.keys(scripts).length) return // rien d'écrit : tout est déjà refusé
 
   await mkdir(dir, { recursive: true })
+  if (buffers.length) await mkdir(path.join(dir, 'photos'), { recursive: true })
+  for (const [i, buf] of buffers.entries()) await writeFile(path.join(dir, 'photos', `${i + 1}.jpg`), buf)
   await writeFile(
     path.join(dir, 'fiche.json'),
     JSON.stringify({ ...fiche, label: topic.label, date, places, photos }, null, 2) + '\n',

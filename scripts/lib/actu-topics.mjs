@@ -111,13 +111,14 @@ export function dedupeClusters(clusters) {
   return out
 }
 
-/** Fiches du jour déjà écrites → { urls, keys } (sources utilisées, dossiers pris). Pur : l'appelant lit les fichiers. */
+/** Fiches du jour déjà écrites → { urls, keys } (sources et articles du groupe, dossiers pris). Pur : l'appelant lit les fichiers. */
 export function usedToday(entries) {
   const urls = new Set()
   const keys = new Set()
   for (const { key, fiche } of entries) {
     if (key) keys.add(key)
     for (const s of fiche?.sources ?? []) if (s?.url) urls.add(s.url)
+    for (const u of fiche?.articleUrls ?? []) if (typeof u === 'string' && u) urls.add(u)
   }
   return { urls, keys }
 }

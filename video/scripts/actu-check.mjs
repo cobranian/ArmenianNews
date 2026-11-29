@@ -1,5 +1,8 @@
 // Contrôle d'un MP4 d'actualité rendu : parties pures (testées) + sondes ffprobe / volumedetect.
 import { spawnSync } from 'node:child_process'
+import { existsSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { gateProblems } from '../../scripts/lib/actu-script.mjs'
 
 export const DURATION_TOLERANCE_S = 2
 export const MIN_MEAN_DB = -30
@@ -45,4 +48,19 @@ export function probeMedia(file) {
     meanVolumeDb = parseMeanVolume(String(v.stderr))
   }
   return { ...info, meanVolumeDb }
+}
+
+/**
+ * Les gardes de contenu (structure des scènes + checkScript) repassées sur le dossier d'un sujet,
+ * avant la voix et avant le rendu : un sujet écrit avant une règle (R10…) ne passe plus. Vide = sain.
+ */
+export function subjectProblems(dir, lang) {
+  const ficheFile = join(dir, 'fiche.json'), scriptFile = join(dir, `script.${lang}.json`)
+  if (!existsSync(ficheFile)) return ['pas de fiche.json']
+  if (!existsSync(scriptFile)) return [`pas de script.${lang}.json`]
+  try {
+    return gateProblems(JSON.parse(readFileSync(scriptFile, 'utf8')), JSON.parse(readFileSync(ficheFile, 'utf8')), lang)
+  } catch (e) {
+    return [`fiche ou script illisible : ${String(e?.message ?? e).split('\n')[0]}`]
+  }
 }

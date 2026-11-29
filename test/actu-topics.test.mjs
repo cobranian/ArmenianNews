@@ -103,3 +103,9 @@ test('usedToday / withoutUsed : URLs des fiches du jour retirées des candidats,
   assert.deepEqual([...u.urls], ['https://x/1'])
   assert.deepEqual(withoutUsed(candidates(day), u.urls).map(c => c.url), ['https://x/2'])
 })
+
+test('usedToday : toutes les URL du groupe (articleUrls), même celles qu’aucun fait ne cite', async () => {
+  const { usedToday } = await import('../scripts/lib/actu-topics.mjs')
+  const u = usedToday([{ key: 'k1', fiche: { sources: [{ url: 'https://x/1' }], articleUrls: ['https://x/1', 'https://x/3'] } }])
+  assert.deepEqual([...u.urls].sort(), ['https://x/1', 'https://x/3'])
+})

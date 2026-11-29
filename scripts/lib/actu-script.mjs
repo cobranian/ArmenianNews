@@ -3,6 +3,7 @@
 // Aucun nombre dit ou affiché qui ne soit dans la fiche ; aucun alphabet de travers ; durée tenue.
 import { ambiguousNumbers, numberWords, numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 import { translationScriptProblem } from './brief-script.mjs'
+import { sceneStructureProblems } from './actu-fiche.mjs'
 
 // Débit de la voix, en caractères (espaces compris) par seconde.
 export const RATE = { fr: 16.1, ru: 14.8, hy: 15.5 }
@@ -135,4 +136,12 @@ export function checkScript(script, fiche, places, lang) {
   if (secondes < MIN_S) problems.push(`texte trop court : ${Math.round(secondes)} s estimées, ${MIN_S} au moins`)
   else if (secondes > MAX_S) problems.push(`texte trop long : ${Math.round(secondes)} s estimées, ${MAX_S} au plus`)
   return problems
+}
+
+/**
+ * Les gardes de contenu, repassées sur ce qui est sur disque juste avant la voix et le rendu : un sujet
+ * écrit avant qu'une règle n'existe (ex. R10, « 233,494 ») ne doit être ni dit ni rendu. fiche.places = lieux résolus.
+ */
+export function gateProblems(script, fiche, lang) {
+  return [...sceneStructureProblems(fiche?.scenes), ...checkScript(script, fiche, fiche?.places ?? [], lang)]
 }

@@ -8,7 +8,7 @@ import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
-import { checkMedia, probeMedia } from './actu-check.mjs'
+import { checkMedia, probeMedia, subjectProblems } from './actu-check.mjs'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const SCALE = 2 / 3 // 1080×1920 → 720×1280 (0,6667 donnerait 1280,064 : Remotion exige des entiers)
@@ -53,16 +53,26 @@ async function main() {
   if (!date) { console.error('usage : actu-render.mjs --date AAAA-MM-JJ [--lang fr]'); process.exit(2) }
   const base = join(ROOT, 'public', 'actu-data', date)
   if (!existsSync(base)) { console.error(`actu-video : pas de dossier ${base}`); process.exit(1) }
-  const keys = readdirSync(base, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)
-    .filter((k) => existsSync(join(base, k, `words.${lang}.json`)) && existsSync(join(base, k, `voice.${lang}.mp3`)))
+  // Un dossier sans fiche.json (sujet refusé en route) n'est pas un sujet : ignoré sans bruit.
+  const voiced = readdirSync(base, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)
+    .filter((k) => ['fiche.json', `words.${lang}.json`, `voice.${lang}.mp3`].every((f) => existsSync(join(base, k, f))))
   const outDir = join(ROOT, 'out', 'actu', date)
   mkdirSync(outDir, { recursive: true })
-  if (!keys.length) { console.log(`actu-video : 0 vidéo(s) rendue(s), 0 refusée(s) — aucun sujet avec voix en ${lang}`); process.exit(1) }
+  let refused = 0
+  // Les gardes de contenu repassent sur le disque : un sujet écrit avant une règle (R10…) n'est pas rendu.
+  const keys = voiced.filter((key) => {
+    const problems = subjectProblems(join(base, key), lang)
+    if (!problems.length) return true
+    rmSync(join(outDir, `${key}-${lang}.mp4`), { force: true }); rmSync(join(outDir, `${key}-${lang}.jpg`), { force: true })
+    refused++
+    console.log(`✗ actu-video/${lang} : ${key} — ${problems.join(' ; ')}`)
+    return false
+  })
+  if (!keys.length) { console.log(`actu-video : 0 vidéo(s) rendue(s), ${refused} refusée(s) — aucun sujet sain avec voix en ${lang}`); process.exit(1) }
 
   const t0 = Date.now()
   const serveUrl = await bundle({ entryPoint: join(ROOT, 'src', 'index.ts'), publicDir: join(ROOT, 'public'), rspack: true })
   const cards = []
-  let refused = 0
   for (const key of keys) {
     const mp4 = join(outDir, `${key}-${lang}.mp4`), jpg = join(outDir, `${key}-${lang}.jpg`)
     try {

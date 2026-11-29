@@ -160,3 +160,48 @@ test('R7 : un seul libellé exact l’emporte sur les autres résultats (Sevan)'
   const p = await resolvePlace({ name: 'Sevan' }, fake(), { sleep })
   assert.equal(p.qid, 'Q50')
 })
+
+// Finding 7 : un pays n'est pas un lieu photographiable (« Turquie » → une vue d'Istanbul pour Antalya).
+test('resolvePlace : un pays (P31 Q6256 ou Q3624078) est marqué isCountry', async () => {
+  const ents = {
+    Q43: { id: 'Q43', labels: lab({ fr: 'Turquie', en: 'Turkey' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q43'), P31: item('Q3624078'), P18: claim('Istanbul.jpg') } },
+    Q399: { id: 'Q399', labels: lab({ fr: 'Arménie', en: 'Armenia' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q399'), P31: [...item('Q6256'), ...item('Q3624078')] } },
+  }
+  const search = { Turquie: ['Q43'], Arménie: ['Q399'] }
+  const f = async (url) => {
+    const p = new URL(String(url)).searchParams
+    if (p.get('action') === 'wbsearchentities') return json({ search: (p.get('language') === 'fr' ? search[p.get('search')] ?? [] : []).map((id) => ({ id })) })
+    return json({ entities: Object.fromEntries(p.get('ids').split('|').map((i) => [i, ents[i]])) })
+  }
+  assert.equal((await resolvePlace({ name: 'Turquie', country: 'Turquie' }, f, { sleep })).isCountry, true)
+  assert.equal((await resolvePlace({ name: 'Arménie' }, f, { sleep })).isCountry, true)
+  assert.equal((await resolvePlace({ name: 'Kapan' }, fake(), { sleep })).isCountry, undefined)
+})
+
+test('photosFor saute un pays', async () => {
+  const seen = []
+  const f = async (u) => { const t = new URL(String(u)).searchParams.get('titles'); seen.push(t); return json({ query: { pages: [page(t, 'Al')] } }) }
+  const out = await photosFor([{ name: 'Turquie', image: 'Istanbul.jpg', isCountry: true }, { name: 'Kapan', image: 'Kapan.jpg' }], f, { sleep })
+  assert.deepEqual(out.map((p) => p.place), ['Kapan'])
+  assert.ok(!seen.some((t) => t.includes('Istanbul')))
+})
+
+// Finding 2 : une carte dont un lieu sort de la fenêtre projetée devient une scène photos.
+test('mapsInWindow : map hors fenêtre → photos (mêmes lieux, sans bulles), map dans la fenêtre intacte', async () => {
+  const { mapsInWindow, inMapWindow, MAP_MARGIN } = await import('../scripts/lib/actu-enrich.mjs')
+  const { PROJ } = await import('../video/scripts/actu-map.mjs')
+  const yerevan = { name: 'Erevan', lat: 40.18, lon: 44.51 }
+  const quito = { name: 'Quito', lat: -0.22, lon: -78.51 }
+  const bord = { name: 'Bord', lat: PROJ.lat1 + MAP_MARGIN - 0.01, lon: PROJ.lon0 - MAP_MARGIN + 0.01 }
+  assert.ok(inMapWindow(yerevan) && inMapWindow(bord) && !inMapWindow(quito))
+  assert.ok(!inMapWindow({ name: 'Loin', lat: PROJ.lat1 + MAP_MARGIN + 0.01, lon: 44.5 }))
+  const f = fiche([
+    scene('map', { places: ['Erevan', 'Quito'], bubbles: [{ place: 'Erevan', value: '1' }] }),
+    scene('map', { factIds: ['f2'], places: ['Erevan', 'Bord'] }),
+    scene('keyNumber', { value: '1' }),
+  ])
+  const out = mapsInWindow(f, [yerevan, quito, bord])
+  assert.deepEqual(out.scenes[0], { template: 'photos', factIds: ['f1'], places: ['Erevan', 'Quito'] })
+  assert.deepEqual(out.scenes[1], f.scenes[1])
+  assert.equal(f.scenes[0].template, 'map') // entrée intacte
+})

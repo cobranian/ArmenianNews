@@ -24,7 +24,7 @@ const HABILLAGE = [
 ]
 const fr = () => ({
   lang: 'fr',
-  scenes: lignes.slice(0, -1).map((spoken, i) => ({ spoken, ...HABILLAGE[i] })),
+  scenes: lignes.slice(0, -1).map((spoken, i) => ({ spoken, ...HABILLAGE[i], labels: [...HABILLAGE[i].labels] })),
   outro: { spoken: lignes.at(-1), kicker: 'Dépouillement dès 20 h' },
 })
 
@@ -171,4 +171,23 @@ test('scriptPrompt : règles, lieux localisés, une ligne par scène', () => {
   assert.match(m[1].content, /Аштарак/)
   assert.equal([...m[1].content.matchAll(/^\d+\. /gm)].length, 8)
   assert.match(m[1].content, /233 494/)
+})
+
+// Finding 1 : la voix et le rendu repassent les gardes de contenu sur ce qui est sur disque.
+test('gateProblems : fiche + script sains → aucun problème', async () => {
+  const { gateProblems } = await import('../scripts/lib/actu-script.mjs')
+  assert.deepEqual(gateProblems(fr(), { ...fiche, places }, 'fr'), [])
+})
+test('gateProblems : un script écrit avant R10 (« 233,494 ») est refusé', async () => {
+  const { gateProblems } = await import('../scripts/lib/actu-script.mjs')
+  const s = fr()
+  s.scenes[0].spoken = s.scenes[0].spoken.replace(/233 494/, '233,494')
+  assert.notEqual(s.scenes[0].spoken, fr().scenes[0].spoken)
+  assert.ok(gateProblems(s, { ...fiche, places }, 'fr').some(p => /ambigu.*233,494/.test(p)))
+})
+test('gateProblems : structure de la fiche contrôlée (4 scènes, accroche photos)', async () => {
+  const { gateProblems } = await import('../scripts/lib/actu-script.mjs')
+  const f = { ...fiche, places, scenes: [{ template: 'photos', factIds: ['f1'], places: ['Achtarak'] }, ...fiche.scenes.slice(1, 4)] }
+  const p = gateProblems(fr(), f, 'fr')
+  assert.ok(p.some(x => /4 scènes/.test(x)) && p.some(x => /1re scène/.test(x)), JSON.stringify(p))
 })

@@ -14,6 +14,7 @@ import { VOICES } from './voices.mjs'
 import { alignByPauses, alignChars, parseSilences } from './actu-timing.mjs'
 import { transcribe } from './whisper.mjs'
 import { RATE } from '../../scripts/lib/actu-script.mjs'
+import { subjectProblems } from './actu-check.mjs'
 
 export const NEWS_STYLE = 'professional TV news anchor, confident and warm, crisp diction, brisk lively pace, slight emphasis on numbers'
 export const TOLERANCE = 0.15
@@ -41,8 +42,14 @@ const probeSeconds = (file) =>
 
 /** → { voice, words, model, seconds, expected } ; ou { refused: true, … } sans rien laisser sur disque. */
 export async function voiceFor(dir, lang, deps = {}) {
-  const { synth = synthesize, transcribeFn = transcribe, ffmpeg = runFfmpeg, probe = probeSeconds, log = console.log } = deps
+  const { synth = synthesize, transcribeFn = transcribe, ffmpeg = runFfmpeg, probe = probeSeconds, log = console.log, gate = subjectProblems } = deps
   const key = basename(resolve(dir))
+  // Les gardes de contenu d'abord : pas une requête TTS pour un sujet qui ne passerait plus.
+  const gated = gate(dir, lang)
+  if (gated.length) {
+    log(`✗ actu-video/${lang} : ${key} — ${gated.join(' ; ')}`)
+    return { refused: true, problems: gated }
+  }
   const script = JSON.parse(readFileSync(join(dir, `script.${lang}.json`), 'utf8'))
   const lines = spokenLines(script)
   const voiceName = VOICES[lang]?.female

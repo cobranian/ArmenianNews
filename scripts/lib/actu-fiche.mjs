@@ -28,10 +28,10 @@ const EXEMPLE = {
   places: [{ name: 'Achtarak', province: 'Aragatsotn' }],
   scenes: [
     { template: 'keyNumber', factIds: ['f1'], value: '233 494' },
-    { template: 'map', factIds: ['f1'], places: ['Achtarak'], bubbles: [{ place: 'Achtarak', value: '49 000' }] },
-    { template: 'photos', factIds: ['f1'], places: ['Achtarak'] },
-    { template: 'tally', factIds: ['f1'], values: ['10', '2'] },
-    { template: 'compare', factIds: ['f1'], values: ['49 000', '73'], places: ['Achtarak', 'Metsadzor'] },
+    { template: 'map', factIds: ['f2'], places: ['Achtarak'], bubbles: [{ place: 'Achtarak', value: '49 000' }] },
+    { template: 'photos', factIds: ['f5'], places: ['Achtarak'] },
+    { template: 'tally', factIds: ['f3'], values: ['10', '2'] },
+    { template: 'compare', factIds: ['f2', 'f4'], values: ['49 000', '73'], places: ['Achtarak', 'Metsadzor'] },
   ],
 }
 
@@ -51,6 +51,9 @@ export function fichePrompt(topic) {
         "- « places » : lieux cités par les résumés, nom tel qu'écrit dans tes faits français (exonyme français : « Achtarak », « Erevan »), « province » si les sources la donnent, « country » seulement si ce n'est pas l'Arménie.\n" +
         `- Scènes : de 5 à 9, gabarits parmi ${TEMPLATES.join(', ')}. La 1re scène (l'accroche) est keyNumber, compare ou map.\n` +
         '- Chaque scène cite au moins un fait (factIds). Chaque « value » / « values » / « bubbles[].value » est un nombre présent dans les faits cités ; « places » ne contient que des noms de « places ». tally : 2 ou 3 values ; compare : exactement 2.\n' +
+        "- tally et compare : toutes les « values » viennent d'UN SEUL et même fait cité (des grandeurs comparables, mesurées ensemble).\n" +
+        '- Deux scènes ne citent jamais le même ensemble de factIds, et deux scènes du même gabarit ne montrent jamais les mêmes valeurs.\n' +
+        '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
         '- Au moins 3 faits contiennent un nombre ou un lieu. « title » : français, 70 caractères au plus.\n' +
         'Réponds uniquement par du JSON de cette forme (exemple) :\n' +
         JSON.stringify(EXEMPLE),
@@ -87,6 +90,15 @@ export function sceneStructureProblems(scenes) {
   return problems
 }
 
+// Une citation doit être une phrase : 5 mots (lettres de toute écriture, chiffres) ou 25 caractères au moins.
+export const MIN_QUOTE_WORDS = 5
+export const MIN_QUOTE_CHARS = 25
+export function quoteTooShort(quote) {
+  const q = norm(quote)
+  const words = q.match(/[\p{L}\p{N}]+/gu) ?? []
+  return words.length < MIN_QUOTE_WORDS && [...q].length < MIN_QUOTE_CHARS
+}
+
 const arr = x => (Array.isArray(x) ? x : [])
 const str = x => (typeof x === 'string' ? x : '')
 
@@ -103,11 +115,15 @@ export function parseFiche(reply, topic) {
   if (!title) problems.push('titre absent')
   else if ([...title].length > 70) problems.push(`titre trop long (${[...title].length} caractères, 70 au plus)`)
 
+  // Sources : celles que le modèle déclare, PLUS celle de chaque fait (ajoutées plus bas).
   const sources = []
+  const addSource = a => {
+    if (!sources.some(s => s.id === a.id)) sources.push({ id: a.id, url: a.url, source: a.source })
+  }
   for (const s of arr(data.sources)) {
     const a = byId.get(s?.id)
     if (!a) problems.push(`source ${s?.id} : ce n'est pas un article du sujet`)
-    else sources.push({ id: a.id, url: a.url, source: a.source })
+    else addSource(a)
   }
 
   const facts = []
@@ -125,6 +141,10 @@ export function parseFiche(reply, topic) {
     if (!a) problems.push(`fait ${id} : sourceId ${f?.sourceId} inconnu`)
     else if (!norm(a.text).includes(norm(quote))) {
       problems.push(`fait ${id} : la citation n'est pas dans le résumé de ${a.id}`)
+    }
+    if (a) addSource(a)
+    if (quoteTooShort(quote)) {
+      problems.push(`fait ${id} : citation trop courte (« ${norm(quote)} ») — ${MIN_QUOTE_WORDS} mots ou ${MIN_QUOTE_CHARS} caractères au moins`)
     }
     const qn = numbersIn(quote)
     const own = numbersIn(text)
@@ -168,6 +188,8 @@ export function parseFiche(reply, topic) {
     for (const n of arr(names)) if (!placeNames.has(n)) problems.push(`${label} : lieu « ${n} » absent de places`)
   }
 
+  const seenFacts = new Map()
+  const seenValues = new Map()
   scenes.forEach((sc, i) => {
     const label = `scène ${i + 1} (${sc?.template})`
     if (!TEMPLATES.includes(sc?.template)) {
@@ -187,6 +209,19 @@ export function parseFiche(reply, topic) {
       const ok = sc.template === 'compare' ? vs.length === 2 : vs.length >= 2 && vs.length <= 3
       if (!ok) problems.push(`${label} : ${vs.length} valeurs`)
       vs.forEach(v => checkValue(`${label} values`, v, nums))
+      // Des grandeurs comparables : toutes les valeurs d'UN même fait cité (pas « 45 secondes » contre « 29 novembre »).
+      const fromOne = ids.some(id => factNums.has(id) && vs.every(v => numbersIn(v).size && !unbackedNumbers(v, factNums.get(id)).length))
+      if (vs.length && !fromOne) problems.push(`${label} : les valeurs doivent toutes venir d'un même fait cité`)
+    }
+    // Pas de doublon : ni le même ensemble de faits, ni le même gabarit aux mêmes valeurs.
+    const factKey = [...new Set(ids)].sort().join('|')
+    if (factKey && seenFacts.has(factKey)) problems.push(`${label} : mêmes faits que la scène ${seenFacts.get(factKey)}`)
+    else if (factKey) seenFacts.set(factKey, i + 1)
+    const shown = sc.template === 'keyNumber' ? [sc.value] : sc.template === 'tally' || sc.template === 'compare' ? arr(sc.values) : null
+    if (shown) {
+      const valueKey = `${sc.template}:${shown.map(v => [...numbersIn(v)].sort().join('+')).join('|')}`
+      if (seenValues.has(valueKey)) problems.push(`${label} : mêmes valeurs que la scène ${seenValues.get(valueKey)}`)
+      else seenValues.set(valueKey, i + 1)
     }
     if (sc.template === 'map') {
       for (const b of arr(sc.bubbles)) {
@@ -199,7 +234,17 @@ export function parseFiche(reply, topic) {
 
   if (problems.length) return { fiche: null, problems }
   return {
-    fiche: { key: topic.key, rubric: topic.rubric, title, sources, facts, places, scenes },
+    fiche: {
+      key: topic.key,
+      rubric: topic.rubric,
+      title,
+      sources,
+      // Tout le groupe d'articles, même ceux qu'aucun fait ne cite : usedToday les écarte des passes suivantes.
+      articleUrls: topic.articles.map(a => a.url).filter(Boolean),
+      facts,
+      places,
+      scenes,
+    },
     problems: [],
   }
 }

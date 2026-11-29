@@ -2,11 +2,14 @@
 // (Wikidata), et chaque lieu cherche sa photo libre (Commons, via P18). Aucune image IA, aucune
 // photo de presse. Le réseau passe par fetchImpl ; la pause entre appels est injectable (tests).
 import { getJson, api, fetchCommonsCandidates } from './culture-sources.mjs'
+import { PROJ } from '../../video/scripts/actu-map.mjs'
 
 const LANGS = ['fr', 'de', 'it', 'en', 'es', 'hy', 'ru']
 const SEARCH_LANGS = ['fr', 'en', 'hy'] // le nom de la fiche est un exonyme français (R6)
 const PAUSE_MS = 300 // Wikidata limite les rafales
 const ARMENIA = 'Q399'
+// Un pays n'a pas de photo qui le représente honnêtement (« Turquie » → une vue d'Istanbul).
+const COUNTRY_CLASSES = ['Q6256', 'Q3624078'] // pays, État souverain
 
 const realSleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const fold = (s) =>
@@ -75,7 +78,8 @@ export async function resolvePlace({ name, province, country } = {}, fetchImpl =
     const labels = Object.fromEntries(LANGS.map((l) => [l, v(l) ?? v('en') ?? name]))
     const c = chosen.claims.P625[0].mainsnak.datavalue.value
     const image = chosen.claims.P18?.[0]?.mainsnak?.datavalue?.value
-    return { name, qid: chosen.id, lat: c.latitude, lon: c.longitude, labels, ...(image ? { image } : {}) }
+    const isCountry = claimIds(chosen, 'P31').some((q) => COUNTRY_CLASSES.includes(q))
+    return { name, qid: chosen.id, lat: c.latitude, lon: c.longitude, labels, ...(image ? { image } : {}), ...(isCountry ? { isCountry: true } : {}) }
   }
   return null
 }
@@ -85,7 +89,7 @@ export async function photosFor(places, fetchImpl = fetch, { max = 4, sleep } = 
   const out = []
   for (const p of places) {
     if (out.length >= max) break
-    if (!p.image) continue
+    if (!p.image || p.isCountry) continue // un pays : la scène montre son nom, pas une photo
     const found = await pace(() => fetchCommonsCandidates({ files: [p.image], limit: 3 }, fetchImpl))
     const c = found.find((x) => !/^see above/i.test(x.author) && !/collage/i.test(x.file))
     if (c) out.push({ place: p.name, file: c.file, thumbUrl: c.thumbUrl, author: c.author, license: c.license, commonsUrl: c.commonsUrl })
@@ -110,4 +114,28 @@ export function applyPlaces(fiche, places) {
   }
   const problems = scenes.length < 5 ? ['trop peu de scènes après résolution des lieux'] : []
   return { fiche: { ...fiche, places: (fiche.places ?? []).filter((p) => ok.has(p.name)), scenes }, problems }
+}
+
+// Fenêtre du fond de carte (PROJ, video/scripts/actu-map.mjs), élargie de MAP_MARGIN degrés : au-delà,
+// MapScene envoie la caméra hors de la carte (Quito, Chicago, Antalya).
+export const MAP_MARGIN = 0.3
+export function inMapWindow({ lat, lon } = {}, proj = PROJ, margin = MAP_MARGIN) {
+  return (
+    Number.isFinite(lat) && Number.isFinite(lon) &&
+    lon >= proj.lon0 - margin && lon <= proj.lon1 + margin &&
+    lat >= proj.lat0 - margin && lat <= proj.lat1 + margin
+  )
+}
+
+// Une scène map dont un lieu (résolu) sort de la fenêtre devient une scène photos aux mêmes lieux, sans bulles.
+export function mapsInWindow(fiche, places, proj = PROJ, margin = MAP_MARGIN) {
+  const byName = new Map(places.map((p) => [p.name, p]))
+  const scenes = fiche.scenes.map((s) => {
+    if (s.template !== 'map') return s
+    if ((s.places ?? []).every((n) => byName.has(n) && inMapWindow(byName.get(n), proj, margin))) return s
+    const next = { ...s, template: 'photos' }
+    delete next.bubbles
+    return next
+  })
+  return { ...fiche, scenes }
 }

@@ -39,3 +39,20 @@ test('parseMeanVolume', () => {
   assert.equal(parseMeanVolume(vol), -21.3)
   assert.equal(parseMeanVolume('rien'), null)
 })
+
+// Finding 1 : ce qui est sur disque repasse les gardes de contenu avant la voix et le rendu.
+test('subjectProblems : dossier sans fiche.json ou sans script → refus lisible', async () => {
+  const { mkdtempSync, writeFileSync } = await import('node:fs')
+  const { tmpdir } = await import('node:os')
+  const { join } = await import('node:path')
+  const { subjectProblems } = await import('../scripts/actu-check.mjs')
+  const d = mkdtempSync(join(tmpdir(), 'ac-'))
+  assert.deepEqual(subjectProblems(d, 'fr'), ['pas de fiche.json'])
+  const fiche = JSON.parse((await import('node:fs')).readFileSync(new URL('../../test/fixtures/actu-elections-fiche.json', import.meta.url), 'utf8'))
+  writeFileSync(join(d, 'fiche.json'), JSON.stringify(fiche))
+  assert.deepEqual(subjectProblems(d, 'fr'), ['pas de script.fr.json'])
+  writeFileSync(join(d, 'script.fr.json'), JSON.stringify({ lang: 'fr', scenes: [{ spoken: 'Il y a 233,494 électeurs.', eyebrow: '', title: '', labels: ['x'] }], outro: { spoken: 'Fin.', kicker: '' } }))
+  const p = subjectProblems(d, 'fr')
+  assert.ok(p.some((x) => /1 scènes pour une fiche à 8/.test(x)), JSON.stringify(p))
+  assert.ok(p.some((x) => /ambigu.*233,494/.test(x)), JSON.stringify(p))
+})

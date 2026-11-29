@@ -19,6 +19,7 @@ function valide() {
       { id: 'f2', text: "Achtarak compte le plus d'électeurs (49 000), Metsadzor le moins (73).", sourceId: 'a3', quote: sent('a3', 2) },
       { id: 'f3', text: "3 signalements de violations présumées ont été reçus par le 112 du ministère de l'Intérieur.", sourceId: 'a2', quote: sent('a2', 0) },
       { id: 'f4', text: '10 communes votent à la proportionnelle, 2 à la majoritaire.', sourceId: 'a2', quote: sent('a2', 4) },
+      { id: 'f5', text: "Le Contrat civil n'a pas de concurrent à Achtarak.", sourceId: 'a3', quote: sent('a3', 3) },
     ],
     places: [
       { name: 'Achtarak', province: 'Aragatsotn' },
@@ -26,11 +27,11 @@ function valide() {
     ],
     scenes: [
       { template: 'keyNumber', factIds: ['f1'], value: '233 494' },
-      { template: 'map', factIds: ['f2'], places: ['Achtarak', 'Metsadzor'], bubbles: [{ place: 'Achtarak', value: '49 000' }, { place: 'Metsadzor', value: '73' }] },
+      { template: 'map', factIds: ['f1', 'f2'], places: ['Achtarak', 'Metsadzor'], bubbles: [{ place: 'Achtarak', value: '49 000' }, { place: 'Metsadzor', value: '73' }] },
       { template: 'compare', factIds: ['f2'], values: ['49 000', '73'], places: ['Achtarak', 'Metsadzor'] },
       { template: 'keyNumber', factIds: ['f3'], value: '3' },
       { template: 'tally', factIds: ['f4'], values: ['10', '2'] },
-      { template: 'photos', factIds: ['f1'], places: ['Achtarak'] },
+      { template: 'photos', factIds: ['f5'], places: ['Achtarak'] },
     ],
   }
 }
@@ -45,7 +46,7 @@ const casse = (mut, attendu) => {
 }
 
 test('fixture : les phrases extraites existent', () => {
-  for (const [id, i] of [['a3', 0], ['a3', 2], ['a2', 0], ['a2', 4]]) assert.ok(sent(id, i), `${id}[${i}]`)
+  for (const [id, i] of [['a3', 0], ['a3', 2], ['a3', 3], ['a2', 0], ['a2', 4]]) assert.ok(sent(id, i), `${id}[${i}]`)
 })
 
 test('fiche valide : aucun problème, fiche complète', () => {
@@ -148,4 +149,43 @@ test('sceneStructureProblems : 5 à 9 scènes, accroche keyNumber | compare | ma
   assert.equal(sceneStructureProblems(mk('map', 'tally', 'tally', 'photos')).length, 1)
   assert.equal(sceneStructureProblems(mk('photos', 'tally', 'tally', 'photos', 'tally')).length, 1)
   assert.equal(sceneStructureProblems(undefined).length, 1)
+})
+
+// Finding 4 : valeurs d'un compare / tally venues d'UN seul fait ; pas deux scènes sur les mêmes faits ou valeurs.
+test('compare : valeurs tirées de deux faits différents → refus', () =>
+  casse(f => { f.scenes[2] = { template: 'compare', factIds: ['f2', 'f3'], values: ['73', '3'] } }, /scène 3.*même fait/))
+test('tally : valeurs tirées de deux faits différents → refus', () =>
+  casse(f => { f.scenes[4] = { template: 'tally', factIds: ['f3', 'f4'], values: ['3', '10'] } }, /scène 5.*même fait/))
+test('deux scènes sur le même ensemble de faits → refus', () =>
+  casse(f => { f.scenes[5].factIds = ['f2', 'f1'] }, /scène 6.*mêmes faits que la scène 2/))
+test('deux scènes au même gabarit et aux mêmes valeurs → refus', () =>
+  casse(f => { f.scenes[3] = { template: 'keyNumber', factIds: ['f1', 'f3'], value: '233 494' } }, /scène 4.*mêmes valeurs que la scène 1/))
+
+// Finding 5 : sources = déclarées ∪ sources des faits ; toutes les URL du sujet gardées.
+test('sources : union des sources déclarées et des sources des faits', () => {
+  const f = valide()
+  f.sources = []
+  const r = parse(f)
+  assert.deepEqual(r.problems, [])
+  assert.deepEqual(r.fiche.sources.map(s => s.id).sort(), ['a2', 'a3'])
+  f.sources = [{ id: 'a1' }]
+  assert.deepEqual(parse(f).fiche.sources.map(s => s.id), ['a1', 'a3', 'a2'])
+})
+test('articleUrls : toutes les URL du sujet', () => {
+  assert.deepEqual(parse(valide()).fiche.articleUrls, topic.articles.map(a => a.url))
+})
+
+// Finding 6 : une citation trop courte ne prouve rien.
+test('citation trop courte (« 12 ») → refus', () => {
+  const f = valide()
+  f.facts[3] = { ...f.facts[3], text: '12 communes votent.', quote: '12' }
+  const r = parse(f)
+  assert.equal(r.fiche, null)
+  assert.ok(r.problems.some(p => /f4.*citation trop courte/.test(p)), JSON.stringify(r.problems))
+})
+test('citation : 5 mots arméniens suffisent, 25 caractères aussi', () => {
+  const f = valide()
+  f.facts[3] = { ...f.facts[3], text: '2 communes votent à la majoritaire.', quote: '10-ում համամասնական, 2-ում էլ մեծամասնական' }
+  assert.ok(text('a2').includes(f.facts[3].quote))
+  assert.deepEqual(parse(f).problems.filter(p => /trop courte/.test(p)), [])
 })

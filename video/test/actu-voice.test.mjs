@@ -27,7 +27,7 @@ const deps = (seconds, calls = {}) => ({
   synth: async (a) => { calls.synth = a; return { wav: Buffer.from('w'), model: 'm' } },
   ffmpeg: (args) => { const out = args.at(-1); if (out.endsWith('.mp3') || out.endsWith('.wav')) writeFileSync(out, 'x'); return '' },
   transcribeFn: async () => [{ text: 'Un deux. Trois quatre. Fin.', startMs: 0, endMs: 3000 }],
-  probe: () => seconds, log: () => {},
+  probe: () => seconds, log: () => {}, gate: () => [],
 })
 
 test('voiceFor : durée plausible → mp3 + words arrondis, style TV', async () => {
@@ -49,4 +49,17 @@ test('voiceFor : durée hors plage → refus, rien sur disque', async () => {
   assert.ok(r.refused)
   assert.ok(!existsSync(join(d, 'voice.fr.mp3')) && !existsSync(join(d, 'words.fr.json')))
   assert.match(msgs[0], /^✗ actu-video\/fr : .* — voix [\d.]+ s, attendu ~[\d.]+ s$/)
+})
+
+test('voiceFor : un sujet qui ne passe plus les gardes n’est pas dit (aucun appel TTS, rien sur disque)', async () => {
+  const d = mk(), calls = {}, msgs = []
+  const { gate: _gate, ...real } = deps(expectedSeconds(lines, 'fr'), calls) // garde réelle : pas de fiche.json ici
+  const r = await voiceFor(d, 'fr', { ...real, log: (m) => msgs.push(m) })
+  assert.ok(r.refused)
+  assert.equal(calls.synth, undefined)
+  assert.ok(!existsSync(join(d, 'voice.fr.mp3')) && !existsSync(join(d, 'words.fr.json')))
+  assert.match(msgs[0], /^✗ actu-video\/fr : av-\S+ — pas de fiche\.json$/)
+  const msgs2 = []
+  await voiceFor(d, 'fr', { ...real, gate: () => ['scène 1 : nombre ambigu « 233,494 »', 'x'], log: (m) => msgs2.push(m) })
+  assert.match(msgs2[0], /— scène 1 : nombre ambigu « 233,494 » ; x$/)
 })
