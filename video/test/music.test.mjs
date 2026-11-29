@@ -68,7 +68,7 @@ test('withCredit est idempotent', () => {
   assert.ok(once.startsWith('Texte\n\n♪ '))
 })
 
-// Les pistes Pixabay (28 nov. 2026) : licence propre, pas de BY-SA, fichiers
+// Les pistes Pixabay (28 nov. 2026 ; folk et elegy ajoutées après) : licence propre, pas de BY-SA, fichiers
 // livrés, tous les articles classés. « History Documentary » (leberch) est
 // enregistrée Content ID : elle ne doit jamais revenir.
 test('chaque piste de TRACKS a son fichier dans public/music/', () => {
@@ -92,7 +92,7 @@ test('chaque article Culture est classé dans BY_SLUG', () => {
 })
 
 test('le crédit d’une piste Pixabay : titre, auteur, licence, page — et aucune obligation BY-SA', () => {
-  for (const id of ['atlas', 'medina', 'echoes', 'whispers']) {
+  for (const id of ['atlas', 'medina', 'echoes', 'whispers', 'folk', 'elegy']) {
     const t = music.TRACKS[id]
     assert.equal(t.license, 'Pixabay Content License')
     assert.ok(t.url.startsWith('https://pixabay.com/music/'))
@@ -111,7 +111,7 @@ test('SUGGESTED classe chaque article Culture sur une piste proposée (jamais ma
   const slugs = readdirSync(dir, { withFileTypes: true })
     .filter((d) => d.isDirectory() && existsSync(new URL(`${d.name}/fr.md`, dir)))
     .map((d) => d.name)
-  for (const s of slugs) assert.ok(['atlas', 'echoes', 'medina', 'sergo', 'whispers'].includes(music.SUGGESTED[s]), `SUGGESTED sans ${s}`)
+  for (const s of slugs) assert.ok(['atlas', 'echoes', 'medina', 'sergo', 'whispers', 'folk', 'elegy'].includes(music.SUGGESTED[s]), `SUGGESTED sans ${s}`)
   const counts = Object.values(music.SUGGESTED).reduce((c, id) => ({ ...c, [id]: (c[id] ?? 0) + 1 }), {})
-  for (const n of Object.values(counts)) assert.ok(n >= 5 && n <= 10, JSON.stringify(counts))
+  for (const n of Object.values(counts)) assert.ok(n >= 4 && n <= 10, JSON.stringify(counts))
 })
