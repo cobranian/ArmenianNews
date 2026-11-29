@@ -1,7 +1,7 @@
 // Le texte d'UNE langue de « L'actualité en vidéo » : prompt, lecture de la réponse, contrôles.
 // Rien n'est relu par un humain avant publication : checkScript est la dernière garde. Logique pure, aucun réseau.
 // Aucun nombre dit ou affiché qui ne soit dans la fiche ; aucun alphabet de travers ; durée tenue.
-import { numbersIn, unbackedNumbers } from './actu-numbers.mjs'
+import { numberWords, numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 import { translationScriptProblem } from './brief-script.mjs'
 
 // Débit de la voix, en caractères (espaces compris) par seconde.
@@ -99,8 +99,9 @@ export function checkScript(script, fiche, places, lang) {
 
   const backed = new Set()
   for (const f of fiche.facts) for (const n of numbersIn(f.text)) backed.add(n)
-  const noter = (où, texte) => {
-    for (const n of unbackedNumbers(texte, backed)) problems.push(`${où} : le nombre « ${n} » n'est dans aucun fait de la fiche`)
+  const noter = (où, texte, champ = où) => {
+    for (const w of numberWords(texte, lang)) problems.push(`${où} : nombre en lettres « ${w} » — écrire en chiffres`)
+    for (const n of unbackedNumbers(texte, backed)) problems.push(`${champ} : le nombre « ${n} » n'est dans aucun fait de la fiche`)
   }
 
   sc.forEach((s, i) => {
@@ -112,15 +113,15 @@ export function checkScript(script, fiche, places, lang) {
       const attendu = expectedLabels(fiche.scenes[i])
       if (s.labels.length !== attendu) problems.push(`${où} : ${s.labels.length} libellé(s) pour ${attendu} attendu(s)`)
     }
-    noter(`${où} (dit)`, s.spoken)
-    noter(`${où} (surtitre)`, s.eyebrow)
-    noter(`${où} (titre)`, s.title)
-    noter(`${où} (libellés)`, s.labels.join(' '))
+    noter(où, s.spoken, `${où} (dit)`)
+    noter(où, s.eyebrow, `${où} (surtitre)`)
+    noter(où, s.title, `${où} (titre)`)
+    noter(où, s.labels.join(' '), `${où} (libellés)`)
   })
   const outro = script?.outro ?? { spoken: '', kicker: '' }
   if (!outro.spoken) problems.push('générique : texte dit vide')
-  noter('générique (dit)', outro.spoken)
-  noter('générique (ligne)', outro.kicker)
+  noter('générique', outro.spoken, 'générique (dit)')
+  noter('générique', outro.kicker, 'générique (ligne)')
 
   const dit = [...sc.map(s => s.spoken), outro.spoken].join(' ')
   const tout = [...sc.flatMap(s => [s.spoken, s.eyebrow, s.title, ...s.labels]), outro.spoken, outro.kicker].join('\n')

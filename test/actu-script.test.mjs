@@ -14,9 +14,9 @@ const places = [{ name: 'Achtarak', qid: 'Q1', lat: 40, lon: 44, labels: { fr: '
 // surtitre, titre et libellés par scène (affichés à l'écran)
 const HABILLAGE = [
   { eyebrow: 'Élections locales', title: 'Un scrutin local', labels: ['électeurs aux urnes'] },
-  { eyebrow: 'Douze communes', title: 'Du nord au Syunik', labels: [] },
+  { eyebrow: '12 communes', title: 'Du nord au Syunik', labels: [] },
   { eyebrow: 'Bureaux de vote', title: 'Ouverts de 8 h à 20 h', labels: ['bureaux de vote'] },
-  { eyebrow: 'Deux scrutins', title: 'Listes ou candidats', labels: ['communes à listes', 'communes à candidats'] },
+  { eyebrow: '2 scrutins', title: 'Listes ou candidats', labels: ['communes à listes', 'communes à candidats'] },
   { eyebrow: 'Les écarts', title: 'Achtarak contre Metsadzor', labels: ['électeurs à Achtarak', 'électeurs à Metsadzor'] },
   { eyebrow: 'Le Contrat civil', title: 'Sans adversaire', labels: [] },
   { eyebrow: 'Duels serrés', title: 'Kapan, Sevan, Spitak', labels: [] },
@@ -37,6 +37,27 @@ test('fixture : 8 scènes + générique, durée dans la fenêtre', () => {
 
 test('le script français des élections passe', () => {
   assert.deepEqual(checkScript(fr(), fiche, places, 'fr'), [])
+})
+
+test('R8 : un nombre en lettres est refusé dans chaque champ', () => {
+  const champs = [
+    s => (s.scenes[1].spoken = s.scenes[1].spoken.replace('12', 'Quinze')),
+    s => (s.scenes[3].spoken = s.scenes[3].spoken.replace('10', 'mille')),
+    s => (s.scenes[0].eyebrow = 'Deux scrutins'),
+    s => (s.scenes[0].title = 'Les trois urnes'),
+    s => (s.scenes[3].labels[0] = 'dix listes'),
+    s => (s.outro.spoken += ' Vingt questions.'),
+    s => (s.outro.kicker = 'Dès huit heures'),
+  ]
+  for (const mut of champs) {
+    const s = fr()
+    mut(s)
+    const p = checkScript(s, fiche, places, 'fr')
+    assert.ok(p.some(x => /nombre en lettres « .+ » — écrire en chiffres/.test(x)), JSON.stringify(p))
+  }
+  const s = fr()
+  s.scenes[1].spoken = s.scenes[1].spoken.replace('12', 'Quinze')
+  assert.ok(checkScript(s, fiche, places, 'fr').some(x => x.startsWith('scène 2 : nombre en lettres « Quinze »')))
 })
 
 test('un nombre absent de la fiche est cité', () => {
