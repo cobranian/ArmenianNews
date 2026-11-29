@@ -1,0 +1,21 @@
+{
+  "key": "elections-locales",
+  "title": "Élections locales : 12 communes votent",
+  "facts": [
+    { "id": "f1", "text": "12 communes d'Arménie élisent leurs autorités locales dans 317 bureaux, pour 233 494 électeurs." },
+    { "id": "f2", "text": "Achtarak compte le plus d'électeurs (49 000), Metsadzor le moins (73)." },
+    { "id": "f3", "text": "3 signalements de violations présumées ont été reçus par le 112 du ministère de l'Intérieur." },
+    { "id": "f4", "text": "10 communes votent à la proportionnelle, 2 à la majoritaire." },
+    { "id": "f5", "text": "Les bureaux de vote sont ouverts de 8 heures à 20 heures." }
+  ],
+  "scenes": [
+    { "template": "keyNumber", "factIds": ["f1"], "value": "233 494" },
+    { "template": "map", "factIds": ["f2"], "places": ["Achtarak", "Metsadzor"] },
+    { "template": "keyNumber", "factIds": ["f1"], "value": "317" },
+    { "template": "tally", "factIds": ["f4"], "values": ["10", "2"] },
+    { "template": "compare", "factIds": ["f2"], "values": ["49 000", "73"] },
+    { "template": "photos", "factIds": ["f1"], "places": ["Achtarak"] },
+    { "template": "photos", "factIds": ["f1"], "places": ["Kapan"] },
+    { "template": "keyNumber", "factIds": ["f3"], "value": "3" }
+  ]
+}

@@ -1,0 +1,134 @@
+// Le texte d'UNE langue de « L'actualité en vidéo » : prompt, lecture de la réponse, contrôles.
+// Rien n'est relu par un humain avant publication : checkScript est la dernière garde. Logique pure, aucun réseau.
+// Aucun nombre dit ou affiché qui ne soit dans la fiche ; aucun alphabet de travers ; durée tenue.
+import { numbersIn, unbackedNumbers } from './actu-numbers.mjs'
+import { translationScriptProblem } from './brief-script.mjs'
+
+// Débit de la voix, en caractères (espaces compris) par seconde.
+export const RATE = { fr: 16.1, ru: 14.8, hy: 15.5 }
+const DEFAULT_RATE = 15.5
+export const MIN_S = 35
+export const MAX_S = 75
+const MAX_EYEBROW = 28
+const MAX_TITLE = 60
+
+const LANG_NAME = { fr: 'français', de: 'allemand', it: 'italien', en: 'anglais', es: 'espagnol', hy: 'arménien', ru: 'russe' }
+const rate = lang => RATE[lang] ?? DEFAULT_RATE
+
+// Nombre de pastilles que chaque gabarit attend.
+function expectedLabels(sc) {
+  switch (sc?.template) {
+    case 'keyNumber': return 1
+    case 'compare': return 2
+    case 'tally': return Array.isArray(sc.values) ? sc.values.length : 0
+    default: return 0
+  }
+}
+
+export function scriptPrompt(fiche, places, lang) {
+  const nom = LANG_NAME[lang] ?? lang
+  const lieux = places.map(p => `- ${p.name} : écrire « ${p.labels?.[lang] ?? p.name} »`).join('\n')
+  const scenes = fiche.scenes
+    .map((sc, i) => {
+      const faits = (sc.factIds ?? []).map(id => fiche.facts.find(f => f.id === id)?.text).filter(Boolean).join(' / ')
+      const detail = [sc.value && `valeur ${sc.value}`, sc.values && `valeurs ${sc.values.join(' | ')}`, sc.places && `lieux ${sc.places.join(', ')}`]
+        .filter(Boolean)
+        .join(' ; ')
+      return `${i + 1}. ${sc.template}${detail ? ` (${detail})` : ''} — ${faits}`
+    })
+    .join('\n')
+  const faits = fiche.facts.map(f => `- ${f.text}`).join('\n')
+  const exemple = {
+    scenes: [{ spoken: '…', eyebrow: '…', title: '…', labels: ['…'] }],
+    outro: { spoken: '…', kicker: '…' },
+  }
+  return [
+    {
+      role: 'system',
+      content:
+        `Tu écris le texte dit et affiché d'une courte vidéo d'actualité verticale, en ${nom}.\n` +
+        `Règles absolues :\n` +
+        `- Aucun fait, nombre ou nom qui ne soit dans la fiche ci-dessous.\n` +
+        `- Tous les nombres en CHIFFRES (jamais en lettres), tels que dans la fiche.\n` +
+        `- Phrases pour l'oreille : courtes, une idée chacune, pas de parenthèses ni de sigles.\n` +
+        `- La première phrase est l'accroche.\n` +
+        `- Noms de lieux : exactement l'écriture donnée ci-dessous.\n` +
+        `- Durée dite visée : ${MIN_S} à ${MAX_S} secondes, soit ${Math.round(MIN_S * rate(lang))} à ${Math.round(MAX_S * rate(lang))} caractères en tout.\n` +
+        `- Par scène : spoken (la phrase dite), eyebrow (${MAX_EYEBROW} caractères au plus), title (${MAX_TITLE} au plus), labels (keyNumber 1 libellé, compare 2, tally autant que de valeurs, map et photos aucun).\n` +
+        `- outro : spoken (la phrase finale) et kicker (ligne du générique).\n` +
+        `Réponds par UN objet JSON, sans autre texte : ${JSON.stringify(exemple)}`,
+    },
+    {
+      role: 'user',
+      content: `Titre : ${fiche.title}\n\nFaits :\n${faits}\n\nLieux :\n${lieux || '(aucun)'}\n\nScènes (${fiche.scenes.length}, une entrée par scène, dans l'ordre) :\n${scenes}`,
+    },
+  ]
+}
+
+function parseJson(reply) {
+  const s = String(reply ?? '')
+  const m = s.match(/```(?:json)?\s*([\s\S]*?)```/)
+  try {
+    return JSON.parse((m ? m[1] : s).trim())
+  } catch {
+    return null
+  }
+}
+
+const str = x => (typeof x === 'string' ? x.trim() : '')
+
+/** Réponse du modèle → Script, ou null si elle est illisible. Le nombre de scènes n'est PAS contrôlé ici : checkScript. */
+export function parseScript(reply, fiche, lang) {
+  const data = parseJson(reply)
+  if (!data || typeof data !== 'object' || !Array.isArray(data.scenes) || !data.scenes.length) return null
+  if (!data.outro || typeof data.outro !== 'object') return null
+  const scenes = data.scenes.map(sc => ({
+    spoken: str(sc?.spoken),
+    eyebrow: str(sc?.eyebrow),
+    title: str(sc?.title),
+    labels: Array.isArray(sc?.labels) ? sc.labels.map(str) : [],
+  }))
+  return { lang, scenes, outro: { spoken: str(data.outro.spoken), kicker: str(data.outro.kicker) } }
+}
+
+/** Problèmes (en français) d'un script ; liste vide = publiable. */
+export function checkScript(script, fiche, places, lang) {
+  const problems = []
+  const sc = script?.scenes ?? []
+  if (sc.length !== fiche.scenes.length) problems.push(`${sc.length} scènes pour une fiche à ${fiche.scenes.length}`)
+
+  const backed = new Set()
+  for (const f of fiche.facts) for (const n of numbersIn(f.text)) backed.add(n)
+  const noter = (où, texte) => {
+    for (const n of unbackedNumbers(texte, backed)) problems.push(`${où} : le nombre « ${n} » n'est dans aucun fait de la fiche`)
+  }
+
+  sc.forEach((s, i) => {
+    const où = `scène ${i + 1}`
+    if (!s.spoken) problems.push(`${où} : texte dit vide`)
+    if ([...s.eyebrow].length > MAX_EYEBROW) problems.push(`${où} : surtitre trop long (${[...s.eyebrow].length} caractères, ${MAX_EYEBROW} au plus)`)
+    if ([...s.title].length > MAX_TITLE) problems.push(`${où} : titre trop long (${[...s.title].length} caractères, ${MAX_TITLE} au plus)`)
+    if (fiche.scenes[i]) {
+      const attendu = expectedLabels(fiche.scenes[i])
+      if (s.labels.length !== attendu) problems.push(`${où} : ${s.labels.length} libellé(s) pour ${attendu} attendu(s)`)
+    }
+    noter(`${où} (dit)`, s.spoken)
+    noter(`${où} (surtitre)`, s.eyebrow)
+    noter(`${où} (titre)`, s.title)
+    noter(`${où} (libellés)`, s.labels.join(' '))
+  })
+  const outro = script?.outro ?? { spoken: '', kicker: '' }
+  if (!outro.spoken) problems.push('générique : texte dit vide')
+  noter('générique (dit)', outro.spoken)
+  noter('générique (ligne)', outro.kicker)
+
+  const dit = [...sc.map(s => s.spoken), outro.spoken].join(' ')
+  const tout = [...sc.flatMap(s => [s.spoken, s.eyebrow, s.title, ...s.labels]), outro.spoken, outro.kicker].join('\n')
+  const alphabet = translationScriptProblem(tout, lang)
+  if (alphabet) problems.push(`alphabet : ${alphabet}`)
+
+  const secondes = [...dit].length / rate(lang)
+  if (secondes < MIN_S) problems.push(`texte trop court : ${Math.round(secondes)} s estimées, ${MIN_S} au moins`)
+  else if (secondes > MAX_S) problems.push(`texte trop long : ${Math.round(secondes)} s estimées, ${MAX_S} au plus`)
+  return problems
+}

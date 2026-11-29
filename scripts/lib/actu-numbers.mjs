@@ -9,16 +9,29 @@ const RE = new RegExp(
   'g',
 )
 
+// Lectures d'UN nombre trouvé par RE : une seule, sauf le groupe unique ambigu qui en rend deux.
+function readings(m) {
+  if (m[1]) {
+    const groups = m[1].split(new RegExp(`[${SEP}.,]`))
+    const out = [groups.join('')]
+    // un seul groupe séparé par . ou , : peut aussi être une décimale
+    if (groups.length === 2 && /[.,]/.test(m[1])) out.push(`${groups[0]}.${groups[1]}`)
+    return out
+  }
+  return [m[2] ? m[2].replace(',', '.') : m[3]]
+}
+
 export function numbersIn(text) {
   const out = new Set()
+  for (const m of String(text ?? '').matchAll(RE)) for (const r of readings(m)) out.add(r)
+  return out
+}
+
+/** Les nombres de `text`, tels qu'écrits, dont AUCUNE lecture n'est dans `backed` (chaque nombre doit être couvert). */
+export function unbackedNumbers(text, backed) {
+  const out = []
   for (const m of String(text ?? '').matchAll(RE)) {
-    if (m[1]) {
-      const groups = m[1].split(new RegExp(`[${SEP}.,]`))
-      out.add(groups.join(''))
-      // un seul groupe séparé par . ou , : peut aussi être une décimale
-      if (groups.length === 2 && /[.,]/.test(m[1])) out.add(`${groups[0]}.${groups[1]}`)
-    } else if (m[2]) out.add(m[2].replace(',', '.'))
-    else out.add(m[3])
+    if (!readings(m).some(r => backed.has(r))) out.push(m[0])
   }
   return out
 }

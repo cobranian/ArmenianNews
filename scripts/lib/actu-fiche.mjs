@@ -2,7 +2,7 @@
 // Le CLI envoie fichePrompt() au modèle et repasse sa réponse par parseFiche(), qui ne croit rien :
 // chaque citation doit exister mot pour mot dans un résumé, chaque nombre d'un fait dans sa citation,
 // chaque nombre affiché dans les faits. Toutes les anomalies sont rendues (en français), pas la première.
-import { numbersIn } from './actu-numbers.mjs'
+import { numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 
 export const TEMPLATES = ['keyNumber', 'map', 'photos', 'tally', 'compare']
 
@@ -67,22 +67,6 @@ function parseJson(reply) {
   } catch {
     return null
   }
-}
-
-// Nombres d'un texte groupés par lecture : « 1,973 » rend {'1973','1.973'}, un seul nombre à deux lectures.
-function numberGroups(text) {
-  const set = numbersIn(text)
-  const joined = new Set()
-  const groups = []
-  for (const n of set) {
-    const j = /^\d{1,3}\.\d{3}$/.test(n) ? n.replace('.', '') : null
-    if (j && set.has(j)) {
-      joined.add(j)
-      groups.push([n, j])
-    }
-  }
-  for (const n of set) if (!joined.has(n) && !groups.some(g => g[0] === n)) groups.push([n])
-  return groups
 }
 
 // Insensible à la casse et aux accents, sur mots entiers (« Armé » n'est pas dans « Arménie »).
@@ -164,14 +148,13 @@ export function parseFiche(reply, topic) {
 
   // Chaque nombre de v doit être couvert (une des lectures d'un nombre ambigu suffit).
   const checkValue = (label, v, nums) => {
-    const gs = numberGroups(v)
-    if (!gs.length) problems.push(`${label} : « ${v} » n'est pas un nombre`)
-    else if (!gs.every(g => g.some(n => nums.has(n)))) problems.push(`${label} : le nombre « ${v} » n'est dans aucun fait cité`)
+    if (!numbersIn(v).size) problems.push(`${label} : « ${v} » n'est pas un nombre`)
+    else if (unbackedNumbers(v, nums).length) problems.push(`${label} : le nombre « ${v} » n'est dans aucun fait cité`)
   }
   if (title) {
     const all = new Set()
     for (const s of factNums.values()) for (const n of s) all.add(n)
-    if (!numberGroups(title).every(g => g.some(n => all.has(n)))) problems.push(`titre : un nombre de « ${title} » n'est dans aucun fait`)
+    if (unbackedNumbers(title, all).length) problems.push(`titre : un nombre de « ${title} » n'est dans aucun fait`)
   }
   const checkPlaces = (label, names) => {
     for (const n of arr(names)) if (!placeNames.has(n)) problems.push(`${label} : lieu « ${n} » absent de places`)

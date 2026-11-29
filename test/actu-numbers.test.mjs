@@ -22,3 +22,15 @@ test('heures et suffixes collés', () => {
   assert.deepEqual(s('de 8 h à 20h, ժամը 8-ից մինչև 20-ը'), ['20', '8'])
 })
 test('aucun nombre', () => assert.equal(numbersIn('Mais pas pour le Parlement.').size, 0))
+test('unbackedNumbers : nombres sans appui, tels qu\'écrits', async () => {
+  const { unbackedNumbers } = await import('../scripts/lib/actu-numbers.mjs')
+  assert.deepEqual(unbackedNumbers('233 495 électeurs, 317 bureaux', new Set(['233494', '317'])), ['233 495'])
+  assert.deepEqual(unbackedNumbers('12 et 3', new Set(['12', '3'])), [])
+  assert.deepEqual(unbackedNumbers('aucun nombre', new Set()), [])
+})
+test('unbackedNumbers : une lecture suffit pour un nombre ambigu, chaque nombre compte', async () => {
+  const { unbackedNumbers } = await import('../scripts/lib/actu-numbers.mjs')
+  assert.deepEqual(unbackedNumbers('1,973', new Set(['1973'])), [])
+  assert.deepEqual(unbackedNumbers('1,973', new Set(['1.973'])), [])
+  assert.deepEqual(unbackedNumbers('1,973 et 8', new Set(['1973'])), ['8'])
+})

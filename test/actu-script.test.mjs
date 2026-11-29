@@ -1,0 +1,132 @@
+// Garde : le texte d'une langue de « L'actualité en vidéo » (dernière garde avant publication automatique).
+// Fixture : le script français validé des élections locales du 29 nov. 2026 (9 lignes : 8 scènes + générique),
+// face à test/fixtures/actu-elections-fiche.json. Aucun réseau.
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { RATE, MIN_S, MAX_S, scriptPrompt, parseScript, checkScript } from '../scripts/lib/actu-script.mjs'
+
+const lire = n => readFileSync(new URL(`./fixtures/${n}`, import.meta.url), 'utf8')
+const fiche = JSON.parse(lire('actu-elections-fiche.json'))
+const lignes = lire('actu-elections-script.fr.txt').split('\n').map(l => l.trim()).filter(Boolean)
+const places = [{ name: 'Achtarak', qid: 'Q1', lat: 40, lon: 44, labels: { fr: 'Achtarak', ru: 'Аштарак' } }]
+
+// surtitre, titre et libellés par scène (affichés à l'écran)
+const HABILLAGE = [
+  { eyebrow: 'Élections locales', title: 'Un scrutin local', labels: ['électeurs aux urnes'] },
+  { eyebrow: 'Douze communes', title: 'Du nord au Syunik', labels: [] },
+  { eyebrow: 'Bureaux de vote', title: 'Ouverts de 8 h à 20 h', labels: ['bureaux de vote'] },
+  { eyebrow: 'Deux scrutins', title: 'Listes ou candidats', labels: ['communes à listes', 'communes à candidats'] },
+  { eyebrow: 'Les écarts', title: 'Achtarak contre Metsadzor', labels: ['électeurs à Achtarak', 'électeurs à Metsadzor'] },
+  { eyebrow: 'Le Contrat civil', title: 'Sans adversaire', labels: [] },
+  { eyebrow: 'Duels serrés', title: 'Kapan, Sevan, Spitak', labels: [] },
+  { eyebrow: 'Signalements', title: 'Un vote multiple', labels: ['signalements'] },
+]
+const fr = () => ({
+  lang: 'fr',
+  scenes: lignes.slice(0, -1).map((spoken, i) => ({ spoken, ...HABILLAGE[i] })),
+  outro: { spoken: lignes.at(-1), kicker: 'Dépouillement dès 20 h' },
+})
+
+test('fixture : 8 scènes + générique, durée dans la fenêtre', () => {
+  assert.equal(lignes.length, 9)
+  assert.equal(fiche.scenes.length, 8)
+  const n = [...lignes.join(' ')].length / RATE.fr
+  assert.ok(n >= MIN_S && n <= MAX_S, `${n} s`)
+})
+
+test('le script français des élections passe', () => {
+  assert.deepEqual(checkScript(fr(), fiche, places, 'fr'), [])
+})
+
+test('un nombre absent de la fiche est cité', () => {
+  const s = fr()
+  s.scenes[0].spoken = s.scenes[0].spoken.replace('233 494', '233 495')
+  const p = checkScript(s, fiche, places, 'fr')
+  assert.ok(p.some(x => x.includes('scène 1') && x.includes('233 495')), JSON.stringify(p))
+})
+
+test('un nombre inventé dans un titre, un libellé ou le générique est refusé', () => {
+  const s = fr()
+  s.scenes[1].title = '99 communes'
+  s.scenes[3].labels[0] = '77 listes'
+  s.outro.kicker = 'Dès 21 h'
+  const p = checkScript(s, fiche, places, 'fr')
+  assert.ok(p.some(x => x.includes('scène 2') && x.includes('99')), JSON.stringify(p))
+  assert.ok(p.some(x => x.includes('scène 4') && x.includes('77')), JSON.stringify(p))
+  assert.ok(p.some(x => x.includes('générique') && x.includes('21')), JSON.stringify(p))
+})
+
+test('texte de 200 caractères : trop court', () => {
+  const s = fr()
+  s.scenes.forEach(x => (x.spoken = 'Mots.'))
+  s.outro.spoken = 'x'.repeat(200 - 5 * 8 - 8) // 8 espaces de jonction
+  assert.equal([...[...s.scenes.map(x => x.spoken), s.outro.spoken].join(' ')].length, 200)
+  const p = checkScript(s, fiche, places, 'fr')
+  assert.ok(p.some(x => /trop court/.test(x)), JSON.stringify(p))
+})
+
+test('texte trop long', () => {
+  const s = fr()
+  s.outro.spoken = 'Une phrase de plus. '.repeat(80)
+  assert.ok(checkScript(s, fiche, places, 'fr').some(x => /trop long/.test(x)))
+})
+
+test('russe avec 20 % de latin : la raison de translationScriptProblem', () => {
+  const cyr = 'Сегодня в Армении проходят местные выборы. '.repeat(25)
+  const lat = 'the quick brown fox jumps over the lazy dog. '.repeat(6)
+  const s = {
+    lang: 'ru',
+    scenes: fiche.scenes.map(sc => ({
+      spoken: cyr.slice(0, 120),
+      eyebrow: '',
+      title: '',
+      labels: Array.from({ length: sc.template === 'keyNumber' ? 1 : sc.template === 'compare' ? 2 : sc.template === 'tally' ? sc.values.length : 0 }, () => 'Аштарак'),
+    })),
+    outro: { spoken: lat, kicker: '' },
+  }
+  const p = checkScript(s, fiche, places, 'ru')
+  assert.ok(p.some(x => /^alphabet : \d+ % de lettres hors de l'alphabet attendu/.test(x)), JSON.stringify(p))
+})
+
+test('6 scènes pour une fiche à 8 : problème', () => {
+  const s = fr()
+  s.scenes.length = 6
+  assert.ok(checkScript(s, fiche, places, 'fr').some(x => x.includes('6 scènes pour une fiche à 8')))
+})
+
+test('surtitre > 28 et titre > 60 caractères', () => {
+  const s = fr()
+  s.scenes[0].eyebrow = 'x'.repeat(29)
+  s.scenes[0].title = 'x'.repeat(61)
+  const p = checkScript(s, fiche, places, 'fr')
+  assert.ok(p.some(x => /surtitre trop long/.test(x)) && p.some(x => /titre trop long/.test(x)))
+})
+
+test('libellés : le nombre dépend du gabarit', () => {
+  const s = fr()
+  s.scenes[0].labels = []
+  s.scenes[4].labels = ['un seul']
+  const p = checkScript(s, fiche, places, 'fr')
+  assert.ok(p.some(x => x.includes('scène 1') && /libellé/.test(x)))
+  assert.ok(p.some(x => x.includes('scène 5') && /libellé/.test(x)))
+})
+
+test('parseScript : JSON, bloc ```json```, illisible', () => {
+  const obj = fr()
+  const rep = JSON.stringify({ scenes: obj.scenes, outro: obj.outro })
+  assert.deepEqual(parseScript('```json\n' + rep + '\n```', fiche, 'fr'), obj)
+  assert.equal(parseScript('pas du json', fiche, 'fr'), null)
+  assert.equal(parseScript('{"scenes":[]}', fiche, 'fr'), null)
+  assert.equal(parseScript('[1]', fiche, 'fr'), null)
+})
+
+test('scriptPrompt : règles, lieux localisés, une ligne par scène', () => {
+  const m = scriptPrompt(fiche, places, 'ru')
+  assert.deepEqual(m.map(x => x.role), ['system', 'user'])
+  assert.match(m[0].content, /CHIFFRES/)
+  assert.match(m[0].content, /accroche/)
+  assert.match(m[1].content, /Аштарак/)
+  assert.equal([...m[1].content.matchAll(/^\d+\. /gm)].length, 8)
+  assert.match(m[1].content, /233 494/)
+})
