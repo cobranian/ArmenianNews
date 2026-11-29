@@ -1,0 +1,332 @@
+{
+  "key": "tenue-d-elections-locales-dans-12-municipalites",
+  "rubric": "politique",
+  "title": "Élections locales dans 12 municipalités d'Arménie",
+  "sources": [
+    {
+      "id": "a9",
+      "url": "https://armenpress.am/hy/article/1266911",
+      "source": "armenpress"
+    },
+    {
+      "id": "a21",
+      "url": "https://civilnet.am/hy/news/1015701",
+      "source": "civilnet"
+    },
+    {
+      "id": "a39",
+      "url": "https://news.am/hy/news/1077850",
+      "source": "newsam"
+    },
+    {
+      "id": "a80",
+      "url": "https://news.am/ru/news/1077850",
+      "source": "newsam"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "text": "En Arménie, 233,494 citoyens ont le droit de voter dans 317 bureaux de vote répartis dans 12 municipalités.",
+      "sourceId": "a21",
+      "quote": "Հայաստանի 12 համայնքներում ՏԻՄ ընտրություններ են կայացնում՝ 317 ընտրատեղամասերում, որտեղ քվեարկելու իրավունք ունի 233,494 քաղաքացի։"
+    },
+    {
+      "id": "f2",
+      "text": "Le vote se déroule selon le système proportionnel dans 10 municipalités, dont Spitak, Sevan, Amasia, Ashotsk, Kapan, Baghramyan, Metsamor, Aparan, Achtarak et Noyemberyan, et au système majoritaire à Arevut et Metsadzor.",
+      "sourceId": "a39",
+      "quote": "Համամասնական համակարգով ընտրություններ են լինում 10 համայնքներում՝ Սպիտակ, Սեւան, Ամասիա, Աշոցք, Կապան, Բաղրամյան, Մեծամոր, Ապարան, Աշտարակ և Նոյեմբերյան, իսկ մեծամասնային համակարգով՝ Արեւուտ և Մեծաձոր համայնքներում։"
+    },
+    {
+      "id": "f3",
+      "text": "Achtarak compte le plus grand nombre d'électeurs avec 49,000 inscrits, tandis que Metsadzor en compte le moins avec 73.",
+      "sourceId": "a21",
+      "quote": "Ամենաշատ ընտրող ունի Աշտարակում (49,000), ամենաքիչ՝ Մեծաձորում (73)։"
+    },
+    {
+      "id": "f4",
+      "text": "Tous les 317 bureaux de vote fonctionnent de 08:00 à 20:00 avant le début du dépouillement des votes.",
+      "sourceId": "a80",
+      "quote": "Все 317 избирательных участков работают с 08:00 до 20:00, после чего начнётся подсчёт голосов."
+    },
+    {
+      "id": "f5",
+      "text": "Dans la province d'Aragatsotn, les élections se tiennent au système majoritaire dans les municipalités d'Arevut et de Metsadzor.",
+      "sourceId": "a9",
+      "quote": "Արագածոտնի Արևուտ և Մեծաձոր համայնքներում ընտրությունները մեծամասնային համակարգով են։"
+    }
+  ],
+  "places": [
+    {
+      "name": "Achtarak",
+      "qid": "Q39510",
+      "lat": 40.3,
+      "lon": 44.4,
+      "labels": {
+        "fr": "Achtarak",
+        "de": "Aschtarak",
+        "it": "Ashtarak",
+        "en": "Ashtarak",
+        "es": "Ashtarak",
+        "hy": "Աշտարակ",
+        "ru": "Аштарак"
+      },
+      "image": "P8252523 Ashtarak.JPG"
+    },
+    {
+      "name": "Metsadzor",
+      "qid": "Q2668099",
+      "lat": 40.383333333333,
+      "lon": 44.05,
+      "labels": {
+        "fr": "Metsadsor",
+        "de": "Mezadzor",
+        "it": "Setsadzor",
+        "en": "Metsadzor",
+        "es": "Metsadzor",
+        "hy": "Մեծաձոր",
+        "ru": "Мецадзор"
+      }
+    },
+    {
+      "name": "Arevut",
+      "qid": "Q2630092",
+      "lat": 40.366666666667,
+      "lon": 43.783333333333,
+      "labels": {
+        "fr": "Arevut",
+        "de": "Arevut",
+        "it": "Arevut",
+        "en": "Arevut",
+        "es": "Arevut",
+        "hy": "Արևուտ",
+        "ru": "Аревут"
+      }
+    },
+    {
+      "name": "Aparan",
+      "qid": "Q39618",
+      "lat": 40.596111111111,
+      "lon": 44.353611111111,
+      "labels": {
+        "fr": "Aparan",
+        "de": "Aparan",
+        "it": "Aparan",
+        "en": "Aparan",
+        "es": "Aparan",
+        "hy": "Ապարան",
+        "ru": "Апаран"
+      },
+      "image": "Aparan.jpg"
+    },
+    {
+      "name": "Spitak",
+      "qid": "Q280755",
+      "lat": 40.837222222222,
+      "lon": 44.2675,
+      "labels": {
+        "fr": "Spitak",
+        "de": "Spitak",
+        "it": "Spitak",
+        "en": "Spitak",
+        "es": "Spitak",
+        "hy": "Սպիտակ",
+        "ru": "Спитак"
+      },
+      "image": "Spitak Спитак, Армения.jpg"
+    },
+    {
+      "name": "Sevan",
+      "qid": "Q39625",
+      "lat": 40.555,
+      "lon": 44.953611111111,
+      "labels": {
+        "fr": "Sevan",
+        "de": "Sewan",
+        "it": "Sevan",
+        "en": "Sevan",
+        "es": "Sevan",
+        "hy": "Սևան",
+        "ru": "Севан"
+      },
+      "image": "Sevan new collection.jpg"
+    },
+    {
+      "name": "Kapan",
+      "qid": "Q31583",
+      "lat": 39.201111111111,
+      "lon": 46.415,
+      "labels": {
+        "fr": "Kapan",
+        "de": "Kapan",
+        "it": "Kapan",
+        "en": "Kapan",
+        "es": "Kapan",
+        "hy": "Կապան",
+        "ru": "Капан"
+      },
+      "image": "Kapan collage.jpg"
+    },
+    {
+      "name": "Noyemberyan",
+      "qid": "Q34372",
+      "lat": 41.1725,
+      "lon": 44.993611111111,
+      "labels": {
+        "fr": "Noyemberian",
+        "de": "Noyemberian",
+        "it": "Noyemberyan",
+        "en": "Noyemberyan",
+        "es": "Noyemberyan",
+        "hy": "Նոյեմբերյան",
+        "ru": "Ноемберян"
+      },
+      "image": "Noyemberyan Ноемберян 1.jpg"
+    },
+    {
+      "name": "Ashotsk",
+      "qid": "Q39506",
+      "lat": 41.0375,
+      "lon": 43.858055555556,
+      "labels": {
+        "fr": "Ashotsk",
+        "de": "Ashotsk",
+        "it": "Ashotsk",
+        "en": "Ashotsk",
+        "es": "Ashotsk",
+        "hy": "Աշոցք",
+        "ru": "Ашоцк"
+      },
+      "image": "Ղուկասյանի արձան.JPG"
+    },
+    {
+      "name": "Amasia",
+      "qid": "Q2672566",
+      "lat": 40.954444444444,
+      "lon": 43.787222222222,
+      "labels": {
+        "fr": "Amasia",
+        "de": "Amasia",
+        "it": "Amasia",
+        "en": "Amasia",
+        "es": "Amasia",
+        "hy": "Ամասիա",
+        "ru": "Амасия"
+      },
+      "image": "Amasia-Armenia-raffi kojian 6363.jpg"
+    },
+    {
+      "name": "Baghramyan",
+      "qid": "Q1144635",
+      "lat": 40.190833,
+      "lon": 43.849444,
+      "labels": {
+        "fr": "Baghramyan",
+        "de": "Baghramyan",
+        "it": "Baghramyan",
+        "en": "Baghramyan",
+        "es": "Baghramyan",
+        "hy": "Բաղրամյան",
+        "ru": "Баграмян (бывший Баграмянский район)"
+      },
+      "image": "Բաղրամյան գյուղ 02.jpg"
+    },
+    {
+      "name": "Metsamor",
+      "qid": "Q1136307",
+      "lat": 40.142777777778,
+      "lon": 44.116388888889,
+      "labels": {
+        "fr": "Metsamor",
+        "de": "Mezamor",
+        "it": "Metsamor",
+        "en": "Metsamor",
+        "es": "Metsamor",
+        "hy": "Մեծամոր",
+        "ru": "Мецамор"
+      },
+      "image": "Metsamor town view.jpg"
+    }
+  ],
+  "scenes": [
+    {
+      "template": "keyNumber",
+      "factIds": [
+        "f1"
+      ],
+      "value": "233,494"
+    },
+    {
+      "template": "map",
+      "factIds": [
+        "f3"
+      ],
+      "places": [
+        "Achtarak",
+        "Metsadzor"
+      ],
+      "bubbles": [
+        {
+          "place": "Achtarak",
+          "value": "49,000"
+        },
+        {
+          "place": "Metsadzor",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "template": "compare",
+      "factIds": [
+        "f3"
+      ],
+      "values": [
+        "49,000",
+        "73"
+      ],
+      "places": [
+        "Achtarak",
+        "Metsadzor"
+      ]
+    },
+    {
+      "template": "keyNumber",
+      "factIds": [
+        "f4"
+      ],
+      "value": "317"
+    },
+    {
+      "template": "photos",
+      "factIds": [
+        "f2"
+      ],
+      "places": [
+        "Spitak",
+        "Sevan",
+        "Kapan"
+      ]
+    },
+    {
+      "template": "keyNumber",
+      "factIds": [
+        "f2"
+      ],
+      "value": "10"
+    }
+  ],
+  "label": "Tenue d'élections locales dans 12 municipalités d'Arménie",
+  "date": "2026-11-29",
+  "photos": [
+    {
+      "place": "Spitak",
+      "file": "File:Spitak Спитак, Армения.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Spitak_%D0%A1%D0%BF%D0%B8%D1%82%D0%B0%D0%BA%2C_%D0%90%D1%80%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Mariannaqwe",
+      "license": "CC BY-SA 3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Spitak_%D0%A1%D0%BF%D0%B8%D1%82%D0%B0%D0%BA,_%D0%90%D1%80%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F.jpg",
+      "src": "photos/1.jpg"
+    }
+  ]
+}
