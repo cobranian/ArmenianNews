@@ -8,7 +8,7 @@ import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
-import { checkMedia, probeMedia, subjectProblems } from './actu-check.mjs'
+import { checkMedia, missingBackdrops, probeMedia, subjectProblems } from './actu-check.mjs'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const SCALE = 2 / 3 // 1080×1920 → 720×1280 (0,6667 donnerait 1280,064 : Remotion exige des entiers)
@@ -78,6 +78,12 @@ async function main() {
     try {
       const fiche = JSON.parse(readFileSync(join(base, key, 'fiche.json'), 'utf8'))
       const inputProps = { dir: `actu-data/${date}/${key}`, lang, captions: lang === 'hy' ? 'groupe' : 'mot' }
+      // Un fond absent ne refuse pas le sujet : il est rendu sans fonds.
+      const gone = missingBackdrops(fiche, join(ROOT, 'public'))
+      if (gone.length) {
+        inputProps.noBackdrops = true
+        console.log(`✗ fond ${key} : ${gone.length} fichier(s) absent(s)`)
+      }
       const comp = await selectComposition({ serveUrl, id: 'ActuSujet', inputProps })
       const t1 = Date.now()
       await renderMedia({ composition: comp, serveUrl, codec: 'h264', crf: 28, audioBitrate: '96k', scale: SCALE, outputLocation: mp4, inputProps })

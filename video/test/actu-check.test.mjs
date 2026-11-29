@@ -2,7 +2,10 @@
 // et les petits lecteurs de sortie ffprobe / volumedetect, sur des échantillons enregistrés.
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { checkMedia, parseProbe, parseMeanVolume } from '../scripts/actu-check.mjs'
+import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { checkMedia, missingBackdrops, parseProbe, parseMeanVolume } from '../scripts/actu-check.mjs'
 
 const ok = { duration: 50, hasAudio: true, meanVolumeDb: -20 }
 test('checkMedia : cas sain', () => assert.deepEqual(checkMedia(ok, 50), []))
@@ -55,4 +58,13 @@ test('subjectProblems : dossier sans fiche.json ou sans script → refus lisible
   const p = subjectProblems(d, 'fr')
   assert.ok(p.some((x) => /1 scènes pour une fiche à 8/.test(x)), JSON.stringify(p))
   assert.ok(p.some((x) => /ambigu.*233,494/.test(x)), JSON.stringify(p))
+})
+
+test('missingBackdrops : liste les fonds absents, ignore les null', () => {
+  const pub = mkdtempSync(join(tmpdir(), 'bd-'))
+  mkdirSync(join(pub, 'b'))
+  writeFileSync(join(pub, 'b', 'ok.jpg'), 'x')
+  assert.deepEqual(missingBackdrops({ backdrops: ['b/ok.jpg', null, 'b/manque.jpg'] }, pub), ['b/manque.jpg'])
+  assert.deepEqual(missingBackdrops({}, pub), [])
+  assert.deepEqual(missingBackdrops({ backdrops: [null, 'b/ok.jpg'] }, pub), [])
 })

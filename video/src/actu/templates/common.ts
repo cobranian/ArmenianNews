@@ -9,6 +9,8 @@ export type TemplateProps<S> = {
   lang: string
   dir: string
   at: (text: string) => number | null
+  /** La scène a un fond illustré (le gabarit « photos » sans photo ne dessine alors rien). */
+  backdrop?: boolean
 }
 
 export const makeAt = (words: Word[], index: number, start: number) => (text: string) => {

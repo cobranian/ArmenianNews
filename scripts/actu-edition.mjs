@@ -11,7 +11,8 @@ import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, usedToday, withoutUsed } from './lib/actu-topics.mjs'
-import { fichePrompt, parseFiche, sceneStructureProblems } from './lib/actu-fiche.mjs'
+import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
+import { pickBackdrops, recordUsage } from './lib/actu-backdrops.mjs'
 import { resolvePlace, photosFor, applyPlaces, mapsInWindow } from './lib/actu-enrich.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
@@ -30,6 +31,7 @@ const date = opt('date', new Date().toISOString().slice(0, 10))
 const langs = opt('lang', 'fr').split(',').map(s => s.trim()).filter(Boolean)
 const max = Number(opt('max', 10))
 const dry = args.includes('--dry')
+const fixtureBackdrops = args.includes('--fixture-backdrops')
 
 const sticky = {}
 let written = 0
@@ -61,6 +63,24 @@ try {
   // rien encore
 }
 const used = usedToday(entries)
+
+// Fonds illustrés : la banque validée (ou, à défaut et sur demande, celle des fixtures), l'usage par fichier.
+async function readJson(file, fallback) {
+  try {
+    return JSON.parse(await readFile(file, 'utf-8'))
+  } catch {
+    return fallback
+  }
+}
+let bank = await readJson(path.join(root, 'video/src/actu/backdrops.json'), [])
+if (!Array.isArray(bank) || !bank.length) {
+  bank = fixtureBackdrops ? await readJson(path.join(root, 'video/public/actu-fixtures/backdrops.json'), []) : []
+}
+if (!bank.length) console.log('✗ fond : banque vide — aucun fond illustré dans cette édition')
+const usageFile = path.join(root, 'video/public/actu-data/backdrops-usage.json')
+let usage = await readJson(usageFile, {})
+// Fonds déjà pris : les fiches écrites pour la date, puis ceux de cette exécution.
+const taken = new Set(entries.flatMap(e => (e.fiche.backdrops ?? []).filter(Boolean)))
 
 const all = candidates(day)
 const cands = withoutUsed(all, used.urls)
@@ -142,6 +162,13 @@ async function doTopic(topic) {
   }
   // Une scène « photos » sans photo reste : le gabarit affiche alors le nom du lieu en grand.
 
+  // 3 bis. fonds illustrés : étape distincte, après les photos (et après toute étape qui change les scènes)
+  const theme = themeOf(fiche)
+  const photoCounts = fiche.scenes.map(s =>
+    s.template === 'photos' ? (s.places ?? []).filter(p => photos.some(x => x.place === p)).length : 0,
+  )
+  const backdrops = pickBackdrops({ scenes: fiche.scenes, photoCounts, theme, bank, usage, taken })
+
   // 4. scripts
   const scripts = {}
   for (const lang of langs) {
@@ -166,13 +193,16 @@ async function doTopic(topic) {
   for (const [i, buf] of buffers.entries()) await writeFile(path.join(dir, 'photos', `${i + 1}.jpg`), buf)
   await writeFile(
     path.join(dir, 'fiche.json'),
-    JSON.stringify({ ...fiche, label: topic.label, date, places, photos }, null, 2) + '\n',
+    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, backdrops }, null, 2) + '\n',
   )
+  for (const f of backdrops) if (f) taken.add(f)
+  usage = recordUsage(usage, backdrops, date)
+  await writeFile(usageFile, JSON.stringify(usage, null, 2) + '\n')
   for (const [lang, s] of Object.entries(scripts)) {
     await writeFile(path.join(dir, `script.${lang}.json`), JSON.stringify(s, null, 2) + '\n')
     written++
   }
-  console.log(`✓ actu-video : ${topic.key} (${Object.keys(scripts).join(', ')}, ${photos.length} photo(s))`)
+  console.log(`✓ actu-video : ${topic.key} (${Object.keys(scripts).join(', ')}, ${photos.length} photo(s), ${backdrops.filter(Boolean).length} fond(s))`)
 }
 
 console.log(`actu-video : ${written} sujet(s) × langue(s) écrit(s), ${refused} refusé(s)`)

@@ -24,6 +24,8 @@ export type Fiche = {
   scenes: FicheScene[]
   places?: Place[]
   photos?: FichePhoto[]
+  /** Un fond illustré par scène (chemin sous public/) ou null. */
+  backdrops?: (string | null)[]
 }
 export type ScriptScene = { spoken: string; eyebrow: string; title: string; labels: string[] }
 export type Script = { lang: string; scenes: ScriptScene[]; outro: { spoken: string; kicker: string } }
@@ -31,7 +33,7 @@ export type Word = { text: string; scene: number; startMs: number; endMs: number
 
 export type ActuData = { fiche: Fiche; script: Script; words: Word[] }
 export type Captions = 'mot' | 'groupe'
-export type ActuProps = { dir: string; lang: string; captions: Captions; data?: ActuData }
+export type ActuProps = { dir: string; lang: string; captions: Captions; data?: ActuData; noBackdrops?: boolean }
 
 // ───────────────────────── Chargement (calculateMetadata) ─────────────────────────
 const getJson = async <T,>(dir: string, file: string): Promise<T> => {

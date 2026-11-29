@@ -64,3 +64,8 @@ export function subjectProblems(dir, lang) {
     return [`fiche ou script illisible : ${String(e?.message ?? e).split('\n')[0]}`]
   }
 }
+
+/** Fichiers de `fiche.backdrops` absents du disque (chemins relatifs à public/). Vide = tout est là. */
+export function missingBackdrops(fiche, publicDir) {
+  return (fiche?.backdrops ?? []).filter((f) => f && !existsSync(join(publicDir, f)))
+}

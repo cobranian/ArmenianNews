@@ -6,6 +6,7 @@ import { AbsoluteFill, CalculateMetadataFunction, interpolate, Sequence, staticF
 import { Audio } from '@remotion/media'
 import { C } from '../brand'
 import { ActuProps, FPS, loadActu, sceneStarts, totalFrames } from './data'
+import { Backdrop } from './Backdrop'
 import { Captions, Header, Headline, Outro, Veil, captionPages, clamp, creditLines, ramp } from './Frame'
 import { makeAt } from './templates/common'
 import { Compare } from './templates/Compare'
@@ -29,7 +30,7 @@ const SceneBody: React.FC<{ index: number; props: Required<ActuProps>; start: nu
   const { fiche, script, words } = props.data
   const scene = fiche.scenes[index]
   const line = script.scenes[index] ?? { spoken: '', eyebrow: '', title: '', labels: [] }
-  const common = { line, fiche, lang: props.lang, dir: props.dir, at: makeAt(words, index, start) }
+  const common = { line, fiche, lang: props.lang, dir: props.dir, at: makeAt(words, index, start), backdrop: Boolean(fiche.backdrops?.[index]) && !props.noBackdrops }
   switch (scene.template) {
     case 'keyNumber':
       return <KeyNumber {...common} scene={scene} />
@@ -64,7 +65,8 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
   const end = (i: number) => starts[i + 1] ?? total
   const full = props as Required<ActuProps>
   const photosUsed = fiche.scenes.flatMap((s) => (s.template === 'photos' ? scenePhotos(fiche, s.places) : []))
-  const credits = creditLines(fiche, photosUsed)
+  const showBackdrops = Boolean(fiche.backdrops?.some(Boolean)) && !props.noBackdrops
+  const credits = creditLines(fiche, photosUsed, showBackdrops)
   // Fond : basalte, halo abricot qui dérive lentement.
   const gx = 50 + 18 * Math.sin(f / 90)
   const gy = 35 + 10 * Math.cos(f / 120)
@@ -76,6 +78,7 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
         src={staticFile('music/vadim-makes-sound-atlas-armenia.mp3')}
         volume={(fr) => interpolate(fr, [0, 15, lastEnd, lastEnd + 45, total - 8, total], [0, 0.07, 0.07, 0.22, 0.22, 0], clamp)}
       />
+      {showBackdrops ? <Backdrop files={fiche.backdrops as (string | null)[]} starts={starts.slice(0, n)} ends={starts.slice(0, n).map((_, i) => end(i))} /> : null}
       {fiche.scenes.map((s, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={Math.max(1, end(i) - starts[i] + FADE)} layout="none" name={`${i + 1} · ${s.template}`}>
           <Fade dur={end(i) - starts[i]}>

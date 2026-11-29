@@ -115,7 +115,7 @@ export const Veil: React.FC = () => (
 )
 
 // ───────────────────────── Générique ─────────────────────────
-export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license?: string }[]): string[] => {
+export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license?: string }[], backdropsUsed = false): string[] => {
   const sources = [...new Set(fiche.sources.map((s) => sourceName(s.source)))]
   const lines = [`Sources : ${sources.join(', ')} · ${creditDate(fiche.date)}`]
   if (fiche.scenes.some((s) => s.template === 'map')) lines.push('Carte : Natural Earth · Wikidata')
@@ -125,6 +125,7 @@ export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license
     if (!seen.has(line)) lines.push(line)
     seen.add(line)
   }
+  if (backdropsUsed) lines.push('Illustrations : générées par IA (Gemini)')
   lines.push('Musique : « Atlas • Armenia » — Vadim Makes Sound (Pixabay)', 'Voix de synthèse (Gemini)')
   return lines
 }

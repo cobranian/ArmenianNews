@@ -25,11 +25,13 @@ const layout = (n: number): [number, number, number, number][] => {
   return n === 3 ? [...t, [305, 490, 470, 430]] : [...t, [60, 490, 470, 430], [550, 490, 470, 430]]
 }
 
-export const Photos: React.FC<TemplateProps<Extract<FicheScene, { template: 'photos' }>>> = ({ scene, fiche, lang, dir, at }) => {
+export const Photos: React.FC<TemplateProps<Extract<FicheScene, { template: 'photos' }>>> = ({ scene, fiche, lang, dir, at, backdrop }) => {
   const f = useCurrentFrame()
   const { fps } = useVideoConfig()
   const photos = scenePhotos(fiche, scene.places ?? [])
   const boxes = layout(photos.length)
+  // Scène sans photo, mais avec un fond illustré : le fond fait la scène, le titre suffit.
+  if (!photos.length && backdrop) return null
   const without = (scene.places ?? []).filter((p) => !photos.some((x) => x.place === p))
   const enter = (name: string, i: number) => {
     const label = placeLabel(findPlace(fiche, name), name, lang)
