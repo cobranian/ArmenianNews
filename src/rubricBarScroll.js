@@ -14,9 +14,10 @@
 // Dans le BUNDLE D'ENTRÉE, comme src/showMore.js : l'entrée tourne sur toute
 // page de la coque, une seule fois. Elle centre au démarrage (le HTML prérendu
 // ou statique est déjà là), quand les polices arrivent (elles changent les
-// largeurs), une fois l'App montée (page non prérendue) et après chaque
+// largeurs), une fois l'App montée (page non prérendue), après chaque
 // navigation sans rechargement (événement `softnav`, émis APRÈS le montage
-// synchrone de l'App, src/softnav.js). Aucune donnée lue : l'entrée reste
+// synchrone de l'App, src/softnav.js), et quand la fenêtre change de taille
+// ou d'orientation — une seule fois, à la fin du geste (RESIZE_MS). Aucune donnée lue : l'entrée reste
 // découplée des instantanés.
 
 // Le `scrollLeft` qui centre l'entrée courante, borné à ce que le conteneur
@@ -47,6 +48,8 @@ export function centerCurrentRubric(doc = document) {
   }
 }
 
+export const RESIZE_MS = 150
+
 let started = false
 export function startRubricBarScroll({ app = null, win = window, doc = document } = {}) {
   if (started) return
@@ -56,4 +59,13 @@ export function startRubricBarScroll({ app = null, win = window, doc = document 
   doc.fonts?.ready?.then(run, () => {})
   app?.then(run, () => {})
   win.addEventListener('softnav', run)
+  // Une rotation ou un redimensionnement change la largeur de la barre, donc
+  // la position qui centre : on recentre une fois, quand le geste s'arrête.
+  let timer = null
+  const later = () => {
+    clearTimeout(timer)
+    timer = setTimeout(run, RESIZE_MS)
+  }
+  win.addEventListener('resize', later)
+  win.addEventListener('orientationchange', later)
 }

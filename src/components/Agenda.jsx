@@ -105,7 +105,10 @@ function EventCard({ ev, place, onOpen }) {
 // `fromHash` : ouvrir la visionneuse sur l'événement d'une ancre partagée
 // (/#e-…) — faux sur la vue agenda, où la même ancre désigne l'événement de la
 // liste complète (son <li id>, AgendaPage.jsx) et y fait défiler.
-export function Agenda({ more = true, fromHash = true }) {
+// `head` : l'en-tête de section (« Agenda » + sous-titre) — faux sur la vue
+// agenda, où il doublerait le h1 juste au-dessus. Un h2 reste, masqué à l'œil,
+// pour que les titres des cartes (h3) gardent leur parent dans le plan.
+export function Agenda({ more = true, fromHash = true, head = true }) {
   const { t, lang, formatDayNum, formatMonthAbbr, formatWeekdayTime } = useI18n()
 
   // Bucket every event under a canonical country key — Switzerland straight from
@@ -230,13 +233,17 @@ export function Agenda({ more = true, fromHash = true }) {
   }
 
   return (
-    <section className="section section--alt" id="agenda">
+    <section className={`section section--alt${head ? '' : ' agenda--bare'}`} id="agenda">
       <div className="container">
-        <SectionHead
-          eyebrow="Armenopole"
-          title={t('agenda.title')}
-          subtitle={t('agenda.subtitle')}
-        />
+        {head ? (
+          <SectionHead
+            eyebrow="Armenopole"
+            title={t('agenda.title')}
+            subtitle={t('agenda.subtitle')}
+          />
+        ) : (
+          <h2 className="visually-hidden">{t('agenda.title')}</h2>
+        )}
 
         <div className="agenda reveal">
           {active ? (

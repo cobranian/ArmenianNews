@@ -2608,10 +2608,15 @@ body:has(> #radio-bar) {
    (.agenda-all), groupée par pays (une section par pays, chacune sa liste).
    ============================================================ */
 .agenda-all__head {
-  padding-top: clamp(36px, 5vw, 64px);
+  padding-top: clamp(28px, 4vw, 48px);
 }
 .agenda-all__head .section__head {
-  margin-bottom: 0;
+  margin: clamp(36px, 5vw, 64px) 0 0;
+}
+/* Le carrousel sans son en-tête (vue agenda) : la bande commence sous le h1,
+   les cartes doivent paraître dès le premier écran d'un téléphone. */
+.section--alt.agenda--bare {
+  padding-top: clamp(18px, 3vw, 32px);
 }
 .agenda-list {
   display: flex;
@@ -2697,6 +2702,14 @@ body:has(> #radio-bar) {
 /* --- Don Narek post card — picture + author, no Facebook chrome --- */
 .shelf__track > .fb-card {
   flex: 0 0 clamp(238px, 74vw, 264px);
+  scroll-snap-align: start;
+}
+/* Les cartes Instagram, sur la même piste. Cette règle vivait avec l'ancienne
+   carte d'article (.card, retirée le 29 nov. 2026) et est partie avec elle :
+   sans elle, les 90 tuiles du mur tombaient à 45 px (14 px sur téléphone),
+   sans aucune erreur. softnav-check mesure désormais leur largeur. */
+.shelf__track > .ig-card {
+  flex: 0 0 clamp(238px, 74vw, 272px);
   scroll-snap-align: start;
 }
 .fb-card {

@@ -452,7 +452,7 @@ re-sert indéfiniment les mêmes posts tout en ayant l'air frais.
     pas.** Le titre entier reste dans le DOM : Google et les lecteurs d'écran le
     lisent, seul l'affichage est écourté. Couper à la source ferait indexer
     « Porte-parole du MAE » comme titre, sur la **seule source quadrilingue**.
-    Voir « Les onglets du fil sont des RUBRIQUES » : seule la rubrique Arménie est prérendue, ses titres sont ce que Google lit.
+    Voir « Le fil est rangé par RUBRIQUES » (CLAUDE.md) : chaque rubrique est une page prérendue et indexable de la vue Actualités, et les pages résumé le sont aussi — ces titres sont ce que Google lit.
 
   Le « … » plus « LIRE LA SUITE » est le traitement juste pour un chapô. Les
   50 % ne sont pas une dette : c'est la source qui parle comme une agence.

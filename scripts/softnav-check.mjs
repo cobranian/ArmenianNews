@@ -321,6 +321,36 @@ async function barShowsCurrent(tab, width, label) {
     : ok(m.inside && m.scrollLeft === 0, `${label} : barre à plat, « ${m.text} » visible`)
 }
 
+// Les cartes des pistes de l'accueil (réseaux, agenda) : une règle CSS de
+// largeur perdue ne casse rien de visible pour un test — les tuiles
+// s'écrasent à quelques pixels, sans erreur. Mesuré en offsetWidth (ni
+// transformation ni défilement n'y entrent), à chaque largeur. Le mur social
+// ne se monte qu'à l'approche de l'écran (SocialSection.jsx) : on y descend,
+// on attend ses cartes, on mesure, puis on remonte en haut.
+const CARD_MIN = 200
+async function homeCardsWide(tab, width) {
+  await tab.evaluate(() => {
+    document.documentElement.style.scrollBehavior = 'auto'
+    document.getElementById('reseaux')?.scrollIntoView()
+  })
+  await tab.waitForSelector('.shelf__track > .ig-card', { timeout: 15000 }).catch(() => {})
+  const m = await tab.evaluate(() =>
+    Object.fromEntries(
+      ['.ig-card', '.fb-card', '.agenda-card'].map((sel) => {
+        const w = [...document.querySelectorAll(`.shelf__track > ${sel}`)].map((el) => el.offsetWidth)
+        return [sel, { n: w.length, min: w.length ? Math.min(...w) : null }]
+      }),
+    ),
+  )
+  await tab.evaluate(() => {
+    scrollTo(0, 0)
+    document.documentElement.style.scrollBehavior = ''
+  })
+  for (const [sel, { n, min }] of Object.entries(m)) {
+    ok(n > 0 && min >= CARD_MIN, `accueil ${width.name} px : ${n} ${sel}, la plus étroite ${min} px (≥ ${CARD_MIN})`)
+  }
+}
+
 async function scenario(site, origin, dir, width) {
   const lang = primaryLang(site.id)
   const { ctx, tab, state } = await openTab(origin, width.viewport)
@@ -328,6 +358,7 @@ async function scenario(site, origin, dir, width) {
     const home = langPath(site.id, lang)
     await tab.goto(origin + home, { waitUntil: 'networkidle0' })
     await tab.waitForSelector('.rbar__play', { timeout: 10000 })
+    await homeCardsWide(tab, width)
     await tab.click('.rbar__play')
     const playing = await tab
       .waitForFunction(

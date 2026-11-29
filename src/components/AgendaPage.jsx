@@ -10,9 +10,10 @@ import { Agenda } from './Agenda.jsx'
 import { SectionHead } from './SectionHead.jsx'
 import agenda from '../data/agenda.json'
 
-// La vue /agenda : sous le titre, le carrousel de l'accueil (Agenda : un pays à
-// la fois, sélecteur, visionneuse, résumés), puis la liste COMPLÈTE, groupée
-// par pays, sous son propre titre. Ce ne sont pas les mêmes événements deux
+// La vue /agenda : sous le titre, aussitôt, le carrousel de l'accueil (Agenda :
+// un pays à la fois, sélecteur, visionneuse, résumés — sans son en-tête), puis
+// l'introduction et le compte, puis la liste COMPLÈTE, groupée par pays, sous
+// son propre titre. Ce ne sont pas les mêmes événements deux
 // fois à la suite : le carrousel n'en montre qu'un pays, la liste les montre
 // tous — et c'est la liste qui distingue cette page de l'accueil (avec
 // l'introduction et le canonical propre à chacune).
@@ -53,18 +54,20 @@ export function AgendaPage() {
     <main className="viewpage">
       <div className="container">
         <h1 className="viewpage__title">{t('agenda.page.h1')}</h1>
-        <p className="viewpage__intro">{t('agenda.page.intro')}</p>
-        <p className="viewpage__count">
-          {total} {t('agenda.page.count')}
-        </p>
       </div>
 
-      {/* Ni lien vers soi-même, ni visionneuse ouverte par l'ancre : ici,
-          /agenda/#e-… mène à l'événement de la liste (App rejoue l'ancre). */}
-      <Agenda more={false} fromHash={false} />
+      {/* Le carrousel tout de suite sous le titre, sans son en-tête (il
+          doublerait le h1) ; ni lien vers soi-même, ni visionneuse ouverte par
+          l'ancre : ici, /agenda/#e-… mène à l'événement de la liste (App
+          rejoue l'ancre). */}
+      <Agenda more={false} fromHash={false} head={false} />
 
       <section className="agenda-all">
         <div className="container agenda-all__head">
+          <p className="viewpage__intro">{t('agenda.page.intro')}</p>
+          <p className="viewpage__count">
+            {total} {t('agenda.page.count')}
+          </p>
           <SectionHead title={t('agenda.more')} />
         </div>
         {parPays.map(([cle, evs]) => (

@@ -48,6 +48,22 @@ test('règle le scrollLeft de la liste, sans animation, sans scrollIntoView', ()
   assert.doesNotMatch(src.replace(/\/\/.*$/gm, ''), /scrollIntoView|behavior: 'smooth'/)
 })
 
+test('redimensionnement et rotation : un seul recentrage, après le geste', async () => {
+  const mod = await import('../src/rubricBarScroll.js?resize')
+  const handlers = {}
+  const win = { addEventListener: (type, fn) => (handlers[type] ||= []).push(fn) }
+  const a = fakeList({ curLeft: 700 })
+  const doc = { querySelectorAll: (sel) => (sel === '.rubricbar__list' ? [a.list] : []) }
+  mod.startRubricBarScroll({ win, doc })
+  assert.equal(a.calls.length, 1, 'centré au démarrage')
+  for (let i = 0; i < 5; i++) handlers.resize[0]()
+  handlers.orientationchange[0]()
+  assert.equal(a.calls.length, 1, 'rien pendant le geste')
+  await new Promise((r) => setTimeout(r, mod.RESIZE_MS + 30))
+  assert.equal(a.calls.length, 2, 'un seul recentrage après le geste')
+  assert.deepEqual(a.calls[1], { left: 560, behavior: 'instant' })
+})
+
 test('branché dans l’entrée : démarrage, polices, App montée, softnav', () => {
   const src = lire('../src/rubricBarScroll.js')
   assert.match(src, /addEventListener\('softnav', run\)/)
