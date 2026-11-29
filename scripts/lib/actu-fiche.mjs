@@ -4,7 +4,7 @@
 // chaque nombre affiché dans les faits. Toutes les anomalies sont rendues (en français), pas la première.
 import { numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 
-export const TEMPLATES = ['keyNumber', 'map', 'photos', 'tally', 'compare']
+export const TEMPLATES = ['keyNumber', 'map', 'photos', 'tally', 'compare', 'locator']
 
 // Le thème visuel du sujet : liste fermée, dans cet ordre.
 export const THEMES = ['politique', 'diplomatie', 'securite', 'societe', 'economie', 'culture', 'sport', 'sante', 'meteo', 'sciences', 'elections', 'diaspora']
@@ -72,7 +72,7 @@ export function fichePrompt(topic) {
         "- Chaque fait : « text » en FRANÇAIS, « sourceId » (id d'un article ci-dessous), « quote » = phrase copiée EXACTEMENT du résumé de cet article, dans sa langue, sans la modifier ni la traduire.\n" +
         '- Chaque nombre de « text » doit figurer, avec les MÊMES chiffres, dans « quote ». Écris tous les nombres en chiffres (« 12 », jamais « douze »).\n' +
         "- « places » : lieux cités par les résumés, nom tel qu'écrit dans tes faits français (exonyme français : « Achtarak », « Erevan »), « province » si les sources la donnent, « country » seulement si ce n'est pas l'Arménie.\n" +
-        `- Scènes : de 5 à 9, gabarits parmi ${TEMPLATES.join(', ')}. La 1re scène (l'accroche) est keyNumber, compare ou map.\n` +
+        `- Scènes : de 5 à 9, gabarits parmi ${TEMPLATES.join(', ')}. La 1re scène (l'accroche) est keyNumber, compare, map ou locator.\n` +
         '- Chaque scène cite au moins un fait (factIds). Chaque « value » / « values » / « bubbles[].value » est un nombre présent dans les faits cités ; « places » ne contient que des noms de « places ». tally : 2 ou 3 values ; compare : exactement 2.\n' +
         "- tally et compare : toutes les « values » viennent d'UN SEUL et même fait cité (des grandeurs comparables, mesurées ensemble).\n" +
         '- Deux scènes ne citent jamais le même ensemble de factIds, et deux scènes du même gabarit ne montrent jamais les mêmes valeurs.\n' +
@@ -109,8 +109,8 @@ export function sceneStructureProblems(scenes) {
   const problems = []
   const sc = Array.isArray(scenes) ? scenes : []
   if (sc.length < 5 || sc.length > 9) problems.push(`${sc.length} scènes (5 à 9 attendues)`)
-  if (sc[0] && !['keyNumber', 'compare', 'map'].includes(sc[0].template)) {
-    problems.push(`la 1re scène est « ${sc[0].template} » : l'accroche doit être keyNumber, compare ou map`)
+  if (sc[0] && !['keyNumber', 'compare', 'map', 'locator'].includes(sc[0].template)) {
+    problems.push(`la 1re scène est « ${sc[0].template} » : l'accroche doit être keyNumber, compare, map ou locator`)
   }
   return problems
 }
@@ -220,7 +220,7 @@ export function parseFiche(reply, topic) {
   const outScenes = scenes.map((sc, i) => {
     if (!sc || typeof sc !== 'object') return sc
     if (sc.places === undefined || sc.places === null) {
-      return sc.template === 'map' || sc.template === 'photos' ? { ...sc, places: [] } : sc
+      return ['map', 'photos', 'locator'].includes(sc.template) ? { ...sc, places: [] } : sc
     }
     if (!Array.isArray(sc.places) || sc.places.some(p => typeof p !== 'string')) {
       problems.push(`scène ${i + 1} (${sc.template}) : places doit être une liste de noms`)
@@ -269,6 +269,7 @@ export function parseFiche(reply, topic) {
         checkPlaces(label, [b?.place])
       }
     }
+    if (sc.template === 'locator' && (arr(sc.places).length < 1 || arr(sc.places).length > 3)) problems.push(`${label} : locator demande de 1 à 3 lieux (${arr(sc.places).length})`)
     if (sc.places) checkPlaces(label, sc.places)
   })
 

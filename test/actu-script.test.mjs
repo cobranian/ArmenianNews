@@ -191,3 +191,11 @@ test('gateProblems : structure de la fiche contrôlée (4 scènes, accroche phot
   const p = gateProblems(fr(), f, 'fr')
   assert.ok(p.some(x => /4 scènes/.test(x)) && p.some(x => /1re scène/.test(x)), JSON.stringify(p))
 })
+
+test('locator : aucun libellé attendu', () => {
+  const f = { ...fiche, scenes: fiche.scenes.map((sc, i) => (i === 1 ? { template: 'locator', factIds: sc.factIds, places: ['Achtarak'] } : sc)) }
+  assert.deepEqual(checkScript(fr(), f, places, 'fr'), [])
+  const s = fr()
+  s.scenes[1].labels = ['intrus']
+  assert.ok(checkScript(s, f, places, 'fr').some(x => /libellé/.test(x)))
+})

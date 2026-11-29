@@ -118,7 +118,7 @@ export const Veil: React.FC = () => (
 export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license?: string }[], backdropsUsed = false): string[] => {
   const sources = [...new Set(fiche.sources.map((s) => sourceName(s.source)))]
   const lines = [`Sources : ${sources.join(', ')} · ${creditDate(fiche.date)}`]
-  if (fiche.scenes.some((s) => s.template === 'map')) lines.push('Carte : Natural Earth · Wikidata')
+  if (fiche.scenes.some((s) => s.template === 'map' || s.template === 'locator')) lines.push('Carte : Natural Earth · Wikidata')
   const seen = new Set<string>()
   for (const p of photosUsed) {
     const line = `${p.author} · ${p.license} · Wikimedia Commons`

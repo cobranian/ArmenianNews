@@ -40,6 +40,17 @@ async function getEntities(ids, props, languages, pace, fetchImpl) {
   return j?.entities ?? {}
 }
 
+// Code ISO 3 (P298) : celui du pays lui-même, sinon celui de son pays (P17) ; absent si Wikidata ne le dit pas.
+// Le planisphère « situer » éclaire ce pays-là : jamais deviné depuis un nom.
+const isoOf = (e) => (e?.claims?.P298 ?? []).map((c) => c.mainsnak?.datavalue?.value).find((v) => /^[A-Z]{3}$/.test(v ?? ''))
+async function iso3Of(chosen, isCountry, pace, fetchImpl) {
+  if (isCountry) return isoOf(chosen)
+  const [q] = claimIds(chosen, 'P17')
+  if (!q) return undefined
+  if (q === ARMENIA) return 'ARM'
+  return isoOf((await getEntities([q], 'claims', ['en'], pace, fetchImpl))[q])
+}
+
 export async function resolvePlace({ name, province, country } = {}, fetchImpl = fetch, { sleep } = {}) {
   const pace = paced(sleep)
   for (const language of SEARCH_LANGS) {
@@ -79,7 +90,8 @@ export async function resolvePlace({ name, province, country } = {}, fetchImpl =
     const c = chosen.claims.P625[0].mainsnak.datavalue.value
     const image = chosen.claims.P18?.[0]?.mainsnak?.datavalue?.value
     const isCountry = claimIds(chosen, 'P31').some((q) => COUNTRY_CLASSES.includes(q))
-    return { name, qid: chosen.id, lat: c.latitude, lon: c.longitude, labels, ...(image ? { image } : {}), ...(isCountry ? { isCountry: true } : {}) }
+    const iso3 = await iso3Of(chosen, isCountry, pace, fetchImpl)
+    return { name, qid: chosen.id, lat: c.latitude, lon: c.longitude, labels, ...(image ? { image } : {}), ...(isCountry ? { isCountry: true } : {}), ...(iso3 ? { iso3 } : {}) }
   }
   return null
 }
@@ -137,5 +149,48 @@ export function mapsInWindow(fiche, places, proj = PROJ, margin = MAP_MARGIN) {
     delete next.bubbles
     return next
   })
+  return { ...fiche, scenes }
+}
+
+// Au-delà de 3 lieux, le planisphère s'encombre : ceux qui sortent de la fenêtre passent avant les autres.
+const LOCATOR_MAX = 3
+const outsideFirst = (names, inside) => {
+  const out = names.filter((n) => !inside(n))
+  const keep = new Set([...out, ...names.filter((n) => inside(n))].slice(0, LOCATOR_MAX))
+  return names.filter((n) => keep.has(n))
+}
+
+// Les photos que chaque scène montre vraiment : la règle du rendu (video/src/actu/templates/Photos.tsx,
+// scenePhotos) — src, auteur et licence non vides, 4 au plus, dans l'ordre des lieux.
+export function scenePhotoCounts(fiche) {
+  return fiche.scenes.map((s) => {
+    if (s.template !== 'photos') return 0
+    const shown = (s.places ?? []).filter((p) => (fiche.photos ?? []).some((x) => x.place === p && x.src && x.author?.trim() && x.license?.trim()))
+    return Math.min(4, shown.length)
+  })
+}
+
+// Carte d'Arménie ou planisphère « situer », selon que les lieux tiennent dans la fenêtre du fond de carte :
+//  - map dont un lieu sort de la fenêtre → locator (3 lieux au plus, sans bulles) ;
+//  - locator dont tous les lieux sont dans la fenêtre → map ;
+//  - aucun locator au final → la 1re scène photos sans photo dont un lieu est hors fenêtre en devient un.
+// À passer APRÈS les photos (photoCounts, par scène) et AVANT les fonds illustrés.
+export function placeScenes(fiche, places, photoCounts = [], proj = PROJ, margin = MAP_MARGIN) {
+  const byName = new Map(places.map((p) => [p.name, p]))
+  const inside = (n) => byName.has(n) && inMapWindow(byName.get(n), proj, margin)
+  const toLocator = (s) => {
+    const next = { ...s, template: 'locator', places: outsideFirst(s.places ?? [], inside) }
+    delete next.bubbles
+    return next
+  }
+  let scenes = fiche.scenes.map((s) => {
+    if (s.template === 'map' && !(s.places ?? []).every(inside)) return toLocator(s)
+    if (s.template === 'locator' && (s.places ?? []).every(inside)) return { ...s, template: 'map' }
+    return s
+  })
+  if (!scenes.some((s) => s.template === 'locator')) {
+    const i = scenes.findIndex((s, k) => s.template === 'photos' && !(photoCounts[k] > 0) && (s.places ?? []).some((n) => byName.has(n) && !inside(n)))
+    if (i >= 0) scenes = scenes.map((s, k) => (k === i ? toLocator(s) : s))
+  }
   return { ...fiche, scenes }
 }

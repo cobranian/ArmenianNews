@@ -214,3 +214,15 @@ test('themeOf : repli et priorité', () => {
   assert.equal(themeOf({ rubric: 'inconnue' }), 'societe')
   assert.equal(themeOf({ theme: 'sport', rubric: 'politique' }), 'sport')
 })
+
+// « situer » : le planisphère, 1 à 3 lieux, aucune valeur ; il peut ouvrir la vidéo.
+test('locator : 1 lieu passe, 4 lieux refusés, accepté en accroche', async () => {
+  assert.ok(TEMPLATES.includes('locator'))
+  const { sceneStructureProblems } = await import('../scripts/lib/actu-fiche.mjs')
+  assert.deepEqual(sceneStructureProblems([{ template: 'locator' }, ...Array(4).fill({ template: 'tally' })]), [])
+  const f = valide()
+  f.scenes[5] = { template: 'locator', factIds: ['f5'], places: ['Achtarak'] }
+  assert.deepEqual(parse(f).problems, [])
+  casse(g => { g.places.push({ name: 'Kapan' }, { name: 'Sevan' }); g.scenes[5] = { template: 'locator', factIds: ['f5'], places: ['Achtarak', 'Metsadzor', 'Kapan', 'Sevan'] } }, /scène 6.*locator.*1 à 3 lieux/)
+  casse(g => { g.scenes[5] = { template: 'locator', factIds: ['f5'] } }, /scène 6.*locator.*1 à 3 lieux/)
+})

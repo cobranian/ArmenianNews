@@ -22,7 +22,7 @@ function expectedLabels(sc) {
     case 'keyNumber': return 1
     case 'compare': return 2
     case 'tally': return Array.isArray(sc.values) ? sc.values.length : 0
-    default: return 0
+    default: return 0 // map, photos, locator : aucune pastille
   }
 }
 

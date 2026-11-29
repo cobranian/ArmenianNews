@@ -205,3 +205,92 @@ test('mapsInWindow : map hors fenêtre → photos (mêmes lieux, sans bulles), m
   assert.deepEqual(out.scenes[1], f.scenes[1])
   assert.equal(f.scenes[0].template, 'map') // entrée intacte
 })
+
+// « situer » : le pays éclairé sur le planisphère se désigne par son code ISO 3 (P298), jamais deviné.
+const isoFetch = (ents, search) => async (url) => {
+  const p = new URL(String(url)).searchParams
+  if (p.get('action') === 'wbsearchentities') return json({ search: (p.get('language') === 'fr' ? search[p.get('search')] ?? [] : []).map((id) => ({ id })) })
+  return json({ entities: Object.fromEntries(p.get('ids').split('|').map((i) => [i, ents[i]])) })
+}
+const ISO_ENTS = {
+  Q2807: { id: 'Q2807', labels: lab({ fr: 'Madrid', en: 'Madrid' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q29') } },
+  Q29: { id: 'Q29', labels: lab({ fr: 'Espagne', en: 'Spain' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q29'), P31: item('Q6256'), P298: claim('ESP') } },
+  Q77: { id: 'Q77', labels: lab({ fr: 'Nullepart', en: 'Nullepart' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q78') } },
+  Q78: { id: 'Q78', labels: lab({ fr: 'Sansiso', en: 'Sansiso' }), descriptions: {}, claims: { P625: claim(coord) } },
+}
+const ISO_SEARCH = { Madrid: ['Q2807'], Espagne: ['Q29'], Nullepart: ['Q77'] }
+
+test('resolvePlace : iso3 d’une ville = P298 de son pays (P17)', async () => {
+  const p = await resolvePlace({ name: 'Madrid', country: 'Espagne' }, isoFetch(ISO_ENTS, ISO_SEARCH), { sleep })
+  assert.equal(p.iso3, 'ESP')
+})
+
+test('resolvePlace : iso3 d’un pays = sa propre P298', async () => {
+  const p = await resolvePlace({ name: 'Espagne', country: 'Espagne' }, isoFetch(ISO_ENTS, ISO_SEARCH), { sleep })
+  assert.equal(p.iso3, 'ESP')
+})
+
+test('resolvePlace : P298 absente → pas de champ iso3, sans échec', async () => {
+  const p = await resolvePlace({ name: 'Nullepart', country: 'X' }, isoFetch(ISO_ENTS, ISO_SEARCH), { sleep })
+  assert.ok(p)
+  assert.ok(!('iso3' in p))
+})
+
+// placeScenes : la carte d'Arménie ou le planisphère, selon que les lieux tiennent dans la fenêtre.
+test('placeScenes : map avec un lieu hors fenêtre → locator (3 lieux au plus, sans bulles)', async () => {
+  const { placeScenes } = await import('../scripts/lib/actu-enrich.mjs')
+  const places = [{ name: 'Erevan', lat: 40.18, lon: 44.51 }, { name: 'Madrid', lat: 40.4, lon: -3.7 }, { name: 'A', lat: 1, lon: 1 }, { name: 'B', lat: 2, lon: 2 }]
+  const f = fiche([scene('map', { places: ['Erevan', 'Madrid', 'A', 'B'], bubbles: [{ place: 'Madrid', value: '1' }] }), scene('keyNumber', { value: '1' })])
+  const out = placeScenes(f, places, [0, 0])
+  assert.deepEqual(out.scenes[0], { template: 'locator', factIds: ['f1'], places: ['Madrid', 'A', 'B'] })
+  assert.equal(f.scenes[0].template, 'map')
+})
+
+test('placeScenes : locator dont tous les lieux sont dans la fenêtre → map', async () => {
+  const { placeScenes } = await import('../scripts/lib/actu-enrich.mjs')
+  const places = [{ name: 'Achtarak', lat: 40.3, lon: 44.35 }]
+  const out = placeScenes(fiche([scene('locator', { places: ['Achtarak'] })]), places, [0])
+  assert.deepEqual(out.scenes[0], { template: 'map', factIds: ['f1'], places: ['Achtarak'] })
+})
+
+test('placeScenes : sans locator, seule la première scène photos sans photo et hors fenêtre en devient un', async () => {
+  const { placeScenes } = await import('../scripts/lib/actu-enrich.mjs')
+  const places = [{ name: 'Madrid', lat: 40.4, lon: -3.7 }]
+  const f = fiche([scene('keyNumber', { value: '1' }), scene('photos', { places: ['Madrid'] }), scene('photos', { places: ['Madrid'] })])
+  const out = placeScenes(f, places, [0, 0, 0])
+  assert.deepEqual(out.scenes.map((s) => s.template), ['keyNumber', 'locator', 'photos'])
+})
+
+test('placeScenes : une scène photos qui a une photo reste inchangée ; un locator existant dispense d’en créer', async () => {
+  const { placeScenes } = await import('../scripts/lib/actu-enrich.mjs')
+  const places = [{ name: 'Madrid', lat: 40.4, lon: -3.7 }]
+  const f = fiche([scene('keyNumber', { value: '1' }), scene('photos', { places: ['Madrid'] })])
+  assert.deepEqual(placeScenes(f, places, [0, 1]).scenes[1].template, 'photos')
+  const g = fiche([scene('map', { places: ['Madrid'] }), scene('photos', { places: ['Madrid'] })])
+  assert.deepEqual(placeScenes(g, places, [0, 0]).scenes.map((s) => s.template), ['locator', 'photos'])
+})
+
+test('placeScenes : photos dans la fenêtre (ou lieu inconnu) reste photos', async () => {
+  const { placeScenes } = await import('../scripts/lib/actu-enrich.mjs')
+  const places = [{ name: 'Achtarak', lat: 40.3, lon: 44.35 }]
+  const f = fiche([scene('photos', { places: ['Achtarak'] }), scene('photos', { places: ['Inconnu'] })])
+  assert.deepEqual(placeScenes(f, places, [0, 0]).scenes.map((s) => s.template), ['photos', 'photos'])
+})
+
+// Le décompte de l'édition = la règle du rendu (Photos.tsx scenePhotos) : src + auteur + licence, 4 au plus.
+test('scenePhotoCounts : mêmes photos que le rendu', async () => {
+  const { scenePhotoCounts } = await import('../scripts/lib/actu-enrich.mjs')
+  const f = {
+    photos: [
+      { place: 'A', src: 'photos/1.jpg', author: 'Al', license: 'CC' },
+      { place: 'B', src: 'photos/2.jpg', author: '  ', license: 'CC' },
+      { place: 'C', src: 'photos/3.jpg', author: 'Al', license: '' },
+      { place: 'D', author: 'Al', license: 'CC' },
+      { place: 'E', src: 'photos/5.jpg', author: 'Al', license: 'CC' },
+    ],
+    scenes: [{ template: 'photos', places: ['A', 'B', 'C', 'D', 'E'] }, { template: 'keyNumber' }, { template: 'photos', places: ['B'] }, { template: 'locator', places: ['A'] }],
+  }
+  assert.deepEqual(scenePhotoCounts(f), [2, 0, 0, 0])
+  const g = { photos: ['A', 'B', 'C', 'D', 'E'].map((p, i) => ({ place: p, src: `p${i}.jpg`, author: 'x', license: 'y' })), scenes: [{ template: 'photos', places: ['A', 'B', 'C', 'D', 'E'] }] }
+  assert.deepEqual(scenePhotoCounts(g), [4])
+})

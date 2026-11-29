@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url'
 import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, usedToday, withoutUsed } from './lib/actu-topics.mjs'
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
 import { pickBackdrops, recordUsage } from './lib/actu-backdrops.mjs'
-import { resolvePlace, photosFor, applyPlaces, mapsInWindow } from './lib/actu-enrich.mjs'
+import { resolvePlace, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
 import { downloadImage } from './lib/culture-sources.mjs'
@@ -162,11 +162,13 @@ async function doTopic(topic) {
   }
   // Une scène « photos » sans photo reste : le gabarit affiche alors le nom du lieu en grand.
 
-  // 3 bis. fonds illustrés : étape distincte, après les photos (et après toute étape qui change les scènes)
+  // 3 bis. « situer » : une carte dont un lieu sort du fond d'Arménie (Quito, Chicago…) devient un locator ; à défaut,
+  // la 1re scène photos restée sans photo. Après les photos (on sait lesquelles manquent), avant les fonds (un locator n'en prend pas).
+  const photoCounts = scenePhotoCounts({ ...fiche, photos }) // la règle du rendu (Photos.tsx), pas « une photo existe »
+  fiche = placeScenes(fiche, places, photoCounts)
+
+  // 3 ter. fonds illustrés : étape distincte, après les photos (et après toute étape qui change les scènes)
   const theme = themeOf(fiche)
-  const photoCounts = fiche.scenes.map(s =>
-    s.template === 'photos' ? (s.places ?? []).filter(p => photos.some(x => x.place === p)).length : 0,
-  )
   const backdrops = pickBackdrops({ scenes: fiche.scenes, photoCounts, theme, bank, usage, taken })
 
   // 4. scripts
