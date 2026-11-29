@@ -17,10 +17,12 @@ const ENTITIES = {
   Q2669970: { id: 'Q2669970', labels: lab({ fr: 'Baghramyan', en: 'Baghramyan' }), descriptions: lab({ en: 'village in Ararat Province' }), claims: { P625: claim(coord), P17: item('Q399'), P131: item('Q3') } },
   Q1: { id: 'Q1', labels: lab({ fr: 'Kapan', en: 'Kapan', ru: 'Капан' }), descriptions: lab({ en: 'town' }), claims: { P625: claim(coord), P17: item('Q399'), P18: claim('Kapan collage.jpg') } },
   Q9: { id: 'Q9', labels: lab({ fr: 'Parisot' }), descriptions: {}, claims: { P17: item('Q142') } },
+  Q50: { id: 'Q50', labels: lab({ fr: 'Sevan', en: 'Sevan' }), descriptions: lab({ en: 'city' }), claims: { P625: claim(coord), P17: item('Q399') } },
+  Q51: { id: 'Q51', labels: lab({ fr: 'péninsule de Sevan', en: 'Sevan Peninsula' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q399') } },
   Q2: { id: 'Q2', labels: lab({ en: 'Armavir Province', fr: 'Armavir' }) },
   Q3: { id: 'Q3', labels: lab({ en: 'Ararat Province', fr: 'Ararat' }) },
 }
-const SEARCH = { Baghramyan: ['Q2669970', 'Q138684251'], Kapan: ['Q1'], Parisot: ['Q9'] }
+const SEARCH = { Baghramyan: ['Q2669970', 'Q138684251'], Kapan: ['Q1'], Parisot: ['Q9'], Sevan: ['Q51', 'Q50'] }
 
 function fake(log = []) {
   return async (url) => {
@@ -143,4 +145,18 @@ test('applyPlaces : tout résolu, aucun problème', () => {
   const { problems, fiche: out } = applyPlaces(f, [PL('A'), PL('B')])
   assert.deepEqual(problems, [])
   assert.equal(out.scenes.length, 5)
+})
+
+test('R7 : deux homonymes exacts sans province → null', async () => {
+  assert.equal(await resolvePlace({ name: 'Baghramyan' }, fake(), { sleep }), null)
+})
+
+test('R7 : deux homonymes exacts avec province → celui de la province', async () => {
+  const p = await resolvePlace({ name: 'Baghramyan', province: 'Armavir' }, fake(), { sleep })
+  assert.equal(p.qid, 'Q138684251')
+})
+
+test('R7 : un seul libellé exact l’emporte sur les autres résultats (Sevan)', async () => {
+  const p = await resolvePlace({ name: 'Sevan' }, fake(), { sleep })
+  assert.equal(p.qid, 'Q50')
 })

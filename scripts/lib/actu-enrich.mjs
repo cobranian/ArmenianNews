@@ -54,17 +54,21 @@ export async function resolvePlace({ name, province, country } = {}, fetchImpl =
       .map((id) => ents[id])
       .filter((e) => e?.claims?.P625 && (country || claimIds(e, 'P17').includes(ARMENIA)))
     if (!cands.length) continue
-    let chosen = cands[0]
-    if (province && cands.length > 1) {
+    // R7 : l'ambiguïté se juge sur les candidats dont le libellé (langue de recherche) est EXACTEMENT le nom.
+    const exact = cands.filter((e) => fold(e.labels?.[language]?.value) === fold(name))
+    if (exact.length > 1 && !province) continue // homonymes sans province : jamais de choix au hasard
+    const pool = exact.length ? exact : cands
+    let chosen = pool[0]
+    if (province && pool.length > 1) {
       const want = fold(province)
-      const parents = [...new Set(cands.flatMap((e) => claimIds(e, 'P131')))]
+      const parents = [...new Set(pool.flatMap((e) => claimIds(e, 'P131')))]
       const pl = parents.length ? await getEntities(parents, 'labels', ['fr', 'en'], pace, fetchImpl) : {}
       const hit = (e) =>
         [
           ...Object.values(e.descriptions ?? {}).map((d) => d.value),
           ...claimIds(e, 'P131').flatMap((q) => Object.values(pl[q]?.labels ?? {}).map((l) => l.value)),
         ].some((t) => fold(t).includes(want))
-      chosen = cands.find(hit)
+      chosen = pool.find(hit)
       if (!chosen) continue // homonymes sans la province : langue suivante, puis null
     }
     const v = (l) => chosen.labels?.[l]?.value
