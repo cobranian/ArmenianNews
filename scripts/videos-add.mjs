@@ -5,13 +5,14 @@
 // est en ligne), titre et description tirés des métadonnées d'envoi.
 // Options : --date AAAA-MM-JJ (défaut : aujourd'hui, UTC), --meta <dossier>
 // (défaut : ../armenie-video/out/youtube), --force (remplacer un autre id),
-// --dry (n'écrit rien).
+// --dry (n'écrit rien), --seconds <n> (durée ; défaut 44, à donner pour un
+// Short narré).
 import { readFile, writeFile, access } from 'node:fs/promises'
 import path from 'node:path'
 import { parseArgs } from 'node:util'
 import { fileURLToPath } from 'node:url'
 import { ALL_LANGS } from '../sites.config.js'
-import { addVideos, entryFromMeta, parseIdLines } from './lib/videos-add.mjs'
+import { addVideos, entryFromMeta, isoDuration, parseIdLines } from './lib/videos-add.mjs'
 import { readQueue, pruneOnline } from './lib/youtube-queue.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -22,6 +23,7 @@ const { values, positionals } = parseArgs({
     ids: { type: 'string' },
     date: { type: 'string', default: new Date().toISOString().slice(0, 10) },
     meta: { type: 'string', default: path.join(root, '..', 'armenie-video', 'out', 'youtube') },
+    seconds: { type: 'string' },
     force: { type: 'boolean', default: false },
     dry: { type: 'boolean', default: false },
   },
@@ -47,7 +49,7 @@ for (const { slug, youtube } of pairs) {
   })
   const metaFile = path.join(values.meta, `${slug}-${lang}.json`)
   const meta = JSON.parse(await readFile(metaFile, 'utf8').catch(() => { throw new Error(`métadonnées absentes : ${metaFile}`) }))
-  adds.push({ slug, lang, entry: entryFromMeta(meta, { youtube, uploadDate: values.date }) })
+  adds.push({ slug, lang, entry: entryFromMeta(meta, { youtube, uploadDate: values.date, duration: values.seconds ? isoDuration(values.seconds) : undefined }) })
 }
 
 const file = path.join(root, 'src/data/culture-videos.json')

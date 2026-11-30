@@ -476,3 +476,15 @@ test('retryUpload --drop d’une vidéo privée : plus `private`, l’id gardé,
   assert.throws(() => retryUpload(d, 'a:fr'), /--drop/)
   assert.deepEqual(keys(planUploads({ queue: queueOf(item('a', 'fr')), ledger: d, tokens: ALL, now: NOW })), [])
 })
+
+test('applyUploads : la durée de la file entre dans culture-videos.json ; sans elle, 44 s', () => {
+  const it = (slug, extra) => ({ slug, lang: 'fr', asset: 'a.mp4', title: 'T', description: 'D', addedAt: '2026-11-30T00:00:00Z', ...extra })
+  const r = applyUploads({
+    queue: { version: 1, items: [it('a', { duration: 'PT1M1S' }), it('b')] },
+    videos: {},
+    results: [{ key: 'a:fr', ok: true, id: 'qixjDSmLxfE' }, { key: 'b:fr', ok: true, id: 'iFGIKaDCy88' }],
+    today: '2026-11-30',
+  })
+  assert.equal(r.videos.a.fr.duration, 'PT1M1S')
+  assert.equal(r.videos.b.fr.duration, 'PT44S')
+})
