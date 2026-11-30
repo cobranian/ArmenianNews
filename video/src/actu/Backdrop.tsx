@@ -28,7 +28,13 @@ const ArchiveTag: React.FC<{ a: FicheArchive; lang: string }> = ({ a, lang }) =>
   </div>
 )
 
-const Layer: React.FC<{ src: string; dur: number; seed: number; video?: { durationSec: number } }> = ({ src, dur, seed, video }) => {
+// Une archive est l'information : voile léger en haut (le texte y est court), fort en bas (titres et sous-titres).
+// Un dessin n'est qu'une ambiance : voile sombre partout.
+const VEIL = {
+  archive: 'linear-gradient(rgba(16,15,13,0.55), rgba(16,15,13,0.34) 22%, rgba(16,15,13,0.42) 42%, rgba(16,15,13,0.90) 60%, rgba(16,15,13,0.97))',
+  drawing: 'linear-gradient(rgba(16,15,13,0.78), rgba(16,15,13,0.80) 30%, rgba(16,15,13,0.88) 58%, rgba(16,15,13,0.97))',
+}
+const Layer: React.FC<{ src: string; dur: number; seed: number; archive?: boolean; video?: { durationSec: number } }> = ({ src, dur, seed, archive = false, video }) => {
   const f = useCurrentFrame()
   const o = ramp(f, 0, 12) * (1 - ramp(f, dur, dur + 12))
   const p = f / Math.max(1, dur)
@@ -38,12 +44,12 @@ const Layer: React.FC<{ src: string; dur: number; seed: number; video?: { durati
     <AbsoluteFill style={{ opacity: o }}>
       {video ? (
         <Loop durationInFrames={Math.max(1, Math.floor(video.durationSec * FPS))} layout="none">
-          <OffthreadVideo src={src} muted style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(2px) saturate(0.85)' }} />
+          <OffthreadVideo src={src} muted style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'saturate(0.9)' }} />
         </Loop>
       ) : (
-        <Img src={src} style={{ width: '100%', height: '100%', objectFit: 'cover', scale: `${s}`, translate: `${dx}px 0`, filter: 'blur(3px) saturate(0.85)' }} />
+        <Img src={src} style={{ width: '100%', height: '100%', objectFit: 'cover', scale: `${s}`, translate: `${dx}px 0`, filter: archive ? 'saturate(0.95)' : 'blur(3px) saturate(0.85)' }} />
       )}
-      <AbsoluteFill style={{ background: 'linear-gradient(rgba(16,15,13,0.78), rgba(16,15,13,0.80) 30%, rgba(16,15,13,0.88) 58%, rgba(16,15,13,0.97))' }} />
+      <AbsoluteFill style={{ background: archive ? VEIL.archive : VEIL.drawing }} />
     </AbsoluteFill>
   )
 }
@@ -56,7 +62,7 @@ export const Backdrop: React.FC<{ files: (string | null)[]; archive: (FicheArchi
       const src = real ? staticFile(`${dir}/${real.src}`) : files[i] ? staticFile(files[i] as string) : null
       return src ? (
         <Sequence key={i} from={a} durationInFrames={Math.max(1, ends[i] - a + 12)} layout="none" name={real ? `Archive ${i + 1}` : `Fond ${i + 1}`}>
-          <Layer src={src} dur={ends[i] - a} seed={i} video={real?.kind === 'video' ? { durationSec: real.durationSec ?? 20 } : undefined} />
+          <Layer src={src} dur={ends[i] - a} seed={i} archive={Boolean(real)} video={real?.kind === 'video' ? { durationSec: real.durationSec ?? 20 } : undefined} />
           {real ? <ArchiveTag a={real} lang={lang} /> : null}
         </Sequence>
       ) : null
