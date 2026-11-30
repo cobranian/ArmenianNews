@@ -66,3 +66,20 @@ test('gatherHero : une scène portrait ne montre jamais le visage de quelqu’un
   assert.deepEqual((await run('J. D. Vance')).hero, [null])
   assert.equal((await run('Donald Trump')).hero[0].length, 1)
 })
+
+test('gatherHero : une photo déjà montrée dans l’édition n’est pas resservie ; crédit lisible', async () => {
+  const { cleanAuthor } = await import('../scripts/lib/actu-hero.mjs')
+  assert.equal(cleanAuthor('This image was produced by me, David Castor (user:dcastor). The pictures I sub'), 'David Castor')
+  assert.equal(cleanAuthor('<a>Retired electrician</a>'), 'Retired electrician')
+  const fetchImpl = async (url) => {
+    const j = new URL(String(url)).searchParams.get('action') === 'wbgetentities' ? { entities: {} } : reply(page('File:Vue.jpg', info()))
+    return { ok: true, json: async () => j, text: async () => JSON.stringify(j) }
+  }
+  const taken = new Set()
+  const run = () => {
+    let n = 0
+    return gatherHero({ fiche: { title: 'T', facts: [], scenes: [{ template: 'quote', factIds: [] }] }, entities: [{ name: 'Erevan', qid: 'Q1953' }], wants: [true], date: '2026-11-30', ask: async () => (n++ ? '{"S0":[0]}' : '{}'), download: async () => Buffer.from('x'), taken, fetchImpl, sleep: async () => {} })
+  }
+  assert.equal((await run()).hero[0].length, 1)
+  assert.deepEqual((await run()).hero, [null])
+})

@@ -114,6 +114,7 @@ if (dry) process.exit(0)
 // La musique tourne entre les sujets et d'un jour à l'autre (même règle que les fonds).
 const { TRACKS: tracks } = JSON.parse(await readFile(path.join(root, 'video/src/shorts/music.json'), 'utf-8'))
 const musicFile = path.join(root, 'video/public/actu-data/music-usage.json')
+const heroTaken = new Set(entries.flatMap(e => e?.fiche?.hero ?? []).flatMap(h => h ?? []).map(h => h.title).filter(Boolean))
 const musicTaken = entries.map(e => e?.fiche?.music?.key).filter(Boolean)
 let musicUsage = {}
 try {
@@ -221,7 +222,7 @@ async function doTopic(topic) {
       ...entities.map(e => ({ name: e.name, qid: e.qid, human: people.has(e.name) })),
       ...places.map(p => ({ name: p.name, qid: p.qid, isCountry: p.isCountry })),
     ]
-    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage }))
+    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage, taken: heroTaken }))
   } catch (e) {
     console.log(`  (photos d'archive ${topic.key} : ${errMsg(e)})`)
   }

@@ -14,6 +14,11 @@ const HUMAN = 'Q5'
 const DISAMBIGUATION = 'Q4167410'
 
 const strip = (s) => String(s ?? '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
+// « This image was produced by me, David Castor (user:dcastor)… » → « David Castor »
+export const cleanAuthor = (v) => {
+  const s = strip(v)
+  return (/by me,?\s+([^([.]+)/i.exec(s)?.[1] ?? s).trim().slice(0, 60)
+}
 const yearOf = (s) => Number((strip(s).match(/(?:19|20)\d\d/) ?? [0])[0])
 const between = (s) => {
   const a = String(s ?? '').indexOf('{')
@@ -34,7 +39,7 @@ export function readCandidates(json, { name = '', people = [], minYear = MIN_YEA
       return i && {
         title: p.title, name, people, thumbUrl: i.thumburl, commonsUrl: i.descriptionurl, width: i.width, height: i.height, mime: i.mime,
         year: yearOf(m.DateTimeOriginal?.value), desc: strip(m.ImageDescription?.value).slice(0, 220),
-        author: strip(m.Artist?.value).slice(0, 80), license: strip(m.LicenseShortName?.value),
+        author: cleanAuthor(m.Artist?.value), license: strip(m.LicenseShortName?.value),
       }
     })
     .filter((c) => c && c.thumbUrl && c.year >= minYear && c.width >= 1000 && c.width / c.height > 0.7 && c.width / c.height < 2.2 &&
@@ -78,9 +83,9 @@ export function parseChoice(text, scenes, count) {
 
 /**
  * → { hero, files } : hero[i] = [{ src, tall, name, year, author, license, commonsUrl }] ou null ; files = [[src, buffer]].
- * `entities` : { name, qid, human?, isCountry? } déjà vérifiées. `wants[i]` : la scène prendrait un fond.
+ * `taken` : titres déjà montrés dans l'édition, jamais resservis. `entities` : { name, qid, human?, isCountry? } déjà vérifiées. `wants[i]` : la scène prendrait un fond.
  */
-export async function gatherHero({ fiche, entities, wants, date, ask, download, fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) }) {
+export async function gatherHero({ fiche, entities, wants, date, ask, download, taken = new Set(), fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) }) {
   const scenes = wants.flatMap((w, i) => (w ? [i] : []))
   const none = { hero: fiche.scenes.map(() => null), files: [] }
   if (!scenes.length) return none
@@ -104,7 +109,7 @@ export async function gatherHero({ fiche, entities, wants, date, ask, download, 
       fetchImpl,
     )
     for (const c of readCandidates(j, { name: g.map((e) => e.name).join(' · '), people: g.filter((e) => e.human).map((e) => e.name), minYear: g.some((e) => e.human) ? minPersonYear : MIN_YEAR })) {
-      if (!cands.some((x) => x.title === c.title)) cands.push(c)
+      if (!taken.has(c.title) && !cands.some((x) => x.title === c.title)) cands.push(c)
     }
     await sleep(PAUSE_MS)
   }
@@ -116,13 +121,14 @@ export async function gatherHero({ fiche, entities, wants, date, ask, download, 
     const got = []
     for (const k of choice[i]) {
       const c = cands[k]
-      // Une scène portrait ne montre jamais le visage de quelqu'un d'autre.
-      if (fiche.scenes[i].template === 'portrait' && c.people.length && !c.people.includes(fiche.scenes[i].person)) continue
+      // Une scène portrait ne montre que SA personne (une photo de la Maison-Blanche peut être un portrait de Trump).
+      if (fiche.scenes[i].template === 'portrait' && !c.people.includes(fiche.scenes[i].person)) continue
       try {
         const buffer = await download(c.thumbUrl, fetchImpl)
         const src = `hero/${files.length + 1}.jpg`
         files.push([src, buffer])
-        got.push({ src, tall: c.width / c.height < 1.15, name: c.name, year: c.year, author: c.author, license: c.license, commonsUrl: c.commonsUrl })
+        taken.add(c.title)
+        got.push({ src, title: c.title, tall: c.width / c.height < 1.15, name: c.name, year: c.year, author: c.author, license: c.license, commonsUrl: c.commonsUrl })
       } catch {
         // photo illisible : la scène s'en passe
       }
