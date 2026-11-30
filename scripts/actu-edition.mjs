@@ -17,6 +17,7 @@ import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyP
 import { pickArchive, fetchArchive } from './lib/actu-archive.mjs'
 import { toMp4 } from './lib/actu-ffmpeg.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
+import { withFeedback } from './lib/actu-feedback.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
 import { downloadImage } from './lib/culture-sources.mjs'
 
@@ -117,11 +118,11 @@ for (const topic of topics) {
 }
 
 async function doTopic(topic) {
-  // 1. fiche (un second essai si elle est refusée)
+  // 1. fiche (trois essais ; un refus est renvoyé au modèle avec ses raisons)
   let fiche = null
   let problems = []
-  for (let essai = 0; essai < 2 && !fiche; essai++) {
-    ;({ fiche, problems } = parseFiche(await ask(fichePrompt(topic)), topic))
+  for (let essai = 0; essai < 3 && !fiche; essai++) {
+    ;({ fiche, problems } = parseFiche(await ask(withFeedback(fichePrompt(topic), problems)), topic))
   }
   if (!fiche) return refuse('*', topic.key, `fiche refusée : ${problems.slice(0, 4).join(' ; ')}`)
 
@@ -229,8 +230,8 @@ async function doTopic(topic) {
     try {
       let script = null
       let probs = []
-      for (let essai = 0; essai < 2; essai++) {
-        script = parseScript(await ask(scriptPrompt(fiche, places, lang), 0.4), fiche, lang)
+      for (let essai = 0; essai < 3; essai++) {
+        script = parseScript(await ask(withFeedback(scriptPrompt(fiche, places, lang), probs), 0.4), fiche, lang)
         probs = script ? checkScript(script, fiche, places, lang) : ['réponse illisible']
         if (!probs.length) break
       }
