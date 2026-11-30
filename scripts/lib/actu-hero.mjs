@@ -112,9 +112,9 @@ export function parseChoice(text, scenes, count) {
 
 /**
  * → { hero, files } : hero[i] = [{ src, tall, name, year, author, license, commonsUrl }] ou null ; files = [[src, buffer]].
- * `taken` : titres déjà montrés dans l'édition, jamais resservis. `entities` : { name, qid, human?, isCountry? } déjà vérifiées. `wants[i]` : la scène prendrait un fond.
+ * `extra` : candidates toutes prêtes (satellite). `taken` : titres déjà montrés dans l'édition, jamais resservis. `entities` : { name, qid, human?, isCountry? } déjà vérifiées. `wants[i]` : la scène prendrait un fond.
  */
-export async function gatherHero({ fiche, entities, wants, date, ask, download, shrink, taken = new Set(), fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) }) {
+export async function gatherHero({ fiche, entities, wants, date, ask, download, shrink, extra = [], taken = new Set(), fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) }) {
   const scenes = wants.flatMap((w, i) => (w ? [i] : []))
   const none = { hero: fiche.scenes.map(() => null), files: [] }
   if (!scenes.length) return none
@@ -131,7 +131,7 @@ export async function gatherHero({ fiche, entities, wants, date, ask, download, 
   }
   const people = ents.filter((e) => e.human)
   const groups = [...people.flatMap((a, i) => people.slice(i + 1).map((b) => [a, b])), ...ents.map((e) => [e])]
-  const cands = []
+  const cands = extra.filter((c) => !taken.has(c.title)) // images satellite
   for (const g of groups) {
     const j = await getJson(
       api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: `${g.map((e) => `haswbstatement:P180=${e.qid}`).join(' ')} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '50', gsrsort: 'create_timestamp_desc', prop: 'imageinfo', iiprop: 'url|extmetadata|size|mime', iiurlwidth: '1280' }),

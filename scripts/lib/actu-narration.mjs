@@ -26,6 +26,7 @@ export function styleProblems(script, lang) {
   for (const [where, t] of lines) {
     const m = FILLER.exec(t ?? '')
     if (m) out.push(`${where} : formule creuse « ${m[0]} » — dire une information à la place`)
+    if (((t ?? '').match(/\p{Lu}\p{Ll}+ \p{Lu}\p{Ll}+/gu) ?? []).length > 3) out.push(`${where} : trop de noms à la suite — au plus 3, et dire combien ils sont`)
     if (/(?<![\p{L}\d])[A-ZÀ-Ý]{3,6}(?![\p{L}\d])/u.test(t ?? '')) {
       const sigle = /(?<![\p{L}\d])([A-ZÀ-Ý]{3,6})(?![\p{L}\d])/u.exec(t)[1]
       if (!['FTSE', 'DAX', 'CAC', 'CNN', 'BAE', 'OTAN', 'ONU'].includes(sigle)) out.push(`${where} : sigle « ${sigle} » incompréhensible à l'oreille — dire le nom entier ou s'en passer`)
@@ -41,7 +42,7 @@ export const NARRATION_RULES =
   "- Chaque phrase apporte une information NOUVELLE et s'enchaîne avec la précédente (cause, conséquence, contraste, suite). Jamais deux fois la même chose.\n" +
   "- Jamais « cette question », « cette adhésion », « il », « leur » sans que la chose ou la personne ait été nommée dans la phrase juste avant.\n" +
   "- Une personne : sa fonction à la première mention, si la fiche la donne. Jamais de sigle inconnu.\n" +
-  "- Deux nombres au plus par phrase.\n" +
+  "- Deux nombres au plus par phrase. Jamais une liste de noms : 3 au plus.\n" +
   "- La phrase de fin donne la dernière information utile (la suite attendue, ce qui n'est pas encore connu, d'après la fiche). Jamais de slogan ni d'invitation (« retrouvez », « suivez », « voilà »).\n"
 
 export function editMessages(fiche, script, lang, langName) {

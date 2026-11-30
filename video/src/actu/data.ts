@@ -16,7 +16,7 @@ export type FicheScene =
   | { template: 'portrait'; person: string; factIds?: string[] }
   | { template: 'tally'; values: string[]; factIds?: string[] }
   | { template: 'compare'; values: string[]; places?: string[]; factIds?: string[] }
-export type SceneChart = { kind: 'ring'; value: number } | { kind: 'trend'; dir: 'up' | 'down' } | { kind: 'seats'; total: number; parts: number[] }
+export type SceneChart = { kind: 'ring'; value: number } | { kind: 'trend'; dir: 'up' | 'down' } | { kind: 'seats'; total: number; parts: number[] } | { kind: 'line'; label: string; unit: string; points: { year: number; value: number }[]; source: string }
 export type FicheArchive = { kind: 'image' | 'video'; src: string; name: string; author: string; license: string; commonsUrl?: string; durationSec?: number }
 export type Fiche = {
   key: string

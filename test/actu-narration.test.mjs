@@ -47,3 +47,7 @@ test('polish : garde la version fidèle, refuse si rien n’est fidèle', async 
   const no = await run(['bad', '{"erreurs":[{"phrase":0}]}', 'bad', '{"erreurs":[{"phrase":0}]}', 'bad', '{"erreurs":[{"phrase":0}]}'])
   assert.ok(no.problems.length)
 })
+
+test('styleProblems : une liste de noms est refusée à la rédaction', () => {
+  assert.ok(styleProblems(s(['Ruben Rubinyan a remis des cadeaux à Tatev Danielyan, Armen Pahlavuni, Shahen Sardaryan et Nora Hunanyan.'], 'Fin.'), 'fr').some((x) => /trop de noms/.test(x)))
+})

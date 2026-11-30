@@ -21,6 +21,7 @@ import { shrinkJpeg, toMp4 } from './lib/actu-ffmpeg.mjs'
 import { LANG_NAME, scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { polish, styleProblems } from './lib/actu-narration.mjs'
 import { chartFor } from './lib/actu-chart.mjs'
+import { contextChart, satelliteCandidates } from './lib/actu-context.mjs'
 import { withFeedback } from './lib/actu-feedback.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
 import { downloadImage } from './lib/culture-sources.mjs'
@@ -225,9 +226,16 @@ async function doTopic(topic) {
       ...entities.map(e => ({ name: e.name, qid: e.qid, human: people.has(e.name) })),
       ...places.map(p => ({ name: p.name, qid: p.qid, isCountry: p.isCountry, en: p.labels?.en, armenia: p.iso3 === 'ARM' })),
     ]
-    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage, shrink: shrinkJpeg, taken: heroTaken }))
+    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage, shrink: shrinkJpeg, extra: satelliteCandidates({ facts: fiche.facts, places, date }), taken: heroTaken }))
   } catch (e) {
     console.log(`  (photos d'archive ${topic.key} : ${errMsg(e)})`)
+  }
+  const charts = fiche.scenes.map(s => chartFor(s, fiche.facts))
+  try {
+    const ctx = await contextChart({ scenes: fiche.scenes, facts: fiche.facts, charts, hero, date, topicText: fiche.title })
+    for (const [i, c] of Object.entries(ctx)) charts[i] = c
+  } catch (e) {
+    console.log(`  (série ${topic.key} : ${errMsg(e)})`)
   }
   const pool = entities.filter(e => e.video && !people.has(e.name))
   const archive = []
@@ -287,7 +295,7 @@ async function doTopic(topic) {
   for (const [src, buf] of archiveFiles) await writeFile(path.join(dir, src), buf)
   await writeFile(
     path.join(dir, 'fiche.json'),
-    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, hero, charts: fiche.scenes.map(s => chartFor(s, fiche.facts)), archive, backdrops, ...(music ? { music } : {}) }, null, 2) + '\n',
+    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, hero, charts, archive, backdrops, ...(music ? { music } : {}) }, null, 2) + '\n',
   )
   for (const f of backdrops) if (f) taken.add(f)
   if (music) {
