@@ -64,3 +64,39 @@ test('gatherStock : mal notée, déjà montrée, sans clé ou sans scène : aucu
   assert.deepEqual((await gatherStock(deps({ key: '' }))).hero, [null, null])
   assert.deepEqual((await gatherStock(deps({ wants: [false, false] }))).hero, [null, null])
 })
+
+const film = (id, o = {}) => ({ id, pageURL: `https://pixabay.com/videos/id-${id}/`, type: 'film', tags: 'trading, screen', duration: 14, user: 'eve', isAiGenerated: false, isLowQuality: false, isGRated: true, videos: { small: { url: `https://cdn.pixabay.com/video/${id}_small.mp4`, width: 1920, height: 1080, size: 5e6, thumbnail: `https://cdn.pixabay.com/video/${id}.jpg` } }, ...o })
+test('readPixabayVideos : films seulement, ni IA, ni vertical, ni trop court ou trop lourd', async () => {
+  const { readPixabayVideos } = await import('../scripts/lib/actu-stock.mjs')
+  const [c] = readPixabayVideos({ hits: [film(3)] })
+  assert.deepEqual([c.title, c.video, c.thumbUrl, c.author, c.source], ['PixabayVideo:3', 'https://cdn.pixabay.com/video/3_small.mp4', 'https://cdn.pixabay.com/video/3.jpg', 'eve', 'Pixabay'])
+  const size = (v) => ({ videos: { small: { ...film(1).videos.small, ...v } } })
+  const bad = [film(1, { type: 'animation' }), film(2, { isAiGenerated: true }), film(4, { tags: 'tv, ai generated' }), film(5, { duration: 3 }), film(6, size({ width: 1080, height: 1920 })), film(7, size({ size: 9e7 })), film(8, size({ url: 'https://evil.example/x.mp4' })), film(9, { videos: {} })]
+  assert.deepEqual(readPixabayVideos({ hits: bad }), [])
+})
+const both = (o = {}) => deps({
+  wants: [true, false],
+  fetchImpl: async (u) => ({ ok: true, json: async () => (/\/videos\//.test(u) ? { hits: [film(9)] } : { hits: [hit(1)] }) }),
+  ask: async (m) => (typeof m[1].content === 'string' ? '{"S0":"trading screen"}' : '{"V0":{"note":7,"x":50,"y":40},"V1":{"note":8,"x":50,"y":40}}'),
+  toMp4: async () => ({ buffer: Buffer.from('mp4'), durationSec: 12 }), sheet: async () => Buffer.from('s'), ...o,
+})
+test('gatherStock : une vidéo mieux notée passe devant la photo, en mp4, sa durée connue', async () => {
+  const { hero, files } = await gatherStock(both())
+  assert.deepEqual([hero[0][0].src, hero[0][0].video, hero[0][0].durationSec], ['hero/3.mp4', true, 12])
+  assert.equal(files[0][0], 'hero/3.mp4')
+})
+test('gatherStock : vidéo dont la suite est mauvaise, ou illisible : la photo', async () => {
+  let n = 0
+  const ask = async (m) => (typeof m[1].content === 'string' ? '{"S0":"trading screen"}' : n++ ? '{"V0":{"note":2}}' : '{"V0":{"note":7,"x":50,"y":40},"V1":{"note":8}}')
+  assert.equal((await gatherStock(both({ ask }))).hero[0][0].title, 'Pixabay:1')
+  assert.equal((await gatherStock(both({ toMp4: async () => null }))).hero[0][0].title, 'Pixabay:1')
+})
+test('gatherStock : deux vidéos au plus par sujet', async () => {
+  const f3 = { ...fiche, scenes: Array.from({ length: 3 }, () => ({ template: 'quote', factIds: ['f1'] })) }
+  const { hero } = await gatherStock(both({
+    fiche: f3, wants: [true, true, true],
+    fetchImpl: async (u) => ({ ok: true, json: async () => ({ hits: /\/videos\//.test(u) ? [film(u.length * 10 + (/screen/.test(u) ? 1 : /coin/.test(u) ? 2 : 3))] : [hit(u.length * 10 + (/screen/.test(u) ? 1 : /coin/.test(u) ? 2 : 3))] }) }),
+    ask: async (m) => (typeof m[1].content === 'string' ? '{"S0":"trading screen","S1":"gold coin","S2":"wheat field"}' : JSON.stringify(Object.fromEntries(Array.from({ length: 6 }, (_, i) => ['V' + i, { note: i % 2 ? 9 : 7, x: 50, y: 50 }])))),
+  }))
+  assert.deepEqual(hero.map((h) => Boolean(h[0].video)), [true, true, false])
+})

@@ -33,7 +33,7 @@ export type Fiche = {
   places?: Place[]
   photos?: FichePhoto[]
   /** Photos d'archive nettes en haut de la scène (1 ou 2, chemins sous le dossier du sujet), ou null. */
-  hero?: ({ src: string; tall?: boolean; x?: number; y?: number; name: string; year?: number; author: string; license: string; source?: string; illustration?: boolean }[] | null)[]
+  hero?: ({ src: string; tall?: boolean; x?: number; y?: number; name: string; year?: number; author: string; license: string; source?: string; illustration?: boolean; video?: boolean; durationSec?: number }[] | null)[]
   /** Le graphique animé de chaque scène, ou null (déduit des faits : scripts/lib/actu-chart.mjs). */
   charts?: (SceneChart | null)[]
   /** La piste du sujet (scripts/lib/actu-music.mjs) ; absente : Atlas • Armenia. */

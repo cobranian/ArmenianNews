@@ -20,7 +20,7 @@ import { viewLocators } from './lib/actu-locator.mjs'
 import { gatherHero } from './lib/actu-hero.mjs'
 import { pickMusic } from './lib/actu-music.mjs'
 import { pickArchive, fetchArchive } from './lib/actu-archive.mjs'
-import { shrinkJpeg, toMp4 } from './lib/actu-ffmpeg.mjs'
+import { sheetJpeg, shrinkJpeg, toMp4 } from './lib/actu-ffmpeg.mjs'
 import { LANG_NAME, scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { polish, styleProblems } from './lib/actu-narration.mjs'
 import { chartFor } from './lib/actu-chart.mjs'
@@ -264,7 +264,7 @@ async function doTopic(topic) {
   // Ni archive ni graphique : une photo d'illustration (annoncée comme telle), sauf sous le nom d'une personne.
   try {
     const free = wants.map((w, i) => w && !hero[i] && !charts[i] && !archive[i] && fiche.scenes[i].template !== 'portrait')
-    const stock = await gatherStock({ fiche, wants: free, key: process.env.PIXABAY_API_KEY?.trim(), cache: stockCache, taken: heroTaken, ask: m => ask(m, 0), download: downloadImage, shrink: shrinkJpeg, firstIndex: heroFiles.length + 1 })
+    const stock = await gatherStock({ fiche, wants: free, key: process.env.PIXABAY_API_KEY?.trim(), cache: stockCache, taken: heroTaken, ask: m => ask(m, 0), download: downloadImage, shrink: shrinkJpeg, toMp4, sheet: sheetJpeg, firstIndex: heroFiles.length + 1 })
     hero = hero.map((h, i) => h ?? stock.hero[i])
     heroFiles = [...heroFiles, ...stock.files]
     await mkdir(path.dirname(stockFile), { recursive: true })
