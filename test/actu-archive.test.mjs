@@ -1,6 +1,5 @@
 // Garde : les images d'archive (photos et vidéos Commons) qui passent AVANT les dessins Gemini.
-// Une archive montre une chose, une personne ou un lieu que les faits de la scène nomment ; à défaut, une
-// entité de la fiche. Jamais deux fois la même dans une vidéo, jamais ce qu'une carte photo montre déjà.
+// Une archive montre une chose, une personne ou un lieu que les faits de la scène nomment, rien d'autre. Jamais deux fois la même dans une vidéo, jamais ce qu'une carte photo montre déjà.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { pickArchive, notAPicture, transcodeUrl } from '../scripts/lib/actu-archive.mjs'
@@ -29,8 +28,7 @@ test('pickArchive : scène qui ne veut pas de fond → null ; entité déjà mon
   const scenes = [{ template: 'map', factIds: ['f1'] }, { template: 'keyNumber', factIds: ['f2'] }]
   const entities = [ent('Pedro Sánchez'), ent('Congrès des députés')]
   const out = pickArchive({ scenes, facts, entities, wants: [false, true], shown: new Set(['Pedro Sánchez']) })
-  assert.equal(out[0], null)
-  assert.equal(out[1].name, 'Congrès des députés') // repli : une entité de la fiche, même non nommée par la scène
+  assert.deepEqual(out, [null, null]) // l'entité de la scène est déjà montrée : pas d'image hors sujet à la place
 })
 
 test('pickArchive : une entité sans image ni vidéo est ignorée', () => {
@@ -64,4 +62,10 @@ test('fetchArchive : photo libre téléchargée ; licence non libre ou vidéo il
   assert.equal(ok.kind, 'video')
   assert.equal(ok.durationSec, 12)
   assert.equal(await fetchArchive({ kind: 'video', file: 'X.webm' }, { fetchImpl: f({ mime: 'video/webm' }), toMp4: async () => null }), null)
+})
+
+test('stateMedia : agences d’État écartées, service de presse et photographes gardés', async () => {
+  const { stateMedia } = await import('../scripts/lib/actu-archive.mjs')
+  for (const a of ['Информационное агентство БелТА', 'BelTA', 'TASS', 'Sputnik', 'Xinhua', 'Anadolu Agency', 'AZERTAC', 'RT']) assert.ok(stateMedia(a), a)
+  for (const a of ['Пресс-служба Президента России', 'Aitenir', 'Robert Tassin', 'Artur Trtov']) assert.ok(!stateMedia(a), a)
 })

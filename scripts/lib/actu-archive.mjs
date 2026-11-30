@@ -12,7 +12,8 @@ export const notAPicture = (file) => NOT_A_PICTURE.test(String(file ?? '').repla
 
 /**
  * Une archive (ou null) par scène. `wants[i]` : la scène prendrait un fond. `entities` : { name, image?, video? }.
- * Ordre pour chaque scène : les entités que ses faits nomment, puis les autres ; la vidéo avant la photo.
+ * Seule une entité NOMMÉE par les faits de la scène convient (Trump n'illustre pas la participation en Espagne) ;
+ * la vidéo avant la photo. Aucune : null, la scène garde un dessin.
  * Une entité ne sert qu'une fois par vidéo ; `shown` (déjà en carte photo ou en portrait) est exclu.
  */
 export function pickArchive({ scenes, facts = [], entities = [], wants = [], shown = new Set() }) {
@@ -24,7 +25,7 @@ export function pickArchive({ scenes, facts = [], entities = [], wants = [], sho
     if (!wants[i]) return null
     const said = (sc.factIds ?? []).map((id) => text.get(id) ?? '').join(' ')
     const free = pool.filter((e) => !used.has(e.name))
-    const pick = free.find((e) => mentions(said, e.mention ?? e.name)) ?? free[0]
+    const pick = free.find((e) => mentions(said, e.mention ?? e.name)) 
     if (!pick) return null
     used.add(pick.name)
     return { name: pick.name, ...media(pick) }
@@ -36,6 +37,10 @@ export function transcodeUrl(url, variant) {
   const m = /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/([0-9a-f]\/[0-9a-f]{2})\/([^/]+)$/.exec(String(url ?? ''))
   return m ? `https://upload.wikimedia.org/wikipedia/commons/transcoded/${m[1]}/${m[2]}/${m[2]}.${variant}` : null
 }
+
+// Une agence d'État (souvent en filigrane) n'a pas sa place dans nos images, même sous licence libre.
+const STATE_MEDIA = /(?<!\p{L})(бел ?та|belta|тасс|tass|риа ?новости|ria ?novosti|sputnik|спутник|rt|xinhua|cgtn|irna|tasnim|press ?tv|sana|kcna|azertac|azərtac|anadolu|trt)(?!\p{L})/iu
+export const stateMedia = (author) => STATE_MEDIA.test(String(author ?? ''))
 
 const stripHtml = (s) => String(s ?? '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
 
@@ -78,7 +83,7 @@ const MAX_VIDEO_BYTES = 60e6
  */
 export async function fetchArchive(pick, { fetchImpl = fetch, download, toMp4 } = {}) {
   const info = await commonsInfo(pick.file, fetchImpl)
-  if (!info) return null
+  if (!info || stateMedia(info.author)) return null
   const credit = { author: info.author, license: info.license, commonsUrl: info.commonsUrl }
   if (pick.kind === 'image') {
     if (!/^image\/(jpeg|png|webp)$/.test(info.mime ?? '') || !(info.width >= 800)) return null
