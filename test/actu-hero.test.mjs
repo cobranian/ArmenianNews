@@ -111,3 +111,14 @@ test('gatherHero : Openverse n’est jamais interrogé pour une personne, et sa 
   const ov = urls.filter((u) => /openverse/.test(u))
   assert.ok(ov.length >= 1 && ov.every((u) => /Kapan/.test(u)))
 })
+
+test('fitsPortrait : la personne ou un lieu ; jamais un autre visage', async () => {
+  const { fitsPortrait } = await import('../scripts/lib/actu-hero.mjs')
+  const people = [{ name: 'J.D. Vance' }, { name: 'Donald Trump' }]
+  const c = (title, desc = '', p = []) => ({ title, desc, people: p })
+  assert.ok(fitsPortrait(c('View of Kapan', 'armenia, town'), 'Gevorg Parsyan', people))
+  assert.ok(fitsPortrait(c('x', '', ['J.D. Vance']), 'J.D. Vance', people))
+  assert.ok(!fitsPortrait(c('x', '', ['Donald Trump']), 'J.D. Vance', people))
+  assert.ok(!fitsPortrait(c('File:Donald Trump Smithsonian.jpg'), 'J.D. Vance', people))
+  assert.ok(!fitsPortrait(c('National Portrait Gallery, the White House'), 'J.D. Vance', []))
+})

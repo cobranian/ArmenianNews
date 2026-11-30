@@ -66,6 +66,14 @@ export function readOpenverse(json, e) {
     .slice(0, PER_QUERY)
 }
 
+/** Photo admise dans la scène portrait de `person` : la sienne, ou un lieu qui ne nomme personne d'autre. */
+export function fitsPortrait(c, person, people = []) {
+  if (c.people.length) return c.people.includes(person)
+  const text = fold(`${c.shown ?? c.title} ${c.desc}`)
+  const names = people.map((p) => fold(p.name).split(' ').pop()).filter((n) => n.length >= 4)
+  return !/portrait|president|minister|ambassador/.test(text) && !names.some((n) => text.includes(n))
+}
+
 export const titlesPrompt = (fiche) => [
   { role: 'system', content: "Tu es iconographe pour un journal. Donne de 6 à 10 titres EXACTS d'articles de Wikipédia en français : bâtiments, institutions, places, villes, quartiers qui illustrent honnêtement ce sujet (élections espagnoles : Palais des Cortès, Palais de la Moncloa ; Wall Street : Wall Street, Réserve fédérale des États-Unis). Ni personne, ni pays, ni notion abstraite. JSON seul : {\"titres\":[\"…\"]}" },
   { role: 'user', content: [fiche.title, ...(fiche.facts ?? []).map((f) => `- ${f.text}`)].join('\n') },
@@ -148,8 +156,8 @@ export async function gatherHero({ fiche, entities, wants, date, ask, download, 
     const got = []
     for (const k of choice[i]) {
       const c = cands[k]
-      // Une scène portrait ne montre que SA personne (une photo de la Maison-Blanche peut être un portrait de Trump).
-      if (fiche.scenes[i].template === 'portrait' && !c.people.includes(fiche.scenes[i].person)) continue
+      // Une scène portrait montre SA personne ou un lieu, jamais le visage d'un autre.
+      if (fiche.scenes[i].template === 'portrait' && !fitsPortrait(c, fiche.scenes[i].person, fiche.people)) continue
       try {
         const buffer = await download(c.thumbUrl, fetchImpl)
         const src = `hero/${files.length + 1}.jpg`
