@@ -117,7 +117,7 @@ const MONTHS = 'janvier|février|mars|avril|mai|juin|juillet|août|septembre|oct
 export function isDateIn(value, text) {
   const v = str(value).trim()
   if (/^\d{1,2}$/.test(v)) return new RegExp(`(?<!\\d)${v}(er)? (${MONTHS})`, 'i').test(text)
-  if (/^(1[89]|20)\d\d$/.test(v)) return new RegExp(`(${MONTHS}|en|de|depuis|jusqu'en|année|krach de|d'ici)\\s+${v}(?!\\s?[%\\d\\p{L}])`, 'iu').test(text)
+  if (/^(1[89]|20)\d\d$/.test(v)) return new RegExp(`(${MONTHS}|en|de|depuis|jusqu'en|année|krach de|d'ici)\\s+${v}(?!\\s?[%\\d])`, 'iu').test(text)
   return false
 }
 /** « 78 » → « 78 % » quand les faits cités l'écrivent ainsi. */
