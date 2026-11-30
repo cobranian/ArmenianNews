@@ -112,9 +112,9 @@ export function parseChoice(text, scenes, count) {
 
 /**
  * → { hero, files } : hero[i] = [{ src, tall, name, year, author, license, commonsUrl }] ou null ; files = [[src, buffer]].
- * `extra` : candidates toutes prêtes (satellite). `taken` : titres déjà montrés dans l'édition, jamais resservis. `entities` : { name, qid, human?, isCountry? } déjà vérifiées. `wants[i]` : la scène prendrait un fond.
+ * `extra` : candidates toutes prêtes (satellite). `lastResort` : vues de rue (souvent un pare-brise), seulement si rien d'autre n'existe. `taken` : titres déjà montrés dans l'édition, jamais resservis. `entities` : { name, qid, human?, isCountry? } déjà vérifiées. `wants[i]` : la scène prendrait un fond.
  */
-export async function gatherHero({ fiche, entities, wants, date, ask, download, shrink, extra = [], taken = new Set(), fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) }) {
+export async function gatherHero({ fiche, entities, wants, date, ask, download, shrink, extra = [], lastResort = async () => [], taken = new Set(), fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) }) {
   const scenes = wants.flatMap((w, i) => (w ? [i] : []))
   const none = { hero: fiche.scenes.map(() => null), files: [] }
   if (!scenes.length) return none
@@ -151,6 +151,7 @@ export async function gatherHero({ fiche, entities, wants, date, ask, download, 
     }
     await sleep(PAUSE_MS)
   }
+  if (!cands.length) cands.push(...(await lastResort()).filter((c) => !taken.has(c.title)))
   if (!cands.length) return none
   const choice = parseChoice(await ask(choicePrompt(fiche, scenes, cands, minPersonYear)), scenes, cands.length)
   // Les candidates sont téléchargées puis REGARDÉES : seules celles notées MIN_SCORE ou plus sont montrées.

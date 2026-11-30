@@ -14,6 +14,7 @@ import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, u
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
 import { chooseMotifs, pickBackdrops, recordUsage, wantsBackdrop } from './lib/actu-backdrops.mjs'
 import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { mapillaryCandidates } from './lib/actu-mapillary.mjs'
 import { viewLocators } from './lib/actu-locator.mjs'
 import { gatherHero } from './lib/actu-hero.mjs'
 import { pickMusic } from './lib/actu-music.mjs'
@@ -227,7 +228,7 @@ async function doTopic(topic) {
       ...entities.map(e => ({ name: e.name, qid: e.qid, human: people.has(e.name) })),
       ...places.map(p => ({ name: p.name, qid: p.qid, isCountry: p.isCountry, en: p.labels?.en, armenia: p.iso3 === 'ARM' })),
     ]
-    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage, shrink: shrinkJpeg, extra: satelliteCandidates({ facts: fiche.facts, places, date }), taken: heroTaken }))
+    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage, shrink: shrinkJpeg, extra: satelliteCandidates({ facts: fiche.facts, places, date }), lastResort: () => mapillaryCandidates({ facts: fiche.facts, places, date, token: process.env.MAPILLARY_TOKEN?.trim() }), taken: heroTaken }))
   } catch (e) {
     console.log(`  (photos d'archive ${topic.key} : ${errMsg(e)})`)
   }
