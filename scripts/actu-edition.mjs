@@ -14,6 +14,7 @@ import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, u
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
 import { chooseMotifs, pickBackdrops, recordUsage, wantsBackdrop } from './lib/actu-backdrops.mjs'
 import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { gatherStock } from './lib/actu-stock.mjs'
 import { mapillaryCandidates } from './lib/actu-mapillary.mjs'
 import { viewLocators } from './lib/actu-locator.mjs'
 import { gatherHero } from './lib/actu-hero.mjs'
@@ -121,6 +122,9 @@ const tracksOf = async f => JSON.parse(await readFile(path.join(root, f), 'utf-8
 const tracks = { ...(await tracksOf('video/src/shorts/music.json')), ...(await tracksOf('video/src/actu/music.json')) }
 const musicFile = path.join(root, 'video/public/actu-data/music-usage.json')
 const heroTaken = new Set(entries.flatMap(e => e?.fiche?.hero ?? []).flatMap(h => h ?? []).map(h => h.title).filter(Boolean))
+// Réponses Pixabay gardées 24 h (leurs conditions) : sans la clé.
+const stockFile = path.join(root, 'video/public/actu-data/pixabay-cache.json')
+const stockCache = await readJson(stockFile, {})
 const musicTaken = entries.map(e => e?.fiche?.music?.key).filter(Boolean)
 let musicUsage = {}
 try {
@@ -256,6 +260,17 @@ async function doTopic(topic) {
       archiveFiles.push([src, got.buffer])
       archive.push({ kind: got.kind, src, name: pick.name, author: got.author, license: got.license, commonsUrl: got.commonsUrl, ...(got.durationSec ? { durationSec: got.durationSec } : {}) })
     } else archive.push(null)
+  }
+  // Ni archive ni graphique : une photo d'illustration (annoncée comme telle), sauf sous le nom d'une personne.
+  try {
+    const free = wants.map((w, i) => w && !hero[i] && !charts[i] && !archive[i] && fiche.scenes[i].template !== 'portrait')
+    const stock = await gatherStock({ fiche, wants: free, key: process.env.PIXABAY_API_KEY?.trim(), cache: stockCache, taken: heroTaken, ask: m => ask(m, 0), download: downloadImage, shrink: shrinkJpeg, firstIndex: heroFiles.length + 1 })
+    hero = hero.map((h, i) => h ?? stock.hero[i])
+    heroFiles = [...heroFiles, ...stock.files]
+    await mkdir(path.dirname(stockFile), { recursive: true })
+    await writeFile(stockFile, JSON.stringify(stockCache) + '\n')
+  } catch {
+    console.log(`  (images d'illustration ${topic.key} : en panne)`)
   }
   const skip = new Set(archive.flatMap((a, i) => (a || hero[i] ? [i] : [])))
   // Un graphique tient déjà le haut de la scène. Sans réponse du modèle : aucun dessin, jamais un dessin au hasard.

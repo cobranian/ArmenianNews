@@ -115,13 +115,13 @@ export const Veil: React.FC = () => (
 )
 
 // ───────────────────────── Générique ─────────────────────────
-export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license?: string }[], backdropsUsed = false, archiveUsed: { author?: string; license?: string; source?: string }[] = []): string[] => {
+export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license?: string }[], backdropsUsed = false, archiveUsed: { author?: string; license?: string; source?: string; illustration?: boolean }[] = []): string[] => {
   const sources = [...new Set(fiche.sources.map((s) => sourceName(s.source)))]
   const lines = [`Sources : ${sources.join(', ')} · ${creditDate(fiche.date)}`]
   // Auteur et licence de chaque photo sont à l'écran avec elle ; le détail (liens, carte, musique) est dans
   // credits.<lang>.txt, à mettre en description. La mention de l'IA reste : aucun humain ne relit avant publication.
   const from = [...new Set([...photosUsed.map(() => 'Wikimedia Commons'), ...archiveUsed.map((a) => a.source ?? 'Wikimedia Commons')])]
-  if (from.length) lines.push(`Photos d’archive : ${from.join(', ')}, auteurs cités à l’écran`)
+  if (from.length) lines.push(`Photos ${archiveUsed.some((a) => a.illustration) ? 'd’archive et d’illustration' : 'd’archive'} : ${from.join(', ')}, auteurs cités à l’écran`)
   lines.push('Vidéo réalisée avec l’aide de l’IA' + (backdropsUsed ? ' (voix et dessins)' : ' (voix)'))
   return lines
 }

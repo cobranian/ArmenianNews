@@ -35,7 +35,7 @@ export const Hero: React.FC<{ hero: NonNullable<Fiche['hero']>; templates: strin
         <Sequence key={i + '-' + k} from={Math.round(a + k * len)} durationInFrames={Math.max(1, Math.round(len) + 10)} layout="none">
           <Shot src={staticFile(`${dir}/${shot.src}`)} dur={Math.round(len)} seed={i + k} h={h} tall={Boolean(shot.tall)} x={shot.x ?? 50} y={shot.y ?? 15} />
           <div style={{ position: 'absolute', top: h - 62, right: 60, left: 60, textAlign: 'right', fontFamily: F.mono, fontSize: 20, color: 'rgba(241,232,212,0.85)', textShadow: '0 1px 6px rgba(0,0,0,0.8)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-            <span style={{ color: C.apricot }}>Archive {shot.year || ''}</span> · {shot.author} · {shot.license}
+            <span style={{ color: C.apricot }}>{shot.illustration ? "Image d'illustration" : `Archive ${shot.year || ''}`}</span> · {shot.author} · {shot.illustration ? shot.source : shot.license}
           </div>
         </Sequence>
       ))
