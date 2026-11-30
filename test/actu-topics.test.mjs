@@ -24,7 +24,7 @@ test('candidates : omet les entrées sans résumé, langue de l\'article d\'abor
 test('parseClusters : tolère ```json, ignore les ids inconnus, jette les groupes vides', () => {
   const c = candidates(day)
   const r = parseClusters('```json\n{"clusters":[{"ids":["a1","zz"],"label":"X"},{"ids":["zz"],"label":"Y"}]}\n```', c)
-  assert.deepEqual(r, [{ ids: ['a1'], label: 'X' }])
+  assert.deepEqual(r, [{ ids: ['a1'], label: 'X', armenie: false }])
   assert.deepEqual(parseClusters('pas du json', c), [])
 })
 
@@ -117,4 +117,35 @@ test('candidates : lang suit la clé qui a fourni le texte (résumé de repli da
   })
   assert.deepEqual(c.map(x => x.lang), ['fr', 'fr'])
   assert.equal(c[0].text, 'FR cinq')
+})
+
+// Décision du 30 nov. 2026 : les sujets arméniens d'abord, équilibrés entre les rubriques, 2 sujets étrangers au plus.
+const many = (spec) => {
+  const cs = []
+  const cl = []
+  spec.forEach(([label, rubric, armenie, nSources], i) => {
+    const ids = Array.from({ length: nSources }, (_, k) => `${i}-${k}`)
+    ids.forEach((id, k) => cs.push(cand(id, `s${k}`, rubric)))
+    cl.push({ ids, label, armenie })
+  })
+  return (opts) => rankTopics(cl, cs, opts).map((t) => t.label)
+}
+test('rankTopics : un sujet arménien passe avant un sujet étranger plus couvert', () => {
+  assert.deepEqual(many([['Trump', 'monde', false, 5], ['Erevan', 'societe', true, 1]])(), ['Erevan', 'Trump'])
+})
+test('rankTopics : au plus 2 sujets étrangers, même s’il reste de la place', () => {
+  assert.deepEqual(many([['M1', 'monde', false, 3], ['M2', 'economie', false, 2], ['M3', 'sports', false, 1], ['A', 'culture', true, 1]])(), ['A', 'M1', 'M2'])
+})
+test('rankTopics : une rubrique à la fois, la plus couverte d’abord', () => {
+  const run = many([['P1', 'politique', true, 5], ['P2', 'politique', true, 4], ['P3', 'politique', true, 3], ['C1', 'culture', true, 2], ['S1', 'sports', true, 1]])
+  assert.deepEqual(run(), ['P1', 'C1', 'S1', 'P2', 'P3'])
+  assert.deepEqual(run({ max: 3 }), ['P1', 'C1', 'S1'])
+})
+test('parseClusters : « armenie » du modèle, à défaut déduit des textes', () => {
+  const cs = [{ id: 'a1', title: 'Wall Street', text: 'Hausse des indices.' }, { id: 'a2', title: 'Ереван', text: 'В Армении прошли выборы.' }]
+  const got = parseClusters(JSON.stringify({ clusters: [{ ids: ['a1'], label: 'Bourse' }, { ids: ['a2'], label: 'Scrutin' }, { ids: ['a2'], label: 'Autre', armenie: false }] }), cs)
+  assert.deepEqual(got.map((c) => c.armenie), [false, true, false])
+})
+test('clusterPrompt demande si le sujet concerne l’Arménie ou la diaspora', () => {
+  assert.match(clusterPrompt([]).map((m) => m.content).join(''), /"armenie":true/)
 })

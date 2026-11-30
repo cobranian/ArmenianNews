@@ -29,15 +29,18 @@ export function clusterPrompt(cands, done = []) {
         "Un événement déjà traité aujourd'hui (libellés ci-dessous) exclut aussi ses suites. " +
         "Un article peut n'appartenir à aucun groupe. N'invente aucun id : n'utilise que ceux de la liste. " +
         'Donne à chaque groupe un libellé court et factuel, en français. ' +
-        'Réponds uniquement par du JSON : {"clusters":[{"ids":["a1","a7"],"label":"…"}]}',
+        '« armenie » vaut true si le fait concerne l\'Arménie, des Arméniens ou la diaspora arménienne, false si seule la source est arménienne. ' +
+        'Réponds uniquement par du JSON : {"clusters":[{"ids":["a1","a7"],"label":"…","armenie":true}]}',
     },
     { role: 'user', content: `${deja}Articles :\n${liste}` },
   ]
 }
 
-/** Réponse du modèle → [{ids, label}] ; tolère ```json, ignore les ids inconnus, jette les groupes vides. */
+const ARMENIAN = /armén|armen|erevan|yerevan|հայաստան|հայկական|հայերի|երևան|армен|армян|ереван/i
+
+/** Réponse du modèle → [{ids, label, armenie}] ; « armenie » absent = déduit des textes ; tolère ```json, ignore les ids inconnus, jette les groupes vides. */
 export function parseClusters(reply, cands) {
-  const known = new Set(cands.map(c => c.id))
+  const known = new Map(cands.map(c => [c.id, c]))
   let data
   try {
     const m = String(reply ?? '').match(/```(?:json)?\s*([\s\S]*?)```/)
@@ -50,7 +53,8 @@ export function parseClusters(reply, cands) {
   for (const c of data.clusters) {
     const ids = [...new Set((Array.isArray(c?.ids) ? c.ids : []).filter(i => known.has(i)))]
     const label = typeof c?.label === 'string' ? c.label.trim() : ''
-    if (ids.length && label) out.push({ ids, label })
+    const armenie = typeof c?.armenie === 'boolean' ? c.armenie : ARMENIAN.test([label, ...ids.flatMap(i => [known.get(i).title, known.get(i).text])].join(' '))
+    if (ids.length && label) out.push({ ids, label, armenie })
   }
   return out
 }
@@ -68,8 +72,22 @@ function topRubric(articles) {
   return [...n.entries()].sort((a, b) => b[1] - a[1])[0][0]
 }
 
-/** Groupes → sujets : sources distinctes ↓, puis nombres ↓ ; au plus perRubric par rubrique, max au total. */
-export function rankTopics(clusters, cands, { max = 10, perRubric = 3 } = {}) {
+/** Tour à tour, le premier de chaque rubrique, puis le deuxième… (la liste reçue est déjà classée). */
+function byTurns(list) {
+  const rank = new Map()
+  const turn = list.map(t => {
+    const n = rank.get(t.rubric) ?? 0
+    rank.set(t.rubric, n + 1)
+    return n
+  })
+  return list.map((t, i) => [turn[i], i, t]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2])
+}
+
+/**
+ * Groupes → sujets : les arméniens (ou de la diaspora) d'abord, une rubrique à la fois ; puis `maxWorld` sujets étrangers au plus.
+ * Dans chaque rubrique : sources distinctes ↓, puis nombres ↓ ; au plus perRubric par rubrique, max au total.
+ */
+export function rankTopics(clusters, cands, { max = 10, perRubric = 3, maxWorld = 2 } = {}) {
   const byId = new Map(cands.map(c => [c.id, c]))
   const topics = []
   for (const cl of clusters) {
@@ -81,6 +99,7 @@ export function rankTopics(clusters, cands, { max = 10, perRubric = 3 } = {}) {
       label: cl.label,
       rubric: topRubric(articles),
       articles,
+      armenie: cl.armenie !== false,
       _s: new Set(articles.map(a => a.source)).size,
       _n: nums.size,
     })
@@ -89,14 +108,18 @@ export function rankTopics(clusters, cands, { max = 10, perRubric = 3 } = {}) {
   const used = new Map()
   const keys = new Set()
   const out = []
-  for (const t of topics) {
+  const ordered = [...byTurns(topics.filter(t => t.armenie)), ...byTurns(topics.filter(t => !t.armenie))]
+  let world = 0
+  for (const t of ordered) {
     if (out.length >= max) break
+    if (!t.armenie && world >= maxWorld) continue
     if ((used.get(t.rubric) ?? 0) >= perRubric) continue
     used.set(t.rubric, (used.get(t.rubric) ?? 0) + 1)
+    if (!t.armenie) world++
     let key = slug(t.label) || `sujet-${out.length + 1}`
     for (let i = 2; keys.has(key); i++) key = `${key.slice(0, 44).replace(/-+$/, '')}-${i}`
     keys.add(key)
-    out.push({ key, label: t.label, rubric: t.rubric, articles: t.articles })
+    out.push({ key, label: t.label, rubric: t.rubric, armenie: t.armenie, articles: t.articles })
   }
   return out
 }

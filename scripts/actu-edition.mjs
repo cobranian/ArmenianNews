@@ -111,7 +111,7 @@ for (const t of rankTopics(dedupeClusters(clusters), cands, { max })) {
 console.log(`actu-video : ${topics.length} sujet(s) retenu(s)`)
 for (const t of topics) {
   const nSrc = new Set(t.articles.map(a => a.source)).size
-  console.log(`  - ${t.key} [${t.rubric}] ${t.label} (${t.articles.length} articles, ${nSrc} sources)`)
+  console.log(`  - ${t.key} [${t.rubric}${t.armenie ? '' : ', monde'}] ${t.label} (${t.articles.length} articles, ${nSrc} sources)`)
 }
 if (dry) process.exit(0)
 
