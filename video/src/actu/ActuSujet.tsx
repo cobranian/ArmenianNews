@@ -81,6 +81,11 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
   const charts = (fiche.charts ?? []).map((c, i) => (hero[i] ? null : c))
   const showBackdrops = Boolean(fiche.backdrops?.some(Boolean)) && !props.noBackdrops
   const credits = creditLines(fiche, photosUsed, showBackdrops, [...archive.filter((a, i): a is NonNullable<typeof a> => Boolean(a) && !hero[i]), ...hero.flatMap((h) => h ?? [])])
+  // Scène « photos » sans lieu ni image d'aucune sorte : le titre, seul, tient l'écran.
+  const bare = (i: number) => {
+    const s = fiche.scenes[i]
+    return s.template === 'photos' && !(s.places ?? []).length && !hero[i] && !charts[i] && !archive[i] && !(showBackdrops && fiche.backdrops?.[i])
+  }
   // Fond : basalte, halo abricot qui dérive lentement.
   const gx = 50 + 18 * Math.sin(f / 90)
   const gy = 35 + 10 * Math.cos(f / 120)
@@ -113,7 +118,7 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
       {fiche.scenes.map((_, i) =>
         script.scenes[i] ? (
           <Sequence key={i} from={starts[i]} durationInFrames={Math.max(1, end(i) - starts[i])} layout="none" name={`Titre ${i + 1}`}>
-            <Headline eyebrow={script.scenes[i].eyebrow} title={script.scenes[i].title} lang={props.lang} />
+            <Headline eyebrow={script.scenes[i].eyebrow} title={script.scenes[i].title} lang={props.lang} alone={bare(i)} />
           </Sequence>
         ) : null,
       )}

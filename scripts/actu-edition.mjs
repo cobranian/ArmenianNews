@@ -14,6 +14,7 @@ import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, u
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
 import { chooseMotifs, pickBackdrops, recordUsage, wantsBackdrop } from './lib/actu-backdrops.mjs'
 import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { viewLocators } from './lib/actu-locator.mjs'
 import { gatherHero } from './lib/actu-hero.mjs'
 import { pickMusic } from './lib/actu-music.mjs'
 import { pickArchive, fetchArchive } from './lib/actu-archive.mjs'
@@ -212,7 +213,7 @@ async function doTopic(topic) {
   // 3 bis. « situer » : une carte dont un lieu sort du fond d'Arménie (Quito, Chicago…) devient un locator ; à défaut,
   // la 1re scène photos restée sans photo. Après les photos (on sait lesquelles manquent), avant les fonds (un locator n'en prend pas).
   const photoCounts = scenePhotoCounts({ ...fiche, photos }) // la règle du rendu (Photos.tsx), pas « une photo existe »
-  fiche = placeScenes(fiche, places, photoCounts)
+  fiche = viewLocators(placeScenes(fiche, places, photoCounts), places)
 
   // 3 ter. fonds illustrés : étape distincte, après les photos (et après toute étape qui change les scènes)
   const theme = themeOf(fiche)

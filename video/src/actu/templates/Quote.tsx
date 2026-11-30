@@ -21,6 +21,7 @@ export const Quote: React.FC<TemplateProps<Extract<FicheScene, { template: 'quot
   const big = line.quoteText?.trim() || ''
   const t = ramp(f, 0, 18)
   const origIsBig = !big
+  const size = big.length > 150 ? 42 : big.length > 110 ? 48 : big.length > 80 ? 54 : 62
   return (
     <AbsoluteFill>
       <div
@@ -37,25 +38,25 @@ export const Quote: React.FC<TemplateProps<Extract<FicheScene, { template: 'quot
           translate: `0 ${(1 - t) * 30}px`,
         }}
       >
-        <svg width="110" height="84" viewBox="0 0 110 84" style={{ display: 'block', marginBottom: 26 }}>
+        <svg width="110" height="84" viewBox="0 0 110 84" style={{ display: 'block', marginBottom: 18, height: big.length > 80 ? 60 : 84 }}>
           <path d="M0 84V48C0 20 14 4 42 0v16C28 20 22 30 22 44h20v40zM62 84V48c0-28 14-44 42-48v16c-14 4-20 14-20 28h20v40z" fill={C.apricot} />
         </svg>
         <div style={{ fontFamily: F.mono, fontSize: 28, letterSpacing: 4, color: C.apricot, textTransform: 'uppercase' }}>
           {FR.from} {src ? sourceName(src.source) : ''}
         </div>
-        {big ? <div style={{ fontFamily: F.serif, fontSize: 62, fontWeight: 650, color: C.cream, lineHeight: 1.12, marginTop: 22 }}>{prettyText(big, lang)}</div> : null}
+        {big ? <div style={{ fontFamily: F.serif, fontSize: size, fontWeight: 650, color: C.cream, lineHeight: 1.12, marginTop: 22 }}>{prettyText(big, lang)}</div> : null}
         <div style={{ marginTop: big ? 34 : 26, paddingLeft: 24, borderLeft: `5px solid ${C.apricotDeep}`, opacity: ramp(f, 16, 32) }}>
           <div
             style={{
               fontFamily: F.serif,
               fontStyle: fact.lang === 'hy' || origIsBig ? 'normal' : 'italic',
-              fontSize: origIsBig ? 52 : 30,
+              fontSize: origIsBig ? 46 : 28,
               fontWeight: origIsBig ? 600 : 400,
               color: origIsBig ? C.cream : C.muted,
               lineHeight: 1.3,
             }}
           >
-            {cut(fact.quote, 150)}
+            {cut(fact.quote, big.length > 80 ? 80 : 150)}
           </div>
           <div style={{ fontFamily: F.mono, fontSize: 20, letterSpacing: 3, color: C.muted, marginTop: 10, textTransform: 'uppercase' }}>
             {FR.original}

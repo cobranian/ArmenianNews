@@ -5,13 +5,15 @@ import mapJson from './map.json'
 
 export const FPS = 30
 
-export type Place = { name: string; qid?: string; lat: number; lon: number; labels?: Partial<Record<string, string>>; image?: string; iso3?: string }
+export type Place = { name: string; qid?: string; lat: number; lon: number; labels?: Partial<Record<string, string>>; image?: string; iso3?: string; isCountry?: boolean }
 export type FichePhoto = { place: string; src: string; author?: string; license?: string; commonsUrl?: string }
+/** Déduit des faits (scripts/lib/actu-locator.mjs). Absent (fiche ancienne) : ni Erevan ni arc. */
+export type LocatorView = { home: boolean; arc: boolean; lit: string[] }
 export type FicheScene =
   | { template: 'keyNumber'; value: string; factIds?: string[] }
   | { template: 'map'; places: string[]; bubbles?: { place: string; value: string }[]; factIds?: string[] }
   | { template: 'photos'; places: string[]; factIds?: string[] }
-  | { template: 'locator'; places: string[]; factIds?: string[] }
+  | { template: 'locator'; places: string[]; factIds?: string[]; view?: LocatorView }
   | { template: 'quote'; factIds?: string[] }
   | { template: 'portrait'; person: string; factIds?: string[] }
   | { template: 'tally'; values: string[]; factIds?: string[] }

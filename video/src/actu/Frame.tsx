@@ -48,17 +48,17 @@ export const Header: React.FC<{ lang: string; date: string; starts: number[]; to
 // ───────────────────────── Titre de scène (bas) ─────────────────────────
 // Taille selon la longueur : jamais plus de trois lignes au-dessus des sous-titres.
 const titleSize = (s: string) => (s.length <= 30 ? 68 : s.length <= 44 ? 60 : 54)
-export const Headline: React.FC<{ eyebrow: string; title: string; lang: string }> = ({ eyebrow, title, lang }) => {
+export const Headline: React.FC<{ eyebrow: string; title: string; lang: string; alone?: boolean }> = ({ eyebrow, title, lang, alone = false }) => {
   const f = useCurrentFrame()
   const t = ramp(f, 4, 18)
   const text = prettyText(title, lang)
   return (
-    <div style={{ position: 'absolute', left: 60, right: 60, top: 1250, opacity: t, translate: `0 ${(1 - t) * 30}px` }}>
+    <div style={{ position: 'absolute', left: 60, right: 60, top: alone ? 620 : 1250, opacity: t, translate: `0 ${(1 - t) * 30}px` }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
         <div style={{ width: 46, height: 6, background: C.apricot, borderRadius: 3, scale: `${t} 1`, transformOrigin: 'left' }} />
         <div style={{ fontFamily: F.mono, fontSize: 26, letterSpacing: 4, color: C.apricot, textTransform: 'uppercase' }}>{prettyText(eyebrow, lang)}</div>
       </div>
-      <div style={{ fontFamily: F.serif, fontSize: titleSize(text), fontWeight: 650, color: C.cream, lineHeight: 1.05, marginTop: 14, letterSpacing: -1 }}>{text}</div>
+      <div style={{ fontFamily: F.serif, fontSize: titleSize(text) * (alone ? 1.75 : 1), fontWeight: 650, color: C.cream, lineHeight: 1.05, marginTop: alone ? 34 : 14, letterSpacing: -1 }}>{text}</div>
     </div>
   )
 }
