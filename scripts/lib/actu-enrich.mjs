@@ -73,9 +73,24 @@ export async function resolvePlace({ name, province, country } = {}, fetchImpl =
     if (!ids.length) continue
     const ents = await getEntities(ids, 'labels|descriptions|claims', LANGS, pace, fetchImpl)
     // Coordonnées exigées ; Arménie par défaut (un « country » explicite lève ce filtre).
-    const cands = ids
+    let cands = ids
       .map((id) => ents[id])
       .filter((e) => e?.claims?.P625 && (country || claimIds(e, 'P17').includes(ARMENIA)))
+    // Un « country » explicite doit être celui du lieu (P17, ou le lieu lui-même) : sinon
+    // « Téhéran » (Iran) devient Teheran, Illinois, et l'épingle tombe aux États-Unis (30 nov. 2026).
+    if (country && cands.length) {
+      const want = fold(country)
+      const qs = [...new Set(cands.flatMap((e) => claimIds(e, 'P17')))]
+      let cl = null
+      try {
+        cl = qs.length ? await getEntities(qs, 'labels', LANGS, pace, fetchImpl) : {}
+      } catch {
+        // Pays illisible (réseau) : un candidat unique est gardé, des homonymes ne se départagent pas.
+      }
+      const named = (e) => Object.values(e?.labels ?? {}).some((l) => fold(l.value) === want)
+      if (cl) cands = cands.filter((e) => named(e) || claimIds(e, 'P17').some((q) => named(cl[q])))
+      else if (cands.length > 1) cands = []
+    }
     if (!cands.length) continue
     // R7 : l'ambiguïté se juge sur les candidats dont le libellé (langue de recherche) est EXACTEMENT le nom.
     const exact = cands.filter((e) => fold(e.labels?.[language]?.value) === fold(name))

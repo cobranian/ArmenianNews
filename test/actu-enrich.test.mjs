@@ -178,6 +178,27 @@ test('resolvePlace : un pays (P31 Q6256 ou Q3624078) est marqué isCountry', asy
   assert.equal((await resolvePlace({ name: 'Kapan' }, fake(), { sleep })).isCountry, undefined)
 })
 
+// 30 nov. 2026 : « Téhéran » (country Iran) résolu en Teheran, Illinois — l'épingle tombait sur les États-Unis.
+test('resolvePlace : avec un « country », le lieu doit appartenir à ce pays (homonyme étranger écarté)', async () => {
+  const ents = {
+    Q122560315: { id: 'Q122560315', labels: lab({ fr: 'Teheran', en: 'Teheran' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q30') } },
+    Q3616: { id: 'Q3616', labels: lab({ fr: 'Téhéran', en: 'Tehran' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q794') } },
+    Q30: { id: 'Q30', labels: lab({ fr: 'États-Unis', en: 'United States' }), descriptions: {}, claims: { P298: claim('USA') } },
+    Q794: { id: 'Q794', labels: lab({ fr: 'Iran', en: 'Iran' }), descriptions: {}, claims: { P298: claim('IRN') } },
+  }
+  const search = { Téhéran: ['Q122560315', 'Q3616'], Springfield: ['Q122560315'] }
+  const f = async (url) => {
+    const p = new URL(String(url)).searchParams
+    if (p.get('action') === 'wbsearchentities') return json({ search: (p.get('language') === 'fr' ? search[p.get('search')] ?? [] : []).map((id) => ({ id })) })
+    return json({ entities: Object.fromEntries(p.get('ids').split('|').map((i) => [i, ents[i]])) })
+  }
+  const p = await resolvePlace({ name: 'Téhéran', country: 'Iran' }, f, { sleep })
+  assert.equal(p.qid, 'Q3616')
+  assert.equal(p.iso3, 'IRN')
+  // Aucun candidat dans le pays demandé : pas de lieu plutôt qu'un lieu faux.
+  assert.equal(await resolvePlace({ name: 'Springfield', country: 'Iran' }, f, { sleep }), null)
+})
+
 test('photosFor saute un pays', async () => {
   const seen = []
   const f = async (u) => { const t = new URL(String(u)).searchParams.get('titles'); seen.push(t); return json({ query: { pages: [page(t, 'Al')] } }) }
@@ -231,7 +252,7 @@ test('resolvePlace : iso3 d’un pays = sa propre P298', async () => {
 })
 
 test('resolvePlace : P298 absente → pas de champ iso3, sans échec', async () => {
-  const p = await resolvePlace({ name: 'Nullepart', country: 'X' }, isoFetch(ISO_ENTS, ISO_SEARCH), { sleep })
+  const p = await resolvePlace({ name: 'Nullepart', country: 'Sansiso' }, isoFetch(ISO_ENTS, ISO_SEARCH), { sleep })
   assert.ok(p)
   assert.ok(!('iso3' in p))
 })
@@ -325,9 +346,9 @@ test('resolvePlace : iso3 ignore les P17 dépréciés et préfère le rang prefe
     Q91: { id: 'Q91', labels: lab({ fr: 'Seulville', en: 'Seulville' }), descriptions: {}, claims: { P625: claim(coord), P17: rk('Q29', 'deprecated') } },
   }
   const search = { ...ISO_SEARCH, Frontville: ['Q90'], Seulville: ['Q91'] }
-  const a = await resolvePlace({ name: 'Frontville', country: 'X' }, isoFetch(ents, search), { sleep })
+  const a = await resolvePlace({ name: 'Frontville', country: 'Espagne' }, isoFetch(ents, search), { sleep })
   assert.equal(a.iso3, 'ESP')
-  const b = await resolvePlace({ name: 'Seulville', country: 'X' }, isoFetch(ents, search), { sleep })
+  const b = await resolvePlace({ name: 'Seulville', country: 'Espagne' }, isoFetch(ents, search), { sleep })
   assert.ok(!('iso3' in b))
   const c = await resolvePlace({ name: 'Espagne', country: 'Espagne' }, isoFetch(ents, search), { sleep })
   assert.equal(c.iso3, 'ESP') // le P298 déprécié XXX est écarté
