@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:23:34.249Z",
+  "generatedAt": "2026-11-30T20:23:36.042Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -303,17 +303,17 @@
           "rubric": "culture"
         },
         {
-          "title": "Cinq films français pour changer notre regard sur la biodiversité",
-          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
-          "rubric": "monde"
-        },
-        {
           "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
           "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
+          "rubric": "monde"
+        },
+        {
+          "title": "Cinq films français pour changer notre regard sur la biodiversité",
+          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
           "rubric": "monde"
         },
         {
@@ -421,16 +421,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
-          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
-          "date": "2026-11-12T06:46:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
-        },
-        {
           "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
           "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
           "date": "2026-11-12T07:03:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
+        },
+        {
+          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
+          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
+          "date": "2026-11-12T06:46:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -2130,6 +2130,13 @@
       "categoryKey": "actualites",
       "articles": [
         {
+          "title": "L’Arménie figure parmi les dix destinations les plus prisées des habitants de Saint-Pétersbourg pour les vacances du Nouvel An",
+          "url": "https://www.armenews.com/larmenie-figure-parmi-les-dix-destinations-les-plus-prisees-des-habitants-de-saint-petersbourg-pour-les-vacances-du-nouvel-an/",
+          "date": "2026-11-30T19:42:56.000Z",
+          "image": "https://www.armenews.com/wp-content/uploads/2026/11/348758.jpg",
+          "rubric": "monde"
+        },
+        {
           "title": "Vagharshapat (Etchmiadzine), désigne Capitale de la jeunesse d’Arménie pour 2028",
           "url": "https://www.armenews.com/vagharshapat-etchmiadzine-designe-capitale-de-la-jeunesse-darmenie-pour-2028/",
           "date": "2026-11-30T16:29:39.000Z",
@@ -2190,13 +2197,6 @@
           "url": "https://www.armenews.com/un-soldat-azeri-comparait-devant-un-tribunal-en-armenie/",
           "date": "2026-11-30T07:30:57.000Z",
           "image": "https://www.armenews.com/wp-content/uploads/2026/11/93e651fa-32f4-42a3-7290-08df13a869ed_cx0_cy3_cw51_w1597_n_r1_s_s.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Assassinat de Khorkhorouni : l’ancien procureur général Boris Nazarian mis en examen",
-          "url": "https://www.armenews.com/assassinat-de-khorkhorouni-lancien-procureur-general-boris-nazarian-mis-en-examen/",
-          "date": "2026-11-30T07:30:46.000Z",
-          "image": "https://www.armenews.com/wp-content/uploads/2026/11/83c53d80-c196-4c53-a1e8-08de2bf6eb80_w1597_n_r1_s_s.jpg",
           "rubric": "politique"
         }
       ]
@@ -3183,6 +3183,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Le tableau « Venise la nuit » d’Aïvazovski vendu à Londres pour 1,3 million d’euros",
+          "url": "https://armenieinfo.tv/le-tableau-venise-la-nuit-daivazovski-vendu-a-londres-pour-13-million-deuros/",
+          "date": "2026-11-30T19:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/visuel-53801-maj.jpg",
+          "rubric": "culture"
+        },
+        {
           "title": "Les particuliers peuvent investir dans les obligations d’État arméniennes",
           "url": "https://armenieinfo.tv/les-particuliers-peuvent-investir-dans-les-obligations-detat-armeniennes/",
           "date": "2026-11-30T18:30:00.000Z",
@@ -3244,13 +3251,6 @@
           "date": "2026-11-29T19:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/visuel-54007-maj.jpg",
           "rubric": "armenie"
-        },
-        {
-          "title": "Harutyun Khachatryan réélu président de l’Union des cinéastes d’Arménie",
-          "url": "https://armenieinfo.tv/harutyun-khachatryan-reelu-president-de-lunion-des-cineastes-darmenie/",
-          "date": "2026-11-29T18:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/visuel-54501-maj.jpg",
-          "rubric": "culture"
         }
       ]
     }
@@ -5169,6 +5169,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Galyan: “La privación de la ciudadanía no puede utilizarse como castigo político”",
+            "url": "https://armenpress.am/es/article/1267012",
+            "date": "2026-11-30T20:09:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/11/30/3iOxUCVSfdlwo2ARbyO7FLZmmHFxTpAIHQFS5XTd.webp"
+          },
+          {
+            "title": "Armenia y Estados Unidos concluyeron las negociaciones sobre el acuerdo de accionistas del proyecto TRIPP",
+            "url": "https://armenpress.am/es/article/1267015",
+            "date": "2026-11-30T20:05:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/11/30/Dc7jvY3vBxqS46UJbSPBHNoy4Uok4HG7aVaHkZAY.webp"
+          },
+          {
+            "title": "Nikol Pashinyan felicitó al Partido Popular de España por su victoria electoral",
+            "url": "https://armenpress.am/es/article/1267017",
+            "date": "2026-11-30T19:59:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/11/30/mY80yMXq80Hkn7pOUy7Elu2DikviCiRFdaxmR7EA.webp"
+          },
+          {
             "title": "Vagharshapat fue proclamada Capital Juvenil de Armenia 2028",
             "url": "https://armenpress.am/es/article/1267011",
             "date": "2026-11-30T15:22:00.000Z",
@@ -5209,24 +5227,6 @@
             "url": "https://armenpress.am/es/article/1266953",
             "date": "2026-11-30T08:59:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/11/30/5cfYwxkG1mZzzjNPcg55HWDBVUbQvCOYlyePTl1t.webp"
-          },
-          {
-            "title": "Resultados preliminares en las elecciones municipales en diez comunidades de Armenia",
-            "url": "https://armenpress.am/es/article/1266939",
-            "date": "2026-11-30T08:55:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/30/WK8JCzbainGtHcGh945C9oTZCF6ZRpCH4qCMPxCG.webp"
-          },
-          {
-            "title": "En Abu Dabi se debatieron las vías para profundizar la cooperación entre Armenia y los Emiratos Árabes Unidos",
-            "url": "https://armenpress.am/es/article/1266871",
-            "date": "2026-11-27T15:42:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/27/f5rybLBDICqmr8sD0LdNxqQ7T1V54wHEuhsR0Jlr.webp"
-          },
-          {
-            "title": "Pashinyan y Putin abordarán la cuestión de la base militar rusa en Armenia",
-            "url": "https://armenpress.am/es/article/1266840",
-            "date": "2026-11-27T13:32:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/27/Eswxzbc8KKRDAIxlGdDe3upZLv7VCTEl7siUkaWI.webp"
           }
         ]
       },
@@ -5642,6 +5642,20 @@
         "label": "Top Stories",
         "articles": [
           {
+            "title": "Armenia Fund USA Announces $7,510,376 Raised in 2026!",
+            "url": "https://asbarez.com/armenia-fund-usa-announces-7510376-raised-in-2026/",
+            "date": "2026-11-30T20:26:15.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/11/30122501/ArmeniaFundfeature-300x199.png",
+            "rubric": "diaspora"
+          },
+          {
+            "title": "Hamazkayin Elects New Regional Executive",
+            "url": "https://asbarez.com/hamazkayin-elects-new-regional-executive-2/",
+            "date": "2026-11-30T20:23:46.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/11/30122242/hamazkayin-27-regional-meeting-picture-300x129.jpg",
+            "rubric": "diaspora"
+          },
+          {
             "title": "ANCA Opens 2027 Applications for Washington, DC Youth Empowerment and Professional Development Programs",
             "url": "https://asbarez.com/anca-opens-2027-applications-for-washington-dc-youth-empowerment-and-professional-development-programs/",
             "date": "2026-11-30T19:24:02.000Z",
@@ -5696,20 +5710,6 @@
             "date": "2026-11-25T16:00:00.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/11/25120810/IMG_8722-300x169.jpg",
             "rubric": "societe"
-          },
-          {
-            "title": "Another Iranian Official Warns Yerevan Over ‘Trump Route’",
-            "url": "https://asbarez.com/another-iranian-official-warns-yerevan-over-trump-route/",
-            "date": "2026-11-24T22:18:56.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/08/13125725/Synik-300x170.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Ankara and Baku Hail Armenia’s Draft Constitution",
-            "url": "https://asbarez.com/ankara-and-baku-hail-armenias-draft-constitution/",
-            "date": "2026-11-24T22:15:51.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/11/23133311/Newdraftconstitution-300x175.jpg",
-            "rubric": "politique"
           }
         ]
       },
@@ -5717,6 +5717,12 @@
         "categoryKey": "community",
         "label": "Community",
         "articles": [
+          {
+            "title": "Hamazkayin Elects New Regional Executive",
+            "url": "https://asbarez.com/hamazkayin-elects-new-regional-executive-2/",
+            "date": "2026-11-30T20:23:46.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/11/30122242/hamazkayin-27-regional-meeting-picture-300x129.jpg"
+          },
           {
             "title": "Armenian Hero Missak Torlakian Remembered on 58th Anniversary of His Passing",
             "url": "https://asbarez.com/armenian-hero-missak-torlakian-remembered-on-58th-anniversary-of-his-passing/",
@@ -5770,12 +5776,6 @@
             "url": "https://asbarez.com/glendale-fire-chief-jeff-brooks-announces-departureafter-more-than-two-decades-of-service/",
             "date": "2026-11-17T17:55:57.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/11/17095446/Glendale-Fire-Chief-Jeff-Brooks-1-300x202.jpeg"
-          },
-          {
-            "title": "Community Leaders, Law Enforcement Officials, and Advocates Convene for Domestic Violence Awareness Panel",
-            "url": "https://asbarez.com/community-leaders-law-enforcement-officials-and-advocates-convene-for-domestic-violence-awareness-panel/",
-            "date": "2026-11-16T18:56:28.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/11/16111847/lilit-shakaryan-event-IMG_8312-300x200.jpg"
           }
         ]
       },
@@ -6126,6 +6126,24 @@
         "label": "Հայաստան",
         "articles": [
           {
+            "title": "Առաջնորդ Գեղամ Արք. Խաչերեան Այցելեց Հայկական Վերակազդուրման Կեդրոն",
+            "url": "https://asbarez.am/archives/513412",
+            "date": "2026-11-30T20:26:18.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30122531/1130care1.jpeg"
+          },
+          {
+            "title": "Առաջնորդը Ներկայ Եղաւ Լիբանանի Անկախութեան Տօնին Առիթով Ընդունելութեան",
+            "url": "https://asbarez.am/archives/513407",
+            "date": "2026-11-30T20:17:38.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30122204/1130leb.jpg"
+          },
+          {
+            "title": "«Հայաստան» Համահայկական Հիմնադրամը 7,510,376 Տոլար Հանգանակեց",
+            "url": "https://asbarez.am/archives/513397",
+            "date": "2026-11-30T19:55:07.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30115634/1130AF-2.png"
+          },
+          {
             "title": "Հայաստանի Հետ Յարաբերութիւններու Կարգաւորման Գործընթացին Մէջ Դրական Տեղաշարժեր Կան․ Պայրամով",
             "url": "https://asbarez.am/archives/513363",
             "date": "2026-11-25T23:40:33.000Z",
@@ -6166,24 +6184,6 @@
             "url": "https://asbarez.am/archives/513379",
             "date": "2026-11-25T20:30:00.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/11/25135734/1125Anc.jpg"
-          },
-          {
-            "title": "Ատրպէյճանէն Ետք Թուրքիա Եւս Կ՛ողջունէ Հայաստանի Նոր Սահմանադրութեան Նախագիծը՝ Զայն «Պատմական Փոփոխութիւն» Բերող Նկատելով",
-            "url": "https://asbarez.am/archives/513220",
-            "date": "2026-11-24T23:36:36.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/24145512/Newdraftconstitution-2.jpg"
-          },
-          {
-            "title": "Իրանի Գերագոյն Առաջնորդին Խորհրդականը Կը Զգուշացնէ «Կեղծ Ուղիներ» Օգտագործելէ",
-            "url": "https://asbarez.am/archives/513229",
-            "date": "2026-11-24T23:33:43.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/24141156/1125IRAN.jpg"
-          },
-          {
-            "title": "Ընդդիմադիր Համախմբումը Կը Մերժէ Արտաքին Պահանջով Թելադրուած Նոր Սահմանադրութիւնը",
-            "url": "https://asbarez.am/archives/513222",
-            "date": "2026-11-24T23:01:37.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/24140406/1125HAMA.jpg"
           }
         ]
       },
@@ -6191,6 +6191,41 @@
         "categoryKey": "klkhavor-loorer",
         "label": "Գլխաւոր Լուրեր",
         "articles": [
+          {
+            "title": "Առաջնորդ Գեղամ Արք. Խաչերեան Այցելեց Հայկական Վերակազդուրման Կեդրոն",
+            "url": "https://asbarez.am/archives/513412",
+            "date": "2026-11-30T20:26:18.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30122531/1130care1.jpeg",
+            "rubric": "armenie"
+          },
+          {
+            "title": "Առաջնորդը Ներկայ Եղաւ Լիբանանի Անկախութեան Տօնին Առիթով Ընդունելութեան",
+            "url": "https://asbarez.am/archives/513407",
+            "date": "2026-11-30T20:17:38.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30122204/1130leb.jpg",
+            "rubric": "politique"
+          },
+          {
+            "title": "Տեղի Ունեցաւ Արեւմտեան Ամերիկայի Համազգայինի 27րդ Շրջանային Ժողովը",
+            "url": "https://asbarez.am/archives/513402",
+            "date": "2026-11-30T20:03:05.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30120236/1130hmz.jpg",
+            "rubric": "armenie"
+          },
+          {
+            "title": "«Հայաստան» Համահայկական Հիմնադրամը 7,510,376 Տոլար Հանգանակեց",
+            "url": "https://asbarez.am/archives/513397",
+            "date": "2026-11-30T19:55:07.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30115634/1130AF-2.png",
+            "rubric": "diaspora"
+          },
+          {
+            "title": "Լիբանանահայութիւնը Արժանի Տօնակատարութեամբ Նշեց ՀՅԴի 136րդ Ամեակը",
+            "url": "https://asbarez.am/archives/513384",
+            "date": "2026-11-30T19:48:27.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30114158/1130Leb-ARF1.jpg",
+            "rubric": "societe"
+          },
           {
             "title": "Հայաստանի Հետ Յարաբերութիւններու Կարգաւորման Գործընթացին Մէջ Դրական Տեղաշարժեր Կան․ Պայրամով",
             "url": "https://asbarez.am/archives/513363",
@@ -6225,41 +6260,6 @@
             "date": "2026-11-25T22:55:19.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/11/25145425/1126MHER.jpg",
             "rubric": "economie"
-          },
-          {
-            "title": "Օրերը Մեզ Շատ Բաներ Կը Յուշեն",
-            "url": "https://asbarez.am/archives/513356",
-            "date": "2026-11-25T22:11:50.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/09/23144419/0000Kevork-Bedigian.jpg",
-            "rubric": "societe"
-          },
-          {
-            "title": "Գոհաբանութեան Եւ Հունձքի Տօն․ Երախտագիտութեան, Հաւատքի Եւ Օրհնութեան Նուիրական Խորհուրդը",
-            "url": "https://asbarez.am/archives/513352",
-            "date": "2026-11-25T22:06:45.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/25140634/0000HJ-Thanx.png",
-            "rubric": "opinion"
-          },
-          {
-            "title": "Յարգանքի Տուրք Միսաք Թորլաքեանին` Մահուան 58րդ Տարելիցին Առիթով",
-            "url": "https://asbarez.am/archives/513335",
-            "date": "2026-11-25T21:43:50.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/25133925/1125MT5-1.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Նոր Սահմանադրութեան Նախագիծը Կը Բաւարարէ Պաքուի Պահանջները․ Լեւոն Պարոնեան",
-            "url": "https://asbarez.am/archives/513327",
-            "date": "2026-11-25T20:53:18.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/25125653/1125LB.png",
-            "rubric": "politique"
-          },
-          {
-            "title": "Եւրոպայի Հայ Դատը Դատապարտեց Հայաստանի Սահմանադրութիւնը Փոխելու Մասին Պերլինի Յայտարարութիւնը",
-            "url": "https://asbarez.am/archives/513324",
-            "date": "2026-11-25T20:49:43.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/25124835/1125Euro-HT.jpg",
-            "rubric": "politique"
           }
         ]
       },
@@ -6267,6 +6267,18 @@
         "categoryKey": "kaghoutigyanken",
         "label": "Գաղութի Կեանքէն",
         "articles": [
+          {
+            "title": "Տեղի Ունեցաւ Արեւմտեան Ամերիկայի Համազգայինի 27րդ Շրջանային Ժողովը",
+            "url": "https://asbarez.am/archives/513402",
+            "date": "2026-11-30T20:03:05.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30120236/1130hmz.jpg"
+          },
+          {
+            "title": "«Հայաստան» Համահայկական Հիմնադրամը 7,510,376 Տոլար Հանգանակեց",
+            "url": "https://asbarez.am/archives/513397",
+            "date": "2026-11-30T19:55:07.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30115634/1130AF-2.png"
+          },
           {
             "title": "Յարգանքի Տուրք Միսաք Թորլաքեանին` Մահուան 58րդ Տարելիցին Առիթով",
             "url": "https://asbarez.am/archives/513335",
@@ -6314,18 +6326,6 @@
             "url": "https://asbarez.am/archives/513193",
             "date": "2026-11-24T21:38:34.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/11/24132847/steveevent14.jpg"
-          },
-          {
-            "title": "Արհեստական Բանականութիւնը Եւ … ՄԵՆՔ",
-            "url": "https://asbarez.am/archives/513191",
-            "date": "2026-11-24T19:38:50.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2024/09/16145710/0000Sona-Madarian-2.jpg"
-          },
-          {
-            "title": "Առաջնորդ Գեղամ Արք. Խաչերեան Այցելեց Լոս Անճելըսի Մօտ Լիբանանի Գլխաւոր Հիւպատոսին",
-            "url": "https://asbarez.am/archives/513115",
-            "date": "2026-11-23T23:32:37.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/23131317/1123leb2-1.jpg"
           }
         ]
       },
@@ -6333,6 +6333,24 @@
         "categoryKey": "գաղութներ",
         "label": "Գաղութներ",
         "articles": [
+          {
+            "title": "Տեղի Ունեցաւ Արեւմտեան Ամերիկայի Համազգայինի 27րդ Շրջանային Ժողովը",
+            "url": "https://asbarez.am/archives/513402",
+            "date": "2026-11-30T20:03:05.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30120236/1130hmz.jpg"
+          },
+          {
+            "title": "«Հայաստան» Համահայկական Հիմնադրամը 7,510,376 Տոլար Հանգանակեց",
+            "url": "https://asbarez.am/archives/513397",
+            "date": "2026-11-30T19:55:07.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30115634/1130AF-2.png"
+          },
+          {
+            "title": "Լիբանանահայութիւնը Արժանի Տօնակատարութեամբ Նշեց ՀՅԴի 136րդ Ամեակը",
+            "url": "https://asbarez.am/archives/513384",
+            "date": "2026-11-30T19:48:27.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/30114158/1130Leb-ARF1.jpg"
+          },
           {
             "title": "Եւրոպայի Հայ Դատը Դատապարտեց Հայաստանի Սահմանադրութիւնը Փոխելու Մասին Պերլինի Յայտարարութիւնը",
             "url": "https://asbarez.am/archives/513324",
@@ -6374,24 +6392,6 @@
             "url": "https://asbarez.am/archives/513041",
             "date": "2026-11-21T00:11:47.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/11/20155156/1120NiceArtsakh1.jpg"
-          },
-          {
-            "title": "Արամ Ա. Կաթողիկոսը Այցելեց Լիբանանի Նախագահ Զօրավար Ժոզէֆ Աունին",
-            "url": "https://asbarez.am/archives/513035",
-            "date": "2026-11-20T20:45:00.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/20154454/1120Aram2.jpeg"
-          },
-          {
-            "title": "Նիւ Եորքի Հայութեան Միջամտութեամբ Վար Առնուած Է Ատրպէյճանի Դրօշակը",
-            "url": "https://asbarez.am/archives/512843",
-            "date": "2026-11-18T22:54:05.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/18114138/1118NY.jpg"
-          },
-          {
-            "title": "Ինչո՞ւ Այս Թեկնածուն․ Հայ Դատի Զօրակցութիւններուն Տրամաբանութիւնը",
-            "url": "https://asbarez.am/archives/512867",
-            "date": "2026-11-18T21:35:46.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/18133902/0000ANC-Garen.jpg"
           }
         ]
       },
@@ -6921,6 +6921,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Conversación telefónica entre Pashinyan y Putin antes de la cumbre del 3 de diciembre sobre nuevas reglas bilaterales",
+          "url": "https://soyarmenio.com/pashinyan-putin-conversacion-telefonica-cumbre/",
+          "date": "2026-11-30T20:15:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/07/putin-aliyev.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Cuánto dinero en efectivo se puede ingresar o sacar sin declarar de Armenia fuera de la UEE",
           "url": "https://soyarmenio.com/dinero-sin-declarar-armenia/",
           "date": "2026-11-30T17:30:00.000Z",
@@ -6982,13 +6989,6 @@
           "date": "2026-11-29T11:07:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/11/andrea-bocelli-armenia-768x512.jpg",
           "rubric": "culture"
-        },
-        {
-          "title": "Armenia aprueba nuevos procedimientos de licenciamiento para programas de formación profesional y fija su digitalización total para 2029",
-          "url": "https://soyarmenio.com/armenia-licencias-formacion-profesional/",
-          "date": "2026-11-29T10:07:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/armenia-formacion-profesional-768x512.jpg",
-          "rubric": "economie"
         }
       ]
     },
@@ -6996,6 +6996,12 @@
       "categoryKey": "politica",
       "label": "Política",
       "articles": [
+        {
+          "title": "Conversación telefónica entre Pashinyan y Putin antes de la cumbre del 3 de diciembre sobre nuevas reglas bilaterales",
+          "url": "https://soyarmenio.com/pashinyan-putin-conversacion-telefonica-cumbre/",
+          "date": "2026-11-30T20:15:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/07/putin-aliyev.jpg"
+        },
         {
           "title": "Elecciones municipales en Armenia: resultados preliminares en comunidades y reportes de irregularidades",
           "url": "https://soyarmenio.com/elecciones-municipales-armenia-2026/",
@@ -7049,12 +7055,6 @@
           "url": "https://soyarmenio.com/puente-de-la-paz-armenia-azerbaiyan-comites/",
           "date": "2026-11-27T12:40:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/11/paz-armenia-Azerbaiyan-1-767x511.jpg"
-        },
-        {
-          "title": "Segunda reunión del grupo de trabajo armenio-ruso en Ereván sobre la operación y modernización del ferrocarril",
-          "url": "https://soyarmenio.com/segunda-reunion-grupo-trabajo-armenia-rusia-ferrocarril/",
-          "date": "2026-11-27T12:15:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/armenia-rusia-ferrocarril-768x384.jpg"
         }
       ]
     },
@@ -7261,6 +7261,12 @@
       "label": "Mundo",
       "articles": [
         {
+          "title": "Protestas proeuropeas en Georgia al cumplirse dos años de la pausa en las negociaciones con la Unión Europea",
+          "url": "https://soyarmenio.com/protestas-integracion-union-europea-georgia/",
+          "date": "2026-11-30T19:46:45.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/europa-ue-georgia-768x476.jpg"
+        },
+        {
           "title": "Iniciativas culturales y medioambientales de Armenia se presentan en el Festival de Cine Armenio de Londres",
           "url": "https://soyarmenio.com/armenio-festival-cine-londres-hosq/",
           "date": "2026-11-30T16:30:00.000Z",
@@ -7313,12 +7319,6 @@
           "url": "https://soyarmenio.com/azerbaiyan-invierte-en-el-archivo-apostolico-vaticano/",
           "date": "2026-11-26T17:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/11/Azerbaiyan-Archivo-Apostolico-Vaticano-767x504.jpg"
-        },
-        {
-          "title": "Más de 40 ONG piden rechazar la candidatura de Azerbaiyán para presidir la OSCE en 2027",
-          "url": "https://soyarmenio.com/ong-rechazan-candidatura-azerbaiyan-osce-2027/",
-          "date": "2026-11-26T09:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2025/08/OSCE-.jpg"
         }
       ]
     },
@@ -11133,6 +11133,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Փաշինյանը հույս ունի ստանալ Իսպանիայի աջակցությունը",
+            "url": "https://news.am/hy/news/1078216",
+            "date": "2026-11-30T20:14:45.000Z",
+            "image": "https://news.am/storage/media/26/11/28/MlT6rB4DFDdHGOsy.webp"
+          },
+          {
+            "title": "«Ուժեղ Հայաստանը» դեկտեմբերի 2-ին ակցիա կիրականացնի Հակակոռուպցիոն դատարանի դիմաց",
+            "url": "https://news.am/hy/news/1078215",
+            "date": "2026-11-30T19:52:51.000Z",
+            "image": "https://news.am/storage/media/26/11/30/63aF74DxAIBQMLfe.webp"
+          },
+          {
             "title": "Փաշինյանը մեկնում է Մոսկվա, իսկ Ալիևը` Վաշինգտոն. «Օրվա ամփոփում»՝ ռուսերեն",
             "url": "https://news.am/hy/news/1078208",
             "date": "2026-11-30T18:31:36.000Z",
@@ -11179,18 +11191,6 @@
             "url": "https://news.am/hy/news/1078168",
             "date": "2026-11-30T16:01:00.000Z",
             "image": "https://news.am/storage/media/26/11/30/ebSy0upMesDXtjZR.webp"
-          },
-          {
-            "title": "Ղազախստանում ՊՆ-ում անցկացված ստուգումների արդյունքում ավելի քան 20 մարդ է ձերբակալվել",
-            "url": "https://news.am/hy/news/1078190",
-            "date": "2026-11-30T15:39:14.000Z",
-            "image": "https://news.am/storage/media/26/10/30/LZeGfQUtnmmIUATG.webp"
-          },
-          {
-            "title": "Ռուսաստանը հայտարարել է, որ բանակցությունների ընթացքում չի դադարեցնի ռազմական գործողությունները",
-            "url": "https://news.am/hy/news/1078169",
-            "date": "2026-11-30T15:35:00.000Z",
-            "image": "https://news.am/storage/media/26/11/10/QpCsTFhmw8zab8ra.webp"
           }
         ]
       },
@@ -11661,6 +11661,12 @@
         "label": "Հասարակություն",
         "articles": [
           {
+            "title": "101-ամյա ֆրանսուհին իր բոլոր խնայողությունները կտակել է մի գյուղի, որտեղ երբեք չի ապրել",
+            "url": "https://news.am/hy/news/1078155",
+            "date": "2026-11-30T20:28:00.000Z",
+            "image": "https://news.am/storage/media/26/11/30/LdI3RxzyjjQygGmw.webp"
+          },
+          {
             "title": "Ցատկելով հասնել, թե հեռվից նետել. Երևանի աղբամանները՝ փորձություն մայրաքաղաքի բնակիչների համար",
             "url": "https://news.am/hy/news/1078069",
             "date": "2026-11-30T17:25:00.000Z",
@@ -11713,12 +11719,6 @@
             "url": "https://news.am/hy/news/1077794",
             "date": "2026-11-28T13:10:00.000Z",
             "image": "https://news.am/storage/media/26/11/02/sdeWgqeslTYh9n0a.webp"
-          },
-          {
-            "title": "Արհեստական բարոյականություն. ո՞նց է ավելի ճիշտ բնութագրել Հայաստանում ձևավորված մթնոլորտը. Վահե Հովհաննիսյան",
-            "url": "https://news.am/hy/news/1077775",
-            "date": "2026-11-28T08:45:00.000Z",
-            "image": "https://news.am/storage/media/26/11/28/IU54M1qVgVHvrQYZ.webp"
           }
         ]
       },
@@ -11795,6 +11795,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Пашинян рассчитывает на поддержку Испании",
+            "url": "https://news.am/ru/news/1078216",
+            "date": "2026-11-30T20:14:45.000Z",
+            "image": "https://news.am/storage/media/26/11/28/MlT6rB4DFDdHGOsy.webp"
+          },
+          {
+            "title": "«Сильная Армения» проведет акцию перед Антикоррупционным судом",
+            "url": "https://news.am/ru/news/1078215",
+            "date": "2026-11-30T19:52:51.000Z",
+            "image": "https://news.am/storage/media/26/11/30/63aF74DxAIBQMLfe.webp"
+          },
+          {
             "title": "Пашинян летит к Путину, а Алиев – к Трампу: «Итоги дня» – видеоновости на русском",
             "url": "https://news.am/ru/news/1078208",
             "date": "2026-11-30T18:30:57.000Z",
@@ -11841,18 +11853,6 @@
             "url": "https://news.am/ru/news/1078169",
             "date": "2026-11-30T15:35:00.000Z",
             "image": "https://news.am/storage/media/26/11/10/QpCsTFhmw8zab8ra.webp"
-          },
-          {
-            "title": "«Гражданский договор»: Достижению мира с Азербайджаном и принятию новой Конституции Армении мешает только оппозиция",
-            "url": "https://news.am/ru/news/1078189",
-            "date": "2026-11-30T15:31:56.000Z",
-            "image": "https://news.am/storage/media/26/11/30/4f6c6GV34aLhokKI.webp"
-          },
-          {
-            "title": "Посол: TRIPP направлен против интересов России и Ирана",
-            "url": "https://news.am/ru/news/1078184",
-            "date": "2026-11-30T15:16:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/3de2r2TxsS7fw9qj.webp"
           }
         ]
       },
@@ -11999,6 +11999,12 @@
             "image": "https://news.am/storage/media/26/11/30/ADONqEq9aK8a9yF0.webp"
           },
           {
+            "title": "Вице-премьер Армении принял директора департамента расширения и соседства ЕС Европейского инвестиционного банка",
+            "url": "https://news.am/ru/news/1078210",
+            "date": "2026-11-30T18:45:40.000Z",
+            "image": "https://news.am/storage/media/26/11/30/gHUd393Ubx6kPpzK.webp"
+          },
+          {
             "title": "Армения экспортировала в Грузию кетчуп и другие соусы на 640 тысяч долларов",
             "url": "https://news.am/ru/news/1078161",
             "date": "2026-11-30T18:26:00.000Z",
@@ -12045,12 +12051,6 @@
             "url": "https://news.am/ru/news/1078098",
             "date": "2026-11-30T10:28:41.000Z",
             "image": "https://news.am/storage/media/26/11/30/YtpFyf4WM9oVad3H.webp"
-          },
-          {
-            "title": "Папоян опубликовал данные об уровне бедности и крайней бедности в Армении",
-            "url": "https://news.am/ru/news/1078096",
-            "date": "2026-11-30T10:10:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/avEfR7nFP83ScPDh.webp"
           }
         ]
       },
@@ -12257,6 +12257,12 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "В Ереване столкнулись две машины: Среди пострадавших — новорожденный",
+            "url": "https://news.am/ru/news/1078214",
+            "date": "2026-11-30T19:19:27.000Z",
+            "image": "https://news.am/storage/media/26/11/30/jPbwp471F4r7JfXh.webp"
+          },
+          {
             "title": "В Ереване автобус сбил пешехода",
             "url": "https://news.am/ru/news/1078209",
             "date": "2026-11-30T18:36:18.000Z",
@@ -12309,12 +12315,6 @@
             "url": "https://news.am/ru/news/1078070",
             "date": "2026-11-30T08:31:35.000Z",
             "image": "https://news.am/storage/media/26/11/30/ZLxs38baMcyYfDKl.webp"
-          },
-          {
-            "title": "Три человека пострадали при нападении на школу в Южной Корее",
-            "url": "https://news.am/ru/news/1078017",
-            "date": "2026-11-30T07:53:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/ruIpoDt4Ss0fGQ8l.webp"
           }
         ]
       },
@@ -12322,6 +12322,12 @@
         "categoryKey": "society",
         "label": "Общество",
         "articles": [
+          {
+            "title": "101-летняя француженка завещала все сбережения деревне, в которой никогда не жила",
+            "url": "https://news.am/ru/news/1078155",
+            "date": "2026-11-30T20:28:00.000Z",
+            "image": "https://news.am/storage/media/26/11/30/LdI3RxzyjjQygGmw.webp"
+          },
           {
             "title": "Допрыгнуть или добросить? Мусорные баки Еревана как квест для жителей столицы",
             "url": "https://news.am/ru/news/1078069",
@@ -12375,12 +12381,6 @@
             "url": "https://news.am/ru/news/1077775",
             "date": "2026-11-28T08:45:00.000Z",
             "image": "https://news.am/storage/media/26/11/28/IU54M1qVgVHvrQYZ.webp"
-          },
-          {
-            "title": "В Ереване 12-летнего школьника избили четверо его одноклассников",
-            "url": "https://news.am/ru/news/1077756",
-            "date": "2026-11-28T06:57:24.000Z",
-            "image": "https://news.am/storage/media/26/11/28/sxnmtezRpKAUrjQd.webp"
           }
         ]
       },
