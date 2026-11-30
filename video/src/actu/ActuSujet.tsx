@@ -93,8 +93,8 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
       {fiche.scenes.map((s, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={Math.max(1, end(i) - starts[i] + FADE)} layout="none" name={`${i + 1} · ${s.template}`}>
           <Fade dur={end(i) - starts[i]}>
-            {/* Ombre portée : le texte reste lisible sur une photo claire. */}
-            <AbsoluteFill style={archive[i] ? { textShadow: '0 2px 18px rgba(16,15,13,0.85), 0 0 3px rgba(16,15,13,0.7)' } : undefined}>
+            {/* Ombre portée : le texte reste lisible sur une photo ou un dessin clair. */}
+            <AbsoluteFill style={archive[i] || showBackdrops ? { textShadow: '0 2px 18px rgba(16,15,13,0.85), 0 0 3px rgba(16,15,13,0.7)' } : undefined}>
               <SceneBody index={i} props={full} start={starts[i]} />
             </AbsoluteFill>
           </Fade>

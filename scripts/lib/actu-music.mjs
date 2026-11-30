@@ -6,8 +6,8 @@ export const MUSIC_KEYS = ['atlas', 'whispers', 'echoes', 'elegy', 'folk', 'medi
 
 /** Pistes admises par thème. Ni folk ni oud sur un sujet grave (sécurité, santé). */
 export const MUSIC_BY_THEME = {
-  politique: ['atlas', 'whispers', 'echoes'],
-  diplomatie: ['whispers', 'atlas', 'echoes'],
+  politique: ['atlas', 'whispers', 'echoes', 'elegy'],
+  diplomatie: ['whispers', 'atlas', 'echoes', 'elegy'],
   securite: ['elegy', 'echoes', 'atlas'],
   societe: ['whispers', 'atlas', 'folk'],
   economie: ['atlas', 'whispers', 'echoes'],

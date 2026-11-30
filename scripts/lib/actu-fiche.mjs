@@ -86,7 +86,7 @@ export function fichePrompt(topic) {
         '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
         `- « theme » : un seul parmi ${THEMES.join(', ')} : le thème visuel du sujet.
 ` +
-        '- Un keyNumber est une quantité (avec son « % » le cas échéant), jamais une date ni une année.\n' +
+        '- Les valeurs de keyNumber, compare et tally sont des quantités (avec leur « % » le cas échéant), jamais une date ni une année.\n' +
         '- Au moins 3 faits contiennent un nombre ou un lieu. « title » : français, 70 caractères au plus.\n' +
         'Réponds uniquement par du JSON de cette forme (exemple) :\n' +
         JSON.stringify(EXEMPLE),
@@ -286,6 +286,7 @@ export function parseFiche(reply, topic) {
       const ok = sc.template === 'compare' ? vs.length === 2 : vs.length >= 2 && vs.length <= 3
       if (!ok) problems.push(`${label} : ${vs.length} valeurs`)
       vs.forEach(v => checkValue(`${label} values`, v, nums))
+      for (const v of vs) if (ids.some(id => isDateIn(v, factText.get(id) ?? ''))) problems.push(`${label} : « ${v} » est une date, pas une grandeur`)
       // Des grandeurs comparables : toutes les valeurs d'UN même fait cité (pas « 45 secondes » contre « 29 novembre »).
       const fromOne = ids.some(id => factNums.has(id) && vs.every(v => numbersIn(v).size && !unbackedNumbers(v, factNums.get(id)).length))
       if (vs.length && !fromOne) problems.push(`${label} : les valeurs doivent toutes venir d'un même fait cité`)

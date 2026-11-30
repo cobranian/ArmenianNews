@@ -295,3 +295,7 @@ test('isDateIn et withPercent : une date n’est pas un chiffre clé ; le « % �
   assert.equal(withPercent('8', 'hausse de 78 %'), '8')
   assert.equal(withPercent('350', '350 sièges'), '350')
 })
+
+test('une date est refusée en chiffre clé comme en comparaison', () => {
+  casse(f => { f.facts[3].text = '10 communes votent depuis 2012 et 2 le 4 mars.'; f.scenes[4].values = ['2', '2012'] }, /est une date, pas une grandeur/)
+})
