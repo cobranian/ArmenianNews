@@ -6,7 +6,7 @@ import { translationScriptProblem } from './brief-script.mjs'
 import { sceneStructureProblems } from './actu-fiche.mjs'
 
 // Débit de la voix, en caractères (espaces compris) par seconde.
-export const RATE = { fr: 16.1, ru: 14.8, hy: 15.5 }
+export const RATE = { fr: 17.9, ru: 14.8, hy: 15.5 }
 const DEFAULT_RATE = 15.5
 export const MIN_S = 35
 export const MAX_S = 75
@@ -16,6 +16,15 @@ export const MAX_QUOTE = 140
 
 const LANG_NAME = { fr: 'français', de: 'allemand', it: 'italien', en: 'anglais', es: 'espagnol', hy: 'arménien', ru: 'russe' }
 const rate = lang => RATE[lang] ?? DEFAULT_RATE
+
+// Longueur DITE : « 1,08% » compte 5 caractères et se dit en 30. Poids ajustés (avec RATE.fr) sur 46 voix
+// françaises du 30 nov. 2026 (erreur type 8,6 % → 5 %) ; les autres langues gardent leur débit brut.
+export function spokenLength(text, lang) {
+  const n = [...String(text)].length
+  if (lang !== 'fr') return n
+  const count = re => (String(text).match(re) ?? []).length
+  return n + 2.5 * count(/\d/g) + 4 * count(/%/g) + 6 * count(/\d[.,]\d/g)
+}
 
 // Nombre de pastilles que chaque gabarit attend.
 function expectedLabels(sc) {
@@ -149,7 +158,7 @@ export function checkScript(script, fiche, places, lang) {
   const alphabet = translationScriptProblem(tout, lang)
   if (alphabet) problems.push(`alphabet : ${alphabet}`)
 
-  const secondes = [...dit].length / rate(lang)
+  const secondes = spokenLength(dit, lang) / rate(lang)
   if (secondes < MIN_S) problems.push(`texte trop court : ${Math.round(secondes)} s estimées, ${MIN_S} au moins`)
   else if (secondes > MAX_S) problems.push(`texte trop long : ${Math.round(secondes)} s estimées, ${MAX_S} au plus`)
   return problems

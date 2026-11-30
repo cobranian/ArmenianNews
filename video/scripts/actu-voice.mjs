@@ -13,7 +13,7 @@ import { synthesize } from './tts.mjs'
 import { VOICES } from './voices.mjs'
 import { alignByPauses, alignChars, parseSilences } from './actu-timing.mjs'
 import { transcribe } from './whisper.mjs'
-import { RATE } from '../../scripts/lib/actu-script.mjs'
+import { RATE, spokenLength } from '../../scripts/lib/actu-script.mjs'
 import { subjectProblems } from './actu-check.mjs'
 
 export const NEWS_STYLE = 'professional TV news anchor, confident and warm, crisp diction, brisk lively pace, slight emphasis on numbers'
@@ -27,7 +27,7 @@ export function spokenLines(script) {
   return lines
 }
 
-export const expectedSeconds = (lines, lang) => lines.join(' ').length / (RATE[lang] ?? DEFAULT_RATE)
+export const expectedSeconds = (lines, lang) => spokenLength(lines.join(' '), lang) / (RATE[lang] ?? DEFAULT_RATE)
 export const withinRange = (actual, expected) => Math.abs(actual - expected) <= TOLERANCE * expected
 export const roundWords = (words) => words.map((w) => ({ ...w, startMs: Math.round(w.startMs), endMs: Math.round(w.endMs) }))
 

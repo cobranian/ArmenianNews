@@ -29,6 +29,8 @@ export type Fiche = {
   facts?: { id: string; text: string; sourceId: string; quote: string; lang?: string }[]
   places?: Place[]
   photos?: FichePhoto[]
+  /** La piste du sujet (scripts/lib/actu-music.mjs) ; absente : Atlas • Armenia. */
+  music?: { key: string; file: string; title: string; author: string; license: string }
   /** Une image d'archive (photo ou vidéo Commons, chemin sous le dossier du sujet) par scène, ou null. */
   archive?: (FicheArchive | null)[]
   /** Un fond illustré par scène (chemin sous public/) ou null : seulement sans archive. */
@@ -117,7 +119,7 @@ const GROUPED = /^\d{1,3}(?:[.,]\d{3})+$/
 
 /** Valeur numérique d'un nombre de la fiche (« 49,000 » → 49000, « 2,5 » → 2.5). NaN sinon. */
 export const parseValue = (v: string): number => {
-  const s = v.trim()
+  const s = v.trim().replace(/\s*%$/, '')
   if (GROUPED.test(s)) return Number(s.replace(/[.,]/g, ''))
   if (/^\d+(?:[.,]\d+)?$/.test(s)) return Number(s.replace(',', '.'))
   return NaN
@@ -134,8 +136,9 @@ export const formatNumber = (n: number, lang: string, dec = 0): string => {
 export const countValue = (v: string, lang: string, t = 1): string => {
   const n = parseValue(v)
   if (Number.isNaN(n)) return v
-  const d = decimals(v)
-  return formatNumber(d ? n * t : Math.round(n * t), lang, d)
+  const d = decimals(v.replace(/\s*%$/, ''))
+  const unit = /%$/.test(v.trim()) ? (lang === 'en' ? '%' : GROUP_SEP + '%') : ''
+  return formatNumber(d ? n * t : Math.round(n * t), lang, d) + unit
 }
 /** Texte du script : « 233,494 » → « 233 494 » (sauf en anglais, où la virgule est la règle). */
 export const prettyText = (s: string, lang: string): string =>

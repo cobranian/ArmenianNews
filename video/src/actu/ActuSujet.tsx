@@ -45,7 +45,7 @@ const SceneBody: React.FC<{ index: number; props: Required<ActuProps>; start: nu
     case 'photos':
       return <Photos {...common} scene={scene} />
     case 'portrait': // la photo d'une personne : une carte photo, rangée sous son nom (fiche.photos[].place)
-      return <Photos {...common} scene={{ template: 'photos', places: [scene.person], factIds: scene.factIds }} />
+      return <Photos {...common} portrait scene={{ template: 'photos', places: [scene.person], factIds: scene.factIds }} />
     case 'tally':
       return <Tally {...common} scene={scene} />
     case 'compare':
@@ -84,7 +84,7 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
     <AbsoluteFill style={{ background: `radial-gradient(circle at ${gx}% ${gy}%, #2a2016 0%, ${C.basalt} 62%)` }}>
       <Audio src={staticFile(`${props.dir}/voice.${props.lang}.mp3`)} />
       <Audio
-        src={staticFile('music/vadim-makes-sound-atlas-armenia.mp3')}
+        src={staticFile(fiche.music?.file ?? 'music/vadim-makes-sound-atlas-armenia.mp3')}
         volume={(fr) => interpolate(fr, [0, 15, lastEnd, lastEnd + 45, total - 8, total], [0, 0.07, 0.07, 0.22, 0.22, 0], clamp)}
       />
       {showBackdrops || archive.some(Boolean) ? (
@@ -93,7 +93,10 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
       {fiche.scenes.map((s, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={Math.max(1, end(i) - starts[i] + FADE)} layout="none" name={`${i + 1} · ${s.template}`}>
           <Fade dur={end(i) - starts[i]}>
-            <SceneBody index={i} props={full} start={starts[i]} />
+            {/* Ombre portée : le texte reste lisible sur une photo claire. */}
+            <AbsoluteFill style={archive[i] ? { textShadow: '0 2px 18px rgba(16,15,13,0.85), 0 0 3px rgba(16,15,13,0.7)' } : undefined}>
+              <SceneBody index={i} props={full} start={starts[i]} />
+            </AbsoluteFill>
           </Fade>
         </Sequence>
       ))}

@@ -14,6 +14,7 @@ import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, u
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
 import { pickBackdrops, recordUsage, wantsBackdrop } from './lib/actu-backdrops.mjs'
 import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { pickMusic } from './lib/actu-music.mjs'
 import { pickArchive, fetchArchive } from './lib/actu-archive.mjs'
 import { toMp4 } from './lib/actu-ffmpeg.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
@@ -109,6 +110,17 @@ for (const t of topics) {
 }
 if (dry) process.exit(0)
 
+// La musique tourne entre les sujets et d'un jour à l'autre (même règle que les fonds).
+const { TRACKS: tracks } = JSON.parse(await readFile(path.join(root, 'video/src/shorts/music.json'), 'utf-8'))
+const musicFile = path.join(root, 'video/public/actu-data/music-usage.json')
+const musicTaken = entries.map(e => e?.music?.key).filter(Boolean)
+let musicUsage = {}
+try {
+  musicUsage = JSON.parse(await readFile(musicFile, 'utf-8'))
+} catch {
+  // premier passage
+}
+
 for (const topic of topics) {
   try {
     await doTopic(topic)
@@ -158,12 +170,14 @@ async function doTopic(topic) {
   }
   // 3 (suite). personnes et choses de la fiche, vérifiées sur Wikidata : portraits, puis images d'archive.
   const entities = []
+  const people = new Set()
   const wanted = new Set(fiche.scenes.filter(s => s.template === 'portrait').map(s => s.person))
   const names = [...new Set([...(fiche.people ?? []).map(p => p.name), ...wanted])].slice(0, 6)
   for (const [name, resolve, mention] of [...names.map(n => [n, resolvePerson]), ...(fiche.subjects ?? []).map(s => [s.name, resolveSubject, s.mention])]) {
     try {
       const e = await resolve({ name }, fetch)
       if (e) entities.push(mention ? { ...e, mention } : e)
+      if (e && resolve === resolvePerson) people.add(name)
       else console.log(`  (non résolu sur Wikidata : ${name})`)
     } catch (e) {
       console.log(`  (${name} : ${errMsg(e)})`)
@@ -199,7 +213,8 @@ async function doTopic(topic) {
   // Une vraie image d'abord (archive Commons), le dessin de la banque seulement à défaut.
   const wants = fiche.scenes.map((s, i) => wantsBackdrop(s, photoCounts[i] ?? 0))
   const shown = new Set(photos.map(p => p.place)) // déjà en carte photo ou en portrait
-  const pool = [...entities, ...places.filter(p => !p.isCountry && (p.image || p.video))]
+  // Jamais un visage sous un chiffre ou un texte : une personne ne se montre qu'en carte portrait.
+  const pool = [...entities.filter(e => !people.has(e.name)), ...places.filter(p => !p.isCountry && (p.image || p.video))]
   const archive = []
   const archiveFiles = []
   for (const pick of pickArchive({ scenes: fiche.scenes, facts: fiche.facts, entities: pool, wants, shown })) {
@@ -243,6 +258,7 @@ async function doTopic(topic) {
   }
   if (!Object.keys(scripts).length) return // rien d'écrit : tout est déjà refusé
 
+  const music = pickMusic({ theme, tracks, usage: musicUsage, taken: musicTaken })
   await mkdir(dir, { recursive: true })
   if (buffers.length) await mkdir(path.join(dir, 'photos'), { recursive: true })
   for (const [i, buf] of buffers.entries()) await writeFile(path.join(dir, 'photos', `${i + 1}.jpg`), buf)
@@ -250,9 +266,14 @@ async function doTopic(topic) {
   for (const [src, buf] of archiveFiles) await writeFile(path.join(dir, src), buf)
   await writeFile(
     path.join(dir, 'fiche.json'),
-    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, archive, backdrops }, null, 2) + '\n',
+    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, archive, backdrops, ...(music ? { music } : {}) }, null, 2) + '\n',
   )
   for (const f of backdrops) if (f) taken.add(f)
+  if (music) {
+    musicTaken.push(music.key)
+    musicUsage[music.key] = date
+    await writeFile(musicFile, JSON.stringify(musicUsage, null, 2) + '\n')
+  }
   usage = recordUsage(usage, backdrops, date)
   await writeFile(usageFile, JSON.stringify(usage, null, 2) + '\n')
   for (const [lang, s] of Object.entries(scripts)) {

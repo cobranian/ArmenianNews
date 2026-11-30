@@ -86,6 +86,7 @@ export function fichePrompt(topic) {
         '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
         `- « theme » : un seul parmi ${THEMES.join(', ')} : le thème visuel du sujet.
 ` +
+        '- Un keyNumber est une quantité (avec son « % » le cas échéant), jamais une date ni une année.\n' +
         '- Au moins 3 faits contiennent un nombre ou un lieu. « title » : français, 70 caractères au plus.\n' +
         'Réponds uniquement par du JSON de cette forme (exemple) :\n' +
         JSON.stringify(EXEMPLE),
@@ -109,6 +110,21 @@ const fold = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase
 export function mentions(text, name) {
   const esc = fold(name).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   return new RegExp(`(?<![\\p{L}\\p{N}])${esc}(?![\\p{L}\\p{N}])`, 'u').test(fold(text))
+}
+
+const MONTHS = 'janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre'
+/** La valeur est une date dans ce texte : un jour (« 3 décembre ») ou une année (« mars 2025 », « en 1995 »). */
+export function isDateIn(value, text) {
+  const v = str(value).trim()
+  if (/^\d{1,2}$/.test(v)) return new RegExp(`(?<!\\d)${v}(er)? (${MONTHS})`, 'i').test(text)
+  if (/^(1[89]|20)\d\d$/.test(v)) return new RegExp(`(${MONTHS}|en|de|depuis|jusqu'en|année|krach de|d'ici)\\s+${v}(?!\\s?[%\\d\\p{L}])`, 'iu').test(text)
+  return false
+}
+/** « 78 » → « 78 % » quand les faits cités l'écrivent ainsi. */
+export function withPercent(value, text) {
+  const v = str(value).trim()
+  if (!/^\d+([.,]\d+)?$/.test(v)) return value
+  return new RegExp(`(?<![\\d.,])${v.replace('.', '\\.')}\\s?%`).test(text) ? `${v} %` : value
 }
 
 /** Contrôle de structure seul (nombre de scènes, accroche) : resservi après applyPlaces. */
@@ -261,7 +277,10 @@ export function parseFiche(reply, topic) {
       if (!factNums.has(id)) problems.push(`${label} : fait ${id} inexistant`)
       else for (const n of factNums.get(id)) nums.add(n)
     }
-    if (sc.template === 'keyNumber') checkValue(`${label} value`, sc.value, nums)
+    if (sc.template === 'keyNumber') {
+      checkValue(`${label} value`, sc.value, nums)
+      if (ids.some(id => isDateIn(sc.value, factText.get(id) ?? ''))) problems.push(`${label} : « ${sc.value} » est une date, pas un chiffre clé`)
+    }
     if (sc.template === 'tally' || sc.template === 'compare') {
       const vs = arr(sc.values)
       const ok = sc.template === 'compare' ? vs.length === 2 : vs.length >= 2 && vs.length <= 3
@@ -319,7 +338,11 @@ export function parseFiche(reply, topic) {
       places,
       people,
       subjects,
-      scenes: outScenes,
+      scenes: outScenes.map(sc => {
+        const said = arr(sc?.factIds).map(id => factText.get(id) ?? '').join(' ')
+        if (sc?.template === 'keyNumber') return { ...sc, value: withPercent(sc.value, said) }
+        return sc?.template === 'tally' || sc?.template === 'compare' ? { ...sc, values: arr(sc.values).map(v => withPercent(v, said)) } : sc
+      }),
     },
     problems: [],
   }

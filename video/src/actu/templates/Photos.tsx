@@ -18,6 +18,7 @@ export const scenePhotos = (fiche: Fiche, places?: string[]): FichePhoto[] =>
 
 // Boîtes (x, y, l, h) dans la zone d'image, selon le nombre de cartes.
 const W = 960
+const PORTRAIT: [number, number, number, number] = [180, 20, 720, 960] // carte 3:4, comme les photos officielles
 const layout = (n: number): [number, number, number, number][] => {
   if (n === 1) return [[60, 60, W, 760]]
   if (n === 2) return [[60, 30, W, 430], [60, 490, W, 430]]
@@ -25,11 +26,11 @@ const layout = (n: number): [number, number, number, number][] => {
   return n === 3 ? [...t, [305, 490, 470, 430]] : [...t, [60, 490, 470, 430], [550, 490, 470, 430]]
 }
 
-export const Photos: React.FC<TemplateProps<Extract<FicheScene, { template: 'photos' }>>> = ({ scene, fiche, lang, dir, at, backdrop }) => {
+export const Photos: React.FC<TemplateProps<Extract<FicheScene, { template: 'photos' }>> & { portrait?: boolean }> = ({ scene, fiche, lang, dir, at, backdrop, portrait = false }) => {
   const f = useCurrentFrame()
   const { fps } = useVideoConfig()
   const photos = scenePhotos(fiche, scene.places ?? [])
-  const boxes = layout(photos.length)
+  const boxes = portrait ? [PORTRAIT] : layout(photos.length)
   // Scène sans photo, mais avec un fond illustré : le fond fait la scène, le titre suffit.
   if (!photos.length && backdrop) return null
   const without = (scene.places ?? []).filter((p) => !photos.some((x) => x.place === p))
@@ -62,7 +63,7 @@ export const Photos: React.FC<TemplateProps<Extract<FicheScene, { template: 'pho
               border: `2px solid rgba(242,169,59,${0.5 * s})`,
             }}
           >
-            <Img src={staticFile(`${dir}/${p.src}`)} style={{ width: '100%', height: '100%', objectFit: 'cover', scale: `${z}` }} />
+            <Img src={staticFile(`${dir}/${p.src}`)} style={{ width: '100%', height: '100%', objectFit: 'cover', ...(portrait ? { objectPosition: '50% 12%', transformOrigin: '50% 12%' } : {}), scale: `${z}` }} />
             <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(16,15,13,0.92) 0%, rgba(16,15,13,0) 50%)' }} />
             <div style={{ position: 'absolute', left: 24, right: 20, bottom: big ? 52 : 40, fontFamily: F.serif, fontWeight: 750, fontSize: big ? 64 : 46, color: C.cream, lineHeight: 1 }}>
               {placeLabel(findPlace(fiche, p.place), p.place, lang)}

@@ -14,7 +14,8 @@ const lines = spokenLines(script)
 test('spokenLines : scènes puis fin', () => assert.deepEqual(lines, ['Un deux.', 'Trois quatre.', 'Fin.']))
 test('spokenLines : un spoken vide est refusé', () => assert.throws(() => spokenLines({ scenes: [{ spoken: '' }], outro: { spoken: 'x' } })))
 test('expectedSeconds : caractères / RATE, 15,5 par défaut', () => {
-  assert.equal(expectedSeconds(['a'.repeat(161)], 'fr'), 10)
+  assert.equal(expectedSeconds(['a'.repeat(179)], 'fr'), 10)
+  assert.ok(expectedSeconds(['1,08%'], 'fr') > 4 * expectedSeconds(['aaaaa'], 'fr')) // un nombre se dit en lettres
   assert.equal(expectedSeconds(['a'.repeat(155)], 'de'), 10)
 })
 test('withinRange : ±15 %', () => {

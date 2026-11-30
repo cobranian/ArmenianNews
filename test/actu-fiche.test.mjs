@@ -285,3 +285,13 @@ test('subjects : gardés s’ils sont nommés par un fait, 4 au plus, jamais un 
   assert.equal(parse(g).fiche.subjects.length, 4)
 })
 test('fichePrompt mentionne « subjects »', () => assert.match(fichePrompt(topic)[0].content, /« subjects »/))
+
+test('isDateIn et withPercent : une date n’est pas un chiffre clé ; le « % » du fait est gardé', async () => {
+  const { isDateIn, withPercent } = await import('../scripts/lib/actu-fiche.mjs')
+  for (const [v, t] of [['3', 'une rencontre le 3 décembre'], ['2025', 'le vote de mars 2025'], ['2044', "prolongé jusqu'en 2044"], ['1929', 'pire que le krach de 1929']]) assert.ok(isDateIn(v, t), v)
+  for (const [v, t] of [['27', '27 signalements'], ['2025', 'on compte 2025 électeurs'], ['350', 'compte 350 sièges'], ['2 000', 'en 2 000 endroits']]) assert.ok(!isDateIn(v, t), v)
+  assert.equal(withPercent('78', 'participation de 78 %'), '78 %')
+  assert.equal(withPercent('1,08', 'hausse de 1,08% à 643'), '1,08 %')
+  assert.equal(withPercent('8', 'hausse de 78 %'), '8')
+  assert.equal(withPercent('350', '350 sièges'), '350')
+})

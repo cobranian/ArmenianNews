@@ -126,7 +126,8 @@ export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license
     seen.add(line)
   }
   if (backdropsUsed) lines.push('Illustrations : générées par IA (Gemini)')
-  lines.push('Musique : « Atlas • Armenia » — Vadim Makes Sound (Pixabay)', 'Voix de synthèse (Gemini)')
+  const m = fiche.music ?? { title: 'Atlas • Armenia', author: 'Vadim Makes Sound', license: 'Pixabay Content License' }
+  lines.push(`Musique : « ${m.title} » — ${m.author} (${/pixabay/i.test(m.license) ? 'Pixabay' : m.license})`, 'Voix de synthèse (Gemini)')
   return lines
 }
 
