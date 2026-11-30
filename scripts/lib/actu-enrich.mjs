@@ -180,10 +180,14 @@ export async function photosFor(places, fetchImpl = fetch, { max = 4, sleep, min
   return out
 }
 
-// Retire des scènes les lieux non résolus ; une scène map/photos/compare privée de ses lieux tombe.
+// Retire des scènes les lieux non résolus. Une carte ou des photos privées de tout lieu deviennent une scène « photos »
+// sans lieu (image d'illustration, dessin ou titre seul), MAX_BARE au plus ; une comparaison garde ses valeurs.
+const MAX_BARE = 2
+const HOOKS = ['keyNumber', 'compare', 'map', 'locator']
 export function applyPlaces(fiche, places) {
   const ok = new Set(places.map((p) => p.name))
-  const scenes = []
+  let scenes = []
+  let bare = 0
   for (const s of fiche.scenes) {
     // Une scène sans lieux (photos sans lieu : elle recevra un fond illustré) passe telle quelle.
     if (!s.places || (s.template === 'photos' && !s.places.length)) {
@@ -191,11 +195,23 @@ export function applyPlaces(fiche, places) {
       continue
     }
     const kept = s.places.filter((n) => ok.has(n))
-    if (s.template === 'compare' ? kept.length < 2 : !kept.length) continue
+    if (s.template === 'compare' && kept.length < 2) {
+      const next = { ...s }
+      delete next.places
+      scenes.push(next)
+      continue
+    }
+    if (!kept.length) {
+      if (['map', 'photos', 'locator'].includes(s.template) && bare++ < MAX_BARE) scenes.push({ template: 'photos', factIds: s.factIds, places: [] })
+      continue
+    }
     const next = { ...s, places: kept }
     if (s.bubbles) next.bubbles = s.bubbles.filter((b) => ok.has(b.place))
     scenes.push(next)
   }
+  // L'accroche perdue : la première scène qui peut ouvrir passe devant.
+  const hook = scenes.findIndex((s) => HOOKS.includes(s.template))
+  if (hook > 0) scenes = [scenes[hook], ...scenes.slice(0, hook), ...scenes.slice(hook + 1)]
   const problems = scenes.length < 5 ? ['trop peu de scènes après résolution des lieux'] : []
   return { fiche: { ...fiche, places: (fiche.places ?? []).filter((p) => ok.has(p.name)), scenes }, problems }
 }

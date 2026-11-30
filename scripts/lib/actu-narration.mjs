@@ -88,6 +88,9 @@ export function parseFidelity(text, script) {
   }
 }
 
+// Renvoi neutre, sans fait : remplace une phrase de fin infidèle (le seul défaut d'un bon texte).
+const SAFE_END = { fr: 'Tous les détails sont sur armenieinfo.ch.' }
+
 /**
  * Relecture + vérification, 3 tours au plus. `check` = les contrôles de faits (checkScript). → { script, problems }
  * où problems vide = texte fidèle et valide. Le style n'est jamais un motif de refus, la fidélité si.
@@ -97,6 +100,7 @@ export async function polish({ fiche, script, lang, langName, ask, parse, check,
   let best = null
   let problems = []
   let current = script
+  let onlyEnd = null
   for (let n = 0; n < 3; n++) {
     const edited = parse(await ask(withFeedback(editMessages(fiche, current, lang, langName), [...problems, ...styleProblems(current, lang)]), 0.3))
     if (!edited) continue
@@ -111,10 +115,15 @@ export async function polish({ fiche, script, lang, langName, ask, parse, check,
       if (!best || style.length < best.style.length) best = { script: edited, style }
       if (!style.length) break
     }
+    if (unfaithful.length && unfaithful.every((p) => p.startsWith('phrase de fin')) && SAFE_END[lang]) onlyEnd ??= edited
     problems = unfaithful
     current = edited
   }
   if (best) return { script: best.script, problems: [] }
+  if (onlyEnd) {
+    const fixed = { ...onlyEnd, outro: { ...onlyEnd.outro, spoken: SAFE_END[lang] } }
+    if (!check(fixed).length) return { script: fixed, problems: [] }
+  }
   const raw = await verify(script)
   return { script, problems: raw }
 }

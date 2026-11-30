@@ -122,7 +122,7 @@ const scene = (template, extra = {}) => ({ template, factIds: ['f1'], ...extra }
 const PL = (n) => ({ name: n, qid: 'Q' + n, lat: 1, lon: 2, labels: {} })
 const fiche = (scenes) => ({ title: 'T', places: [{ name: 'A' }, { name: 'B' }], scenes })
 
-test('applyPlaces supprime une scène photos sans lieu, retire les lieux non résolus', () => {
+test('applyPlaces : un lieu introuvable ne fait pas tomber la scène (centre Nairi) ; carte → photos, comparaison sans lieux', () => {
   const f = fiche([
     scene('keyNumber', { value: '1' }),
     scene('map', { places: ['A', 'B'], bubbles: [{ place: 'A', value: '1' }, { place: 'B', value: '2' }] }),
@@ -132,11 +132,12 @@ test('applyPlaces supprime une scène photos sans lieu, retire les lieux non ré
     scene('keyNumber', { value: '3' }),
   ])
   const { fiche: out, problems } = applyPlaces(f, [PL('A')])
-  assert.deepEqual(out.scenes.map((s) => s.template), ['keyNumber', 'map', 'tally', 'keyNumber'])
+  assert.deepEqual(out.scenes.map((s) => s.template), ['keyNumber', 'map', 'photos', 'tally', 'compare', 'keyNumber'])
+  assert.deepEqual(out.scenes[2].places, [])
+  assert.equal(out.scenes[4].places, undefined)
   assert.deepEqual(out.scenes[1].places, ['A'])
   assert.deepEqual(out.scenes[1].bubbles, [{ place: 'A', value: '1' }])
-  assert.equal(problems.length, 1)
-  assert.match(problems[0], /trop peu de scènes après résolution des lieux/)
+  assert.deepEqual(problems, [])
   assert.equal(f.scenes.length, 6) // entrée intacte
 })
 
@@ -380,9 +381,10 @@ test('chaîne parseFiche → applyPlaces → scenePhotoCounts → placeScenes �
   assert.equal(placed.scenes[2].template, 'photos')
   assert.ok(files[2], 'la scène photos sans lieux reçoit un fond illustré choisi pour elle')
   assert.equal(files[1], null)
-  // et une photos dont tous les lieux sont non résolus tombe toujours
+  // et une photos dont tous les lieux sont non résolus reste, sans lieu
   const g = applyPlaces({ ...fiche, scenes: fiche.scenes.map((s, i) => (i === 2 ? { ...s, places: ['Inconnu'] } : s)) }, places)
-  assert.equal(g.fiche.scenes.length, 4)
+  assert.equal(g.fiche.scenes.length, 5)
+  assert.deepEqual(g.fiche.scenes[2].places, [])
 })
 
 // Portraits : une personne = un être humain (P31 Q5) au libellé exact, unique, avec une image (P18).
@@ -464,4 +466,14 @@ test('resolveSubject : une chose par son libellé ou son alias, avec image et vi
   assert.deepEqual(await resolveSubject({ name: 'OTSC' }, f, { sleep }), { name: 'OTSC', qid: 'Q1', image: 'CSTO summit.jpg', video: 'CSTO.webm' })
   assert.equal(await resolveSubject({ name: 'Espagne' }, f, { sleep }), null)
   assert.equal(await resolveSubject({ name: 'Jean Monnet' }, f, { sleep }), null)
+})
+
+test('applyPlaces : accroche sur un lieu introuvable → la première scène à chiffre ou à carte passe devant', () => {
+  const f = fiche([scene('map', { places: ['X'] }), scene('portrait', { person: 'P' }), scene('keyNumber', { value: '3' }), scene('quote'), scene('tally', { values: ['1', '2'] })])
+  const { fiche: out } = applyPlaces(f, [PL('A')])
+  assert.deepEqual(out.scenes.map((s) => s.template), ['keyNumber', 'photos', 'portrait', 'quote', 'tally'])
+})
+test('applyPlaces : deux scènes sans lieu ni image au plus, les suivantes tombent', () => {
+  const f = fiche([scene('keyNumber', { value: '1' }), scene('map', { places: ['X'] }), scene('photos', { places: ['Y'] }), scene('locator', { places: ['Z'] }), scene('quote'), scene('tally', { values: ['1', '2'] })])
+  assert.deepEqual(applyPlaces(f, []).fiche.scenes.map((s) => s.template), ['keyNumber', 'photos', 'photos', 'quote', 'tally'])
 })

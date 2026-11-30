@@ -46,6 +46,7 @@ const max = Number(opt('max', 10))
 const dry = args.includes('--dry')
 const fixtureBackdrops = args.includes('--fixture-backdrops')
 
+const RESERVE = 6 // sujets de réserve : un sujet refusé cède sa place au suivant
 const sticky = {}
 let written = 0
 let refused = 0
@@ -106,11 +107,11 @@ try {
   process.exit(1)
 }
 const topics = []
-for (const t of rankTopics(dedupeClusters(clusters), cands, { max })) {
+for (const t of rankTopics(dedupeClusters(clusters), cands, { max: max + RESERVE, perRubric: 3 + 1 })) {
   if (used.keys.has(t.key)) refuse('*', t.key, "déjà traité aujourd'hui")
   else topics.push(t)
 }
-console.log(`actu-video : ${topics.length} sujet(s) retenu(s)`)
+console.log(`actu-video : ${Math.min(max, topics.length)} sujet(s) voulu(s), ${Math.max(0, topics.length - max)} en réserve`)
 for (const t of topics) {
   const nSrc = new Set(t.articles.map(a => a.source)).size
   console.log(`  - ${t.key} [${t.rubric}${t.armenie ? '' : ', monde'}] ${t.label} (${t.articles.length} articles, ${nSrc} sources)`)
@@ -133,9 +134,11 @@ try {
   // premier passage
 }
 
+let kept = 0
 for (const topic of topics) {
+  if (kept >= max) break
   try {
-    await doTopic(topic)
+    if (await doTopic(topic)) kept++
   } catch (e) {
     refuse('*', topic.key, errMsg(e))
   }
@@ -335,6 +338,7 @@ async function doTopic(topic) {
     written++
   }
   console.log(`✓ actu-video : ${topic.key} (${Object.keys(scripts).join(', ')}, ${photos.length} photo(s), ${archive.filter(a => a?.kind === 'video').length} vidéo(s) et ${hero.filter(Boolean).length} scène(s) en photo d'archive, ${backdrops.filter(Boolean).length} dessin(s))`)
+  return true
 }
 
 console.log(`actu-video : ${written} sujet(s) × langue(s) écrit(s), ${refused} refusé(s)`)

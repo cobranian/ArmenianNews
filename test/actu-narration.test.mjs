@@ -51,3 +51,15 @@ test('polish : garde la version fidèle, refuse si rien n’est fidèle', async 
 test('styleProblems : une liste de noms est refusée à la rédaction', () => {
   assert.ok(styleProblems(s(['Ruben Rubinyan a remis des cadeaux à Tatev Danielyan, Armen Pahlavuni, Shahen Sardaryan et Nora Hunanyan.'], 'Fin.'), 'fr').some((x) => /trop de noms/.test(x)))
 })
+
+test('polish : seule la phrase de fin est infidèle → elle est remplacée par un renvoi au site, le sujet passe', async () => {
+  const { polish } = await import('../scripts/lib/actu-narration.mjs')
+  const { withFeedback } = await import('../scripts/lib/actu-feedback.mjs')
+  const good = s(['Le dram est stable.'], 'Ces chiffres fixent la valeur des devises.')
+  const go = (bad) => polish({ fiche: { title: 'T', facts: [] }, script: good, lang: 'fr', langName: 'français', ask: async (m, t) => (t === 0 ? bad : 'x'), parse: () => good, check: () => [], withFeedback })
+  const r = await go('{"erreurs":[{"phrase":1,"raison":"généralité"}]}')
+  assert.deepEqual(r.problems, [])
+  assert.equal(r.script.outro.spoken, 'Tous les détails sont sur armenieinfo.ch.')
+  assert.equal(r.script.scenes[0].spoken, 'Le dram est stable.')
+  assert.ok((await go('{"erreurs":[{"phrase":0,"raison":"faux"},{"phrase":1,"raison":"généralité"}]}')).problems.length)
+})
