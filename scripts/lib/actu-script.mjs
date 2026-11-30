@@ -3,6 +3,7 @@
 // Aucun nombre dit ou affiché qui ne soit dans la fiche ; aucun alphabet de travers ; durée tenue.
 import { ambiguousNumbers, numberWords, numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 import { translationScriptProblem } from './brief-script.mjs'
+import { NARRATION_RULES } from './actu-narration.mjs'
 import { sceneStructureProblems } from './actu-fiche.mjs'
 
 // Débit de la voix, en caractères (espaces compris) par seconde.
@@ -14,7 +15,7 @@ const MAX_EYEBROW = 28
 const MAX_TITLE = 60
 export const MAX_QUOTE = 140
 
-const LANG_NAME = { fr: 'français', de: 'allemand', it: 'italien', en: 'anglais', es: 'espagnol', hy: 'arménien', ru: 'russe' }
+export const LANG_NAME = { fr: 'français', de: 'allemand', it: 'italien', en: 'anglais', es: 'espagnol', hy: 'arménien', ru: 'russe' }
 const rate = lang => RATE[lang] ?? DEFAULT_RATE
 
 // Longueur DITE : « 1,08% » compte 5 caractères et se dit en 30. Poids ajustés (avec RATE.fr) sur 46 voix
@@ -70,6 +71,7 @@ export function scriptPrompt(fiche, places, lang) {
         `- Tous les nombres en CHIFFRES (jamais en lettres), tels que dans la fiche.\n` +
         `- Phrases pour l'oreille : courtes, une idée chacune, pas de parenthèses ni de sigles.\n` +
         `- La première phrase est l'accroche.\n` +
+        NARRATION_RULES +
         `- Noms de lieux : exactement l'écriture donnée ci-dessous.\n` +
         `- Durée dite visée : ${MIN_S} à ${MAX_S} secondes, soit ${Math.round(MIN_S * rate(lang))} à ${Math.round(MAX_S * rate(lang))} caractères en tout.\n` +
         `- Par scène : spoken (la phrase dite), eyebrow (${MAX_EYEBROW} caractères au plus), title (${MAX_TITLE} au plus), labels (keyNumber 1 libellé, compare 2, tally autant que de valeurs, map, photos, locator, quote et portrait aucun).\n` +

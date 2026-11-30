@@ -73,6 +73,7 @@ export function fichePrompt(topic) {
         "Tu n'utilises QUE les résumés fournis : aucune connaissance extérieure, aucun nombre ni nom qui n'y figure.\n" +
         'Règles :\n' +
         "- Chaque fait : « text » en FRANÇAIS, « sourceId » (id d'un article ci-dessous), « quote » = phrase copiée EXACTEMENT du résumé de cet article, dans sa langue, sans la modifier ni la traduire.\n" +
+        '- Chaque « text » se comprend SEUL, sans les autres : ni pronom, ni « cette adhésion », ni sigle non expliqué ; qui (avec sa fonction si la source la donne), quoi, où, quand.\n' +
         '- Chaque nombre de « text » doit figurer, avec les MÊMES chiffres, dans « quote ». Écris tous les nombres en chiffres (« 12 », jamais « douze »).\n' +
         "- « places » : lieux cités par les résumés, nom tel qu'écrit dans tes faits français (exonyme français : « Achtarak », « Erevan »), « province » si les sources la donnent, « country » seulement si ce n'est pas l'Arménie.\n" +
         `- Scènes : de 5 à 9, gabarits parmi ${TEMPLATES.join(', ')}. La 1re scène (l'accroche) est keyNumber, compare, map ou locator.\n` +

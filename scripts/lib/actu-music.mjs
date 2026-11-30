@@ -3,22 +3,22 @@
 // Seules les pistes sous licence Pixabay servent ici : les CC BY-SA de la bibliothèque demanderaient de publier
 // la vidéo entière sous la même licence.
 // Toutes vérifiées le 30 nov. 2026 : sans « Content ID Registered » sur Pixabay (sinon réclamation sur YouTube).
-export const MUSIC_KEYS = ['atlas', 'whispers', 'echoes', 'elegy', 'folk', 'medina', 'story', 'science', 'piano']
+export const MUSIC_KEYS = ['atlas', 'whispers', 'echoes', 'elegy', 'folk', 'medina', 'story', 'science', 'piano', 'news', 'duduk']
 
 /** Pistes admises par thème, la plus juste d'abord. Ni folk ni oud sur un sujet grave (sécurité, santé). */
 export const MUSIC_BY_THEME = {
-  politique: ['atlas', 'echoes', 'whispers'],
+  politique: ['news', 'atlas', 'echoes'],
   diplomatie: ['whispers', 'atlas', 'echoes'],
   securite: ['story', 'elegy', 'echoes'],
   societe: ['piano', 'whispers', 'folk'],
   economie: ['science', 'atlas', 'whispers'],
-  culture: ['folk', 'whispers', 'medina'],
+  culture: ['duduk', 'folk', 'whispers'],
   sport: ['folk', 'echoes', 'atlas'],
   sante: ['piano', 'science', 'elegy'],
   meteo: ['piano', 'whispers', 'elegy'],
   sciences: ['science', 'piano', 'whispers'],
-  elections: ['echoes', 'atlas', 'whispers'],
-  diaspora: ['folk', 'medina', 'whispers'],
+  elections: ['news', 'echoes', 'atlas'],
+  diaspora: ['duduk', 'folk', 'medina'],
 }
 
 /** → { key, file, title, author, license } ou null. `taken` : clés déjà prises dans l'édition, évitées si possible. */

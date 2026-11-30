@@ -7,6 +7,7 @@ import { Audio } from '@remotion/media'
 import { C } from '../brand'
 import { ActuProps, FPS, loadActu, sceneStarts, totalFrames } from './data'
 import { Backdrop } from './Backdrop'
+import { Chart } from './Chart'
 import { Hero, bodyShift } from './Hero'
 import { Captions, Header, Headline, Outro, Veil, captionPages, clamp, creditLines, ramp } from './Frame'
 import { makeAt } from './templates/common'
@@ -76,6 +77,8 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
   const photosUsed = fiche.scenes.flatMap((s) => (s.template === 'photos' ? scenePhotos(fiche, s.places) : s.template === 'portrait' ? scenePhotos(fiche, [s.person]) : []))
   const archive = props.noBackdrops ? [] : (fiche.archive ?? [])
   const hero = props.noBackdrops ? [] : (fiche.hero ?? [])
+  // Une vraie photo passe avant un graphique, un graphique avant un dessin.
+  const charts = (fiche.charts ?? []).map((c, i) => (hero[i] ? null : c))
   const showBackdrops = Boolean(fiche.backdrops?.some(Boolean)) && !props.noBackdrops
   const credits = creditLines(fiche, photosUsed, showBackdrops, [...archive.filter((a, i): a is NonNullable<typeof a> => Boolean(a) && !hero[i]), ...hero.flatMap((h) => h ?? [])])
   // Fond : basalte, halo abricot qui dérive lentement.
@@ -90,16 +93,17 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
         volume={(fr) => interpolate(fr, [0, 15, lastEnd, lastEnd + 45, total - 8, total], [0, 0.07, 0.07, 0.22, 0.22, 0], clamp)}
       />
       {showBackdrops || archive.some(Boolean) ? (
-        <Backdrop templates={fiche.scenes.map((x) => x.template)} files={props.noBackdrops ? [] : (fiche.backdrops ?? []).map((b, i) => (hero[i] ? null : b))} archive={archive.map((x, i) => (hero[i] ? null : x))} dir={props.dir} lang={props.lang} starts={starts.slice(0, n)} ends={starts.slice(0, n).map((_, i) => end(i))} />
+        <Backdrop templates={fiche.scenes.map((x) => x.template)} files={props.noBackdrops ? [] : (fiche.backdrops ?? []).map((b, i) => (hero[i] || charts[i] ? null : b))} archive={archive.map((x, i) => (hero[i] ? null : x))} dir={props.dir} lang={props.lang} starts={starts.slice(0, n)} ends={starts.slice(0, n).map((_, i) => end(i))} />
       ) : null}
       <Hero hero={hero} templates={fiche.scenes.map((s) => s.template)} dir={props.dir} starts={starts.slice(0, n)} ends={starts.slice(0, n).map((_, i) => end(i))} />
       {fiche.scenes.map((s, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={Math.max(1, end(i) - starts[i] + FADE)} layout="none" name={`${i + 1} · ${s.template}`}>
           <Fade dur={end(i) - starts[i]}>
             {/* Ombre portée : le texte reste lisible sur une photo ou un dessin clair. */}
-            <AbsoluteFill style={hero[i] || (showBackdrops && fiche.backdrops?.[i]) ? { translate: `0 ${bodyShift(s.template)}px` } : archive[i] || showBackdrops ? { textShadow: '0 2px 18px rgba(16,15,13,0.85), 0 0 3px rgba(16,15,13,0.7)' } : undefined}>
+            <AbsoluteFill style={hero[i] || charts[i] || (showBackdrops && fiche.backdrops?.[i]) ? { translate: `0 ${bodyShift(s.template)}px` } : archive[i] || showBackdrops ? { textShadow: '0 2px 18px rgba(16,15,13,0.85), 0 0 3px rgba(16,15,13,0.7)' } : undefined}>
               <SceneBody index={i} props={full} start={starts[i]} />
             </AbsoluteFill>
+            {charts[i] ? <Chart chart={charts[i]} template={s.template} /> : null}
           </Fade>
         </Sequence>
       ))}

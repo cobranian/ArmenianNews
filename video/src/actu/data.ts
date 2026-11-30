@@ -16,6 +16,7 @@ export type FicheScene =
   | { template: 'portrait'; person: string; factIds?: string[] }
   | { template: 'tally'; values: string[]; factIds?: string[] }
   | { template: 'compare'; values: string[]; places?: string[]; factIds?: string[] }
+export type SceneChart = { kind: 'ring'; value: number } | { kind: 'trend'; dir: 'up' | 'down' } | { kind: 'seats'; total: number; parts: number[] }
 export type FicheArchive = { kind: 'image' | 'video'; src: string; name: string; author: string; license: string; commonsUrl?: string; durationSec?: number }
 export type Fiche = {
   key: string
@@ -31,6 +32,8 @@ export type Fiche = {
   photos?: FichePhoto[]
   /** Photos d'archive nettes en haut de la scène (1 ou 2, chemins sous le dossier du sujet), ou null. */
   hero?: ({ src: string; tall?: boolean; x?: number; y?: number; name: string; year?: number; author: string; license: string }[] | null)[]
+  /** Le graphique animé de chaque scène, ou null (déduit des faits : scripts/lib/actu-chart.mjs). */
+  charts?: (SceneChart | null)[]
   /** La piste du sujet (scripts/lib/actu-music.mjs) ; absente : Atlas • Armenia. */
   music?: { key: string; file: string; title: string; author: string; license: string }
   /** Une image d'archive (photo ou vidéo Commons, chemin sous le dossier du sujet) par scène, ou null. */

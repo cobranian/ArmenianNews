@@ -131,7 +131,7 @@ test('gatherHero : une photo mal notée n’est pas montrée ; réponse illisibl
   }
   const run = (vision) => {
     let n = 0
-    return gatherHero({ fiche: { title: 'T', facts: [], scenes: [{ template: 'quote', factIds: [] }] }, entities: [{ name: 'Erevan', qid: 'Q1953' }], wants: [true], date: '2026-11-30', ask: async () => [, '{}', '{"S0":[0,1]}', vision][++n], download: async () => Buffer.from('x'), shrink: async (b) => b, fetchImpl, sleep: async () => {} })
+    return gatherHero({ fiche: { title: 'T', facts: [], scenes: [{ template: 'quote', factIds: [] }] }, entities: [{ name: 'Erevan', qid: 'Q1953' }], wants: [true], date: '2026-11-30', ask: async () => ['{}', '{"S0":[0,1]}', vision][n++], download: async () => Buffer.from('x'), shrink: async (b) => b, fetchImpl, sleep: async () => {} })
   }
   const r = await run('{"V0":{"note":3},"V1":{"note":8,"x":70,"y":140}}')
   assert.deepEqual(r.hero[0].map((h) => [h.title, h.x, h.y]), [['File:B.jpg', 70, 100]])

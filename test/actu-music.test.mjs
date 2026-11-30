@@ -27,7 +27,7 @@ test('trois sujets politiques : trois pistes différentes', () => {
   assert.equal(new Set(taken).size, 3)
 })
 test('la moins récemment utilisée d’abord ; une piste non Pixabay est écartée', () => {
-  assert.equal(pickMusic({ theme: 'politique', tracks: TRACKS, usage: { atlas: '2026-11-30', whispers: '2026-11-29', echoes: '2026-11-30' } }).key, 'whispers')
-  const tracks = { ...TRACKS, atlas: { ...TRACKS.atlas, license: 'CC BY-SA 4.0' } }
-  assert.equal(pickMusic({ theme: 'politique', tracks }).key, 'echoes')
+  assert.equal(pickMusic({ theme: 'politique', tracks: TRACKS, usage: { news: '2026-11-30', atlas: '2026-11-30', echoes: '2026-11-29' } }).key, 'echoes')
+  const tracks = { ...TRACKS, news: { ...TRACKS.news, license: 'CC BY-SA 4.0' } }
+  assert.equal(pickMusic({ theme: 'politique', tracks }).key, 'atlas')
 })

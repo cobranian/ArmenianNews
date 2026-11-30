@@ -18,7 +18,9 @@ import { gatherHero } from './lib/actu-hero.mjs'
 import { pickMusic } from './lib/actu-music.mjs'
 import { pickArchive, fetchArchive } from './lib/actu-archive.mjs'
 import { shrinkJpeg, toMp4 } from './lib/actu-ffmpeg.mjs'
-import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
+import { LANG_NAME, scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
+import { polish, styleProblems } from './lib/actu-narration.mjs'
+import { chartFor } from './lib/actu-chart.mjs'
 import { withFeedback } from './lib/actu-feedback.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
 import { downloadImage } from './lib/culture-sources.mjs'
@@ -256,8 +258,16 @@ async function doTopic(topic) {
       let probs = []
       for (let essai = 0; essai < 3; essai++) {
         script = parseScript(await ask(withFeedback(scriptPrompt(fiche, places, lang), probs), 0.4), fiche, lang)
-        probs = script ? checkScript(script, fiche, places, lang) : ['réponse illisible']
+        probs = script ? [...checkScript(script, fiche, places, lang), ...styleProblems(script, lang)] : ['réponse illisible']
         if (!probs.length) break
+      }
+      // Le style seul ne refuse pas un sujet : les faits, si.
+      if (script) probs = checkScript(script, fiche, places, lang)
+      // Relecture à l'oreille, puis chaque phrase confrontée aux faits : un texte infidèle est refusé.
+      if (!probs.length) {
+        const r = await polish({ fiche, script, lang, langName: LANG_NAME[lang] ?? lang, ask, parse: t => parseScript(t, fiche, lang), check: x => checkScript(x, fiche, places, lang), withFeedback })
+        script = r.script
+        probs = r.problems
       }
       if (probs.length) refuse(lang, topic.key, probs.slice(0, 4).join(' ; '))
       else scripts[lang] = script
@@ -277,7 +287,7 @@ async function doTopic(topic) {
   for (const [src, buf] of archiveFiles) await writeFile(path.join(dir, src), buf)
   await writeFile(
     path.join(dir, 'fiche.json'),
-    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, hero, archive, backdrops, ...(music ? { music } : {}) }, null, 2) + '\n',
+    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, hero, charts: fiche.scenes.map(s => chartFor(s, fiche.facts)), archive, backdrops, ...(music ? { music } : {}) }, null, 2) + '\n',
   )
   for (const f of backdrops) if (f) taken.add(f)
   if (music) {
