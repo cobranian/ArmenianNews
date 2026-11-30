@@ -39,7 +39,7 @@ export function scriptPrompt(fiche, places, lang) {
   const scenes = fiche.scenes
     .map((sc, i) => {
       const faits = (sc.factIds ?? []).map(id => fiche.facts.find(f => f.id === id)?.text).filter(Boolean).join(' / ')
-      const detail = [sc.value && `valeur ${sc.value}`, sc.values && `valeurs ${sc.values.join(' | ')}`, sc.places && `lieux ${sc.places.join(', ')}`]
+      const detail = [sc.value && `valeur ${sc.value}`, sc.values && `valeurs ${sc.values.join(' | ')}`, sc.places && `lieux ${sc.places.join(', ')}`, sc.person && `personne ${sc.person}, à nommer dans la phrase dite`]
         .filter(Boolean)
         .join(' ; ')
       const q = sc.template === 'quote' ? (quoteEtrangere(sc, fiche, lang) ? ' [quoteText à écrire]' : ' [quoteText vide]') : ''

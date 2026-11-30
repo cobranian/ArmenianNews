@@ -240,3 +240,33 @@ test('quote : 1 fait passe, 2 faits refusés, jamais en 1re scène, faits avec l
   casse(g => { g.scenes[5] = { template: 'quote', factIds: ['f5'], places: ['Achtarak'] } }, /scène 6.*quote.*sans valeur/)
   casse(g => { g.scenes[0] = { template: 'quote', factIds: ['f1'] } }, /1re scène/)
 })
+
+// Portrait : la photo libre (Commons) d'une personne nommée par un fait cité ; jamais l'accroche.
+const avecPortrait = f => {
+  f.facts[4].text = "Le Contrat civil de Nikol Pachinian n'a pas de concurrent à Achtarak."
+  f.people = [{ name: 'Nikol Pachinian' }]
+  f.scenes.push({ template: 'portrait', factIds: ['f5', 'f1'], person: 'Nikol Pachinian' })
+}
+test('portrait : gabarit connu, personne listée et nommée par un fait cité', () => {
+  assert.ok(TEMPLATES.includes('portrait'))
+  const f = valide()
+  avecPortrait(f)
+  const r = parse(f)
+  assert.deepEqual(r.problems, [])
+  assert.deepEqual(r.fiche.people, [{ name: 'Nikol Pachinian' }])
+  assert.equal(r.fiche.scenes.at(-1).person, 'Nikol Pachinian')
+})
+test('portrait : personne absente de people', () => casse(f => { avecPortrait(f); f.people = [] }, /portrait.*absente de people/))
+test('portrait : personne qu’aucun fait cité ne nomme', () => casse(f => { avecPortrait(f); f.scenes.at(-1).factIds = ['f1'] }, /portrait.*aucun fait cité/))
+test('portrait : jamais en 1re scène', () => casse(f => { avecPortrait(f); f.scenes.unshift(f.scenes.pop()) }, /1re scène|accroche/))
+test('portrait : sans valeur ni lieu', () => casse(f => { avecPortrait(f); f.scenes.at(-1).places = ['Achtarak'] }, /portrait.*sans valeur ni lieu/))
+test('fichePrompt mentionne people et le gabarit portrait', () => {
+  const p = fichePrompt(topic)[0].content
+  assert.match(p, /« people »/)
+  assert.match(p, /portrait/)
+})
+test('portrait : 3 dans une fiche, refusé', () =>
+  casse(f => {
+    avecPortrait(f)
+    f.scenes.push({ template: 'portrait', factIds: ['f5', 'f2'], person: 'Nikol Pachinian' }, { template: 'portrait', factIds: ['f5', 'f3'], person: 'Nikol Pachinian' })
+  }, /3 portraits/))

@@ -384,3 +384,57 @@ test('chaîne parseFiche → applyPlaces → scenePhotoCounts → placeScenes �
   const g = applyPlaces({ ...fiche, scenes: fiche.scenes.map((s, i) => (i === 2 ? { ...s, places: ['Inconnu'] } : s)) }, places)
   assert.equal(g.fiche.scenes.length, 4)
 })
+
+// Portraits : une personne = un être humain (P31 Q5) au libellé exact, unique, avec une image (P18).
+test('resolvePerson : humain unique au libellé exact → qid + image ; homonymes, non-humain ou sans image → null', async () => {
+  const { resolvePerson } = await import('../scripts/lib/actu-enrich.mjs')
+  const human = (id, fr, img) => ({ id, labels: lab({ fr, en: fr }), descriptions: {}, claims: { P31: item('Q5'), ...(img ? { P18: claim(img) } : {}) } })
+  const ents = {
+    Q1: human('Q1', 'Nikol Pachinian', 'Pashinyan 2024.jpg'),
+    Q2: { id: 'Q2', labels: lab({ fr: 'Nikol Pachinian' }), descriptions: {}, claims: { P31: item('Q5398426'), P18: claim('Serie.jpg') } }, // une série, pas un humain
+    Q3: human('Q3', 'Jean Dupont', 'A.jpg'),
+    Q4: human('Q4', 'Jean Dupont', 'B.jpg'),
+    Q5: human('Q5', 'Sans Image', null),
+    Q6: human('Q6', 'Nikol Pachinian Junior', 'J.jpg'),
+  }
+  const search = { 'Nikol Pachinian': ['Q2', 'Q6', 'Q1'], 'Jean Dupont': ['Q3', 'Q4'], 'Sans Image': ['Q5'] }
+  const f = async (url) => {
+    const p = new URL(String(url)).searchParams
+    if (p.get('action') === 'wbsearchentities') return json({ search: (p.get('language') === 'fr' ? search[p.get('search')] ?? [] : []).map((id) => ({ id })) })
+    return json({ entities: Object.fromEntries(p.get('ids').split('|').map((i) => [i, ents[i]])) })
+  }
+  const p = await resolvePerson({ name: 'Nikol Pachinian' }, f, { sleep })
+  assert.equal(p.qid, 'Q1')
+  assert.equal(p.image, 'Pashinyan 2024.jpg')
+  assert.equal(await resolvePerson({ name: 'Jean Dupont' }, f, { sleep }), null)
+  assert.equal(await resolvePerson({ name: 'Sans Image' }, f, { sleep }), null)
+  assert.equal(await resolvePerson({ name: 'Personne' }, f, { sleep }), null)
+})
+
+test('scenePhotoCounts : un portrait compte sa photo (1 au plus)', async () => {
+  const { scenePhotoCounts } = await import('../scripts/lib/actu-enrich.mjs')
+  const f = {
+    photos: [{ place: 'Nikol Pachinian', src: 'photos/1.jpg', author: 'Al', license: 'CC BY 4.0' }],
+    scenes: [{ template: 'keyNumber' }, { template: 'portrait', person: 'Nikol Pachinian' }, { template: 'portrait', person: 'Inconnu' }],
+  }
+  assert.deepEqual(scenePhotoCounts(f), [0, 1, 0])
+})
+
+// Homonymes : la personnalité de l'actualité l'emporte seulement si elle écrase les autres (pages Wikipédia).
+test('resolvePerson : homonymes départagés par une notoriété écrasante, jamais de justesse', async () => {
+  const { resolvePerson } = await import('../scripts/lib/actu-enrich.mjs')
+  const links = (n) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`w${i}wiki`, { title: 'x' }]))
+  const h = (id, n, img = `${id}.jpg`) => ({ id, labels: lab({ fr: 'Pedro Sánchez' }), sitelinks: links(n), claims: { P31: item('Q5'), P18: claim(img) } })
+  const run = async (list) => {
+    const ents = Object.fromEntries(list.map((e) => [e.id, e]))
+    const f = async (url) => {
+      const p = new URL(String(url)).searchParams
+      if (p.get('action') === 'wbsearchentities') return json({ search: p.get('language') === 'fr' ? list.map((e) => ({ id: e.id })) : [] })
+      return json({ entities: Object.fromEntries(p.get('ids').split('|').map((i) => [i, ents[i]])) })
+    }
+    return resolvePerson({ name: 'Pedro Sánchez' }, f, { sleep })
+  }
+  assert.equal((await run([h('Q10', 5), h('Q11', 103), h('Q12', 1)])).qid, 'Q11')
+  assert.equal(await run([h('Q10', 40), h('Q11', 103)]), null) // pas assez d'écart
+  assert.equal(await run([h('Q10', 2), h('Q11', 12)]), null) // trop peu connue pour trancher
+})

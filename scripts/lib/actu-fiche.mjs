@@ -4,7 +4,7 @@
 // chaque nombre affiché dans les faits. Toutes les anomalies sont rendues (en français), pas la première.
 import { numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 
-export const TEMPLATES = ['keyNumber', 'map', 'photos', 'tally', 'compare', 'locator', 'quote']
+export const TEMPLATES = ['keyNumber', 'map', 'photos', 'tally', 'compare', 'locator', 'quote', 'portrait']
 
 // Le thème visuel du sujet : liste fermée, dans cet ordre.
 export const THEMES = ['politique', 'diplomatie', 'securite', 'societe', 'economie', 'culture', 'sport', 'sante', 'meteo', 'sciences', 'elections', 'diaspora']
@@ -49,12 +49,14 @@ const EXEMPLE = {
     },
   ],
   places: [{ name: 'Achtarak', province: 'Aragatsotn' }],
+  people: [{ name: 'Nikol Pachinian' }],
   scenes: [
     { template: 'keyNumber', factIds: ['f1'], value: '233 494' },
     { template: 'map', factIds: ['f2'], places: ['Achtarak'], bubbles: [{ place: 'Achtarak', value: '49 000' }] },
     { template: 'photos', factIds: ['f5'], places: ['Achtarak'] },
     { template: 'tally', factIds: ['f3'], values: ['10', '2'] },
     { template: 'compare', factIds: ['f2', 'f4'], values: ['49 000', '73'], places: ['Achtarak', 'Metsadzor'] },
+    { template: 'portrait', factIds: ['f6'], person: 'Nikol Pachinian' },
   ],
 }
 
@@ -76,6 +78,8 @@ export function fichePrompt(topic) {
         '- Chaque scène cite au moins un fait (factIds). Chaque « value » / « values » / « bubbles[].value » est un nombre présent dans les faits cités ; « places » ne contient que des noms de « places ». tally : 2 ou 3 values ; compare : exactement 2.\n' +
         "- tally et compare : toutes les « values » viennent d'UN SEUL et même fait cité (des grandeurs comparables, mesurées ensemble).\n" +
         '- Deux scènes ne citent jamais le même ensemble de factIds, et deux scènes du même gabarit ne montrent jamais les mêmes valeurs.\n' +
+        "- « people » : personnes nommées dans tes faits français, nom complet tel qu'écrit (« Nikol Pachinian »), jamais un titre seul (« le Premier ministre »).\n" +
+        "- Gabarit portrait : la photo d'UNE personne de « people » (« person »), qu'un des faits cités nomme ; sans « value », « values » ni « places » ; jamais en 1re scène ; 2 au plus par fiche.\n" +
         "- Gabarit quote (« d'après la source ») : cite EXACTEMENT 1 fait, sans « value », « values » ni « places » ; jamais en 1re scène ; à réserver à un propos ou une formulation de la source qui vaut d'être montrée.\n" +
         '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
         `- « theme » : un seul parmi ${THEMES.join(', ')} : le thème visuel du sujet.
@@ -193,6 +197,11 @@ export function parseFiche(reply, topic) {
       return o
     })
   const placeNames = new Set(places.map(p => p.name))
+  const people = arr(data.people)
+    .filter(p => str(p?.name).trim())
+    .map(p => ({ name: p.name.trim() }))
+  const personNames = new Set(people.map(p => p.name))
+  const factText = new Map(facts.map(f => [f.id, f.text]))
 
   const withSignal = facts.filter(f => {
     if (numbersIn(f.text).size) return true
@@ -274,9 +283,19 @@ export function parseFiche(reply, topic) {
       if (new Set(ids).size !== 1) problems.push(`${label} : quote cite exactement 1 fait (${new Set(ids).size})`)
       if (sc.value !== undefined || sc.values !== undefined || sc.bubbles !== undefined || arr(sc.places).length) problems.push(`${label} : quote est sans valeur ni lieu`)
     }
+    if (sc.template === 'portrait') {
+      const who = str(sc.person).trim()
+      if (!who) problems.push(`${label} : portrait sans « person »`)
+      else if (!personNames.has(who)) problems.push(`${label} : portrait, personne « ${who} » absente de people`)
+      else if (!ids.some(id => mentions(factText.get(id) ?? '', who))) problems.push(`${label} : portrait, « ${who} » n'est nommée par aucun fait cité`)
+      if (sc.value !== undefined || sc.values !== undefined || sc.bubbles !== undefined || arr(sc.places).length) problems.push(`${label} : portrait est sans valeur ni lieu`)
+    }
     if (sc.template === 'locator' && (arr(sc.places).length < 1 || arr(sc.places).length > 3)) problems.push(`${label} : locator demande de 1 à 3 lieux (${arr(sc.places).length})`)
     if (sc.places) checkPlaces(label, sc.places)
   })
+
+  const nPortraits = scenes.filter(sc => sc?.template === 'portrait').length
+  if (nPortraits > 2) problems.push(`${nPortraits} portraits (2 au plus)`)
 
   if (problems.length) return { fiche: null, problems }
   return {
@@ -290,6 +309,7 @@ export function parseFiche(reply, topic) {
       articleUrls: topic.articles.map(a => a.url).filter(Boolean),
       facts,
       places,
+      people,
       scenes: outScenes,
     },
     problems: [],

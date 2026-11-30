@@ -77,3 +77,9 @@ test('recordUsage écrase la date, sans muter', () => {
   assert.deepEqual(n, { a: '2026-11-29', b: '2026-11-29' })
   assert.deepEqual(u, { a: '2026-11-01' })
 })
+
+test('wantsBackdrop : un portrait sans photo prend un fond, avec photo non', async () => {
+  const { wantsBackdrop } = await import('../scripts/lib/actu-backdrops.mjs')
+  assert.equal(wantsBackdrop({ template: 'portrait' }, 0), true)
+  assert.equal(wantsBackdrop({ template: 'portrait' }, 1), false)
+})

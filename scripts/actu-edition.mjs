@@ -13,12 +13,14 @@ import { fileURLToPath } from 'node:url'
 import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, usedToday, withoutUsed } from './lib/actu-topics.mjs'
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
 import { pickBackdrops, recordUsage } from './lib/actu-backdrops.mjs'
-import { resolvePlace, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { resolvePlace, resolvePerson, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
 import { downloadImage } from './lib/culture-sources.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+// Un portrait est montré dans une carte de 960 px rendue aux 2/3 : 500 px de large suffisent (Pachinian : 506).
+const PORTRAIT_MIN_WIDTH = 500
 try {
   process.loadEnvFile(path.join(root, '.env'))
 } catch {
@@ -150,6 +152,19 @@ async function doTopic(topic) {
     found = await photosFor(photoPlaces, fetch, { max: 4 })
   } catch (e) {
     console.log(`  (photos ${topic.key} : ${errMsg(e)})`)
+  }
+  // 3 (suite). portraits : la photo Commons de chaque personne d'une scène « portrait » (rangée sous son nom).
+  for (const who of [...new Set(fiche.scenes.filter(s => s.template === 'portrait').map(s => s.person))]) {
+    try {
+      const person = await resolvePerson({ name: who }, fetch)
+      if (!person) {
+        console.log(`  (portrait non résolu : ${who})`)
+        continue
+      }
+      found.push(...(await photosFor([person], fetch, { max: 1, minWidth: PORTRAIT_MIN_WIDTH })))
+    } catch (e) {
+      console.log(`  (portrait ${who} : ${errMsg(e)})`)
+    }
   }
   for (const ph of found) {
     try {

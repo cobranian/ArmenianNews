@@ -26,6 +26,7 @@ export function wantsBackdrop(scene, photoCount) {
     case 'quote':
       return true
     case 'photos':
+    case 'portrait':
       return photoCount === 0
     default:
       return false

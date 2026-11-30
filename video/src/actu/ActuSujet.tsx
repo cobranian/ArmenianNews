@@ -44,6 +44,8 @@ const SceneBody: React.FC<{ index: number; props: Required<ActuProps>; start: nu
       return <Quote {...common} scene={scene} />
     case 'photos':
       return <Photos {...common} scene={scene} />
+    case 'portrait': // la photo d'une personne : une carte photo, rangée sous son nom (fiche.photos[].place)
+      return <Photos {...common} scene={{ template: 'photos', places: [scene.person], factIds: scene.factIds }} />
     case 'tally':
       return <Tally {...common} scene={scene} />
     case 'compare':
@@ -70,7 +72,7 @@ export const ActuSujet: React.FC<ActuProps> = (props) => {
   const total = totalFrames(words)
   const end = (i: number) => starts[i + 1] ?? total
   const full = props as Required<ActuProps>
-  const photosUsed = fiche.scenes.flatMap((s) => (s.template === 'photos' ? scenePhotos(fiche, s.places) : []))
+  const photosUsed = fiche.scenes.flatMap((s) => (s.template === 'photos' ? scenePhotos(fiche, s.places) : s.template === 'portrait' ? scenePhotos(fiche, [s.person]) : []))
   const showBackdrops = Boolean(fiche.backdrops?.some(Boolean)) && !props.noBackdrops
   const credits = creditLines(fiche, photosUsed, showBackdrops)
   // Fond : basalte, halo abricot qui dérive lentement.

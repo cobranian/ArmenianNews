@@ -274,7 +274,8 @@ const MIN_WIDTH = 800
 const MIME = /^image\/(jpeg|png|webp)$/
 
 // `max` : le plafond de titres envoyés à Commons (50 au plus par requête).
-export async function fetchCommonsCandidates({ files = [], search = '', limit = 3, max = 15 } = {}, fetchImpl = fetch) {
+// `minWidth` : largeur minimale (800 par défaut ; un portrait, montré plus petit, se contente de moins).
+export async function fetchCommonsCandidates({ files = [], search = '', limit = 3, max = 15, minWidth = MIN_WIDTH } = {}, fetchImpl = fetch) {
   const titles = files.filter(Boolean).map((f) => (f.startsWith('File:') ? f : `File:${f}`))
   if (search) {
     const j = await getJson(
@@ -311,7 +312,7 @@ export async function fetchCommonsCandidates({ files = [], search = '', limit = 
         commonsUrl: i?.descriptionurl,
       }
     })
-    .filter((c) => c.thumbUrl && c.commonsUrl && c.author && isFreeLicense(c.license) && MIME.test(c.mime ?? '') && c.width >= MIN_WIDTH)
+    .filter((c) => c.thumbUrl && c.commonsUrl && c.author && isFreeLicense(c.license) && MIME.test(c.mime ?? '') && c.width >= minWidth)
     .sort((a, b) => (rank.get(a.file) ?? 99) - (rank.get(b.file) ?? 99))
     .slice(0, limit)
 }

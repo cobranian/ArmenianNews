@@ -120,13 +120,43 @@ export async function resolvePlace({ name, province, country } = {}, fetchImpl =
   return null
 }
 
-export async function photosFor(places, fetchImpl = fetch, { max = 4, sleep } = {}) {
+// Une personne de la fiche → son image Commons (P18). Un mauvais visage est pire que pas de visage :
+// seul un être humain (P31 Q5) dont le libellé est EXACTEMENT le nom, et qui est le seul dans ce cas, est retenu.
+const HUMAN = 'Q5'
+const FAME_MIN = 20 // pages Wikipédia au moins pour départager des homonymes
+const FAME_RATIO = 5 // … et 5 fois plus que l'homonyme suivant
+export async function resolvePerson({ name } = {}, fetchImpl = fetch, { sleep } = {}) {
+  const pace = paced(sleep)
+  for (const language of SEARCH_LANGS) {
+    const s = await pace(() =>
+      getJson(api('www.wikidata.org', { action: 'wbsearchentities', search: name, language, uselang: language, type: 'item', limit: '7' }), fetchImpl),
+    )
+    const ids = (s?.search ?? []).map((r) => r.id)
+    if (!ids.length) continue
+    const ents = await getEntities(ids, 'labels|claims|sitelinks', LANGS, pace, fetchImpl)
+    const fame = (e) => Object.keys(e?.sitelinks ?? {}).length
+    const exact = ids
+      .map((id) => ents[id])
+      .filter((e) => claimIds(e, 'P31').includes(HUMAN) && Object.values(e?.labels ?? {}).some((l) => fold(l.value) === fold(name)))
+      .sort((a, b) => fame(b) - fame(a))
+    if (!exact.length) continue
+    // Homonymes : la personnalité de l'actualité (Pedro Sánchez : 103 Wikipédias, les autres 5 au plus) ne
+    // l'emporte que si elle écrase la suivante ; sinon aucun choix au hasard.
+    if (exact.length > 1 && !(fame(exact[0]) >= FAME_MIN && fame(exact[0]) >= FAME_RATIO * fame(exact[1]))) return null
+    const e = exact[0]
+    const image = ranked(e, 'P18').map((c) => c.mainsnak?.datavalue?.value).find(Boolean)
+    return image ? { name, qid: e.id, image } : null
+  }
+  return null
+}
+
+export async function photosFor(places, fetchImpl = fetch, { max = 4, sleep, minWidth } = {}) {
   const pace = paced(sleep)
   const out = []
   for (const p of places) {
     if (out.length >= max) break
     if (!p.image || p.isCountry) continue // un pays : la scène montre son nom, pas une photo
-    const found = await pace(() => fetchCommonsCandidates({ files: [p.image], limit: 3 }, fetchImpl))
+    const found = await pace(() => fetchCommonsCandidates({ files: [p.image], limit: 3, ...(minWidth ? { minWidth } : {}) }, fetchImpl))
     const c = found.find((x) => !/^see above/i.test(x.author) && !/collage/i.test(x.file))
     if (c) out.push({ place: p.name, file: c.file, thumbUrl: c.thumbUrl, author: c.author, license: c.license, commonsUrl: c.commonsUrl })
   }
@@ -189,8 +219,8 @@ const outsideFirst = (names, inside) => {
 // scenePhotos) — src, auteur et licence non vides, 4 au plus, dans l'ordre des lieux.
 export function scenePhotoCounts(fiche) {
   return fiche.scenes.map((s) => {
-    if (s.template !== 'photos') return 0
-    const shown = (s.places ?? []).filter((p) => (fiche.photos ?? []).some((x) => x.place === p && x.src && x.author?.trim() && x.license?.trim()))
+    if (s.template !== 'photos' && s.template !== 'portrait') return 0
+    const shown = (s.template === 'portrait' ? [s.person] : s.places ?? []).filter((p) => (fiche.photos ?? []).some((x) => x.place === p && x.src && x.author?.trim() && x.license?.trim()))
     return Math.min(4, shown.length)
   })
 }

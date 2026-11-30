@@ -13,6 +13,7 @@ export type FicheScene =
   | { template: 'photos'; places: string[]; factIds?: string[] }
   | { template: 'locator'; places: string[]; factIds?: string[] }
   | { template: 'quote'; factIds?: string[] }
+  | { template: 'portrait'; person: string; factIds?: string[] }
   | { template: 'tally'; values: string[]; factIds?: string[] }
   | { template: 'compare'; values: string[]; places?: string[]; factIds?: string[] }
 export type Fiche = {
