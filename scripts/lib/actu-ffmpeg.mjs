@@ -25,3 +25,17 @@ export async function toMp4(raw, sec) {
     await rm(dir, { recursive: true, force: true })
   }
 }
+
+/** Image réduite à 512 px de large (JPEG), pour le contrôle visuel ; null si illisible. */
+export async function shrinkJpeg(buffer) {
+  const dir = await mkdtemp(path.join(tmpdir(), 'actu-vision-'))
+  try {
+    await writeFile(path.join(dir, 'in'), buffer)
+    await run('ffmpeg', ['-v', 'error', '-y', '-i', path.join(dir, 'in'), '-vf', 'scale=512:-2', '-frames:v', '1', '-q:v', '6', path.join(dir, 'out.jpg')], { timeout: 60000 })
+    return await readFile(path.join(dir, 'out.jpg'))
+  } catch {
+    return null
+  } finally {
+    await rm(dir, { recursive: true, force: true })
+  }
+}

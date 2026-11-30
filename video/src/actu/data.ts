@@ -30,7 +30,7 @@ export type Fiche = {
   places?: Place[]
   photos?: FichePhoto[]
   /** Photos d'archive nettes en haut de la scène (1 ou 2, chemins sous le dossier du sujet), ou null. */
-  hero?: ({ src: string; tall?: boolean; name: string; year?: number; author: string; license: string }[] | null)[]
+  hero?: ({ src: string; tall?: boolean; x?: number; y?: number; name: string; year?: number; author: string; license: string }[] | null)[]
   /** La piste du sujet (scripts/lib/actu-music.mjs) ; absente : Atlas • Armenia. */
   music?: { key: string; file: string; title: string; author: string; license: string }
   /** Une image d'archive (photo ou vidéo Commons, chemin sous le dossier du sujet) par scène, ou null. */

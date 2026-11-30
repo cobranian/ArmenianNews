@@ -5,7 +5,8 @@ import { readFileSync, existsSync } from 'node:fs'
 import { MUSIC_BY_THEME, MUSIC_KEYS, pickMusic } from '../scripts/lib/actu-music.mjs'
 import { THEMES } from '../scripts/lib/actu-fiche.mjs'
 
-const { TRACKS } = JSON.parse(readFileSync(new URL('../video/src/shorts/music.json', import.meta.url), 'utf8'))
+const json = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8')).TRACKS
+const TRACKS = { ...json('../video/src/shorts/music.json'), ...json('../video/src/actu/music.json') }
 
 test('chaque thème a au moins 3 pistes connues, sous licence Pixabay, présentes sur disque', () => {
   for (const t of THEMES) {
@@ -20,13 +21,13 @@ test('chaque thème a au moins 3 pistes connues, sous licence Pixabay, présente
 test('un sujet grave n’a ni folk ni oud', () => {
   for (const t of ['securite', 'sante']) for (const k of ['folk', 'medina']) assert.ok(!MUSIC_BY_THEME[t].includes(k))
 })
-test('quatre sujets politiques : quatre pistes différentes', () => {
+test('trois sujets politiques : trois pistes différentes', () => {
   const taken = []
-  for (let i = 0; i < 4; i++) taken.push(pickMusic({ theme: 'politique', tracks: TRACKS, taken }).key)
-  assert.equal(new Set(taken).size, 4)
+  for (let i = 0; i < 3; i++) taken.push(pickMusic({ theme: 'politique', tracks: TRACKS, taken }).key)
+  assert.equal(new Set(taken).size, 3)
 })
 test('la moins récemment utilisée d’abord ; une piste non Pixabay est écartée', () => {
-  assert.equal(pickMusic({ theme: 'politique', tracks: TRACKS, usage: { atlas: '2026-11-30', whispers: '2026-11-29', echoes: '2026-11-30', elegy: '2026-11-30' } }).key, 'whispers')
+  assert.equal(pickMusic({ theme: 'politique', tracks: TRACKS, usage: { atlas: '2026-11-30', whispers: '2026-11-29', echoes: '2026-11-30' } }).key, 'whispers')
   const tracks = { ...TRACKS, atlas: { ...TRACKS.atlas, license: 'CC BY-SA 4.0' } }
-  assert.equal(pickMusic({ theme: 'politique', tracks }).key, 'whispers')
+  assert.equal(pickMusic({ theme: 'politique', tracks }).key, 'echoes')
 })

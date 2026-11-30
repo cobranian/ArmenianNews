@@ -17,7 +17,7 @@ import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyP
 import { gatherHero } from './lib/actu-hero.mjs'
 import { pickMusic } from './lib/actu-music.mjs'
 import { pickArchive, fetchArchive } from './lib/actu-archive.mjs'
-import { toMp4 } from './lib/actu-ffmpeg.mjs'
+import { shrinkJpeg, toMp4 } from './lib/actu-ffmpeg.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { withFeedback } from './lib/actu-feedback.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
@@ -112,7 +112,8 @@ for (const t of topics) {
 if (dry) process.exit(0)
 
 // La musique tourne entre les sujets et d'un jour à l'autre (même règle que les fonds).
-const { TRACKS: tracks } = JSON.parse(await readFile(path.join(root, 'video/src/shorts/music.json'), 'utf-8'))
+const tracksOf = async f => JSON.parse(await readFile(path.join(root, f), 'utf-8')).TRACKS
+const tracks = { ...(await tracksOf('video/src/shorts/music.json')), ...(await tracksOf('video/src/actu/music.json')) }
 const musicFile = path.join(root, 'video/public/actu-data/music-usage.json')
 const heroTaken = new Set(entries.flatMap(e => e?.fiche?.hero ?? []).flatMap(h => h ?? []).map(h => h.title).filter(Boolean))
 const musicTaken = entries.map(e => e?.fiche?.music?.key).filter(Boolean)
@@ -222,7 +223,7 @@ async function doTopic(topic) {
       ...entities.map(e => ({ name: e.name, qid: e.qid, human: people.has(e.name) })),
       ...places.map(p => ({ name: p.name, qid: p.qid, isCountry: p.isCountry, en: p.labels?.en, armenia: p.iso3 === 'ARM' })),
     ]
-    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage, taken: heroTaken }))
+    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage, shrink: shrinkJpeg, taken: heroTaken }))
   } catch (e) {
     console.log(`  (photos d'archive ${topic.key} : ${errMsg(e)})`)
   }
