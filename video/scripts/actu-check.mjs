@@ -65,7 +65,10 @@ export function subjectProblems(dir, lang) {
   }
 }
 
-/** Fichiers de `fiche.backdrops` absents du disque (chemins relatifs à public/). Vide = tout est là. */
-export function missingBackdrops(fiche, publicDir) {
-  return (fiche?.backdrops ?? []).filter((f) => f && !existsSync(join(publicDir, f)))
+/** Fichiers de `fiche.backdrops` (sous public/) et `fiche.archive` (sous le dossier du sujet) absents du disque. Vide = tout est là. */
+export function missingBackdrops(fiche, publicDir, subjectDir) {
+  return [
+    ...(fiche?.backdrops ?? []).filter((f) => f && !existsSync(join(publicDir, f))),
+    ...(subjectDir ? (fiche?.archive ?? []).filter((a) => a && !existsSync(join(subjectDir, a.src))).map((a) => a.src) : []),
+  ]
 }

@@ -1,0 +1,27 @@
+// Conversion locale d'une vidéo d'archive en mp4 (ffmpeg du poste ; jamais en CI pour l'instant).
+import { execFile } from 'node:child_process'
+import { promisify } from 'node:util'
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import path from 'node:path'
+
+const run = promisify(execFile)
+
+/** Vidéo brute (webm, ogv, mp4) → { buffer, durationSec } en mp4 720 px de large, sans son, `sec` secondes au plus. */
+export async function toMp4(raw, sec) {
+  const dir = await mkdtemp(path.join(tmpdir(), 'actu-archive-'))
+  const input = path.join(dir, 'in')
+  const output = path.join(dir, 'out.mp4')
+  try {
+    await writeFile(input, raw)
+    await run('ffmpeg', ['-v', 'error', '-y', '-t', String(sec), '-i', input, '-an', '-vf', 'scale=720:-2', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-pix_fmt', 'yuv420p', output], { timeout: 300000 })
+    const { stdout } = await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', output])
+    const durationSec = Number(stdout.trim())
+    if (!(durationSec > 1)) return null
+    return { buffer: await readFile(output), durationSec }
+  } catch {
+    return null
+  } finally {
+    await rm(dir, { recursive: true, force: true })
+  }
+}

@@ -39,7 +39,7 @@ export function wantsBackdrop(scene, photoCount) {
  * puis ceux des voisins dans l'ordre, puis toute la banque. `taken` (déjà pris dans l'édition) est évité
  * tant qu'un autre fond existe ; un fond n'est jamais choisi deux fois dans la même vidéo.
  */
-export function pickBackdrops({ scenes, photoCounts = [], theme, bank = [], usage = {}, taken = new Set() }) {
+export function pickBackdrops({ scenes, photoCounts = [], theme, bank = [], usage = {}, taken = new Set(), skip = new Set() }) {
   const chosen = new Set()
   const byOldest = (a, b) => (usage[a.file] ?? '').localeCompare(usage[b.file] ?? '') || a.file.localeCompare(b.file)
   const tiers = [theme, ...(NEIGHBOURS[theme] ?? [])].map((t) => bank.filter((b) => b.theme === t).sort(byOldest))
@@ -52,7 +52,7 @@ export function pickBackdrops({ scenes, photoCounts = [], theme, bank = [], usag
     return null
   }
   return scenes.map((scene, i) => {
-    if (!wantsBackdrop(scene, photoCounts[i] ?? 0)) return null
+    if (skip.has(i) || !wantsBackdrop(scene, photoCounts[i] ?? 0)) return null // skip : une image d'archive l'occupe
     const file = pick(true) ?? pick(false)
     if (file) chosen.add(file)
     return file

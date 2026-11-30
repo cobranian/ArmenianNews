@@ -79,7 +79,7 @@ async function main() {
       const fiche = JSON.parse(readFileSync(join(base, key, 'fiche.json'), 'utf8'))
       const inputProps = { dir: `actu-data/${date}/${key}`, lang, captions: lang === 'hy' ? 'groupe' : 'mot' }
       // Un fond absent ne refuse pas le sujet : il est rendu sans fonds.
-      const gone = missingBackdrops(fiche, join(ROOT, 'public'))
+      const gone = missingBackdrops(fiche, join(ROOT, 'public'), join(base, key))
       if (gone.length) {
         inputProps.noBackdrops = true
         console.log(`✗ fond ${key} : ${gone.length} fichier(s) absent(s)`)

@@ -270,3 +270,18 @@ test('portrait : 3 dans une fiche, refusé', () =>
     avecPortrait(f)
     f.scenes.push({ template: 'portrait', factIds: ['f5', 'f2'], person: 'Nikol Pachinian' }, { template: 'portrait', factIds: ['f5', 'f3'], person: 'Nikol Pachinian' })
   }, /3 portraits/))
+
+// « subjects » : les choses qui illustrent le sujet (institutions, bâtiments…), seulement si un fait les nomme.
+test('subjects : gardés s’ils sont nommés par un fait, 4 au plus, jamais un motif de refus', () => {
+  const f = valide()
+  f.facts[4].text = "Le Contrat civil n'a pas de concurrent à Achtarak, selon la Commission électorale centrale."
+    f.subjects = [{ name: 'Commission électorale centrale (Arménie)', mention: 'Commission électorale centrale' }, { name: 'Assemblée nationale' }, { name: '' }, 'x']
+  const r = parse(f)
+  assert.deepEqual(r.problems, [])
+  assert.deepEqual(r.fiche.subjects, [{ name: 'Commission électorale centrale (Arménie)', mention: 'Commission électorale centrale' }])
+  const g = valide()
+  g.facts[0].text += ' A B C D E'
+  g.subjects = ['A', 'B', 'C', 'D', 'E'].map(name => ({ name }))
+  assert.equal(parse(g).fiche.subjects.length, 4)
+})
+test('fichePrompt mentionne « subjects »', () => assert.match(fichePrompt(topic)[0].content, /« subjects »/))

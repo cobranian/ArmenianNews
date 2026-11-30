@@ -50,6 +50,7 @@ const EXEMPLE = {
   ],
   places: [{ name: 'Achtarak', province: 'Aragatsotn' }],
   people: [{ name: 'Nikol Pachinian' }],
+  subjects: [{ name: 'Assemblée nationale (Arménie)', mention: 'Assemblée nationale' }],
   scenes: [
     { template: 'keyNumber', factIds: ['f1'], value: '233 494' },
     { template: 'map', factIds: ['f2'], places: ['Achtarak'], bubbles: [{ place: 'Achtarak', value: '49 000' }] },
@@ -79,6 +80,7 @@ export function fichePrompt(topic) {
         "- tally et compare : toutes les « values » viennent d'UN SEUL et même fait cité (des grandeurs comparables, mesurées ensemble).\n" +
         '- Deux scènes ne citent jamais le même ensemble de factIds, et deux scènes du même gabarit ne montrent jamais les mêmes valeurs.\n' +
         "- « people » : personnes nommées dans tes faits français, nom complet tel qu'écrit (« Nikol Pachinian »), jamais un titre seul (« le Premier ministre »).\n" +
+        "- « subjects » : 4 au plus, les choses précises qui illustrent le sujet et que tes faits nomment : institution, bâtiment, organisation, entreprise, monument « name » = le titre exact de son article Wikipédia français, sans ambiguïté (« Assemblée nationale (Arménie) », « Bourse de Francfort »), « mention » = la forme employée dans ton fait (« Assemblée nationale », « OTSC ») ; jamais une notion vague (« l'économie »), ni une personne, ni un lieu déjà dans « places ».\n" +
         "- Gabarit portrait : la photo d'UNE personne de « people » (« person »), qu'un des faits cités nomme ; il cite des faits qu'aucune autre scène ne cite (même ensemble de factIds interdit) ; sans « value », « values » ni « places » ; jamais en 1re scène ; 2 au plus par fiche.\n" +
         "- Gabarit quote (« d'après la source ») : cite EXACTEMENT 1 fait, sans « value », « values » ni « places » ; jamais en 1re scène ; à réserver à un propos ou une formulation de la source qui vaut d'être montrée.\n" +
         '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
@@ -104,7 +106,7 @@ function parseJson(reply) {
 
 // Insensible à la casse et aux accents, sur mots entiers (« Armé » n'est pas dans « Arménie »).
 const fold = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
-function mentions(text, name) {
+export function mentions(text, name) {
   const esc = fold(name).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   return new RegExp(`(?<![\\p{L}\\p{N}])${esc}(?![\\p{L}\\p{N}])`, 'u').test(fold(text))
 }
@@ -201,6 +203,12 @@ export function parseFiche(reply, topic) {
     .filter(p => str(p?.name).trim())
     .map(p => ({ name: p.name.trim() }))
   const personNames = new Set(people.map(p => p.name))
+  // Une chose qu'aucun fait ne nomme serait une image hors sujet : écartée sans refuser la fiche.
+  const subjects = arr(data.subjects)
+    .filter(p => str(p?.name).trim())
+    .map(p => ({ name: p.name.trim(), ...(str(p.mention).trim() ? { mention: p.mention.trim() } : {}) }))
+    .filter(p => facts.some(f => mentions(f.text, p.mention ?? p.name)))
+    .slice(0, 4)
   const factText = new Map(facts.map(f => [f.id, f.text]))
 
   const withSignal = facts.filter(f => {
@@ -310,6 +318,7 @@ export function parseFiche(reply, topic) {
       facts,
       places,
       people,
+      subjects,
       scenes: outScenes,
     },
     problems: [],

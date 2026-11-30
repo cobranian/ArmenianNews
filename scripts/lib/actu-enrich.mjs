@@ -113,9 +113,10 @@ export async function resolvePlace({ name, province, country } = {}, fetchImpl =
     const labels = Object.fromEntries(LANGS.map((l) => [l, v(l) ?? v('en') ?? name]))
     const c = chosen.claims.P625[0].mainsnak.datavalue.value
     const image = chosen.claims.P18?.[0]?.mainsnak?.datavalue?.value
+    const video = chosen.claims.P10?.[0]?.mainsnak?.datavalue?.value
     const isCountry = claimIds(chosen, 'P31').some((q) => COUNTRY_CLASSES.includes(q))
     const iso3 = await iso3Of(chosen, isCountry, pace, fetchImpl)
-    return { name, qid: chosen.id, lat: c.latitude, lon: c.longitude, labels, ...(image ? { image } : {}), ...(isCountry ? { isCountry: true } : {}), ...(iso3 ? { iso3 } : {}) }
+    return { name, qid: chosen.id, lat: c.latitude, lon: c.longitude, labels, ...(image ? { image } : {}), ...(video ? { video } : {}), ...(isCountry ? { isCountry: true } : {}), ...(iso3 ? { iso3 } : {}) }
   }
   return null
 }
@@ -129,12 +130,14 @@ export async function resolvePlaceOrCountry(p, fetchImpl = fetch, opts = {}) {
   return c?.isCountry ? c : null
 }
 
-// Une personne de la fiche → son image Commons (P18). Un mauvais visage est pire que pas de visage :
-// seul un être humain (P31 Q5) dont le libellé est EXACTEMENT le nom, et qui est le seul dans ce cas, est retenu.
+// Une personne (humain) ou une chose (institution, bâtiment…) de la fiche → son image (P18) et sa vidéo (P10).
+// Un mauvais visage est pire que pas de visage : le libellé doit être EXACTEMENT le nom (une chose accepte aussi
+// ses alias : « OTSC ») ; des homonymes ne se départagent que si l'un écrase les autres (Pedro Sánchez :
+// 103 Wikipédias, les autres 5 au plus) ; sinon aucun choix au hasard.
 const HUMAN = 'Q5'
 const FAME_MIN = 20 // pages Wikipédia au moins pour départager des homonymes
 const FAME_RATIO = 5 // … et 5 fois plus que l'homonyme suivant
-export async function resolvePerson({ name } = {}, fetchImpl = fetch, { sleep } = {}) {
+async function resolveEntity(name, human, fetchImpl, sleep) {
   const pace = paced(sleep)
   for (const language of SEARCH_LANGS) {
     const s = await pace(() =>
@@ -142,22 +145,27 @@ export async function resolvePerson({ name } = {}, fetchImpl = fetch, { sleep } 
     )
     const ids = (s?.search ?? []).map((r) => r.id)
     if (!ids.length) continue
-    const ents = await getEntities(ids, 'labels|claims|sitelinks', LANGS, pace, fetchImpl)
+    const ents = await getEntities(ids, human ? 'labels|claims|sitelinks' : 'labels|aliases|claims|sitelinks', LANGS, pace, fetchImpl)
     const fame = (e) => Object.keys(e?.sitelinks ?? {}).length
+    const names = (e) => [...Object.values(e?.labels ?? {}), ...(human ? [] : Object.values(e?.aliases ?? {}).flat())].map((l) => fold(l.value))
+    const isHuman = (e) => claimIds(e, 'P31').includes(HUMAN)
+    const isCountry = (e) => claimIds(e, 'P31').some((q) => COUNTRY_CLASSES.includes(q))
     const exact = ids
       .map((id) => ents[id])
-      .filter((e) => claimIds(e, 'P31').includes(HUMAN) && Object.values(e?.labels ?? {}).some((l) => fold(l.value) === fold(name)))
-      .sort((a, b) => fame(b) - fame(a))
+      .filter((e) => e && (human ? isHuman(e) : !isHuman(e) && !isCountry(e)) && names(e).includes(fold(name)))
+      .sort((x, y) => fame(y) - fame(x))
     if (!exact.length) continue
-    // Homonymes : la personnalité de l'actualité (Pedro Sánchez : 103 Wikipédias, les autres 5 au plus) ne
-    // l'emporte que si elle écrase la suivante ; sinon aucun choix au hasard.
     if (exact.length > 1 && !(fame(exact[0]) >= FAME_MIN && fame(exact[0]) >= FAME_RATIO * fame(exact[1]))) return null
     const e = exact[0]
-    const image = ranked(e, 'P18').map((c) => c.mainsnak?.datavalue?.value).find(Boolean)
-    return image ? { name, qid: e.id, image } : null
+    const file = (prop) => ranked(e, prop).map((c) => c.mainsnak?.datavalue?.value).find(Boolean)
+    const image = file('P18')
+    const video = file('P10')
+    return image || video ? { name, qid: e.id, ...(image ? { image } : {}), ...(video ? { video } : {}) } : null
   }
   return null
 }
+export const resolvePerson = ({ name } = {}, fetchImpl = fetch, { sleep } = {}) => resolveEntity(name, true, fetchImpl, sleep)
+export const resolveSubject = ({ name } = {}, fetchImpl = fetch, { sleep } = {}) => resolveEntity(name, false, fetchImpl, sleep)
 
 export async function photosFor(places, fetchImpl = fetch, { max = 4, sleep, minWidth } = {}) {
   const pace = paced(sleep)

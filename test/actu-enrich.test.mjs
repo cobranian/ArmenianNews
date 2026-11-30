@@ -452,3 +452,16 @@ test('resolvePlaceOrCountry : un pays sans « country » est retrouvé comme pay
   assert.equal(u.iso3, 'UKR')
   assert.equal(await resolvePlaceOrCountry({ name: 'Paris' }, f, { sleep }), null)
 })
+
+test('resolveSubject : une chose par son libellé ou son alias, avec image et vidéo ; ni humain ni pays', async () => {
+  const { resolveSubject } = await import('../scripts/lib/actu-enrich.mjs')
+  const ents = {
+    Q1: { id: 'Q1', labels: lab({ fr: 'Organisation du traité de sécurité collective' }), aliases: { fr: [{ language: 'fr', value: 'OTSC' }] }, claims: { P31: item('Q484652'), P18: claim('CSTO summit.jpg'), P10: claim('CSTO.webm') } },
+    Q2: { id: 'Q2', labels: lab({ fr: 'Espagne' }), claims: { P31: item('Q6256'), P18: claim('Spain.jpg') } },
+    Q3: { id: 'Q3', labels: lab({ fr: 'Jean Monnet' }), claims: { P31: item('Q5'), P18: claim('Monnet.jpg') } },
+  }
+  const f = isoFetch(ents, { OTSC: ['Q1'], Espagne: ['Q2'], 'Jean Monnet': ['Q3'] })
+  assert.deepEqual(await resolveSubject({ name: 'OTSC' }, f, { sleep }), { name: 'OTSC', qid: 'Q1', image: 'CSTO summit.jpg', video: 'CSTO.webm' })
+  assert.equal(await resolveSubject({ name: 'Espagne' }, f, { sleep }), null)
+  assert.equal(await resolveSubject({ name: 'Jean Monnet' }, f, { sleep }), null)
+})

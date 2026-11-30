@@ -12,8 +12,10 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, usedToday, withoutUsed } from './lib/actu-topics.mjs'
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
-import { pickBackdrops, recordUsage } from './lib/actu-backdrops.mjs'
-import { resolvePlaceOrCountry, resolvePerson, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { pickBackdrops, recordUsage, wantsBackdrop } from './lib/actu-backdrops.mjs'
+import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { pickArchive, fetchArchive } from './lib/actu-archive.mjs'
+import { toMp4 } from './lib/actu-ffmpeg.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
 import { downloadImage } from './lib/culture-sources.mjs'
@@ -153,14 +155,24 @@ async function doTopic(topic) {
   } catch (e) {
     console.log(`  (photos ${topic.key} : ${errMsg(e)})`)
   }
-  // 3 (suite). portraits : la photo Commons de chaque personne d'une scène « portrait » (rangée sous son nom).
-  for (const who of [...new Set(fiche.scenes.filter(s => s.template === 'portrait').map(s => s.person))]) {
+  // 3 (suite). personnes et choses de la fiche, vérifiées sur Wikidata : portraits, puis images d'archive.
+  const entities = []
+  const wanted = new Set(fiche.scenes.filter(s => s.template === 'portrait').map(s => s.person))
+  const names = [...new Set([...(fiche.people ?? []).map(p => p.name), ...wanted])].slice(0, 6)
+  for (const [name, resolve, mention] of [...names.map(n => [n, resolvePerson]), ...(fiche.subjects ?? []).map(s => [s.name, resolveSubject, s.mention])]) {
     try {
-      const person = await resolvePerson({ name: who }, fetch)
-      if (!person) {
-        console.log(`  (portrait non résolu : ${who})`)
-        continue
-      }
+      const e = await resolve({ name }, fetch)
+      if (e) entities.push(mention ? { ...e, mention } : e)
+      else console.log(`  (non résolu sur Wikidata : ${name})`)
+    } catch (e) {
+      console.log(`  (${name} : ${errMsg(e)})`)
+    }
+  }
+  // portraits : la photo Commons de chaque personne d'une scène « portrait » (rangée sous son nom).
+  for (const who of wanted) {
+    const person = entities.find(e => e.name === who)
+    if (!person?.image) continue
+    try {
       found.push(...(await photosFor([person], fetch, { max: 1, minWidth: PORTRAIT_MIN_WIDTH })))
     } catch (e) {
       console.log(`  (portrait ${who} : ${errMsg(e)})`)
@@ -183,7 +195,33 @@ async function doTopic(topic) {
 
   // 3 ter. fonds illustrés : étape distincte, après les photos (et après toute étape qui change les scènes)
   const theme = themeOf(fiche)
-  const backdrops = pickBackdrops({ scenes: fiche.scenes, photoCounts, theme, bank, usage, taken })
+  // Une vraie image d'abord (archive Commons), le dessin de la banque seulement à défaut.
+  const wants = fiche.scenes.map((s, i) => wantsBackdrop(s, photoCounts[i] ?? 0))
+  const shown = new Set(photos.map(p => p.place)) // déjà en carte photo ou en portrait
+  const pool = [...entities, ...places.filter(p => !p.isCountry && (p.image || p.video))]
+  const archive = []
+  const archiveFiles = []
+  for (const pick of pickArchive({ scenes: fiche.scenes, facts: fiche.facts, entities: pool, wants, shown })) {
+    let got = null
+    if (pick) {
+      try {
+        got = await fetchArchive(pick, { download: downloadImage, toMp4 })
+        if (!got && pick.kind === 'video') {
+          const image = pool.find(e => e.name === pick.name)?.image
+          if (image) got = await fetchArchive({ ...pick, kind: 'image', file: image }, { download: downloadImage })
+        }
+      } catch (e) {
+        console.log(`  (archive ${pick.name} : ${errMsg(e)})`)
+      }
+    }
+    if (got) {
+      const src = `archive/${archiveFiles.length + 1}.${got.ext}`
+      archiveFiles.push([src, got.buffer])
+      archive.push({ kind: got.kind, src, name: pick.name, author: got.author, license: got.license, commonsUrl: got.commonsUrl, ...(got.durationSec ? { durationSec: got.durationSec } : {}) })
+    } else archive.push(null)
+  }
+  const skip = new Set(archive.flatMap((a, i) => (a ? [i] : [])))
+  const backdrops = pickBackdrops({ scenes: fiche.scenes, photoCounts, theme, bank, usage, taken, skip })
 
   // 4. scripts
   const scripts = {}
@@ -207,9 +245,11 @@ async function doTopic(topic) {
   await mkdir(dir, { recursive: true })
   if (buffers.length) await mkdir(path.join(dir, 'photos'), { recursive: true })
   for (const [i, buf] of buffers.entries()) await writeFile(path.join(dir, 'photos', `${i + 1}.jpg`), buf)
+  if (archiveFiles.length) await mkdir(path.join(dir, 'archive'), { recursive: true })
+  for (const [src, buf] of archiveFiles) await writeFile(path.join(dir, src), buf)
   await writeFile(
     path.join(dir, 'fiche.json'),
-    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, backdrops }, null, 2) + '\n',
+    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, archive, backdrops }, null, 2) + '\n',
   )
   for (const f of backdrops) if (f) taken.add(f)
   usage = recordUsage(usage, backdrops, date)
@@ -218,7 +258,7 @@ async function doTopic(topic) {
     await writeFile(path.join(dir, `script.${lang}.json`), JSON.stringify(s, null, 2) + '\n')
     written++
   }
-  console.log(`✓ actu-video : ${topic.key} (${Object.keys(scripts).join(', ')}, ${photos.length} photo(s), ${backdrops.filter(Boolean).length} fond(s))`)
+  console.log(`✓ actu-video : ${topic.key} (${Object.keys(scripts).join(', ')}, ${photos.length} photo(s), ${archive.filter(a => a?.kind === 'video').length} vidéo(s) et ${archive.filter(a => a?.kind === 'image').length} image(s) d'archive, ${backdrops.filter(Boolean).length} dessin(s))`)
 }
 
 console.log(`actu-video : ${written} sujet(s) × langue(s) écrit(s), ${refused} refusé(s)`)

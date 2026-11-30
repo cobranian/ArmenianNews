@@ -16,6 +16,7 @@ export type FicheScene =
   | { template: 'portrait'; person: string; factIds?: string[] }
   | { template: 'tally'; values: string[]; factIds?: string[] }
   | { template: 'compare'; values: string[]; places?: string[]; factIds?: string[] }
+export type FicheArchive = { kind: 'image' | 'video'; src: string; name: string; author: string; license: string; commonsUrl?: string; durationSec?: number }
 export type Fiche = {
   key: string
   rubric?: string
@@ -28,7 +29,9 @@ export type Fiche = {
   facts?: { id: string; text: string; sourceId: string; quote: string; lang?: string }[]
   places?: Place[]
   photos?: FichePhoto[]
-  /** Un fond illustré par scène (chemin sous public/) ou null. */
+  /** Une image d'archive (photo ou vidéo Commons, chemin sous le dossier du sujet) par scène, ou null. */
+  archive?: (FicheArchive | null)[]
+  /** Un fond illustré par scène (chemin sous public/) ou null : seulement sans archive. */
   backdrops?: (string | null)[]
 }
 export type ScriptScene = { spoken: string; eyebrow: string; title: string; labels: string[]; quoteText?: string }
