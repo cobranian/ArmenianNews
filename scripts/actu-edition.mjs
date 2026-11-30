@@ -12,7 +12,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, usedToday, withoutUsed } from './lib/actu-topics.mjs'
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
-import { pickBackdrops, recordUsage, wantsBackdrop } from './lib/actu-backdrops.mjs'
+import { chooseMotifs, pickBackdrops, recordUsage, wantsBackdrop } from './lib/actu-backdrops.mjs'
 import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
 import { gatherHero } from './lib/actu-hero.mjs'
 import { pickMusic } from './lib/actu-music.mjs'
@@ -256,7 +256,15 @@ async function doTopic(topic) {
     } else archive.push(null)
   }
   const skip = new Set(archive.flatMap((a, i) => (a || hero[i] ? [i] : [])))
-  const backdrops = pickBackdrops({ scenes: fiche.scenes, photoCounts, theme, bank, usage, taken, skip })
+  // Un graphique tient déjà le haut de la scène. Sans réponse du modèle : aucun dessin, jamais un dessin au hasard.
+  charts.forEach((c, i) => c && skip.add(i))
+  let choices = {}
+  try {
+    choices = await chooseMotifs({ fiche, scenes: wants.flatMap((w, i) => (w && !skip.has(i) ? [i] : [])), bank, ask: m => ask(m, 0) })
+  } catch (e) {
+    console.log(`  (dessins ${topic.key} : ${errMsg(e)})`)
+  }
+  const backdrops = pickBackdrops({ scenes: fiche.scenes, photoCounts, choices, bank, usage, taken, skip })
 
   // 4. scripts
   const scripts = {}

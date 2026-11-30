@@ -375,10 +375,10 @@ test('chaîne parseFiche → applyPlaces → scenePhotoCounts → placeScenes �
   assert.equal(f.scenes.length, 5)
   const counts = scenePhotoCounts(f)
   const placed = placeScenes(f, places, counts)
-  const bank = [{ file: 'actu-backdrops/politique/politique-01-a.jpg', theme: 'politique' }, { file: 'actu-backdrops/politique/politique-02-a.jpg', theme: 'politique' }, { file: 'actu-backdrops/politique/politique-03-a.jpg', theme: 'politique' }, { file: 'actu-backdrops/politique/politique-04-a.jpg', theme: 'politique' }]
-  const files = pickBackdrops({ scenes: placed.scenes, photoCounts: counts, theme: 'politique', bank })
+  const bank = [{ file: 'actu-backdrops/politique/politique-01-a.jpg', id: 'politique-01', theme: 'politique' }]
+  const files = pickBackdrops({ scenes: placed.scenes, photoCounts: counts, choices: { 1: ['politique-01'], 2: ['politique-01'] }, bank })
   assert.equal(placed.scenes[2].template, 'photos')
-  assert.ok(files[2], 'la scène photos sans lieux reçoit un fond illustré')
+  assert.ok(files[2], 'la scène photos sans lieux reçoit un fond illustré choisi pour elle')
   assert.equal(files[1], null)
   // et une photos dont tous les lieux sont non résolus tombe toujours
   const g = applyPlaces({ ...fiche, scenes: fiche.scenes.map((s, i) => (i === 2 ? { ...s, places: ['Inconnu'] } : s)) }, places)
