@@ -83,3 +83,31 @@ test('gatherHero : une photo déjà montrée dans l’édition n’est pas resse
   assert.equal((await run()).hero[0].length, 1)
   assert.deepEqual((await run()).hero, [null])
 })
+
+test('readOpenverse : un lieu, nom dans le titre, licence libre, Flickr seulement ; jamais de date inventée', async () => {
+  const { openverseUrl, readOpenverse } = await import('../scripts/lib/actu-hero.mjs')
+  const r = (o) => ({ id: '1', title: 'View of Kapan', url: 'https://live.staticflickr.com/1/2_b.jpg', foreign_landing_url: 'https://www.flickr.com/photos/a/2', creator: 'mripp', license: 'by', license_version: '2.0', width: 1024, height: 637, tags: [{ name: 'armenia' }], ...o })
+  const e = { name: 'Kapan', en: 'Kapan', armenia: true }
+  const out = readOpenverse({ results: [r(), r({ title: 'Noravank' }), r({ width: 640 }), r({ url: 'https://evil.example/x.jpg' }), r({ title: 'Kapan map' })] }, e)
+  assert.equal(out.length, 1)
+  assert.equal(out[0].year, 0)
+  assert.equal(out[0].license, 'CC BY 2.0')
+  assert.equal(out[0].source, 'Flickr')
+  const q = new URL(openverseUrl(e)).searchParams
+  assert.equal(q.get('q'), '"Kapan" Armenia')
+  assert.equal(q.get('license'), 'by,by-sa,cc0') // ni NC ni ND
+})
+test('gatherHero : Openverse n’est jamais interrogé pour une personne, et sa panne ne coûte rien', async () => {
+  const urls = []
+  const fetchImpl = async (url) => {
+    urls.push(String(url))
+    if (/openverse/.test(String(url))) throw new Error('panne')
+    const j = new URL(String(url)).searchParams.get('action') === 'wbgetentities' ? { entities: {} } : reply(page('File:Vue.jpg', info()))
+    return { ok: true, json: async () => j, text: async () => JSON.stringify(j) }
+  }
+  let n = 0
+  const r = await gatherHero({ fiche: { title: 'T', facts: [], scenes: [{ template: 'quote', factIds: [] }] }, entities: [{ name: 'Trump', qid: 'Q1', human: true, en: 'Trump' }, { name: 'Kapan', qid: 'Q2', en: 'Kapan', armenia: true }], wants: [true], date: '2026-11-30', ask: async () => (n++ ? '{"S0":[0]}' : '{}'), download: async () => Buffer.from('x'), fetchImpl, sleep: async () => {} })
+  assert.equal(r.hero[0].length, 1)
+  const ov = urls.filter((u) => /openverse/.test(u))
+  assert.ok(ov.length >= 1 && ov.every((u) => /Kapan/.test(u)))
+})

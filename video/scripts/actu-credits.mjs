@@ -11,7 +11,7 @@ export function creditsText(fiche) {
     .map((p) => `- ${p.name}${p.year ? ` (${p.year})` : ''} : ${p.author}, ${p.license}, recadrée${p.commonsUrl ? ` — ${p.commonsUrl}` : ''}`)
   return [
     'Sources :', ...fiche.sources.map((s) => `- ${s.source} — ${s.url}`),
-    ...(photos.length ? ['', 'Images (Wikimedia Commons) :', ...photos] : []),
+    ...(photos.length ? ['', 'Images (Wikimedia Commons, Flickr) :', ...photos] : []),
     ...(fiche.scenes.some((s) => ['map', 'locator'].includes(s.template)) ? ['', 'Carte : Natural Earth, Wikidata'] : []),
     ...(fiche.music ? ['', `Musique : « ${fiche.music.title} » — ${fiche.music.author} (${fiche.music.license})`] : []),
     '', 'Voix de synthèse et dessins : IA (Gemini)', '',

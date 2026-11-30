@@ -220,7 +220,7 @@ async function doTopic(topic) {
   try {
     const known = [
       ...entities.map(e => ({ name: e.name, qid: e.qid, human: people.has(e.name) })),
-      ...places.map(p => ({ name: p.name, qid: p.qid, isCountry: p.isCountry })),
+      ...places.map(p => ({ name: p.name, qid: p.qid, isCountry: p.isCountry, en: p.labels?.en, armenia: p.iso3 === 'ARM' })),
     ]
     ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage, taken: heroTaken }))
   } catch (e) {
