@@ -7,7 +7,7 @@ import { mentions } from './actu-fiche.mjs'
 import { isFreeLicense } from './culture-license.mjs'
 
 // Des fichiers valides qui ne montrent pas une scène : logo, drapeau, carte, blason, sceau, schéma.
-const NOT_A_PICTURE = /\b(logo|flag|drapeau|map|carte|coat of arms|blason|seal|emblem|diagram|icon|signature)\b/i
+const NOT_A_PICTURE = /\b(logo|flag|drapeau|map|carte|coat of arms|blason|seal|emblem|diagram|icon|signature|collage|montage)\b/i
 export const notAPicture = (file) => NOT_A_PICTURE.test(String(file ?? '').replace(/[_-]/g, ' ')) || /\.svg$/i.test(file ?? '')
 
 /**

@@ -8,6 +8,7 @@ import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
+import { creditsText } from './actu-credits.mjs'
 import { normalizeAudio } from './actu-audio.mjs'
 import { checkMedia, missingBackdrops, probeMedia, subjectProblems } from './actu-check.mjs'
 
@@ -89,6 +90,7 @@ async function main() {
       const t1 = Date.now()
       await renderMedia({ composition: comp, serveUrl, codec: 'h264', crf: 28, audioBitrate: '96k', scale: SCALE, outputLocation: mp4, inputProps })
       normalizeAudio(mp4)
+      writeFileSync(join(outDir, `${key}-${lang}.credits.txt`), creditsText(fiche))
       await renderStill({ composition: comp, serveUrl, frame: Math.round(1.5 * comp.fps), imageFormat: 'jpeg', scale: SCALE, output: jpg, inputProps })
       const expected = comp.durationInFrames / comp.fps
       const problems = checkMedia(probeMedia(mp4), expected)

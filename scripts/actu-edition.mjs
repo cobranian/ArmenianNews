@@ -14,6 +14,7 @@ import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, u
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
 import { pickBackdrops, recordUsage, wantsBackdrop } from './lib/actu-backdrops.mjs'
 import { resolvePlaceOrCountry, resolvePerson, resolveSubject, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { gatherHero } from './lib/actu-hero.mjs'
 import { pickMusic } from './lib/actu-music.mjs'
 import { pickArchive, fetchArchive } from './lib/actu-archive.mjs'
 import { toMp4 } from './lib/actu-ffmpeg.mjs'
@@ -210,22 +211,28 @@ async function doTopic(topic) {
 
   // 3 ter. fonds illustrés : étape distincte, après les photos (et après toute étape qui change les scènes)
   const theme = themeOf(fiche)
-  // Une vraie image d'abord (archive Commons), le dessin de la banque seulement à défaut.
+  // De vraies photos d'abord (Commons, nettes, en haut de la scène), une vidéo d'archive nommée par la scène ensuite,
+  // le dessin de la banque seulement à défaut.
   const wants = fiche.scenes.map((s, i) => wantsBackdrop(s, photoCounts[i] ?? 0))
-  const shown = new Set(photos.map(p => p.place)) // déjà en carte photo ou en portrait
-  // Jamais un visage sous un chiffre ou un texte : une personne ne se montre qu'en carte portrait.
-  const pool = [...entities.filter(e => !people.has(e.name)), ...places.filter(p => !p.isCountry && (p.image || p.video))]
+  let hero = fiche.scenes.map(() => null)
+  let heroFiles = []
+  try {
+    const known = [
+      ...entities.map(e => ({ name: e.name, qid: e.qid, human: people.has(e.name) })),
+      ...places.map(p => ({ name: p.name, qid: p.qid, isCountry: p.isCountry })),
+    ]
+    ;({ hero, files: heroFiles } = await gatherHero({ fiche, entities: known, wants, date, ask: m => ask(m, 0), download: downloadImage }))
+  } catch (e) {
+    console.log(`  (photos d'archive ${topic.key} : ${errMsg(e)})`)
+  }
+  const pool = entities.filter(e => e.video && !people.has(e.name))
   const archive = []
   const archiveFiles = []
-  for (const pick of pickArchive({ scenes: fiche.scenes, facts: fiche.facts, entities: pool, wants, shown })) {
+  for (const pick of pickArchive({ scenes: fiche.scenes, facts: fiche.facts, entities: pool, wants: wants.map((w, i) => w && !hero[i]), shown: new Set(photos.map(p => p.place)) })) {
     let got = null
     if (pick) {
       try {
         got = await fetchArchive(pick, { download: downloadImage, toMp4 })
-        if (!got && pick.kind === 'video') {
-          const image = pool.find(e => e.name === pick.name)?.image
-          if (image) got = await fetchArchive({ ...pick, kind: 'image', file: image }, { download: downloadImage })
-        }
       } catch (e) {
         console.log(`  (archive ${pick.name} : ${errMsg(e)})`)
       }
@@ -236,7 +243,7 @@ async function doTopic(topic) {
       archive.push({ kind: got.kind, src, name: pick.name, author: got.author, license: got.license, commonsUrl: got.commonsUrl, ...(got.durationSec ? { durationSec: got.durationSec } : {}) })
     } else archive.push(null)
   }
-  const skip = new Set(archive.flatMap((a, i) => (a ? [i] : [])))
+  const skip = new Set(archive.flatMap((a, i) => (a || hero[i] ? [i] : [])))
   const backdrops = pickBackdrops({ scenes: fiche.scenes, photoCounts, theme, bank, usage, taken, skip })
 
   // 4. scripts
@@ -262,11 +269,13 @@ async function doTopic(topic) {
   await mkdir(dir, { recursive: true })
   if (buffers.length) await mkdir(path.join(dir, 'photos'), { recursive: true })
   for (const [i, buf] of buffers.entries()) await writeFile(path.join(dir, 'photos', `${i + 1}.jpg`), buf)
+  if (heroFiles.length) await mkdir(path.join(dir, 'hero'), { recursive: true })
+  for (const [src, buf] of heroFiles) await writeFile(path.join(dir, src), buf)
   if (archiveFiles.length) await mkdir(path.join(dir, 'archive'), { recursive: true })
   for (const [src, buf] of archiveFiles) await writeFile(path.join(dir, src), buf)
   await writeFile(
     path.join(dir, 'fiche.json'),
-    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, archive, backdrops, ...(music ? { music } : {}) }, null, 2) + '\n',
+    JSON.stringify({ ...fiche, label: topic.label, date, theme, places, photos, hero, archive, backdrops, ...(music ? { music } : {}) }, null, 2) + '\n',
   )
   for (const f of backdrops) if (f) taken.add(f)
   if (music) {
@@ -280,7 +289,7 @@ async function doTopic(topic) {
     await writeFile(path.join(dir, `script.${lang}.json`), JSON.stringify(s, null, 2) + '\n')
     written++
   }
-  console.log(`✓ actu-video : ${topic.key} (${Object.keys(scripts).join(', ')}, ${photos.length} photo(s), ${archive.filter(a => a?.kind === 'video').length} vidéo(s) et ${archive.filter(a => a?.kind === 'image').length} image(s) d'archive, ${backdrops.filter(Boolean).length} dessin(s))`)
+  console.log(`✓ actu-video : ${topic.key} (${Object.keys(scripts).join(', ')}, ${photos.length} photo(s), ${archive.filter(a => a?.kind === 'video').length} vidéo(s) et ${hero.filter(Boolean).length} scène(s) en photo d'archive, ${backdrops.filter(Boolean).length} dessin(s))`)
 }
 
 console.log(`actu-video : ${written} sujet(s) × langue(s) écrit(s), ${refused} refusé(s)`)

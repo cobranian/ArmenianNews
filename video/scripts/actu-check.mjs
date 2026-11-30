@@ -69,6 +69,7 @@ export function subjectProblems(dir, lang) {
 export function missingBackdrops(fiche, publicDir, subjectDir) {
   return [
     ...(fiche?.backdrops ?? []).filter((f) => f && !existsSync(join(publicDir, f))),
+    ...(subjectDir ? (fiche?.hero ?? []).flatMap((h) => h ?? []).filter((h) => !existsSync(join(subjectDir, h.src))).map((h) => h.src) : []),
     ...(subjectDir ? (fiche?.archive ?? []).filter((a) => a && !existsSync(join(subjectDir, a.src))).map((a) => a.src) : []),
   ]
 }

@@ -118,16 +118,10 @@ export const Veil: React.FC = () => (
 export const creditLines = (fiche: Fiche, photosUsed: { author?: string; license?: string }[], backdropsUsed = false, archiveUsed: { author?: string; license?: string }[] = []): string[] => {
   const sources = [...new Set(fiche.sources.map((s) => sourceName(s.source)))]
   const lines = [`Sources : ${sources.join(', ')} · ${creditDate(fiche.date)}`]
-  if (fiche.scenes.some((s) => s.template === 'map' || s.template === 'locator')) lines.push('Carte : Natural Earth · Wikidata')
-  const seen = new Set<string>()
-  for (const p of [...photosUsed, ...archiveUsed]) {
-    const line = `${p.author} · ${p.license} · Wikimedia Commons`
-    if (!seen.has(line)) lines.push(line)
-    seen.add(line)
-  }
-  if (backdropsUsed) lines.push('Illustrations : générées par IA (Gemini)')
-  const m = fiche.music ?? { title: 'Atlas • Armenia', author: 'Vadim Makes Sound', license: 'Pixabay Content License' }
-  lines.push(`Musique : « ${m.title} » — ${m.author} (${/pixabay/i.test(m.license) ? 'Pixabay' : m.license})`, 'Voix de synthèse (Gemini)')
+  // Auteur et licence de chaque photo sont à l'écran avec elle ; le détail (liens, carte, musique) est dans
+  // credits.<lang>.txt, à mettre en description. La mention de l'IA reste : aucun humain ne relit avant publication.
+  if (photosUsed.length || archiveUsed.length) lines.push('Photos d’archive : Wikimedia Commons, auteurs cités à l’écran')
+  lines.push('Vidéo réalisée avec l’aide de l’IA' + (backdropsUsed ? ' (voix et dessins)' : ' (voix)'))
   return lines
 }
 
