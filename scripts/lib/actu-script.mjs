@@ -103,14 +103,16 @@ export function parseScript(reply, fiche, lang) {
   const data = parseJson(reply)
   if (!data || typeof data !== 'object' || !Array.isArray(data.scenes) || !data.scenes.length) return null
   if (!data.outro || typeof data.outro !== 'object') return null
+  // La virgule décimale partout sauf en anglais (les sources écrivent « 84.88 % »).
+  const txt = v => (lang === 'en' ? str(v) : str(v).replace(/(?<![\d.,])(\d{1,3})\.(\d{1,2})(?=[ \u00a0\u202f]?%)/g, '$1,$2'))
   const scenes = data.scenes.map(sc => ({
-    spoken: str(sc?.spoken),
-    eyebrow: str(sc?.eyebrow),
-    title: str(sc?.title),
-    labels: Array.isArray(sc?.labels) ? sc.labels.map(str) : [],
-    quoteText: str(sc?.quoteText),
+    spoken: txt(sc?.spoken),
+    eyebrow: txt(sc?.eyebrow),
+    title: txt(sc?.title),
+    labels: Array.isArray(sc?.labels) ? sc.labels.map(txt) : [],
+    quoteText: txt(sc?.quoteText),
   }))
-  return { lang, scenes, outro: { spoken: str(data.outro.spoken), kicker: str(data.outro.kicker) } }
+  return { lang, scenes, outro: { spoken: txt(data.outro.spoken), kicker: txt(data.outro.kicker) } }
 }
 
 /** Problèmes (en français) d'un script ; liste vide = publiable. */

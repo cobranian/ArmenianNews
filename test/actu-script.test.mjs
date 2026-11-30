@@ -247,3 +247,14 @@ test('quoteText : plafonné à MAX_QUOTE caractères, limite dite au modèle', (
   assert.ok(checkScript(s, f, places, 'fr').some(p => /scène 6.*quoteText trop long.*140/.test(p)))
   assert.ok(scriptPrompt(f, places, 'fr')[0].content.includes(`${MAX_QUOTE} caractères au plus`))
 })
+
+test('parseScript : « 84.88 % » devient « 84,88 % » partout sauf en anglais ; heures, dates et milliers intacts', async () => {
+  const { parseScript: parse } = await import('../scripts/lib/actu-script.mjs')
+  const reply = JSON.stringify({ scenes: [{ spoken: 'Il a réuni 84.88 % des voix le 30.11.2026, 1.216 bulletins.', eyebrow: 'Score', title: '90.10% à Kapan', labels: ['5.2 %'], quoteText: '' }], outro: { spoken: 'Fin à 3.5 %.', kicker: 'k' } })
+  const fr = parse(reply, {}, 'fr')
+  assert.equal(fr.scenes[0].spoken, 'Il a réuni 84,88 % des voix le 30.11.2026, 1.216 bulletins.')
+  assert.equal(fr.scenes[0].title, '90,10% à Kapan')
+  assert.deepEqual(fr.scenes[0].labels, ['5,2 %'])
+  assert.equal(fr.outro.spoken, 'Fin à 3,5 %.')
+  assert.match(parse(reply, {}, 'en').scenes[0].spoken, /84\.88 %/)
+})

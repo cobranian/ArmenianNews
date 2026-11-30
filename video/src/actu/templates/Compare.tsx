@@ -21,15 +21,17 @@ export const Compare: React.FC<TemplateProps<Extract<FicheScene, { template: 'co
         {values.map((v, i) => {
           const from = Math.max(2, (at(v) ?? 8 + i * 30) - 8)
           const s = spring({ frame: f - from, fps, config: { damping: 15 } })
+          // Le libellé et la barre vide sont là dès l'entrée : l'écran n'attend pas la voix.
+          const seen = ramp(f, 2 + i * 6, 16 + i * 6)
           const placeName = scene.places?.[i]
           const label = line.labels[i] ?? (placeName ? placeLabel(findPlace(fiche, placeName), placeName, lang) : '')
           const n = nums[i]
           const w = Number.isNaN(n) || max <= 0 ? 0 : Math.max(10, (n / max) * BAR)
           const hot = i === 0 ? n >= (nums[1] ?? 0) : n > (nums[0] ?? 0)
           return (
-            <div key={i} style={{ opacity: s, translate: `0 ${(1 - s) * 40}px` }}>
+            <div key={i} style={{ opacity: seen }}>
               <div style={{ fontFamily: F.mono, fontSize: 30, letterSpacing: 4, color: C.muted, textTransform: 'uppercase' }}>{prettyText(label, lang)}</div>
-              <div style={{ fontFamily: F.serif, fontWeight: 800, fontSize: 150, color: hot ? C.apricotBright : C.cream, lineHeight: 1, marginTop: 8, letterSpacing: -4, whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>
+              <div style={{ fontFamily: F.serif, fontWeight: 800, fontSize: 150, color: hot ? C.apricotBright : C.cream, opacity: s, translate: `0 ${(1 - s) * 40}px`, lineHeight: 1, marginTop: 8, letterSpacing: -4, whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>
                 {countValue(v, lang, ramp(f, from, from + 24))}
               </div>
               <div style={{ marginTop: 22, height: 26, width: BAR, borderRadius: 13, background: 'rgba(241,232,212,0.08)' }}>
