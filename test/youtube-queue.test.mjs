@@ -135,3 +135,9 @@ test('youtubeMeta : un tableau d’une photo = la description d’une photo seul
       youtubeMeta({ slug: 'duduk', lang: 'fr', short, credit, music }).description,
     )
 })
+
+test('enqueue : la durée du rendu suit l’élément ; absente, pas de champ vide', () => {
+  const q = enqueue(EMPTY_QUEUE, [{ ...item('duduk', 'fr'), duration: 'PT57S' }, item('ani', 'fr')], NOW)
+  assert.equal(q.items[0].duration, 'PT57S')
+  assert.ok(!('duration' in q.items[1]))
+})

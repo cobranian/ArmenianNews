@@ -4,7 +4,7 @@
 // vidéo en silence ; une entrée invalide ne s'écrit pas.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { addVideos, entryFromMeta, parseIdLines } from '../scripts/lib/videos-add.mjs'
+import { addVideos, entryFromMeta, isoDuration, parseIdLines } from '../scripts/lib/videos-add.mjs'
 
 const meta = {
   title: 'Ani, die «Stadt der tausendundein Kirchen» #Armenien',
@@ -45,4 +45,15 @@ test('parseIdLines : lit le format des ids-*.txt, refuse une ligne bancale', () 
     { slug: 'duduk', youtube: 'BGEfPZK4JtU' },
   ])
   assert.throws(() => parseIdLines('ani'), /illisible/)
+})
+
+test('isoDuration : arrondie comme YouTube, minute comprise, refuse une durée illisible', () => {
+  assert.equal(isoDuration(44.28), 'PT44S')
+  assert.equal(isoDuration('59.303'), 'PT59S')
+  assert.equal(isoDuration(60), 'PT1M0S')
+  assert.equal(isoDuration(50.539), 'PT51S')
+  assert.equal(isoDuration(59.6), 'PT1M0S')
+  assert.equal(isoDuration('61.625'), 'PT1M2S')
+  assert.throws(() => isoDuration(''), /durée invalide/)
+  assert.throws(() => isoDuration('N/A'), /durée invalide/)
 })

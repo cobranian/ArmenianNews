@@ -31,6 +31,7 @@ import { readArticle, readVideos } from './lib/culture-load.mjs'
 import { validateArticle } from './lib/culture-validate.mjs'
 import { planBlockers, videoLangs } from './lib/culture-video-plan.mjs'
 import { addReels, assetName, readReels } from './lib/reels-add.mjs'
+import { isoDuration } from './lib/videos-add.mjs'
 import { enqueue, readQueue } from './lib/youtube-queue.mjs'
 import { musicLine, youtubeMeta } from './lib/youtube-meta.mjs'
 import { usableShortImages } from './lib/culture-short-credits.mjs'
@@ -89,10 +90,21 @@ if (!article.meta.image) throw new Error(`${slug} : l'article n'a pas d'image, p
 const credit = [article.meta.image, ...usableShortImages(path.join(DIR, slug), article.meta).map((u) => u.entry)].map(
   ({ author, license, commonsUrl }) => ({ author, license, commonsUrl }),
 )
-const items = found.map(({ lang }) => ({
+// La vraie durée du rendu, pour le VideoObject. Sans ffprobe on publie quand
+// même : la durée par défaut s'applique, et l'avertissement le dit.
+const durationOf = (mp4) => {
+  try {
+    return isoDuration(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4], { encoding: 'utf8' }).trim())
+  } catch (e) {
+    console.warn(`  ⚠ ${path.relative(root, mp4)} : durée illisible (${e.message})`)
+    return undefined
+  }
+}
+const items = found.map(({ lang, mp4 }) => ({
   slug,
   lang,
   asset: assetName(lang, slug),
+  duration: durationOf(mp4),
   ...youtubeMeta({ slug, lang, short: result.shorts[lang], credit, music: result.frShort.music }),
 }))
 const { reels, added } = addReels(await readReels(REELS), items.map(({ lang, asset }) => ({ slug, lang, asset, music })))
