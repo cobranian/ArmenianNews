@@ -63,7 +63,7 @@ export function scriptPrompt(fiche, places, lang) {
         `- La première phrase est l'accroche.\n` +
         `- Noms de lieux : exactement l'écriture donnée ci-dessous.\n` +
         `- Durée dite visée : ${MIN_S} à ${MAX_S} secondes, soit ${Math.round(MIN_S * rate(lang))} à ${Math.round(MAX_S * rate(lang))} caractères en tout.\n` +
-        `- Par scène : spoken (la phrase dite), eyebrow (${MAX_EYEBROW} caractères au plus), title (${MAX_TITLE} au plus), labels (keyNumber 1 libellé, compare 2, tally autant que de valeurs, map et photos aucun).\n` +
+        `- Par scène : spoken (la phrase dite), eyebrow (${MAX_EYEBROW} caractères au plus), title (${MAX_TITLE} au plus), labels (keyNumber 1 libellé, compare 2, tally autant que de valeurs, map, photos, locator, quote et portrait aucun).\n` +
         `- Scène quote : l'extrait original est affiché par la vidéo ; « quoteText » = le fait cité, en ${nom}, fidèle et sans rien ajouter (une phrase, ${MAX_QUOTE} caractères au plus) quand la scène porte [quoteText à écrire], chaîne vide quand elle porte [quoteText vide] ; chaîne vide pour toute autre scène. labels : aucun.\n` +
         `- outro : spoken (la phrase finale) et kicker (ligne du générique).\n` +
         `Réponds par UN objet JSON, sans autre texte : ${JSON.stringify(exemple)}`,

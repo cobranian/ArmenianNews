@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url'
 import { candidates, clusterPrompt, parseClusters, dedupeClusters, rankTopics, usedToday, withoutUsed } from './lib/actu-topics.mjs'
 import { fichePrompt, parseFiche, sceneStructureProblems, themeOf } from './lib/actu-fiche.mjs'
 import { pickBackdrops, recordUsage } from './lib/actu-backdrops.mjs'
-import { resolvePlace, resolvePerson, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
+import { resolvePlaceOrCountry, resolvePerson, photosFor, applyPlaces, placeScenes, scenePhotoCounts } from './lib/actu-enrich.mjs'
 import { scriptPrompt, parseScript, checkScript } from './lib/actu-script.mjs'
 import { chatResilient } from './lib/culture-llm.mjs'
 import { downloadImage } from './lib/culture-sources.mjs'
@@ -127,7 +127,7 @@ async function doTopic(topic) {
   const places = []
   for (const p of fiche.places) {
     try {
-      const r = await resolvePlace(p, fetch)
+      const r = await resolvePlaceOrCountry(p, fetch)
       if (r) places.push(r)
       else console.log(`  (lieu non résolu : ${p.name})`)
     } catch (e) {

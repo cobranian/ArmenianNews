@@ -120,6 +120,15 @@ export async function resolvePlace({ name, province, country } = {}, fetchImpl =
   return null
 }
 
+// Un lieu sans « country » doit être arménien ; s'il ne l'est pas, c'est peut-être un pays que le modèle
+// n'a pas qualifié (« Ukraine ») : second essai comme pays, qui n'accepte qu'un vrai pays (isCountry).
+export async function resolvePlaceOrCountry(p, fetchImpl = fetch, opts = {}) {
+  const r = await resolvePlace(p, fetchImpl, opts)
+  if (r || p?.country) return r
+  const c = await resolvePlace({ ...p, country: p?.name }, fetchImpl, opts)
+  return c?.isCountry ? c : null
+}
+
 // Une personne de la fiche → son image Commons (P18). Un mauvais visage est pire que pas de visage :
 // seul un être humain (P31 Q5) dont le libellé est EXACTEMENT le nom, et qui est le seul dans ce cas, est retenu.
 const HUMAN = 'Q5'

@@ -79,7 +79,7 @@ export function fichePrompt(topic) {
         "- tally et compare : toutes les « values » viennent d'UN SEUL et même fait cité (des grandeurs comparables, mesurées ensemble).\n" +
         '- Deux scènes ne citent jamais le même ensemble de factIds, et deux scènes du même gabarit ne montrent jamais les mêmes valeurs.\n' +
         "- « people » : personnes nommées dans tes faits français, nom complet tel qu'écrit (« Nikol Pachinian »), jamais un titre seul (« le Premier ministre »).\n" +
-        "- Gabarit portrait : la photo d'UNE personne de « people » (« person »), qu'un des faits cités nomme ; sans « value », « values » ni « places » ; jamais en 1re scène ; 2 au plus par fiche.\n" +
+        "- Gabarit portrait : la photo d'UNE personne de « people » (« person »), qu'un des faits cités nomme ; il cite des faits qu'aucune autre scène ne cite (même ensemble de factIds interdit) ; sans « value », « values » ni « places » ; jamais en 1re scène ; 2 au plus par fiche.\n" +
         "- Gabarit quote (« d'après la source ») : cite EXACTEMENT 1 fait, sans « value », « values » ni « places » ; jamais en 1re scène ; à réserver à un propos ou une formulation de la source qui vaut d'être montrée.\n" +
         '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
         `- « theme » : un seul parmi ${THEMES.join(', ')} : le thème visuel du sujet.

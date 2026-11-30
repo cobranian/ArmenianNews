@@ -438,3 +438,17 @@ test('resolvePerson : homonymes départagés par une notoriété écrasante, jam
   assert.equal(await run([h('Q10', 40), h('Q11', 103)]), null) // pas assez d'écart
   assert.equal(await run([h('Q10', 2), h('Q11', 12)]), null) // trop peu connue pour trancher
 })
+
+test('resolvePlaceOrCountry : un pays sans « country » est retrouvé comme pays ; une ville étrangère non', async () => {
+  const { resolvePlaceOrCountry } = await import('../scripts/lib/actu-enrich.mjs')
+  const ents = {
+    Q212: { id: 'Q212', labels: lab({ fr: 'Ukraine', en: 'Ukraine' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q212'), P31: item('Q6256'), P298: claim('UKR') } },
+    Q90: { id: 'Q90', labels: lab({ fr: 'Paris', en: 'Paris' }), descriptions: {}, claims: { P625: claim(coord), P17: item('Q142') } },
+    Q142: { id: 'Q142', labels: lab({ fr: 'France', en: 'France' }), descriptions: {}, claims: { P298: claim('FRA') } },
+  }
+  const f = isoFetch(ents, { Ukraine: ['Q212'], Paris: ['Q90'] })
+  const u = await resolvePlaceOrCountry({ name: 'Ukraine' }, f, { sleep })
+  assert.equal(u.qid, 'Q212')
+  assert.equal(u.iso3, 'UKR')
+  assert.equal(await resolvePlaceOrCountry({ name: 'Paris' }, f, { sleep }), null)
+})
