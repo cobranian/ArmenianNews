@@ -16,7 +16,7 @@ import { beaconTag } from '../scripts/lib/site-meta.mjs'
 import { jsHrefFrom, cssHrefFrom } from '../scripts/lib/brief-pages.mjs'
 import { createShared, createVideoSession, routePopstate, videoHistoryBusy } from '../src/videoSession.js'
 import { readFileSync } from 'node:fs'
-import { createSoftnav, needsReload, createPageCache, CACHE_MAX, CACHE_TTL_MS, FETCH_TIMEOUT_MS } from '../src/softnav.js'
+import { createSoftnav, needsReload, leaveY, takeY, createPageCache, CACHE_MAX, CACHE_TTL_MS, FETCH_TIMEOUT_MS } from '../src/softnav.js'
 
 const O = 'https://armenianews.org'
 const click = (over = {}) => ({ href: `${O}/hy/news/`, base: `${O}/hy/`, target: '', download: false, button: 0, mods: false, ...over })
@@ -586,4 +586,16 @@ test('softnav : défilements instantanés, repli qui recharge vraiment, ancre in
 test('softnav : Retour sur une page à ancre — l’App et le mur ne rejouent pas l’ancre', () => {
   for (const f of ['App.jsx', 'components/Social.jsx'])
     assert.match(readFileSync(new URL('../src/' + f, import.meta.url), 'utf-8'), /restoringScroll\(\)/, f)
+})
+
+test('softnav : la position quittée survit au rechargement, une fois, sans jamais lever', () => {
+  const m = new Map()
+  const store = { setItem: (k, v) => m.set(k, v), getItem: (k) => m.get(k) ?? null, removeItem: (k) => m.delete(k) }
+  leaveY(store, 'a', 900.4)
+  assert.equal(takeY(store, 'a'), 900)
+  assert.equal(takeY(store, 'a'), null, 'lue une fois')
+  leaveY(store, undefined, 5)
+  assert.equal(m.size, 0)
+  assert.doesNotThrow(() => leaveY(null, 'a', 1))
+  assert.equal(takeY(null, 'a'), null)
 })

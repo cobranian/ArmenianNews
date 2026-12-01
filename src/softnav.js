@@ -289,6 +289,37 @@ export function needsReload(from, to) {
   return strip(from) === strip(to)
 }
 
+// La position quittée, par clé d'entrée d'historique. En sessionStorage : écrite
+// dans history.state au `pagehide`, elle ne survit pas à un rechargement (Chrome,
+// mesuré le 1er déc. 2026 : la page revenait toujours en haut). Lue une fois.
+const Y_KEY = 'softnav-y'
+export function leaveY(store, key, y) {
+  if (!key) return
+  try {
+    store.setItem(`${Y_KEY}:${key}`, String(Math.round(y)))
+  } catch {
+    // Stockage absent ou bloqué : position perdue.
+  }
+}
+export function takeY(store, key) {
+  if (!key) return null
+  try {
+    const v = store.getItem(`${Y_KEY}:${key}`)
+    store.removeItem(`${Y_KEY}:${key}`)
+    return v == null ? null : Number(v)
+  } catch {
+    return null
+  }
+}
+// L'accès même à sessionStorage peut lever (cookies bloqués).
+function sessionStore() {
+  try {
+    return window.sessionStorage
+  } catch {
+    return null
+  }
+}
+
 const jump = (top) => window.scrollTo({ top, left: 0, behavior: 'instant' })
 
 // Le branchement au vrai document. `islands` (facultatif) monte les îlots
@@ -413,13 +444,10 @@ export function startSoftnav({ app = null, mount, islands = null }) {
   // (pagehide), et rendue ici au démarrage, une fois l'App montée.
   history.scrollRestoration = 'manual'
   addEventListener('pagehide', () => {
-    try {
-      history.replaceState({ ...history.state, y: window.scrollY }, '')
-    } catch {
-      // Un navigateur qui refuse l'écriture à cet instant : position perdue.
-    }
+    leaveY(sessionStore(), history.state?.key, window.scrollY)
   })
-  const y0 = history.state?.y
+  const y0 = takeY(sessionStore(), history.state?.key) ?? history.state?.y
+  if (y0 > 0) history.replaceState({ ...history.state, y: y0 }, '')
   if (y0 > 0) Promise.resolve(app).then(() => jump(y0), () => jump(y0))
 
   document.addEventListener('click', (e) => {
