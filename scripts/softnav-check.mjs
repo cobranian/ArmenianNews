@@ -37,7 +37,7 @@
  *
  * Aucun réseau : les flux radio sont remplacés par un WAV muet servi par le
  * script (interception Puppeteer des requêtes média), et toute requête hors du
- * serveur local est coupée (GA, beacon, images distantes, titre en cours).
+ * serveur local est coupée (GA, beacon, titre en cours ; images distantes : SVG vide).
  *
  *   npm run softnav-check
  */
@@ -179,6 +179,9 @@ async function openTab(origin, viewport) {
     if (req.resourceType() === 'media') {
       return req.respond({ status: 200, contentType: 'audio/wav', headers: { 'Access-Control-Allow-Origin': '*' }, body: WAV })
     }
+    // Une image distante coupée retire sa figure (src/figureError.js) et raccourcit
+    // la page : le défilement rendu au Retour n'y serait plus atteignable.
+    if (req.resourceType() === 'image') return req.respond({ status: 200, contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360"/>' })
     return req.abort()
   })
   return { ctx, tab, state }

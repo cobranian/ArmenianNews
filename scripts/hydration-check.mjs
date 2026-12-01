@@ -20,6 +20,7 @@
  *
  *   npm run hydration-check
  */
+import { localOnly } from './lib/local-only.mjs'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -105,6 +106,7 @@ try {
                 if (h) { window.__hydrationProbe = h; obs.disconnect() }
               }).observe(document, { childList: true, subtree: true })
             }, { theme: v.theme, shiftMs: v.shiftMs })
+            await localOnly(tab, origin)
             await tab.goto(origin + rel, { waitUntil: 'networkidle0' })
             await new Promise((r) => setTimeout(r, 300))
             const kept = await tab.evaluate(

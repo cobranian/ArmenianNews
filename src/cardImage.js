@@ -19,10 +19,17 @@
 //    same image drops to ~71 Ko. Nothing about the source changed; what changed
 //    is that somebody measured.
 //
+// Le Courrier (AVIF, illisible avant iOS 16) reste en direct : l'y faire passer
+// a été essayé le 1er déc. 2026, un jour où wsrv servait à 5 Ko/s.
+//
 // A wsrv outage degrades to the deterministic Armenian motif (the card's
 // onError), not to broken images — which is what makes reason 2 an acceptable
 // trade on the DEFAULT, prerendered tab.
 const PROXIED = new Set(['armenpress', 'armenews', 'artzakank', 'armenieinfotv'])
+
+// Une image du HTML prérendu peut échouer AVANT que React n'écoute `error` :
+// la carte garde alors l'icône d'image cassée. À lire au montage (ref).
+export const imageFailed = (el) => !!el && el.complete && !!el.currentSrc && el.naturalWidth === 0
 
 const wsrv = (url, w) => `https://wsrv.nl/?url=${encodeURIComponent(url)}&w=${w}&output=jpg&q=80`
 

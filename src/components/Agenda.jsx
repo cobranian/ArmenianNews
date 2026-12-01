@@ -7,6 +7,7 @@ import { Lightbox } from './Lightbox.jsx'
 import { loadResume } from '../agendaResumes.js'
 import { Motif, hash, THEMES } from './motifs.jsx'
 import agenda from '../data/agenda.json'
+import { imageFailed } from '../cardImage.js'
 import { pathFor, urlFor } from '../../sites.config.js'
 import { eventAnchor } from '../agendaEvents.js'
 
@@ -73,6 +74,7 @@ function EventCard({ ev, place, onOpen }) {
             loading="lazy"
             src={ev.image}
             alt={ev.title}
+            ref={(el) => imageFailed(el) && setBroken(true)}
             onError={() => setBroken(true)}
           />
         ) : (

@@ -940,6 +940,7 @@ html:not(.js) [data-theme-toggle] {
 .section__title {
   font-size: clamp(2.2rem, 5.5vw, 3.8rem);
   color: var(--text);
+  overflow-wrap: anywhere; /* un mot arménien plus large que 320px élargissait la page */
   margin: 14px 0 16px;
   letter-spacing: calc(-0.025em * var(--track-scale));
 }
@@ -2039,14 +2040,14 @@ body:has(> #radio-bar) {
   bottom: 0;
   z-index: 90; /* sous le lecteur vidéo et la visionneuse (200) */
   padding-bottom: env(safe-area-inset-bottom);
-  background: rgba(16, 15, 13, 0.9);
+  background: rgba(16, 15, 13, 0.97);
   backdrop-filter: blur(14px) saturate(1.2);
   -webkit-backdrop-filter: blur(14px) saturate(1.2);
   border-top: 1px solid var(--line-strong);
   color: var(--text);
 }
 [data-theme='light'] .rbar {
-  background: rgba(244, 237, 219, 0.92);
+  background: rgba(244, 237, 219, 0.97);
 }
 .rbar__row {
   display: flex;
@@ -4425,6 +4426,19 @@ html:lang(hy) .brief-nav__brand {
   html.js .brief-nav__links {
     flex: 1;
     min-width: min(240px, 70%);
+    /* Une seule rangée, qui défile au doigt si la langue est longue : sur deux,
+       l'en-tête prenait 170px au-dessus de chaque article. */
+    flex-wrap: nowrap;
+    column-gap: 13px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  html.js .brief-nav__links::-webkit-scrollbar {
+    display: none;
+  }
+  html.js .brief-nav__links a {
+    flex: none;
+    font-size: 0.9rem;
   }
   .brief-nav .theme-toggle {
     order: 3;

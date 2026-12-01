@@ -29,6 +29,7 @@
  *
  *   npm run prerender            # after `npm run build`, bakes every page
  */
+import { localOnly } from './lib/local-only.mjs'
 import { existsSync } from 'node:fs'
 import { readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
@@ -81,6 +82,7 @@ try {
           await tab.evaluateOnNewDocument((n) => {
             window.__PRERENDER__ = { now: n }
           }, now)
+          await localOnly(tab, origin)
           await tab.goto(origin + rel, { waitUntil: 'networkidle0' })
           await tab.waitForSelector('html[data-prerendered="ok"]', { timeout: 30000 })
 

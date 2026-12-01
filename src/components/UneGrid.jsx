@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useI18n } from '../i18n.jsx'
 import { articlePath } from '../../sites.config.js'
 import { SOURCE_NAMES } from '../newsLangs.js'
-import { cardImage } from '../cardImage.js'
+import { cardImage, imageFailed } from '../cardImage.js'
 import { useClientNow } from '../useClientNow.js'
 import { Motif, hash, THEMES } from './motifs.jsx'
 
@@ -39,6 +39,7 @@ export function UneCard({ a, lead, level, now }) {
             src={src}
             alt=""
             referrerPolicy="no-referrer"
+            ref={(el) => imageFailed(el) && setBroken(true)}
             onError={() => setBroken(true)}
           />
         ) : (

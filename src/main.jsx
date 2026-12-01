@@ -9,6 +9,7 @@ import { SITES } from '../sites.config.js'
 import { startSoftnav } from './softnav.js'
 import { appChunkOf } from './softnavRules.js'
 import { startShowMore } from './showMore.js'
+import { startFigureError } from './figureError.js'
 import { startRubricBarScroll } from './rubricBarScroll.js'
 import { mountVideoIslands } from './videoIsland.js'
 import './styles/global.css'
@@ -86,6 +87,7 @@ if (PRERENDERING) {
   // « Afficher plus » des pages statiques Culture : un écouteur sur document,
   // posé une fois (src/showMore.js).
   startShowMore()
+  startFigureError()
 
   // Les barres de rubriques qui défilent sur téléphone : l'entrée courante
   // ramenée dans le champ, au chargement et après chaque navigation sans
