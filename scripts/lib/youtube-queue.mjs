@@ -1,5 +1,5 @@
 // La file des Shorts à mettre en ligne sur YouTube, src/data/youtube-queue.json :
-//   { version: 1, items: [{ slug, lang, asset, title, description, addedAt }] }
+//   { version: 1, items: [{ slug, lang, asset, title, description, duration?, addedAt }] }
 //
 // video.yml la remplit (scripts/video-publish.mjs) ; l'envoi la vide. Un
 // slug×lang n'y entre qu'une fois, et jamais s'il est déjà en ligne
@@ -36,10 +36,10 @@ export function enqueue(queue, adds, now, { videos = {} } = {}) {
   const key = (s, l) => `${s}/${l}`
   const seen = new Set(items.map((i) => key(i.slug, i.lang)))
   const addedAt = now.toISOString()
-  for (const { slug, lang, asset, title, description } of adds) {
+  for (const { slug, lang, asset, title, description, duration } of adds) {
     if (seen.has(key(slug, lang)) || videos?.[slug]?.[lang]) continue
     seen.add(key(slug, lang))
-    items.push({ slug, lang, asset, title, description, addedAt })
+    items.push({ slug, lang, asset, title, description, ...(duration ? { duration } : {}), addedAt })
   }
   return { version: 1, items }
 }

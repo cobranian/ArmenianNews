@@ -11,7 +11,16 @@
 // garde de la description que le premier paragraphe (le reste : lien, crédits).
 import { cleanVideo } from './culture-videos.mjs'
 
+// Les Shorts muets font tous 44 s ; un Short narré suit sa voix (47 à 62 s) et
+// doit apporter la sienne — sans quoi Google lit une durée fausse, sans bruit.
 export const DEFAULT_DURATION = 'PT44S'
+
+// Secondes → ISO 8601, arrondies comme le fait YouTube (44,28 → 44, 50,54 → 51).
+export function isoDuration(seconds) {
+  const s = Math.round(seconds)
+  if (!(s > 0)) throw new Error(`durée invalide : ${seconds}`)
+  return s < 60 ? `PT${s}S` : `PT${Math.floor(s / 60)}M${s % 60}S`
+}
 
 export function entryFromMeta(meta, { youtube, uploadDate, duration = DEFAULT_DURATION }) {
   return {

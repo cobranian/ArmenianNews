@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Toros Roslin",
+      "title": "Siete manuscritos",
+      "text": "Siete manuscritos firmados por Toros Roslin entre 1256 y 1268 han llegado hasta nosotros, dispersos por el mundo.",
+      "spoken": "Siete manuscritos firmados por Toros Roslin entre 1256 y 1268 sobrevivieron hasta hoy.",
+      "big": false
+    },
+    {
+      "eyebrow": "Cilicia · Hromgla",
+      "title": "El gran taller",
+      "text": "Activo en la sede patriarcal desde 1151, Roslin llevó la miniatura cilicia a una virtuosidad técnica inigualable.",
+      "spoken": "En el scriptorium de Hromgla, Roslin llevó la iluminación cilicia a su cúspide.",
+      "big": false
+    },
+    {
+      "eyebrow": "Origen del nombre",
+      "title": "«Pequeña rosa»",
+      "text": "Este nombre inusual evoca para unos a un cruzado de 1096, y para otros el alto alemán roeslin, «pequeña rosa».",
+      "spoken": "Este nombre raro evocaría a un cruzado de 1096 o una voz alemana: «pequeña rosa».",
+      "big": false
+    },
+    {
+      "eyebrow": "Colofones de 1260",
+      "title": "Un maestro sacerdote",
+      "text": "En 1260 menciona a su hijo en una nota: al no formar familia los monjes, Roslin era sin duda sacerdote.",
+      "spoken": "En 1260 menciona a su hijo: esta indicación revela que era sacerdote.",
+      "big": false
+    },
+    {
+      "eyebrow": "Iconografía inédita",
+      "title": "Guardias mongoles",
+      "text": "En una Natividad de 1260, pintó a los guardias de los Reyes Magos como mongoles, aliados del rey Hetum I.",
+      "spoken": "En su Natividad de 1260, pintó a los guardias de los Reyes Magos con rasgos mongoles.",
+      "big": false
+    },
+    {
+      "eyebrow": "Arshile Gorky",
+      "title": "1944",
+      "text": "En 1944, el pintor Arshile Gorky comparó a Roslin con el Renacimiento por su sentido espacial e intensidad.",
+      "spoken": "En 1944, Arshile Gorky comparó al maestro cilicio con figuras del Renacimiento.",
+      "big": true
+    },
+    {
+      "eyebrow": "Matenadarán de Ereván",
+      "title": "3,4 metros",
+      "text": "Desde 1967, una estatua de basalto de 3,4 metros de altura custodia la entrada del Matenadarán de Ereván.",
+      "spoken": "Desde 1967, su estatua de basalto de 3,4 metros custodia el Matenadarán de Ereván.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Toros Roslin",
+  "ytTitle": "Toros Roslin, el maestro supremo de la iluminación armenia en Cilicia",
+  "ytLead": "En el siglo XIII, Toros Roslin revolucionó la miniatura armenia desde Hromgla. Sus manuscritos firmados integran hoy los mayores tesoros del Matenadarán y de Jerusalén.",
+  "sourceHash": "9137b70c090f5db1c8d9a46ee22644efa0c07bc9b04916e11bd27b56bddc1d13",
+  "model": "gemini-flash-latest"
+}

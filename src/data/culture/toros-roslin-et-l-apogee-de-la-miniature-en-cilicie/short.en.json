@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Toros Roslin",
+      "title": "Seven Manuscripts",
+      "text": "Seven manuscripts signed by Toros Roslin between 1256 and 1268 have survived to this day, scattered worldwide.",
+      "spoken": "Seven manuscripts signed by Toros Roslin between 1256 and 1268 have survived.",
+      "big": false
+    },
+    {
+      "eyebrow": "Cilicia · Hromgla",
+      "title": "The Master Scriptorium",
+      "text": "Based at the patriarchal seat since 1151, Roslin elevated Cilician miniature art to unmatched technical virtuosity.",
+      "spoken": "At the Hromgla scriptorium, Roslin brought Cilician illumination to its peak.",
+      "big": false
+    },
+    {
+      "eyebrow": "Origin of the Name",
+      "title": "“Little Rose”",
+      "text": "This unusual surname evokes a Crusader from 1096 for some, or Middle High German roeslin, “little rose.”",
+      "spoken": "This rare name evokes a Crusader from 1096, or a word meaning “little rose”.",
+      "big": false
+    },
+    {
+      "eyebrow": "Colophons of 1260",
+      "title": "A Priest Master",
+      "text": "In 1260, he mentioned his son: as monks did not start families, Roslin was most likely a priest.",
+      "spoken": "In 1260, he mentions his son, an indication revealing he was a priest.",
+      "big": false
+    },
+    {
+      "eyebrow": "Novel Iconography",
+      "title": "Mongol Guards",
+      "text": "In a 1260 Nativity scene, he depicted the guards of the Magi as Mongols, then allies of King Hethum I.",
+      "spoken": "In a 1260 Nativity scene, he depicted the guards of the Magi as Mongols.",
+      "big": false
+    },
+    {
+      "eyebrow": "Arshile Gorky",
+      "title": "1944",
+      "text": "In 1944, painter Arshile Gorky compared Roslin to the Renaissance for his sense of dimension and intensity.",
+      "spoken": "In 1944, Arshile Gorky compared the Cilician master to the Renaissance.",
+      "big": true
+    },
+    {
+      "eyebrow": "Matenadaran in Yerevan",
+      "title": "3.4 Meters",
+      "text": "Since 1967, a 3.4-meter-tall basalt statue has stood guard at the entrance to the ancient manuscript institute.",
+      "spoken": "Since 1967, his 3.4-meter basalt statue has stood guard at Yerevan's Matenadaran.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Toros Roslin",
+  "ytTitle": "Toros Roslin, Master of Armenian Miniature Painting in Cilicia",
+  "ytLead": "In the 13th century, Toros Roslin revolutionized Armenian illumination from the fortress of Hromgla. His signed masterpieces now grace the finest collections of the Matenadaran and Jerusalem.",
+  "sourceHash": "9137b70c090f5db1c8d9a46ee22644efa0c07bc9b04916e11bd27b56bddc1d13",
+  "model": "gemini-flash-latest"
+}

@@ -2,6 +2,7 @@ import React from "react";
 import { Composition, Folder, Still } from "remotion";
 import { FPS, GarniShort, garniDuration } from "./garni/GarniShort";
 import { Banner } from "./channel/Banner";
+import { ErebuniRome, erebuniRomeDuration } from "./erebuni-rome/ErebuniRome";
 import { SHORTS } from "./shorts/all";
 import { ShortVideo, shortDuration } from "./shorts/ShortVideo";
 
@@ -36,6 +37,19 @@ export const RemotionRoot: React.FC = () => (
           component={GarniShort}
           defaultProps={{ lang }}
           durationInFrames={garniDuration(lang)}
+          fps={FPS}
+          width={1080}
+          height={1920}
+        />
+      ))}
+      {/* Hors file : publié à la main (src/erebuni-rome/ErebuniRome.tsx). */}
+      {(["fr", "en", "de", "it", "es", "hy", "ru"] as const).map((lang) => (
+        <Composition
+          key={lang}
+          id={`ErebuniRome${lang[0].toUpperCase()}${lang[1]}`}
+          component={ErebuniRome}
+          defaultProps={{ lang }}
+          durationInFrames={erebuniRomeDuration(lang)}
           fps={FPS}
           width={1080}
           height={1920}

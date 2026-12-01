@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-01",
+  "lang": "it",
+  "generatedAt": "2026-12-01T03:30:06.734Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La giornata è segnata da sviluppi diplomatici, interni ed economici, con particolare attenzione all'iniziativa \"Pont de la paix\", alle elezioni locali e ai rapporti con la Russia.",
+  "topics": [
+    {
+      "title": "Iniziativa \"Pont de la paix\": preoccupazioni armene sul discorso dell'\"Azerbaigian occidentale\"",
+      "text": "La parte armena ha espresso preoccupazioni per la narrativa dell'\"Azerbaigian occidentale\" durante il quinto incontro dell'iniziativa. La prossima tavola rotonda si terrà in Azerbaigian e sono stati discussi anche i temi dei prigionieri e delle persone scomparse.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-preoccupations-de-linitiative-pont-de-la-paix-face-au-recit-de-lazerbaidjan-occidental/",
+          "title": "Les préoccupations de l’Initiative « Pont de la Paix » face au récit de « l’Azerbaïdjan occidental »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266978",
+          "title": "La partie arménienne a exprimé ses préoccupations concernant le discours dit de « l’Azerbaïdjan occidental » dans le cadre de l’initiative « Pont de la paix »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266968",
+          "title": "Les questions relatives aux prisonniers et aux personnes disparues ont également été abordées lors de la cinquième rencontre de l’initiative « Pont de la paix »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266953",
+          "title": "La prochaine table ronde de l’initiative « Pont de la paix » se tiendra en Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Colloquio telefonico tra Pashinyan e Putin",
+      "text": "Il Primo ministro armeno e il presidente russo hanno avuto un colloquio telefonico. Pashinyan ha inoltre affermato che l'Armenia non vede la necessità di una base militare russa sul suo territorio.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/entretien-telephonique-entre-le-premier-ministre-armenien-et-le-president-de-la-federation-de-russie/",
+          "title": "Entretien téléphonique entre le Premier ministre arménien et le président de la Fédération de Russie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266991",
+          "title": "Un entretien téléphonique entre le Premier ministre arménien et le président russe a eu lieu"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015713",
+          "title": "L’Arménie ne voit pas la nécessité d’une base militaire russe sur son territoire, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Elezioni locali: Contratto Civile superato in quattro comuni",
+      "text": "Il partito al governo Contratto Civile è arrivato secondo in quattro comuni. Sono stati registrati 27 casi di presunte irregolarità e Pashinyan ha criticato una danza con fucili d'assalto alla prima del film \"Monte\".",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015719",
+          "title": "Élections municipales en Arménie : le parti au pouvoir Contrat civil devancé dans quatre communes"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-critique-une-danse-aux-fusils-dassaut-a-lavant-premiere-du-film-monte/",
+          "title": "Pachinian critique une danse aux fusils d’assaut à l’avant-première du film « Monte »"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/declaration-de-la-fra-dachnaktsoutioun-nous-ne-renoncerons-jamais-aux-droits-et-aux-revendications-du-peuple-armenien/",
+          "title": "Déclaration de la FRA Dachnaktsoutioun : Nous ne renoncerons jamais aux droits et aux revendications du peuple arménien"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/27-signalements-dinfractions-presumees-lors-des-elections-locales/",
+          "title": "27 signalements d’infractions présumées lors des élections locales"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/referendum-pachinian-affirme-que-lopposition-parlementaire-votera-pour/",
+          "title": "Référendum : Pachinian affirme que l’opposition parlementaire votera pour"
+        }
+      ]
+    },
+    {
+      "title": "Nuovo ambasciatore in Belgio e accordo TRIPP con gli USA",
+      "text": "L'Armenia ha nominato un nuovo ambasciatore in Belgio. Sono stati conclusi i negoziati con gli Stati Uniti sull'accordo tra azionisti del progetto TRIPP, su cui l'Iran ha espresso un commento.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267015",
+          "title": "L’Arménie et les États-Unis ont achevé les négociations sur l’accord entre actionnaires du TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266989",
+          "title": "L’Arménie nomme un nouvel ambassadeur en Belgique"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-porte-parole-du-ministere-iranien-des-affaires-etrangeres-commente-le-projet-armeno-americain-tripp/",
+          "title": "Le porte-parole du ministère iranien des Affaires étrangères commente le projet arméno-américain TRIPP"
+        }
+      ]
+    },
+    {
+      "title": "Indicatori di povertà in calo e investimenti in obbligazioni statali",
+      "text": "Il ministro del Lavoro ha indicato che i tassi di povertà ed estrema povertà sono diminuiti, con previsioni migliori per il 2026. I privati possono ora investire in obbligazioni statali armene.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-particuliers-peuvent-investir-dans-les-obligations-detat-armeniennes/",
+          "title": "Les particuliers peuvent investir dans les obligations d’État arméniennes"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/en-armenie-les-taux-de-pauvrete-et-dextreme-pauvrete-ont-diminue-et-les-indicateurs-de-2026-seront-meilleurs-indique-le-ministre-du-travail-et-des-affaires-sociales/",
+          "title": "En Arménie, les taux de pauvreté et d’extrême pauvreté ont diminué et les indicateurs de 2026 seront meilleurs indique le ministre du Travail et des Affaires sociales"
+        }
+      ]
+    },
+    {
+      "title": "Vagharshapat capitale della gioventù armena per il 2028",
+      "text": "Vagharshapat (Etchmiadzin) è stata proclamata capitale della gioventù dell'Armenia per il 2028. È prevista anche la costruzione di una nuova stazione della metropolitana a Erevan.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/vagharshapat-etchmiadzine-designe-capitale-de-la-jeunesse-darmenie-pour-2028/",
+          "title": "Vagharshapat (Etchmiadzine), désigne Capitale de la jeunesse d’Arménie pour 2028"
+        },
+        {
+          "source": "artzakank",
+          "url": "https://artzakank-echo.ch/2026/11/30/40-ans-et-apres/",
+          "title": "40 ANS, ET APRÈS?"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/il-est-prevu-de-construire-une-nouvelle-station-de-metro-a-erevan-au-milieu-du-troncon-entre-la-station-zoravar-andranik-et-sasuntsi-davit/",
+          "title": "Il est prévu de construire une nouvelle station de métro à Erevan au milieu du tronçon entre la station Zoravar Andranik et Sasuntsi Davit"
+        }
+      ]
+    },
+    {
+      "title": "Successo sportivo e culturali: medaglia a Tokyo e Aivazovsky a Londra",
+      "text": "I pattinatori che rappresentano l'Armenia hanno conquistato una storica medaglia di bronzo a Tokyo. Il quadro \"Venezia di notte\" di Aivazovsky è stato venduto a Londra per 1,3 milioni di euro.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-tableau-venise-la-nuit-daivazovski-vendu-a-londres-pour-13-million-deuros/",
+          "title": "Le tableau « Venise la nuit » d’Aïvazovski vendu à Londres pour 1,3 million d’euros"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/exploit-historique-les-patineurs-representant-larmenie-decrochent-une-medaille-de-bronze-a-tokyo/",
+          "title": "Exploit historique : les patineurs représentant l’Arménie décrochent une médaille de bronze à Tokyo"
+        }
+      ]
+    }
+  ]
+}

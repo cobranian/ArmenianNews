@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-30",
+  "lang": "en",
+  "generatedAt": "2026-11-30T03:30:13.313Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Today's headlines cover a range of topics from sports and culture to diaspora initiatives and political developments concerning Armenia and Artsakh.",
+  "topics": [
+    {
+      "title": "Chess World Cup 2026: Sindarov beats Gukesh",
+      "text": "Javokhir Sindarov defeated Gukesh Dommaraju in the fifth game of the World Cup 2026. The match marks a significant result in the ongoing tournament.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170565/",
+          "title": "World Cup 2026: Sindarov defeats Gukesh in the 5th game"
+        }
+      ]
+    },
+    {
+      "title": "Football roundup: Arsenal hold Man City; Barcelona rout opponent",
+      "text": "Arsenal and Manchester City played out a draw, while a hat-trick from Raphinha powered Barcelona to a 5-1 victory. Video highlights are available for both matches.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170563/",
+          "title": "Arsenal and Manchester City draw (video)"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170562/",
+          "title": "Raphinha's hat-trick helps Barcelona to a 5-1 victory (video)"
+        }
+      ]
+    },
+    {
+      "title": "Ani Amiraghyan wins ITF W15 title in Turkey",
+      "text": "Armenian tennis player Ani Amiraghyan claimed the championship at an ITF W15 tournament held in Turkey. The victory adds to her professional circuit achievements.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170558/",
+          "title": "Ani Amiraghyan wins ITF W15 tournament in Turkey"
+        }
+      ]
+    },
+    {
+      "title": "Yerevan's 'Haunted House' at 22 Moskovyan Street profiled",
+      "text": "A feature explores the history of the mysterious abandoned building at 22 Moskovyan Street in central Yerevan, examining its architect and the reasons it has stood empty for decades.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://style.news.am/eng/news/117354/",
+          "title": "The Mysterious “Haunted House” in Central Yerevan: Who Designed the Building at 22 Moskovyan Street and Why Has It Stood Empty for Decades?"
+        }
+      ]
+    },
+    {
+      "title": "FEMINNO 2026 brings female innovation to Armenia's regions",
+      "text": "The FEMINNO 2026 initiative is expanding female-led innovation projects into Armenia's regional areas. The program aims to empower women entrepreneurs outside the capital.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/feminno-2026-brings-female-innovation-to-armenias-regions/",
+          "title": "FEMINNO 2026 Brings Female Innovation to Armenia’s Regions"
+        }
+      ]
+    },
+    {
+      "title": "Capitol Hill hearing highlights threats to Armenia",
+      "text": "A hearing on Capitol Hill raised alarms regarding what participants described as existential threats to Christian Armenia from Turkey and Azerbaijan. The session underscores ongoing geopolitical concerns.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/capitol-hill-hearing-raises-alarm-over-turkey-and-azerbaijans-existential-threat-to-christian-armenia/",
+          "title": "Capitol Hill Hearing Raises Alarm over Turkey and Azerbaijan’s Existential Threat to Christian Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Commemorative plaque unveiled for Hrayr Soghomonian",
+      "text": "A commemorative plaque honoring Hrayr Soghomonian has been unveiled in Armenia. The ceremony pays tribute to his legacy and contributions.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/commemorative-plaque-unveiled-in-honor-of-hrayr-soghomonian/",
+          "title": "Commemorative Plaque Unveiled in Honor of Hrayr Soghomonian"
+        }
+      ]
+    }
+  ]
+}

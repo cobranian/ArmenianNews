@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "lang": "es",
+  "generatedAt": "2026-11-30T03:30:13.313Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La prensa armenia destaca hoy avances en el mercado de capitales, procesos judiciales por corrupción y la digitalización de la formación profesional, junto a actividades culturales internacionales.",
+  "topics": [
+    {
+      "title": "Crecimiento del mercado de capitales armenio",
+      "text": "El mercado de capitales de Armenia superó los 4,3 billones de drams, alcanzando el 35 % del PIB, lo que refleja su expansión sostenida.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/mercado-capitales-armenia-supera-4-3-billones-drams-pib/",
+          "title": "Mercado de capitales de Armenia supera los 4,3 billones de drams y alcanza 35% del PIB"
+        }
+      ]
+    },
+    {
+      "title": "Juicio por corrupción en proyecto urbano financiado por la UE",
+      "text": "Cuatro acusados fueron enviados a juicio por presunta corrupción en un proyecto urbano de la Unión Europea en Vanadzor y Gyumri.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/juicio-corrupcion-proyecto-urbano-ue-vanadzor-gyumri/",
+          "title": "Envían a juicio a cuatro acusados por corrupción en proyecto urbano de la UE en Vanadzor y Gyumri"
+        }
+      ]
+    },
+    {
+      "title": "Nuevos procedimientos de licenciamiento y digitalización de la formación profesional",
+      "text": "Armenia aprobó nuevos procedimientos de licenciamiento para programas de formación profesional y fijó la digitalización total del sector para 2029.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-licencias-formacion-profesional/",
+          "title": "Armenia aprueba nuevos procedimientos de licenciamiento para programas de formación profesional y fija su digitalización total para 2029"
+        }
+      ]
+    },
+    {
+      "title": "Advertencia sobre la retirada de guardias fronterizos rusos",
+      "text": "Konstantin Zatulin advirtió que Armenia enfrentaría tiempos difíciles si se retiran los guardias fronterizos rusos desplegados en el país.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/zatulin-retiro-guardias-fronterizos-rusos-armenia/",
+          "title": "Konstantin Zatulin advierte sobre tiempos difíciles para Armenia si se retiran los guardias fronterizos rusos"
+        }
+      ]
+    },
+    {
+      "title": "Concierto de Andrea Bocelli y la Orquesta Sinfónica Estatal de Armenia en Jordania",
+      "text": "Andrea Bocelli y la Orquesta Sinfónica Estatal de Armenia actuaron juntos en la Pequeña Petra, en Jordania, como parte de una gira internacional.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/andrea-bocelli-orquesta-sinfonica-estatal-armenia-petra/",
+          "title": "Andrea Bocelli y la Orquesta Sinfónica Estatal de Armenia actúan en la Pequeña Petra de Jordania"
+        }
+      ]
+    },
+    {
+      "title": "Fondo de Embajadores de EE. UU. apoya conservación de manuscritos en el Matenadaran",
+      "text": "El Fondo de los Embajadores de Estados Unidos respalda la conservación de manuscritos en el Matenadaran, reforzando la preservación del patrimonio cultural armenio.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/fondo-embajadores-estados-unidos-matenadaran/",
+          "title": "Fondo de los Embajadores de Estados Unidos respalda la conservación de manuscritos en el Matenadaran"
+        }
+      ]
+    },
+    {
+      "title": "Martín Karadagian y la creación de los superhéroes argentinos",
+      "text": "Un artículo repasa cómo Martín Karadagian, figura emblemática de la lucha libre, creó a los superhéroes de la televisión argentina.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/martin-karadagian-argentina-titanes-en-el-ring/",
+          "title": "¿Cómo creó Martín Karadagian a los superhéroes de Argentina?. Por Vartan Estukyan"
+        }
+      ]
+    }
+  ]
+}

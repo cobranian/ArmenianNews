@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-29",
+  "lang": "fr",
+  "generatedAt": "2026-11-29T03:29:50.601Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "L'actualité du jour est marquée par les relations arméno-russes, les perspectives économiques, la vie culturelle et plusieurs enjeux sociétaux en Arménie et dans la diaspora.",
+  "topics": [
+    {
+      "title": "Rencontre Pachtinian-Poutine et base militaire russe",
+      "text": "Le Premier ministre arménien et le président russe doivent discuter de l'avenir de la base militaire russe en Arménie. Cette rencontre s'inscrit dans le cadre de l'évolution des relations bilatérales et de sécurité régionale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-et-le-president-russe-discuteront-de-la-base-militaire-russe-en-armenie/",
+          "title": "Le Premier ministre arménien et le président russe discuteront de la base militaire russe en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Perspectives économiques et campagne « Consommons arménien »",
+      "text": "Les prévisions tablent sur une croissance de 5,6 % pour 2026 malgré les risques externes. Parallèlement, les autorités encouragent la consommation de produits arméniens pour les fêtes de fin d'année, tant en Arménie que dans la diaspora.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/consommons-armenien-les-produits-armeniens-devraient-etre-particulierement-presents-sur-les-tables-des-fetes-en-armenie-et-dans-la-diaspora-affirme-arayik-harutyunyan/",
+          "title": "« Consommons arménien ! » : Les produits arméniens devraient être particulièrement présents sur les tables des fêtes, en Arménie et dans la diaspora affirme Arayik Harutyunyan"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/les-previsions-de-croissance-de-larmenie-tablent-a-56-pour-2026-malgre-les-risques-externes/",
+          "title": "Les prévisions de croissance de l’Arménie tablent à 5,6 % pour 2026, malgré les risques externes"
+        }
+      ]
+    },
+    {
+      "title": "Débats constitutionnels et projet TRIPP",
+      "text": "L'analyste Gor Abrahamian juge infondée la qualification d'« aliévienne » de la réforme constitutionnelle par l'opposition. Le politologue Nerses Kopalian estime quant à lui que le projet TRIPP doit permettre à l'Arménie de sortir de son blocus.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36323/",
+          "title": "Constitution : l’analyste Gor Abrahamian juge infondée l’étiquette « aliévienne » de l’opposition"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36310/",
+          "title": "Selon le politologue Nerses Kopalian, le projet TRIPP doit aider l’Arménie à sortir de son blocus"
+        }
+      ]
+    },
+    {
+      "title": "Patrimoine culturel : manuscrits du Matenadaran et cinéma",
+      "text": "Le Fonds des ambassadeurs américains pour la préservation du patrimoine culturel soutient la conservation de manuscrits uniques au Matenadaran. Harutyun Khachatryan a été réélu à la présidence de l'Union des cinéastes d'Arménie.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-fonds-des-ambassadeurs-americains-pour-la-preservation-du-patrimoine-culturel-a-soutenu-la-preservation-de-manuscrits-uniques-conserves-au-matenadaran-derevan/",
+          "title": "Le Fonds des ambassadeurs américains pour la préservation du patrimoine culturel a soutenu la préservation de manuscrits uniques conservés au Matenadaran d’Erevan"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/harutyun-khachatryan-reelu-president-de-lunion-des-cineastes-darmenie/",
+          "title": "Harutyun Khachatryan réélu président de l’Union des cinéastes d’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Enjeux sociétaux : santé, prison et biens municipaux",
+      "text": "Erevan accueille une Expo Internationale de la Santé et un Congrès sur la Médecine de la Douleur. Des alertes dénoncent des conditions de détention préoccupantes à la prison d'Armavir, tandis que la mairie d'Erevan est accusée d'utiliser sans fondement juridique les biens de « Multi Wellness ».",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/deux-evenements-majeurs-a-erevan-expo-internationale-de-la-sante-et-congres-sur-la-medecine-de-la-douleur/",
+          "title": "Deux événements majeurs à Erevan : Expo Internationale de la Santé et Congrès sur la Médecine de la Douleur"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/la-mairie-derevan-utilise-sans-fondement-juridique-les-biens-mobiliers-de-multi-wellness/",
+          "title": "La mairie d’Erevan utilise sans fondement juridique les biens mobiliers de « Multi Wellness »"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/un-detenu-couvert-de-pustules-maintenu-en-cellule-une-personne-transgenre-privee-de-soins-des-alertes-a-la-prison-darmavir/",
+          "title": "« Un détenu couvert de pustules maintenu en cellule, une personne transgenre privée de soins » : des alertes à la prison d’Armavir"
+        }
+      ]
+    },
+    {
+      "title": "Football et patinage artistique",
+      "text": "Youri Djorkaeff doit rencontrer début décembre les représentants des clubs de football arméniens. En patinage artistique, le couple Karina Akopova et Nikita Rakhmani a remporté la médaille de bronze au Trophée NHK au Japon.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/djorkaeff-rencontrera-les-representants-des-clubs-de-football-armeniens-debut-decembre/",
+          "title": "Djorkaeff rencontrera les représentants des clubs de football arméniens début décembre"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-couple-karina-akopova-nikita-rakhmani-armenie-remporte-la-medaille-de-bronze-lors-dune-competition-internationale-de-patinage-artistique-trophee-nhk-au-japon/",
+          "title": "Le couple Karina Akopova/Nikita Rakhmani (Arménie) remporte la médaille de bronze lors d’une compétition internationale de patinage artistique Trophée NHK au Japon"
+        }
+      ]
+    },
+    {
+      "title": "Vie religieuse et diaspora",
+      "text": "Le Saint-Siège d'Etchmiadzine a célébré la fête des premiers prophètes arméniens avec l'exposition de la Sainte Lance. L'Organisation Terre et Culture organise une journée d'étude à Paris le 29 novembre.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-saint-siege-detchmiadzine-a-celebre-la-fete-des-premiers-prophetes-armeniens-le-saint-geghard-la-sainte-lance-a-ete-expose-dans-la-salle-de-priere-aux-chandelles-du-saint-siege/",
+          "title": "Le Saint-Siège d’Etchmiadzine a célébré la fête des premiers prophètes Arméniens. Le « Saint Geghard » (la Sainte Lance) a été exposé dans la salle de prière aux chandelles du Saint-Siège"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/journee-detude-de-lorganisation-terre-et-culture-a-paris-le-29-novembre/",
+          "title": "Rappel : Journée d’étude de l’Organisation Terre et Culture à paris le 29 novembre"
+        }
+      ]
+    }
+  ]
+}

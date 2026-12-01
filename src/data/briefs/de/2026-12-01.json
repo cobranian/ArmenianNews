@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "lang": "de",
+  "generatedAt": "2026-12-01T03:30:06.734Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über innenpolitische Entwicklungen, aussenpolitische Kontakte sowie kulturelle und gesellschaftliche Themen.",
+  "topics": [
+    {
+      "title": "Telefongespräch Paschinjan – Putin",
+      "text": "Der armenische Ministerpräsident und der russische Präsident haben ein Telefongespräch geführt. Mehrere Quellen bestätigen den Austausch, ohne Details zum Inhalt zu nennen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/entretien-telephonique-entre-le-premier-ministre-armenien-et-le-president-de-la-federation-de-russie/",
+          "title": "Entretien téléphonique entre le Premier ministre arménien et le président de la Fédération de Russie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266991",
+          "title": "Un entretien téléphonique entre le Premier ministre arménien et le président russe a eu lieu"
+        }
+      ]
+    },
+    {
+      "title": "Initiative «Friedensbrücke» und Narrativ «Westliches Aserbaidschan»",
+      "text": "Armenische Stellen äussern Besorgnis über das aserbaidschanische Narrativ «Westliches Aserbaidschan» im Rahmen der Initiative «Friedensbrücke». Die nächste Runde der Gespräche soll in Aserbaidschan stattfinden. Auch Fragen zu Gefangenen und Vermissten wurden thematisiert.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-preoccupations-de-linitiative-pont-de-la-paix-face-au-recit-de-lazerbaidjan-occidental/",
+          "title": "Les préoccupations de l’Initiative « Pont de la Paix » face au récit de « l’Azerbaïdjan occidental »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266978",
+          "title": "La partie arménienne a exprimé ses préoccupations concernant le discours dit de « l’Azerbaïdjan occidental » dans le cadre de l’initiative « Pont de la paix »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266968",
+          "title": "Les questions relatives aux prisonniers et aux personnes disparues ont également été abordées lors de la cinquième rencontre de l’initiative « Pont de la paix »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266953",
+          "title": "La prochaine table ronde de l’initiative « Pont de la paix » se tiendra en Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Kommunalwahlen: Zivilvertrag in vier Gemeinden hinten",
+      "text": "Bei den Kommunalwahlen in Armenien liegt die regierende Partei Zivilvertrag in vier Gemeinden hinter den Konkurrenten. Zudem wurden 27 Meldungen über mutmassliche Verstösse registriert.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015719",
+          "title": "Élections municipales en Arménie : le parti au pouvoir Contrat civil devancé dans quatre communes"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/27-signalements-dinfractions-presumees-lors-des-elections-locales/",
+          "title": "27 signalements d’infractions présumées lors des élections locales"
+        }
+      ]
+    },
+    {
+      "title": "Vagharshapat wird Jugendhauptstadt 2028",
+      "text": "Die Stadt Vagharshapat (Etschmiadsin) wurde zur Jugendhauptstadt Armeniens für das Jahr 2028 ernannt. Zwei Agenturen melden die Proklamation übereinstimmend.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/vagharshapat-etchmiadzine-designe-capitale-de-la-jeunesse-darmenie-pour-2028/",
+          "title": "Vagharshapat (Etchmiadzine), désigne Capitale de la jeunesse d’Arménie pour 2028"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267011",
+          "title": "Vagharshapat a été proclamée capitale de la jeunesse de l’Arménie pour 2028"
+        }
+      ]
+    },
+    {
+      "title": "Armenien plant eigenständige Grenzüberwachung zu Türkei und Iran",
+      "text": "Laut einem Bericht will Armenien die Überwachung seiner Grenzen zur Türkei und zum Iran künftig selbst übernehmen. Weitere Einzelheiten werden in der Meldung nicht genannt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/larmenie-prevoit-de-reprendre-seule-la-surveillance-de-ses-frontieres-avec-la-turquie-et-liran",
+          "title": "L’Arménie prévoit de reprendre seule la surveillance de ses frontières avec la Turquie et l’Iran"
+        }
+      ]
+    },
+    {
+      "title": "Aivazovskis «Venedig bei Nacht» in London versteigert",
+      "text": "Das Gemälde «Venedig bei Nacht» von Iwan Aiwazowski wurde bei einer Auktion in London für 1,3 Millionen Euro verkauft. Der Verkauf wird von einer Kulturrubrik gemeldet.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-tableau-venise-la-nuit-daivazovski-vendu-a-londres-pour-13-million-deuros/",
+          "title": "Le tableau « Venise la nuit » d’Aïvazovski vendu à Londres pour 1,3 million d’euros"
+        }
+      ]
+    },
+    {
+      "title": "Armenische Eiskunstläufer gewinnen Bronze in Tokio",
+      "text": "Ein armenisches Paar hat bei einem Wettkampf in Tokio historisch die Bronzemedaille errungen. Es handelt sich um den ersten Medaillengewinn in dieser Disziplin für Armenien.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/exploit-historique-les-patineurs-representant-larmenie-decrochent-une-medaille-de-bronze-a-tokyo/",
+          "title": "Exploit historique : les patineurs représentant l’Arménie décrochent une médaille de bronze à Tokyo"
+        }
+      ]
+    }
+  ]
+}

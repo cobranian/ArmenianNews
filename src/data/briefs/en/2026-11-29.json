@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-29",
+  "lang": "en",
+  "generatedAt": "2026-11-29T03:29:50.601Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Today's briefing covers key developments in Armenian politics, economy, sports, and culture, alongside international health and science news reported by local outlets.",
+  "topics": [
+    {
+      "title": "Armenia's Draft Constitution Debated by Ruling Party and Civil Society",
+      "text": "The Civil Contract faction convened a meeting to discuss the draft Constitution, while analysts highlight potential human rights risks in the proposed changes. The Union of Manufacturers and Businessmen of Armenia (UFPA) also held its 16th congress, re-electing Harutyun Khachatryan as president.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266905",
+          "title": "UFPA holds 16th congress, reviews work carried out in 2022-2026"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015696",
+          "title": "Beyond the preamble: The human rights risks in Armenia’s draft constitution"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266890",
+          "title": "Harutyun Khachatryan re-elected UFPA president"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266886",
+          "title": "Civil Contract faction convenes meeting on draft Constitution"
+        }
+      ]
+    },
+    {
+      "title": "Firebird Plans Major AI Investment Increase in Armenia",
+      "text": "According to CivilNet, Firebird plans to double its AI investment in Armenia to $8 billion. This was highlighted as the lead story in this week's business roundup.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015675",
+          "title": "Firebird plans to double AI investment in Armenia to $8 billion: THIS WEEK IN BUSINESS"
+        }
+      ]
+    },
+    {
+      "title": "Armenian Athletes Secure Medals in International Competitions",
+      "text": "Armenia won two gold medals at the Para-weightlifting World Championships. Additionally, the figure skating pair Akopova-Rakhmanin claimed a bronze medal at the ISU Grand Prix NHK Trophy.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170544/",
+          "title": "Para-weightlifting World Championships: Armenia wins 2 gold medals"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266897",
+          "title": "ISU Grand Prix 2026 NHK Trophy: Armenia’s Akopova-Rakhmanin pair take bronze"
+        }
+      ]
+    },
+    {
+      "title": "Domestic Security and Environmental Updates",
+      "text": "Rangers successfully prevented a wildfire from spreading to forests in Tavush Province. Meanwhile, the Deputy Defense Minister visited troops at military bases, and the country expects precipitation next week.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266903",
+          "title": "Rangers prevent wildfire from spreading to forests in Tavush Province"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266896",
+          "title": "Deputy defense minister visits troops at military bases"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266884",
+          "title": "Precipitation expected in Armenia next week"
+        }
+      ]
+    },
+    {
+      "title": "Legal Developments Involving Former Officials",
+      "text": "The former Prosecutor General has been charged with negligence regarding the 1998 assassination probe of a Deputy Defense Minister. The U.S. is also supporting the preservation of rare manuscripts at the Matenadaran.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266899",
+          "title": "U.S. fund supports preservation of rare manuscripts at Matenadaran"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266887",
+          "title": "Former prosecutor general charged with negligence over 1998 assassination probe of deputy defense minister"
+        }
+      ]
+    },
+    {
+      "title": "Armenian State Symphony Orchestra Performs with Andrea Bocelli",
+      "text": "The Armenian State Symphony Orchestra performed alongside Andrea Bocelli in Jordan and is scheduled for an upcoming concert in Abu Dhabi.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1266907",
+          "title": "Armenian State Symphony Orchestra performs with Andrea Bocelli in Jordan, set for Abu Dhabi concert"
+        }
+      ]
+    },
+    {
+      "title": "International Health and Science Findings Reported",
+      "text": "Studies covered by News.am indicate early signs of heart attack and stroke risk can be detected 30 years in advance, flu vaccination after a heart attack lowers death risk, and Japanese scientists improved anticancer drug delivery. Research also identified 207 height-related genes and linked fathers' antidepressant use to hypertension risk in children.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43242",
+          "title": "The Conversation: High blood sugar may increase the risk of frozen shoulder"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43241",
+          "title": "The raw milk trend: does it have any advantages over regular milk?"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43240",
+          "title": "JAMA Network Open: Early Signs of Heart Attack and Stroke Risk Can Be Detected 30 Years Before They Occur"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43239",
+          "title": "Why some people are much taller or shorter than expected: study identifies 207 height-related genes"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43238",
+          "title": "LRHE: Flu vaccination after a heart attack linked to lower risk of death within a year"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43237",
+          "title": "Why Weight Returns After Weight Loss and How to Choose Obesity Treatment"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43236",
+          "title": "Japanese scientists find a way to improve delivery of an anticancer drug to tumors"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43233",
+          "title": "Fathers’ antidepressant use linked to slightly higher risk of hypertension in children"
+        }
+      ]
+    }
+  ]
+}

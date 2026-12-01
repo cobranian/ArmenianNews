@@ -184,7 +184,8 @@ export function cultureItems(articles) {
 // (une vidéo par langue n'a rien à faire dans le dépôt ni dans dist/).
 // `reels` (src/data/reels.json) : { [slug]: { [lang]: { asset, music } } }.
 // Un Reel n'existe que si l'article ET sa vidéo existent dans la langue :
-// URL, titre, description et image sont ceux de l'article, jamais réécrits.
+// URL, titre, description et image sont ceux de l'article, jamais réécrits
+// — sauf pour une variante (champ `article`, voir variantReels).
 export const REEL_BASE = 'https://github.com/cobranian/ArmenianNews/releases/download/reels-1/'
 
 export function reelItems(articles, reels) {
@@ -197,7 +198,33 @@ export function reelItems(articles, reels) {
     // crédite (culture-short-credits.mjs). Absentes : la légende d'avant.
     const more = creditedShortImages(metaOf.get(slug)).map(({ author, license }) => ({ author: author ?? null, license: license ?? null }))
     return [{ ...it, id: `reel:${slug}`, kind: 'reel', video: { url: REEL_BASE + r.asset, music: r.music }, ...(more.length ? { moreImages: more } : {}) }]
-  })
+  }).concat(variantReels(articles, reels))
+}
+
+// Un Short HORS FILE (video/src/erebuni-rome/) : un autre récit sur la photo
+// d'un article, sous sa propre clé — l'article a déjà son Reel sous son slug.
+// Entrée : { asset, music, article, title, description, date }. L'URL et
+// l'image restent celles de l'article (le Reel y renvoie) ; le titre, la
+// description et la date sont ceux du Short. Sans son article dans la
+// langue, rien : un Reel ne renvoie jamais vers une page absente.
+function variantReels(articles, reels) {
+  const base = new Map(cultureItems(articles).map((it) => [`${it.id.slice('culture:'.length)}/${it.lang}`, it]))
+  return Object.entries(reels ?? {}).flatMap(([key, langs]) =>
+    Object.entries(langs).flatMap(([lang, r]) => {
+      if (!r.article) return []
+      const it = base.get(`${r.article}/${lang}`)
+      if (!it) return []
+      return [{
+        ...it,
+        id: `reel:${key}`,
+        kind: 'reel',
+        date: r.date ?? it.date,
+        title: r.title ?? it.title,
+        description: r.description ?? it.description,
+        video: { url: REEL_BASE + r.asset, music: r.music },
+      }]
+    }),
+  )
 }
 
 // Le jour civil à Erevan (UTC+4, sans heure d'été) : c'est lui qui borne
