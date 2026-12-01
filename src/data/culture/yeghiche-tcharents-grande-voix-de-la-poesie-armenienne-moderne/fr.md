@@ -1,0 +1,33 @@
+---
+title: "Yeghiché Tcharents, le verbe incandescent de l'Arménie moderne"
+description: "Figure majeure des lettres arméniennes du XXe siècle, Yeghiché Tcharents a incarné le destin tragique et la vitalité poétique de sa nation."
+date: "2026-12-01"
+---
+
+Né le 13 mars 1897 à Kars, alors sous administration de l'Empire russe, Yeghiché Soghomonian est devenu sous le nom de Yeghiché Tcharents le père de la littérature arménienne moderne. Issu d'une famille de marchands de tapis originaire de la communauté arménienne de Maku, en Perse, le jeune garçon grandit avec ses trois frères et ses trois sœurs dans un environnement austère. À Kars, il fréquente l'école arménienne puis l'école technique russe entre 1908 et 1912. Grand lecteur initié très tôt à la poésie arménienne et russe ainsi qu'aux œuvres de Dante, Victor Hugo et François Villon, il publie son tout premier poème en 1912 dans la revue *Patani* de Tiflis. Deux ans plus tard paraît son premier recueil, *Trois chants pour une jeune fille pâle*, dédié à son premier amour de jeunesse, Astghik Ghondakhchyan. C'est à cette époque qu'il adopte le pseudonyme de Tcharents, lié selon les récits à son tempérament d'enfant indiscipliné, au nom d'un médecin de passage, au poème *Anchar* de Pouchkine ou à la racine de la langue classique évoquant le mal.
+
+## L'épreuve du feu et la vision dantesque
+
+L'engagement de Tcharents est indissociable des bouleversements de son temps. En 1915, alors que le gouvernement ottoman perpètre le génocide des Arméniens, le jeune homme de dix-huit ans s'enrôle comme volontaire et infirmier au sein du 6e détachement arménien sur le front du Caucase. Arrivé jusqu'à la ville de Van après avoir franchi les neiges du mont Tapariz jonchées de cadavres de vieillards, de femmes et d'enfants, il est confronté aux destructions massives infligées à la population arménienne. 
+
+Cette expérience terrible donne naissance à la *Légende dantesque*, composée entre 1915 et 1916. Ce long poème, l'un des premiers témoignages écrits sur le génocide dans la littérature arménienne, traduit l'effroi face à l'anéantissement tout en amorçant une refondation esthétique. Après un passage par l'Université populaire Chaniavski à Moscou à l'automne 1916, où il participe en février 1917 à la libération des prisonniers de la prison Boutyrka, Tcharents s'engage dans les rangs de l'Armée rouge en 1918. Il voit alors dans la révolution l'espoir d'une renaissance politique et culturelle pour son peuple.
+
+## Entre audace révolutionnaire et attachement à la terre natale
+
+De retour en Arménie en 1919, Tcharents enseigne d'abord dans le village de Bashkyadiklar. Son génie est rapidement reconnu par le critique et ministre de l'Instruction publique Nikol Aghbalyan, qui consacre dès octobre 1919 une séance de la Société littéraire arménienne à son œuvre, avant de lui confier des responsabilités ministérielles. Après la soviétisation de l'Arménie à la fin de 1920, le poète prend la direction du département des Arts au sein du Commissariat du peuple à l'Instruction.
+
+C'est au cours de ces années bouillonnantes qu'il compose son ode célèbre, *Yes im anush Hayastani* (1920-1921), célébrant avec ferveur les fruits ensoleillés et le verbe de sa douce patrie. En 1921, il épouse Arpenik Ter-Astvatsatryan, qu'il désigne comme son amie héroïque, et part étudier à Moscou. L'année suivante, il publie à Moscou un recueil en deux volumes et signe avec Gevorg Abov et Azat Vshtuni la « Déclaration des trois », réclamant un art prolétarien vigoureux. 
+
+Entre la fin 1924 et l'été 1925, Tcharents voyage à Constantinople, Athènes, Rome — où il rencontre Avetik Issahakian —, Venise, Paris et Berlin. À son retour, il prend la tête de l'union littéraire « Noyember » et travaille pour les éditions d'État. En 1926 paraît son grand roman satirique *Pays Naïri*, portrait sans fard de la ville de Kars et de sa chute durant le premier conflit mondial, illustré par Martiros Sarian. La même année, en septembre, une crise personnelle le mène en prison après avoir blessé légèrement par balle une jeune fille, Marianna Ayvazyan, épisode dont il tire le récit *De la maison de rééducation d'Erevan*. Le décès d'Arpenik en 1927 le plonge dans un immense deuil, consigné dans le recueil *Aube épique* (1930). En 1931, il se remarie avec Isabella Kodabashyan, avec qui il a deux filles, Arpenik (née en 1932) et Anahit (née en 1935).
+
+## L'étau de la Grande Purge et la fin tragique
+
+Au début des années 1930, Tcharents publie son ultime chef-d'œuvre de son vivant, le *Livre du chemin* (1933-1934), conçu avec l'artiste Hakob Kodjoyan. L'ouvrage propose une vaste méditation sur l'histoire arménienne et l'épopée de *David de Sassoun*. Les autorités soviétiques censurent l'ouvrage et dénoncent des tendances nationalistes, notamment en raison d'un message dissimulé devenu célèbre : « Peuple arménien, ton unique salut est dans ta force d'unité ».
+
+Privé de fonctions officielles et marginalisé à partir de 1935, Tcharents souffre en outre de violentes coliques néphrétiques et devient dépendant de la morphine pour calmer la douleur. L'assassinat en juillet 1936 de son ami Aghasi Khanjian par Lavrenti Beria, auquel il consacre les sonnets du *Dauphin de Naïri*, puis la disparition du compositeur Komitas, immortalisée par son émouvant *Requiem æternam*, assombrissent ses derniers mois. Placé sous assignation à résidence à l'automne 1936, il est arrêté par le NKVD le 27 juillet 1937 sous l'accusation d'activités trotskistes et nationalistes. Atteint de multiples complications pulmonaires, rénales et hépatiques, il meurt le 27 novembre 1937 à l'hôpital de la prison centrale d'Erevan, à l'âge de quarante ans. Son épouse Isabella est déportée au Kazakhstan, tandis que l'emplacement exact de la sépulture du poète demeure inconnu.
+
+## Un héritage indestructible
+
+Grâce au dévouement de sa fidèle amie l'artiste Regina Ghazaryan et de ses proches, qui enfouirent sous terre manuscrits et carnets, l'œuvre de Tcharents a échappé à la destruction totale. En mars 1954, un discours d'Anastas Mikoyan à Erevan ouvre la voie à sa réhabilitation officielle, prononcée le 25 mai 1955. 
+
+L'Arménie a depuis lors rendu de multiples hommages à sa voix la plus novatrice : l'architecte Rafayel Israyelian a érigé en 1957 « L'Arc de Tcharents » sur la route de Garni, face au mont Ararat ; la ville de Lusavan a pris le nom de Tcharentsavan en 1967 ; et son appartement du 17, avenue Mesrop-Machtots à Erevan est devenu un musée en 1975 sous l'impulsion de ses filles. Traduit notamment par Louis Aragon, Anna Akhmatova et Boris Pasternak, célébré sur les timbres et la monnaie d'Arménie, Yeghiché Tcharents demeure la conscience vibrante et indomptée des lettres nationales.
