@@ -3613,6 +3613,19 @@
     "hash": "e511d8c70f36",
     "lastCallAt": "2026-12-01T14:30:12.261Z"
   },
+  "https://news.am/hy/news/1078417": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1078417",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Արթիկում 7 անձ է ձերբակալվել է, այդ թվում՝ Արթիկի նախկին համայնքապետ Մխիթար Վարագյանը",
+    "image": "https://news.am/storage/media/26/12/01/cTBPUCTn7UucIMdh.webp",
+    "rubric": "politique",
+    "date": "2026-12-01T15:25:39.000Z",
+    "checkedAt": "2026-12-01T15:30:24.345Z",
+    "hash": "df019cf5e2c2"
+  },
   "https://news.am/ru/news/1078144": {
     "attempts": 1,
     "resumes": {
@@ -5001,6 +5014,18 @@
     "date": "2026-12-01T11:23:00.000Z",
     "checkedAt": "2026-12-01T11:30:16.798Z"
   },
+  "https://style.news.am/arm/news/117395/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://style.news.am/arm/news/117395/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գանձեր, պատերազմներ և համաշխարհային ֆինանսական փլուզում. ինչ է Նոստրադամուսը կանխատեսել 2027–ի համար",
+    "image": "https://style.news.am/static/news/s/2026/12/117395.jpg",
+    "rubric": "culture",
+    "date": "2026-12-01T15:29:00.000Z",
+    "checkedAt": "2026-12-01T15:30:24.345Z"
+  },
   "https://style.news.am/arm/news/117401/": {
     "attempts": 1,
     "resumes": {
@@ -5107,6 +5132,20 @@
     "hash": "8cf07f92e0bb",
     "lastCallAt": "2026-12-01T11:30:16.798Z"
   },
+  "https://style.news.am/eng/news/117395/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://style.news.am/eng/news/117395/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Treasure, Wars and a Global Financial Collapse: What Nostradamus Predicted for 2027",
+    "image": "https://style.news.am/static/news/s/2026/12/117395.jpg",
+    "rubric": "culture",
+    "date": "2026-12-01T15:29:00.000Z",
+    "checkedAt": "2026-12-01T15:30:24.345Z",
+    "hash": "bfbc6d5c8053",
+    "lastCallAt": "2026-12-01T15:30:24.345Z"
+  },
   "https://style.news.am/eng/news/117402/": {
     "attempts": 1,
     "resumes": {},
@@ -5210,6 +5249,22 @@
     "checkedAt": "2026-12-01T11:30:16.798Z",
     "hash": "7e8381795663",
     "lastCallAt": "2026-12-01T11:30:16.798Z"
+  },
+  "https://style.news.am/rus/news/117395/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Китайские молодые бренды бросают вызов мировым лидерам роскоши Chanel, Louis Vuitton и Hermès, переписывая правила рынка. Житель Калифорнии Майк Умбро вызвал скандал, получив бесплатное повышение класса обслуживания на рейсе Alaska Airlines во время семейного путешествия на Гавайи, оставив жену и детей в экономе. Американская элита создала собственную разведывательную сеть задолго до ЦРУ, во главе которой стоял миллиардер Винсент Астор, собиравший секретную информацию для президента Франклина Делано Рузвельта."
+    },
+    "url": "https://style.news.am/rus/news/117395/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Клад, войны и мировой финансовый крах: что Нострадамус предсказал на 2027 год",
+    "image": "https://style.news.am/static/news/s/2026/12/117395.jpg",
+    "rubric": "culture",
+    "date": "2026-12-01T15:29:00.000Z",
+    "checkedAt": "2026-12-01T15:30:24.345Z",
+    "hash": "af4cf0eed8aa",
+    "lastCallAt": "2026-12-01T15:30:24.345Z"
   },
   "https://www.armenews.com/55-des-personnes-interrogees-ne-croient-pas-aux-promesses-de-demission-de-paachinian-selon-un-sondage-gallup-en-armenie/": {
     "attempts": 1,
