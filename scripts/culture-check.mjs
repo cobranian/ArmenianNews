@@ -39,7 +39,7 @@ errors.push(...(await invalidDirs(values.dir)).map(invalidDirMessage))
 const videos = await readVideos(values.dir)
 const slugs = positionals.length ? positionals : await articleSlugs(values.dir)
 for (const slug of slugs) {
-  const { errors: errs, notes: ns } = validateArticle({ ...(await readArticle(values.dir, slug)), videos, strict: true })
+  const { errors: errs, notes: ns } = validateArticle({ ...(await readArticle(values.dir, slug)), videos })
   errors.push(...errs.map((e) => `${slug} — ${e}`))
   notes.push(...ns.map((n) => `${slug} — ${n}`))
 }

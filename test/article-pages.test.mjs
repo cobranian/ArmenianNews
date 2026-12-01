@@ -100,8 +100,8 @@ test('la barre de langue renvoie à l’actualité de chaque langue', () => {
 
 test('la barre de rubriques marque la rubrique courante', () => {
   const p = page('fr', U(10))
-  assert.match(p.html, /class="rubricbar__link is-current" href="[^"]+" aria-current="page">Arménie</)
-  assert.equal((p.html.match(/aria-current="page"/g) || []).length, 1 + 1) // rubrique + langue
+  assert.match(p.html, /class="rubricbar__link is-current" href="[^"]+" aria-current="true">Arménie</)
+  assert.equal((p.html.match(/aria-current="page"/g) || []).length, 1) // la langue seule
 })
 
 test('« À lire aussi » : au plus 3 articles précédents de la même rubrique', () => {

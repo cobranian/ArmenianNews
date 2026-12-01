@@ -707,7 +707,8 @@ export function createEngine({
     // Une vidéo s'ouvre : on coupe SEULEMENT si la radio jouait, et `unduck`
     // ne relance que ce que `duck` a coupé.
     duck(reason = 'video') {
-      if (!s.playing && !s.loading) return
+      // `onlineWait` : la radio attend le réseau et repartirait par-dessus.
+      if (!s.playing && !s.loading && !onlineWait) return
       ducked.add(reason)
       pause()
     },

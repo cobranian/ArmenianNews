@@ -117,7 +117,7 @@ const timers = {
   clearInterval: () => {},
 }
 
-function make({ ua = DESKTOP } = {}) {
+function make({ ua = DESKTOP, online } = {}) {
   const doc = fakeDoc()
   const win = fakeTarget()
   const ms = fakeMediaSession()
@@ -136,7 +136,8 @@ function make({ ua = DESKTOP } = {}) {
     }
   }
   const fetch = () => new Promise(() => {}) // le titre en cours ne revient jamais
-  const engine = createEngine({ doc, win, mediaSession: ms, AudioContext: AC, fetch, ua, timers })
+  const engine = createEngine({
+    ...(online ? { online } : {}), doc, win, mediaSession: ms, AudioContext: AC, fetch, ua, timers })
   return { engine, doc, win, ms, contexts: () => contexts }
 }
 
@@ -364,4 +365,25 @@ test('getState est stable tant que rien ne change (useSyncExternalStore)', async
   engine.setVolume(last.volume)
   assert.equal(engine.getState(), last)
   off()
+})
+
+test('duck pendant l’attente du réseau : le retour en ligne ne lance pas la radio par-dessus la vidéo', async () => {
+  let net = true
+  const { engine, win, doc } = make({ online: () => net })
+  await engine.play()
+  net = false
+  const el = doc.created.find((e) => e.plays)
+  el.paused = true
+  el.error = { code: 2 }
+  el.emit('error')
+  await settle()
+  assert.equal(engine.getState().playing, false)
+  engine.duck('video')
+  net = true
+  win.emit('online')
+  await settle()
+  assert.equal(engine.getState().playing, false, 'pas pendant la vidéo')
+  engine.unduck('video')
+  await settle()
+  assert.equal(engine.getState().playing, true, 'rendue à la fermeture')
 })

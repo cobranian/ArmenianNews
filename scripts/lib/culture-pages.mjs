@@ -59,12 +59,12 @@ export const rubricsOf = (lang, list) =>
 // 'tous', une rubrique, 'videos', ou null (article sans rubrique : rien de
 // courant). « Vidéos » ferme la barre, seulement si la langue a au moins une
 // vidéo (`hasVideos`) : sinon sa page n'existe pas (writeCulturePages).
-function rubricBar(lang, list, current, hasVideos = false) {
+function rubricBar(lang, list, current, hasVideos = false, mark = 'page') {
   const s = CULTURE_STRINGS[lang]
   const rubrics = rubricsOf(lang, list)
   if (!rubrics.length) return ''
   const item = (id, href, label) =>
-    `<li><a class="rubricbar__link${id === current ? ' is-current' : ''}" href="${href}"${id === current ? ' aria-current="page"' : ''}>${esc(label)}</a></li>`
+    `<li><a class="rubricbar__link${id === current ? ' is-current' : ''}" href="${href}"${id === current ? ` aria-current="${mark}"` : ''}>${esc(label)}</a></li>`
   const items = [
     item('tous', culturePath(lang), s.all),
     ...rubrics.map((r) => item(r, cultureRubricPath(lang, r), s[`rubric_${r}`])),
@@ -255,7 +255,7 @@ export function cultureArticleHtml({ siteId, lang, article, list, bySlug, cssHre
     .map((x) => `<li><a href="${esc(x.url)}" rel="noopener">${esc(x.title ?? x.url)}</a>${sourceLabel(x)}</li>`)
     .join('')
   const body = `    <main class="container culture" data-culture="${article.slug}">
-      ${rubricBar(lang, list, rubriqueOf(article), videosOf(lang, list, videos).length > 0)}
+      ${rubricBar(lang, list, rubriqueOf(article), videosOf(lang, list, videos).length > 0, 'true')}
       <p class="culture__kicker"><a href="${culturePath(lang)}">${esc(s.title)}</a></p>
       <h1 class="culture__title">${esc(a.title)}</h1>
       <p class="culture__date"><time datetime="${a.date}">${esc(longDate(lang, a.date))}</time></p>

@@ -127,7 +127,7 @@ function rubricBar(lang, current) {
   const lis = items
     .map(([id, href, label]) => {
       const cur = id === current
-      return `<li><a class="rubricbar__link${cur ? ' is-current' : ''}" href="${href}"${cur ? ' aria-current="page"' : ''}>${esc(label)}</a></li>`
+      return `<li><a class="rubricbar__link${cur ? ' is-current' : ''}" href="${href}"${cur ? ' aria-current="true"' : ''}>${esc(label)}</a></li>`
     })
     .join('')
   return `<nav class="rubricbar" aria-label="${esc(s.rubrics)}"><ul class="rubricbar__list">${lis}</ul></nav>`

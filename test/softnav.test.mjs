@@ -15,7 +15,8 @@ import { notFoundHtml } from '../scripts/lib/not-found.mjs'
 import { beaconTag } from '../scripts/lib/site-meta.mjs'
 import { jsHrefFrom, cssHrefFrom } from '../scripts/lib/brief-pages.mjs'
 import { createShared, createVideoSession, routePopstate, videoHistoryBusy } from '../src/videoSession.js'
-import { createSoftnav, createPageCache, CACHE_MAX, CACHE_TTL_MS, FETCH_TIMEOUT_MS } from '../src/softnav.js'
+import { readFileSync } from 'node:fs'
+import { createSoftnav, needsReload, createPageCache, CACHE_MAX, CACHE_TTL_MS, FETCH_TIMEOUT_MS } from '../src/softnav.js'
 
 const O = 'https://armenianews.org'
 const click = (over = {}) => ({ href: `${O}/hy/news/`, base: `${O}/hy/`, target: '', download: false, button: 0, mods: false, ...over })
@@ -567,4 +568,22 @@ test('createPageCache : dix pages au plus, cinq minutes au plus', () => {
   assert.equal(c.get('k3'), null)
   t = CACHE_TTL_MS + 1
   assert.equal(c.get('k12'), null, 'périmé')
+})
+
+// Corrigés avant la mise en ligne (revue du 1er déc. 2026) : muets, vus
+// seulement à l'œil ou au réseau lent. Lu comme du texte : le branchement au
+// vrai document ne s'exécute pas sous Node.
+test('softnav : défilements instantanés, repli qui recharge vraiment, ancre indécodable sans effet', () => {
+  const src = readFileSync(new URL('../src/softnav.js', import.meta.url), 'utf-8')
+  assert.doesNotMatch(src, /scrollIntoView\(\)|scrollTo\(0,/, 'html { scroll-behavior: smooth } les animerait')
+  assert.doesNotMatch(src, /decodeURIComponent/, 'hashId, qui ne lève pas')
+  assert.equal(needsReload('https://a.b/#x', 'https://a.b/#x'), true, 'assign vers la même adresse à ancre ne recharge pas')
+  assert.equal(needsReload('https://a.b/#x', 'https://a.b/c/'), false)
+  assert.equal(needsReload('https://a.b/#x', 'https://a.b/#y'), true)
+  assert.equal(needsReload('https://a.b/', 'https://a.b/'), true)
+})
+
+test('softnav : Retour sur une page à ancre — l’App et le mur ne rejouent pas l’ancre', () => {
+  for (const f of ['App.jsx', 'components/Social.jsx'])
+    assert.match(readFileSync(new URL('../src/' + f, import.meta.url), 'utf-8'), /restoringScroll\(\)/, f)
 })

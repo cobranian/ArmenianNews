@@ -3,8 +3,10 @@
 // Les sept rubriques Culture (spec accueil RTS). Invariants gardés ici :
 //  - les slugs sont ceux de la spec, avec leur slash final, et ne collisionnent
 //    jamais avec un slug d'article ;
-//  - un `rubrique` absent ou inconnu n'est qu'une NOTE au build (l'article
-//    reste publié) mais une ERREUR pour culture:check (le contrôle des PR) ;
+//  - un `rubrique` absent ou inconnu n'est qu'une NOTE, au build comme dans
+//    culture:check : la relecture se fait au téléphone et ne peut pas éditer
+//    meta.json, et un test qui l'exigerait des articles réels arrêterait le job
+//    horaire (npm test y précède le scrape) à la première PR sans rubrique ;
 //  - la barre n'affiche que les rubriques qui ont un article dans la langue ;
 //  - les pages filtrées sont noindex, follow, sans hreflang, hors sitemap.
 import { test } from 'node:test'
@@ -53,7 +55,7 @@ test('chaque rubrique a son libellé dans chaque langue', () => {
   }
 })
 
-test('validateArticle : rubrique absente ou inconnue = note au build, erreur en mode strict', () => {
+test('validateArticle : rubrique absente ou inconnue = note, au build comme en mode strict', () => {
   const ok = (m, extra = {}) => ({ slug: 'komitas', meta: m, texts: texts(), images: { webp: true, jpg: true }, ...extra })
   const good = validateArticle(ok(meta('komitas')))
   assert.deepEqual(good.errors, [])
@@ -64,8 +66,8 @@ test('validateArticle : rubrique absente ou inconnue = note au build, erreur en 
     assert.ok(build.langs.fr, 'l’article reste publié')
     assert.ok(build.notes.some((n) => /rubrique/.test(n)), 'une note')
     const strict = validateArticle(ok(m, { strict: true }))
-    assert.ok(strict.errors.some((e) => /rubrique/.test(e)), 'une erreur pour culture:check')
-    assert.ok(!strict.notes.some((n) => /rubrique/.test(n)))
+    assert.deepEqual(strict.errors, [])
+    assert.ok(strict.notes.some((n) => /rubrique/.test(n)))
   }
 })
 
@@ -78,23 +80,23 @@ test('validateArticle : un slug d’article égal à un slug de rubrique est ref
   }
 })
 
-test('les articles réels : aucun slug ne collisionne, tous ont une rubrique valide', async () => {
+test('les articles réels : aucun slug ne collisionne, une rubrique est valide ou absente', async () => {
   const dir = fileURLToPath(new URL('../src/data/culture/', import.meta.url))
   const list = await loadCulture(dir, silent)
   assert.ok(list.length >= 36)
   for (const a of list) {
     assert.ok(!CULTURE_RESERVED_SLUG_SET.has(a.slug), a.slug)
-    assert.ok(CULTURE_RUBRICS.includes(a.meta.rubrique), `${a.slug} : ${a.meta.rubrique}`)
+    assert.ok(a.meta.rubrique == null || CULTURE_RUBRICS.includes(a.meta.rubrique), `${a.slug} : ${a.meta.rubrique}`)
   }
 })
 
-test('culture:check échoue sans rubrique, alors que le build charge l’article', async () => {
+test('culture:check signale une rubrique absente sans bloquer la publication', async () => {
   const d = await mkdtemp(path.join(tmpdir(), 'culture-rub-'))
   await writeFile(path.join(d, 'sujets.json'), JSON.stringify({ topics: [{ slug: 'komitas', title: 'K', qid: 'Q351670', keywords: [], status: 'pending' }] }))
   await writeArticle(d, 'komitas', { m: meta('komitas', { rubrique: undefined }) })
   const r = spawnSync(process.execPath, [CLI, '--dir', d, 'komitas'], { encoding: 'utf-8' })
-  assert.equal(r.status, 1, r.stdout)
-  assert.match(r.stdout, /rubrique/)
+  assert.equal(r.status, 0, r.stdout)
+  assert.match(r.stdout, /rubrique absente/)
   const list = await loadCulture(d, silent)
   assert.equal(list.length, 1, 'le build publie quand même')
 })
@@ -118,7 +120,7 @@ async function fixture() {
 }
 const links = (html) => {
   const nav = html.match(/<nav class="rubricbar"[\s\S]*?<\/nav>/)?.[0] ?? ''
-  return [...nav.matchAll(/<a class="rubricbar__link[^"]*" href="([^"]+)"( aria-current="page")?>/g)].map((m) => [m[1], Boolean(m[2])])
+  return [...nav.matchAll(/<a class="rubricbar__link[^"]*" href="([^"]+)"( aria-current="(?:page|true)")?>/g)].map((m) => [m[1], Boolean(m[2])])
 }
 
 test('article : barre de rubriques, rubrique de l’article en aria-current, rubriques vides absentes', async () => {
@@ -127,6 +129,7 @@ test('article : barre de rubriques, rubrique de l’article en aria-current, rub
   const komitas = list.find((x) => x.slug === 'komitas')
   const html = cultureArticleHtml({ siteId: 'ch', lang: 'fr', article: komitas, list, bySlug, cssHref: CSS, now: NOW })
   assert.deepEqual(links(html), [['/culture/', false], ['/culture/patrimoine/', false], ['/culture/musique/', true]])
+  assert.match(html, /rubricbar__link is-current" href="\/culture\/musique\/" aria-current="true"/, 'un article n’est pas la page de sa rubrique')
   assert.ok(html.includes(`aria-label="${CULTURE_STRINGS.fr.rubricsLabel}"`))
   // En russe, tatev n'est pas traduit : « patrimoine » disparaît de la barre.
   const ru = cultureArticleHtml({ siteId: 'org', lang: 'ru', article: komitas, list, bySlug, cssHref: CSS, now: NOW })

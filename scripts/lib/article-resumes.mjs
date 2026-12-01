@@ -94,6 +94,21 @@ export function pruneArchive(archive, liveUrls, now) {
   return out
 }
 
+// Une entrée provisoire (métadonnées, sans résumé) pour chaque article du fil qui
+// n'en a pas : la page résumé d'un article vit 30 jours, qu'il ait été résumé ou
+// non (plafond du jour, hôte sans résumé) — sans elle, 404 à sa sortie du fil.
+export function withStubs(articles, archive, now) {
+  const limit = now.getTime() - ARCHIVE_DAYS * DAY
+  const out = { ...archive }
+  for (const a of articles) {
+    const t = Date.parse(a.date ?? '')
+    if (out[a.url] || t < limit) continue
+    const { url, lang, source, title, image, rubric, date } = a
+    out[url] = { url, lang, source, title, image, rubric, date, checkedAt: now.toISOString(), stub: true }
+  }
+  return out
+}
+
 const DAY_FILE = /^\d{4}-\d{2}-\d{2}\.json$/
 
 // Fusionne tous les fichiers de jour du dossier ; dossier absent => {}.
@@ -170,7 +185,7 @@ export function pendingArticles(articles, archive, now, max = MAX_PER_SNAPSHOT) 
     if (Number.isFinite(t) && t < limit) continue
     const e = archive[a.url]
     const item = { a, t: Number.isFinite(t) ? t : Infinity }
-    if (!e) fresh.push(item)
+    if (!e || e.stub) fresh.push(item)
     else if (missingLangs(a, e).length && (e.attempts ?? 0) < MAX_ATTEMPTS) incomplete.push(item)
   }
   const byDate = (x, y) => y.t - x.t
@@ -444,6 +459,7 @@ export async function summarizeArticles({
           url: a.url, lang: a.lang, source: a.source, title: a.title, image: a.image, rubric: a.rubric, date: a.date,
         })
         entry.resumes = { ...entry.resumes }
+        delete entry.stub
         entry.checkedAt = now.toISOString()
 
         let html = null

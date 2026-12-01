@@ -169,6 +169,14 @@ test('firebase.json redirige les slugs de/it vers leur vue et vers le .ch', () =
   assert.equal(follow('ch', '/it/events/'), '/it/eventi/')
   assert.equal(follow('ch', '/de/eventsx/'), null)
   assert.equal(follow('ch', '/de/'), null)
+  // La vue Actualités : ses slugs jumeaux, comme l'agenda et les jeux.
+  assert.equal(follow('ch', '/news/'), '/actualites/')
+  assert.equal(follow('ch', '/de/news'), '/de/nachrichten/')
+  assert.equal(follow('ch', '/it/news/'), '/it/notizie/')
+  assert.equal(follow('org', '/actualites/'), '/news/')
+  assert.equal(follow('org', '/es/news/'), '/es/noticias/')
+  assert.equal(follow('org', '/news/'), null)
+  assert.equal(follow('ch', '/newsx/'), null)
 
   assert.equal(follow('org', '/de'), 'https://armenieinfo.ch/de/')
   assert.equal(follow('org', '/de/'), 'https://armenieinfo.ch/de/')
@@ -203,6 +211,9 @@ test('firebase.json redirige les slugs de/it vers leur vue et vers le .ch', () =
     'probe "https://armenianews.org/jeux/" 301 "/games/"',
     'probe "https://armenianews.org/es/jeux/" 301 "/es/juegos/"',
     'probe "https://armenieinfo.ch/play/echecs/" 200',
+    'probe "https://armenieinfo.ch/actualites/" 200',
+    'probe "https://armenieinfo.ch/news/" 301 "/actualites/"',
+    'probe "https://armenianews.org/actualites/" 301 "/news/"',
   ]) assert.ok(wf.includes(line), line)
 
   // Les deux blocs `headers` restent identiques (CSP comprise) : voir CLAUDE.md.

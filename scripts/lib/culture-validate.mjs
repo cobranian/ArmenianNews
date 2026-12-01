@@ -137,11 +137,10 @@ function checkShorts({ slug, texts, shorts, videos, langs, errors, notes }) {
   return { out, frRef }
 }
 
-// `strict` : culture:check (les PR). Le build, lui, ne casse jamais pour une
-// rubrique : absente ou inconnue, l'article reste publié, sous « Tous les
-// articles » seulement — d'où une note. Le brouillon du jour la choisit lui-même
-// (culture-draft.mjs), donc le contrôle strict ne bloque pas la publication.
-export function validateArticle({ slug, meta, texts, images, shorts, videos, strict = false }) {
+// Une rubrique absente ou inconnue n'est qu'une note : l'article reste publié,
+// sous « Tous les articles » seulement. La relecture se fait au téléphone, sans
+// moyen d'éditer meta.json : une erreur bloquerait toute publication.
+export function validateArticle({ slug, meta, texts, images, shorts, videos }) {
   if (!CULTURE_SLUG.test(slug ?? '')) return { errors: [`slug invalide : ${slug}`], notes: [], langs: {}, shorts: {}, frShort: null }
   // /culture/<rubrique>/ et /culture/<article>/ sont au même niveau : un article
   // dont le slug vaut un slug de rubrique (dans n'importe quelle langue)
@@ -182,7 +181,7 @@ export function validateArticle({ slug, meta, texts, images, shorts, videos, str
   const frLinks = linkTargets(fr.body)
   const notes = []
   if (!CULTURE_RUBRICS.includes(meta.rubrique))
-    (strict ? errors : notes).push(`meta.json : rubrique ${meta.rubrique == null ? 'absente' : `inconnue (${meta.rubrique})`} — une parmi ${CULTURE_RUBRICS.join(', ')}`)
+    notes.push(`meta.json : rubrique ${meta.rubrique == null ? 'absente' : `inconnue (${meta.rubrique})`} — une parmi ${CULTURE_RUBRICS.join(', ')}`)
   for (const l of TRANSLATED) {
     const optional = OPTIONAL.includes(l)
     const report = optional ? notes : errors

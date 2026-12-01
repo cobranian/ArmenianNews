@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { useReveal } from './hooks/useReveal.js'
 import { useI18n } from './i18n.jsx'
 import { SITE_ID } from './site.js'
-import { hashId } from './hashId.js'
+import { hashId, restoringScroll } from './hashId.js'
 import { viewFromPath } from '../sites.config.js'
 import { Nav } from './components/Nav.jsx'
 import TEASER from 'virtual:culture-teaser'
@@ -40,7 +40,7 @@ export default function App() {
   // On rejoue le hash une fois les sections montées.
   useEffect(() => {
     const id = hashId(window.location.hash)
-    if (!id) return
+    if (!id || restoringScroll()) return
     requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView())
   }, [])
 

@@ -14,6 +14,7 @@ import {
   pendingArticles,
   pendingTranslations,
   MAX_TRANSLATIONS,
+  withStubs,
   vetArticleResumes,
   summarizeArticles,
   buildArticleMessages,
@@ -427,4 +428,27 @@ test('pendingArticles : parmi les jamais vus, ceux qui servent trois langues (fr
   const hy = art('hy', '2026-11-28T11:00:00Z', { lang: 'hy', source: 'newsam' })
   const fr = art('fr', '2026-11-26T11:00:00Z')
   assert.deepEqual(pendingArticles([hy, fr], {}, NOW).map((a) => a.url), [fr.url, hy.url])
+})
+
+// Une page résumé existe pour tout article du fil : sans entrée d'archive
+// (plafond du jour, hôte sans résumé), elle tombait en 404 à sa sortie du fil.
+test('withStubs : tout article récent du fil entre dans l’archive, sans résumé, et reste « jamais vu »', () => {
+  const a = art('a', '2026-11-27T10:00:00Z', { extra: 1 })
+  const vieux = art('v', '2026-10-01T10:00:00Z')
+  const nodate = art('n', null)
+  const connu = art('c', '2026-11-27T10:00:00Z')
+  const base = { [connu.url]: { url: connu.url, resumes: { fr: 'x' }, attempts: 1 } }
+  const out = withStubs([a, vieux, nodate, connu], base, NOW)
+  assert.deepEqual(out[a.url], { url: a.url, lang: 'fr', source: 'courrier', title: 'Titre a', image: null, rubric: 'armenie', date: a.date, checkedAt: NOW.toISOString(), stub: true })
+  assert.ok(out[nodate.url])
+  assert.equal(out[vieux.url], undefined, 'plus de 30 jours : sa page disparaît de toute façon')
+  assert.equal(out[connu.url], base[connu.url])
+  assert.deepEqual(pendingArticles([connu, a], out, NOW)[0].url, a.url, 'un jamais vu passe devant')
+})
+
+test('withStubs : l’entrée n’est plus provisoire une fois l’article résumé', async () => {
+  const a = art('a', '2026-11-28T09:00:00Z')
+  const out = await summarizeArticles({ articles: [a], archive: withStubs([a], {}, NOW), apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async () => HTML, fetchImpl: okReply({ fr: FR, de: DE, it: IT }) })
+  assert.equal(out[a.url].stub, undefined)
+  assert.equal(out[a.url].resumes.fr, FR)
 })

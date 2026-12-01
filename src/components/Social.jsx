@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useI18n } from '../i18n.jsx'
 import { useReveal } from '../hooks/useReveal.js'
-import { hashId } from '../hashId.js'
+import { hashId, restoringScroll } from '../hashId.js'
 import { Carousel } from './Carousel.jsx'
 import { Lightbox } from './Lightbox.jsx'
 import { Motif, hash, THEMES } from './motifs.jsx'
@@ -291,7 +291,7 @@ export function SocialWall() {
   useEffect(() => {
     const id = hashId(window.location.hash)
     const wall = wallRef.current
-    if (!id || !wall || performance.now() > 15000) return
+    if (!id || !wall || performance.now() > 15000 || restoringScroll()) return
     const el = document.getElementById(id)
     if (!el) return
     const inOrAfter = wall.contains(el) || wall.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING

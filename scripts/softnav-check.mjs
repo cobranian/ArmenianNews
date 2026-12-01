@@ -309,7 +309,7 @@ async function videoRound(tab, state, label) {
 async function barShowsCurrent(tab, width, label) {
   const m = await tab.evaluate(() => {
     const list = document.querySelector('.rubricbar__list')
-    const cur = list?.querySelector('[aria-current="page"]')
+    const cur = list?.querySelector('[aria-current]')
     if (!list || !cur) return null
     const l = list.getBoundingClientRect()
     const c = cur.getBoundingClientRect()

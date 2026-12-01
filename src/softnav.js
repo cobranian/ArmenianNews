@@ -30,6 +30,7 @@
 // page est en cache. Un envoi manuel compterait double. Le beacon Cloudflare
 // suit l'historique grâce à `"spa": true` (beaconTag, scripts/lib/site-meta.mjs).
 import { appChunkOf, assetsOf, eligible, headPatch, sameVersion } from './softnavRules.js'
+import { hashId } from './hashId.js'
 import { videoHistoryBusy } from './videoSession.js'
 
 // Au-delà, le réseau est jugé perdu : navigation classique, que le navigateur
@@ -281,6 +282,15 @@ export function createSoftnav({
   return { navigate, popstate, keyed, get current() { return current } }
 }
 
+// `location.assign` vers l'adresse courante ne recharge rien si elle porte une
+// ancre (ce n'est qu'un saut) : l'URL et le contenu se contrediraient.
+export function needsReload(from, to) {
+  const strip = (u) => u.split('#')[0]
+  return strip(from) === strip(to)
+}
+
+const jump = (top) => window.scrollTo({ top, left: 0, behavior: 'instant' })
+
 // Le branchement au vrai document. `islands` (facultatif) monte les îlots
 // React des pages statiques (src/videoIsland.js) et rend leur démontage :
 // appelé au démarrage sur le premier document, puis à chaque échange — démonté
@@ -353,6 +363,8 @@ export function startSoftnav({ app = null, mount, islands = null }) {
     // est celui de la page REÇUE (sa balise data-app) : après un instantané
     // des données, le neuf. Un montage qui échoue ou dépasse le délai :
     // l'historique a déjà changé, la navigation classique recharge la page.
+    // Un Retour rend une position : l'ancre de l'URL ne doit pas la reprendre.
+    document.documentElement.toggleAttribute('data-restore', y != null)
     const el = document.getElementById('root')
     if (el) {
       unmount = mount(el, appChunkOf(html))
@@ -365,10 +377,11 @@ export function startSoftnav({ app = null, mount, islands = null }) {
 
     // 7. Défiler : là où on avait quitté l'entrée (Retour), sinon vers
     // l'ancre, sinon en haut.
-    const hash = new URL(url, location.href).hash
-    const target = hash && document.getElementById(decodeURIComponent(hash.slice(1)))
-    if (y == null && target) target.scrollIntoView()
-    else scrollTo(0, y ?? 0)
+    // `instant` : html { scroll-behavior: smooth } ferait glisser la page neuve.
+    const id = hashId(new URL(url, location.href).hash)
+    const target = id && document.getElementById(id)
+    if (y == null && target) target.scrollIntoView({ behavior: 'instant' })
+    else jump(y ?? 0)
 
     // 8. Le focus au début du contenu, pour le clavier et les lecteurs d'écran.
     const h1 = document.querySelector('main h1') || document.querySelector('h1')
@@ -383,7 +396,10 @@ export function startSoftnav({ app = null, mount, islands = null }) {
     history: window.history,
     location: window.location,
     swap,
-    assign: (url) => window.location.assign(url),
+    assign: (url) => {
+      if (needsReload(location.href, new URL(url, location.href).href)) location.reload()
+      else location.assign(url)
+    },
     scrollY: () => window.scrollY,
     setTitle: (t) => {
       document.title = t
@@ -404,12 +420,16 @@ export function startSoftnav({ app = null, mount, islands = null }) {
     }
   })
   const y0 = history.state?.y
-  if (y0 > 0) Promise.resolve(app).then(() => scrollTo(0, y0), () => scrollTo(0, y0))
+  if (y0 > 0) Promise.resolve(app).then(() => jump(y0), () => jump(y0))
 
   document.addEventListener('click', (e) => {
     if (e.defaultPrevented) return
     const a = e.target?.closest?.('a[href]')
     if (!a || typeof a.href !== 'string') return
+    // Une ancre de la page : le navigateur défile seul, mais plus au Retour
+    // (scrollRestoration « manual ») — on garde d'où elle part.
+    if (a.hash && keyOf(a.href) === keyOf(location.href) && !videoHistoryBusy())
+      history.replaceState({ ...history.state, anchorY: window.scrollY }, '')
     const ok = eligible({
       href: a.href,
       base: location.href,
@@ -424,6 +444,15 @@ export function startSoftnav({ app = null, mount, islands = null }) {
   })
 
   addEventListener('popstate', (e) => {
+    // Retour d'une ancre de la même page. Servi une fois : une vidéo ouverte
+    // ensuite puis fermée revient sur cette entrée sans faire bouger la page.
+    const y = e.state?.anchorY
+    if (y != null && keyOf(location.href) === nav.current) {
+      jump(y)
+      const rest = { ...e.state }
+      delete rest.anchorY
+      history.replaceState(rest, '')
+    }
     nav.popstate(e.state)
   })
 }

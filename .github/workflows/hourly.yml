@@ -474,6 +474,9 @@ jobs:
           probe "https://armenianews.org/jeux/" 301 "/games/" || fail=1
           probe "https://armenianews.org/es/jeux/" 301 "/es/juegos/" || fail=1
           probe "https://armenieinfo.ch/play/echecs/" 200 || fail=1
+          probe "https://armenieinfo.ch/actualites/" 200 || fail=1
+          probe "https://armenieinfo.ch/news/" 301 "/actualites/" || fail=1
+          probe "https://armenianews.org/actualites/" 301 "/news/" || fail=1
           exit $fail
 
       # IndexNow, second temps : prévenir Bing des pages nouvelles ou changées
