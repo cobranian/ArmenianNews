@@ -8,6 +8,7 @@ import { AGENDA_LD_ATTR, AGENDA_LD_VALUE } from './scripts/lib/agenda-ld.mjs'
 import { evenementComplet, eventLd } from './src/agendaEvents.js'
 import { SITES, primaryLang } from './sites.config.js'
 import { accountsOnly, newsForLangs } from './scripts/lib/light-data.mjs'
+import { withTitles } from './scripts/lib/article-titles.mjs'
 import { TAB_ORDER } from './src/newsSources.js'
 import { contentLang, EXTRA_FEEDS } from './src/newsLangs.js'
 import { loadCulture } from './scripts/lib/culture-load.mjs'
@@ -164,7 +165,11 @@ function lightData() {
     load(id) {
       if (ends(id, '/src/data/news.json')) {
         const news = JSON.parse(readFileSync(join(__dirname, 'src/data/news.json'), 'utf-8'))
-        return JSON.stringify(newsForLangs(news, langs, TAB_ORDER, extra))
+        // Les titres de/it (src/data/article-titles.json) : la seule vitrine qui les lit.
+        const light = newsForLangs(news, langs, TAB_ORDER, extra)
+        if (SITE_ID !== 'ch') return JSON.stringify(light)
+        const titles = JSON.parse(readFileSync(join(__dirname, 'src/data/article-titles.json'), 'utf-8'))
+        return JSON.stringify(withTitles(light, titles))
       }
       if (ends(id, '/src/data/instagram.json')) {
         const pool = JSON.parse(readFileSync(join(__dirname, 'src/data/instagram.json'), 'utf-8'))

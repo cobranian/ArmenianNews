@@ -64,6 +64,9 @@ jobs:
           # classify-rubrics.mjs). Optionnel : sans elle, chaque fil tombe dans
           # sa rubrique par défaut et le log porte « ✗ classify ».
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          # Titres de/it des articles français (scripts/lib/article-titles.mjs).
+          # Sans elle, ils restent dans leur langue et le log porte « ✗ titre ».
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: npm run scrape
 
       - name: Commit refreshed data
@@ -79,7 +82,7 @@ jobs:
           # (scripts/lib/mirror-images.mjs). mkdir : un chemin absent ferait
           # échouer `git add`, et l'instantané entier avec lui.
           mkdir -p public/cc public/da
-          git add src/data/news.json src/data/agenda.json src/data/meta.json src/data/instagram-feed.json src/data/rubric-cache.json src/data/agenda-resumes.json src/data/agenda-resumes src/data/article-resumes src/data/briefs public/cc public/da
+          git add src/data/news.json src/data/agenda.json src/data/meta.json src/data/instagram-feed.json src/data/rubric-cache.json src/data/agenda-resumes.json src/data/agenda-resumes src/data/article-titles.json src/data/article-resumes src/data/briefs public/cc public/da
           if git diff --cached --quiet; then
             echo "No data changes."
           else

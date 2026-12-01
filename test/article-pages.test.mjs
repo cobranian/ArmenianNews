@@ -93,9 +93,12 @@ test('noindex, follow ; canonical sur soi ; aucun hreflang ni JSON-LD', () => {
   assert.ok(p.html.includes('<html lang="fr">'))
 })
 
-test('la barre de langue renvoie à l’actualité de chaque langue', () => {
+test('la barre de langue : le même article en fr, de, it ; la liste des actualités ailleurs', () => {
   const p = page('fr', U(10))
-  for (const l of ALL_LANGS) assert.ok(p.html.includes(`href="${newsUrl(l)}" hreflang="${l}"`), l)
+  for (const l of ALL_LANGS) {
+    const href = ['fr', 'de', 'it'].includes(l) ? `${newsUrl(l)}${p.id}/` : newsUrl(l)
+    assert.ok(p.html.includes(`href="${href}" hreflang="${l}"`), l)
+  }
 })
 
 test('la barre de rubriques marque la rubrique courante', () => {

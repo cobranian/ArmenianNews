@@ -45,7 +45,9 @@ export function newsArticles(news, lang) {
         out.push({
           id: articleId(a.url),
           url: a.url,
-          title: a.title,
+          // Titre traduit au build pour de/it (article-titles.mjs) ; sinon l'original.
+          title: a.titles?.[lang] ?? a.title,
+          titleLang: a.titles?.[lang] ? lang : feedLang,
           image: a.image ?? null,
           date: a.date ?? null,
           rubric: rubricOf(source, key, a),

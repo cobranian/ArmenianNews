@@ -29,6 +29,7 @@ import { selectInstagram } from './sources/instagram.mjs'
 import { classifyRubrics, applyRubrics } from './lib/classify-rubrics.mjs'
 import { generateBriefs } from './lib/brief-generate.mjs'
 import { summarizeAgenda, withResumeLangs, resumesFor } from './lib/agenda-resumes.mjs'
+import { titleArticles, translateTitles, pruneTitles } from './lib/article-titles.mjs'
 import { listArticles, summarizeArticles, readArchive, pruneArchive, withStubs, writeArchive } from './lib/article-resumes.mjs'
 import { ALL_LANGS } from '../sites.config.js'
 import { unmappedKeys } from '../src/rubrics.js'
@@ -432,6 +433,17 @@ async function main() {
   await writeJson('agenda.json', { generatedAt, ...agenda })
   await writeJson('instagram-feed.json', { generatedAt, posts: igPosts })
   await writeJson('meta.json', { generatedAt })
+
+  // Les titres de/it (scripts/lib/article-titles.mjs) : quelques appels par lots,
+  // avant les résumés, qui prennent le reste du quota.
+  console.log('\nTitres de/it:')
+  try {
+    const articles = titleArticles(newsOut, await readArchive(new URL('../src/data/article-resumes/', import.meta.url)))
+    const titles = await translateTitles({ articles, cache: (await readJson('article-titles.json')) || {} })
+    await writeJson('article-titles.json', pruneTitles(titles, new Set(articles.map((a) => a.url))))
+  } catch (err) {
+    console.warn(`  ✗ titre: ${err.message}`)
+  }
 
   // Les résumés des articles (scripts/lib/article-resumes.mjs), EN DERNIER :
   // ils partagent le quota OpenRouter avec la brève, les rubriques et l'agenda,

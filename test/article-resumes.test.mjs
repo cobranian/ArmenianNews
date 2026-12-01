@@ -452,3 +452,11 @@ test('withStubs : l’entrée n’est plus provisoire une fois l’article résu
   assert.equal(out[a.url].stub, undefined)
   assert.equal(out[a.url].resumes.fr, FR)
 })
+
+test('traduction : Gemini s’il est fourni, sans appel OpenRouter', async () => {
+  const out = await summarizeArticles({
+    articles: [], archive: { a: entree('a', { url: 'a' }) }, apiKey: 'k', now: NOW, log: quiet().log,
+    fetchPage: async () => HTML, fetchImpl: async () => assert.fail(), translate: async () => ({ text: JSON.stringify({ de: DE, it: IT }) }),
+  })
+  assert.deepEqual(out.a.resumes, { fr: FR, de: DE, it: IT })
+})

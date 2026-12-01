@@ -1,0 +1,115 @@
+// /de/ et /it/ lisent des articles français (et Armenpress anglais) : leurs
+// TITRES sont traduits, par lots, dans src/data/article-titles.json. Gardé ici :
+// un titre fautif, périmé ou absent retombe sur l'original, marqué dans SA
+// langue ; rien ne lève ; le cache est commité par le job horaire. Aucun réseau.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { pendingTitles, vetTitle, translateTitles, pruneTitles, withTitles, withArchiveTitles, titleArticles, BATCH, MAX_CALLS } from '../scripts/lib/article-titles.mjs'
+import { newsArticles } from '../src/newsFeed.js'
+import { pageArticles, articlePagesFor } from '../scripts/lib/article-pages.mjs'
+import { articleId } from '../src/articleId.js'
+
+const lire = (p) => readFileSync(new URL(p, import.meta.url), 'utf-8')
+const NOW = new Date('2026-12-01T12:00:00Z')
+const quiet = { log: () => {}, warn: () => {} }
+const A = { url: 'https://courrier.am/a', title: 'Le gouvernement annonce 12 mesures pour les régions', lang: 'fr' }
+const B = { url: 'https://courrier.am/b', title: 'Un concert à Erevan', lang: 'fr' }
+const DE = 'Die Regierung kündigt 12 Massnahmen für die Regionen an'
+const IT = 'Il governo annuncia 12 misure per le regioni'
+const CFG = { apiKey: 'k', model: 'm', baseUrl: 'https://x.test/v1/' }
+const reply = (o) => async () => new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(o) } }] }), { status: 200 })
+
+test('pendingTitles : nouveaux, titre changé, langue manquante (3 essais)', () => {
+  const c = { [A.url]: { src: A.title, de: DE, it: IT }, [B.url]: { src: B.title, de: 'Ein Konzert', n: 1 } }
+  assert.deepEqual(pendingTitles([A, B], c).map((x) => x.url), [B.url])
+  assert.deepEqual(pendingTitles([B], { [B.url]: { ...c[B.url], n: 3 } }), [])
+  assert.deepEqual(pendingTitles([{ ...A, title: 'Autre' }], c).length, 1)
+})
+
+test('vetTitle : français resté, lien, balise, chiffre inventé ou perdu, longueur', () => {
+  assert.equal(vetTitle(DE, 'de', A.title), true)
+  assert.equal(vetTitle(IT, 'it', A.title), true)
+  assert.equal(vetTitle(A.title, 'de', A.title), false, 'recopié')
+  assert.equal(vetTitle('Die Regierung kündigt 13 Massnahmen an', 'de', A.title), false)
+  assert.equal(vetTitle('Die Regierung kündigt Massnahmen an', 'de', A.title), false)
+  assert.equal(vetTitle(DE + ' <b>', 'de', A.title), false)
+  assert.equal(vetTitle('Siehe www.x.am 12', 'de', A.title), false)
+  assert.equal(vetTitle('x '.repeat(200) + '12', 'de', A.title), false)
+  assert.equal(vetTitle('Il forum 12 findet diese Woche statt', 'it', A.title), false, 'allemand dans l’italien')
+  assert.equal(vetTitle('Die Regierung della 12 Regionen', 'de', A.title), false, 'italien dans l’allemand')
+  assert.equal(vetTitle('Die 12 Regionen of the Regierung', 'de', A.title), false, 'anglais resté')
+  assert.equal(vetTitle('70.000 Chips', 'de', '70 000 puces'), true, 'séparateur de milliers')
+  assert.equal(vetTitle('Simon Abkarian', 'de', 'Simon Abkarian'), true, 'un nom propre se garde')
+})
+
+test('translateTitles : un appel par lot et par langue, titres vérifiés un à un', async () => {
+  let n = 0
+  const f = (u, o) => reply(/into German/.test(o.body) ? { 1: DE.replace('ss', 'ß'), 2: 'Ein Konzert in Jerewan' } : { 1: IT, 2: B.title })()
+  const out = await translateTitles({ articles: [A, B], cache: {}, config: CFG, log: quiet, fetchImpl: (...a) => (n++, f(...a)) })
+  assert.equal(n, 2)
+  assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
+  assert.deepEqual(out[B.url], { src: B.title, de: 'Ein Konzert in Jerewan', n: 1 })
+})
+
+test('translateTitles : 429, réponse illisible, réseau coupé, sans clé — jamais d’exception', async () => {
+  const base = { articles: [A], cache: {}, config: CFG, log: quiet }
+  assert.deepEqual(await translateTitles({ ...base, fetchImpl: async () => new Response('{}', { status: 429 }) }), {})
+  assert.deepEqual(await translateTitles({ ...base, fetchImpl: async () => { throw new Error('x') } }), {})
+  assert.deepEqual(await translateTitles({ ...base, config: { ...CFG, apiKey: '' }, fetchImpl: async () => assert.fail() }), {})
+  const out = await translateTitles({ ...base, fetchImpl: reply('rien') })
+  assert.equal(out[A.url].n, 1)
+})
+
+test('translateTitles : MAX_CALLS lots par passage', async () => {
+  let n = 0
+  const many = Array.from({ length: BATCH * (MAX_CALLS + 2) }, (_, i) => ({ ...B, url: `u${i}` }))
+  await translateTitles({ articles: many, cache: {}, config: CFG, log: quiet, fetchImpl: (...a) => (n++, reply({})(...a)) })
+  assert.equal(n, MAX_CALLS)
+})
+
+test('pruneTitles ne garde que les articles encore servis', () => {
+  assert.deepEqual(Object.keys(pruneTitles({ a: {}, b: {} }, new Set(['b']))), ['b'])
+})
+
+const NEWS = { generatedAt: 'x', courrier: [{ sectionKey: 'societe', articles: [{ ...A, date: '2026-12-01T08:00:00Z' }, { ...B, date: '2026-12-01T07:00:00Z' }] }] }
+const CACHE = { [A.url]: { src: A.title, de: DE, it: IT }, [B.url]: { src: 'ancien titre', de: 'Alt' } }
+
+test('le fil de : titre traduit, sinon l’original dans sa langue ; fr intact', () => {
+  const n = withTitles(NEWS, CACHE)
+  const de = newsArticles(n, 'de')
+  assert.deepEqual(de.map((x) => [x.title, x.titleLang, x.lang]), [[DE, 'de', 'fr'], [B.title, 'fr', 'fr']])
+  assert.deepEqual(newsArticles(n, 'fr').map((x) => x.title), [A.title, B.title])
+  assert.equal(NEWS.courrier[0].articles[0].titles, undefined, 'source non mutée')
+  assert.deepEqual(titleArticles(NEWS, {}).map((x) => x.url), [A.url, B.url])
+})
+
+test('la page résumé : h1 et title traduits, lien d’origine en français ; l’archive aussi', () => {
+  const n = withTitles(NEWS, CACHE)
+  const p = articlePagesFor('ch', 'it', { news: n, archive: {}, now: NOW.getTime(), log: quiet }).find((x) => x.id === articleId(A.url))
+  assert.ok(p.html.includes(`<h1 class="article__title">${IT}</h1>`))
+  assert.ok(p.html.includes('Articolo originale in francese'))
+  assert.ok(p.html.includes(`href="${A.url}"`))
+  const arch = withArchiveTitles({ [A.url]: { url: A.url, lang: 'fr', source: 'courrier', title: A.title, date: '2026-11-20T08:00:00Z', resumes: {} } }, CACHE)
+  assert.equal(pageArticles('de', { news: {}, archive: arch, now: NOW.getTime(), log: quiet })[0].title, DE)
+})
+
+// Passer de l'allemand à l'italien sur un article doit rester sur l'article.
+test('sélecteur de langue d’un article : le même article là où il existe, sinon la liste', () => {
+  const p = articlePagesFor('ch', 'de', { news: NEWS, archive: {}, now: NOW.getTime(), log: quiet }).find((x) => x.id === articleId(A.url))
+  const id = articleId(A.url)
+  assert.ok(p.html.includes(`href="https://armenieinfo.ch/it/notizie/${id}/"`))
+  assert.ok(p.html.includes(`href="https://armenieinfo.ch/actualites/${id}/"`))
+  assert.ok(p.html.includes('href="https://armenianews.org/news/"'), 'absent en anglais : la liste')
+})
+
+test('branchements : cache commité, plugin, build, scrape', () => {
+  assert.match(lire('../.github/workflows/hourly.yml').split('\n').find((l) => /git add src\/data\/news\.json/.test(l)), /src\/data\/article-titles\.json(\s|$)/)
+  assert.ok(lire('../.github/workflows/hourly.yml').includes('GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}'), 'sans elle, plus un titre traduit, en silence')
+  assert.match(lire('../vite.config.js'), /withTitles\(/)
+  assert.match(lire('../scripts/build-sites.mjs'), /withTitles\(/)
+  assert.match(lire('../scripts/build-sites.mjs'), /withArchiveTitles\(/)
+  const s = lire('../scripts/scrape.mjs')
+  assert.ok(s.indexOf('translateTitles(') > s.indexOf('summarizeAgenda(') && s.indexOf('translateTitles(') < s.indexOf('summarizeArticles('))
+  assert.match(lire('../src/components/UneGrid.jsx'), /a\.titleLang !== lang/)
+})

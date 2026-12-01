@@ -49,7 +49,7 @@ export function UneCard({ a, lead, level, now }) {
       </div>
       <div className="une__body">
         <span className="une__rubric">{t(`rubric.${a.rubric}`)}</span>
-        <Title className="une__title" lang={a.lang !== lang ? a.lang : undefined}>
+        <Title className="une__title" lang={a.titleLang !== lang ? a.titleLang : undefined}>
           <a href={articlePath(lang, a.id)}>{a.title}</a>
         </Title>
         <p className="une__meta">

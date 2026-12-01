@@ -11,6 +11,7 @@ import { readdir, readFile, writeFile, unlink, mkdir } from 'node:fs/promises'
 import { strayWords, allowedWords, frenchWords } from './brief-script.mjs'
 import { ENDPOINT } from './classify-rubrics.mjs'
 import { LANG_NAMES, parseResumeReply, sourceHash, resumeModels } from './agenda-resumes.mjs'
+import { chat, llmConfig } from './culture-llm.mjs'
 import { extractArticleText, fetchArticle, isNoResumeUrl } from './article-text.mjs'
 import { TAB_ORDER, EXTRA_FEEDS, feedFor, SOURCE_NAMES } from '../../src/newsLangs.js'
 import { rubricOf } from '../../src/rubrics.js'
@@ -295,6 +296,8 @@ export async function summarizeArticles({
   articles,
   archive,
   apiKey = process.env.OPENROUTER_API_KEY,
+  // Les traductions du français : Gemini s'il est là (meilleur que les :free).
+  translate = llmConfig().apiKey ? (messages) => chat({ ...llmConfig(), messages, temperature: 0.2, timeoutMs: 60000 }) : null,
   fetchPage = fetchArticle,
   fetchImpl = fetch,
   now = new Date(),
@@ -420,7 +423,8 @@ export async function summarizeArticles({
           const langs = missingLangs(entry, entry)
           if (!takeCall(url, entry)) return
           try {
-            const byLang = await askModel(buildTranslationMessages(entry.resumes.fr, langs), url)
+            const messages = buildTranslationMessages(entry.resumes.fr, langs)
+            const byLang = translate ? parseResumeReply((await translate(messages)).text) : await askModel(messages, url)
             if (byLang) {
               entry.trAttempts = (entry.trAttempts ?? 0) + 1
               keep(entry, byLang, langs, { title: entry.title, text: entry.resumes.fr })

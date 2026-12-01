@@ -23,7 +23,7 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import {
-  NEWS_RUBRICS, NEWS_RUBRIC_SLUGS, ALL_LANGS, articlePath, langHrefsFor, langPath, newsPath, newsUrl, siteOf,
+  NEWS_RUBRICS, NEWS_RUBRIC_SLUGS, ALL_LANGS, articlePath, articleUrl, langHrefsFor, langPath, newsPath, newsUrl, siteOf,
 } from '../../sites.config.js'
 import { ARTICLE_STRINGS } from '../../src/articleStrings.js'
 import { BRIEF_STRINGS } from '../../src/briefStrings.js'
@@ -105,7 +105,8 @@ export function pageArticles(lang, { news, archive = {}, now = Date.now(), log =
     add({
       id: articleId(e.url),
       url: e.url,
-      title: e.title,
+      title: e.titles?.[lang] ?? e.title,
+      titleLang: e.titles?.[lang] ? lang : e.lang,
       image: e.image ?? null,
       date: e.date ?? null,
       rubric: NEWS_RUBRICS.includes(e.rubric) ? e.rubric : null,
@@ -159,9 +160,18 @@ export function readAlsoPicks(article, list) {
 
 // Un résumé est propre à une langue : la barre de langue renvoie à l'actualité
 // de chaque langue, jamais à une traduction qui n'existe pas.
-export const articleLangHrefs = () => langHrefsFor(ALL_LANGS, newsUrl, null)
+// L'article existe sous la même adresse (articleId) dans chaque langue dont le
+// fil le lit : fr, de et it pour un article français. Ailleurs, la liste.
+export const articleLangHrefs = (id = null, present = []) => {
+  const list = langHrefsFor(ALL_LANGS, newsUrl, null)
+  return Object.fromEntries(ALL_LANGS.map((l) => [l, present.includes(l) ? articleUrl(l, id) : list[l]]))
+}
 
-export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref, jsHref = null }) {
+// Les ids qui ont une page, par langue : jamais de lien de langue vers un 404.
+export const pageIds = (opts) =>
+  Object.fromEntries(ALL_LANGS.map((l) => [l, new Set(pageArticles(l, { ...opts, log: { warn() {} } }).map((a) => a.id))]))
+
+export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref, jsHref = null, present = [] }) {
   const s = ARTICLE_STRINGS[lang]
   const resume = archive[article.url]?.resumes?.[lang]
   const summary = typeof resume === 'string' && resume.trim() ? resume.trim() : null
@@ -172,11 +182,12 @@ export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref
   const src = SOURCE_NAMES[article.source] ?? article.source
   const day = article.date?.match(DAY_ONLY)?.[0]
   const img = cardImage(article.source, article.image)
-  const itemLang = foreign ? ` lang="${article.lang}"` : ''
+  const titleLang = article.titleLang ?? article.lang
+  const itemLang = titleLang !== lang ? ` lang="${titleLang}"` : ''
   const picks = readAlsoPicks(article, list)
   const more = picks.length
     ? `<section class="article__more"><h2>${esc(fill(s.readAlso, { rubric: RUBRIC_LABELS[lang][article.rubric] }))}</h2><ul class="article__list">${picks
-        .map((x) => `<li><a href="${articlePath(lang, x.id)}"${x.lang !== lang ? ` lang="${x.lang}"` : ''}>${esc(x.title)}</a></li>`)
+        .map((x) => `<li><a href="${articlePath(lang, x.id)}"${(x.titleLang ?? x.lang) !== lang ? ` lang="${x.titleLang ?? x.lang}"` : ''}>${esc(x.title)}</a></li>`)
         .join('')}</ul></section>`
     : ''
   // Une adresse de flux qui n'est pas http(s) (javascript:…) ne devient pas un lien.
@@ -195,24 +206,25 @@ export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref
     </main>`
   const description = summary ? [...summary].slice(0, 200).join('') : `${article.title} — ${src}`
   const head = articleHeadFor({ siteId, lang, id: article.id, title: article.title, description })
-  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: articleLangHrefs(), current: 'news' })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: articleLangHrefs(article.id, present), current: 'news' })
 }
 
 // Les pages d'une langue : { id, path, html }.
-export function articlePagesFor(siteId, lang, { news, archive = {}, now = Date.now(), cssHref = '/assets/x.css', jsHref = null, log = console } = {}) {
+export function articlePagesFor(siteId, lang, { news, archive = {}, now = Date.now(), cssHref = '/assets/x.css', jsHref = null, log = console, ids = pageIds({ news, archive, now }) } = {}) {
   const list = pageArticles(lang, { news, archive, now, log })
   return list.map((article) => ({
     id: article.id,
     path: articlePath(lang, article.id),
-    html: articleHtml({ siteId, lang, article, list, archive, cssHref, jsHref }),
+    html: articleHtml({ siteId, lang, article, list, archive, cssHref, jsHref, present: ALL_LANGS.filter((l) => ids[l].has(article.id)) }),
   }))
 }
 
 export async function writeArticlePages(site, dist, { news, archive, now = Date.now(), cssHref, jsHref = null, log = console }) {
   let n = 0
   const langs = site.pages.map((p) => p.lang).filter((l) => siteOf(l) === site.id)
+  const ids = pageIds({ news, archive, now })
   for (const lang of langs) {
-    for (const p of articlePagesFor(site.id, lang, { news, archive, now, cssHref, jsHref, log })) {
+    for (const p of articlePagesFor(site.id, lang, { news, archive, now, cssHref, jsHref, log, ids })) {
       const dir = path.join(dist, p.path.replace(/^\/|\/$/g, ''))
       await mkdir(dir, { recursive: true })
       await writeFile(path.join(dir, 'index.html'), p.html, 'utf-8')
