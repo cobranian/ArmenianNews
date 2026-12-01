@@ -30,7 +30,7 @@ import { loadCulture, unpublishedLine } from './lib/culture-load.mjs'
 import { writeCulturePages } from './lib/culture-pages.mjs'
 import { withTitles, withArchiveTitles } from './lib/article-titles.mjs'
 import { writeArticlePages } from './lib/article-pages.mjs'
-import { readArchive } from './lib/article-resumes.mjs'
+import { readArchive, withResumed } from './lib/article-resumes.mjs'
 import { writeAgendaPaysPages } from './lib/agenda-pays.mjs'
 import { loadCultureVideos } from './lib/culture-videos.mjs'
 import { evenementsAVenir, paysDeLAgenda } from '../src/agendaEvents.js'
@@ -236,8 +236,8 @@ const briefs = await loadBriefs(path.join(root, 'src/data/briefs'))
 const culture = await loadCulture(CULTURE_DIR)
 const pays = await loadAgendaPays()
 const titles = JSON.parse(await readFile(path.join(root, 'src/data/article-titles.json'), 'utf-8'))
-const news = withTitles(JSON.parse(await readFile(path.join(root, 'src/data/news.json'), 'utf-8')), titles)
 const archive = withArchiveTitles(await readArchive(new URL('../src/data/article-resumes/', import.meta.url)), titles)
+const news = withResumed(withTitles(JSON.parse(await readFile(path.join(root, 'src/data/news.json'), 'utf-8')), titles), archive)
 const videos = await loadCultureVideos(path.join(root, 'src/data/culture-videos.json'))
 // Titres courts des articles Culture trop longs (cultureHeadFor). Absent ou
 // illisible = titres complets, jamais un build cassé.

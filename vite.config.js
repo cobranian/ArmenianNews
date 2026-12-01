@@ -9,6 +9,7 @@ import { evenementComplet, eventLd } from './src/agendaEvents.js'
 import { SITES, primaryLang } from './sites.config.js'
 import { accountsOnly, newsForLangs } from './scripts/lib/light-data.mjs'
 import { withTitles } from './scripts/lib/article-titles.mjs'
+import { readArchive, withResumed } from './scripts/lib/article-resumes.mjs'
 import { TAB_ORDER } from './src/newsSources.js'
 import { contentLang, EXTRA_FEEDS } from './src/newsLangs.js'
 import { loadCulture } from './scripts/lib/culture-load.mjs'
@@ -162,11 +163,13 @@ function lightData() {
   return {
     name: 'light-data',
     enforce: 'pre',
-    load(id) {
+    async load(id) {
       if (ends(id, '/src/data/news.json')) {
         const news = JSON.parse(readFileSync(join(__dirname, 'src/data/news.json'), 'utf-8'))
         // Les titres de/it (src/data/article-titles.json) : la seule vitrine qui les lit.
-        const light = newsForLangs(news, langs, TAB_ORDER, extra)
+        // `resumed` : pickUne met devant les articles dont la page a un résumé.
+        const archive = await readArchive(new URL('./src/data/article-resumes/', import.meta.url))
+        const light = withResumed(newsForLangs(news, langs, TAB_ORDER, extra), archive)
         if (SITE_ID !== 'ch') return JSON.stringify(light)
         const titles = JSON.parse(readFileSync(join(__dirname, 'src/data/article-titles.json'), 'utf-8'))
         return JSON.stringify(withTitles(light, titles))

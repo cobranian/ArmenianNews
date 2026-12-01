@@ -49,6 +49,8 @@ export function newsArticles(news, lang) {
           title: a.titles?.[lang] ?? a.title,
           titleLang: a.titles?.[lang] ? lang : feedLang,
           image: a.image ?? null,
+          // Posé au build (withResumed) : la page de l'article a un résumé dans cette langue.
+          resumed: !!a.resumed?.includes(lang),
           date: a.date ?? null,
           rubric: rubricOf(source, key, a),
           source,
@@ -60,17 +62,32 @@ export function newsArticles(news, lang) {
   return out.sort(byDateDesc)
 }
 
+// Un article déjà résumé passe devant un plus récent qui ne l'est pas, sans
+// vieillir la une de plus de 12 h : une panne des résumés ne la fige pas.
+const READY_MS = 12 * 3600000
+const readyIn = (articles) => {
+  const limit = (time(articles.find((a) => time(a) !== null) ?? {}) ?? 0) - READY_MS
+  return (a) => a.resumed && (time(a) ?? 0) >= limit
+}
+
+// Les n plus récents, les résumés d'abord ; rendus dans l'ordre du fil.
+export function pickReady(articles, n = 6) {
+  const ready = readyIn(articles)
+  const kept = new Set([...articles.filter(ready), ...articles.filter((a) => !ready(a))].slice(0, n))
+  return articles.filter((a) => kept.has(a))
+}
+
 // « À la une » : les plus récents avec image, une rubrique au plus une fois.
 export function pickUne(articles, n = 6) {
-  const rubrics = new Set()
-  const out = []
+  const ready = readyIn(articles)
+  const byRubric = new Map()
   for (const a of articles) {
-    if (out.length >= n) break
-    if (!a.image || rubrics.has(a.rubric)) continue
-    rubrics.add(a.rubric)
-    out.push(a)
+    if (!a.image) continue
+    const cur = byRubric.get(a.rubric)
+    if (!cur || (!ready(cur) && ready(a))) byRubric.set(a.rubric, a)
   }
-  return out
+  const picks = new Set(byRubric.values())
+  return pickReady(articles.filter((a) => picks.has(a)), n)
 }
 
 export const inRubric = (articles, rubric) => articles.filter((a) => a.rubric === rubric)

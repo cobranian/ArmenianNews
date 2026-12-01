@@ -9,7 +9,7 @@
 export const ARTICLE_STRINGS = {
   fr: {
     readFull: 'Lire l’article complet sur {domain}',
-    aiNote: 'Résumé rédigé automatiquement à partir de l’article. Seul l’article original fait foi.',
+    aiNote: 'Résumé rédigé automatiquement à partir de l’article.',
     originalFr: 'Article original en français',
     originalEn: 'Article original en anglais',
     readAlso: 'À lire aussi en {rubric}',
@@ -19,7 +19,7 @@ export const ARTICLE_STRINGS = {
   },
   de: {
     readFull: 'Den ganzen Artikel auf {domain} lesen',
-    aiNote: 'Zusammenfassung, automatisch aus dem Artikel erstellt. Massgebend ist allein der Originalartikel.',
+    aiNote: 'Zusammenfassung, automatisch aus dem Artikel erstellt.',
     originalFr: 'Originalartikel auf Französisch',
     originalEn: 'Originalartikel auf Englisch',
     readAlso: 'Mehr in der Rubrik {rubric}',
@@ -29,7 +29,7 @@ export const ARTICLE_STRINGS = {
   },
   it: {
     readFull: 'Leggi l’articolo completo su {domain}',
-    aiNote: 'Riassunto redatto automaticamente a partire dall’articolo. Fa fede solo l’articolo originale.',
+    aiNote: 'Riassunto redatto automaticamente a partire dall’articolo.',
     originalFr: 'Articolo originale in francese',
     originalEn: 'Articolo originale in inglese',
     readAlso: 'Da leggere anche in {rubric}',
@@ -39,7 +39,7 @@ export const ARTICLE_STRINGS = {
   },
   en: {
     readFull: 'Read the full article on {domain}',
-    aiNote: 'Summary written automatically from the article. Only the original article is authoritative.',
+    aiNote: 'Summary written automatically from the article.',
     originalFr: 'Original article in French',
     originalEn: 'Original article in English',
     readAlso: 'More in {rubric}',
@@ -49,7 +49,7 @@ export const ARTICLE_STRINGS = {
   },
   hy: {
     readFull: 'Կարդալ ամբողջ հոդվածը {domain}-ում',
-    aiNote: 'Ամփոփումը ավտոմատ կերպով գրվել է հոդվածի հիման վրա։ Հիմք է միայն բնօրինակ հոդվածը։',
+    aiNote: 'Ամփոփումը ավտոմատ կերպով գրվել է հոդվածի հիման վրա։',
     originalFr: 'Բնօրինակ հոդվածը ֆրանսերենով',
     originalEn: 'Բնօրինակ հոդվածը անգլերենով',
     readAlso: 'Կարդացեք նաև՝ {rubric}',
@@ -59,7 +59,7 @@ export const ARTICLE_STRINGS = {
   },
   ru: {
     readFull: 'Читать статью полностью на {domain}',
-    aiNote: 'Резюме составлено автоматически на основе статьи. Достоверен только оригинал статьи.',
+    aiNote: 'Резюме составлено автоматически на основе статьи.',
     originalFr: 'Оригинал статьи на французском',
     originalEn: 'Оригинал статьи на английском',
     readAlso: 'Читайте также в рубрике «{rubric}»',
@@ -69,7 +69,7 @@ export const ARTICLE_STRINGS = {
   },
   es: {
     readFull: 'Leer el artículo completo en {domain}',
-    aiNote: 'Resumen redactado automáticamente a partir del artículo. Solo el artículo original hace fe.',
+    aiNote: 'Resumen redactado automáticamente a partir del artículo.',
     originalFr: 'Artículo original en francés',
     originalEn: 'Artículo original en inglés',
     readAlso: 'Más en {rubric}',

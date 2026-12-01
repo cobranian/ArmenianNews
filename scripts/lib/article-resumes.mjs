@@ -12,9 +12,11 @@ import { strayWords, allowedWords, frenchWords } from './brief-script.mjs'
 import { ENDPOINT } from './classify-rubrics.mjs'
 import { LANG_NAMES, parseResumeReply, sourceHash, resumeModels } from './agenda-resumes.mjs'
 import { chat, llmConfig } from './culture-llm.mjs'
+import { hasBody, bodyOf } from './article-bodies.mjs'
 import { extractArticleText, fetchArticle, isNoResumeUrl } from './article-text.mjs'
 import { TAB_ORDER, EXTRA_FEEDS, feedFor, SOURCE_NAMES } from '../../src/newsLangs.js'
 import { rubricOf } from '../../src/rubrics.js'
+import { newsArticles, pickUne } from '../../src/newsFeed.js'
 
 export const ARCHIVE_DAYS = 30
 export const WINDOW_DAYS = 7
@@ -36,10 +38,14 @@ const LONG_LANGS = new Set(['hy', 'ru'])
 export const maxLen = (lang) => (LONG_LANGS.has(lang) ? MAX_LEN_LONG : MAX_LEN)
 // La clé :free permet ~1000 requêtes par jour, PARTAGÉES avec le classement des
 // rubriques, la brève et les résumés de l'agenda : les articles n'en prennent
-// pas plus de 400 (entrées dont `lastCallAt` tombe le jour UTC courant).
-export const MAX_CALLS_PER_DAY = 400
-// … dont tant pour les articles français et Armenpress anglais, qui servent /de/ et /it/.
-export const RESERVED = 80
+// pas plus de 600 (~470 articles paraissent par jour ; entrées dont `lastCallAt` tombe le jour UTC courant).
+export const MAX_CALLS_PER_DAY = 600
+// … dont tant pour la une, les articles français et Armenpress anglais (qui servent /de/ et /it/).
+export const RESERVED = 200
+// Articles de la une par passage (~320 neufs par jour, mesuré le 1er déc. 2026).
+export const MAX_FRONT = 24
+// Gemini est PAYANT (toute la une : ~50 $/mois) : secours de la une seulement.
+export const MAX_GEMINI_PER_DAY = 40
 // Au-delà de cet échec par hôte et par passage, l'hôte est sauté jusqu'au passage
 // suivant (armradio défié, asbarez 403 depuis la CI : sans quoi ils mangent le plafond).
 export const HOST_FAILURES = 2
@@ -76,6 +82,24 @@ export function listArticles(news) {
     }
   }
   return out
+}
+
+// Les articles de la une des sept langues, tels que pickUne les choisirait sans
+// savoir lesquels sont résumés (news.json ne porte pas `resumed`).
+export function frontUrls(news) {
+  return [...new Set(['fr', 'de', 'it', 'en', 'es', 'hy', 'ru'].flatMap((l) => pickUne(newsArticles(news, l)).map((a) => a.url)))]
+}
+
+// Au build : les langues où l'article a un résumé, que pickUne lit.
+export function withResumed(node, archive) {
+  if (Array.isArray(node)) return node.map((x) => withResumed(x, archive))
+  if (!node || typeof node !== 'object') return node
+  if (typeof node.url === 'string' && typeof node.title === 'string') {
+    const r = archive[node.url]?.resumes ?? {}
+    const resumed = Object.keys(r).filter((l) => r[l]?.trim())
+    return resumed.length ? { ...node, resumed } : node
+  }
+  return Object.fromEntries(Object.entries(node).map(([k, v]) => [k, withResumed(v, archive)]))
 }
 
 // Le jour (UTC, AAAA-MM-JJ) du fichier où se range une entrée : sa date, à
@@ -173,30 +197,40 @@ const missingLangs = (a, entry) => summaryLangs(a.lang, a.source).filter((l) => 
 
 // Les articles à (re)traiter, comme pendingEvents : d'abord les jamais vus, puis
 // les incomplets avec moins de MAX_ATTEMPTS essais — dans chaque groupe les plus
-// récents d'abord, les non datés en tête. Les plus vieux que WINDOW_DAYS et les
-// hôtes de NO_RESUME_HOSTS sont exclus avant de prendre une place.
-export function pendingArticles(articles, archive, now, max = MAX_PER_SNAPSHOT) {
-  const limit = now.getTime() - WINDOW_DAYS * DAY
+// récents d'abord, les non datés en tête. Passé WINDOW_DAYS ils viennent en dernier ;
+// passé ARCHIVE_DAYS, eux et les hôtes de NO_RESUME_HOSTS (sauf texte donné par le
+// flux) sont exclus avant de prendre une place.
+export function pendingArticles(articles, archive, now, max = MAX_PER_SNAPSHOT, front = []) {
+  const limit = now.getTime() - ARCHIVE_DAYS * DAY
+  const recent = now.getTime() - WINDOW_DAYS * DAY
   const seen = new Set()
   const fresh = []
+  const old = []
   const incomplete = []
   for (const a of articles) {
     if (!a?.url || seen.has(a.url)) continue
     seen.add(a.url)
-    if (isNoResumeUrl(a.url)) continue
+    if (isNoResumeUrl(a.url) && !hasBody(a.url)) continue
     const t = a.date ? Date.parse(a.date) : NaN
     if (Number.isFinite(t) && t < limit) continue
     const e = archive[a.url]
     const item = { a, t: Number.isFinite(t) ? t : Infinity }
-    if (!e || e.stub) fresh.push(item)
-    else if (missingLangs(a, e).length && (e.attempts ?? 0) < MAX_ATTEMPTS) incomplete.push(item)
+    const never = !e || e.stub
+    // Des essais perdus sur une page refusée ne comptent plus si le flux donne le texte.
+    const tries = e && !e.hash && hasBody(a.url) ? 0 : (e?.attempts ?? 0)
+    if (!never && (!missingLangs(a, e).length || tries >= MAX_ATTEMPTS)) continue
+    // Le rattrapage des plus de 7 jours vient en tout dernier.
+    if (t < recent) old.push(item)
+    else (never ? fresh : incomplete).push(item)
   }
   const byDate = (x, y) => y.t - x.t
   // Un article français (ou de EXTRA_FEEDS) sert trois langues d'un seul appel :
   // /de/ et /it/ n'ont que lui. Derrière les ~300 articles hy/ru du jour, le
   // plafond quotidien tombait avant (29 sur 93 jamais vus, 1er déc. 2026).
   const byReach = (x, y) => summaryLangs(y.a.lang, y.a.source).length - summaryLangs(x.a.lang, x.a.source).length || byDate(x, y)
-  return [...fresh.sort(byReach), ...incomplete.sort(byDate)].slice(0, max).map((x) => x.a)
+  const top = new Set(front)
+  const all = [...fresh.sort(byReach), ...incomplete.sort(byDate), ...old.sort(byReach)].map((x) => x.a)
+  return [...all.filter((a) => top.has(a.url)), ...all.filter((a) => !top.has(a.url))].slice(0, max)
 }
 
 // Les résumés français sans version allemande ou italienne : traduits depuis le
@@ -298,9 +332,10 @@ export async function summarizeArticles({
   articles,
   archive,
   apiKey = process.env.OPENROUTER_API_KEY,
-  // Les traductions du français : Gemini s'il est là (meilleur que les :free).
+  front = [],
+  // La une et les traductions du français : Gemini s'il est là (meilleur que les :free).
   translate = llmConfig().apiKey ? (messages) => chat({ ...llmConfig(), messages, temperature: 0.2, timeoutMs: 60000 }) : null,
-  fetchPage = fetchArticle,
+  fetchPage = async (url) => bodyOf(url) ?? fetchArticle(url),
   fetchImpl = fetch,
   now = new Date(),
   budgetMs = BUDGET_MS,
@@ -309,6 +344,7 @@ export async function summarizeArticles({
   maxCallsPerDay = MAX_CALLS_PER_DAY,
   timeoutMs = 30000,
   concurrency = CONCURRENCY,
+  sleep = (ms) => new Promise((r) => setTimeout(r, ms)),
   log = console,
 }) {
   const next = { ...(archive || {}) }
@@ -340,7 +376,7 @@ export async function summarizeArticles({
     try {
       // Toute la liste : un article sauté par le disjoncteur ne prend pas de place.
       const translations = pendingTranslations(next, now).slice(0, MAX_TRANSLATIONS)
-      const todo = pendingArticles(articles || [], next, now, Infinity).filter((a) => !translations.includes(a.url))
+      const todo = pendingArticles(articles || [], next, now, Infinity, front).filter((a) => !translations.includes(a.url))
       if (!todo.length && !translations.length) {
         log.log('  résumé-article: aucun article à résumer')
         return
@@ -357,6 +393,10 @@ export async function summarizeArticles({
           .map(([url]) => url),
       )
       const failures = new Map()
+      const top = new Set(front)
+      let gemini = Object.values(next).filter((e) => utcDay(e?.geminiAt) === today).length
+      const queue = todo.filter((a) => top.has(a.url)).slice(0, MAX_FRONT)
+      const rest = todo.filter((a) => !queue.includes(a))
       const broken = new Set()
       const written = {}
       let taken = 0
@@ -380,7 +420,7 @@ export async function summarizeArticles({
 
       // Les textes par langue, ou null sur un quota épuisé (429) : inutile
       // d'insister, et ce n'est pas un essai de l'article.
-      const askModel = async (messages, url) => {
+      const askModel = async (messages, url, again = true) => {
         const res = await fetchImpl(ENDPOINT, {
           method: 'POST',
           headers: {
@@ -393,6 +433,13 @@ export async function summarizeArticles({
           signal: AbortSignal.timeout(timeoutMs),
         })
         if (res.status === 429) {
+          // 20 appels par MINUTE : pris pour le quota du jour, il arrêtait le passage.
+          const why = (await res.text?.()) ?? ''
+          if (again && /per-min/.test(why) && !ctl.closed) {
+            const reset = Number(/X-RateLimit-Reset":s*"?(d+)/.exec(why)?.[1] ?? 0)
+            await sleep(Math.min(60000, Math.max(1000, reset - Date.now())) + 500)
+            return askModel(messages, url, false)
+          }
           if (!quotaHit) log.warn('  ✗ résumé-article: quota (429)')
           quotaHit = true
           return null
@@ -443,13 +490,27 @@ export async function summarizeArticles({
         log.log(`  ✓ résumé-article: ${tr} traduction(s) de/it du français`)
       }
 
+      // La une d'abord : plafond ou quota OpenRouter atteint, Gemini prend le relais.
+      let f = 0
+      let frontDone = 0
+      const frontWorker = async () => {
+        while (f < queue.length && !ctl.closed && Date.now() - start < budgetMs) {
+          const a = queue[f++]
+          const host = hostOf(a.url)
+          if (broken.has(host)) continue
+          const entry = await summarizeOne(a, host, true)
+          if (!missingLangs(a, entry).length) frontDone++
+          commit(a.url, entry)
+        }
+      }
+
       const worker = async () => {
-        while (idx < todo.length && taken < max && !quotaHit && !capHit && !ctl.closed) {
+        while (idx < rest.length && taken < max && !quotaHit && !capHit && !ctl.closed) {
           if (Date.now() - start >= budgetMs) {
             overBudget = true
             return
           }
-          const a = todo[idx++]
+          const a = rest[idx++]
           const host = hostOf(a.url)
           if (broken.has(host)) continue
           if (calledToday.size >= maxCallsPerDay - Math.min(RESERVED, maxCallsPerDay / 2) && summaryLangs(a.lang, a.source).length === 1) continue
@@ -459,7 +520,7 @@ export async function summarizeArticles({
       }
 
       // Travaille sur une COPIE de l'entrée, rendue au coordinateur qui l'écrit.
-      const summarizeOne = async (a, host) => {
+      const summarizeOne = async (a, host, isFront = false) => {
         const entry = { attempts: 0, resumes: {}, ...next[a.url] }
         // Métadonnées rafraîchies à chaque passage (le titre ou l'image peuvent changer).
         Object.assign(entry, {
@@ -504,25 +565,37 @@ export async function summarizeArticles({
 
         // Délai global passé : l'appel ne serait plus compté dans le plafond.
         if (ctl.closed) return entry
-        if (!takeCall(a.url, entry)) return entry
-
-        try {
-          const byLang = await askModel(buildArticleMessages(a, text, missing), a.url)
-          if (!byLang) return entry
-          // Un essai ne compte que si le modèle a RÉPONDU.
-          entry.attempts++
-          keep(entry, byLang, missing, { title: a.title, text })
-        } catch (err) {
-          log.warn(`  ✗ résumé-article: ${err.message} — ${a.url}`)
+        const ask = async (langs, call) => {
+          try {
+            const byLang = await call(buildArticleMessages(a, text, langs))
+            if (!byLang) return
+            // Un essai ne compte que si le modèle a RÉPONDU.
+            entry.attempts++
+            keep(entry, byLang, langs, { title: a.title, text })
+          } catch (err) {
+            log.warn(`  ✗ résumé-article: ${err.message} — ${a.url}`)
+          }
+        }
+        if (!quotaHit && takeCall(a.url, entry)) await ask(missing, (m) => askModel(m, a.url))
+        const left = missingLangs(a, entry)
+        if (isFront && translate && left.length && gemini < MAX_GEMINI_PER_DAY && !ctl.closed) {
+          gemini++
+          entry.geminiAt = now.toISOString()
+          await ask(left, async (m) => parseResumeReply((await translate(m)).text))
         }
         return entry
       }
 
-      await Promise.all(Array.from({ length: Math.min(concurrency, todo.length) }, worker))
+      if (queue.length) {
+        await Promise.all(Array.from({ length: Math.min(concurrency, queue.length) }, frontWorker))
+        if (ctl.closed) return
+        log.log(`  ✓ résumé-article: une, ${frontDone} article(s) complets sur ${queue.length}`)
+      }
+      await Promise.all(Array.from({ length: Math.min(concurrency, rest.length) }, worker))
       if (ctl.closed) return
       if (overBudget)
         log.warn(
-          `  ✗ résumé-article: budget de ${Math.round(budgetMs / 1000)} s atteint, ${Math.min(todo.length - idx, max - taken)} articles reportés`,
+          `  ✗ résumé-article: budget de ${Math.round(budgetMs / 1000)} s atteint, ${Math.min(rest.length - idx, max - taken)} articles reportés`,
         )
       log.log(`  ✓ résumé-article: ${taken} articles traités, langues écrites ${JSON.stringify(written)}`)
     } catch (err) {

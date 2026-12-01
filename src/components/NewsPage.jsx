@@ -3,7 +3,7 @@ import { useI18n } from '../i18n.jsx'
 import { SITE_ID } from '../site.js'
 import { newsRubricFromPath, newsPath } from '../../sites.config.js'
 import { articlesFor } from '../newsSources.js'
-import { pickUne, inRubric } from '../newsFeed.js'
+import { pickUne, pickReady, inRubric } from '../newsFeed.js'
 import { contentLang } from '../newsLangs.js'
 import { RubricBar } from './RubricBar.jsx'
 import { UneGrid } from './UneGrid.jsx'
@@ -38,7 +38,7 @@ export function NewsPage() {
   const all = useMemo(() => articlesFor(lang), [lang])
 
   const pool = rubric ? inRubric(all, rubric) : all
-  const une = rubric ? pool.filter((a) => a.image).slice(0, UNE_SIZE) : pickUne(pool, UNE_SIZE)
+  const une = rubric ? pickReady(pool.filter((a) => a.image), UNE_SIZE) : pickUne(pool, UNE_SIZE)
   const inUne = new Set(une.map((a) => a.id))
   const rest = pool.filter((a) => !inUne.has(a.id))
   const heading = rubric ? t(`rubric.${rubric}`) : t('news.une')

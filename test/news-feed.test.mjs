@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { articleId } from '../src/articleId.js'
-import { newsArticles, pickUne, inRubric } from '../src/newsFeed.js'
+import { newsArticles, pickUne, pickReady, inRubric } from '../src/newsFeed.js'
 import { EXTRA_FEEDS } from '../src/newsLangs.js'
 import { RUBRICS } from '../src/rubrics.js'
 import { listArticles } from '../scripts/lib/article-resumes.mjs'
@@ -103,6 +103,29 @@ test('pickUne : plafonné à n', () => {
   const list = RUBRICS.map((r, i) => art(i, r))
   assert.equal(pickUne(list, 3).length, 3)
   assert.equal(pickUne(list).length, 6)
+})
+
+const at = (h, rubric, resumed) => ({ ...art(1, rubric), id: rubric + h, date: new Date(Date.UTC(2026, 10, 28, 20 - h)).toISOString(), resumed })
+
+// Une carte de la une menait à une page sans résumé (35 sur 42, 1er déc. 2026).
+test('pickUne : dans une rubrique, l’article résumé passe devant, s’il a moins de 12 h de retard', () => {
+  const ids = (l) => pickUne(l).map((a) => a.id)
+  assert.deepEqual(ids([at(0, 'sports', false), at(1, 'monde', true), at(3, 'sports', true)]), ['monde1', 'sports3'])
+  assert.deepEqual(ids([at(0, 'sports', false), at(14, 'sports', true)]), ['sports0'], 'trop vieux : le plus récent')
+  assert.deepEqual(pickUne([at(0, 'sports', false), at(1, 'monde', true)], 1).map((a) => a.id), ['monde1'], 'une rubrique résumée d’abord')
+})
+
+test('pickReady : résumés d’abord, puis le reste, dans l’ordre du fil ; sans résumé du tout, les plus récents', () => {
+  const l = [at(0, 'sports', false), at(1, 'sports', true), at(2, 'sports', false), at(3, 'sports', true)]
+  assert.deepEqual(pickReady(l, 3).map((a) => a.id), ['sports0', 'sports1', 'sports3'])
+  assert.deepEqual(pickReady(l.map((a) => ({ ...a, resumed: false })), 2).map((a) => a.id), ['sports0', 'sports1'])
+})
+
+test('newsArticles : resumed selon la langue de la page', () => {
+  const one = { armenews: [{ key: 'sports', articles: [{ url: 'https://www.armenews.com/a', title: 'A', resumed: ['fr', 'it'] }] }] }
+  const r = (l) => newsArticles(one, l).map((a) => a.resumed)
+  const all = ['fr', 'de', 'it'].map(r)
+  if (all[0].length) assert.deepEqual(all, [[true], [false], [true]])
 })
 
 test('inRubric', () => {

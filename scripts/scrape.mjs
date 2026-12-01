@@ -30,7 +30,7 @@ import { classifyRubrics, applyRubrics } from './lib/classify-rubrics.mjs'
 import { generateBriefs } from './lib/brief-generate.mjs'
 import { summarizeAgenda, withResumeLangs, resumesFor } from './lib/agenda-resumes.mjs'
 import { titleArticles, translateTitles, pruneTitles } from './lib/article-titles.mjs'
-import { listArticles, summarizeArticles, readArchive, pruneArchive, withStubs, writeArchive } from './lib/article-resumes.mjs'
+import { listArticles, frontUrls, summarizeArticles, readArchive, pruneArchive, withStubs, writeArchive } from './lib/article-resumes.mjs'
 import { ALL_LANGS } from '../sites.config.js'
 import { unmappedKeys } from '../src/rubrics.js'
 
@@ -457,7 +457,7 @@ async function main() {
     const dir = new URL('../src/data/article-resumes/', import.meta.url)
     const now = new Date()
     const articles = listArticles(newsOut)
-    const archive = withStubs(articles, await summarizeArticles({ articles, archive: await readArchive(dir), now }), now)
+    const archive = withStubs(articles, await summarizeArticles({ articles, archive: await readArchive(dir), front: frontUrls(newsOut), now }), now)
     await writeArchive(dir, pruneArchive(archive, new Set(articles.map((a) => a.url)), now), now)
   } catch (err) {
     console.warn(`  ✗ résumé-article: ${err.message}`)
