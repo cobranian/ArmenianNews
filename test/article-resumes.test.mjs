@@ -12,6 +12,8 @@ import {
   summaryLangs,
   maxLen,
   pendingArticles,
+  pendingTranslations,
+  MAX_TRANSLATIONS,
   vetArticleResumes,
   summarizeArticles,
   buildArticleMessages,
@@ -220,7 +222,7 @@ test('sans clé : archive inchangée', async () => {
 
 test('texte modifié : résumés vidés puis réécrits', async () => {
   const a = art('3', '2026-11-28T09:00:00Z')
-  const archive = { [a.url]: { ...a, hash: 'ancien', attempts: 2, resumes: { fr: 'ANCIEN' } } }
+  const archive = { [a.url]: { ...a, hash: 'ancien', attempts: 2, resumes: { de: 'ALT' } } }
   const { log } = quiet()
   const out = await summarizeArticles({
     articles: [a], archive, apiKey: 'k', now: NOW, log,
@@ -358,4 +360,71 @@ test('délai global : l’archive est rendue telle quelle, une tâche en retard 
   release()
   await new Promise((r) => setTimeout(r, 30))
   assert.deepEqual(out, snapshot, 'la tâche en retard n’a rien écrit')
+})
+
+// Un résumé français sans allemand ou sans italien (réponse du modèle écartée)
+// restait derrière les articles neufs, et le plafond quotidien tombait avant lui.
+const entree = (n, over = {}) => ({
+  url: `https://x.test/${n}`, lang: 'fr', source: 'courrier', title: `Titre ${n}`, date: '2026-11-27T10:00:00Z',
+  attempts: 1, hash: 'h', resumes: { fr: FR }, ...over,
+})
+
+test('pendingTranslations : résumé français sans de ou it, 30 jours, 3 essais, le plus récent d’abord', () => {
+  const archive = Object.fromEntries([
+    entree('a'), entree('b', { date: '2026-11-28T10:00:00Z', resumes: { fr: FR, de: DE } }),
+    entree('complet', { resumes: { fr: FR, de: DE, it: IT } }), entree('vieux', { date: '2026-10-01T00:00:00Z' }),
+    entree('epuise', { trAttempts: 3 }), entree('anglais', { lang: 'en', resumes: { en: FR } }), entree('vide', { resumes: {} }),
+  ].map((e) => [e.url, e]))
+  assert.deepEqual(pendingTranslations(archive, NOW), ['https://x.test/b', 'https://x.test/a'])
+})
+
+test('traduction : depuis le résumé français, sans relire la page, avant les articles neufs', async () => {
+  const bodies = []
+  let pages = 0
+  const { lines, log } = quiet()
+  const out = await summarizeArticles({
+    articles: [], archive: { 'https://x.test/a': entree('a') }, apiKey: 'k', now: NOW, log,
+    fetchPage: async () => { pages++; return HTML },
+    fetchImpl: async (u, o) => { bodies.push(JSON.parse(o.body)); return okReply({ de: DE, it: IT })() },
+  })
+  assert.equal(pages, 0)
+  assert.equal(bodies.length, 1)
+  assert.ok(bodies[0].messages[1].content.includes(FR))
+  assert.deepEqual(out['https://x.test/a'].resumes, { fr: FR, de: DE, it: IT })
+  assert.equal(out['https://x.test/a'].lastCallAt, NOW.toISOString(), 'compté dans le plafond du jour')
+  assert.ok(lines.some((l) => l.includes('traduction')))
+})
+
+test('traduction : une réponse restée en français est écartée, l’essai compté, l’entrée de départ intacte', async () => {
+  const archive = { 'https://x.test/a': entree('a') }
+  const out = await summarizeArticles({ articles: [], archive, apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async () => HTML, fetchImpl: okReply({ de: FR, it: IT }) })
+  assert.deepEqual(Object.keys(out['https://x.test/a'].resumes), ['fr', 'it'])
+  assert.equal(out['https://x.test/a'].trAttempts, 1)
+  assert.equal(archive['https://x.test/a'].trAttempts, undefined)
+})
+
+test('traduction : 429 arrête net sans compter d’essai ; le plafond du jour vaut aussi pour elle', async () => {
+  let n = 0
+  const out = await summarizeArticles({
+    articles: [], archive: { a: entree('a', { url: 'a' }), b: entree('b', { url: 'b' }) }, apiKey: 'k', now: NOW, log: quiet().log,
+    concurrency: 1, fetchPage: async () => HTML, fetchImpl: async () => { n++; return { ok: false, status: 429 } },
+  })
+  assert.equal(n, 1)
+  assert.equal(out.a.trAttempts ?? 0, 0)
+  n = 0
+  await summarizeArticles({ articles: [], archive: { a: entree('a', { url: 'a' }) }, apiKey: 'k', now: NOW, log: quiet().log, maxCallsPerDay: 0, fetchPage: async () => HTML, fetchImpl: async () => { n++; return okReply({ de: DE, it: IT })() } })
+  assert.equal(n, 0)
+})
+
+test('traduction : MAX_TRANSLATIONS par passage, les articles neufs gardent leurs places', async () => {
+  const archive = Object.fromEntries(Array.from({ length: MAX_TRANSLATIONS + 5 }, (_, i) => [`t${i}`, entree(i, { url: `t${i}` })]))
+  let n = 0
+  await summarizeArticles({ articles: [], archive, apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async () => HTML, fetchImpl: async () => { n++; return okReply({ de: DE, it: IT })() } })
+  assert.equal(n, MAX_TRANSLATIONS)
+})
+
+test('pendingArticles : parmi les jamais vus, ceux qui servent trois langues (fr → de, it) passent devant', () => {
+  const hy = art('hy', '2026-11-28T11:00:00Z', { lang: 'hy', source: 'newsam' })
+  const fr = art('fr', '2026-11-26T11:00:00Z')
+  assert.deepEqual(pendingArticles([hy, fr], {}, NOW).map((a) => a.url), [fr.url, hy.url])
 })
