@@ -4762,6 +4762,19 @@
     "hash": "a9baeef6768d",
     "lastCallAt": "2026-12-01T14:30:12.261Z"
   },
+  "https://sport.news.am/arm/news/170616/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/170616/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ղազարյանը՝ Ջորկաեֆին․ Դուք այստեղ եք անարդար ճանապարհով",
+    "image": "https://sport.news.am/static/news/s/2026/12/170616.jpg",
+    "rubric": "sports",
+    "date": "2026-12-01T18:29:00.000Z",
+    "checkedAt": "2026-12-01T18:31:22.546Z",
+    "hash": "b5dfcdafdea2"
+  },
   "https://sport.news.am/eng/news/170593/": {
     "attempts": 1,
     "resumes": {
@@ -5104,6 +5117,18 @@
     "date": "2026-12-01T15:29:00.000Z",
     "checkedAt": "2026-12-01T15:30:24.345Z"
   },
+  "https://style.news.am/arm/news/117400/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://style.news.am/arm/news/117400/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Կատակն արժեցավ 420 հազար եվրո»․ Netflix-ը տուգանվել է Միքելանջելոյի «Դավիթ» արձանի սեռական օրգանի վերաբերյալ կատակի համար",
+    "image": "https://style.news.am/static/news/s/2026/12/117400.jpg",
+    "rubric": "culture",
+    "date": "2026-12-01T18:23:00.000Z",
+    "checkedAt": "2026-12-01T18:31:22.546Z"
+  },
   "https://style.news.am/arm/news/117401/": {
     "attempts": 1,
     "resumes": {
@@ -5223,6 +5248,18 @@
     "checkedAt": "2026-12-01T15:30:24.345Z",
     "hash": "bfbc6d5c8053",
     "lastCallAt": "2026-12-01T15:30:24.345Z"
+  },
+  "https://style.news.am/eng/news/117400/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://style.news.am/eng/news/117400/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "“A €420,000 Joke”: Netflix Fined for Mocking Michelangelo’s David",
+    "image": "https://style.news.am/static/news/s/2026/12/117400.jpg",
+    "rubric": "culture",
+    "date": "2026-12-01T18:23:00.000Z",
+    "checkedAt": "2026-12-01T18:31:22.546Z"
   },
   "https://style.news.am/eng/news/117402/": {
     "attempts": 1,
