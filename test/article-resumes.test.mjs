@@ -15,6 +15,7 @@ import {
   pendingTranslations,
   MAX_TRANSLATIONS,
   withStubs,
+  RESERVED,
   vetArticleResumes,
   summarizeArticles,
   buildArticleMessages,
@@ -459,4 +460,16 @@ test('traduction : Gemini s’il est fourni, sans appel OpenRouter', async () =>
     fetchPage: async () => HTML, fetchImpl: async () => assert.fail(), translate: async () => ({ text: JSON.stringify({ de: DE, it: IT }) }),
   })
   assert.deepEqual(out.a.resumes, { fr: FR, de: DE, it: IT })
+})
+
+// Le plafond du jour tombait vers 14 h UTC : plus un article français résumé
+// jusqu'à minuit, donc rien non plus en allemand et en italien.
+test('plafond quotidien : RESERVED appels gardés aux articles qui servent trois langues', async () => {
+  const today = NOW.toISOString()
+  const archive = Object.fromEntries(Array.from({ length: MAX_CALLS_PER_DAY - RESERVED }, (_, i) => [`d${i}`, { lang: 'hy', lastCallAt: today, resumes: { hy: 'x' }, date: today }]))
+  const hy = art('hy', '2026-11-28T11:00:00Z', { lang: 'hy', source: 'newsam' })
+  const fr = art('fr', '2026-11-28T10:00:00Z')
+  const seen = []
+  await summarizeArticles({ articles: [hy, fr], archive, apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async (u) => { seen.push(u); return HTML }, fetchImpl: okReply({ fr: FR, de: DE, it: IT, hy: HY }) })
+  assert.deepEqual(seen, [fr.url])
 })

@@ -38,6 +38,8 @@ export const maxLen = (lang) => (LONG_LANGS.has(lang) ? MAX_LEN_LONG : MAX_LEN)
 // rubriques, la brève et les résumés de l'agenda : les articles n'en prennent
 // pas plus de 400 (entrées dont `lastCallAt` tombe le jour UTC courant).
 export const MAX_CALLS_PER_DAY = 400
+// … dont tant pour les articles français et Armenpress anglais, qui servent /de/ et /it/.
+export const RESERVED = 80
 // Au-delà de cet échec par hôte et par passage, l'hôte est sauté jusqu'au passage
 // suivant (armradio défié, asbarez 403 depuis la CI : sans quoi ils mangent le plafond).
 export const HOST_FAILURES = 2
@@ -450,6 +452,7 @@ export async function summarizeArticles({
           const a = todo[idx++]
           const host = hostOf(a.url)
           if (broken.has(host)) continue
+          if (calledToday.size >= maxCallsPerDay - Math.min(RESERVED, maxCallsPerDay / 2) && summaryLangs(a.lang, a.source).length === 1) continue
           taken++
           commit(a.url, await summarizeOne(a, host))
         }
