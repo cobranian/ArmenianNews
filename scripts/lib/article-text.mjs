@@ -173,6 +173,9 @@ function articleNumber(pathname) {
 // résumerait à sa place (même parade que summarizeAgenda).
 export function followableRedirect(from, location) {
   if (!location) return null
+  // Node rend l'en-tête en latin1 ; news.am y écrit de l'UTF-8 (« €420 » → 301 sans fin).
+  const utf8 = Buffer.from(location, 'latin1').toString('utf8')
+  if (!/[^\0-\xff]/.test(location) && !utf8.includes('\ufffd')) location = utf8
   let src, dst
   try {
     src = new URL(from)

@@ -81,6 +81,7 @@ export function notFoundHtml(siteId) {
       if (!t) throw new Error(`pas de chaînes 404 pour ${p.lang}`)
       const links = [
         [pathFor(p.lang, 'home'), t.home],
+        [pathFor(p.lang, 'news'), VIEW_SEO.news[p.lang].title],
         [pathFor(p.lang, 'radio'), VIEW_SEO.radio[p.lang].title],
         [pathFor(p.lang, 'agenda'), VIEW_SEO.agenda[p.lang].title],
         [briefPath(p.lang), BRIEF_STRINGS[p.lang].title],

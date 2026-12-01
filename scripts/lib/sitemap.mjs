@@ -10,7 +10,7 @@
 // l'horodatage du DERNIER SCRAPE. Un rebuild sans scrape réémet donc la même
 // valeur. Ne jamais y substituer new Date() : ce serait exactement le bug
 // contre lequel ce commentaire prévenait.
-import { SITES, ALL_LANGS, ALL_VIEWS, urlFor, xDefaultFor, briefUrl, cultureUrl, agendaCountryUrl } from '../../sites.config.js'
+import { SITES, ALL_LANGS, ALL_VIEWS, NEWS_RUBRICS, urlFor, newsUrl, xDefaultFor, briefUrl, cultureUrl, agendaCountryUrl } from '../../sites.config.js'
 import { briefLangsByDate, briefAlternates } from './brief-links.mjs'
 import { cultureLangsBySlug, cultureAlternates } from './culture-links.mjs'
 import { agendaPaysAlternates } from './site-meta.mjs'
@@ -31,6 +31,23 @@ function alternates(view) {
     ),
     `    <xhtml:link rel="alternate" hreflang="x-default" href="${xDefaultFor(view)}" />`,
   ].join('\n')
+}
+
+// Les sous-pages de rubrique de la vue news : indexables, donc toutes listées,
+// et leurs alternates citent la MÊME rubrique dans les sept langues (x-default
+// = l'anglaise) — même règle que alternates(view) ci-dessus.
+function newsRubricEntries(site, lastmod) {
+  return site.pages.flatMap(({ lang }) =>
+    NEWS_RUBRICS.map(
+      (r) => `  <url>
+    <loc>${newsUrl(lang, r)}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+${xhtml([...ALL_LANGS.map((l) => [l, newsUrl(l, r)]), ['x-default', newsUrl('en', r)]])}
+  </url>`,
+    ),
+  )
 }
 
 const xhtml = (alts) =>
@@ -140,6 +157,7 @@ ${alternates(view)}
   </url>`,
       ),
     ),
+    ...newsRubricEntries(site, lastmod),
     ...briefEntries(site, lastmod, briefs),
     ...cultureEntries(site, culture, videos),
     ...agendaPaysEntries(site, lastmod, pays),

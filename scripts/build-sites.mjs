@@ -18,16 +18,19 @@ import { fileURLToPath } from 'node:url'
 // LANGS vient de sites.config.js, PAS de src/i18n.jsx : Node ne sait pas
 // parser .jsx (ERR_UNKNOWN_FILE_EXTENSION), et ce script tourne sous Node.
 // C'est la raison pour laquelle la liste a été déplacée à Task 1.
-import { SITES, ALL_LANGS, ALL_VIEWS, LANGS, pathFor, feedPath } from '../sites.config.js'
+import { SITES, ALL_LANGS, LANGS, reactPages, feedPath } from '../sites.config.js'
 import { applyAnalytics, replaceMeta } from './lib/site-meta.mjs'
 import { stripAgendaLd } from './lib/agenda-ld.mjs'
 import { sitemapFor, robotsFor } from './lib/sitemap.mjs'
 import { notFoundHtml } from './lib/not-found.mjs'
 import { llmsFor } from './lib/llms.mjs'
 import { feedFor } from './lib/feed.mjs'
-import { loadBriefs, cssHrefFrom, writeBriefPages } from './lib/brief-pages.mjs'
+import { loadBriefs, cssHrefFrom, jsHrefFrom, writeBriefPages } from './lib/brief-pages.mjs'
 import { loadCulture, unpublishedLine } from './lib/culture-load.mjs'
 import { writeCulturePages } from './lib/culture-pages.mjs'
+import { withTitles, withArchiveTitles } from './lib/article-titles.mjs'
+import { writeArticlePages } from './lib/article-pages.mjs'
+import { readArchive, withResumed } from './lib/article-resumes.mjs'
 import { writeAgendaPaysPages } from './lib/agenda-pays.mjs'
 import { loadCultureVideos } from './lib/culture-videos.mjs'
 import { evenementsAVenir, paysDeLAgenda } from '../src/agendaEvents.js'
@@ -86,6 +89,9 @@ function viteBuild(siteId) {
 // par Vite (la racine du site, dans sa langue de tête) ; toutes les autres sont
 // dérivées du HTML BÂTI, qui seul porte les hachages d'assets.
 //
+// Les sous-pages de rubrique de la vue news (/actualites/politique/…) en sont
+// aussi : même bundle, head propre à la rubrique (reactPages, sites.config.js).
+//
 // Une page de vue perd en plus le @graph Event de l'agenda : il vit hors des
 // sentinelles, donc la copie l'emporterait sur une page qui n'affiche aucun
 // événement. Voir scripts/lib/agenda-ld.mjs.
@@ -93,17 +99,14 @@ async function derivePages(site) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
 
-  for (const page of site.pages) {
-    for (const view of ALL_VIEWS) {
-      const rel = pathFor(page.lang, view)
-      if (rel === '/') continue // celle-là sort de Vite
-      const dir = path.join(dist, rel.replace(/^\/|\/$/g, ''))
-      await mkdir(dir, { recursive: true })
-      let html = replaceMeta(built, { siteId: site.id, lang: page.lang, view })
-      if (view !== 'home') html = stripAgendaLd(html)
-      await writeFile(path.join(dir, 'index.html'), html, 'utf-8')
-      console.log(`  → dist/${site.id}${rel}index.html (${page.lang}, ${view})`)
-    }
+  for (const { lang, view, rubric, path: rel } of reactPages(site.id)) {
+    if (rel === '/') continue // celle-là sort de Vite
+    const dir = path.join(dist, rel.replace(/^\/|\/$/g, ''))
+    await mkdir(dir, { recursive: true })
+    let html = replaceMeta(built, { siteId: site.id, lang, view, rubric })
+    if (view !== 'home') html = stripAgendaLd(html)
+    await writeFile(path.join(dir, 'index.html'), html, 'utf-8')
+    console.log(`  → dist/${site.id}${rel}index.html (${lang}, ${view}${rubric ? `/${rubric}` : ''})`)
   }
 }
 
@@ -163,7 +166,7 @@ async function lastmod() {
 async function writeBriefs(site, briefs) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
-  const n = await writeBriefPages(site, dist, briefs, cssHrefFrom(built))
+  const n = await writeBriefPages(site, dist, briefs, cssHrefFrom(built), jsHrefFrom(built))
   console.log(`  → dist/${site.id} : ${n} pages de brève`)
 }
 
@@ -174,8 +177,18 @@ const CULTURE_DIR = path.join(root, 'src/data/culture')
 async function writeCulture(site, culture, videos, seoTitles) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
-  const n = await writeCulturePages(site, dist, culture, cssHrefFrom(built), CULTURE_DIR, Date.now(), videos, seoTitles)
+  const n = await writeCulturePages(site, dist, culture, cssHrefFrom(built), CULTURE_DIR, Date.now(), videos, seoTitles, jsHrefFrom(built))
   console.log(`  → dist/${site.id} : ${n} pages Culture`)
+}
+
+// Les pages résumé des articles du fil : HTML statiques, noindex, hors sitemap.
+// L'archive des résumés n'est lue qu'ICI (jamais depuis src/ : elle gonflerait
+// le bundle). Voir scripts/lib/article-pages.mjs.
+async function writeArticles(site, news, archive) {
+  const dist = path.join(root, 'dist', site.id)
+  const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
+  const n = await writeArticlePages(site, dist, { news, archive, now: Date.now(), cssHref: cssHrefFrom(built), jsHref: jsHrefFrom(built) })
+  console.log(`  → dist/${site.id} : ${n} pages résumé`)
 }
 
 // Les pages Agenda par pays : HTML statiques, comme Culture. Voir
@@ -183,7 +196,7 @@ async function writeCulture(site, culture, videos, seoTitles) {
 async function writeAgendaPays(site, pays) {
   const dist = path.join(root, 'dist', site.id)
   const built = await readFile(path.join(dist, 'index.html'), 'utf-8')
-  const n = await writeAgendaPaysPages(site, dist, pays, cssHrefFrom(built))
+  const n = await writeAgendaPaysPages(site, dist, pays, cssHrefFrom(built), jsHrefFrom(built))
   console.log(`  → dist/${site.id} : ${n} pages Agenda par pays`)
 }
 
@@ -222,6 +235,9 @@ const stamp = await lastmod()
 const briefs = await loadBriefs(path.join(root, 'src/data/briefs'))
 const culture = await loadCulture(CULTURE_DIR)
 const pays = await loadAgendaPays()
+const titles = JSON.parse(await readFile(path.join(root, 'src/data/article-titles.json'), 'utf-8'))
+const archive = withArchiveTitles(await readArchive(new URL('../src/data/article-resumes/', import.meta.url)), titles)
+const news = withResumed(withTitles(JSON.parse(await readFile(path.join(root, 'src/data/news.json'), 'utf-8')), titles), archive)
 const videos = await loadCultureVideos(path.join(root, 'src/data/culture-videos.json'))
 // Titres courts des articles Culture trop longs (cultureHeadFor). Absent ou
 // illisible = titres complets, jamais un build cassé.
@@ -237,6 +253,7 @@ for (const site of Object.values(SITES)) {
   await copyStandalone(site)
   await writeBriefs(site, briefs)
   await writeCulture(site, culture, videos, seoTitles)
+  await writeArticles(site, news, archive)
   await writeAgendaPays(site, pays)
   await writeSeoFiles(site, stamp, briefs, culture, pays, videos)
 }

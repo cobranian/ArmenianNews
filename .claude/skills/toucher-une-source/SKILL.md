@@ -383,8 +383,8 @@ re-sert indéfiniment les mêmes posts tout en ayant l'air frais.
 
 - **Chaque carte affiche l'âge de sa dépêche, et une source non datée n'affiche
   RIEN — sans le moindre signe.** `src/relativeTime.js` rend « 45 min », « 6 h »,
-  « 2 j » sous « LIRE LA SUITE » ; `NewsBrowser.jsx` n'émet le `<time>` que si
-  `item.date` existe. Une source qui renvoie `date: null` produit donc des
+  « 2 j » ; la carte (`UneCard`, `UneGrid.jsx`) n'émet l'âge que si
+  `a.date` existe. Une source qui renvoie `date: null` produit donc des
   cartes **parfaites**, simplement muettes sur leur fraîcheur : aucun test,
   aucun lint, aucun build ne tombe. C'est le mode de panne à connaître, parce
   qu'il se répare une source à la fois — et les onze le sont aujourd'hui.
@@ -452,7 +452,7 @@ re-sert indéfiniment les mêmes posts tout en ayant l'air frais.
     pas.** Le titre entier reste dans le DOM : Google et les lecteurs d'écran le
     lisent, seul l'affichage est écourté. Couper à la source ferait indexer
     « Porte-parole du MAE » comme titre, sur la **seule source quadrilingue**.
-    Voir « Les onglets du fil sont des RUBRIQUES » : seule la rubrique Arménie est prérendue, ses titres sont ce que Google lit.
+    Voir « Le fil est rangé par RUBRIQUES » (CLAUDE.md) : chaque rubrique est une page prérendue et indexable de la vue Actualités, et les pages résumé le sont aussi — ces titres sont ce que Google lit.
 
   Le « … » plus « LIRE LA SUITE » est le traitement juste pour un chapô. Les
   50 % ne sont pas une dette : c'est la source qui parle comme une agence.
@@ -462,8 +462,8 @@ re-sert indéfiniment les mêmes posts tout en ayant l'air frais.
   `ARMRADIO_PROXY`** (`HOST_BY_LANG` route désormais `en`/`hy`/`ru`). Le site
   nommant ses catégories en russe, les slugs anglais ne résolvent pas : ses IDs
   de rubriques sont figés dans `RU_CATEGORY_IDS` (`scripts/sources/armradio.mjs`),
-  exactement comme `HY_CATEGORY_IDS`. `NewsBrowser.jsx` fait alors résoudre
-  `armLang` vers `ru` sous l'interface russe. **Le piège** : si le Worker n'est
+  exactement comme `HY_CATEGORY_IDS`. `FEED_LANG` (`src/newsLangs.js`) fait alors résoudre
+  le fil ArmRadio vers `ru` sous l'interface russe. **Le piège** : si le Worker n'est
   pas redéployé après un changement de `HOST_BY_LANG`, `lang=ru` renvoie
   `400 forbidden upstream` et chaque rubrique se backfille en silence — le seul
   signe est un mur ArmRadio ru figé. Redéployer : `cd proxy && npx wrangler
@@ -489,8 +489,8 @@ re-sert indéfiniment les mêmes posts tout en ayant l'air frais.
   (protection anti-hotlink Cloudflare) — et wsrv.nl ne peut pas les récupérer non
   plus (Cloudflare le bloque). Le Worker, lui, les atteint depuis l'intérieur de
   Cloudflare : `armradio-worker.js` a un **mode image** (`?lang=&img=/wp-content/
-  uploads/…`, allowlisté) et `NewsBrowser.jsx` route les images ArmRadio au rendu
-  via `armradioImg()` (source `armProxy: true`). **Même piège que l'API** : après
+  uploads/…`, allowlisté) et `src/cardImage.js` route les images ArmRadio au rendu
+  par ce Worker. **Même piège que l'API** : après
   un changement de `HOST_BY_LANG` ou du mode image, `wrangler deploy` ou les
   vignettes retombent sur un motif. (Les images Armenpress, elles, hotlinkent
   directement — pas de 503.)

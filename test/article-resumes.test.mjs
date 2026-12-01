@@ -4,6 +4,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { mkdtemp, rm, readdir, writeFile } from 'node:fs/promises'
+import { rememberBody } from '../scripts/lib/article-bodies.mjs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
@@ -12,6 +13,14 @@ import {
   summaryLangs,
   maxLen,
   pendingArticles,
+  pendingTranslations,
+  MAX_TRANSLATIONS,
+  withStubs,
+  frontUrls,
+  withResumed,
+  MAX_FRONT,
+  MAX_GEMINI_PER_DAY,
+  RESERVED,
   vetArticleResumes,
   summarizeArticles,
   buildArticleMessages,
@@ -103,8 +112,10 @@ test('pendingArticles : fenêtre, complétude, essais, tri, plafond', () => {
     [done.url]: { ...done, attempts: 1, resumes: { fr: FR, de: DE, it: IT } },
     [tired.url]: { ...tired, attempts: 3, resumes: { fr: FR } },
   }
-  const all = [old, done, tired, n27, n28]
-  assert.deepEqual(pendingArticles(all, archive, NOW).map((a) => a.url), [n28.url, n27.url])
+  const tooOld = art('tooOld', '2026-10-20T10:00:00Z')
+  const all = [tooOld, old, done, tired, n27, n28]
+  // Plus de 7 jours : en dernier (sa page vit 30 jours) ; plus de 30 : jamais.
+  assert.deepEqual(pendingArticles(all, archive, NOW).map((a) => a.url), [n28.url, n27.url, old.url])
   assert.equal(pendingArticles(all, archive, NOW, 1).length, 1)
   const undated = art('nodate', null)
   assert.equal(pendingArticles([n28, undated], {}, NOW)[0].url, undated.url)
@@ -220,7 +231,7 @@ test('sans clé : archive inchangée', async () => {
 
 test('texte modifié : résumés vidés puis réécrits', async () => {
   const a = art('3', '2026-11-28T09:00:00Z')
-  const archive = { [a.url]: { ...a, hash: 'ancien', attempts: 2, resumes: { fr: 'ANCIEN' } } }
+  const archive = { [a.url]: { ...a, hash: 'ancien', attempts: 2, resumes: { de: 'ALT' } } }
   const { log } = quiet()
   const out = await summarizeArticles({
     articles: [a], archive, apiKey: 'k', now: NOW, log,
@@ -319,9 +330,9 @@ test('disjoncteur : 2 échecs de page sur un hôte, ses autres articles sautés 
 })
 
 test('plafond quotidien : au-delà de MAX_CALLS_PER_DAY appels du jour UTC, arrêt net', async () => {
-  assert.equal(MAX_CALLS_PER_DAY, 400)
+  assert.equal(MAX_CALLS_PER_DAY, 600)
   const archive = {}
-  for (let i = 0; i < 399; i++) archive[`https://old.test/${i}`] = { attempts: 1, resumes: { en: 'x' }, lang: 'en', lastCallAt: '2026-11-28T01:00:00.000Z' }
+  for (let i = 0; i < 599; i++) archive[`https://old.test/${i}`] = { attempts: 1, resumes: { en: 'x' }, lang: 'en', lastCallAt: '2026-11-28T01:00:00.000Z' }
   for (let i = 0; i < 50; i++) archive[`https://older.test/${i}`] = { attempts: 1, resumes: { en: 'x' }, lang: 'en', lastCallAt: '2026-11-27T23:59:00.000Z' }
   const arts = [1, 2, 3].map((n) => art(`c${n}`, `2026-11-28T0${n}:00:00Z`))
   let calls = 0
@@ -331,11 +342,11 @@ test('plafond quotidien : au-delà de MAX_CALLS_PER_DAY appels du jour UTC, arr�
     fetchPage: async () => HTML,
     fetchImpl: async (...x) => (calls++, okReply({ fr: FR, de: DE, it: IT })(...x)),
   })
-  assert.equal(calls, 1, 'la veille ne compte pas : un seul appel avant les 400')
+  assert.equal(calls, 1, 'la veille ne compte pas : un seul appel avant les 600')
   assert.equal(out[arts[2].url].lastCallAt, NOW.toISOString())
   assert.equal(out[arts[1].url].lastCallAt, undefined)
   assert.equal(out[arts[0].url], undefined, 'arrêt : le dernier article n’est pas touché')
-  assert.ok(lines.includes('  résumé-article: plafond quotidien atteint (400)'))
+  assert.ok(lines.includes('  résumé-article: plafond quotidien atteint (600)'))
 })
 
 test('délai global : l’archive est rendue telle quelle, une tâche en retard n’y touche plus', async () => {
@@ -358,4 +369,197 @@ test('délai global : l’archive est rendue telle quelle, une tâche en retard 
   release()
   await new Promise((r) => setTimeout(r, 30))
   assert.deepEqual(out, snapshot, 'la tâche en retard n’a rien écrit')
+})
+
+// Un résumé français sans allemand ou sans italien (réponse du modèle écartée)
+// restait derrière les articles neufs, et le plafond quotidien tombait avant lui.
+const entree = (n, over = {}) => ({
+  url: `https://x.test/${n}`, lang: 'fr', source: 'courrier', title: `Titre ${n}`, date: '2026-11-27T10:00:00Z',
+  attempts: 1, hash: 'h', resumes: { fr: FR }, ...over,
+})
+
+test('pendingTranslations : résumé français sans de ou it, 30 jours, 3 essais, le plus récent d’abord', () => {
+  const archive = Object.fromEntries([
+    entree('a'), entree('b', { date: '2026-11-28T10:00:00Z', resumes: { fr: FR, de: DE } }),
+    entree('complet', { resumes: { fr: FR, de: DE, it: IT } }), entree('vieux', { date: '2026-10-01T00:00:00Z' }),
+    entree('epuise', { trAttempts: 3 }), entree('anglais', { lang: 'en', resumes: { en: FR } }), entree('vide', { resumes: {} }),
+  ].map((e) => [e.url, e]))
+  assert.deepEqual(pendingTranslations(archive, NOW), ['https://x.test/b', 'https://x.test/a'])
+})
+
+test('traduction : depuis le résumé français, sans relire la page, avant les articles neufs', async () => {
+  const bodies = []
+  let pages = 0
+  const { lines, log } = quiet()
+  const out = await summarizeArticles({
+    articles: [], archive: { 'https://x.test/a': entree('a') }, apiKey: 'k', now: NOW, log,
+    fetchPage: async () => { pages++; return HTML },
+    fetchImpl: async (u, o) => { bodies.push(JSON.parse(o.body)); return okReply({ de: DE, it: IT })() },
+  })
+  assert.equal(pages, 0)
+  assert.equal(bodies.length, 1)
+  assert.ok(bodies[0].messages[1].content.includes(FR))
+  assert.deepEqual(out['https://x.test/a'].resumes, { fr: FR, de: DE, it: IT })
+  assert.equal(out['https://x.test/a'].lastCallAt, NOW.toISOString(), 'compté dans le plafond du jour')
+  assert.ok(lines.some((l) => l.includes('traduction')))
+})
+
+test('traduction : une réponse restée en français est écartée, l’essai compté, l’entrée de départ intacte', async () => {
+  const archive = { 'https://x.test/a': entree('a') }
+  const out = await summarizeArticles({ articles: [], archive, apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async () => HTML, fetchImpl: okReply({ de: FR, it: IT }) })
+  assert.deepEqual(Object.keys(out['https://x.test/a'].resumes), ['fr', 'it'])
+  assert.equal(out['https://x.test/a'].trAttempts, 1)
+  assert.equal(archive['https://x.test/a'].trAttempts, undefined)
+})
+
+test('traduction : 429 arrête net sans compter d’essai ; le plafond du jour vaut aussi pour elle', async () => {
+  let n = 0
+  const out = await summarizeArticles({
+    articles: [], archive: { a: entree('a', { url: 'a' }), b: entree('b', { url: 'b' }) }, apiKey: 'k', now: NOW, log: quiet().log,
+    concurrency: 1, fetchPage: async () => HTML, fetchImpl: async () => { n++; return { ok: false, status: 429 } },
+  })
+  assert.equal(n, 1)
+  assert.equal(out.a.trAttempts ?? 0, 0)
+  n = 0
+  await summarizeArticles({ articles: [], archive: { a: entree('a', { url: 'a' }) }, apiKey: 'k', now: NOW, log: quiet().log, maxCallsPerDay: 0, fetchPage: async () => HTML, fetchImpl: async () => { n++; return okReply({ de: DE, it: IT })() } })
+  assert.equal(n, 0)
+})
+
+test('traduction : MAX_TRANSLATIONS par passage, les articles neufs gardent leurs places', async () => {
+  const archive = Object.fromEntries(Array.from({ length: MAX_TRANSLATIONS + 5 }, (_, i) => [`t${i}`, entree(i, { url: `t${i}` })]))
+  let n = 0
+  await summarizeArticles({ articles: [], archive, apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async () => HTML, fetchImpl: async () => { n++; return okReply({ de: DE, it: IT })() } })
+  assert.equal(n, MAX_TRANSLATIONS)
+})
+
+test('pendingArticles : parmi les jamais vus, ceux qui servent trois langues (fr → de, it) passent devant', () => {
+  const hy = art('hy', '2026-11-28T11:00:00Z', { lang: 'hy', source: 'newsam' })
+  const fr = art('fr', '2026-11-26T11:00:00Z')
+  assert.deepEqual(pendingArticles([hy, fr], {}, NOW).map((a) => a.url), [fr.url, hy.url])
+})
+
+// Une page résumé existe pour tout article du fil : sans entrée d'archive
+// (plafond du jour, hôte sans résumé), elle tombait en 404 à sa sortie du fil.
+test('withStubs : tout article récent du fil entre dans l’archive, sans résumé, et reste « jamais vu »', () => {
+  const a = art('a', '2026-11-27T10:00:00Z', { extra: 1 })
+  const vieux = art('v', '2026-10-01T10:00:00Z')
+  const nodate = art('n', null)
+  const connu = art('c', '2026-11-27T10:00:00Z')
+  const base = { [connu.url]: { url: connu.url, resumes: { fr: 'x' }, attempts: 1 } }
+  const out = withStubs([a, vieux, nodate, connu], base, NOW)
+  assert.deepEqual(out[a.url], { url: a.url, lang: 'fr', source: 'courrier', title: 'Titre a', image: null, rubric: 'armenie', date: a.date, checkedAt: NOW.toISOString(), stub: true })
+  assert.ok(out[nodate.url])
+  assert.equal(out[vieux.url], undefined, 'plus de 30 jours : sa page disparaît de toute façon')
+  assert.equal(out[connu.url], base[connu.url])
+  assert.deepEqual(pendingArticles([connu, a], out, NOW)[0].url, a.url, 'un jamais vu passe devant')
+})
+
+test('withStubs : l’entrée n’est plus provisoire une fois l’article résumé', async () => {
+  const a = art('a', '2026-11-28T09:00:00Z')
+  const out = await summarizeArticles({ articles: [a], archive: withStubs([a], {}, NOW), apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async () => HTML, fetchImpl: okReply({ fr: FR, de: DE, it: IT }) })
+  assert.equal(out[a.url].stub, undefined)
+  assert.equal(out[a.url].resumes.fr, FR)
+})
+
+test('traduction : Gemini s’il est fourni, sans appel OpenRouter', async () => {
+  const out = await summarizeArticles({
+    articles: [], archive: { a: entree('a', { url: 'a' }) }, apiKey: 'k', now: NOW, log: quiet().log,
+    fetchPage: async () => HTML, fetchImpl: async () => assert.fail(), translate: async () => ({ text: JSON.stringify({ de: DE, it: IT }) }),
+  })
+  assert.deepEqual(out.a.resumes, { fr: FR, de: DE, it: IT })
+})
+
+// Le plafond du jour tombait vers 14 h UTC : plus un article français résumé
+// jusqu'à minuit, donc rien non plus en allemand et en italien.
+test('plafond quotidien : RESERVED appels gardés aux articles qui servent trois langues', async () => {
+  const today = NOW.toISOString()
+  const archive = Object.fromEntries(Array.from({ length: MAX_CALLS_PER_DAY - RESERVED }, (_, i) => [`d${i}`, { lang: 'hy', lastCallAt: today, resumes: { hy: 'x' }, date: today }]))
+  const hy = art('hy', '2026-11-28T11:00:00Z', { lang: 'hy', source: 'newsam' })
+  const fr = art('fr', '2026-11-28T10:00:00Z')
+  const seen = []
+  await summarizeArticles({ articles: [hy, fr], archive, apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async (u) => { seen.push(u); return HTML }, fetchImpl: okReply({ fr: FR, de: DE, it: IT, hy: HY }) })
+  assert.deepEqual(seen, [fr.url])
+})
+
+// Les articles de la une étaient les derniers servis : les plus récents, donc
+// jamais résumés à l'heure où on les lit (1er déc. 2026).
+test('une : traitée en premier, par Gemini si le plafond OpenRouter du jour est atteint', async () => {
+  const today = NOW.toISOString()
+  const archive = Object.fromEntries(Array.from({ length: MAX_CALLS_PER_DAY }, (_, i) => [`d${i}`, { lang: 'hy', lastCallAt: today, resumes: { hy: 'x' }, date: today }]))
+  const une = art('une', '2026-11-28T09:00:00Z', { lang: 'hy', source: 'newsam' })
+  const seen = []
+  const out = await summarizeArticles({
+    articles: [art('fr', '2026-11-28T11:00:00Z'), une], archive, front: [une.url], apiKey: 'k', now: NOW, log: quiet().log,
+    fetchPage: async (u) => { seen.push(u); return HTML }, fetchImpl: async () => assert.fail('OpenRouter'), translate: async () => ({ text: JSON.stringify({ hy: HY }) }),
+  })
+  assert.equal(seen[0], une.url)
+  assert.equal(out[une.url].resumes.hy, HY)
+  assert.equal(out[une.url].lastCallAt, undefined, 'hors du plafond OpenRouter')
+})
+
+test('une : OpenRouter d’abord, Gemini (payant) seulement pour ce qui manque, plafonné par jour ; le déjà résumé ne recoûte rien', async () => {
+  const une = art('une', '2026-11-28T09:00:00Z')
+  const base = { apiKey: 'k', now: NOW, log: quiet().log, fetchPage: async () => HTML }
+  const out = await summarizeArticles({ ...base, articles: [une], archive: {}, front: [une.url], fetchImpl: okReply({ fr: FR, de: DE, it: IT }), translate: async () => assert.fail('Gemini inutile') })
+  assert.deepEqual(out[une.url].resumes, { fr: FR, de: DE, it: IT })
+  await summarizeArticles({ ...base, articles: [une], archive: out, front: [une.url], fetchPage: async () => assert.fail(), fetchImpl: async () => assert.fail(), translate: async () => assert.fail() })
+  const half = await summarizeArticles({ ...base, articles: [une], archive: {}, front: [une.url], fetchImpl: okReply({ fr: FR, de: FR }), translate: async (m) => { assert.ok(!m[0].content.includes('"fr"')); return { text: JSON.stringify({ de: DE, it: IT }) } } })
+  assert.deepEqual(half[une.url].resumes, { fr: FR, de: DE, it: IT })
+  const used = Object.fromEntries(Array.from({ length: MAX_GEMINI_PER_DAY - 2 }, (_, i) => [`g${i}`, { lang: 'hy', geminiAt: NOW.toISOString(), resumes: { hy: 'x' }, date: NOW.toISOString() }]))
+  const many = Array.from({ length: MAX_FRONT + 3 }, (_, i) => art(i, '2026-11-28T09:00:00Z'))
+  let n = 0
+  await summarizeArticles({ ...base, articles: many, archive: used, front: many.map((a) => a.url), max: 0, fetchImpl: async () => ({ ok: false, status: 429 }), translate: async () => { n++; return { text: JSON.stringify({ fr: FR, de: DE, it: IT }) } } })
+  assert.equal(n, 2)
+})
+
+test('pendingArticles : la une devant, même incomplète', () => {
+  const a = art('a', '2026-11-28T11:00:00Z')
+  const u = art('u', '2026-11-27T09:00:00Z')
+  const archive = { [u.url]: { attempts: 1, resumes: { fr: FR } } }
+  assert.deepEqual(pendingArticles([a, u], archive, NOW, 9, [u.url]).map((x) => x.url), [u.url, a.url])
+})
+
+test('frontUrls : la une des sept langues ; withResumed : les langues résumées, posées sur le fil', () => {
+  const mk = (i) => ({ url: `https://armenpress.am/fr/article/${i}`, title: 'T' + i, image: 'x.jpg', date: '2026-11-28T10:00:00Z' })
+  const news = { armenpress: { fr: [{ key: 'politics', articles: [mk(1), mk(2)] }] } }
+  const urls = frontUrls(news)
+  assert.ok(urls.length <= 2)
+  const marked = withResumed(news, { [mk(1).url]: { resumes: { fr: FR, de: '' } } })
+  assert.deepEqual(marked.armenpress.fr[0].articles.map((a) => a.resumed), [['fr'], undefined])
+  assert.equal(news.armenpress.fr[0].articles[0].resumed, undefined)
+})
+
+test('branchements : la une au scrape, resumed au build (bundle et pages d’article)', async () => {
+  const { readFileSync } = await import('node:fs')
+  const lire = (f) => readFileSync(new URL(f, import.meta.url), 'utf8')
+  assert.match(lire('../scripts/scrape.mjs'), /summarizeArticles\(\{[^}]*front: frontUrls\(newsOut\)/)
+  assert.match(lire('../vite.config.js'), /withResumed\(newsForLangs\(/)
+  assert.match(lire('../scripts/build-sites.mjs'), /withResumed\(withTitles\(/)
+})
+
+test('texte donné par le flux : la page refusée (403) n’est pas relue, les essais perdus repartent', async () => {
+  const a = art('flux', '2026-11-28T09:00:00Z', { url: 'https://www.thecaliforniacourier.com/x/' })
+  const archive = { [a.url]: { attempts: 3, resumes: {} } }
+  assert.deepEqual(pendingArticles([a], archive, NOW), [])
+  rememberBody(a.url, { content: { rendered: [1, 2, 3, 4].map((n) => '<p>' + para(n) + '</p>').join('') } })
+  const out = await summarizeArticles({ articles: [a], archive, apiKey: 'k', now: NOW, log: quiet().log, translate: null, fetchImpl: okReply({ fr: FR, de: DE, it: IT }) })
+  assert.deepEqual(out[a.url].resumes, { fr: FR, de: DE, it: IT })
+})
+
+test('les sources qui lisent content.rendered le gardent', async () => {
+  const { readFileSync } = await import('node:fs')
+  for (const s of ['armradio', 'californiacourier', 'asbarez', 'oragark', 'armenianweekly'])
+    assert.ok(readFileSync(new URL('../scripts/sources/' + s + '.mjs', import.meta.url), 'utf8').includes('rememberBody(url, p)'), s)
+})
+
+test('429 par minute : on attend et on reprend ; ce n’est pas la fin du quota du jour', async () => {
+  const a = art('min', '2026-11-28T09:00:00Z')
+  let n = 0
+  let slept = 0
+  const out = await summarizeArticles({
+    articles: [a], archive: {}, apiKey: 'k', now: NOW, log: quiet().log, translate: null, fetchPage: async () => HTML, sleep: async (ms) => { slept = ms },
+    fetchImpl: async (...x) => (n++ ? okReply({ fr: FR, de: DE, it: IT })(...x) : { ok: false, status: 429, text: async () => JSON.stringify({ error: { message: 'Rate limit exceeded: free-models-per-min. ', metadata: { headers: { 'X-RateLimit-Reset': String(Date.now() + 5000) } } } }) }),
+  })
+  assert.deepEqual(out[a.url].resumes, { fr: FR, de: DE, it: IT })
+  assert.ok(slept > 0 && slept <= 61000, String(slept))
 })

@@ -11,7 +11,7 @@
 // touchent jamais le réseau — c'est ce qui les rend rapides et sûrs en CI. Un
 // contrôle qui dépend d'une quinzaine d'hébergeurs tiers échouerait sur un hoquet
 // réseau, sur une IP de datacenter bloquée (Voice of Van refuse les IP de CI,
-// voir Radio.jsx), ou pendant la maintenance nocturne d'une régie à Erevan —
+// voir src/radio/stations.js), ou pendant la maintenance nocturne d'une régie à Erevan —
 // et un test qui échoue pour des raisons étrangères au dépôt finit par être
 // ignoré, puis désactivé. C'est un outil qu'on lance à la main, depuis une IP
 // résidentielle, comme `npm run ig-scrape`.
@@ -74,17 +74,17 @@ const CONCURRENCE = 4
 
 // --- Lecture du tableau STATIONS -------------------------------------------
 //
-// On lit Radio.jsx comme du TEXTE. Node ne sait pas importer du JSX
-// (ERR_UNKNOWN_FILE_EXTENSION) — même contrainte que
-// test/radio-count.test.mjs, et la même raison qui a fait sortir LANGS de
-// i18n.jsx vers sites.config.js.
+// On lit src/radio/stations.js comme du TEXTE, comme test/radio-count.test.mjs
+// — l'habitude date du temps où le tableau vivait dans Radio.jsx, que Node ne
+// sait pas importer (ERR_UNKNOWN_FILE_EXTENSION), et elle garde un seul lecteur
+// pour le script et les tests.
 //
 // Trois stations passent par une constante (`MARIAM_PROXY`, `VOV_STREAM`,
 // `YERAZ_PROXY`) déclarée au-dessus du tableau : on les résout, sinon le
 // contrôle sauterait en silence les trois flux les plus fragiles du lot — ceux
 // qui dépendent d'un Worker Cloudflare que personne ne redéploie jamais.
 export function lireStations() {
-  const src = readFileSync(path.join(root, 'src/components/Radio.jsx'), 'utf-8')
+  const src = readFileSync(path.join(root, 'src/radio/stations.js'), 'utf-8')
 
   const constantes = new Map()
   for (const m of src.matchAll(/^const ([A-Z_][A-Z0-9_]*) = '([^']+)'/gm)) {
@@ -92,7 +92,7 @@ export function lireStations() {
   }
 
   const bloc = src.match(/const STATIONS = \[[\s\S]*?\n\]/)
-  if (!bloc) throw new Error('tableau STATIONS introuvable dans Radio.jsx')
+  if (!bloc) throw new Error('tableau STATIONS introuvable dans src/radio/stations.js')
 
   const stations = []
   for (const m of bloc[0].matchAll(/\{\s*id:\s*'([^']+)'[^}]*\}/g)) {
@@ -100,7 +100,7 @@ export function lireStations() {
     const flux = entree.match(/stream:\s*(?:'([^']+)'|([A-Z_][A-Z0-9_]*))/)
     if (!flux) throw new Error(`station « ${m[1]} » sans flux lisible`)
     const url = flux[1] ?? constantes.get(flux[2])
-    if (!url) throw new Error(`constante « ${flux[2]} » introuvable dans Radio.jsx`)
+    if (!url) throw new Error(`constante « ${flux[2]} » introuvable dans src/radio/stations.js`)
     stations.push({ id: m[1], url, offAir: /offAir:\s*true/.test(entree) })
   }
   if (!stations.length) throw new Error('aucune station lue dans STATIONS')
@@ -270,7 +270,7 @@ async function main() {
       aCorriger.push(`${r.id} : muette et NON marquée — ${r.detail}`)
     } else {
       etat = 'retour'
-      aCorriger.push(`${r.id} : rediffuse — retirer son « offAir: true » dans Radio.jsx`)
+      aCorriger.push(`${r.id} : rediffuse — retirer son « offAir: true » dans src/radio/stations.js`)
     }
     console.log(`[${SIGNES[etat]}] ${r.id.padEnd(15)} ${r.detail}`)
   }
@@ -286,7 +286,7 @@ async function main() {
   for (const ligne of aCorriger) console.log(`  · ${ligne}`)
   console.log(
     '\nUne station muette se marque « offAir: true » dans le tableau STATIONS de\n' +
-      "src/components/Radio.jsx : sa puce devient inerte et porte « hors antenne »,\n" +
+      "src/radio/stations.js : sa puce devient inerte et porte « hors antenne »,\n" +
       'sans toucher au nombre de stations écrit en toutes lettres dans les textes du site.\n',
   )
   process.exitCode = 1

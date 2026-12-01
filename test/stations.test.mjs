@@ -6,7 +6,7 @@ import { BLOC_LANGS } from './helpers/i18n-blocks.mjs'
 
 // Node ne sait pas importer du JSX : on lit STATIONS comme du texte, exactement
 // comme test/source-count.test.mjs lit TAB_ORDER.
-const jsx = await readFile(new URL('../src/components/Radio.jsx', import.meta.url), 'utf-8')
+const jsx = await readFile(new URL('../src/radio/stations.js', import.meta.url), 'utf-8')
 const ids = [...jsx.matchAll(/\{\s*id:\s*'([a-z]+)'/g)].map((m) => m[1])
 const i18n = await readFile(new URL('../src/i18n.jsx', import.meta.url), 'utf-8')
 

@@ -5,7 +5,8 @@
  *
  * ch/org : les Pages de tête (fr, en). de/it/es/hy/ru : les Pages par langue
  * (31 oct. 2026) — mêmes marque et décor, textes dans la langue de la Page,
- * repris de `nav.*` et de `site.tagline` (src/i18n.jsx).
+ * repris de `nav.*` (src/i18n.jsx) et de l'ancienne baseline du héros
+ * (`site.tagline`, retirée avec lui le 28 nov. 2026 : la recopie ici fait foi).
  *
  * ÉTAPE MANUELLE (Chrome local + Google Fonts), jamais en CI : le fichier
  * n'est pas servi par le site, il est posé à la main sur la Page.

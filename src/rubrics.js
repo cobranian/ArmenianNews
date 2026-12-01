@@ -29,9 +29,6 @@ export const RUBRICS = [
 
 export const DEFAULT_RUBRIC = 'armenie'
 
-// Cartes par étagère (une étagère = une source dans une rubrique).
-export const SHELF_CAP = 12
-
 const mixed = (d) => ({ mixed: d })
 
 export const RUBRIC_MAP = {
@@ -204,47 +201,6 @@ export function rubricOf(sourceId, key, article, map = RUBRIC_MAP) {
 export function mixedDefault(sourceId, key, map = RUBRIC_MAP) {
   const v = map[sourceId]?.[key]
   return v && typeof v === 'object' ? v.mixed : null
-}
-
-// Horodatage d'un article ; un article non daté (ou mal daté) part en dernier.
-const time = (a) => {
-  const t = Date.parse(a.date)
-  return Number.isNaN(t) ? -Infinity : t
-}
-
-// Les sources (forme de buildSources, NewsBrowser.jsx) recomposées en
-// rubriques : pour chaque rubrique, une étagère par source, la rédaction à la
-// dépêche la plus récente en tête — Armenpress compris, c'est voulu. L'ordre
-// des sources reçu (TAB_ORDER) ne fait plus que départager deux étagères à
-// égalité ou sans date. Il est figé à l'instantané : prérendu et navigateur
-// lisent le même JSON, donc le même ordre. Une source fusionne toutes ses
-// rubriques d'origine qui mènent à la même rubrique commune (NEWS.am business
-// + economics), sans doublon d'URL. Chaque carte garde le libellé de sa
-// rubrique d'origine (`catLabel`). Rubrique ou étagère vide : absente.
-export function groupByRubric(sources, { cap = SHELF_CAP, map = RUBRIC_MAP } = {}) {
-  const out = []
-  for (const key of RUBRICS) {
-    const shelves = []
-    for (const source of sources) {
-      const seen = new Set()
-      const items = []
-      for (const c of source.cats || [])
-        for (const a of c.articles || []) {
-          if (!a?.url || seen.has(a.url)) continue
-          if (rubricOf(source.id, c.key, a, map) !== key) continue
-          seen.add(a.url)
-          items.push({ ...a, catLabel: c.label })
-        }
-      if (!items.length) continue
-      // Stable : deux non datés gardent leur ordre (NaN vaut 0 pour sort).
-      items.sort((x, y) => time(y) - time(x))
-      shelves.push({ source, articles: items.slice(0, cap) })
-    }
-    // Stable : à égalité, l'ordre de TAB_ORDER tient.
-    shelves.sort((x, y) => time(y.articles[0]) - time(x.articles[0]))
-    if (shelves.length) out.push({ key, shelves })
-  }
-  return out
 }
 
 // Les couples « source|rubrique d'origine » d'un news.json que `map` ignore.

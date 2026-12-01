@@ -2,13 +2,19 @@ import { useEffect } from 'react'
 import { useReveal } from './hooks/useReveal.js'
 import { useI18n } from './i18n.jsx'
 import { SITE_ID } from './site.js'
-import { hashId } from './hashId.js'
+import { hashId, restoringScroll } from './hashId.js'
 import { viewFromPath } from '../sites.config.js'
 import { Nav } from './components/Nav.jsx'
-import { Hero } from './components/Hero.jsx'
-import { Radio } from './components/Radio.jsx'
-import { News } from './components/News.jsx'
-import { CultureTeaser } from './components/CultureTeaser.jsx'
+import TEASER from 'virtual:culture-teaser'
+import VIDEOS from 'virtual:culture-videos'
+import meta from './data/meta.json'
+import { articlesFor } from './newsSources.js'
+import { pickUne } from './newsFeed.js'
+import { UneGrid } from './components/UneGrid.jsx'
+import { UpdatedStamp } from './components/UpdatedStamp.jsx'
+import { CultureCases } from './components/CultureCases.jsx'
+import { pickCultureCases } from './cultureCases.js'
+import { VideoStrip } from './components/VideoStrip.jsx'
 import { BriefLead } from './components/BriefLead.jsx'
 import { contentLang } from './newsLangs.js'
 import { Agenda } from './components/Agenda.jsx'
@@ -17,6 +23,7 @@ import { RadioPage } from './components/RadioPage.jsx'
 import { AgendaPage } from './components/AgendaPage.jsx'
 import { AboutPage } from './components/AboutPage.jsx'
 import { GamesPage } from './components/GamesPage.jsx'
+import { NewsPage } from './components/NewsPage.jsx'
 import { Footer } from './components/Footer.jsx'
 
 // La vue vient de l'URL, comme la langue — lue une fois au montage. Il n'y a pas
@@ -24,7 +31,7 @@ import { Footer } from './components/Footer.jsx'
 // Firebase, exactement comme /hy/ et /ru/. Naviguer entre les vues est une
 // navigation de document, pas un changement d'état.
 export default function App() {
-  const { lang } = useI18n()
+  const { t, lang } = useI18n()
   const view = viewFromPath(SITE_ID, window.location.pathname)
   useReveal(lang)
 
@@ -33,7 +40,7 @@ export default function App() {
   // On rejoue le hash une fois les sections montées.
   useEffect(() => {
     const id = hashId(window.location.hash)
-    if (!id) return
+    if (!id || restoringScroll()) return
     requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView())
   }, [])
 
@@ -51,19 +58,33 @@ export default function App() {
         <AboutPage />
       ) : view === 'games' ? (
         <GamesPage />
+      ) : view === 'news' ? (
+        <NewsPage />
       ) : (
-        <>
-          <Hero />
-          <main>
-            {/* de/it lisent le fil français : leur brève passe en tête. */}
-            {contentLang(lang) !== lang && <BriefLead />}
-            <Radio />
-            <News />
-            <CultureTeaser />
-            <Agenda />
-            <SocialSection />
-          </main>
-        </>
+        // L'accueil « à la RTS » (spec 2026-11-28, § 2, retouches du 28 nov.,
+        // vagues 1 et 2) : la une (le h1 de la page, avec l'âge de
+        // l'instantané), la brève de/it, la culture en vidéo, l'agenda, les
+        // réseaux, puis les quatre cases Culture tout en bas — quatre articles
+        // que la bande ne montre pas déjà (src/cultureCases.js). Ni barre des rubriques ni fil par source : les deux
+        // vivent sur la vue Actualités (NewsPage), que la une et la nav lient.
+        // Plus de héros (la marque vit dans la barre) ni de section Radio (la
+        // radio permanente la remplace ; /radio/ garde son lecteur).
+        <main>
+          <div className="container home-une">
+            <UneGrid
+              articles={pickUne(articlesFor(lang))}
+              heading={t('news.une')}
+              as="h1"
+              stamp={<UpdatedStamp iso={meta.generatedAt} />}
+            />
+          </div>
+          {/* de/it lisent le fil français : leur brève passe en tête. */}
+          {contentLang(lang) !== lang && <BriefLead />}
+          <VideoStrip videos={VIDEOS[lang] ?? []} />
+          <Agenda />
+          <SocialSection />
+          <CultureCases items={pickCultureCases(TEASER[lang] ?? [], VIDEOS[lang] ?? [])} />
+        </main>
       )}
       <Footer />
     </div>

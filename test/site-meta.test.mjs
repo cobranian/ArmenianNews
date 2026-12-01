@@ -19,7 +19,9 @@ import {
   primaryLang,
   ALL_VIEWS,
   BRIEF_SLUGS,
+  NEWS_RUBRICS,
   X_DEFAULT,
+  newsUrl,
   urlFor,
   xDefaultFor,
 } from '../sites.config.js'
@@ -285,9 +287,12 @@ test('replaceMeta refuse un HTML sans sentinelles', () => {
 })
 
 // Les entrées de la brève (sitemap.mjs → briefEntries) ont leurs propres tests
-// (brief-pages.test.mjs) ; ici on ne compte que les entrées de vue.
+// (brief-pages.test.mjs), celles des rubriques news les leurs
+// (news-view.test.mjs) ; ici on ne compte que les entrées de vue.
 const BRIEF_RE = new RegExp(`<loc>[^<]*/(${Object.values(BRIEF_SLUGS).map((x) => x.slice(0, -1)).join('|')})/`)
-const sansBreve = (xml) => xml.split('<url>').filter((b) => !BRIEF_RE.test(b)).join('<url>')
+const RUBRIQUES = new Set(ALL_LANGS.flatMap((l) => NEWS_RUBRICS.map((r) => `<loc>${newsUrl(l, r)}</loc>`)))
+const estRubrique = (b) => [...RUBRIQUES].some((loc) => b.includes(loc))
+const sansBreve = (xml) => xml.split('<url>').filter((b) => !BRIEF_RE.test(b) && !estRubrique(b)).join('<url>')
 
 test('le sitemap du .ch liste ses quatre langues fois ses vues', () => {
   const xml = sansBreve(sitemapFor('ch', '2026-07-28T10:00:00.000Z'))
@@ -398,9 +403,9 @@ test('les hreflang sont reciproques PAR VUE', () => {
 
 // Le compte de ce chantier : sept langues × cinq vues. Chaque page porte
 // ALL_LANGS.length + 1 alternates (x-default compris) et se cite elle-même.
-test('trente-cinq pages, chacune se citant elle-même dans ses alternates', () => {
+test('quarante-deux pages de vue, chacune se citant elle-même dans ses alternates', () => {
   const pages = ALL_LANGS.flatMap((lang) => ALL_VIEWS.map((view) => ({ lang, view })))
-  assert.equal(pages.length, 35)
+  assert.equal(pages.length, 42)
   assert.equal(X_DEFAULT, LANG_URL.en)
   for (const { lang, view } of pages) {
     const head = headFor({ siteId: siteOf(lang), lang, view })

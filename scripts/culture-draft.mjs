@@ -174,6 +174,7 @@ async function draftArticle({ topic, event }) {
   if (draftRes.fellBack) warnings.push(`Rédigé par le modèle de secours ${draftRes.model} (Gemini indisponible).`)
   const draft = parseArticleJson(draftRes.text)
   if (!draft) throw new Error(`brouillon illisible (JSON attendu) — modèle ${draftRes.model}`)
+  if (!draft.rubrique) warnings.push('Rubrique non choisie par le modèle (hors de la liste) : sans `rubrique` dans meta.json, l’article ne paraîtra que sous « Tous les articles ».')
   // PeopleOfAr est un blog : ce qu'il est seul à porter reste en ⚠️.
   const haystack = [...sources.filter(checksFacts).map((s) => s.extract), ...facts, ...eventFacts(event), ...entityTexts(entity)]
   // Panne ou réponse illisible : null, jamais « rien à signaler » — et le
@@ -188,6 +189,7 @@ async function draftArticle({ topic, event }) {
   const meta = {
     slug: topic.slug,
     qid: topic.qid,
+    rubrique: draft.rubrique,
     sources: [...sources, ...translationSources].map(({ kind, lang, title, url, revision, license, postId }) => ({ kind, lang, title, url, revision, license, ...(postId ? { postId } : {}) })),
     candidates,
     imageChoice: null,

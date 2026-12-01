@@ -29,3 +29,11 @@ test('aucun slug de brève ne heurte une vue', () => {
   for (const l of ALL_LANGS)
     for (const v of ALL_VIEWS) assert.notEqual(VIEWS[v].slugs[l], BRIEF_SLUGS[l], `${l}/${v}`)
 })
+
+test('aucun slug de brève ni de Culture ne heurte la vue actualités', async () => {
+  const { NEWS_SLUGS, CULTURE_SLUGS } = await import('../sites.config.js')
+  for (const l of ALL_LANGS) {
+    assert.notEqual(BRIEF_SLUGS[l], NEWS_SLUGS[l], l)
+    assert.notEqual(CULTURE_SLUGS[l], NEWS_SLUGS[l], l)
+  }
+})

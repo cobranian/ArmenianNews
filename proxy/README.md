@@ -111,8 +111,10 @@ Asbarez — the LA Armenian daily — has an English edition (`asbarez.com`,
 WordPress REST) and a Western Armenian one (`asbarez.am`, per-category RSS).
 Both work from a residential IP but **403 datacenter ranges** via a server-side
 WAF (there is no Cloudflare here — `Server: Apache`). From GitHub Actions the
-hourly scraper therefore gets nothing, and `buildSources` drops the empty
-source, so the Asbarez tab silently vanishes.
+hourly scraper therefore gets nothing (the backfill then keeps serving the
+previous snapshot), and once that is gone `newsArticles` (`src/newsFeed.js`)
+simply has no Asbarez article to show — the source silently vanishes from the
+news view.
 
 A **Cloudflare Worker** egresses from a Cloudflare IP the WAF does not block
 (verified: all relays return 200). `scripts/sources/asbarez.mjs` routes every

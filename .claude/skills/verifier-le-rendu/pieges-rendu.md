@@ -16,10 +16,10 @@ sont dans le grand commentaire du fichier, à la définition des jetons `--fsa-*
 
 Trois conséquences pratiques. **Une nouvelle règle qui pose une famille sans
 son réglage** héritera de celui d'un autre rôle et changera de taille sous une
-seule langue, en silence. **`.hero__title` et `.nav__brand` portent la
-référence latine en dur** et non le jeton, parce qu'ils ne composent que le nom
-de la marque : la valeur est écrite sur place car les deux sélecteurs sont
-redéfinis plus bas, où une règle groupée se ferait écraser à spécificité égale.
+seule langue, en silence. **`.nav__brand` porte la référence latine en
+dur** et non le jeton, parce qu'elle ne compose que le nom de la marque : la
+valeur est écrite sur place car le sélecteur est redéfini plus bas, où une
+règle groupée se ferait écraser à spécificité égale.
 Et **ne mesurez jamais une hauteur de capitale sur un rendu de 11px** : le
 rasteur y arrondit et exagère l'écart — c'est ce qui avait produit une
 sur-correction de 6 % sur la pastille arménienne.
@@ -44,22 +44,16 @@ garde la cohérence des trois artefacts et l'absence de Google dans
 `index.html`. Les pages autonomes (`pages/lien*.html`) et `og-image.mjs`, eux,
 chargent encore Google Fonts : ce sont des HTML hors bundle, rarement servis.
 
-**`.hero__title` part de `opacity: 0.02`, pas de 0 — ne le « nettoyez »
-pas.** Chrome ignore pour le LCP tout élément peint à opacité 0 : à 0, le
-titre — le plus grand texte du premier écran — ne devenait candidat qu'au
-début de son fondu, et le LCP se re-déclenchait 650 ms après le premier
-rendu (mesuré 1,77 s → 2,42 s). À 0.02 il est invisible à l'œil mais compté
-dès le premier paint (mesuré après : un seul candidat, `hero__title`, au même
-instant que le FCP). Les autres éléments du héros gardent leur `rise` depuis 0.
-
-**Les deux tambours (mobile, ≤640px).** `src/components/useSourceDrum.js` est un
+**Le tambour (mobile, ≤640px).** `src/components/useSourceDrum.js` est un
 hook générique : il pose sur des éléments l'angle (`--a`) et l'opacité (`--o`)
 qui les répartissent sur un **cylindre tournant à 360°, qui boucle** — après le
-dernier revient le premier, dans les deux sens. Deux appelants s'en servent :
+dernier revient le premier, dans les deux sens. Un seul appelant depuis le
+28 nov. 2026 (le fil par source de l'accueil, qui l'utilisait pour ses
+rubriques, a cédé la place à la barre des rubriques de la vue Actualités ;
+ses carrousels par source sont partis le 29 nov.) :
 
 | Appelant | Ce qui tourne | État replié / déplié |
 |---|---|---|
-| `NewsBrowser.jsx` | jusqu'à 9 rubriques (une vide est masquée) | — |
 | `Radio.jsx` | les 17 stations | déplié = grille à plat, la roue s'éteint (`enabled: false`) |
 
 Cinq choses à savoir avant d'y toucher, toutes payées une fois :
@@ -68,7 +62,7 @@ Cinq choses à savoir avant d'y toucher, toutes payées une fois :
   défileur, et un défileur a un début et une fin. Les contournements connus
   triplent la liste dans le DOM — inacceptable ici, puisque ce sont les mêmes
   `<button role="tab">` qui servent de rail horizontal sur large écran et que
-  `npm run prerender` cuit dans les 28 pages. La roue est donc pilotée à la
+  `npm run prerender` cuit dans les pages React. La roue est donc pilotée à la
   main sur les éléments réels.
 - **Le repli sans JavaScript est porté par le CSS.** C'est le hook qui pose la
   classe `is-drum` ; son **absence** déclenche le repli (une liste plate,
@@ -161,7 +155,7 @@ toutes lettres, et « Voir les 12 stations » / « Показать все 12 р
   visible — jamais au montage, puisque la console est sous le pli. Combiné à
   `html { scroll-behavior: smooth }`, un appel dans un effet faisait glisser la
   page par-dessus le héros à chaque chargement : mesuré, `scrollY` 0 → 485px en
-  une seconde, sur les douze pages. Pour recentrer un élément dans un défileur,
+  une seconde, sur toutes les pages React. Pour recentrer un élément dans un défileur,
   **écrivez `scrollLeft` / `scrollTop` sur ce défileur** : par construction, cela
   ne peut bouger que lui.
 - **`visibility: hidden` retire de l'arbre d'accessibilité, `opacity: 0` non.**

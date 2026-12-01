@@ -1,3 +1,4 @@
+import { rememberBody } from '../lib/article-bodies.mjs'
 import * as cheerio from 'cheerio'
 import { fetchText } from '../lib/http.mjs'
 import { clean, safeUrl } from '../lib/util.mjs'
@@ -52,6 +53,7 @@ function parseRest(json) {
     .map((p) => {
       const title = decodeEntities(p.title?.rendered)
       const url = safeUrl(clean(p.link))
+      rememberBody(url, p)
       const d = p.date_gmt ? new Date(`${p.date_gmt}Z`) : null
       if (!title || !url) return null
       return {

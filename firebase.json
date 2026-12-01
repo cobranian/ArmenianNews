@@ -27,6 +27,21 @@
           "type": 301
         },
         {
+          "regex": "^/news/?$",
+          "destination": "/actualites/",
+          "type": 301
+        },
+        {
+          "regex": "^/de/news/?$",
+          "destination": "/de/nachrichten/",
+          "type": 301
+        },
+        {
+          "regex": "^/it/news/?$",
+          "destination": "/it/notizie/",
+          "type": 301
+        },
+        {
           "regex": "^/games/?$",
           "destination": "/jeux/",
           "type": 301
@@ -141,6 +156,16 @@
         {
           "regex": "^/es/(?:events|agenda)/?$",
           "destination": "/es/eventos/",
+          "type": 301
+        },
+        {
+          "regex": "^/actualites/?$",
+          "destination": "/news/",
+          "type": 301
+        },
+        {
+          "regex": "^/es/(?:news|actualites)/?$",
+          "destination": "/es/noticias/",
           "type": 301
         },
         {

@@ -1,5 +1,5 @@
 // Le saut de station des boutons ⏮ / ⏭ de l'écran de verrouillage
-// (Media Session, `Radio.jsx`). Sans réseau : seule la règle est testée.
+// (Media Session, `src/radio/engine.js`). Sans réseau : seule la règle est testée.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { stepStation } from '../src/radioCycle.js'

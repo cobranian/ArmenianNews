@@ -15,7 +15,7 @@ const read = (rel) => readFileSync(path.join(root, rel), 'utf-8')
 // quatre couples `radio.page.intro` / `radio.page.list` de src/i18n.jsx, les
 // quatre `VIEW_SEO.radio.*.description` de src/seo.js, et les cartes de liens
 // de pages/. `t()` ne sait pas interpoler (c'est une simple recherche par clé),
-// donc rien ne relie ces chaînes au tableau STATIONS de Radio.jsx.
+// donc rien ne relie ces chaînes au tableau STATIONS de src/radio/stations.js.
 //
 // Sans ce test, ajouter une douzième station ferait mentir tous ces textes d'un
 // coup, en quatre langues, sans qu'aucun build ni aucun lint ne s'en plaigne.
@@ -24,10 +24,11 @@ const read = (rel) => readFileSync(path.join(root, rel), 'utf-8')
 // diffusées. Les descriptions de src/seo.js sont le cas le plus coûteux : ce
 // sont elles qui s'affichent dans les résultats Google.
 //
-// On lit Radio.jsx et i18n.jsx comme du TEXTE : Node ne sait pas importer du
-// JSX (ERR_UNKNOWN_FILE_EXTENSION), même raison qui a fait sortir LANGS de
-// src/i18n.jsx vers sites.config.js. src/seo.js, lui, est un module plat : on
-// l'importe.
+// On lit i18n.jsx comme du TEXTE : Node ne sait pas importer du JSX
+// (ERR_UNKNOWN_FILE_EXTENSION), même raison qui a fait sortir LANGS de
+// src/i18n.jsx vers sites.config.js. src/radio/stations.js est lu de même : on
+// compte le littéral `const STATIONS = [` tel qu'il est écrit (les stations y
+// ont quitté Radio.jsx, le 28 nov. 2026). src/seo.js, module plat, s'importe.
 const NOMBRES = {
   fr: 'Dix-sept',
   de: 'Siebzehn',
@@ -58,9 +59,9 @@ const annonce = (texte, lang) =>
   texte.includes(NOMBRES[lang]) || texte.includes(NOMBRES[lang].toLowerCase())
 
 function compterStations() {
-  const src = read('src/components/Radio.jsx')
+  const src = read('src/radio/stations.js')
   const bloc = src.match(/const STATIONS = \[[\s\S]*?\n\]/)
-  assert.ok(bloc, 'tableau STATIONS introuvable dans Radio.jsx')
+  assert.ok(bloc, 'tableau STATIONS introuvable dans src/radio/stations.js')
   return (bloc[0].match(/\bid:\s*'[^']+'/g) || []).length
 }
 
@@ -68,7 +69,7 @@ test('STATIONS déclare bien le nombre de radios annoncé aux lecteurs', () => {
   assert.equal(
     compterStations(),
     ATTENDU,
-    `Radio.jsx ne déclare plus ${ATTENDU} stations. Mettez à jour : ${OU}.`,
+    `src/radio/stations.js ne déclare plus ${ATTENDU} stations. Mettez à jour : ${OU}.`,
   )
 })
 

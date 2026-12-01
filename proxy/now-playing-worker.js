@@ -13,10 +13,10 @@
 // Déployer :  cd proxy && npx wrangler deploy -c wrangler-now-playing.toml
 // Publie https://radio-now-playing.cobranian.workers.dev
 
-// Même liste que STATIONS (src/components/Radio.jsx), mais vers l'ORIGINE du
+// Même liste que STATIONS (src/radio/stations.js), mais vers l'ORIGINE du
 // flux : Mariam et Yeraz y passent par des Workers audio, inutiles ici.
 // test/now-playing.test.mjs exige que chaque station y figure, ou dans
-// SANS_TITRE, ET que chaque URL soit celle de Radio.jsx (ou l'UPSTREAM du
+// SANS_TITRE, ET que chaque URL soit celle de src/radio/stations.js (ou l'UPSTREAM du
 // Worker audio) : un flux déplacé d'un seul côté éteindrait le titre en silence.
 export const STREAMS = {
   public: 'https://eu1.stream4cast.com/proxy/publicra/stream',

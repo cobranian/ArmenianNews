@@ -327,7 +327,9 @@ body {
         </a>
       </li>
       <li>
-        <a class="dest" href="https://armenianews.org/#actualites">
+        <!-- La vue News (/news/) : la section #actualites a quitté
+             l'accueil (28 nov. 2026). -->
+        <a class="dest" href="https://armenianews.org/news/">
           <span class="dest__name">News
             <span class="dest__what">Eight Armenian newsrooms, one feed</span>
           </span>
@@ -335,14 +337,15 @@ body {
         </a>
       </li>
       <li>
-        <!-- #direct, not #radio: the section carries that id in both
-             showcases — verified against the live pages. -->
-        <a class="dest" href="https://armenianews.org/#direct">
+        <!-- The /radio/ page, no longer #direct: the Radio section left the
+             home page (permanent radio bar, 28 Nov 2026), and a missing
+             anchor lands at the top of the page without a word. -->
+        <a class="dest" href="https://armenianews.org/radio/">
           <span class="dest__name">Live radio
             <!-- SEVENTEEN stations, not one: First Programme, Im Radio, Arevik,
                  Culture, Mariam, Voice of Van, Lav, Fama, Yerevan Nights,
                  Armenian Gospel, Yeraz, Jazz FM, Vem, Radio Yerevan,
-                 Yeridasartoutian Tsayne, Radio A, AYP FM (STATIONS in Radio.jsx). Naming only
+                 Yeridasartoutian Tsayne, Radio A, AYP FM (STATIONS in src/radio/stations.js). Naming only
                  Public Radio would undersell sixteen out of seventeen. -->
             <span class="dest__what">Seventeen Armenian stations, streaming live</span>
           </span>
@@ -360,8 +363,8 @@ body {
       <li>
         <!-- #facebook is the id of the STRAND, not of the section: Social.jsx
              puts it on the shelf itself, which is how it survived the wall
-             moving behind the five Instagram strands. Same care as #direct
-             above — a missing anchor lands at the top of the page and says
+             moving behind the five Instagram strands. Same care as the radio
+             link above — a missing anchor lands at the top of the page and says
              nothing about it. -->
         <a class="dest" href="https://armenianews.org/#facebook">
           <span class="dest__name">Armenian art

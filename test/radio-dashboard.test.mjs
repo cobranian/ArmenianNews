@@ -94,7 +94,7 @@ test('un détail ordinaire passe tel quel', () => {
   assert.equal(checkRadios([muette(d)]).find((r) => r.key === 'radio-x-panne').text, `x : MUETTE — ${d}`)
 })
 
-test('les stations exemptées existent bien dans Radio.jsx', () => {
+test('les stations exemptées existent bien dans src/radio/stations.js', () => {
   const ids = new Set(lireStations().map((s) => s.id))
   for (const id of RADIO_CI_BLOCKED) assert.ok(ids.has(id), `${id} absente de STATIONS`)
 })
