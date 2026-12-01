@@ -3560,14 +3560,16 @@ html.js .reveal.is-visible {
   /* La marque garde son mot sur téléphone (le nœud seul a disparu avec le
      héros) ; un rien plus petite, et 44px de haut pour le doigt. */
   .nav__brand {
-    font-size: 1.4rem;
+    /* 1.4rem dès 390px ; en dessous elle rétrécit, sinon l'en-tête élargit la
+       page (mesuré : 16px de trop en fr, 54 en hy à 320px ; 14 en hy à 360). */
+    font-size: clamp(1.05rem, 8vw - 0.55rem, 1.4rem);
     min-height: 44px;
   }
   .nav__inner {
-    gap: 12px;
+    gap: clamp(4px, 11.4vw - 32.5px, 12px);
   }
   .nav__tools {
-    gap: 8px;
+    gap: clamp(4px, 5.7vw - 14.2px, 8px);
   }
   .nav__radio {
     width: 36px;
@@ -3717,6 +3719,9 @@ html.js .reveal.is-visible {
   }
   .agenda-select__field {
     min-height: 44px;
+    /* Sous 16px, Safari sur iPhone zoome la page à l'ouverture du menu. */
+    font-size: 16px;
+    letter-spacing: 0.04em;
   }
 }
 
