@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:23:48.121Z",
+  "generatedAt": "2026-12-01T22:23:43.877Z",
   "switzerland": [
     {
       "title": "Salon goût et terroir",
@@ -811,6 +811,23 @@
       "rawDate": "DÉC 5 10:00",
       "image": "https://armenopole.com/images/events/armenie-le-voyage-fantasme-a-la-braderie-de-chene-france.jpg?v=99402",
       "country": "france",
+      "resumeLangs": [
+        "fr",
+        "de",
+        "it",
+        "en",
+        "es",
+        "ru"
+      ]
+    },
+    {
+      "title": "AFSLab",
+      "url": "https://armenopole.com/afslab.html",
+      "location": "Angleterre",
+      "date": "2026-12-05T10:00",
+      "rawDate": "DÉC 5 10:00",
+      "image": "https://armenopole.com/images/events/afslab.jpg?v=176769",
+      "country": "unitedkingdom",
       "resumeLangs": [
         "fr",
         "de",
@@ -1670,24 +1687,6 @@
         "de",
         "it",
         "en",
-        "hy",
-        "ru"
-      ]
-    },
-    {
-      "title": "Christmas Party",
-      "url": "https://armenopole.com/christmas-party-unitedkingdom-2026-12-13.html",
-      "location": "Angleterre",
-      "date": "2026-12-13T11:00",
-      "rawDate": "DÉC 13 11:00",
-      "image": "https://armenopole.com/images/events/christmas-party-unitedkingdom-2026-12-13.jpg?v=73915",
-      "country": "unitedkingdom",
-      "resumeLangs": [
-        "fr",
-        "de",
-        "it",
-        "en",
-        "es",
         "hy",
         "ru"
       ]
