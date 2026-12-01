@@ -179,6 +179,10 @@ export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref
         .map((x) => `<li><a href="${articlePath(lang, x.id)}"${x.lang !== lang ? ` lang="${x.lang}"` : ''}>${esc(x.title)}</a></li>`)
         .join('')}</ul></section>`
     : ''
+  // Une adresse de flux qui n'est pas http(s) (javascript:…) ne devient pas un lien.
+  const cta = /^https?:/i.test(article.url)
+    ? `<a class="article__cta" href="${esc(article.url)}" rel="noopener">${esc(fill(s.readFull, { domain: domainOf(article.url) }))}</a>`
+    : ''
   const body = `    <main class="container article" data-article="${article.id}">
       ${rubricBar(lang, article.rubric ?? 'une')}
       ${crumbs(siteId, lang, article.rubric)}
@@ -186,7 +190,7 @@ export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref
       <p class="article__meta">${esc(src)}${day ? ` · <time datetime="${day}">${esc(longDate(lang, day))}</time>` : ''}</p>
       ${img ? `<figure class="article__figure"><img src="${esc(img)}" alt="" referrerpolicy="no-referrer" decoding="async"><figcaption class="article__credit">${esc(CULTURE_STRINGS[lang].image)} : ${esc(src)}</figcaption></figure>` : ''}
       ${summary ? `<div class="article__summary"><p class="article__text">${esc(summary)}</p><p class="article__ai">${esc(s.aiNote)}</p></div>` : ''}
-      <p class="article__read"><a class="article__cta" href="${esc(article.url)}" rel="noopener">${esc(fill(s.readFull, { domain: domainOf(article.url) }))}</a>${origin ? `<span class="article__origin">${esc(origin)}</span>` : ''}</p>
+      <p class="article__read">${cta}${origin ? `<span class="article__origin">${esc(origin)}</span>` : ''}</p>
       ${more}
     </main>`
   const description = summary ? [...summary].slice(0, 200).join('') : `${article.title} — ${src}`

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { articleId } from '../src/articleId.js'
 import { articlePath, articleUrl, newsUrl, ALL_LANGS } from '../sites.config.js'
 import { ARTICLE_STRINGS } from '../src/articleStrings.js'
-import { articlePagesFor } from '../scripts/lib/article-pages.mjs'
+import { articleHtml, articlePagesFor } from '../scripts/lib/article-pages.mjs'
 
 // Les pages résumé : un résumé n'existe que dans SA langue, la page est
 // noindex sans hreflang, et elle est identique d'une heure à l'autre — le
@@ -144,4 +144,11 @@ test('les chaînes sont échappées', () => {
   const p = articlePagesFor('ch', 'fr', { news: evil, archive: {}, now: NOW })[0]
   assert.ok(p.html.includes('&lt;script&gt;'))
   assert.ok(!p.html.includes('<script>alert'))
+})
+
+test('une adresse d’article qui n’est pas http(s) ne devient jamais un lien', () => {
+  const a = { id: 'x', url: 'javascript:alert(1)', title: 'T', image: null, date: null, rubric: 'armenie', source: 'courrier', lang: 'fr' }
+  const html = articleHtml({ siteId: 'ch', lang: 'fr', article: a, list: [a], cssHref: '/x.css' })
+  assert.doesNotMatch(html, /javascript:/)
+  assert.ok(articleHtml({ siteId: 'ch', lang: 'fr', article: { ...a, url: 'https://courrier.am/x' }, list: [a], cssHref: '/x.css' }).includes('href="https://courrier.am/x"'))
 })
