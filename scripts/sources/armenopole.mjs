@@ -93,30 +93,34 @@ async function scrapeCountry(country) {
 const upcoming = (e) => !e.date || new Date(e.date).getTime() > Date.now() - 86400000
 const byDate = (a, b) => new Date(a.date || 0) - new Date(b.date || 0)
 
+// Le même événement est recensé sur plusieurs pages pays (même adresse), et
+// parfois publié deux fois sous deux adresses (AYK, déc. 2026) : même titre,
+// même date, même lieu. Le premier reste. Sans date, rien n'est rapproché.
+export function dedupeEvents(list) {
+  const seen = new Set()
+  return list.filter((e) => {
+    const keys = [e.url, e.date && `${String(e.title).trim().toLowerCase()}|${e.date}|${e.location ?? ''}`].filter(Boolean)
+    if (keys.some((k) => seen.has(k))) return false
+    keys.forEach((k) => seen.add(k))
+    return true
+  })
+}
+
 export async function scrapeAgenda() {
-  const switzerland = (await scrapeCountry('switzerland'))
-    .filter(upcoming)
-    .sort(byDate)
+  const switzerland = dedupeEvents((await scrapeCountry('switzerland')).filter(upcoming).sort(byDate))
   console.log(`  ✓ armenopole/switzerland (${switzerland.length})`)
 
   // Scrape every country, cap each one so no single country floods the payload,
-  // then dedupe by URL across countries (the same event is cross-listed on
-  // several pages). The UI groups by the country resolved from each event's
+  // then dedupe across countries (dedupeEvents). The UI groups by the country resolved from each event's
   // location (worldPlace.js), so the raw page slug needn't be unique.
-  const seen = new Set()
-  const world = []
+  const all = []
   let withEvents = 0
   for (const c of WORLD_COUNTRIES) {
     const list = (await scrapeCountry(c)).filter(upcoming).sort(byDate).slice(0, 20)
     if (list.length) withEvents++
-    for (const e of list) {
-      const id = e.url || `${e.title}|${e.date}`
-      if (seen.has(id)) continue
-      seen.add(id)
-      world.push(e)
-    }
+    all.push(...list)
   }
-  world.sort(byDate)
+  const world = dedupeEvents(all).sort(byDate)
   console.log(
     `  ✓ armenopole/world (${world.length} events, ${withEvents}/${WORLD_COUNTRIES.length} countries with upcoming)`,
   )

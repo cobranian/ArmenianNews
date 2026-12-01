@@ -40,7 +40,7 @@ test('page article : texte échappé, Markdown rendu, image créditée, sources,
   assert.ok(html.includes('src="/culture/komitas/image.webp"'))
   assert.ok(html.includes('CC BY-SA 4.0'))
   assert.ok(html.includes('href="https://fr.wikipedia.org/wiki/Komitas"'))
-  assert.ok(html.includes('Article rédigé avec un outil d’IA'))
+  assert.ok(html.includes('Article rédigé à partir des sources citées, vérifié et corrigé par la rédaction.'))
   assert.ok(html.includes('href="/culture/"'), 'lien Culture dans la nav')
   assert.ok(html.includes(`href="${CSS}"`))
 })

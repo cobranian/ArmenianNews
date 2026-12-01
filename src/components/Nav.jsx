@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useI18n, LANGS } from '../i18n.jsx'
 import { orderedLangs, SITE_ID } from '../site.js'
 import { LANG_SWITCH_LABEL, langPath, pageUrl, newsRubricFromPath } from '../../sites.config.js'
@@ -12,6 +12,26 @@ export function Nav({ view = 'home' }) {
   // Sélecteur de langue replié (≤960px, voir .lang-fold dans global.css) :
   // fermé au prérendu comme à l'hydratation, il ne s'ouvre qu'au toucher.
   const [langOpen, setLangOpen] = useState(false)
+  const foldRef = useRef(null)
+  // Ouvert, le menu des langues se ferme par Échap (le focus revient au
+  // bouton) ou d'un clic ailleurs. Jumeau statique : public/static-nav.js.
+  useEffect(() => {
+    if (!langOpen) return
+    const onKey = (e) => {
+      if (e.key !== 'Escape') return
+      setLangOpen(false)
+      foldRef.current?.querySelector('.lang-fold__toggle')?.focus()
+    }
+    const onDown = (e) => {
+      if (!foldRef.current?.contains(e.target)) setLangOpen(false)
+    }
+    document.addEventListener('keydown', onKey)
+    document.addEventListener('pointerdown', onDown)
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('pointerdown', onDown)
+    }
+  }, [langOpen])
   const current = LANGS.find((l) => l.code === lang)
   // Le premier rendu d'une page hydratée doit reproduire le HTML cuit, et le
   // prérendu est fait en thème SOMBRE (aucun localStorage dans le navigateur du
@@ -65,8 +85,8 @@ export function Nav({ view = 'home' }) {
       className={`theme-toggle ${where}`}
       onClick={toggleTheme}
       aria-pressed={theme === 'light'}
-      aria-label={theme === 'dark' ? 'Mode jour' : 'Mode nuit'}
-      title={theme === 'dark' ? 'Mode jour' : 'Mode nuit'}
+      aria-label={BRIEF_STRINGS[lang].theme}
+      title={BRIEF_STRINGS[lang].theme}
     >
       {theme === 'dark' ? '☀' : '☾'}
     </button>
@@ -128,7 +148,7 @@ export function Nav({ view = 'home' }) {
               repli ou pas : le maillage entre langues ne dépend pas du
               toucher. Sans JavaScript, les deux enveloppes sont en
               `display: contents` et les sept pastilles restent en place. */}
-          <div className={`lang-fold${langOpen ? ' is-open' : ''}`}>
+          <div ref={foldRef} className={`lang-fold${langOpen ? ' is-open' : ''}`}>
             <button
               type="button"
               className="lang-fold__toggle"

@@ -13,7 +13,7 @@ export const CULTURE_STRINGS = {
     sources: 'Sources',
     sourcesNote: 'Textes de Wikipédia (CC BY-SA 4.0) et de Wikisource (CC BY-SA 3.0), utilisés comme sources.',
     aiNote:
-      'Article rédigé avec un outil d’IA à partir des sources citées, puis vérifié et corrigé par la rédaction.',
+      'Article rédigé à partir des sources citées, vérifié et corrigé par la rédaction.',
     image: 'Image',
     video: 'En vidéo',
     event: 'À ne pas manquer',
@@ -51,7 +51,7 @@ export const CULTURE_STRINGS = {
     sources: 'Quellen',
     sourcesNote: 'Texte aus Wikipedia (CC BY-SA 4.0) und Wikisource (CC BY-SA 3.0), als Quellen verwendet.',
     aiNote:
-      'Mit einem KI-Werkzeug aus den genannten Quellen verfasst und von der Redaktion geprüft; automatisch aus dem geprüften französischen Text übersetzt.',
+      'Aus den genannten Quellen verfasst und von der Redaktion geprüft; automatisch aus dem geprüften französischen Text übersetzt.',
     image: 'Bild',
     video: 'Im Video',
     event: 'Nicht verpassen',
@@ -83,7 +83,7 @@ export const CULTURE_STRINGS = {
     sources: 'Fonti',
     sourcesNote: 'Testi di Wikipedia (CC BY-SA 4.0) e di Wikisource (CC BY-SA 3.0), utilizzati come fonti.',
     aiNote:
-      'Scritto con uno strumento di IA a partire dalle fonti citate e verificato dalla redazione; tradotto automaticamente dal testo francese verificato.',
+      'Scritto a partire dalle fonti citate e verificato dalla redazione; tradotto automaticamente dal testo francese verificato.',
     image: 'Immagine',
     video: 'In video',
     event: 'Da non perdere',
@@ -115,7 +115,7 @@ export const CULTURE_STRINGS = {
     sources: 'Sources',
     sourcesNote: 'Texts from Wikipedia (CC BY-SA 4.0) and Wikisource (CC BY-SA 3.0), used as sources.',
     aiNote:
-      'Written with an AI tool from the sources cited and checked by our editors; translated automatically from the reviewed French text.',
+      'Written from the sources cited and checked by our editors; translated automatically from the reviewed French text.',
     image: 'Image',
     video: 'Watch the video',
     event: 'Don’t miss',
@@ -147,7 +147,7 @@ export const CULTURE_STRINGS = {
     sources: 'Աղբյուրներ',
     sourcesNote: 'Վիքիպեդիայի (CC BY-SA 4.0) և Վիքիդարանի (CC BY-SA 3.0) տեքստերը՝ օգտագործված որպես աղբյուր։',
     aiNote:
-      'Հոդվածը գրվել է արհեստական բանականության գործիքով՝ նշված աղբյուրներից, ստուգվել է խմբագրության կողմից և ավտոմատ թարգմանվել ֆրանսերենից։',
+      'Հոդվածը գրվել է նշված աղբյուրների հիման վրա, ստուգվել է խմբագրության կողմից և ավտոմատ թարգմանվել ֆրանսերենից։',
     image: 'Պատկեր',
     video: 'Տեսանյութ',
     event: 'Չբաց թողնեք',
@@ -179,7 +179,7 @@ export const CULTURE_STRINGS = {
     sources: 'Источники',
     sourcesNote: 'Тексты Википедии (CC BY-SA 4.0) и Викитеки (CC BY-SA 3.0), использованные как источники.',
     aiNote:
-      'Статья написана с помощью инструмента ИИ по указанным источникам, проверена редакцией и автоматически переведена с французского.',
+      'Статья написана по указанным источникам, проверена редакцией и автоматически переведена с французского.',
     image: 'Изображение',
     video: 'Видео',
     event: 'Не пропустите',
@@ -211,7 +211,7 @@ export const CULTURE_STRINGS = {
     sources: 'Fuentes',
     sourcesNote: 'Textos de Wikipedia (CC BY-SA 4.0) y de Wikisource (CC BY-SA 3.0), utilizados como fuentes.',
     aiNote:
-      'Artículo redactado con una herramienta de IA a partir de las fuentes citadas, verificado por la redacción y traducido automáticamente del texto francés revisado.',
+      'Artículo redactado a partir de las fuentes citadas, verificado por la redacción y traducido automáticamente del texto francés revisado.',
     image: 'Imagen',
     video: 'En video',
     event: 'No se lo pierda',

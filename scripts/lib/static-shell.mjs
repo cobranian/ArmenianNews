@@ -21,7 +21,13 @@ function langSwitch(siteId, lang, langHrefs) {
         `<a href="${langHrefs[l.code]}" hreflang="${l.code}" lang="${l.code}" title="${esc(l.name)}"${l.code === lang ? ' aria-current="page"' : ''}>${esc(l.label)}</a>`,
     )
     .join('')
-  return `<div class="lang" role="group" aria-label="${esc(LANG_SWITCH_LABEL[lang])}">${links}</div>`
+  const label = esc(LANG_SWITCH_LABEL[lang])
+  const current = esc(LANGS.find((l) => l.code === lang).label)
+  // Replié comme dans Nav.jsx (mêmes classes) ; public/static-nav.js l'ouvre.
+  return `<div class="lang-fold" data-lang-fold="">
+            <button type="button" class="lang-fold__toggle" aria-expanded="false" aria-controls="nav-lang" aria-label="${label} (${current})"><span lang="${lang}">${current}</span></button>
+            <div class="lang-fold__panel" id="nav-lang"><div class="lang" role="group" aria-label="${label}">${links}</div></div>
+          </div>`
 }
 
 // Le bouton « Radio en direct », le même que celui de Nav.jsx (mêmes classes,
@@ -42,7 +48,7 @@ export const RADIO_BAR = '<div id="radio-bar"><div id="radio-bar-ui"></div><div 
 // (index.html). Une page arrivée par la navigation sans rechargement
 // (src/softnav.js) ne réexécute aucun <script> : ceux dont elle a besoin
 // doivent déjà tourner. Ailleurs, ils ne trouvent rien et ne font rien.
-export const DELEGATED_SCRIPTS = ['/share.js', '/culture-keys.js']
+export const DELEGATED_SCRIPTS = ['/share.js', '/culture-keys.js', '/static-nav.js']
 
 // La coque des pages statiques. `jsHref` est le script module du build (lu
 // dans index.html par jsHrefFrom) : il monte la barre radio dans #radio-bar et
@@ -90,6 +96,7 @@ export function pageShell({ siteId, lang, head, cssHref, jsHref = null, body, la
         <nav class="brief-nav__links">${nav}</nav>
         <div class="brief-nav__tools">
           ${radioButton(s.radioLive)}
+          <button type="button" class="theme-toggle" data-theme-toggle="" aria-label="${esc(s.theme)}" title="${esc(s.theme)}"></button>
           ${langSwitch(siteId, lang, langHrefs)}
         </div>
       </div>
