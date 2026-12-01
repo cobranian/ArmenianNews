@@ -387,3 +387,53 @@ test('duck pendant l’attente du réseau : le retour en ligne ne lance pas la r
   await settle()
   assert.equal(engine.getState().playing, true, 'rendue à la fermeture')
 })
+
+// --- Relais entre les deux vitrines (src/radio/handoff.js) ------------------
+const refuse = (el) => { el.play = () => { el.plays++; return Promise.reject(Object.assign(new Error(), { name: 'NotAllowedError' })) } }
+function refusing(id = 'public') {
+  const x = make()
+  x.engine.resumeFrom(id)
+  for (const el of x.doc.created) el.pause()
+  return x
+}
+test('resumeFrom : la station reprend, sans graphe audio (suspendu sans geste, il couperait le son)', async () => {
+  const x = make()
+  x.engine.resumeFrom('public')
+  await settle()
+  assert.equal(x.engine.getState().playing, true)
+  assert.equal(x.contexts(), 0)
+})
+test('resumeFrom refusé : « blocked », ni erreur ni saut de station ; un geste relance', async () => {
+  const x = refusing()
+  await settle()
+  const el = x.doc.created.find((e) => e.plays)
+  const ok = el.play
+  refuse(el)
+  x.engine.resumeFrom('public')
+  await settle()
+  let st = x.engine.getState()
+  assert.deepEqual([st.blocked, st.error, st.loading, st.playing, st.stationId], [true, false, false, false, 'public'])
+  x.engine.resumeFrom() // un défilement : encore refusé
+  await settle()
+  assert.equal(x.engine.getState().blocked, true)
+  el.play = ok
+  x.engine.resumeFrom()
+  await settle()
+  st = x.engine.getState()
+  assert.deepEqual([st.blocked, st.playing], [false, true])
+})
+test('blocked : tombe sur ▶, sur une autre station et sur dropResume', async () => {
+  for (const act of [(e) => e.play(), (e) => e.next(), (e) => e.dropResume()]) {
+    const x = refusing()
+    const el = x.doc.created.find((e) => e.plays)
+    const ok = el.play
+    refuse(el)
+    x.engine.resumeFrom('public')
+    await settle()
+    assert.equal(x.engine.getState().blocked, true)
+    el.play = ok
+    act(x.engine)
+    await settle()
+    assert.equal(x.engine.getState().blocked, false)
+  }
+})

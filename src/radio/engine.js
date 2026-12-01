@@ -47,6 +47,7 @@ export const INITIAL_STATE = Object.freeze({
   playing: false,
   loading: false,
   error: false,
+  blocked: false, // reprise venue de l'autre vitrine, refusée sans geste (handoff.js)
   song: null,
   live: false,
   volume: 0.85,
@@ -96,6 +97,7 @@ export function createEngine({
     playing: false,
     loading: false,
     error: false,
+    blocked: false,
     volume: INITIAL_STATE.volume,
     attempt: 0,
   }
@@ -144,6 +146,7 @@ export function createEngine({
       p.playing === s.playing &&
       p.loading === s.loading &&
       p.error === s.error &&
+      p.blocked === s.blocked &&
       p.volume === s.volume &&
       p.song === song &&
       p.live === live
@@ -154,6 +157,7 @@ export function createEngine({
       playing: s.playing,
       loading: s.loading,
       error: s.error,
+      blocked: s.blocked,
       song,
       live,
       volume: s.volume,
@@ -281,7 +285,7 @@ export function createEngine({
     fails = 0
     // only one element ever plays
     for (const el of [cors, plain]) if (el !== audio) el?.pause()
-    set({ error: false, loading: true, attempt: s.attempt + 1 })
+    set({ error: false, blocked: false, loading: true, attempt: s.attempt + 1 })
     // Un élément resté en erreur ne se relance pas par un simple `play()` : le
     // navigateur le refuse tant que la source n'est pas rechargée. Sans ce
     // rechargement, « Réessayer » et la reprise au retour du réseau échouaient,
@@ -304,6 +308,27 @@ export function createEngine({
     }
   }
 
+  // La reprise d'une écoute commencée sur l'autre vitrine (handoff.js), donc
+  // SANS geste sur cette page. Pas de graphe audio ici : sans geste, il naît
+  // suspendu et couperait le son (`ctx.resume()` ne rend même jamais la main).
+  // Il se construira au prochain geste ; d'ici là, le pouls calme.
+  function resumeFrom(id) {
+    if (s.playing || s.loading) return
+    ensureEls()
+    if (id) set({ stationId: id })
+    const station = current()
+    const audio = elFor(station)
+    if (audio.src !== station.stream || audio.error) setSrc(audio, station.stream)
+    want = true
+    fails = 0
+    set({ loading: true, error: false, blocked: false, attempt: s.attempt + 1 })
+    audio.play().catch((err) => {
+      if (err?.name !== 'NotAllowedError') return failed(station.id, err)
+      want = false
+      if (station.id === s.stationId) set({ loading: false, blocked: true })
+    })
+  }
+
   function pause() {
     want = false
     elFor(current())?.pause()
@@ -312,7 +337,7 @@ export function createEngine({
     // lecture, resterait bloqué sur ⏸. On ne le baisse PAS dans le gestionnaire
     // `pause` de l'élément : au changement de station, l'ancien élément émet
     // `pause` après que `pick` a levé `loading` pour le nouveau.
-    set({ loading: false })
+    set({ loading: false, blocked: false })
   }
 
   // `force` : lancer la lecture même à l'arrêt — c'est ce que veut un ⏭ pressé
@@ -358,7 +383,7 @@ export function createEngine({
     setSrc(audio, next.stream)
     if (resume) {
       want = true
-      set({ loading: true, error: false, attempt: s.attempt + 1 })
+      set({ loading: true, error: false, blocked: false, attempt: s.attempt + 1 })
       if (audio === cors) {
         ensureGraph()
         if (ctx?.state === 'suspended') ctx.resume().catch(() => {})
@@ -516,7 +541,7 @@ export function createEngine({
   }
   function onPlaying() {
     fails = 0
-    set({ playing: true, loading: false, error: false })
+    set({ playing: true, loading: false, error: false, blocked: false })
   }
   // Un élément en pause (arrêt voulu) ou quitté peut encore émettre `stalled`
   // pendant que sa connexion meurt : le voyant ne doit pas repartir.
@@ -703,6 +728,8 @@ export function createEngine({
     // vidéo ouverte garde son droit de rendre la radio), et pas de création
     // d'éléments audio — exactement l'ancien `onSettle: pick`.
     settle: (id) => pick(id, false, false),
+    resumeFrom,
+    dropResume: () => set({ blocked: false }),
     setVolume: (v) => set({ volume: v }),
     // Une vidéo s'ouvre : on coupe SEULEMENT si la radio jouait, et `unduck`
     // ne relance que ce que `duck` a coupé.
@@ -772,7 +799,7 @@ function getEngine() {
 }
 
 export const engine = Object.fromEntries(
-  ['getState', 'subscribe', 'play', 'pause', 'toggle', 'next', 'prev', 'pick', 'settle', 'setVolume', 'duck', 'unduck', 'analyser', 'setTranslator'].map(
+  ['getState', 'subscribe', 'play', 'pause', 'toggle', 'next', 'prev', 'pick', 'settle', 'setVolume', 'resumeFrom', 'dropResume', 'duck', 'unduck', 'analyser', 'setTranslator'].map(
     (k) => [k, (...a) => getEngine()[k](...a)],
   ),
 )

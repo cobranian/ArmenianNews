@@ -18,7 +18,7 @@ import { StationChips } from './Radio.jsx'
 // moteur (en s'abonnant) et lui confie les noms traduits.
 export function RadioBar() {
   const { t, lang } = useI18n()
-  const { stationId, playing, loading, error, live } = useRadio()
+  const { stationId, playing, loading, error, blocked, live } = useRadio()
   const [open, setOpen] = useState(false)
   const canvasRef = useRef(null)
   const plain = !!STATIONS.find((s) => s.id === stationId)?.plain
@@ -30,7 +30,7 @@ export function RadioBar() {
   }, [t])
 
   const label = BRIEF_STRINGS[lang]?.radioLive ?? BRIEF_STRINGS.fr.radioLive
-  const status = error ? t('radio.error') : loading ? t('radio.loading') : null
+  const status = error ? t('radio.error') : loading ? t('radio.loading') : blocked ? t('radio.resume') : null
 
   return (
     <div

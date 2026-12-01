@@ -3,6 +3,9 @@ import ReactDOM from 'react-dom/client'
 import { LanguageProvider } from './i18n.jsx'
 import { RadioBar } from './components/RadioBar.jsx'
 import { PRERENDERING } from './renderClock.js'
+import { engine } from './radio/engine.js'
+import { startHandoff } from './radio/handoff.js'
+import { SITES } from '../sites.config.js'
 import { startSoftnav } from './softnav.js'
 import { appChunkOf } from './softnavRules.js'
 import { startShowMore } from './showMore.js'
@@ -76,6 +79,8 @@ if (PRERENDERING) {
         </LanguageProvider>
       </React.StrictMode>,
     )
+    // Avant la navigation sans rechargement : elle doit lire l'adresse nettoyée.
+    startHandoff({ engine, doc: document, win: window, siblings: Object.values(SITES).map((s) => s.host) })
   }
 
   // « Afficher plus » des pages statiques Culture : un écouteur sur document,
