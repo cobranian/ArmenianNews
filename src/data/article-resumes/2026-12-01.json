@@ -186,8 +186,12 @@
     "lastCallAt": "2026-12-02T01:37:27.680Z"
   },
   "https://armenieinfo.tv/lhomme-daffaires-detenu-samvel-karapetyan-poursuit-le-premier-ministre-armenien-nikol-pachinian-pour-diffamation/": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "fr": "L'homme d'affaires détenu Samvel Karapetyan a déposé une plainte en diffamation le 30 novembre contre le Premier ministre Nikol Pachinian devant le tribunal civil d'Erevan. Il réclame une rétractation publique sur Facebook et six millions de drams de dommages-intérêts. La plainte vise des propos tenus le 29 novembre à la Télévision publique où Pachinian a qualifié Karapetyan de \"pilleur\" et l'a accusé de prêts bancaires détournés et d'appels d'offres truqués pour les Réseaux électriques d'Arménie. Karapetyan, leader du parti Arménie Forte, est incarcéré depuis début novembre 2026 pour fraude et blanchiment.",
+      "de": "Der inhaftierte Geschäftsmann Samvel Karapetyan reichte am 30. November eine Verleumdungsklage gegen Premierminister Nikol Paschinjan beim Zivilgericht Jerewan ein. Er fordert eine öffentliche Widerrufung auf Facebook und sechs Millionen Dram Schadenersatz. Anlass waren Äußerungen Paschinjans am 29. November im öffentlichen Fernsehen, in denen er Karapetyan als \"Plünderer\" bezeichnete und ihm vorwarf, Bankkredite für zinslose Darlehen an Verwandte missbraucht sowie irrationale Ausschreibungsangebote für die Stromnetze Armeniens gestellt zu haben. Karapetyan, Chef der Oppositionspartei Starkes Armenien, sitzt seit November 2026 wegen Betrugs und Geldwäsche in Untersuchungshaft.",
+      "it": "L'imprenditore detenuto Samvel Karapetyan ha presentato una querela per diffamazione il 30 novembre contro il Primo Ministro Nikol Pashinyan presso il tribunale civile di Erevan. Richiede una rettifica pubblica su Facebook e sei milioni di dram di risarcimento. La denuncia riguarda dichiarazioni del 29 novembre alla Televisione pubblica in cui Pashinyan ha definito Karapetyan \"saccheggiatore\", accusandolo di prestiti bancari a interesse girati senza interesse a parenti e di appalti vinti irrazionalmente per le Reti elettriche d'Armenia. Karapetyan, leader del partito Forza Armenia, è in carcere da novembre 2026 per frode e riciclaggio."
+    },
     "url": "https://armenieinfo.tv/lhomme-daffaires-detenu-samvel-karapetyan-poursuit-le-premier-ministre-armenien-nikol-pachinian-pour-diffamation/",
     "lang": "fr",
     "source": "armenieinfotv",
@@ -195,9 +199,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visual-55484.jpg",
     "rubric": "politique",
     "date": "2026-12-01T18:30:00.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
+    "checkedAt": "2026-12-02T10:30:33.351Z",
     "hash": "6cbf8d63245a",
-    "lastCallAt": "2026-12-02T09:30:09.668Z"
+    "lastCallAt": "2026-12-02T10:30:33.351Z"
   },
   "https://armenieinfo.tv/mer-oughin-36237/": {
     "attempts": 1,
@@ -5043,6 +5047,17 @@
     "hash": "22bd33cb0d67",
     "lastCallAt": "2026-12-02T06:58:50.959Z"
   },
+  "https://news.am/en/news/1078475": {
+    "url": "https://news.am/en/news/1078475",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Aliyev gifts rug to Trump with his face on it",
+    "image": "https://news.am/storage/media/26/12/01/37PmQPd22Jt6XZzt.webp",
+    "rubric": "politique",
+    "date": "2026-12-01T19:52:00.000Z",
+    "checkedAt": "2026-12-02T10:30:33.351Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1078144": {
     "attempts": 1,
     "resumes": {
@@ -9576,7 +9591,7 @@
     "lastCallAt": "2026-12-02T01:37:27.680Z"
   },
   "https://www.armenews.com/journees-pour-lartsakh-du-3-au-6-decembre-a-alfortville/": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://www.armenews.com/journees-pour-lartsakh-du-3-au-6-decembre-a-alfortville/",
     "lang": "fr",
@@ -9585,7 +9600,7 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/11/Capture-decran-2026-11-04-a-11.22.33.png",
     "rubric": "diaspora",
     "date": "2026-12-01T11:30:31.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z"
+    "checkedAt": "2026-12-02T10:30:33.351Z"
   },
   "https://www.armenews.com/lacademicien-ashot-saghyan-elu-president-de-lacademie-nationale-des-sciences-darmenie/": {
     "attempts": 1,
@@ -9606,7 +9621,7 @@
     "lastCallAt": "2026-12-02T01:37:27.680Z"
   },
   "https://www.armenews.com/lalphabet-armenien-toute-une-histoire-conference-le-5-decembre-a-biarritz/": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://www.armenews.com/lalphabet-armenien-toute-une-histoire-conference-le-5-decembre-a-biarritz/",
     "lang": "fr",
@@ -9615,7 +9630,7 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/11/rtQDU5agf60gHWCD.jpeg",
     "rubric": "diaspora",
     "date": "2026-12-01T07:30:54.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z"
+    "checkedAt": "2026-12-02T10:30:33.351Z"
   },
   "https://www.armenews.com/le-ccaf-denonce-les-propos-meprisants-tenus-par-le-haut-commissaire-a-la-diaspora/": {
     "attempts": 1,
