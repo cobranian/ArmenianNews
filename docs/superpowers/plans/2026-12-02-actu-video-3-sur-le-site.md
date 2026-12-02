@@ -42,7 +42,7 @@ Claude ouvre les pages dans Chrome et guide ; Nareg clique, saisit, colle. Claud
 
 ---
 
-### Tâche 1 : le manifeste (`scripts/lib/actu-videos.mjs`)
+### Task 1: le manifeste (`scripts/lib/actu-videos.mjs`)
 
 **Files :**
 - Create : `scripts/lib/actu-videos.mjs`
@@ -64,7 +64,7 @@ Claude ouvre les pages dans Chrome et guide ; Nareg clique, saisit, colle. Claud
 - [ ] **Step 4 :** `node --test test/actu-videos.test.mjs` → PASS ; `npm test` → tout vert.
 - [ ] **Step 5 :** commit `feat(actu): manifeste des vidéos d'actualité (ajout, purge 7 j, 48 h par langue)`.
 
-### Tâche 2 : publier, retirer (`scripts/actu-publish.mjs`)
+### Task 2: publier, retirer (`scripts/actu-publish.mjs`)
 
 **Files :**
 - Create : `scripts/actu-publish.mjs`
@@ -93,7 +93,7 @@ Règles :
 - [ ] **Step 4 :** `node --test test/actu-publish.test.mjs` → PASS ; `npm run actu:publish -- --date 2026-11-30 --lang fr --only <3 clés> --dry` affiche 6 commandes `wrangler` et n'écrit rien (`git status` propre).
 - [ ] **Step 5 :** commit `feat(actu): publication manuelle sur R2 et retrait d'une vidéo`.
 
-### Tâche 3 : le module virtuel et la CSP
+### Task 3: le module virtuel et la CSP
 
 **Files :**
 - Modify : `vite.config.js` (plugin `actuVideos()`, à côté de `cultureVideos()` ; ajouté à `plugins`)
@@ -110,7 +110,7 @@ Règles :
 - [ ] **Step 4 :** PASS ; `npm test` vert ; `npm run build` passe.
 - [ ] **Step 5 :** commit `feat(actu): module virtuel des vidéos d'actualité, hôte R2 dans la CSP`.
 
-### Tâche 4 : le lecteur lit un MP4 et enchaîne
+### Task 4: le lecteur lit un MP4 et enchaîne
 
 **Files :**
 - Modify : `src/components/VideoPlayer.jsx`
@@ -132,7 +132,7 @@ Règles :
 - [ ] **Step 4 :** PASS ; `npm run lint` → 0 erreur, pas d'avertissement nouveau.
 - [ ] **Step 5 :** commit `feat(video): le lecteur plein écran lit aussi les MP4 et mesure les lectures`.
 
-### Tâche 5 : le bandeau sous la une
+### Task 5: le bandeau sous la une
 
 **Files :**
 - Modify : `src/components/VideoStrip.jsx` (props `titleKey = 'video.title'`, `id = 'videos'`, `playlist` facultatif, image de carte = `v.poster` quand elle existe)
@@ -151,7 +151,7 @@ Règles :
 - [ ] **Step 4 :** PASS ; `npm test`, `npm run lint`.
 - [ ] **Step 5 :** commit `feat(accueil): bandeau « L'actualité en vidéo » sous la une`.
 
-### Tâche 6 : bout à bout, en local, puis remise à Nareg
+### Task 6: bout à bout, en local, puis remise à Nareg
 
 **Files :** `src/data/actu-videos.json` (première vraie publication), `CLAUDE.md` (un piège seulement s'il a été payé pendant le chantier).
 
