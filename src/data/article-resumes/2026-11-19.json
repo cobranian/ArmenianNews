@@ -66,6 +66,12 @@
     "stub": true
   },
   "https://civilnet.am/fr/news/1015461": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le 19 novembre, le gouvernement arménien a approuvé la création d'une plateforme numérique centralisée pour enregistrer et contrôler les agents immobiliers et les transactions. Élaborée par le Comité du cadastre et soumise par le ministère de l'Administration territoriale, elle vise à lutter contre la fraude, les annonces doubles et l'intermédiation non déclarée. Le système offrira un accès public aux annonces vérifiées et s'interfacera avec les sites existants. Un budget d'environ 116 500 dollars a été alloué, mais la date de mise en service n'est pas précisée.",
+      "de": "Am 19. November billigte die armenische Regierung eine digitale Plattform zur Registrierung und Kontrolle von Immobilienmaklern und Transaktionen. Entwickelt vom Katasterkomitee und vorgelegt vom Ministerium für territoriale Verwaltung, soll sie Betrug, doppelte Inserate und nicht deklarierte Vermittlung bekämpfen. Das System bietet öffentlichen Zugang zu verifizierten Anzeigen und verknüpft bestehende Portale. Etwa 116.500 Dollar wurden bewilligt; ein Starttermin steht noch nicht fest.",
+      "it": "Il 19 novembre il governo armeno ha approvato una piattaforma digitale centralizzata per registrare e controllare agenti immobiliari e transazioni. Elaborata dal Comitato del catasto e proposta dal Ministero dell'Amministrazione territoriale, mira a contrastare frodi, annunci duplicati e intermediazione non dichiarata. Il sistema darà accesso pubblico ad annunci verificati e si integrerà con i portali esistenti. Stanziati circa 116.500 dollari; la data di avvio non è stata definita."
+    },
     "url": "https://civilnet.am/fr/news/1015461",
     "lang": "fr",
     "source": "civilnet",
@@ -73,8 +79,9 @@
     "image": "https://civilnet.am/storage/media/26/11/18/P4hmFvJnGGICHSYs.webp",
     "rubric": "economie",
     "date": "2026-11-19T10:36:50.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T09:30:09.668Z",
+    "hash": "b3a6dabd031c",
+    "lastCallAt": "2026-12-02T09:30:09.668Z"
   },
   "https://civilnet.am/hy/news/1015511": {
     "url": "https://civilnet.am/hy/news/1015511",
@@ -110,6 +117,12 @@
     "stub": true
   },
   "https://courrier.am/le-projet-de-nouvelle-constitution-sera-publie-fin-novembre": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "La ministre de la Justice Srbuhi Galyan a annoncé à l'Assemblée nationale que le projet de nouvelle Constitution arménienne sera publié fin novembre. Ce texte entièrement nouveau conserve les dispositions sur les droits fondamentaux, l'organisation de l'État et la séparation des pouvoirs. Le Premier ministre Nikol Pachinian lie son adoption à la signature d'un accord de paix avec l'Azerbaïdjan et propose un référendum, se disant prêt à démissionner en cas de rejet ou après la ratification de la paix. Il met en garde l'opposition contre l'obstruction du projet, évoquant une pression publique ou sa disparition du Parlement.",
+      "de": "Justizministerin Srbuhi Galyan kündigte in der Nationalversammlung an, dass der Entwurf der neuen armenischen Verfassung Ende November veröffentlicht wird. Es handelt sich um einen komplett neuen Text, der jedoch Bestimmungen zu Grundrechten, Staatsorganisation und Gewaltenteilung beibehält. Premierminister Nikol Paschinjan verknüpft die Annahme mit einem Friedensvertrag mit Aserbaidschan und schlägt ein Referendum vor, bei dessen Scheitern er zurücktreten würde. Er warnte die Opposition vor Blockadehaltung und sprach von öffentlichem Druck oder ihrem Verschwinden aus dem Parlament.",
+      "it": "La ministra della Giustizia Srbuhi Galyan ha annunciato all'Assemblea nazionale che il progetto della nuova Costituzione armena sarà pubblicato a fine novembre. Il testo è interamente nuovo, ma mantiene le disposizioni sui diritti fondamentali, l'organizzazione dello Stato e la separazione dei poteri. Il premier Nikol Pachinian collega l'adozione a un accordo di pace con l'Azerbaigian e propone un referendum, dichiarandosi pronto a dimettersi in caso di bocciatura o dopo la ratifica della pace. Avverte l'opposizione contro l'ostruzione, evocando pressioni pubbliche o la sua sparizione dal Parlamento."
+    },
     "url": "https://courrier.am/le-projet-de-nouvelle-constitution-sera-publie-fin-novembre",
     "lang": "fr",
     "source": "courrier",
@@ -117,8 +130,9 @@
     "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/constitution-1280x720.jpeg.avif?itok=x8hCfKLy",
     "rubric": "politique",
     "date": "2026-11-19T07:51:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T09:30:09.668Z",
+    "hash": "998657c394b9",
+    "lastCallAt": "2026-12-02T09:30:09.668Z"
   },
   "https://en.armradio.am/2026/11/19/ancient-armenia-exhibition-to-open-at-athens-acropolis-museum/": {
     "url": "https://en.armradio.am/2026/11/19/ancient-armenia-exhibition-to-open-at-athens-acropolis-museum/",
@@ -275,6 +289,8 @@
     "stub": true
   },
   "https://www.thecaliforniacourier.com/les-ennemis-de-larmenie-ne-seront-jamais-satisfaits-ils-continueront-dexiger-davantage-de-concessions/": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://www.thecaliforniacourier.com/les-ennemis-de-larmenie-ne-seront-jamais-satisfaits-ils-continueront-dexiger-davantage-de-concessions/",
     "lang": "fr",
     "source": "californiacourier",
@@ -282,7 +298,6 @@
     "image": "/cc/fc82c0a78547a742.webp",
     "rubric": "opinion",
     "date": "2026-11-19T22:44:25.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T09:30:09.668Z"
   }
 }

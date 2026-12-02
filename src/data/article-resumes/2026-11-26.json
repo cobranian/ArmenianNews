@@ -557,8 +557,12 @@
     "lastCallAt": "2026-11-29T01:32:05.853Z"
   },
   "https://civilnet.am/fr/news/1015625": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "fr": "Le projet de Constitution arménienne, publié le 23 novembre, inscrit l’obligation de transparence financière pour les médias (article 28) et supprime le statut constitutionnel de l’autorité de régulation de l’audiovisuel. La ministre de la Justice Srbuhi Galyan affirme que le gouvernement ne vise pas, pour l’instant, les financements étrangers, mais n’exclut pas de futures discussions. Des experts comme Nouneh Sarkissian (Media Initiatives Center) et Davit Alaverdyan (Observatoire de l’éthique) craignent une application sélective contre les médias critiques et s’interrogent sur la protection des donateurs anonymes.",
+      "de": "Der am 23. November veröffentlichte armenische Verfassungsentwurf schreibt im Artikel 28 finanzielle Transparenz für Medien vor und streicht den Verfassungsstatus der Audiovisuellen Regulierungsbehörde. Justizministerin Srbuhi Galyan erklärte, die Regierung plane derzeit keine Einschränkung ausländischer Medienfinanzierung, schließe dies für die Zukunft aber nicht aus. Experten wie Nouneh Sarkissian und Davit Alaverdyan warnen vor selektiver Anwendung gegen kritische Medien und unklaren Schutz für anonyme Spender.",
+      "it": "Il progetto di Costituzione armena, pubblicato il 23 novembre, introduce l’obbligo di trasparenza finanziaria per i media (articolo 28) e rimuove lo status costituzionale dell’autorità di regolamentazione dell’audiovisivo. La ministra della Giustizia Srbuhi Galyan afferma che il governo non intende, per ora, limitare i finanziamenti esteri, ma non esclude future discussioni. Esperti come Nouneh Sarkissian e Davit Alaverdyan temono un’applicazione selettiva contro i media critici e dubbi sulla tutela dei donatori anonimi."
+    },
     "url": "https://civilnet.am/fr/news/1015625",
     "lang": "fr",
     "source": "civilnet",
@@ -566,9 +570,9 @@
     "image": "https://civilnet.am/storage/media/26/11/25/Pyt10AZ0dt8M49jW.webp",
     "rubric": "politique",
     "date": "2026-11-26T05:37:48.000Z",
-    "checkedAt": "2026-11-29T03:55:42.059Z",
+    "checkedAt": "2026-12-02T09:30:09.668Z",
     "hash": "f4a4b96b2a01",
-    "lastCallAt": "2026-11-29T03:55:42.059Z"
+    "lastCallAt": "2026-12-02T09:30:09.668Z"
   },
   "https://civilnet.am/fr/news/1015654": {
     "attempts": 1,
@@ -732,7 +736,11 @@
   },
   "https://courrier.am/larmenie-remporte-six-medailles-aux-olympiades-internationales-dastronomie": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "fr": "L'équipe arménienne a remporté six médailles, dont deux d'or et quatre d'argent, aux Olympiades internationales ouvertes d'astronomie du 6 au 14 novembre sur le site fédéral Sirius en Russie. Les médailles d'or reviennent à Ruzanna Shiroyan et Bagrat Bagratyan, élèves de l'École spécialisée de physique et de mathématiques A. Shahinyan à Erevan. Les médailles d'argent sont attribuées à Natalie Margaryan, Tigran Gasparyan, Emil Harutyunyan et Ararat Petrosyan. La délégation de six élèves était dirigée par Artavazd Harutyunyan.",
+      "de": "Das armenische Team gewann sechs Medaillen, darunter zwei Gold- und vier Silbermedaillen, bei den Internationalen Offenen Astronomie-Olympiaden vom 6. bis 14. November auf dem föderalen Sirius-Gelände in Russland. Die Goldmedaillen gingen an Ruzanna Shiroyan und Bagrat Bagratyan, Schüler der A.-Shahinyan-Spezialschule für Physik und Mathematik in Jerewan. Silber erhielten Natalie Margaryan, Tigran Gasparyan, Emil Harutyunyan und Ararat Petrosyan. Die sechsköpfige Delegation wurde von Artavazd Harutyunyan geleitet.",
+      "it": "La squadra armena ha vinto sei medaglie, due d'oro e quattro d'argento, alle Olimpiadi internazionali aperte di astronomia, svoltesi dal 6 al 14 novembre presso il sito federale Sirius in Russia. Le medaglie d'oro sono andate a Ruzanna Shiroyan e Bagrat Bagratyan, studenti della Scuola specializzata di fisica e matematica A. Shahinyan a Erevan. Le medaglie d'argento a Natalie Margaryan, Tigran Gasparyan, Emil Harutyunyan e Ararat Petrosyan. La delegazione di sei studenti era guidata da Artavazd Harutyunyan."
+    },
     "url": "https://courrier.am/larmenie-remporte-six-medailles-aux-olympiades-internationales-dastronomie",
     "lang": "fr",
     "source": "courrier",
@@ -740,7 +748,9 @@
     "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/images_1.jpg.avif?itok=56yfMsuF",
     "rubric": "societe",
     "date": "2026-11-26T19:50:00.000Z",
-    "checkedAt": "2026-11-29T01:32:05.853Z"
+    "checkedAt": "2026-12-02T09:30:09.668Z",
+    "hash": "caad80274129",
+    "lastCallAt": "2026-12-02T09:30:09.668Z"
   },
   "https://courrier.am/le-film-biographique-monte-consacre-monte-melkonyan-presente-erevan": {
     "attempts": 1,
@@ -1663,7 +1673,7 @@
     "lastCallAt": "2026-11-29T03:31:45.234Z"
   },
   "https://www.armenews.com/nouveau-disque-et-recital-chants-de-mariage-armenien-le-19-decembre-a-paris/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.armenews.com/nouveau-disque-et-recital-chants-de-mariage-armenien-le-19-decembre-a-paris/",
     "lang": "fr",
@@ -1672,7 +1682,7 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/11/chants.jpg",
     "rubric": "culture",
     "date": "2026-11-26T07:30:06.000Z",
-    "checkedAt": "2026-11-29T03:55:42.059Z"
+    "checkedAt": "2026-12-02T09:30:09.668Z"
   },
   "https://www.armenews.com/simon-abkarian-un-geant-de-la-scene-a-la-tete-du-theatre-du-soleil/": {
     "attempts": 1,
@@ -1835,7 +1845,7 @@
     "stub": true
   },
   "https://www.thecaliforniacourier.com/pachinian-ne-devrait-pas-simplement-demissionner-et-rentrer-chez-lui-il-doit-etre-condamne-a-la-reclusion-a-perpetuite/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/pachinian-ne-devrait-pas-simplement-demissionner-et-rentrer-chez-lui-il-doit-etre-condamne-a-la-reclusion-a-perpetuite/",
     "lang": "fr",
@@ -1844,6 +1854,6 @@
     "image": "/cc/f0a3a3803fe6b378.webp",
     "rubric": "opinion",
     "date": "2026-11-26T10:59:37.000Z",
-    "checkedAt": "2026-12-02T02:30:30.143Z"
+    "checkedAt": "2026-12-02T09:30:09.668Z"
   }
 }
