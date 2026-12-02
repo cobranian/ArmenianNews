@@ -10,7 +10,7 @@
 // - la fidélité aux faits, vérifiée par un second appel (fidelityMessages, comme l'édition fr).
 // Trois essais, chaque refus renvoyé au modèle avec ses raisons ; au-delà, la langue est sautée pour ce sujet.
 import { SITES, ALL_LANGS } from '../../sites.config.js'
-import { LANG_NAME, MAX_EYEBROW, MAX_TITLE, parseScript, checkScript } from './actu-script.mjs'
+import { LANG_NAME, MAX_EYEBROW, MAX_QUOTE, MAX_TITLE, parseScript, checkScript } from './actu-script.mjs'
 import { numbersIn } from './actu-numbers.mjs'
 import { fidelityMessages, parseFidelity } from './actu-narration.mjs'
 import { withFeedback } from './actu-feedback.mjs'
@@ -32,8 +32,16 @@ const outroTexts = o => [o?.spoken ?? '', o?.kicker ?? '']
 export function translatePrompt(fiche, places, frScript, lang) {
   const nom = LANG_NAME[lang] ?? lang
   const lieux = places.map(p => `- ${p.labels?.fr ?? p.name} : écrire « ${p.labels?.[lang] ?? p.name} »`).join('\n')
+  // quoteText dépend de la langue de l'EXTRAIT, pas du français : un extrait en français a un quoteText vide en fr,
+  // et doit en avoir un dans toutes les autres langues (refus du 3 déc. : « quoteText vide » ×6).
   const quotes = fiche.scenes
-    .map((sc, i) => (sc.template === 'quote' ? `- scène ${i + 1} : extrait original en ${LANG_NAME[fiche.facts.find(f => f.id === sc.factIds?.[0])?.lang] ?? 'langue inconnue'}` : null))
+    .map((sc, i) => {
+      if (sc.template !== 'quote') return null
+      const fact = fiche.facts.find(f => f.id === sc.factIds?.[0])
+      return fact?.lang && fact.lang !== lang
+        ? `- scène ${i + 1} : quoteText OBLIGATOIRE = ce fait traduit en ${nom}, fidèle, ${MAX_QUOTE} caractères au plus : « ${fact.text} »`
+        : `- scène ${i + 1} : quoteText = chaîne vide (l'extrait est déjà en ${nom})`
+    })
     .filter(Boolean)
   return [
     {
@@ -47,8 +55,8 @@ export function translatePrompt(fiche, places, frScript, lang) {
         `- Noms de lieux : exactement l'écriture donnée ci-dessous. Noms de personnes : la graphie usuelle de la langue.\n` +
         `- Le texte français cite « ${domainFor('fr')} » : écrire « ${domainFor(lang)} » à la place.\n` +
         `- eyebrow : ${MAX_EYEBROW} caractères AU PLUS, title : ${MAX_TITLE} au plus — raccourcir plutôt que dépasser.\n` +
-        `- Mêmes champs, de longueur comparable : spoken, eyebrow, title, labels (autant que le français), quoteText (vide si vide en français ; ` +
-        `sinon le fait cité, traduit, sauf si l'extrait original est déjà en ${nom} : alors vide).\n` +
+        `- Grands nombres : la MÊME forme que le français — « 1 milliard 240 millions » devient « 1 billion 240 million » ou son équivalent, jamais « 1 240 000 000 ».\n` +
+        `- Mêmes champs, de longueur comparable : spoken, eyebrow, title, labels (autant que le français), quoteText (voir « Citations » ; vide hors d'une scène quote).\n` +
         `Réponds par UN objet JSON de même forme que le texte français, sans autre texte.`,
     },
     {

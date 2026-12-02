@@ -42,8 +42,18 @@ if (unknown.length) {
 const dataDir = path.join(root, 'video/public/actu-data', date)
 const outDir = path.join(root, 'video/out/actu', date)
 const readJson = f => JSON.parse(readFileSync(f, 'utf8'))
-const sticky = {}
-const ask = async (messages, temperature = 0.2) => (await chatResilient({ messages, temperature, sticky })).text
+// Le repli (modèles :free) reste collé pour UNE langue seulement : le 3 déc., un repli pris en de/it a traduit
+// en/es/hy/ru, et hy/ru sont sortis en alphabets mêlés. Chaque langue retente donc Gemini d'abord.
+let sticky = {}
+const fellBackOnce = new Set()
+const ask = async (messages, temperature = 0.2) => {
+  const r = await chatResilient({ messages, temperature, sticky })
+  if (r.fellBack && !fellBackOnce.has(sticky)) {
+    fellBackOnce.add(sticky)
+    console.log(`  (repli sur ${r.model} : ${String(r.primaryError?.message ?? r.primaryError ?? '').split('\n')[0].slice(0, 120)})`)
+  }
+  return r.text
+}
 const refuse = (lang, key, why) => console.log(`✗ actu-video/${lang} : ${key} — ${why}`)
 // npx/npm sont des .cmd sous Windows : un shell, donc des arguments entre guillemets (chemins avec espaces).
 const run = (cmd, argv) => {
@@ -62,6 +72,7 @@ const plan = planLangs({ keys: valid, langs, exists: f => existsSync(path.join(d
 const report = {}
 
 for (const lang of langs) {
+  sticky = {}
   // 1. traduire
   for (const key of plan[lang].translate) {
     const dir = path.join(dataDir, key)
