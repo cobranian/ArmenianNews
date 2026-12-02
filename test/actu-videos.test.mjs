@@ -70,3 +70,18 @@ test('removeVideo : id connu retiré, id inconnu sans effet', () => {
   assert.equal(z.removed, null)
   assert.deepEqual(z.manifest.videos, m.videos)
 })
+
+// Plan 3, tâche 3 : le module virtuel ne livre au bundle que les langues de la vitrine, filtrées à 48 h.
+test('actuVideosModule : langues de la vitrine seulement, 48 h, vide si rien', async () => {
+  const { actuVideosModule } = await import('../scripts/lib/actu-videos.mjs')
+  const m = { videos: [entry('a', 'fr', 1), entry('b', 'ru', 1), entry('c', 'fr', 50)] }
+  assert.deepEqual(actuVideosModule(m, ['fr', 'de', 'it'], NOW), { fr: [m.videos[0]] })
+  assert.deepEqual(actuVideosModule({ videos: [] }, ['fr', 'de', 'it'], NOW), {})
+})
+
+test('vite.config.js : virtual:actu-videos déclaré et branché, âge mesuré sur meta.generatedAt', () => {
+  const vite = readFileSync(new URL('../vite.config.js', import.meta.url), 'utf8')
+  assert.match(vite, /virtual:actu-videos/)
+  assert.match(vite, /plugins: \[[^\]]*actuVideos\(\)/)
+  assert.match(vite, /actuVideosModule\(.*generatedAt\)/)
+})

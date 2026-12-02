@@ -15,6 +15,7 @@ import { contentLang, EXTRA_FEEDS } from './src/newsLangs.js'
 import { loadCulture } from './scripts/lib/culture-load.mjs'
 import { teaserFor } from './scripts/lib/culture-links.mjs'
 import { loadCultureVideos, videosFor } from './scripts/lib/culture-videos.mjs'
+import { actuVideosModule } from './scripts/lib/actu-videos.mjs'
 import { latestBrief } from './scripts/lib/brief-lead.mjs'
 import { feedImageFiles, igImagesModule } from './scripts/lib/ig-images.mjs'
 
@@ -252,6 +253,27 @@ function cultureVideos() {
   }
 }
 
+// « L'actualité en vidéo » de l'accueil (plan 3) : les vidéos publiées sur R2
+// (src/data/actu-videos.json) de moins de 48 h, pour les seules langues de CETTE
+// vitrine. L'âge se mesure sur meta.json.generatedAt, jamais sur l'heure du
+// build : un push sur main rebâtit sans scraper, la page doit rester la même.
+function actuVideos() {
+  const ID = 'virtual:actu-videos'
+  const langs = SITES[SITE_ID].pages.map((p) => p.lang)
+  return {
+    name: 'actu-videos',
+    resolveId(id) {
+      return id === ID ? ' ' + ID : null
+    },
+    load(id) {
+      if (id !== ' ' + ID) return null
+      const read = (f) => JSON.parse(readFileSync(join(__dirname, f), 'utf8'))
+      const { generatedAt } = read('src/data/meta.json')
+      return `export default ${JSON.stringify(actuVideosModule(read('src/data/actu-videos.json'), langs, generatedAt))}`
+    },
+  }
+}
+
 // La brève du jour en tête de l'accueil de/it (BriefLead.jsx) : la dernière
 // brève de chaque langue de CETTE vitrine, réduite à sa date, son intro et
 // ses trois premiers titres. null → pas de bloc, et pas d'erreur : de/it se
@@ -275,5 +297,5 @@ function briefLead() {
 
 export default defineConfig({
   base,
-  plugins: [react(), lightData(), igFeedImages(), cultureTeaser(), cultureVideos(), briefLead(), siteMeta(), agendaEventsJsonLd(), preloadApp()],
+  plugins: [react(), lightData(), igFeedImages(), cultureTeaser(), cultureVideos(), actuVideos(), briefLead(), siteMeta(), agendaEventsJsonLd(), preloadApp()],
 })

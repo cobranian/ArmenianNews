@@ -42,3 +42,8 @@ export function removeVideo(manifest, id) {
   const removed = list(manifest).find(v => v?.id === id) ?? null
   return { manifest: removed ? { ...manifest, videos: list(manifest).filter(v => v !== removed) } : manifest, removed }
 }
+
+/** Contenu du module virtuel `virtual:actu-videos` : { [lang]: Entry[] } pour les langues de la vitrine qui en ont. */
+export function actuVideosModule(manifest, langs, nowIso) {
+  return Object.fromEntries(langs.map(l => [l, recentVideos(manifest, l, nowIso)]).filter(([, v]) => v.length))
+}
