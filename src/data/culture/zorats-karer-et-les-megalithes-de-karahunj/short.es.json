@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Zorats Karer",
+      "title": "80 piedras perforadas",
+      "text": "En la parte superior de 80 megalitos se perforaron orificios cónicos a través de la roca de basalto.",
+      "spoken": "En 80 megalitos, orificios cónicos atraviesan el basalto.",
+      "big": false
+    },
+    {
+      "eyebrow": "Meseta de Sisian",
+      "title": "223",
+      "text": "Los investigadores catalogaron 223 piedras erguidas que pueden pesar hasta 8,5 o 10 toneladas.",
+      "spoken": "Los investigadores catalogaron 223 piedras de hasta 10 toneladas.",
+      "big": true
+    },
+    {
+      "eyebrow": "Arquitectura megalítica",
+      "title": "El círculo central",
+      "text": "Un círculo central de 40 piedras rodea ruinas con proporciones comparadas con el templo de Garni.",
+      "spoken": "Un círculo de 40 piedras evoca las proporciones del templo de Garni.",
+      "big": false
+    },
+    {
+      "eyebrow": "Tradición armenia",
+      "title": "La voz de las piedras",
+      "text": "El nombre Karahunj une la piedra y la voz, evocando el viento que silba en las cavidades.",
+      "spoken": "Karahunj evoca la voz de las piedras cuando el viento entra en ellas.",
+      "big": false
+    },
+    {
+      "eyebrow": "Pista astronómica",
+      "title": "7500 años",
+      "text": "Para Paris Herouni, el sitio se remontaría a más de 7500 años y observaba el sol y la luna.",
+      "spoken": "Paris Herouni veía allí un observatorio de más de 7500 años.",
+      "big": true
+    },
+    {
+      "eyebrow": "Debate científico",
+      "title": "4000 años",
+      "text": "El arqueólogo Ashot Piliposyan ve una necrópolis sin parangón en el Cáucaso de unos 4000 años.",
+      "spoken": "La arqueología ve allí una inmensa necrópolis de unos 4000 años.",
+      "big": true
+    },
+    {
+      "eyebrow": "Herencia de Syunik",
+      "title": "Memoria eterna",
+      "text": "Observatorio celeste o santuario funerario, Zorats Karer sigue siendo un hito invaluable de Armenia.",
+      "spoken": "Observatorio o necrópolis, Zorats Karer conserva todo su misterio.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Zorats Karer",
+  "ytTitle": "Zorats Karer: el Stonehenge armenio y el misterio de sus piedras perforadas",
+  "ytLead": "A 1770 metros de altitud en Syunik, Zorats Karer reúne más de doscientos megalitos erigidos. Entre observatorio astronómico y necrópolis monumental, el sitio cautiva por sus piedras perforadas.",
+  "sourceHash": "b742f9b52366c6108f2ebd154b1b65bf88b96411ae7b6a26acd091b9d134f7aa",
+  "model": "gemini-flash-latest"
+}
