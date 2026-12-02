@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom'
 import { useI18n } from '../i18n.jsx'
 import { listen, playerSrc } from '../ytBridge.js'
 import { videoKeyAction, windowVideoSession } from '../videoSession.js'
-import { itemKey, itemKind, track, visitGate } from '../videoItem.js'
+import { appleTouch, itemKey, itemKind, track, visitGate } from '../videoItem.js'
 
 // Le lecteur plein écran de « La culture en vidéo » (spec 2026-11-28, § 6),
 // sur le modèle de Lightbox.jsx : un calque en portail sur <body>, la page
@@ -229,7 +229,7 @@ export function VideoPlayer({ videos, index, onClose }) {
           <iframe
             key={itemKey(v)}
             ref={iframeRef}
-            src={playerSrc(v.youtube, window.location.origin)}
+            src={playerSrc(v.youtube, window.location.origin, { muted: appleTouch(navigator) })}
             title={v.title}
             allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
             allowFullScreen

@@ -65,3 +65,22 @@ test('VideoPlayer : un seul élément <video> (clé fixe) et play() explicite', 
   assert.match(src, /<video[^>]*\n?\s*key="mp4"/)
   assert.match(src, /useLayoutEffect\([\s\S]*?\.play\(\)/)
 })
+
+// Décision de Nareg (3 déc.) : un Short Culture démarre seul au clic, iPhone compris. Safari iOS refuse la lecture
+// AVEC son d'une iframe YouTube sans toucher le lecteur, mais accepte la lecture muette : sur iPhone/iPad, mute=1.
+test('appleTouch : iPhone, iPad (y compris « Macintosh » tactile), jamais un ordinateur ni Android', async () => {
+  const { appleTouch } = await import('../src/videoItem.js')
+  assert.equal(appleTouch({ userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)', maxTouchPoints: 5 }), true)
+  assert.equal(appleTouch({ userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', maxTouchPoints: 5 }), true)
+  assert.equal(appleTouch({ userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', maxTouchPoints: 0 }), false)
+  assert.equal(appleTouch({ userAgent: 'Mozilla/5.0 (Linux; Android 14)', maxTouchPoints: 5 }), false)
+  assert.equal(appleTouch(undefined), false)
+})
+
+test('playerSrc : mute=1 seulement si demandé ; le lecteur le demande sur iPhone', async () => {
+  const { playerSrc } = await import('../src/ytBridge.js')
+  assert.doesNotMatch(playerSrc('qixjDSmLxfE', 'https://armenieinfo.ch'), /mute=1/)
+  assert.match(playerSrc('qixjDSmLxfE', 'https://armenieinfo.ch', { muted: true }), /[?&]mute=1(&|$)/)
+  const src = readFileSync(new URL('../src/components/VideoPlayer.jsx', import.meta.url), 'utf8')
+  assert.match(src, /playerSrc\(v\.youtube, window\.location\.origin, \{ muted: appleTouch\(navigator\) \}\)/)
+})

@@ -19,11 +19,9 @@ import { formatDuration, itemKey } from '../videoItem.js'
 // recalent qu'au montage.
 //
 // La même bande sert « L'actualité en vidéo » (plan 3) : titleKey et id
-// propres, carte = l'affiche R2 (v.poster) et la durée mesurée ; `playlist`
-// (par défaut `videos`) est la liste que reçoit le lecteur — les nouvelles
-// du jour PUIS la Culture, si bien qu'un clic sur la 3e nouvelle ouvre
-// l'index 2 et enchaîne ensuite sur les Shorts.
-export function VideoStrip({ videos, titleKey = 'video.title', id = 'videos', playlist }) {
+// propres, carte = l'affiche R2 (v.poster) et la durée mesurée. Chaque bande
+// a son lecteur : les nouvelles ne s'enchaînent pas sur la Culture.
+export function VideoStrip({ videos, titleKey = 'video.title', id = 'videos' }) {
   const { t } = useI18n()
   const [open, setOpen] = useState(null)
   const [edges, setEdges] = useState({ start: true, end: false })
@@ -132,7 +130,7 @@ export function VideoStrip({ videos, titleKey = 'video.title', id = 'videos', pl
           ))}
         </ul>
       </div>
-      {open != null && <VideoPlayer videos={playlist ?? videos} index={open} onClose={close} />}
+      {open != null && <VideoPlayer videos={videos} index={open} onClose={close} />}
     </section>
   )
 }

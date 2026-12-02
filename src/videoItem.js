@@ -54,3 +54,13 @@ export function visitGate() {
     },
   }
 }
+
+/**
+ * iPhone ou iPad (un iPad récent se dit « Macintosh », mais il est tactile).
+ * Safari iOS refuse de lancer AVEC son une vidéo YouTube intégrée sans un
+ * toucher dans le lecteur : le Short y démarre muet (décision du 3 déc.).
+ */
+export function appleTouch(nav) {
+  const ua = String(nav?.userAgent ?? '')
+  return /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && (nav?.maxTouchPoints ?? 0) > 1)
+}

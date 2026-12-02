@@ -14,11 +14,13 @@ test('actu.videoTitle : déclaré dans les sept blocs STRINGS', () => {
   assert.match(i18n, /'actu\.videoTitle': "L'actualité en vidéo"/)
 })
 
-test('App : le bandeau d’actualité vient avant la brève, et sa playlist enchaîne sur la Culture', () => {
+// Décision de Nareg (3 déc.) : les nouvelles restent SÉPARÉES de la Culture — leur lecteur ne lit que les nouvelles.
+test('App : le bandeau d’actualité vient avant la brève, et son lecteur ne lit que les nouvelles', () => {
   assert.match(app, /from 'virtual:actu-videos'/)
   const actu = app.indexOf('titleKey="actu.videoTitle"')
   assert.ok(actu > 0 && actu < app.indexOf('<BriefLead />'), 'bandeau avant BriefLead')
-  assert.match(app, /playlist=\{\[\.\.\.\(ACTU\[lang\] \?\? \[\]\), \.\.\.\(VIDEOS\[lang\] \?\? \[\]\)\]\}/)
+  assert.doesNotMatch(app, /playlist=/)
+  assert.doesNotMatch(strip, /playlist/)
 })
 
 test('deux bandes, deux id ; la carte d’actualité montre son affiche et sa durée', () => {
@@ -27,7 +29,6 @@ test('deux bandes, deux id ; la carte d’actualité montre son affiche et sa du
   assert.match(strip, /id=\{id\}/)
   assert.match(strip, /v\.poster/)
   assert.match(strip, /formatDuration/)
-  assert.match(strip, /playlist/)
 })
 
 test('formatDuration : m:ss', async () => {

@@ -79,13 +79,9 @@ export default function App() {
               stamp={<UpdatedStamp iso={meta.generatedAt} />}
             />
           </div>
-          {/* L'actualité en vidéo (plan 3) : sous la une, puis la Culture dans le lecteur. */}
-          <VideoStrip
-            id="actu-videos"
-            titleKey="actu.videoTitle"
-            videos={ACTU[lang] ?? []}
-            playlist={[...(ACTU[lang] ?? []), ...(VIDEOS[lang] ?? [])]}
-          />
+          {/* L'actualité en vidéo (plan 3) : sous la une. Son lecteur ne lit que
+              les nouvelles, séparées de la Culture (décision de Nareg, 3 déc.). */}
+          <VideoStrip id="actu-videos" titleKey="actu.videoTitle" videos={ACTU[lang] ?? []} />
           {/* de/it lisent le fil français : leur brève passe en tête. */}
           {contentLang(lang) !== lang && <BriefLead />}
           <VideoStrip videos={VIDEOS[lang] ?? []} />
