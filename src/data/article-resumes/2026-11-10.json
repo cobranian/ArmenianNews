@@ -44,6 +44,12 @@
     "stub": true
   },
   "https://armenpress.am/fr/article/1265314": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le 10 novembre à Genève, le vice-ministre arménien de l'Économie Tigran Gasparyan et le vice-directeur du Fonds Centre de soutien aux investissements Aram Vardanian ont rencontré Henry Lowendahl, fondateur de Lion Economics. Cette société internationale de conseil, active dans une soixantaine de pays, se spécialise dans l'attraction d'investissements directs étrangers. Les parties ont examiné les perspectives de développement économique de l'Arménie et les politiques publiques pour améliorer l'environnement des affaires. Elles ont aussi discuté de possibilités de coopération et d'autres questions d'intérêt commun.",
+      "de": "Am 10. November trafen sich in Genf der armenische Vizewirtschaftsminister Tigran Gasparyan und der stellvertretende Direktor des Investitionsförderungsfonds, Aram Vardanian, mit Henry Lowendahl, Gründer von Lion Economics. Das internationale Beratungsunternehmen, das in rund 60 Ländern tätig ist, spezialisiert sich auf die Gewinnung ausländischer Direktinvestitionen. Die Gesprächspartner erörterten Entwicklungsperspektiven der armenischen Wirtschaft und Maßnahmen zur Verbesserung des Investitionsklimas. Zudem tauschten sie sich über Kooperationsmöglichkeiten und weitere gemeinsame Interessen aus.",
+      "it": "Il 10 novembre a Ginevra, il viceministro armeno dell'Economia Tigran Gasparyan e il vicedirettore del Fondo Centro di sostegno agli investimenti Aram Vardanian hanno incontrato Henry Lowendahl, fondatore di Lion Economics. La società di consulenza internazionale, operativa in una sessantina di paesi, si specializza nell'attrarre investimenti diretti esteri. Le parti hanno esaminato le prospettive di sviluppo dell'economia armena e le politiche per migliorare l'ambiente imprenditoriale. Hanno inoltre discusso possibilità di cooperazione e altre questioni di interesse comune."
+    },
     "url": "https://armenpress.am/fr/article/1265314",
     "lang": "fr",
     "source": "armenpress",
@@ -51,8 +57,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/11/10/VWZjDbnEnOHrfzN8rA8yT2cgAGQHYEP2MTFR6xV8.webp",
     "rubric": "economie",
     "date": "2026-11-10T17:17:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T11:32:37.785Z",
+    "hash": "f940eb60e1b8",
+    "lastCallAt": "2026-12-02T11:32:37.785Z"
   },
   "https://asbarez.com/the-armenian-dream/": {
     "url": "https://asbarez.com/the-armenian-dream/",

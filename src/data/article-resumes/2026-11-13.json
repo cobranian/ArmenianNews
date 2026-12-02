@@ -110,6 +110,12 @@
     "stub": true
   },
   "https://courrier.am/haymed-sensibilise-les-agriculteurs-aux-risques-des-pesticides-et-aux-alternatives-biologiques": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "En avril 2026, l'association médicale française HayMed a mené une enquête dans 120 serres de la région d'Artachat auprès de 130 propriétaires et 125 travailleurs, dont de nombreux réfugiés d'Artsakh. L'enquête a révélé un manque d'équipements de protection et une élimination dangereuse des résidus de pesticides. Fin août 2026, HayMed est revenue avec trois spécialistes pour former les agriculteurs aux bonnes pratiques et aux alternatives biologiques, présentant un gain de productivité de 30 % sans pesticides. Des analyses de sols ont confirmé leur fertilité basaltique, un atout pour l'agriculture biologique.",
+      "de": "Im April 2026 führte der französische Medizinverband HayMed eine Umfrage in 120 Gewächshäusern der Region Artašat durch, an der 130 Besitzer und 125 Arbeiter, viele davon Flüchtlinge aus Arzach, teilnahmen. Die Umfrage zeigte fehlende Schutzausrüstung und gefährliche Entsorgung von Pestizidrücständen. Ende August 2026 kehrte HayMed mit drei Spezialisten zurück, um Landwirte in korrektem Pestizideinsatz und biologischen Alternativen zu schulen, die einen Ertragsanstieg von 30 % ohne Pestizide versprechen. Bodenanalysen bestätigten die fruchtbare basaltische Zusammensetzung als Vorteil für den ökologischen Landbau.",
+      "it": "Nell'aprile 2026, l'associazione medica francese HayMed ha condotto un'indagine in 120 serre nella regione di Artashat coinvolgendo 130 proprietari e 125 lavoratori, molti rifugiati dell'Artsakh. L'indagine ha rivelato mancanza di dispositivi di protezione e smaltimento pericoloso dei residui di pesticidi. A fine agosto 2026, HayMed è tornata con tre specialisti per formare gli agricoltori sull'uso corretto dei pesticidi e sulle alternative biologiche, che promettono un aumento di produttività del 30% senza pesticidi. Le analisi del suolo hanno confermato la fertilità basaltica, un vantaggio per l'agricoltura biologica."
+    },
     "url": "https://courrier.am/haymed-sensibilise-les-agriculteurs-aux-risques-des-pesticides-et-aux-alternatives-biologiques",
     "lang": "fr",
     "source": "courrier",
@@ -117,8 +123,9 @@
     "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/go.jpg.avif?itok=2Q7rK5Yq",
     "rubric": "societe",
     "date": "2026-11-13T07:14:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T11:32:37.785Z",
+    "hash": "cd380e7d1a66",
+    "lastCallAt": "2026-12-02T11:32:37.785Z"
   },
   "https://en.armradio.am/2026/11/13/central-bank-of-armenia-issues-silver-collector-coin-dedicated-to-sevanavank/": {
     "url": "https://en.armradio.am/2026/11/13/central-bank-of-armenia-issues-silver-collector-coin-dedicated-to-sevanavank/",
@@ -264,6 +271,8 @@
     "stub": true
   },
   "https://www.thecaliforniacourier.com/le-discours-vain-de-pachinian-lors-du-sommet-mondial-armenien/": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://www.thecaliforniacourier.com/le-discours-vain-de-pachinian-lors-du-sommet-mondial-armenien/",
     "lang": "fr",
     "source": "californiacourier",
@@ -271,7 +280,6 @@
     "image": "/cc/ebc24bdb6756511b.webp",
     "rubric": "opinion",
     "date": "2026-11-13T18:03:44.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T11:32:37.785Z"
   }
 }
