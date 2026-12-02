@@ -1,5 +1,7 @@
 {
   "https://armenpress.am/fr/article/1265098": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/fr/article/1265098",
     "lang": "fr",
     "source": "armenpress",
@@ -7,8 +9,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/11/08/6sBBZqm5yKwSPNChvA3pNZajlyl3TG5qWxXB7ILr.webp",
     "rubric": "sports",
     "date": "2026-11-08T16:49:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T13:30:36.529Z"
   },
   "https://civilnet.am/en/news/1015271": {
     "url": "https://civilnet.am/en/news/1015271",
@@ -33,6 +34,12 @@
     "stub": true
   },
   "https://www.armenews.com/comment-le-patrimoine-armenien-peut-il-inspirer-notre-bien-etre-au-quotidien/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "L'article explore comment le patrimoine culturel arménien, alliant nature, spiritualité et équilibre, inspire le bien-être quotidien. Il détaille les bienfaits de l'alimentation traditionnelle (grenade, noix, lavash, herbes) et de la phytothérapie (absinthe, camomille, thym). La spiritualité, via les monastères, l'encens et les chants, ainsi que l'architecture naturelle et la musique (duduk, chants liturgiques), sont présentées comme des ressources pour une vie harmonieuse.",
+      "de": "Der Artikel untersucht, wie das armenische Kulturerbe, das Natur, Spiritualität und Gleichgewicht verbindet, das tägliche Wohlbefinden inspiriert. Er beschreibt die Vorteile der traditionellen Ernährung (Granatapfel, Nüsse, Lawasch, Kräuter) und Phytotherapie (Wermut, Kamille, Thymian). Spiritualität durch Klöster, Räucherwerk und Gesänge sowie natürliche Architektur und Musik (Duduk, liturgische Gesänge) werden als Ressourcen für ein harmonisches Leben vorgestellt.",
+      "it": "L'articolo esplora come il patrimonio culturale armeno, che unisce natura, spiritualità ed equilibrio, ispiri il benessere quotidiano. Descrive i benefici dell'alimentazione tradizionale (melograno, noci, lavash, erbe) e della fitoterapia (assenzio, camomilla, timo). La spiritualità, tramite monasteri, incenso e canti, insieme all'architettura naturale e alla musica (duduk, canti liturgici), sono presentate come risorse per una vita armoniosa."
+    },
     "url": "https://www.armenews.com/comment-le-patrimoine-armenien-peut-il-inspirer-notre-bien-etre-au-quotidien/",
     "lang": "fr",
     "source": "armenews",
@@ -40,8 +47,9 @@
     "image": "https://www.armenews.com/wp-content/uploads/2025/04/patrimoine-armenien-768x512.png",
     "rubric": "culture",
     "date": "2026-11-08T07:55:29.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T13:30:36.529Z",
+    "hash": "c465cbeeb1aa",
+    "lastCallAt": "2026-12-02T13:30:36.529Z"
   },
   "https://www.oragark.com/anc-international-on-feridun-sinirlioglus-candidacy-for-u-n-secretary-general/": {
     "url": "https://www.oragark.com/anc-international-on-feridun-sinirlioglus-candidacy-for-u-n-secretary-general/",
