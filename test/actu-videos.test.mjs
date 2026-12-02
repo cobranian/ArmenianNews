@@ -85,3 +85,14 @@ test('vite.config.js : virtual:actu-videos déclaré et branché, âge mesuré s
   assert.match(vite, /plugins: \[[^\]]*actuVideos\(\)/)
   assert.match(vite, /actuVideosModule\(.*generatedAt\)/)
 })
+
+// Plan 3, tâche 3 (suite) : l'hôte R2 est dans media-src des DEUX blocs headers (sinon la prod bloque les MP4, la
+// prévisualisation non) ; actu-publish refuse une autre adresse.
+test('CSP : ACTU_VIDEO_HOST dans les deux media-src de firebase.json', async () => {
+  const { ACTU_VIDEO_HOST } = await import('../scripts/lib/actu-videos.mjs')
+  assert.match(ACTU_VIDEO_HOST, /^https:\/\/pub-[0-9a-f]{32}\.r2\.dev$/)
+  const fb = readFileSync(new URL('../firebase.json', import.meta.url), 'utf8')
+  const media = [...fb.matchAll(/media-src ([^;"]*)/g)].map(m => m[1].split(' '))
+  assert.equal(media.length, 2)
+  for (const m of media) assert.ok(m.includes(ACTU_VIDEO_HOST))
+})

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 import { planPublish } from '../scripts/actu-publish.mjs'
 
 const NOW = '2026-12-02T12:00:00.000Z'
-const BASE = 'https://pub-abc.r2.dev'
+const BASE = 'https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev'
 const fiche = key => ({ key, rubric: 'armenie', title: `Titre ${key}`, sources: [{ id: 'a1', url: 'https://armenpress.am/1', source: 'armenpress' }] })
 const fs = (missing = []) => ({
   exists: p => !missing.some(m => p.split(/[\\/]/).join('/').endsWith(m)),
@@ -49,7 +49,7 @@ test('affiche ou fiche absente → refus', () => {
 test('1 à 5 clés seulement ; adresse https obligatoire', () => {
   assert.ok(planPublish(opts({ keys: [] })).problems.some(p => /1 à 5/.test(p)))
   assert.ok(planPublish(opts({ keys: ['a', 'b', 'c', 'd', 'e', 'f'] })).problems.some(p => /1 à 5/.test(p)))
-  assert.ok(planPublish(opts({ base: 'http://pub-abc.r2.dev' })).problems.some(p => /https/.test(p)))
+  assert.ok(planPublish(opts({ base: 'http://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev' })).problems.some(p => /https/.test(p)))
   assert.ok(planPublish(opts({ base: undefined })).problems.some(p => /ACTU_VIDEO_BASE/.test(p)))
 })
 
@@ -63,4 +63,10 @@ test('envois : jamais « immutable », cache court', () => {
     assert.doesNotMatch(u.cacheControl, /immutable/)
     assert.match(u.cacheControl, /max-age=3600\b/)
   }
+})
+
+test('ACTU_VIDEO_BASE : seul l’hôte déclaré dans la CSP est accepté', async () => {
+  const { ACTU_VIDEO_HOST } = await import('../scripts/lib/actu-videos.mjs')
+  assert.deepEqual(planPublish(opts({ base: ACTU_VIDEO_HOST })).problems, [])
+  assert.ok(planPublish(opts({ base: 'https://pub-autre.r2.dev' })).problems.some(p => /CSP/.test(p)))
 })

@@ -11,7 +11,7 @@ import { spawnSync } from 'node:child_process'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { addVideos, purgeVideos, removeVideo, videoKey } from './lib/actu-videos.mjs'
+import { ACTU_VIDEO_HOST, addVideos, purgeVideos, removeVideo, videoKey } from './lib/actu-videos.mjs'
 
 export const BUCKET = 'actu-video'
 const MAX_KEYS = 5
@@ -25,6 +25,7 @@ export function planPublish({ date, lang, keys, outDir, dataDir, base, nowIso, e
   const problems = []
   if (!base) problems.push("ACTU_VIDEO_BASE absent de .env (adresse publique r2.dev du bucket, plan 3 tâche 0)")
   else if (!/^https:\/\/[^/]+$/.test(base)) problems.push(`ACTU_VIDEO_BASE doit être une adresse https sans chemin final : « ${base} »`)
+  else if (base !== ACTU_VIDEO_HOST) problems.push(`ACTU_VIDEO_BASE « ${base} » n'est pas l'hôte de la CSP (${ACTU_VIDEO_HOST}, scripts/lib/actu-videos.mjs)`)
   if (!Array.isArray(keys) || keys.length < 1 || keys.length > MAX_KEYS) problems.push(`--only : de 1 à ${MAX_KEYS} vidéos (${keys?.length ?? 0})`)
   if (problems.length) return { entries: [], uploads: [], problems }
 

@@ -4,6 +4,9 @@
 // id = « <AAAA-MM-JJ>/<clé>-<lang> » (la clé R2 est « actu/<id>.mp4 » et « actu/<id>.jpg »).
 // Purge à 7 jours (manifeste ET R2, par scripts/actu-publish.mjs) ; le site ne montre que les 48 dernières heures,
 // mesurées depuis meta.json.generatedAt (jamais l'heure du build). Fonctions pures, aucune E/S.
+// Adresse publique du bucket R2 « actu-video » (r2.dev) : la CSP de firebase.json (media-src, deux blocs) la déclare,
+// et actu-publish refuse toute autre adresse.
+export const ACTU_VIDEO_HOST = 'https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev'
 export const PURGE_DAYS = 7
 export const SITE_HOURS = 48
 
