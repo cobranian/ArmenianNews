@@ -193,10 +193,6 @@
   --shadow-soft: 0 14px 30px -22px rgba(74, 52, 20, 0.34);
 }
 /* re-skin the handful of surfaces that bake in dark values */
-[data-theme='light'] body::before {
-  mix-blend-mode: multiply;
-  opacity: 0.05;
-}
 /* Le fond opaque ne sert qu'au menu déroulant mobile : posé à toutes les
    largeurs, il dessinait sur ordinateur une boîte claire sur le flou de la
    barre, très visible dès que les liens passaient sur deux rangs. */
@@ -259,17 +255,9 @@ body {
   overflow-x: hidden;
 }
 
-/* fine film grain over everything */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  pointer-events: none;
-  opacity: 0.04;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
-}
+/* Pas de calque fixe plein écran (l'ancienne texture de grain) : il cachait le menu et la
+   barre radio à Safari iOS 26, qui laissait alors voir les articles sous ses propres
+   barres (test/no-fixed-overlay.test.mjs). */
 
 h1,
 h2,
