@@ -155,6 +155,17 @@
     "hash": "804e0e23c6bc",
     "lastCallAt": "2026-12-02T12:30:00.184Z"
   },
+  "https://armenieinfo.tv/un-general-russe-affirme-que-la-base-militaire-en-armenie-est-essentielle-pour-linfluence-de-moscou/": {
+    "url": "https://armenieinfo.tv/un-general-russe-affirme-que-la-base-militaire-en-armenie-est-essentielle-pour-linfluence-de-moscou/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Un général russe affirme que la base militaire en Arménie est essentielle pour l’influence de Moscou",
+    "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-55442.jpg",
+    "rubric": "politique",
+    "date": "2026-12-02T16:30:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
   "https://armenpress.am/en/article/1267136": {
     "attempts": 1,
     "resumes": {
@@ -899,6 +910,30 @@
     "date": "2026-12-02T08:09:00.000Z",
     "checkedAt": "2026-12-02T16:30:02.770Z",
     "stub": true
+  },
+  "https://armenpress.am/fr/article/1267193": {
+    "url": "https://armenpress.am/fr/article/1267193",
+    "lang": "fr",
+    "source": "armenpress",
+    "title": "Le Premier ministre est arrivé en Russie",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/Z8hQgkHg9HOqMN93ZK9vqKeQXMLvKp8DiTVH0gt7.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T12:29:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://armenpress.am/fr/article/1267230": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/fr/article/1267230",
+    "lang": "fr",
+    "source": "armenpress",
+    "title": "La France et les Pays-Bas vont coopérer dans le domaine de la dissuasion avancée",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/BZpaWB3u1N1N9l8MhE9Khjt282AAp4HpFpwaZHCx.webp",
+    "rubric": "monde",
+    "date": "2026-12-02T15:36:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "3b9a37a67cb0"
   },
   "https://armenpress.am/hy/article/1267043": {
     "attempts": 1,
@@ -2014,6 +2049,54 @@
     "checkedAt": "2026-12-02T16:30:02.770Z",
     "hash": "60da02480670"
   },
+  "https://armenpress.am/hy/article/1267238": {
+    "url": "https://armenpress.am/hy/article/1267238",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Փաշինյանը Ռուսաստանի հետ հարաբերությունների զարգացման նոր հնարավորություններ է տեսնում",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/Mx5DZES3sWZtvfBCu0LYIYJBzvBnJXftOSIFKQ8a.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T16:28:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1267239": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1267239",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Պուտինը Ռուսաստանը համարում է Հայաստանի հիմնական առևտրատնտեսական գործընկերը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/1NVqx0zObvUFe9RcaIDGX4MgD8t5RXTYDXlV8FDy.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T16:35:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "15334c5cd754"
+  },
+  "https://armenpress.am/hy/article/1267241": {
+    "url": "https://armenpress.am/hy/article/1267241",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ՀՖՖ նախագահի թեկնածու Դենիս Ջորկաեֆը հանդիպել է «Փյունիկ» ֆուտբոլային ակումբի և «GOALS Armenia»-ի ներկայացուցիչների հետ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/5Xl0D9ydouZcihXDpaBw6vMhGw6SpQSafjm8SBXH.webp",
+    "rubric": "sports",
+    "date": "2026-12-02T16:45:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1267243": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1267243",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Դոնալդ Թրամփը խոսել է G20-ի գագաթնաժողովին Ռուսաստանի մասնակցության մասին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/ynnOFmMmw50LwA5P01n0fqdMHCQeOVUswZkdCnYQ.webp",
+    "rubric": "monde",
+    "date": "2026-12-02T17:19:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "362a1cb9f2d1"
+  },
   "https://armenpress.am/ru/article/1267133": {
     "attempts": 1,
     "resumes": {
@@ -2691,6 +2774,54 @@
     "checkedAt": "2026-12-02T16:30:02.770Z",
     "hash": "ca9c93e8c002"
   },
+  "https://armenpress.am/ru/article/1267237": {
+    "url": "https://armenpress.am/ru/article/1267237",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Планы Армении по вступлению в ЕС являются вызовом для России: Путин на встрече с Пашиняном",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/2xnda5fcQPjZxoSy6MTsJBYebft8t7MrPdqjvRjG.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T16:24:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1267238": {
+    "url": "https://armenpress.am/ru/article/1267238",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Премьер-министр Пашинян видит новые возможности для развития отношений с Россией",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/LrkAtH3dtTEgLQzwtDkoWYXeDWztUP6GhP67FGm0.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T16:33:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1267239": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/ru/article/1267239",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Путин считает Россию основным торгово-экономическим партнером Армении",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/1NVqx0zObvUFe9RcaIDGX4MgD8t5RXTYDXlV8FDy.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T16:39:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "18bac11e8e94"
+  },
+  "https://armenpress.am/ru/article/1267241": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/ru/article/1267241",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Кандидат в президенты ФФА Денис Джоркаефф встретился с представителями футбольного клуба «Пюник» и «GOALS Armenia»",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/5Xl0D9ydouZcihXDpaBw6vMhGw6SpQSafjm8SBXH.webp",
+    "rubric": "sports",
+    "date": "2026-12-02T16:51:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "9b7fe571518e"
+  },
   "https://civilnet.am/en/news/1015753": {
     "attempts": 2,
     "resumes": {
@@ -2862,6 +2993,28 @@
     "rubric": "politique",
     "date": "2026-12-02T12:43:05.000Z",
     "checkedAt": "2026-12-02T13:30:36.529Z",
+    "stub": true
+  },
+  "https://civilnet.am/hy/news/1015764": {
+    "url": "https://civilnet.am/hy/news/1015764",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "Թրամփի կողմից 907-րդ բանաձևի կասեցումը միտված է խաղաղության պայմանագրի կնքմանը. Վիգեն Հովսեփյան",
+    "image": "https://civilnet.am/storage/media/26/12/02/muUgE9JDCcTFYCmK.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:37:08.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://civilnet.am/hy/news/1015765": {
+    "url": "https://civilnet.am/hy/news/1015765",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "ԵՄ-ին անդամակցելու Հայաստանի ծրագրերը մարտահրավեր են Ռուսաստանի համար. Պուտինը՝ Փաշինյանին",
+    "image": "https://civilnet.am/storage/media/26/12/02/H0YAOFly1z6npcz9.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:44:28.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
   },
   "https://civilnet.am/ru/news/1015758": {
@@ -3568,6 +3721,85 @@
     "checkedAt": "2026-12-02T16:30:02.770Z",
     "stub": true
   },
+  "https://hy.armradio.am/archives/774329": {
+    "url": "https://hy.armradio.am/archives/774329",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Պուտինը Փաշինյանին առաջարկել է քննարկել Եվրամիությանը միանալու Հայաստանի ծրագրերը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/2063908236_0_188_3116_1941_768x0_80_0_0_de92e16bcb4b00b876aa38343950d11d.jpg-300x168.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:25:19.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://hy.armradio.am/archives/774337": {
+    "url": "https://hy.armradio.am/archives/774337",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Քիմ Քարդաշյանը գնել է «Տունս քաղցր ա» ֆիլմի ցուցադրության չվաճառված տոմսերը՝ ապահովելով անվճար մուտք",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/04/Kim-Kardashian_1-300x200.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T17:00:21.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://hy.armradio.am/archives/774339": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/774339",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Հայաստանի համար Ռուսաստանի հետ հարաբերությունները ռազմավարական ուղղություն են. Փաշինյան",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/71925_b-768x512.jpg",
+    "rubric": "politique",
+    "date": "2026-12-02T17:04:11.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "f75bdc4c91f6"
+  },
+  "https://med.news.am/en/news/43268": {
+    "url": "https://med.news.am/en/news/43268",
+    "lang": "en",
+    "source": "newsam",
+    "title": "An electrical spark between cells: a new mechanism behind heart function revealed",
+    "image": "https://med.news.am/static/news/b/2026/10/42115.jpg",
+    "rubric": "societe",
+    "date": "2026-12-02T04:46:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43270": {
+    "url": "https://med.news.am/en/news/43270",
+    "lang": "en",
+    "source": "newsam",
+    "title": "NatComms: lonely people live 4–6 fewer years free of mental disorders",
+    "image": "https://med.news.am/storage/media/26/12/02/4Gf8BAE9n4LnGeSM.webp",
+    "rubric": "societe",
+    "date": "2026-12-02T08:33:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43271": {
+    "url": "https://med.news.am/en/news/43271",
+    "lang": "en",
+    "source": "newsam",
+    "title": "PLOS One: Xanthan gum alters the colonic microbiota",
+    "image": "https://med.news.am/storage/media/26/12/02/bUNNPf7kdLGuvBFV.webp",
+    "rubric": "societe",
+    "date": "2026-12-02T10:17:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43272": {
+    "url": "https://med.news.am/en/news/43272",
+    "lang": "en",
+    "source": "newsam",
+    "title": "FMCH: 100 grams of fast food a day increases heart disease risk by 14%",
+    "image": "https://med.news.am/storage/media/26/12/02/EDN6os2TS5CRIgEX.webp",
+    "rubric": "societe",
+    "date": "2026-12-02T12:41:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
   "https://med.news.am/hy/news/43268": {
     "attempts": 2,
     "resumes": {
@@ -3638,6 +3870,17 @@
     "rubric": "societe",
     "date": "2026-12-02T14:32:00.000Z",
     "checkedAt": "2026-12-02T15:30:44.699Z",
+    "stub": true
+  },
+  "https://med.news.am/hy/news/43274": {
+    "url": "https://med.news.am/hy/news/43274",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Օրգանների շուրջը կուտակված ճարպը կարող է հուշել վտանգավոր հիվանդությունների ռիսկի մասին․ գիտնականներն ԱԲ-ին սովորեցրել են վերլուծել ՀՏ պատկերները",
+    "image": "https://med.news.am/storage/media/26/12/02/axoFwE1svnv9rAZ7.webp",
+    "rubric": "societe",
+    "date": "2026-12-02T16:19:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
   },
   "https://med.news.am/hy/news/43278": {
@@ -3742,7 +3985,7 @@
     "image": "https://med.news.am/storage/media/26/12/02/axoFwE1svnv9rAZ7.webp",
     "rubric": "societe",
     "date": "2026-12-02T16:19:00.000Z",
-    "checkedAt": "2026-12-02T16:30:02.770Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
     "hash": "4f25cb788c41"
   },
   "https://news.am/en/news/1078484": {
@@ -5311,6 +5554,41 @@
     "hash": "7efbcd5cfa19",
     "geminiAt": "2026-12-02T16:30:02.770Z"
   },
+  "https://news.am/hy/news/1078663": {
+    "url": "https://news.am/hy/news/1078663",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գերմանիայի իշխանություններն առաջարկել են արտաքսել աշխատանք չփնտրող՝ ԵՄ անօթևան քաղաքացիներին",
+    "image": "https://news.am/storage/media/26/12/02/u9bVrEFRZRDef9Hd.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:37:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078664": {
+    "url": "https://news.am/hy/news/1078664",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իրանը բողոք է հայտնել Բոսնիա և Հերցեգովինային՝ չորս դիվանագետների արտաքսման կապակցությամբ",
+    "image": "https://news.am/storage/media/26/11/10/ifzUj2iYE7VTHxkg.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:52:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078665": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1078665",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թուրքիայից Ռուսաստան բեռների անցումը դադարեցվել է. սահմանին հարյուրավոր բեռնատարներ են կուտակվել",
+    "image": "https://news.am/storage/media/26/12/02/e1jxHDbFz9UZeJHN.webp",
+    "rubric": "economie",
+    "date": "2026-12-02T17:08:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "abfe375a47ee"
+  },
   "https://news.am/hy/news/1078668": {
     "url": "https://news.am/hy/news/1078668",
     "lang": "hy",
@@ -5355,6 +5633,39 @@
     "rubric": "politique",
     "date": "2026-12-02T16:21:16.000Z",
     "checkedAt": "2026-12-02T16:30:02.770Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078690": {
+    "url": "https://news.am/hy/news/1078690",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Փաշինյանը՝ Պուտինին. Ռուսաստանի հետ հարաբերությունները Հայաստանի համար մնում են ռազմավարական ուղղություն",
+    "image": "https://news.am/storage/media/26/11/30/ABLU6YJwrQeVuqft.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:32:39.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078696": {
+    "url": "https://news.am/hy/news/1078696",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ադրբեջանին Իրանի դեմ են զինում. Ստեփան Դանիելյան",
+    "image": "https://news.am/storage/media/26/12/02/dcmsWhqToFI3PRA3.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:46:12.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078698": {
+    "url": "https://news.am/hy/news/1078698",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՀԱՊԿ երկրներն ընտրությունների պաշտպանության և քաղաքացիական ինքնաթիռների դեմ ՌԷՊ-ի արգելքի հանձնարարականներ են ընդունել",
+    "image": "https://news.am/storage/media/26/12/02/kcej9b2n3DkTqdk7.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:48:58.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
   },
   "https://news.am/ru/news/1078490": {
@@ -6432,6 +6743,43 @@
     "checkedAt": "2026-12-02T16:30:02.770Z",
     "hash": "0cfe595cca9e"
   },
+  "https://news.am/ru/news/1078663": {
+    "url": "https://news.am/ru/news/1078663",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Власти Германии предложили высылать бездомных граждан ЕС, не ищущих работу",
+    "image": "https://news.am/storage/media/26/12/02/u9bVrEFRZRDef9Hd.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:37:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078664": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1078664",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Иран выразил протест Боснии и Герцеговине из-за высылки четырёх дипломатов",
+    "image": "https://news.am/storage/media/26/11/10/ifzUj2iYE7VTHxkg.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:52:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "cee973eb91de"
+  },
+  "https://news.am/ru/news/1078665": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1078665",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Из Турции в Россию перестали пропускать грузы: на границе скопились сотни фур",
+    "image": "https://news.am/storage/media/26/12/02/e1jxHDbFz9UZeJHN.webp",
+    "rubric": "economie",
+    "date": "2026-12-02T17:08:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "c7f2332f957e"
+  },
   "https://news.am/ru/news/1078668": {
     "url": "https://news.am/ru/news/1078668",
     "lang": "ru",
@@ -6476,6 +6824,39 @@
     "rubric": "politique",
     "date": "2026-12-02T16:21:16.000Z",
     "checkedAt": "2026-12-02T16:30:02.770Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078690": {
+    "url": "https://news.am/ru/news/1078690",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Пашинян - Путину: Отношения с Россией остаются для Армении стратегическим направлением",
+    "image": "https://news.am/storage/media/26/11/30/ABLU6YJwrQeVuqft.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:32:39.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078696": {
+    "url": "https://news.am/ru/news/1078696",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Политолог: Азербайджан вооружают против Ирана",
+    "image": "https://news.am/storage/media/26/12/02/dcmsWhqToFI3PRA3.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:46:12.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078698": {
+    "url": "https://news.am/ru/news/1078698",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Страны ОДКБ приняли рекомендации по защите выборов и запрету применения РЭБ против гражданских самолетов",
+    "image": "https://news.am/storage/media/26/12/02/kcej9b2n3DkTqdk7.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:48:58.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
   },
   "https://ru.armradio.am/2026/12/02/%d0%b2%d0%b0%d1%80%d0%b4%d0%b0%d0%b2%d0%b0%d1%80-%d0%b8-%d1%82%d1%80%d0%b0%d0%b4%d0%b8%d1%86%d0%b8%d1%8f-%d0%b2%d0%b8%d0%bd%d0%be%d0%b4%d0%b5%d0%bb%d0%b8%d1%8f-%d0%b2-%d0%b0%d1%80%d0%b5%d0%bd%d0%b8/": {
@@ -6847,6 +7228,30 @@
     "hash": "9061216df0e9",
     "geminiAt": "2026-12-02T15:30:44.699Z"
   },
+  "https://soyarmenio.com/comision-europea-adhesion-chipre-schengen/": {
+    "url": "https://soyarmenio.com/comision-europea-adhesion-chipre-schengen/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "La Comisión Europea avala la adhesión de Chipre al espacio Schengen tras cumplir los requisitos técnicos",
+    "image": "https://soyarmenio.com/wp-content/uploads/Chipre-1.jpeg",
+    "rubric": "monde",
+    "date": "2026-12-02T16:30:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://soyarmenio.com/estados-unidos-lobos-grises-organizacion-terrorista/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://soyarmenio.com/estados-unidos-lobos-grises-organizacion-terrorista/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Tribunal federal de Estados Unidos ratifica que los Lobos Grises de Turquía califican como organización terrorista",
+    "image": "https://soyarmenio.com/wp-content/uploads/bozkurtlar-lobos-grises-550x330.jpg",
+    "rubric": "monde",
+    "date": "2026-12-02T17:00:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "ec9a7ba7e385"
+  },
   "https://soyarmenio.com/financiacion-estatal-ciencia-armenia-2020-2025/": {
     "attempts": 1,
     "resumes": {
@@ -6916,9 +7321,9 @@
     "source": "soyarmenio",
     "title": "En Armenia gastan unos 105 millones de dólares en servicios digitales extranjeros en nueve meses de 2026",
     "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-servicios-digitales-768x432.jpg",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-02T15:30:00.000Z",
-    "checkedAt": "2026-12-02T16:30:02.770Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
     "hash": "5df1176ad3da"
   },
   "https://soyarmenio.com/mkrtich-malkhasyan-director-hayfilm-armenia/": {
@@ -7245,6 +7650,19 @@
     "date": "2026-12-02T16:20:00.000Z",
     "checkedAt": "2026-12-02T16:30:02.770Z",
     "hash": "2d97f9b52a64"
+  },
+  "https://sport.news.am/arm/news/170636/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/170636/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Մադրիդի «Ռեալի» մեկնարկային կազմը",
+    "image": "https://sport.news.am/static/news/s/2026/12/170636.jpg",
+    "rubric": "sports",
+    "date": "2026-12-02T17:29:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "98e89e195246"
   },
   "https://sport.news.am/eng/news/170618/": {
     "attempts": 1,
@@ -7792,6 +8210,30 @@
     "hash": "e30fda16ab2d",
     "geminiAt": "2026-12-02T16:30:02.770Z"
   },
+  "https://style.news.am/arm/news/117418/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://style.news.am/arm/news/117418/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "1,2 միլիոն դոլար արժողությամբ ժամացույց՝ ադամանդներով և շափյուղե պատյանով․ Hublot-ն ու Ջեֆ Կունսը ժամանակը վերածել են արվեստի գործի",
+    "image": "https://style.news.am/static/news/s/2026/12/117418.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T17:30:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "97a53427cf16"
+  },
+  "https://style.news.am/arm/news/117419/": {
+    "url": "https://style.news.am/arm/news/117419/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "543 հազար դոլար արժողությամբ կոնյակ՝ 100 տարի շարունակ տուն առաքմամբ․ Louis XIII-ը չորս սերնդի համար շքեղ ժառանգություն է առաջարկում",
+    "image": "https://style.news.am/static/news/s/2026/12/117419.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T17:14:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
   "https://style.news.am/arm/news/117422/": {
     "url": "https://style.news.am/arm/news/117422/",
     "lang": "hy",
@@ -7975,6 +8417,30 @@
     "checkedAt": "2026-12-02T16:30:02.770Z",
     "hash": "812fc40341cb",
     "geminiAt": "2026-12-02T16:30:02.770Z"
+  },
+  "https://style.news.am/eng/news/117418/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://style.news.am/eng/news/117418/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "A $1.2 Million Sapphire Watch Set with Diamonds: Hublot and Jeff Koons Turn Time into a Work of Art",
+    "image": "https://style.news.am/static/news/s/2026/12/117418.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T17:30:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "df7a53e8f12f"
+  },
+  "https://style.news.am/eng/news/117419/": {
+    "url": "https://style.news.am/eng/news/117419/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "$543,000 Cognac Delivered to Your Door Every Year for 100 Years: Louis XIII Creates a Luxury Legacy for Four Generations",
+    "image": "https://style.news.am/static/news/s/2026/12/117419.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T17:14:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
   },
   "https://style.news.am/eng/news/117422/": {
     "url": "https://style.news.am/eng/news/117422/",
@@ -8193,6 +8659,30 @@
     "hash": "efe2f60fb53c",
     "geminiAt": "2026-12-02T16:30:02.770Z"
   },
+  "https://style.news.am/rus/news/117418/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://style.news.am/rus/news/117418/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Часы за $1,2 млн с бриллиантами и корпусом из сапфира: Hublot и Джефф Кунс превратили время в произведение искусства",
+    "image": "https://style.news.am/static/news/s/2026/12/117418.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T17:30:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "hash": "f543fed164bd"
+  },
+  "https://style.news.am/rus/news/117419/": {
+    "url": "https://style.news.am/rus/news/117419/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Коньяк за $543 тысячи с доставкой на дом в течение 100 лет: Louis XIII придумал роскошное наследство для четырех поколений",
+    "image": "https://style.news.am/static/news/s/2026/12/117419.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T17:14:00.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
   "https://style.news.am/rus/news/117422/": {
     "url": "https://style.news.am/rus/news/117422/",
     "lang": "ru",
@@ -8241,7 +8731,7 @@
     "lastCallAt": "2026-12-02T08:30:00.970Z"
   },
   "https://www.armenews.com/concert-de-noel-a-leglise-evangelique-dissy-les-moulineaux-le-5-decembre/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.armenews.com/concert-de-noel-a-leglise-evangelique-dissy-les-moulineaux-le-5-decembre/",
     "lang": "fr",
@@ -8250,7 +8740,7 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/12/Capture.jpg",
     "rubric": "culture",
     "date": "2026-12-02T16:12:10.000Z",
-    "checkedAt": "2026-12-02T16:30:02.770Z"
+    "checkedAt": "2026-12-02T17:31:42.065Z"
   },
   "https://www.armenews.com/davit-chaloyan-armenie-simpose-sur-un-azerbaidjanais-en-demi-finale-se-qualifie-pour-la-finale-de-la-coupe-du-monde-de-boxe/": {
     "attempts": 1,
@@ -8402,6 +8892,18 @@
     "hash": "58b5aaccb57e",
     "lastCallAt": "2026-12-02T08:30:00.970Z"
   },
+  "https://www.armenews.com/le-premier-ministre-armenien-dit-a-poutine-vouloir-surmonter-les-divergences/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://www.armenews.com/le-premier-ministre-armenien-dit-a-poutine-vouloir-surmonter-les-divergences/",
+    "lang": "fr",
+    "source": "armenews",
+    "title": "Le Premier ministre arménien dit à Poutine vouloir surmonter les « divergences »",
+    "image": "https://www.armenews.com/wp-content/uploads/2026/12/Capture-decran-2026-12-02-a-18.04.43.png",
+    "rubric": "politique",
+    "date": "2026-12-02T17:05:58.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z"
+  },
   "https://www.armenews.com/linter-milan-se-qualifie-pour-les-quarts-de-finale-de-la-coupe-ditalie-par-un-but-de-benjamin-pavard-sur-une-passe-decisive-dhenrikh-mkhitaryan/": {
     "attempts": 1,
     "resumes": {
@@ -8515,6 +9017,17 @@
     "rubric": "politique",
     "date": "2026-12-02T07:31:33.000Z",
     "checkedAt": "2026-12-02T10:30:33.351Z"
+  },
+  "https://www.armenews.com/vladimir-poutine-a-pachinian-les-projets-dadhesion-de-larmenie-a-lue-representent-un-defi-pour-la-russie/": {
+    "url": "https://www.armenews.com/vladimir-poutine-a-pachinian-les-projets-dadhesion-de-larmenie-a-lue-representent-un-defi-pour-la-russie/",
+    "lang": "fr",
+    "source": "armenews",
+    "title": "Vladimir Poutine à Pachinian : Les projets d’adhésion de l’Arménie à l’UE représentent un défi pour la Russie",
+    "image": "https://www.armenews.com/wp-content/uploads/2026/12/Caricature-2010-1-Alliance-militaire-Russie-Armenie-Copie-11-Copie-Copie-Copie-scaled.jpg",
+    "rubric": "politique",
+    "date": "2026-12-02T17:03:23.000Z",
+    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
   },
   "https://www.diarioarmenia.org.ar/la-unesco-incorporo-la-tradicion-vitivinicola-de-areni-armenia-al-patrimonio-cultural-inmaterial-de-la-humanidad/": {
     "attempts": 1,
