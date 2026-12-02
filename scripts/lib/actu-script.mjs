@@ -11,8 +11,8 @@ export const RATE = { fr: 17.9, ru: 14.8, hy: 15.5 }
 const DEFAULT_RATE = 15.5
 export const MIN_S = 35
 export const MAX_S = 75
-const MAX_EYEBROW = 28
-const MAX_TITLE = 60
+export const MAX_EYEBROW = 28
+export const MAX_TITLE = 60
 export const MAX_QUOTE = 140
 
 export const LANG_NAME = { fr: 'français', de: 'allemand', it: 'italien', en: 'anglais', es: 'espagnol', hy: 'arménien', ru: 'russe' }

@@ -40,7 +40,8 @@
     "jeux:sync": "node scripts/jeux-sync.mjs",
     "resumes:probe": "node scripts/article-resumes-probe.mjs",
     "culture:short-images": "node scripts/culture-short-images.mjs",
-    "actu:publish": "node scripts/actu-publish.mjs"
+    "actu:publish": "node scripts/actu-publish.mjs",
+    "actu:langs": "node scripts/actu-langs.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

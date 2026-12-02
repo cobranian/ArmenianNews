@@ -6,6 +6,9 @@
 //   npm run actu:publish -- --date 2026-12-02 --lang fr --only clé1,clé2,clé3 [--dry]
 //   npm run actu:publish -- remove 2026-12-02/clé-fr [--dry]
 //
+// En français, une publication réussie lance d'elle-même les six autres langues (scripts/actu-langs.mjs :
+// traduction du texte validé, voix, rendu, publication) ; --no-translate s'en abstient.
+//
 // L'adresse publique du bucket vient de ACTU_VIDEO_BASE (.env), ex. https://pub-<id>.r2.dev.
 import { spawnSync } from 'node:child_process'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
@@ -125,6 +128,13 @@ async function main(argv) {
   writeManifest(manifest, dry)
   for (const v of removed) for (const k of r2Keys(v)) del(k, dry)
   console.log(`✓ ${plan.entries.length} vidéo(s) publiée(s), ${removed.length} purgée(s) — pousser src/data/actu-videos.json`)
+
+  // Validées en français = à traduire (décision de Nareg, 3 déc. 2026). Un échec ici ne défait pas la publication fr.
+  if (lang === 'fr' && !dry && !argv.includes('--no-translate')) {
+    const keys = plan.entries.map(e => e.id.slice(date.length + 1, -'-fr'.length))
+    const r = spawnSync(process.execPath, [path.join(root, 'scripts/actu-langs.mjs'), '--date', date, '--only', keys.join(',')], { stdio: 'inherit', cwd: root })
+    if (r.status !== 0) console.log('✗ actu-publish : autres langues incomplètes — reprendre par npm run actu:langs (mêmes --date et --only)')
+  }
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
