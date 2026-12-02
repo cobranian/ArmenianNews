@@ -33,8 +33,12 @@
     "stub": true
   },
   "https://armenieinfo.tv/armeniens-passeurs-sans-passe-droit/": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "fr": "L'article analyse l'histoire arménienne comme une expérience de médiation entre cultures, de la Perse du XVIIe siècle à la diaspora actuelle. Il souligne que cette capacité de « passage » profite à la société française via des juristes, associations et institutions comme le Collectif VAN ou la Fondation Hrant Dink. Le texte critique l'instrumentalisation politique de la mémoire du génocide, les hiérarchies entre immigrations et les violences intrafamiliales tuées par la réputation. Il plaide pour une transmission qui libère la parole des victimes et permet aux minorités d'habiter la France sans s'amputer.",
+      "de": "Der Artikel analysiert die armenische Geschichte als Vermittlungserfahrung zwischen Kulturen, vom persischen Neudschulfa des 17. Jahrhunderts bis zur heutigen Diaspora. Diese „Passage“-Fähigkeit nützt der französischen Gesellschaft durch Juristen, Verbände und Institutionen wie das Collectif VAN oder die Hrant-Dink-Stiftung. Der Text kritisiert die politische Instrumentalisierung des Völkermord-Gedenkens, Hierarchien zwischen Einwanderungsgruppen und häusliche Gewalt, die durch Rufschutz verschwiegen wird. Er plädiert für eine Weitergabe, die Opfern Sprache gibt und Minderheiten ermöglicht, in Frankreich zu leben, ohne sich aufzugeben.",
+      "it": "L'articolo analizza la storia armena come esperienza di mediazione tra culture, dalla Persia del XVII secolo alla diaspora odierna. Questa capacità di «passaggio» giova alla società francese tramite giuristi, associazioni e istituzioni come il Collectif VAN o la Fondazione Hrant Dink. Il testo critica la strumentalizzazione politica della memoria del genocidio, le gerarchie tra immigrazioni e le violenze intrafamiliari taciute per reputazione. Auspica una trasmissione che liberi la parola delle vittime e permetta alle minoranze di abitare la Francia senza mutilarsi."
+    },
     "url": "https://armenieinfo.tv/armeniens-passeurs-sans-passe-droit/",
     "lang": "fr",
     "source": "armenieinfotv",
@@ -42,9 +46,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/Sans-titre.png",
     "rubric": "diaspora",
     "date": "2026-11-16T17:00:00.000Z",
-    "checkedAt": "2026-12-02T13:30:36.529Z",
+    "checkedAt": "2026-12-02T14:31:15.389Z",
     "hash": "bb4f47c0d58e",
-    "lastCallAt": "2026-12-02T13:30:36.529Z"
+    "lastCallAt": "2026-12-02T14:31:15.389Z"
   },
   "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-11-16/": {
     "attempts": 1,
@@ -84,7 +88,7 @@
     "trAttempts": 1
   },
   "https://armenieinfo.tv/marta-kos-les-etats-membres-de-lue-decideront-de-la-candidature-de-larmenie/": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {
       "de": "EU-Erweiterungskommissarin Marta Kos erklärte am 16. November in Brüssel, dass die armenische Regierung über einen formellen EU-Beitrittsantrag entscheide, die Mitgliedstaaten anschließend über den Kandidatenstatus. Sie kommentierte nicht den von Premierminister Nikol Pashinyan am 3. November genannten Zeitrahmen 2027-2028. Im März 2025 verabschiedete Armenien ein Gesetz zum Start eines Beitrittsprozesses, ohne formellen Antrag zu stellen. Kos bestätigte, dass die EU die demokratische Lage beobachtet, auch nach dem Tod von Arsen Gevorgyan am 10. November im Gefängnis Nubarashen, ohne sich zu diesem Fall zu äußern. Im Oktober führte die EU vorübergehende Handelsmaßnahmen ein, die Zölle auf rund 80 % der armenischen Exporte für zwei Jahre aussetzen, als Reaktion auf russischen Druck.",
       "it": "La commissaria europea all'Allargamento Marta Kos ha dichiarato il 16 novembre a Bruxelles che spetta al governo armeno decidere se presentare domanda d'adesione all'UE, e agli Stati membri decidere il seguito. Non ha commentato la tempistica 2027-2028 indicata dal premier Nikol Pashinyan il 3 novembre. A marzo 2025 l'Armenia ha adottato una legge che avvia un processo d'adesione senza richiesta formale di status di candidato. Kos ha confermato che l'UE monitora la situazione democratica, anche dopo la morte in carcere di Arsen Gevorgyan il 10 novembre a Nubarashen, senza pronunciarsi sul caso. A ottobre l'UE ha introdotto misure commerciali temporanee che sospendono i dazi sull'80% delle esportazioni armene per due anni, in risposta alla coercizione russa."
@@ -96,9 +100,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/visual-course-memoire-marseille-4.jpg",
     "rubric": "politique",
     "date": "2026-11-16T13:00:17.000Z",
-    "checkedAt": "2026-12-02T13:30:36.529Z",
+    "checkedAt": "2026-12-02T14:31:15.389Z",
     "hash": "b689d1ba76d2",
-    "lastCallAt": "2026-12-02T13:30:36.529Z"
+    "lastCallAt": "2026-12-02T14:31:15.389Z"
   },
   "https://armenpress.am/es/article/1265709": {
     "url": "https://armenpress.am/es/article/1265709",
