@@ -947,6 +947,17 @@
     "hash": "36c4c5635e2f",
     "lastCallAt": "2026-11-29T11:29:45.267Z"
   },
+  "https://med.news.am/en/news/43251": {
+    "url": "https://med.news.am/en/news/43251",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Scientists find a way to block the growth mechanism of one of the most aggressive brain tumors",
+    "image": "https://med.news.am/static/news/b/2022/06/31831.jpg",
+    "rubric": "societe",
+    "date": "2026-11-29T18:45:00.000Z",
+    "checkedAt": "2026-12-02T01:37:27.680Z",
+    "stub": true
+  },
   "https://med.news.am/hy/news/43244": {
     "attempts": 1,
     "resumes": {},
@@ -4314,7 +4325,9 @@
   "https://www.armenews.com/concert-caritatif-pour-lenfance-le-18-decembre-a-toulouse/": {
     "attempts": 1,
     "resumes": {
-      "fr": "Le 18 décembre 2026 à 19h, la Halle aux Grains de Toulouse accueille la 30e édition du Concert pour l'Enfance organisé par l'Amicale des Arméniens de Toulouse et Midi-Pyrénées. Trois formations se produiront : le Trio Arménia (Jean-Marc Phillips-Varjabedian, Xavier Phillips, Vahan Mardirossian), Dan Gharibian avec Benoît Convert et Antoine Girard, puis le Trio Rémi Panossian. Les bénéfices soutiennent la Maison des Droits des Enfants et des Jeunes à Toulouse et l'établissement PYUNIK à Erevan via Solidarité Protestante France Arménie."
+      "fr": "Le 18 décembre 2026 à 19h, la Halle aux Grains de Toulouse accueille la 30e édition du Concert pour l'Enfance organisé par l'Amicale des Arméniens de Toulouse et Midi-Pyrénées. Trois formations se produiront : le Trio Arménia (Jean-Marc Phillips-Varjabedian, Xavier Phillips, Vahan Mardirossian), Dan Gharibian avec Benoît Convert et Antoine Girard, puis le Trio Rémi Panossian. Les bénéfices soutiennent la Maison des Droits des Enfants et des Jeunes à Toulouse et l'établissement PYUNIK à Erevan via Solidarité Protestante France Arménie.",
+      "de": "Am 18. Dezember 2026 um 19:00 Uhr findet in der Kornhalle von Toulouse die 30. Ausgabe des Konzerts für die Kindheit statt, organisiert von der Vereinigung der Armenier von Toulouse und Midi-Pyrénées. Drei Ensembles treten auf: das Trio Armenia (Jean-Marc Phillips-Varjabedian, Xavier Phillips, Vahan Mardirossian), Dan Gharibian mit Benoît Convert und Antoine Girard sowie das Trio Rémi Panossian. Der Erlös kommt dem Haus der Kinder- und Jugendrechte in Toulouse sowie der Einrichtung PYUNIK in Eriwan über die Protestantische Solidarität Frankreich-Armenien zugute.",
+      "it": "Il 18 dicembre 2026 alle ore 19, la Sala del Grano di Tolosa ospita la 30ª edizione del Concerto per l'Infanzia, organizzata dall'Associazione degli Armeni di Tolosa e Midi-Pyrénées. Si esibiranno tre gruppi: il Trio Armenia (Jean-Marc Phillips-Varjabedian, Xavier Phillips, Vahan Mardirossian), Dan Gharibian con Benoît Convert e Antoine Girard, e infine il Trio Rémi Panossian. I proventi sosterranno la Casa dei Diritti dei Bambini e dei Giovani di Tolosa e la struttura PYUNIK a Erevan tramite l'associazione Solidarietà Protestante Francia-Armenia."
     },
     "url": "https://www.armenews.com/concert-caritatif-pour-lenfance-le-18-decembre-a-toulouse/",
     "lang": "fr",
@@ -4325,7 +4338,8 @@
     "date": "2026-11-29T07:30:29.000Z",
     "checkedAt": "2026-11-29T08:30:33.352Z",
     "hash": "11b6b86b78be",
-    "lastCallAt": "2026-11-29T08:30:33.352Z"
+    "lastCallAt": "2026-12-02T01:37:27.680Z",
+    "trAttempts": 1
   },
   "https://www.armenews.com/decrypatge-larmenie-face-a-un-casse-tete-constitutionnel-par-hakob-badalyan/": {
     "attempts": 1,

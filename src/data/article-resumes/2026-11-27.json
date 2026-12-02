@@ -1322,7 +1322,9 @@
   "https://courrier.am/la-journee-internationale-des-professeurs-de-francais-2026-erevan-le-gout-du-sport-en-francais": {
     "attempts": 1,
     "resumes": {
-      "fr": "Le 19 novembre, l'Université d'État d'Erevan a accueilli la 8e Journée internationale des professeurs de français sur le thème « Le goût du sport en français, jouons collectif ! ». Ateliers ludo-pédagogiques et activités sportives collectives ont rythmé l'événement organisé par l'Association des professeurs de français avec l'appui de l'Alliance française, la Fondation KASA, le Lycée français, l'Institut français et des bénévoles. L'ambassadeur Florian Escudié a salué le rôle des 58 000 apprenants et 194 classes bilingues, tout en alertant sur la perte de 2 000 élèves en un an et la pénurie d'enseignants. Cette édition fait écho aux Jeux de la Francophonie 2027 qu'Erevan accueillera du 23 juillet au 1er août."
+      "fr": "Le 19 novembre, l'Université d'État d'Erevan a accueilli la 8e Journée internationale des professeurs de français sur le thème « Le goût du sport en français, jouons collectif ! ». Ateliers ludo-pédagogiques et activités sportives collectives ont rythmé l'événement organisé par l'Association des professeurs de français avec l'appui de l'Alliance française, la Fondation KASA, le Lycée français, l'Institut français et des bénévoles. L'ambassadeur Florian Escudié a salué le rôle des 58 000 apprenants et 194 classes bilingues, tout en alertant sur la perte de 2 000 élèves en un an et la pénurie d'enseignants. Cette édition fait écho aux Jeux de la Francophonie 2027 qu'Erevan accueillera du 23 juillet au 1er août.",
+      "de": "Am 19. November richtete die Staatliche Universität Jerewan den 8. Internationalen Tag der Französischlehrer zum Thema „Freude am Sport auf Französisch: Spielen wir als Team!“ aus. Spielerisch-pädagogische Workshops und gemeinsame Sportaktivitäten prägten das Event, organisiert vom Verband der Französischlehrer mit Hilfe der Französischen Allianz, der KASA-Stiftung, des Französischen Gymnasiums, des Französischen Instituts und Freiwilliger. Botschafter Florian Escudié würdigte die 58.000 Lernenden und 194 bilingualen Klassen, warnte aber vor dem Verlust von 2.000 Schülern in einem Jahr und Lehrermangel. Die Ausgabe knüpft an die Spiele der Frankophonie an, die Jerewan vom 23. Juli bis 1. August 2027 ausrichtet.",
+      "it": "Il 19 novembre, l'Università Statale di Erevan ha ospitato l'8ª Giornata internazionale dei professori di francese sul tema «Il gusto dello sport in francese, giochiamo di squadra!». Laboratori ludo-pedagogici e attività sportive hanno scandito l'evento organizzato dall'Associazione dei professori di francese con il supporto dell'Alleanza francese, della Fondazione KASA, del Liceo francese, dell'Istituto francese e di volontari. L'ambasciatore Florian Escudié ha lodato i 58.000 studenti e le 194 classi bilingui, allertando sulla perdita di 2.000 allievi in un anno e sulla carenza di docenti. L'edizione richiama i Giochi della Francofonia 2027 che Erevan ospiterà dal 23 luglio al 1° agosto."
     },
     "url": "https://courrier.am/la-journee-internationale-des-professeurs-de-francais-2026-erevan-le-gout-du-sport-en-francais",
     "lang": "fr",
@@ -1333,7 +1335,8 @@
     "date": "2026-11-27T10:11:00.000Z",
     "checkedAt": "2026-11-28T23:29:28.030Z",
     "hash": "d5b04f00fa3e",
-    "lastCallAt": "2026-11-28T23:29:28.030Z"
+    "lastCallAt": "2026-12-02T01:37:27.680Z",
+    "trAttempts": 1
   },
   "https://courrier.am/larmenie-et-les-emirats-arabes-unis-prevoient-un-accord-sur-lechange-dexperiences-gouvernementales": {
     "attempts": 1,
@@ -2823,5 +2826,16 @@
     "checkedAt": "2026-11-28T20:30:47.186Z",
     "hash": "174550293009",
     "lastCallAt": "2026-11-28T20:30:47.186Z"
+  },
+  "https://www.thecaliforniacourier.com/simonyan-faces-backlash-from-armenians-leaving-karabakh/": {
+    "url": "https://www.thecaliforniacourier.com/simonyan-faces-backlash-from-armenians-leaving-karabakh/",
+    "lang": "en",
+    "source": "californiacourier",
+    "title": "Simonyan Faces Backlash from Armenians Leaving Karabakh",
+    "image": "/cc/d59d211395944580.webp",
+    "rubric": "politique",
+    "date": "2026-11-27T20:11:44.000Z",
+    "checkedAt": "2026-12-02T01:37:27.680Z",
+    "stub": true
   }
 }
