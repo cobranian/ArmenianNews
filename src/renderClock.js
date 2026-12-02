@@ -25,7 +25,14 @@ const prerender = typeof window !== 'undefined' ? window.__PRERENDER__ : undefin
 export const PRERENDERING = prerender != null
 
 // Vrai quand la racine arrive avec du HTML cuit : main.jsx hydrate.
-export const HYDRATING = !PRERENDERING && !!root?.hasChildNodes()
+//
+// Ces trois valeurs (HYDRATING, RENDER_NOW, RENDER_TZ) décrivent le PREMIER
+// rendu de la racine montée. Le premier document les tient du HTML cuit ; une
+// page atteinte par la navigation sans rechargement est montée par createRoot,
+// sans hydratation : src/mountApp.js appelle alors freshMount() juste avant, et
+// ce nouveau premier rendu lit le vrai thème et l'heure réelle. `export let` :
+// les modules qui les importent voient la valeur courante (liaison vivante).
+export let HYDRATING = !PRERENDERING && !!root?.hasChildNodes()
 
 function bakedNow() {
   if (PRERENDERING) return prerender.now
@@ -34,9 +41,9 @@ function bakedNow() {
 }
 
 // L'heure du premier rendu : celle du prérendu si la page en vient, sinon
-// maintenant. Lue UNE fois au chargement, pour que tous les composants rendent
-// le même instant.
-export const RENDER_NOW = bakedNow() ?? Date.now()
+// maintenant. Fixée UNE fois par montage (freshMount), pour que tous les
+// composants rendent le même instant.
+export let RENDER_NOW = bakedNow() ?? Date.now()
 
 // Le fuseau du premier rendu (minutes, au sens de getTimezoneOffset) : celui
 // du prérendu, inscrit en data-tz — l'agenda y lit ses heures murales
@@ -46,7 +53,14 @@ function bakedTz() {
   const n = Number(root?.dataset.tz)
   return HYDRATING && root?.dataset.tz !== undefined && Number.isFinite(n) ? n : undefined
 }
-export const RENDER_TZ = bakedTz()
+export let RENDER_TZ = bakedTz()
+
+// Une racine montée côté client, sans HTML cuit à reprendre.
+export function freshMount() {
+  HYDRATING = false
+  RENDER_NOW = Date.now()
+  RENDER_TZ = undefined
+}
 
 // Faut-il, au montage, passer à l'heure réelle ? Jamais pendant le prérendu :
 // le HTML cuit doit rester celui du premier rendu.

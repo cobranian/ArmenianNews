@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-02",
+  "lang": "es",
+  "generatedAt": "2026-12-02T03:30:15.420Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las noticias más relevantes de hoy en Armenia y la región.",
+  "topics": [
+    {
+      "title": "Trump levanta restricciones a la ayuda militar a Azerbaiyán",
+      "text": "El presidente estadounidense Donald Trump ha levantado indefinidamente la Sección 907, lo que permite la venta de armamento avanzado de EE. UU. a Azerbaiyán, celebrado por el presidente Ilham Aliyev. Esta decisión modifica la política de ayuda militar en la región del Cáucaso.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/trump-declara-fin-conflicto-armenia-azerbaiyan/",
+          "title": "Trump declara el fin del conflicto entre Armenia y Azerbaiyán y levanta indefinidamente la Sección 907"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/donald-trump-levanto-las-restricciones-a-la-ayuda-militar-a-azerbaiyan-y-aliyev-celebro-que-podra-comprar-armamento-avanzado-de-estados-unidos/",
+          "title": "Donald Trump levantó las restricciones a la ayuda militar a Azerbaiyán y Aliyev celebró que podrá comprar armamento avanzado de Estados Unidos"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/anca-plan-trump-seccion-907-azerbaiyan/",
+          "title": "ANCA condena el plan de Trump para levantar de forma permanente la Sección 907 a Azerbaiyán"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/trump-documentos-usaid-nagorno-karabaj-armenia/",
+          "title": "Administración Trump publica archivos internos de USAID con menciones a Armenia y Nagorno-Karabaj"
+        }
+      ]
+    },
+    {
+      "title": "Armenia y Azerbaiyán: tensiones sobre el complejo de David Gareji",
+      "text": "El presidente georgiano Irakli Kobakhidze ha admitido desacuerdos con Azerbaiyán respecto al complejo histórico de David Gareji, un punto de fricción entre los dos países vecinos.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/desacuerdos-azerbaiyan-georgia-david-gareji/",
+          "title": "Kobakhidze admite desacuerdos de Georgia con Azerbaiyán sobre el complejo David Gareji"
+        }
+      ]
+    },
+    {
+      "title": "Primer grupo de trabajo de Turismo e Infraestructuras Regionales",
+      "text": "Se celebró la primera reunión del grupo de trabajo del programa Turismo e Infraestructuras Regionales de Armenia, impulsando la cooperación regional y el desarrollo de proyectos conjuntos.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267119",
+          "title": "Se celebró la primera reunión del grupo de trabajo del programa Turismo e Infraestructuras Regionales de Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Caso de tráfico de influencias contra familiar del Católico",
+      "text": "El Tribunal Anticorrupción de Armenia declaró culpable de tráfico de influencias a Koryun Nersisyan, sobrino del Católico Karekin II, en un caso que ha generado atención en la sociedad.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/koryun-nersisyan-condenado-trafico-influencias/",
+          "title": "Tribunal Anticorrupción de Armenia declara culpable de tráfico de influencias a Koryun Nersisyan, sobrino del Catolicós Karekin II"
+        }
+      ]
+    },
+    {
+      "title": "Conferencia europea de Teach For All en Ereván",
+      "text": "Ereván acoge la conferencia europea de Teach For All, centrándose en el liderazgo colectivo y la participación de exalumnos, con la presencia de actores de la diáspora y el sector educativo.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/conferencia-europea-teach-for-all-armenia-2026/",
+          "title": "Ereván abre la conferencia europea de Teach For All sobre liderazgo colectivo y exalumnos"
+        }
+      ]
+    },
+    {
+      "title": "Armenia propone incentivos para la compra de autos eléctricos",
+      "text": "El gobierno armenio ha propuesto compensar con un 20 % la compra de autos eléctricos para el año 2027, dentro de una estrategia de transición energética y reducción de emisiones.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/subsidio-20-porciento-autos-electricos-armenia-2027/",
+          "title": "Armenia propone compensar con 20% la compra de autos eléctricos en 2027"
+        }
+      ]
+    },
+    {
+      "title": "Reunión entre canciller armenio y embajador iraní",
+      "text": "El viceministro de Asuntos Exteriores de Armenia, Vahan Kostanyan, se reunió con el embajador de Irán en Armenia, Majid Takht-Ravanchi, para analizar el desarrollo de las relaciones bilaterales y los últimos acontecimientos del Cáucaso Sur.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267101",
+          "title": "Vahan Kostanyan se reunió con el vicesecretario del Consejo Supremo de Seguridad Nacional de Irán"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267081",
+          "title": "Vahan Kostanyan y Majid Takht-Ravanchi analizaron el desarrollo de las relaciones entre Armenia e Irán"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/seleccion-nacional-carreras-drones-armenia-kazajistan/",
+          "title": "Armenia conforma por primera vez una selección nacional de carreras de drones para competir en Kazajistán"
+        }
+      ]
+    }
+  ]
+}

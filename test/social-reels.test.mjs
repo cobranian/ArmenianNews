@@ -199,3 +199,25 @@ test('(r) Reel à plusieurs images : chaque photo créditée dans la légende, u
   const [plain] = reelItems([article('duduk')], { duduk: { fr: { asset: 'fr-duduk.mp4', music: '♪ x' } } })
   assert.doesNotMatch(compose('facebook', plain).description, /Auteur/)
 })
+
+test('(v) variante hors file : sa propre clé, URL et image de l’article, titre du Short', () => {
+  const a = article('erebouni', '2026-11-23')
+  const reels = {
+    erebouni: { fr: { asset: 'fr-erebouni.mp4', music: '♪ x' } },
+    'plus-vieille-que-rome': { fr: { asset: 'fr-plus-vieille-que-rome.mp4', music: '♪ y', article: 'erebouni', title: 'Rome', description: 'Plus vieille', date: '2026-11-29' } },
+  }
+  const items = reelItems([a], reels)
+  assert.deepEqual(items.map((r) => r.id), ['reel:erebouni', 'reel:plus-vieille-que-rome'])
+  const [c] = cultureItems([a])
+  const v = items[1]
+  assert.equal(v.url, c.url)
+  assert.deepEqual(v.image, c.image)
+  assert.equal(v.title, 'Rome')
+  assert.equal(v.description, 'Plus vieille')
+  assert.equal(v.date, '2026-11-29')
+  assert.equal(v.video.url, REEL_BASE + 'fr-plus-vieille-que-rome.mp4')
+  assert.equal(v.video.music, '♪ y')
+  // Sans l'article dans la langue : aucun Reel vers une page absente.
+  assert.deepEqual(reelItems([], reels), [])
+  assert.deepEqual(reelItems([a], { v: { en: { asset: 'en-v.mp4', music: '♪', article: 'erebouni' } } }), [])
+})

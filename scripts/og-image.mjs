@@ -69,8 +69,9 @@ const APRICOT = '#f2a93b'
 const TEXT = '#f3ecdb'
 
 // Ce que chaque carte raconte. La marque vient de sites.config.js ; le reste
-// est repris mot pour mot des dictionnaires i18n (`site.tagline`, raccourci au
-// segment que porte déjà la carte française) et des rubriques de la nav.
+// reprend l'ancienne baseline du héros (`site.tagline`, retirée de src/i18n.jsx
+// avec lui le 28 nov. 2026 ; raccourcie au segment que porte déjà la carte
+// française) et les rubriques de la nav.
 const CARDS = {
   ch: {
     kicker: 'ACTUALITÉS · AGENDA · RÉSEAUX',

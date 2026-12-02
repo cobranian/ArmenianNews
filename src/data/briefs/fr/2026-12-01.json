@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-01",
+  "lang": "fr",
+  "generatedAt": "2026-12-01T03:30:06.734Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La journée est marquée par l'actualité diplomatique autour de l'initiative « Pont de la paix » et des relations avec la Russie, ainsi que par des développements politiques internes et des faits de société.",
+  "topics": [
+    {
+      "title": "Initiative « Pont de la paix » : préoccupations arméniennes et prochaine rencontre à Bakou",
+      "text": "La partie arménienne a exprimé ses inquiétudes concernant le discours sur l'« Azerbaïdjan occidental » lors de la cinquième réunion de l'initiative, où la question des prisonniers a aussi été évoquée. La prochaine table ronde de ce format de dialogue doit se tenir en Azerbaïdjan.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-preoccupations-de-linitiative-pont-de-la-paix-face-au-recit-de-lazerbaidjan-occidental/",
+          "title": "Les préoccupations de l’Initiative « Pont de la Paix » face au récit de « l’Azerbaïdjan occidental »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266978",
+          "title": "La partie arménienne a exprimé ses préoccupations concernant le discours dit de « l’Azerbaïdjan occidental » dans le cadre de l’initiative « Pont de la paix »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266968",
+          "title": "Les questions relatives aux prisonniers et aux personnes disparues ont également été abordées lors de la cinquième rencontre de l’initiative « Pont de la paix »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266953",
+          "title": "La prochaine table ronde de l’initiative « Pont de la paix » se tiendra en Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Entretien téléphonique entre Nikol Pachinian et Vladimir Poutine",
+      "text": "Le Premier ministre arménien et le président russe ont eu un échange téléphonique, comme le confirment plusieurs agences de presse officielles. Par ailleurs, Pachinian a déclaré que l'Arménie ne voit pas la nécessité de maintenir une base militaire russe sur son territoire.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/entretien-telephonique-entre-le-premier-ministre-armenien-et-le-president-de-la-federation-de-russie/",
+          "title": "Entretien téléphonique entre le Premier ministre arménien et le président de la Fédération de Russie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1266991",
+          "title": "Un entretien téléphonique entre le Premier ministre arménien et le président russe a eu lieu"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015713",
+          "title": "L’Arménie ne voit pas la nécessité d’une base militaire russe sur son territoire, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Vagharshapat (Etchmiadzine) désignée capitale de la jeunesse d'Arménie pour 2028",
+      "text": "La ville sainte a été officiellement proclamée capitale de la jeunesse du pays pour l'année 2028. L'annonce a été relayée par plusieurs médias arméniens.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/vagharshapat-etchmiadzine-designe-capitale-de-la-jeunesse-darmenie-pour-2028/",
+          "title": "Vagharshapat (Etchmiadzine), désigne Capitale de la jeunesse d’Arménie pour 2028"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267011",
+          "title": "Vagharshapat a été proclamée capitale de la jeunesse de l’Arménie pour 2028"
+        }
+      ]
+    },
+    {
+      "title": "Élections municipales : le parti Contrat civil devancé dans quatre communes",
+      "text": "Selon les résultats des élections locales, le parti au pouvoir a été battu dans au moins quatre municipalités. Vingt-sept signalements d'infractions présumées ont été enregistrés lors de ce scrutin.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015719",
+          "title": "Élections municipales en Arménie : le parti au pouvoir Contrat civil devancé dans quatre communes"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/27-signalements-dinfractions-presumees-lors-des-elections-locales/",
+          "title": "27 signalements d’infractions présumées lors des élections locales"
+        }
+      ]
+    },
+    {
+      "title": "Accord TRIPP : fin des négociations entre l'Arménie et les États-Unis",
+      "text": "Les pourparlers sur l'accord entre actionnaires du projet TRIPP (Transport Route International Trans-Caspian) se sont achevés entre Erevan et Washington. Le porte-parole du ministère iranien des Affaires étrangères a commenté ce projet arméno-américain.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267015",
+          "title": "L’Arménie et les États-Unis ont achevé les négociations sur l’accord entre actionnaires du TRIPP"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-porte-parole-du-ministere-iranien-des-affaires-etrangeres-commente-le-projet-armeno-americain-tripp/",
+          "title": "Le porte-parole du ministère iranien des Affaires étrangères commente le projet arméno-américain TRIPP"
+        }
+      ]
+    },
+    {
+      "title": "Indicateurs sociaux : baisse de la pauvreté et évolution des habitudes de consommation",
+      "text": "Le ministre du Travail et des Affaires sociales annonce une diminution des taux de pauvreté et d'extrême pauvreté, avec des perspectives d'amélioration pour 2026. Parallèlement, le nombre de commandes via la plateforme Yandex Go a été multiplié par 2,5.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/les-habitudes-dachat-evoluent-en-armenie-le-nombre-de-commandes-passees-aupres-des-commerces-references-sur-yandex-go-a-ete-multiplie-par-25/",
+          "title": "Les habitudes d’achat évoluent en Arménie. Le nombre de commandes passées auprès des commerces référencés sur Yandex Go a été multiplié par 2,5"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/en-armenie-les-taux-de-pauvrete-et-dextreme-pauvrete-ont-diminue-et-les-indicateurs-de-2026-seront-meilleurs-indique-le-ministre-du-travail-et-des-affaires-sociales/",
+          "title": "En Arménie, les taux de pauvreté et d’extrême pauvreté ont diminué et les indicateurs de 2026 seront meilleurs indique le ministre du Travail et des Affaires sociales"
+        }
+      ]
+    },
+    {
+      "title": "Hommages à la diaspora : renommage d'un gymnase à Marseille et colloque au Sénat",
+      "text": "Le gymnase de la Rosière à Marseille a été rebaptisé en hommage à Serge Tachtchian. En France, le Conseil national des Arméniens de France (CNAF) a organisé son premier colloque au Sénat sur le thème France–Arménie–Diaspora.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-gymnase-de-la-rosiere-a-marseille-renomme-en-hommage-a-serge-tachtchian/",
+          "title": "Le gymnase de la Rosière à Marseille renommé en hommage à Serge Tachtchian"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/france-armenie-diaspora-le-cnaf-organise-son-premier-colloque-au-senat/",
+          "title": "France–Arménie–Diaspora : le CNAF organise son premier colloque au Sénat"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-gymnase-de-la-rosiere-renomme-en-hommage-a-serge-tachtchian/",
+          "title": "Le gymnase de la Rosière renommé en hommage à Serge Tachtchian"
+        }
+      ]
+    }
+  ]
+}

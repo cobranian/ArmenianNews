@@ -2,6 +2,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { sitemapFor } from '../scripts/lib/sitemap.mjs'
+import { cultureUrl } from '../sites.config.js'
 
 const A = (slug, date, langs) => ({
   slug, date, image: null, sources: [], meta: {},
@@ -26,7 +27,12 @@ test('sitemap .org : index et articles par langue, hreflang des langues présent
 
 test('sitemap : un index de langue sans article n’est pas listé (il est noindex)', () => {
   const xml = sitemapFor('org', '2026-10-27T10:00:00Z', {}, [A('x', '2026-10-01', ['fr'])])
-  assert.ok(!xml.includes('/culture/'))
+  // Ni l'index ni l'article, dans aucune langue du .org. (Un simple
+  // « aucun /culture/ » ne tient plus : /news/culture/ est une rubrique.)
+  for (const l of ['en', 'es', 'hy', 'ru']) {
+    assert.ok(!xml.includes(`<loc>${cultureUrl(l)}</loc>`), `index ${l}`)
+    assert.ok(!xml.includes(`<loc>${cultureUrl(l, 'x')}</loc>`), `article ${l}`)
+  }
   const ch = sitemapFor('ch', '2026-10-27T10:00:00Z', {}, [A('x', '2026-10-01', ['fr'])])
   assert.ok(ch.includes('<loc>https://armenieinfo.ch/culture/x/</loc>'))
 })

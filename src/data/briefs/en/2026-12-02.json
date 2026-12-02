@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-02",
+  "lang": "en",
+  "generatedAt": "2026-12-02T03:30:15.420Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Daily overview of Armenian and regional news, focusing on political developments, economic updates, and cultural events.",
+  "topics": [
+    {
+      "title": "Armenians favor keeping current constitution",
+      "text": "A poll indicates that over 55% of respondents want to maintain the current constitution, while a separate survey shows 55.4% believe it should not be changed, reflecting public sentiment amid ongoing political debates.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/over-55-of-armenians-want-to-keep-current-constitution-poll-finds/",
+          "title": "Over 55% of Armenians Want to Keep Current Constitution, Poll Finds"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170603/",
+          "title": "42-year-old Thiago Silva extended his contract with Fluminense"
+        },
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/constitutional-ratification-battle-commences-in-armenia-pashinyan-pushes-forward-looking-document-facing-determined-opposition/",
+          "title": "Constitutional ratification battle commences in Armenia Pashinyan pushes forward-looking document, facing determined opposition."
+        }
+      ]
+    },
+    {
+      "title": "TRIPP project and Armenia-Iran diplomatic activity",
+      "text": "Yerevan is actively pushing the TRIPP project with Iran, and the U.S. has been named Azerbaijan's main defense partner. The TRIPP shareholder agreement has been finalized between Armenia and the U.S., and the project was discussed in meetings between Armenian and Iranian officials.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/yerevans-active-diplomatic-push-with-iran-on-tripp-project/",
+          "title": "Yerevan’s Active Diplomatic Push with Iran on TRIPP Project"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267133",
+          "title": "Trump raises TRIPP project during meeting with Aliyev"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015750",
+          "title": "Armenia and U.S. finalize TRIPP shareholder agreement"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078348",
+          "title": "Armenia Deputy FM Kostanyan in Tehran, informs Iran FM Araghchi on latest developments in South Caucasus"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078332",
+          "title": "Armenia takes Iran's vital interests into account: Visiting Deputy FM Kostanyan meets with FM Araghchi (VIDEO)"
+        }
+      ]
+    },
+    {
+      "title": "Armenia-Azerbaijan conflict and peace initiatives",
+      "text": "Trump has declared the Armenia-Azerbaijan conflict over, while diplomatic efforts continue via the Armenia-Azerbaijan Peace Bridge initiative. European countries have closed border crossings with Russia and Belarus, and the U.S. is shifting its defense partnership toward Azerbaijan.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267134",
+          "title": "Trump signs declaration stating Armenia–Azerbaijan conflict is over"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078366",
+          "title": "Several European countries close 60% of border crossings with Russia, Belarus"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078268",
+          "title": "US national debt reaches record high of $40.82 trillion"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078271",
+          "title": "Trump to end restrictions on US cooperation with Azerbaijan, source says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078266",
+          "title": "Hetq: How much protected area has Azerbaijan occupied in Armenia?"
+        }
+      ]
+    },
+    {
+      "title": "Economic developments and international recognition",
+      "text": "Armenia has gained European-level recognition in three areas of accreditation, easing product access to international markets. The Central Bank reports on exchange rates, and Armenian banks are securing financing and navigating economic challenges.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267106",
+          "title": "Armenian, Iranian deputy FMs discuss trade and economic cooperation"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/01/chinas-xi-vows-firm-support-to-kim-on-first-day-of-north-korean-leaders-state-visit/",
+          "title": "China’s Xi vows ‘firm support’ to Kim on first day of North Korean leader’s state visit"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078392",
+          "title": "Economy minister: Armenia gets European-level recognition in 3 areas of accreditation, Armenian products’ entry into international markets will be easier"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267107",
+          "title": "Asian Stocks down - 01-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267100",
+          "title": "Armenia gains European recognition in three key accreditation areas, which will ease access to international markets for Armenian products"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078365",
+          "title": "US dollar exchange rate more or less stable, euro up slightly in Armenia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267096",
+          "title": "\"Your order is delayed, an additional payment is required\": IDBank warns about online shopping fraud"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267086",
+          "title": "CaseKey 2026 comes to a close: Another generation equipped with practical knowledge and ready for new challenges"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078341",
+          "title": "Armeconombank Wins the Grand Prix at \"THE LEADER 2026\" Awards"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267076",
+          "title": "AraratBank secures €20mln financing from the EBRD"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267068",
+          "title": "Armenian FM and Iranian ambassador discuss projects in economic, infrastructure and energy sectors"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267056",
+          "title": "Armenian Deputy PM, Kuwaiti ambassador discuss expanding bilateral cooperation"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078264",
+          "title": "Forbes makes 5 financial predictions for 2027"
+        }
+      ]
+    },
+    {
+      "title": "Cultural events and arts",
+      "text": "The 10th Contemporary Armenian Music Festival is concluding with the reopening of the Composers Union concert hall. Artist Krikor Tchay has a solo exhibition opening, and the Armenian Museum of Fresno celebrates 25 years of art and culture. Nvidia CEO denies sharing confidential information.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/bedross-der-matossian-publishes-a-landmark-volume-on-the-denial-of-genocides-in-the-digital-age/",
+          "title": "Bedross Der Matossian Publishes Volume on Genocide Denial in the Digital Age"
+        },
+        {
+          "source": "newsam",
+          "url": "https://style.news.am/eng/news/117400/",
+          "title": "“A €420,000 Joke”: Netflix Fined for Mocking Michelangelo’s David"
+        },
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/artist-krikor-tchays-solo-exhibition-signal-to-noise-to-open-at-glendale-gallery-ace-12/",
+          "title": "Artist Krikor Tchay’s Solo Exhibition ‘Signal to Noise’ to Open at Glendale Gallery ace/12"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267105",
+          "title": "Mkrtich Malkhasyan appointed acting CEO of Hayfilm"
+        },
+        {
+          "source": "newsam",
+          "url": "https://style.news.am/eng/news/117393/",
+          "title": "Marilyn Monroe’s Photographer Reveals What Surprised Him Most About His First Meeting with the Hollywood Icon"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267061",
+          "title": "10th Contemporary Armenian Music Festival to conclude with reopening of Composers Union concert hall"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267032",
+          "title": "Murals bring art, culture and new life to Armenia’s urban spaces: interview with Davit Khachatryan"
+        }
+      ]
+    },
+    {
+      "title": "Diaspora and community news",
+      "text": "The Armenian Museum of Fresno marks its 25th anniversary, ANCA has condemned plans to lift Section 907 restrictions, and applications are open for 2027 youth programs in Washington, D.C. NAASR has named a new director of strategy and operations.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/armenian-museum-of-fresno-celebrates-25-years-of-art-culture-and-community-invites-patrons-to-invest-in-its-future/",
+          "title": "Armenian Museum of Fresno Celebrates 25 Years of Art, Culture and Community, Invites Patrons to Invest in its Future"
+        },
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/anca-condemns-trump-plan-to-lift-section-907-rewarding-azerbaijans-ethnic-cleansing-of-artsakh-armenians/",
+          "title": "ANCA Condemns Trump Plan to Lift Section 907, Rewarding Azerbaijan’s Ethnic Cleansing of Artsakh Armenians"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/01/anca-condemns-trumps-plan-to-lift-section-907-restrictions/",
+          "title": "ANCA condemns Trump’s plan to lift Section 907 restrictions"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/01/anca-opens-applications-for-2027-youth-programs-in-washington-d-c/",
+          "title": "ANCA opens applications for 2027 youth programs in Washington, D.C."
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/01/naasr-names-dr-satenik-papyan-director-of-strategy-and-operations/",
+          "title": "NAASR names Dr. Satenik Papyan director of strategy and operations"
+        }
+      ]
+    },
+    {
+      "title": "Sports updates",
+      "text": "Inter Milan has reached the quarter-finals with an assist from Mkhitaryan. FIDE has awarded International Master titles to Armenian chess players, and Armenia's Haik Martirosyan has reached a career-high FIDE ranking. Football match results and tournaments are also reported.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170622/",
+          "title": "Inter reach the quarter-finals, Mkhitaryan provides an assist (video)"
+        },
+        {
+          "source": "newsam",
+          "url": "https://style.news.am/eng/news/117394/",
+          "title": "“Charles Is Hurt and Wary of Harry”: Buckingham Palace Reacts Angrily to Leak About Secret Meeting"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170606/",
+          "title": "Karen Asrian Memorial Tournament: Sanan Sjugirov wins the semifinal"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170599/",
+          "title": "La Liga: Matchday 14 results and standings"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267048",
+          "title": "FFA launches voting for 2026 Futsal Player and Coach of the Year awards"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078271",
+          "title": "Trump to end restrictions on US cooperation with Azerbaijan, source says"
+        }
+      ]
+    }
+  ]
+}

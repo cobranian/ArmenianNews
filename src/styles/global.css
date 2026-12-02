@@ -48,8 +48,9 @@
   --line-strong: rgba(243, 236, 219, 0.2);
   --line-apricot: rgba(242, 169, 59, 0.4);
 
-  /* La lueur de la bande du tambour de source (mobile, voir .newsfeed__tabwrap
-     sous 640px). Elle vaut son propre jeton et non une valeur en dur parce que
+  /* La lueur des touches de la radio (survol de .radio__step et
+     .radio-remote__key) — née pour le tambour de source, retiré le 28 nov.
+     2026. Elle vaut son propre jeton et non une valeur en dur parce que
      la bascule jour / nuit la redéfinit : sur papier, l'abricot clair
      disparaîtrait. */
   --drum-glow: rgba(242, 169, 59, 0.12);
@@ -81,8 +82,8 @@
      texte courant elle ferait lire l'édition russe comme une
      retombée de la française, ce qui est exactement la plainte à
      laquelle ce bloc répond. Donc Literata (serif chaleureux, un
-     vrai cyrillique dessiné et une VRAIE italique — le titre du
-     héros en a besoin) plutôt que Georgia, la retombée système
+     vrai cyrillique dessiné et une VRAIE italique — la marque
+     de l'en-tête la compose) plutôt que Georgia, la retombée système
      d'avant, ou Playfair, dont la froideur didone se battrait avec
      l'abricot ; Golos Text (Paratype, dessiné POUR le russe,
      hauteur d'x proche de Hanken Grotesk) plutôt qu'Inter, le choix
@@ -102,8 +103,7 @@
      accents français restent dans la police de la marque.
 
      C'est pour cela qu'on ne fait pas ce travail en :lang().
-     Certaines lignes mêlent trois écritures — le surtitre du héros
-     « ՀԱՅԱՍՏԱՆ · ARMENIA · ARMÉNIE », les pastilles de langue
+     Certaines lignes mêlent trois écritures — les pastilles de langue
      « FR DE IT EN ՀԱՅ РУ » — et elles sont présentes sur TOUTES
      les pages : un :lang() ne peut pas être juste pour toutes à la
      fois. La pile, si. :lang() ne sert donc qu'aux réglages qui
@@ -133,11 +133,11 @@
      remplacement aurait réécrit le dessin latin en même temps qu'elle
      réparait les deux autres. Redéfini par :lang() plus bas.
 
-     Deux approches négatives échappent volontairement au facteur :
-     `.nav__brand` et `.hero__title`. Elles ne composent que le nom de la
-     marque — « Armenia News », « Arménie Info » —, donc du latin sur les
-     quatre pages : les mettre à l'échelle relâcherait le titre du héros en
-     arménien sans qu'aucun caractère arménien y figure. */
+     Une approche négative échappe volontairement au facteur : `.nav__brand`
+     (et `.brief-nav__brand`, son double des pages statiques). Elle ne compose
+     que le nom de la marque — « Armenia News », « Arménie Info » —, donc du
+     latin hors de /hy/ : la mettre à l'échelle relâcherait la marque en
+     russe sans qu'aucun caractère cyrillique y figure. */
   --track-scale: 1;
   --lh-display: 1.04;
 
@@ -193,18 +193,6 @@
   --shadow-soft: 0 14px 30px -22px rgba(74, 52, 20, 0.34);
 }
 /* re-skin the handful of surfaces that bake in dark values */
-[data-theme='light'] body::before {
-  mix-blend-mode: multiply;
-  opacity: 0.05;
-}
-[data-theme='light'] .hero {
-  background:
-    radial-gradient(130% 82% at 50% 128%, rgba(207, 125, 24, 0.22), transparent 60%),
-    linear-gradient(180deg, #f6f0df 0%, #efe6cf 72%, #ecdfc4 100%);
-}
-[data-theme='light'] .nav {
-  background: rgba(244, 237, 219, 0.8);
-}
 /* Le fond opaque ne sert qu'au menu déroulant mobile : posé à toutes les
    largeurs, il dessinait sur ordinateur une boîte claire sur le flou de la
    barre, très visible dès que les liens passaient sur deux rangs. */
@@ -214,8 +202,7 @@
   }
 }
 [data-theme='light'] .lang,
-[data-theme='light'] .theme-toggle,
-[data-theme='light'] .hero__date {
+[data-theme='light'] .theme-toggle {
   background: rgba(36, 27, 16, 0.04);
 }
 [data-theme='light'] .section--alt {
@@ -268,17 +255,9 @@ body {
   overflow-x: hidden;
 }
 
-/* fine film grain over everything */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  pointer-events: none;
-  opacity: 0.04;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
-}
+/* Pas de calque fixe plein écran (l'ancienne texture de grain) : il cachait le menu et la
+   barre radio à Safari iOS 26, qui laissait alors voir les articles sous ses propres
+   barres (test/no-fixed-overlay.test.mjs). */
 
 h1,
 h2,
@@ -318,9 +297,9 @@ img {
 
    La première était redondante (--font-body atteint déjà Noto Sans Armenian
    par la pile) et surchargeait tout sélecteur de spécificité ≤ (0,1,0) —
-   dont `.hero__title em`, dont elle emportait la famille : l'italique du
-   titre du héros tombait dans une SANS, oblique synthétisée par le
-   navigateur, au milieu d'un titre serif. La seconde plaçait Noto Serif
+   dont l'`em` italique du titre du héros d'alors (retiré le 28 nov. 2026),
+   dont elle emportait la famille : l'italique tombait dans une SANS,
+   oblique synthétisée par le navigateur, au milieu d'un titre serif. La seconde plaçait Noto Serif
    Armenian AVANT Fraunces ; comme les Noto arméniens portent aussi le latin,
    elle privait de la police de la marque tout le latin des titres de /hy/ —
    « Armenia News » compris, dans son propre en-tête. Les deux fautes étaient
@@ -355,8 +334,8 @@ html:lang(ru) {
    L'OUTIL. `font-size-adjust` est fait exactement pour ça : il ajuste la
    taille employée pour qu'un rapport métrique donné soit atteint, et il le
    fait POUR CHAQUE POLICE d'un même élément. C'est ce dernier point qui
-   compte ici : dans une ligne qui mêle trois écritures (le surtitre du héros,
-   la rangée de pastilles), chaque glyphe est ramené à la même hauteur sans
+   compte ici : dans une ligne qui mêle trois écritures (la rangée de
+   pastilles de langue), chaque glyphe est ramené à la même hauteur sans
    qu'on ait à découper la ligne en morceaux.
 
    LA RÉFÉRENCE EST LA MÉTRIQUE DE LA POLICE LATINE ELLE-MÊME, et c'est
@@ -421,12 +400,12 @@ html:lang(hy) {
   --fsa-util: cap-height 0.689;
 }
 
-/* `.hero__title` et `.nav__brand` échappent au jeton et portent la référence
-   latine EN DUR — voir leurs règles respectives plus bas. Ils ne composent que
-   le nom de la marque, donc du latin sur les quatre pages : la cible
+/* `.nav__brand` échappe au jeton et porte la référence latine EN DUR (le
+   titre du héros, retiré le 28 nov. 2026, faisait de même) — voir sa règle
+   plus bas. Elle ne compose que le nom de la marque, donc du latin sur fr/en/ru : la cible
    arménienne y rapetisserait « Armenia Info » de 2 % sans qu'un seul
    caractère arménien y figure. La valeur est écrite sur place plutôt que
-   groupée ici parce que les deux sélecteurs sont redéfinis plus loin dans le
+   groupée ici parce que le sélecteur est redéfini plus loin dans le
    fichier : à spécificité égale, l'ordre décide, et une règle groupée ici se
    ferait écraser en silence. */
 
@@ -444,8 +423,7 @@ html:lang(hy) {
    ce qui se lisait comme 12,5 % d'écart là où la métrique n'en donne que 3,6.
    Ne mesurez pas une hauteur de capitale sur un rendu de 11px : mesurez le
    rapport métrique, ou laissez `font-size-adjust` le faire. */
-.lang a:lang(hy),
-.hero__kicker span:lang(hy) {
+.lang a:lang(hy) {
   font-weight: 500;
 }
 
@@ -507,103 +485,81 @@ html:lang(hy) {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(16, 15, 13, 0.78);
-  backdrop-filter: blur(14px) saturate(1.2);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  /* Opaque, sans flou : Safari iOS 26 peint alors la zone sous sa barre d'adresse de
+     cette couleur au lieu d'y laisser voir les articles (test/nav-opaque.test.mjs). */
+  background: var(--basalt);
   border-bottom: 1px solid var(--line);
 }
 .nav__inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  min-height: 70px;
-  padding-top: 10px;
-  padding-bottom: 10px;
+  gap: 16px 28px;
+  min-height: 64px;
+  padding-top: 8px;
+  padding-bottom: 8px;
 }
+/* La marque est une LIGNE depuis le retrait du héros (28 nov. 2026) :
+   Fraunces italique, le dégradé abricot du grand titre d'autrefois, ~26px.
+   `background-clip: text` découpe le dégradé sur la boîte de contenu : le
+   petit rembourrage à droite garde la queue du dernier glyphe italique. */
 .nav__brand {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-  color: var(--text);
   font-family: var(--font-display);
   /* Référence latine EN DUR, pas var(--fsa-display) : la marque est latine
      sous fr/en/ru (« Arménie Info », « Armenia News »). Sous hy elle est en
      arménien (« Արմենիա Ինֆո ») et reprend la cible arménienne — voir le bloc
-     `html:lang(hy)` dédié, plus bas. */
+     `html:lang(hy)` juste dessous. */
   font-size-adjust: cap-height 0.7;
-  font-size: 1.4rem;
+  font-size: 1.62rem;
+  font-style: italic;
   font-weight: 600;
+  line-height: 1.15;
   letter-spacing: -0.01em;
   white-space: nowrap;
+  padding-right: 0.08em;
+  color: transparent;
+  background: linear-gradient(100deg, var(--apricot-deep), var(--apricot-bright) 55%, var(--apricot));
+  -webkit-background-clip: text;
+  background-clip: text;
 }
-.nav__brand .ornament {
-  flex: none;
-  gap: 0;
-  color: var(--apricot-ink);
+/* La marque arménienne est en écriture arménienne. Cible arménienne du
+   display et approche nulle (−0.01em refermerait ses contrepoinçons) ; et pas
+   d'italique : Noto Serif Armenian n'en embarque aucune, le navigateur en
+   synthétiserait un penché mécanique — l'arménien n'a pas d'italique de
+   tradition. Le dégradé, vrai signe de la marque, reste. */
+html:lang(hy) .nav__brand {
+  font-size-adjust: cap-height 0.685;
+  letter-spacing: 0;
+  font-style: normal;
 }
-.nav__brand .ornament::before,
-.nav__brand .ornament::after {
-  display: none;
-}
-.nav__brand svg {
-  width: 26px;
-  height: 26px;
-}
-/* Entre la bascule du burger (760px) et ~1200px, les sept liens ne tiennent pas
-   sur une ligne à côté de la marque et du sélecteur de langue. Sans retour à la
-   ligne, la liste refusait de descendre sous la somme de ses mots les plus
-   longs et poussait `.lang` hors de l'écran : page défilable de côté, texture
-   fixe découverte (mesuré avec le lien Culture : /hy/ 1109px à 1100, / du .ch
-   970px à 900). Les liens passent donc sur deux rangs centrés, chacun entier
-   (`nowrap` sur le lien) ; `min-width: 0` laisse la liste rétrécir. Aucun seuil
-   par langue : la césure suit la longueur réelle des libellés. */
-/* Écart plafonné à 26px (34 auparavant) : la barre plafonne à 1240px, et la
-   pastille ES (31 oct. 2026) a pris au sélecteur juste assez pour que les six
-   liens manquent de 3px (fr) à 12px (de, « Social Media »). Le dernier lien
-   partait au second rang à TOUTES les largeurs de bureau, 1600px compris
-   (mesuré le 1er nov. 2026).
-   Septième lien (Jeux, 11 nov. 2026) : le dernier lien repartait au second
-   rang à toutes les largeurs de bureau, dans six langues sur sept. Écart fixé
-   à 14px et chasse des liens ramenée de 0.16em à 0.12em : un rang à 1240px
-   et au-delà, avec 24px (de) à 148px (en) de marge — mesuré par langue. Entre
-   960 et ~1200px, deux rangs, comme avant. */
+/* Cinq liens depuis le nouvel accueil (28 nov. 2026) : un seul rang à toute
+   largeur de bureau, dans les sept langues. `flex-wrap` reste en filet de
+   sécurité entre 760 et ~1000px ; `min-width: 0` laisse la liste rétrécir
+   plutôt que de pousser le groupe de droite hors de l'écran. */
 .nav__links {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   align-items: center;
   min-width: 0;
-  gap: 2px 14px;
+  margin-right: auto;
+  gap: 2px 22px;
   list-style: none;
-  margin: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 0;
   padding: 0;
-}
-/* Les deux pastilles de/it ont pris 80px au sélecteur : les libellés
-   arméniens, les plus longs (« Միջոցառումներ », 132px), ne tenaient plus sur
-   un rang à 1400px — la barre de /hy/ passait à 79px de haut, seule des trois
-   pages du .org. Un écart resserré pour l'arménien seul rend la ligne d'avant
-   (mesuré : 21px de marge à 1400), sans toucher en ni ru. La pastille ES et
-   le lien Réseaux ont repris cette marge : il manquait 18px à 22px d'écart,
-   d'où 16px (12px de marge, mesuré le 1er nov. 2026). Le lien Jeux (11 nov.)
-   l'a reprise à son tour : 12px d'écart et une chasse de 0.06em, 26px de
-   marge à 1240px (0.08em et 14px n'en laissaient que 2). */
-html:lang(hy) .nav__links {
-  column-gap: 12px;
-}
-html:lang(hy) .nav__links a {
-  letter-spacing: 0.06em;
 }
 .nav__links a {
   position: relative;
-  color: var(--text-soft);
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.74rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.97rem;
+  font-weight: 600;
   white-space: nowrap;
-  padding: 6px 1px;
+  padding: 6px 0;
   transition: color 0.2s var(--ease);
 }
 .nav__links a::after {
@@ -611,8 +567,8 @@ html:lang(hy) .nav__links a {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -2px;
-  height: 1px;
+  bottom: -1px;
+  height: 2px;
   background: var(--apricot);
   transform: scaleX(0);
   transform-origin: left;
@@ -621,8 +577,71 @@ html:lang(hy) .nav__links a {
 .nav__links a:hover {
   color: var(--text);
 }
-.nav__links a:hover::after {
+.nav__links a:hover::after,
+.nav__links a[aria-current]::after {
   transform: scaleX(1);
+}
+
+/* « Radio en direct » (Nav.jsx et static-shell.mjs, même balisage). Aucun
+   gestionnaire dans la page : la radio permanente l'écoute par délégation et
+   pose aria-pressed="true" quand elle joue — l'icône passe alors de ▶ à ⏸.
+   Icônes en SVG et non en glyphes : « ▶ » s'affiche en émoji sur iOS. */
+.nav__radio {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px 0 12px;
+  border: 1px solid var(--apricot);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.18s var(--ease);
+}
+.nav__radio:hover {
+  background: rgba(242, 169, 59, 0.12);
+}
+.nav__radio:focus-visible {
+  outline: 2px solid var(--apricot);
+  outline-offset: 2px;
+}
+.nav__radio-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--blood);
+  box-shadow: 0 0 0 3px rgba(224, 73, 47, 0.25);
+}
+.nav__radio-icon {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  fill: currentColor;
+}
+.nav__radio-pause,
+.nav__radio[aria-pressed='true'] .nav__radio-play {
+  display: none;
+}
+.nav__radio[aria-pressed='true'] .nav__radio-pause {
+  display: inline;
+}
+/* Sous 960px, l'icône seule : le nom reste dans aria-label. */
+@media (max-width: 960px) {
+  .nav__radio {
+    padding: 0 11px;
+  }
+  .nav__radio-label {
+    display: none;
+  }
 }
 
 .lang {
@@ -667,7 +686,12 @@ html:lang(hy) .nav__links a {
   align-items: center;
 }
 
-/* Le groupe de droite de la nav : thème, langues, menu. */
+/* Le second bouton jour / nuit, celui du menu ☰ : téléphone seulement. */
+.nav__menu-theme {
+  display: none;
+}
+
+/* Le groupe de droite de la nav : radio, thème, langues, menu. */
 .nav__tools {
   display: flex;
   align-items: center;
@@ -690,6 +714,12 @@ html:lang(hy) .nav__links a {
    Septième pastille (es, 31 oct. 2026) : +38px, et la barre repassait à
    109px entre 901 et ~940px sur /es/, /hy/, /de/ et l'accueil .ch (mesuré).
    Seuil porté à 960 ; au-dessus, 79px sur les sept langues.
+
+   Nouvel accueil (28 nov. 2026) : replié à TOUTES les largeurs, comme sur la
+   maquette validée (« FR ▾ »). La barre porte désormais le bouton « Radio en
+   direct », et la barre est plafonnée par --maxw : à 1280px comme au-delà, les
+   sept pastilles faisaient passer les liens arméniens sur deux rangs (barre
+   de 74px, mesuré). Le paragraphe suivant ne vaut donc plus que sans JS.
 
    Au-dessus, les deux enveloppes sont en `display: contents` : la barre de
    bureau est exactement celle d'avant, .lang reste enfant direct du groupe.
@@ -747,48 +777,66 @@ html:lang(hy) .nav__links a {
   background: rgba(36, 27, 16, 0.04);
 }
 
-@media (max-width: 960px) {
-  html:not(.js) .nav__tools {
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    row-gap: 8px;
-  }
+html:not(.js) .nav__tools {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  row-gap: 8px;
+}
+html.js .lang-fold {
+  display: block;
+}
+html.js .lang-fold__toggle {
+  display: inline-flex;
+}
+html.js .lang-fold__panel {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  padding: 14px clamp(20px, 5vw, 56px) 16px;
+  background: rgba(16, 15, 13, 0.97);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity 0.22s var(--ease),
+    transform 0.22s var(--ease),
+    visibility 0s linear 0.22s;
+}
+html.js .lang-fold.is-open .lang-fold__panel {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+  transition-delay: 0s;
+}
+/* `html.js` dans le sélecteur : sans lui, la règle du thème clair perd à
+   spécificité contre celle du repli ci-dessus (bande sombre en mode jour). */
+html.js[data-theme='light'] .lang-fold__panel {
+  background: rgba(244, 237, 219, 0.97);
+}
+/* Au-dessus du menu ☰ (760px) : un petit menu SOUS le bouton, pas une bande
+   sur toute la barre — à 1400px les pastilles s'ouvraient au milieu de la
+   page, loin du bouton, sur le titre. */
+@media (min-width: 761px) {
   html.js .lang-fold {
-    display: block;
-  }
-  html.js .lang-fold__toggle {
-    display: inline-flex;
+    position: relative;
   }
   html.js .lang-fold__panel {
-    display: flex;
-    justify-content: center;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    padding: 14px clamp(20px, 5vw, 56px) 16px;
-    background: rgba(16, 15, 13, 0.97);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--line);
-    visibility: hidden;
-    opacity: 0;
-    transform: translateY(-6px);
-    transition:
-      opacity 0.22s var(--ease),
-      transform 0.22s var(--ease),
-      visibility 0s linear 0.22s;
+    top: calc(100% + 8px);
+    left: auto;
+    width: max-content;
+    padding: 4px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    z-index: 1;
   }
-  html.js .lang-fold.is-open .lang-fold__panel {
-    visibility: visible;
-    opacity: 1;
-    transform: none;
-    transition-delay: 0s;
-  }
-  /* `html.js` dans le sélecteur : sans lui, la règle du thème clair perd à
-     spécificité contre celle du repli ci-dessus (bande sombre en mode jour). */
-  html.js[data-theme='light'] .lang-fold__panel {
-    background: rgba(244, 237, 219, 0.97);
+  html.js .lang-fold__panel .lang {
+    border: 0;
   }
 }
 
@@ -807,6 +855,17 @@ html:lang(hy) .nav__links a {
   cursor: pointer;
   transition: border-color 0.18s var(--ease), background 0.18s var(--ease), transform 0.4s var(--ease);
 }
+/* Le bouton des pages statiques (static-shell.mjs) n'a pas d'état React :
+   son signe suit le thème. Sans JavaScript il ne ferait rien. */
+.theme-toggle[data-theme-toggle]::before {
+  content: '☀';
+}
+[data-theme='light'] .theme-toggle[data-theme-toggle]::before {
+  content: '☾';
+}
+html:not(.js) [data-theme-toggle] {
+  display: none;
+}
 .theme-toggle:hover {
   border-color: var(--line-apricot);
   background: rgba(242, 169, 59, 0.1);
@@ -823,187 +882,6 @@ html:lang(hy) .nav__links a {
   padding: 6px 10px;
   cursor: pointer;
   font-size: 1.1rem;
-}
-
-/* ============================================================
-   Hero
-   ============================================================ */
-.hero {
-  position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(130% 80% at 50% 128%, rgba(242, 169, 59, 0.28), transparent 58%),
-    linear-gradient(180deg, var(--basalt) 0%, #14110b 70%, #1a140c 100%);
-  color: var(--text);
-  text-align: center;
-  padding: clamp(60px, 11vw, 140px) 0 0;
-  border-bottom: 1px solid var(--line);
-}
-/* faint contour topography lines */
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image:
-    repeating-radial-gradient(120% 70% at 50% 130%, transparent 0 38px, rgba(242, 169, 59, 0.04) 38px 39px);
-  pointer-events: none;
-}
-.hero__frame {
-  position: relative;
-  z-index: 2;
-  padding-bottom: clamp(28px, 5vw, 56px);
-}
-.hero__kicker {
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  letter-spacing: 0.46em;
-  text-transform: uppercase;
-  font-size: 0.7rem;
-  color: var(--apricot-ink);
-  margin-bottom: 24px;
-  opacity: 0;
-  animation: rise 0.9s var(--ease) 0.05s forwards;
-}
-.hero__kicker::before {
-  content: '// ';
-  color: var(--apricot-deep);
-}
-.hero__title {
-  font-size: clamp(3rem, 9.5vw, 7rem);
-  font-weight: 600;
-  color: var(--text);
-  /* Référence latine EN DUR, comme .nav__brand : vraie sous fr/en/ru, reprise
-     par le bloc `html:lang(hy)` plus bas puisque la marque arménienne est en
-     arménien. Sans cette valeur, le titre latin hériterait de la cible
-     arménienne posée sur h1-h3. */
-  font-size-adjust: cap-height 0.7;
-  letter-spacing: -0.03em;
-  font-variation-settings: 'SOFT' 0, 'WONK' 1;
-  text-shadow: 0 12px 60px rgba(0, 0, 0, 0.6);
-  /* 0.02 et non 0, et c'est une mesure de vitesse, pas d'esthétique. Le titre
-     est l'élément le plus grand du premier écran, donc le candidat LCP naturel
-     — mais Chrome IGNORE pour le LCP tout élément peint à opacité 0 : tant que
-     le fondu n'avait pas commencé, le LCP retombait sur le sous-titre, puis se
-     re-déclenchait sur le titre 650 ms plus tard (mesuré : 1,77 s → 2,42 s,
-     Puppeteer, 21 août 2026). À 0.02 le titre est invisible à l'œil mais
-     « peint » pour la métrique : le LCP est pris au premier rendu. Le fondu
-     est le même, il part simplement de 0.02 (voir @keyframes rise-title). */
-  opacity: 0.02;
-  animation: rise-title 1s var(--ease) 0.14s forwards;
-}
-.hero__title em {
-  font-style: italic;
-  color: transparent;
-  background: linear-gradient(180deg, var(--apricot-bright), var(--apricot-deep));
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-/* ------------------------------------------------------------
-   La marque arménienne est en écriture arménienne (« Արմենիա Ինֆո »), pas en
-   latin comme les trois autres. Ces trois règles rouvrent pour elle des
-   réglages que le reste du fichier réserve au latin.
-   ------------------------------------------------------------ */
-
-/* Taille apparente et approche : la cible arménienne du display, et une
-   approche nulle. Les valeurs latines en dur de `.hero__title` et
-   `.nav__brand` (−0.03em et −0.01em) refermeraient les contrepoinçons ouverts
-   de l'arménien, et `cap-height 0.7` le rendrait 4 % trop gros — c'est le
-   piège des métriques déclarées, décrit à la définition des jetons --fsa-*. */
-html:lang(hy) .hero__title,
-html:lang(hy) .nav__brand {
-  font-size-adjust: cap-height 0.685;
-  letter-spacing: 0;
-}
-
-/* L'italique : Noto Serif Armenian n'en embarque AUCUNE, donc `font-style:
-   italic` faisait synthétiser au navigateur un penché mécanique. L'arménien
-   n'a pas d'italique de tradition — l'emphase s'y marque autrement — et une
-   marque penchée par calcul se voit. On garde le dégradé abricot, qui est le
-   vrai signe du titre, et on redresse la lettre. C'est le même défaut que
-   celui corrigé plus haut sur `:lang(hy)`, revenu par une autre porte : la
-   marque, cette fois, et non le chrome. */
-.hero__title em:lang(hy) {
-  font-style: normal;
-}
-.hero__tagline {
-  font-family: var(--font-body);
-  font-size-adjust: var(--fsa-body);
-  font-size: clamp(1.02rem, 2vw, 1.32rem);
-  color: var(--text-soft);
-  max-width: 42ch;
-  margin: 20px auto 0;
-  opacity: 0;
-  animation: rise 1s var(--ease) 0.26s forwards;
-}
-.hero .ornament {
-  margin-top: 30px;
-  opacity: 0;
-  animation: rise 1s var(--ease) 0.34s forwards;
-}
-.hero__date {
-  margin-top: 28px;
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.74rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-soft);
-  background: rgba(0, 0, 0, 0.3);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 9px 20px;
-  opacity: 0;
-  animation: rise 1s var(--ease) 0.42s forwards;
-}
-.hero__date strong {
-  color: var(--apricot-ink);
-  font-weight: 700;
-}
-/* cadence tag — reminds the reader the snapshot is rebuilt every hour */
-.hero__cadence {
-  color: var(--text-faint);
-}
-.hero__cadence::before {
-  content: '·';
-  margin-right: 12px;
-  color: var(--text-soft);
-}
-/* re-skin the silhouette as a glowing apricot ridgeline:
-   the main path is fill="currentColor", so colour drives the ridge */
-.hero__ararat {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  display: block;
-  margin-top: -2px;
-  color: rgba(242, 169, 59, 0.16);
-  filter: drop-shadow(0 -2px 26px rgba(242, 169, 59, 0.32));
-}
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-/* Le même mouvement pour le titre du héros, depuis 0.02 : voir .hero__title. */
-@keyframes rise-title {
-  from {
-    opacity: 0.02;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
 }
 
 /* ============================================================
@@ -1047,6 +925,7 @@ html:lang(hy) .nav__brand {
 .section__title {
   font-size: clamp(2.2rem, 5.5vw, 3.8rem);
   color: var(--text);
+  overflow-wrap: anywhere; /* un mot arménien plus large que 320px élargissait la page */
   margin: 14px 0 16px;
   letter-spacing: calc(-0.025em * var(--track-scale));
 }
@@ -1060,9 +939,9 @@ html:lang(hy) .nav__brand {
   margin: 0 auto;
 }
 
-/* Le lien interne vers la page dédiée (ex. /radio) — même famille utilitaire
-   que .card__more (mono, majuscules, flèche), mais centré sous la section
-   plutôt que dans une carte : c'est un lien de section, pas un lien d'article. */
+/* Le lien interne vers la page dédiée (ex. /radio) — famille utilitaire
+   (mono, majuscules, flèche), centré sous la section : c'est un lien de
+   section, pas un lien d'article. */
 .section__more {
   text-align: center;
   margin: clamp(20px, 2.6vw, 30px) 0 0;
@@ -1116,6 +995,11 @@ html:lang(hy) .nav__brand {
    strand is followed by the footer. Until Don Narek moved last, the final
    child ended on `.ig-accounts` (no margin) and this never showed — the
    trailing 56px only appeared the day a bare shelf closed the section. */
+/* L'écart entre deux brins vient de la colonne ; la marge d'étagère s'y
+   ajoutait (56 + 48px de vide sous chaque carrousel). */
+.social .shelf {
+  margin-bottom: 14px;
+}
 .social > .social__strand:last-child .shelf {
   margin-bottom: 0;
 }
@@ -1255,175 +1139,6 @@ html:lang(hy) .nav__brand {
   background: var(--apricot-deep);
 }
 
-/* --- Article card (lives inside a shelf track) --- */
-.card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  flex: 0 0 clamp(238px, 74vw, 288px);
-  scroll-snap-align: start;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  transition: background 0.3s var(--ease), border-color 0.3s var(--ease),
-    transform 0.3s var(--ease);
-}
-.card:hover {
-  background: var(--surface-raised);
-  border-color: var(--line-apricot);
-  transform: translateY(-3px);
-}
-
-/* Instagram postcards reuse the same horizontal track */
-.shelf__track > .ig-card {
-  flex: 0 0 clamp(238px, 74vw, 272px);
-  scroll-snap-align: start;
-}
-.card__media {
-  position: relative;
-  aspect-ratio: 16 / 11;
-  background: linear-gradient(135deg, var(--basalt-4), var(--basalt));
-  overflow: hidden;
-}
-.card__media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: saturate(0.85) contrast(1.02);
-  transition: transform 0.7s var(--ease), filter 0.5s var(--ease);
-}
-/* apricot duotone wash for cohesion; lifts on hover */
-.card__media::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(16, 15, 13, 0) 40%, rgba(16, 15, 13, 0.85)),
-    rgba(201, 125, 30, 0.18);
-  mix-blend-mode: multiply;
-  transition: opacity 0.5s var(--ease);
-}
-.card:hover .card__media img {
-  transform: scale(1.06);
-  filter: saturate(1.05) contrast(1.03);
-}
-.card:hover .card__media::after {
-  opacity: 0.7;
-}
-/* image-less cards (all of armenews): an Armenian motif on a themed panel */
-.card__media--motif {
-  background: linear-gradient(135deg, var(--c1, var(--basalt-4)), var(--c2, var(--basalt)));
-}
-.card__media--motif::after {
-  display: none; /* the photo wash would muddy the motif colours */
-}
-.card__motif {
-  position: absolute;
-  inset: 0;
-  width: 54%;
-  height: 54%;
-  margin: auto;
-  color: var(--ink, var(--apricot));
-  opacity: 0.9;
-  transition: transform 0.5s var(--ease);
-}
-.card:hover .card__motif {
-  transform: scale(1.05);
-}
-.card__section {
-  position: absolute;
-  z-index: 1;
-  top: 12px;
-  left: 12px;
-  background: var(--apricot);
-  color: var(--on-apricot);
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding: 4px 9px;
-}
-.card__body {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 20px 20px 22px;
-  flex: 1;
-}
-.card__date {
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-faint);
-}
-.card__title {
-  font-family: var(--font-display);
-  font-size-adjust: var(--fsa-display);
-  /* Les dépêches d'agence titrent en phrases : la médiane fait 78 caractères
-     et la queue monte à 189 (Armenpress). À 1.16rem sur 3 lignes, 54 % des
-     cartes étaient coupées. 1.05rem sur 4 lignes tient jusqu'à ~115.
-     Au-delà, on laisse le clamp faire : il est non destructif, le titre
-     entier reste dans le DOM pour les moteurs et les lecteurs d'écran. */
-  font-size: 1.05rem;
-  font-weight: 500;
-  line-height: 1.2;
-  color: var(--text);
-  letter-spacing: calc(-0.012em * var(--track-scale));
-  display: -webkit-box;
-  -webkit-line-clamp: 4;
-  line-clamp: 4;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-.card a.card__title {
-  color: var(--text);
-}
-.card a.card__title:hover {
-  color: var(--apricot-ink-strong);
-}
-.card__more {
-  margin-top: auto;
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--apricot-ink);
-}
-.card__more::after {
-  content: ' →';
-  display: inline-block;
-  transition: transform 0.25s var(--ease);
-}
-.card:hover .card__more::after {
-  transform: translateX(5px);
-}
-/* L'âge de la dépêche, sous l'appel à l'action. Il se lit comme la ligne de
-   date d'une manchette — même famille utilitaire que .card__more, un cran plus
-   petit et en encre atténuée, pour qu'il informe sans disputer l'appel.
-   Le `font-size-adjust` accompagne la famille, comme partout ailleurs dans ce
-   fichier : sans lui, la ligne changerait de taille vue sous une seule
-   écriture (voir le commentaire des jetons --fsa-*). */
-/* Ni capitales, ni approche large — et c'est un choix, pas un oubli. Les deux
-   conviennent à .card__more parce que c'est une ÉTIQUETTE de deux mots ; ici
-   c'est une donnée. La bas-de-casse tient surtout dans les quatre écritures :
-   les capitales arméniennes sont rares en texte courant (« 8 ԺԱՄ » se lit mal),
-   et le russe « 8 Ч » a le même défaut. */
-.card__age {
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.66rem;
-  letter-spacing: 0.02em;
-  color: var(--text-soft);
-  /* .card__more porte `margin-top: auto` et pousse le bloc en bas de la carte ;
-     l'âge suit immédiatement, d'où un simple retrait négatif du gap parent. */
-  margin-top: -6px;
-}
-
 /* --- ArmRadio "newswire" ticker --- */
 .armradio {
   margin-top: 48px;
@@ -1514,386 +1229,6 @@ html:lang(hy) .nav__brand {
 }
 
 /* ============================================================
-   News feed — source tabs (ArmRadio / Courrier / Nouvelles
-   d'Arménie), each a stack of per-rubric .shelf carousels of
-   article .card items. See NewsBrowser.jsx.
-   ============================================================ */
-.newsfeed {
-  display: flex;
-  flex-direction: column;
-}
-/* --- source tabs: a masthead rail ---
-   Les sept marques sur DEUX RANGS CENTRÉS, toutes visibles, sans défilement.
-
-   La règle d'avant tenait à la ligne unique et faisait défiler quand elle ne
-   suffisait pas — « pas de second rang en dents de scie ». Elle reposait sur
-   une prémisse fausse : le conteneur est plafonné par `--maxw`, donc la ligne
-   unique ne suffit JAMAIS. Mesuré, en français : 1446px de marques pour 1128px
-   disponibles à 1200 comme à 1500px de fenêtre. Il manquait ~350px à toute
-   largeur d'écran, et le lecteur ne voyait que cinq rédactions sur sept — le
-   défaut même qu'on venait de réparer sur mobile, plus une barre de défilement
-   système de 14px, flèches comprises, posée au milieu d'une manchette.
-
-   L'écart entre marques est ÉLARGI, pas réduit, et c'est ce qui équilibre les
-   deux rangs : à 56px, cinq marques ne tiennent plus sur le premier rang, donc
-   la césure tombe en 4 + 3 au lieu de 5 + 2. Un écart large sied de toute façon
-   à une manchette.
-
-   La barre de défilement disparaît avec le défilement lui-même. Le filet du bas
-   reste sur le conteneur pour couvrir toute la largeur, et le marqueur abricot
-   de l'onglet actif se pose dessus. */
-.newsfeed__tabwrap {
-  margin-bottom: clamp(18px, 2.4vw, 28px);
-  border-bottom: 1px solid var(--line-strong);
-}
-.newsfeed__tabs {
-  display: flex;
-  flex-wrap: wrap;
-  width: 100%;
-  justify-content: center;
-  /* 64px, et la valeur est MESURÉE, pas choisie à l'oeil. C'est elle qui place
-     la césure : les quatre langues n'ont pas les mêmes noms, donc pas les mêmes
-     largeurs. À 56px, l'anglais et l'arménien — dont les marques sont courtes
-     (ArmRadio, NEWS.am, Asbarez, CivilNet, Oragark) — faisaient tenir SIX
-     marques sur le premier rang et laissaient Oragark seul en dessous. À 64px,
-     re-mesuré à 1400px le 12 août 2026, après l'ajout d'Armenian Weekly :
-     fr 4+3, en 5+3, hy 5+2, ru cinq marques sur une seule ligne — le russe
-     n'ayant que cinq sources, il n'enveloppe pas du tout. Ne descendez pas
-     sous 64 sans revérifier les quatre.
-
-     Le chiffre anglais BOUGE avec le nombre d'onglets : il valait 5+2 à sept
-     marques et vaut 5+3 à huit. Ne le prenez pas pour une constante — c'est le
-     résultat d'une mesure, à refaire à chaque source ajoutée ou retirée.
-     Rappel : à 700px, fr et en passent tous deux à TROIS rangs (3+3+1 et
-     4+3+1). C'est un état accepté de ce rail, pas une régression.
-
-     Le coefficient est 5vw et non 4 : à 4vw le terme médian valait 56px sur un
-     écran de 1400px et le plafond n'était jamais atteint, donc l'anglais et
-     l'arménien restaient en 6+1. Il faut 5vw pour que 64 morde dès ~1280px,
-     c'est-à-dire sur les écrans réels. */
-  column-gap: clamp(14px, 5vw, 64px);
-  row-gap: 0;
-}
-.newsfeed__tab {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  flex: 0 0 auto;
-  padding: 10px 2px 15px;
-  margin-bottom: -1px;
-  background: none;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  cursor: pointer;
-  white-space: nowrap;
-  color: var(--text-faint);
-  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
-}
-.newsfeed__tab:hover {
-  color: var(--text);
-  border-bottom-color: var(--line-apricot);
-}
-.newsfeed__tab.is-active {
-  border-bottom-color: var(--apricot-ink);
-}
-.newsfeed__tab-brand {
-  font-family: var(--font-display);
-  font-size-adjust: var(--fsa-display);
-  font-size: clamp(1.15rem, 3vw, 1.5rem);
-  font-weight: 500;
-  letter-spacing: 0.01em;
-  color: inherit;
-}
-.newsfeed__tab.is-active .newsfeed__tab-brand {
-  color: var(--apricot-ink-strong);
-  font-weight: 600;
-}
-.newsfeed__live-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--blood);
-  box-shadow: 0 0 0 0 var(--blood);
-  animation: newsfeed-live 1.8s ease-in-out infinite;
-}
-@keyframes newsfeed-live {
-  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(224, 73, 47, 0.55); }
-  50% { opacity: 0.55; box-shadow: 0 0 0 6px rgba(224, 73, 47, 0); }
-}
-/* Dans un titre d'étagère (h3 en bloc), le point est en ligne : sans display
-   il ignorerait sa largeur et sa hauteur. */
-.shelf__title .newsfeed__live-dot {
-  display: inline-block;
-  margin-left: 0.5em;
-  vertical-align: middle;
-}
-/* --- active rubric panel: one carousel per source, stacked --- */
-.newsfeed__source {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(20px, 2.4vw, 30px);
-  animation: newsfeed-fade 0.4s var(--ease);
-}
-.newsfeed__source .shelf {
-  margin-bottom: 0;
-}
-/* « Artikel auf Französisch » (de/it) : une note sur TOUT le panneau, pas le
-   titre d'une étagère. Calée à gauche, elle se lisait comme une tête de
-   section orpheline sous un rail et un tambour centrés. */
-.newsfeed__source > .section__eyebrow {
-  text-align: center;
-}
-@keyframes newsfeed-fade {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: none; }
-}
-/* Le repère de position du tambour n'existe que sur mobile — sur large écran le
-   rail montre déjà toutes les marques d'un coup. */
-.newsfeed__dots {
-  display: none;
-}
-@media (prefers-reduced-motion: reduce) {
-  .newsfeed__live-dot { animation: none; }
-  .newsfeed__source { animation: none; }
-}
-
-/* ============================================================
-   ≤640px — LE TAMBOUR DE SOURCE
-   Les sept marques sont gravées sur un cylindre qui tourne sur
-   un axe horizontal ; une bande de lumière abricot FIXE traverse
-   le milieu du cadre. Le nom qui passe dans la bande est le nom
-   actif : la sélection est l'éclairage, pas une bordure.
-
-   Le défaut réparé : en `overflow-x` sur 360px, deux marques et
-   demie sur sept étaient visibles, et rien ne disait que les
-   autres existaient.
-
-   TROIS CHOSES À NE PAS DÉFAIRE :
-
-   1. C'EST LE MÊME BALISAGE. Les mêmes <button role="tab"> dans
-      le même role="tablist" — seule la mise en forme change. Un
-      second arbre DOM partirait en double dans les douze pages
-      que cuit `npm run prerender`, et le tambour n'est pas ce que
-      Google doit lire.
-   2. `justify-content` DOIT repasser à flex-start. La règle de
-      base centre les onglets, ce qui est juste sur une ligne ;
-      en colonne débordante, un conteneur flex centré déborde des
-      DEUX côtés et le haut de la liste devient INATTEIGNABLE au
-      défilement — les deux premières sources seraient perdues.
-   3. Le fondu des bords passe par `mask-image`, jamais par un
-      dégradé vers la couleur de fond : le site a une bascule
-      jour / nuit, et un fond en dur mentirait sous l'un des deux.
-   ============================================================ */
-@media (max-width: 640px) {
-  .newsfeed__tabwrap {
-    position: relative;
-    overflow: visible;
-    margin-bottom: 0;
-    border-bottom: 0;
-  }
-  /* La bande. Trois couches en un seul fond : deux filets abricot, fondus aux
-     extrémités pour qu'ils ne touchent pas le bord de l'écran, et la lueur. */
-  .newsfeed__tabwrap::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    /* LA BANDE ÉCLAIRE LA PISTE, DONC ELLE FAIT SA LARGEUR.
-       Écrite `inset: 50% 0 auto`, elle prenait toute la largeur du conteneur
-       alors que la piste est plafonnée à 340px : au-delà de ~405px de fenêtre,
-       30 à 80px de filet abricot nu dépassaient de chaque côté des noms. Lu sur
-       un téléphone en paysage, cela ressemble à une bordure parasite à gauche
-       et à droite du sélecteur — le symptôme même qui a lancé cette revue. Les
-       deux valeurs doivent rester identiques à celles de .newsfeed__tabs. */
-    width: min(84%, 340px);
-    height: 44px;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    background:
-      linear-gradient(90deg, transparent, var(--line-apricot) 17%, var(--line-apricot) 83%, transparent)
-        top / 100% 1px no-repeat,
-      linear-gradient(90deg, transparent, var(--line-apricot) 17%, var(--line-apricot) 83%, transparent)
-        bottom / 100% 1px no-repeat,
-      radial-gradient(86% 130% at 50% 50%, var(--drum-glow), transparent 70%);
-  }
-  /* La piste : trois rangs de 44px visibles, le reste au-delà du masque. Le
-     `padding-block` d'un rang est ce qui permet à la PREMIÈRE et à la DERNIÈRE
-     marque de venir au centre — sans lui, l'aimantation ne les atteint pas. */
-  .newsfeed__tabs {
-    position: relative;
-    z-index: 1;
-    flex-direction: column;
-    /* OBLIGATOIRE depuis que la règle de base enveloppe. Une colonne de hauteur
-       fixe qui enveloppe passe en COLONNES : les rangs au-delà du troisième
-       partiraient sur le côté au lieu de se suivre, et le repli sans
-       JavaScript perdrait la moitié des sources. */
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    /* Le tambour ne va PAS bord à bord, et ce n'est pas esthétique : sur 132px
-       de haut, un défileur pleine largeur capture le geste de quiconque fait
-       défiler la page en posant le doigt là. Les marges laissent une gouttière
-       de part et d'autre où le glissement atteint la page. La cible tactile
-       reste ~300px de large sur 44px de haut — contre ~90 × 45 avant. */
-    width: min(84%, 340px);
-    min-width: 0;
-    margin-inline: auto;
-    height: 132px;
-    gap: 0;
-    padding-block: 44px;
-    overflow-x: hidden;
-    overflow-y: auto;
-    scroll-snap-type: y mandatory;
-    perspective: 560px;
-    perspective-origin: 50% 50%;
-    scrollbar-width: none;
-    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 19%, #000 81%, transparent);
-    mask-image: linear-gradient(to bottom, transparent, #000 19%, #000 81%, transparent);
-  }
-  .newsfeed__tabs::-webkit-scrollbar {
-    display: none;
-  }
-  .newsfeed__tab {
-    flex: 0 0 44px;
-    width: 100%;
-    height: 44px;
-    padding: 0 14px;
-    margin: 0;
-    justify-content: center;
-    border-bottom: 0;
-    scroll-snap-align: center;
-  }
-
-  /* --- LE CYLINDRE ---
-     `is-drum` est posée par useSourceDrum.js, jamais par le rendu React, et
-     c'est le mécanisme du repli : sans JavaScript la classe n'arrive pas, les
-     règles ci-dessus tiennent seules, et la colonne reste une liste plate,
-     défilante et aimantée. Utilisable, sans boucle.
-
-     Avec le JS, la roue prend la main : le défilement natif est coupé (il ne
-     sait pas recoudre son début à sa fin — c'est toute la raison de cette
-     réécriture), les rangs quittent le flux et viennent se poser sur un
-     cylindre. `--a`, l'angle de chacun, est écrit par le hook. */
-  .newsfeed__tabs.is-drum {
-    overflow: hidden;
-    padding-block: 0;
-    scroll-snap-type: none;
-    /* LE GESTE N'EST CONFISQUÉ QUE SUR LES NOMS, PAS SUR TOUTE LA PISTE.
-       `touch-action: none` est descendu sur les rangs (règle suivante). Poser
-       le doigt sur un nom fait tourner la roue ; le poser sur le fond de la
-       piste, au-dessus ou en dessous des noms, fait défiler la page — comme le
-       font déjà les gouttières latérales que laisse `width: min(84%, 340px)`.
-       Auparavant la piste entière capturait le geste sur 132px de haut, juste
-       au-dessus des carrousels : un pouce posé là faisait tourner la roue au
-       lieu de faire défiler, et changeait de source sans qu'on le demande.
-       `useSourceDrum` complète la règle côté JS en ignorant tout pointerdown
-       dont la cible EST la piste — sans quoi le navigateur panoramiquerait la
-       page pendant que la roue tourne. */
-    cursor: grab;
-  }
-  .newsfeed__tabs.is-drum:active {
-    cursor: grabbing;
-  }
-  /* Tous les rangs occupent la MÊME place — le milieu du cadre — et c'est la
-     rotation seule qui les répartit. `translateZ(-62px)` puis `translateZ(62px)`
-     encadrent la rotation : le premier recule le cylindre entier, le second
-     pose le rang sur sa surface. Sans le recul, le rang de face serait 62px
-     plus près de l'œil que le plan du cadre, donc agrandi par la perspective. */
-  /* LA ZONE DE GESTE ÉPOUSE LE NOM, PAS LA PISTE.
-     Le rang faisait toute la largeur de la piste alors que la marque, centrée,
-     en occupe moins de la moitié — donc un doigt posé n'importe où sur la
-     ligne confisquait le geste. En `width: fit-content` centré, le reste de la
-     piste redevient du fond, et le fond fait défiler la page. Avec les 27px
-     libres en haut et en bas, un pouce qui ne tombe pas sur un nom fait
-     maintenant défiler la page comme partout ailleurs. */
-  .newsfeed__tabs.is-drum .newsfeed__tab {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: calc(50% - 22px);
-    width: fit-content;
-    max-width: 100%;
-    margin-inline: auto;
-    /* C'est ICI que le geste est confisqué, et nulle part ailleurs. */
-    touch-action: none;
-    backface-visibility: hidden;
-    opacity: var(--o, 1);
-    transform: translateZ(-62px) rotateX(var(--a, 0deg)) translateZ(62px);
-  }
-  .newsfeed__tab:hover,
-  .newsfeed__tab.is-active {
-    border-bottom-color: transparent;
-  }
-  /* `--apricot-ink-strong` et NON `--line-apricot`, qui est le jeton des
-     FILETS : un abricot à 40 % d'alpha, fait pour poser une ligne discrète,
-     pas pour signaler un focus. Composité sur le fond il donne 2,48:1 en nuit
-     et 1,44:1 en jour, là où WCAG 2.2 (SC 1.4.11) demande 3:1 — et sur le
-     sélecteur de l'agenda il valait EXACTEMENT la couleur de la bordure déjà
-     présente au repos, soit 1,00:1 entre les deux états : prendre le focus au
-     clavier ne changeait rien de perceptible. `--apricot-ink-strong` donne
-     12,02:1 et 6,95:1, et il servait déjà à `.footer__contact a` — c'est le
-     seul des trois jetons abricot qui passe le seuil dans LES DEUX thèmes
-     (`--apricot` retombe à 2,47:1 en jour). Trois règles étaient concernées :
-     celle-ci, `.agenda-select:focus-within` et
-     `.radio__stations-toggle:focus-visible`. Ne les rebasculez pas sur un
-     jeton de filet pour « harmoniser » : un contour de focus n'est pas une
-     ligne de séparation. */
-  .newsfeed__tab:focus-visible {
-    outline: 2px solid var(--apricot-ink-strong);
-    outline-offset: -5px;
-    border-radius: 3px;
-  }
-  /* Une seule taille pour tous les rangs : l'éloignement en perspective rend
-     déjà les voisines plus petites. Ce qui marque l'active, c'est la lumière —
-     et l'approche, qui s'ouvre quand le nom entre dans la bande. */
-  .newsfeed__tab-brand {
-    font-size: 1.18rem;
-    max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    transition: letter-spacing 0.3s var(--ease), color 0.3s var(--ease);
-  }
-  .newsfeed__tab.is-active .newsfeed__tab-brand {
-    letter-spacing: 0.07em;
-  }
-  /* Sept points de 3px : le nombre de sources, enfin écrit quelque part. */
-  .newsfeed__dots {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-    height: 12px;
-    margin: 6px 0 clamp(22px, 3.5vw, 36px);
-  }
-  .newsfeed__dot {
-    width: 3px;
-    height: 3px;
-    border-radius: 50%;
-    background: var(--line-strong);
-    transition: background 0.3s var(--ease), transform 0.3s var(--ease);
-  }
-  .newsfeed__dot.is-on {
-    background: var(--apricot-ink);
-    transform: scale(1.7);
-  }
-}
-/* Mouvement réduit : la roue ne tourne plus et ne s'éloigne plus. Le fondu
-   d'opacité reste — il ne bouge pas, et c'est lui qui dit où est le centre. */
-@media (max-width: 640px) and (prefers-reduced-motion: reduce) {
-  /* La roue tourne toujours — c'est de la manipulation directe, le doigt mène.
-     Ce qu'on retire, c'est l'animation qui court toute seule après le geste :
-     `useSourceDrum` supprime l'approche progressive et pose le rang d'un coup
-     (voir SNAP_EASE). L'inclinaison reste : elle ne bouge pas, et c'est elle
-     qui dit où est le centre. */
-  .newsfeed__tabs {
-    scroll-behavior: auto;
-  }
-  .newsfeed__tab-brand,
-  .newsfeed__dot {
-    transition: none;
-  }
-}
-
-/* ============================================================
    Agenda
    ============================================================ */
 /* The two carousels (Suisse / Monde) stack; each is a .shelf internally. */
@@ -1943,7 +1278,7 @@ html:lang(hy) .nav__brand {
 /* Le contour vit sur le CONTENEUR et non sur le `<select>` : celui-ci porte
    `outline: none` (voir plus bas) parce qu'un contour natif épouserait le
    champ nu et non la pastille arrondie. Le jeton, lui, est celui du focus et
-   non celui des filets — le raisonnement est à `.newsfeed__tab:focus-visible`. */
+   non celui des filets — le raisonnement est à `.rubricbar__link:focus-visible`. */
 .agenda-select:focus-within {
   outline: 2px solid var(--apricot-ink-strong);
   outline-offset: 2px;
@@ -2441,7 +1776,7 @@ html:lang(hy) .nav__brand {
   border-radius: 50%;
   background: var(--apricot);
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. `--apricot` tenait en
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. `--apricot` tenait en
    nuit (8,69:1) et tombait à 2,23:1 en JOUR, sous le seuil de 3:1 : le défaut
    ne se voyait que dans un thème sur deux. */
 .radio__volume input[type='range']:focus-visible {
@@ -2660,11 +1995,228 @@ html:lang(hy) .nav__brand {
     color: var(--apricot-ink);
     cursor: pointer;
   }
-  /* Jeton de focus, pas de filet — voir `.newsfeed__tab:focus-visible`. */
+  /* Jeton de focus, pas de filet — voir `.rubricbar__link:focus-visible`. */
   .radio__stations-toggle:focus-visible {
     outline: 2px solid var(--apricot-ink-strong);
     outline-offset: 2px;
     border-radius: 3px;
+  }
+}
+
+/* ============================================================
+   Barre radio permanente (RadioBar.jsx, monté dans #radio-bar).
+   Fixée en bas, présente même radio éteinte. Sa hauteur est réservée en
+   marge basse de <body> — sinon elle couvrirait la dernière ligne du pied de
+   page —, zone sûre du téléphone comprise. `:has(> #radio-bar)` : seules les
+   pages qui la portent (index.html) réservent la place ; les pages statiques
+   (brève, Culture) n'ont pas encore de barre.
+   La liste dépliée s'ouvre AU-DESSUS de la rangée, qui garde sa hauteur.
+   ============================================================ */
+:root {
+  --rbar-h: 60px;
+}
+body:has(> #radio-bar) {
+  padding-bottom: calc(var(--rbar-h) + env(safe-area-inset-bottom));
+}
+.rbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 90; /* sous le lecteur vidéo et la visionneuse (200) */
+  padding-bottom: env(safe-area-inset-bottom);
+  background: rgba(16, 15, 13, 0.97);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-top: 1px solid var(--line-strong);
+  color: var(--text);
+}
+[data-theme='light'] .rbar {
+  background: rgba(244, 237, 219, 0.97);
+}
+.rbar__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: var(--rbar-h);
+}
+.rbar__play,
+.rbar__next {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.rbar__play {
+  border: 0;
+  background: var(--apricot);
+  color: var(--on-apricot);
+}
+.rbar__play svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+.rbar__next {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--text);
+}
+.rbar__next:hover {
+  border-color: var(--line-apricot);
+}
+.rbar__next svg {
+  width: 13px;
+  height: 12px;
+  fill: currentColor;
+}
+.rbar__play:focus-visible,
+.rbar__next:focus-visible,
+.rbar__toggle:focus-visible {
+  outline: 2px solid var(--apricot-ink-strong);
+  outline-offset: 2px;
+}
+.rbar__info {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+.rbar__station {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.rbar__status {
+  min-height: 1.1em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+  color: var(--text-soft);
+}
+.rbar__live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: uppercase;
+  color: var(--apricot-ink);
+}
+.rbar__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blood);
+  animation: rbarPulse 1.6s ease-in-out infinite;
+}
+@keyframes rbarPulse {
+  50% {
+    opacity: 0.35;
+  }
+}
+.rbar__eq {
+  flex: none;
+  width: 56px;
+  height: 22px;
+}
+.rbar__toggle {
+  flex: none;
+  min-height: 40px;
+  padding: 0 4px;
+  background: none;
+  border: 0;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  color: var(--apricot-ink);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.rbar__panel {
+  max-height: min(50vh, 420px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 12px 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+.rbar__panel .radio__stations {
+  margin-top: 0;
+}
+@media (max-width: 640px) {
+  .rbar__row {
+    gap: 8px;
+  }
+  /* La place va au nom de la station : l'égaliseur se fait étroit. */
+  .rbar__eq {
+    width: 28px;
+  }
+  /* « Voir les 17 stations » sur une ligne prenait 164px à 390px : le nom de
+     la station tombait à « Première … ». Sur deux lignes, le nom respire. */
+  .rbar__toggle {
+    max-width: 9.5em;
+    white-space: normal;
+    text-align: right;
+    line-height: 1.3;
+  }
+  /* Dépliée, la bascule se réduit à son chevron : « Տեսնել ավելի քիչ » tenait
+     deux lignes et 100px à 390px, et le nom de la station, égaliseur en
+     marche, tombait en « Առաջին ծ… ». Le libellé reste le nom accessible du
+     bouton (même recette que .visually-hidden) ; la liste ouverte au-dessus
+     dit déjà ce que le chevron referme. */
+  /* Et un nom trop long pour une ligne passe sur deux, au lieu d'être rogné
+     (« Երիտասարդութեան ձայնը », 158px de place à 390px, égaliseur compris) :
+     deux lignes de nom et la ligne d'état tiennent dans --rbar-h. */
+  .rbar__station {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    white-space: normal;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .rbar.is-open .rbar__toggle {
+    min-width: 44px;
+    font-size: 1rem;
+    text-align: center;
+  }
+  .rbar.is-open .rbar__toggle-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+@media (pointer: coarse) {
+  .rbar__play,
+  .rbar__next {
+    width: 44px;
+    height: 44px;
+  }
+  .rbar__toggle {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rbar__dot {
+    animation: none;
   }
 }
 
@@ -2831,7 +2383,7 @@ html:lang(hy) .nav__brand {
 .radio-remote__key:active {
   background: var(--line-apricot);
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. Décalé vers
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. Décalé vers
    l'intérieur : la bascule coupe ce qui dépasse (overflow: hidden). */
 .radio-remote__key:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
@@ -3001,7 +2553,7 @@ html:lang(hy) .nav__brand {
     transform: translateX(4px);
   }
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. */
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. */
 .game__play:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
   outline-offset: 4px;
@@ -3073,10 +2625,21 @@ html:lang(hy) .nav__brand {
 }
 
 /* ============================================================
-   Vue /agenda — page complète, groupée par pays (une section par pays,
-   chacune sa liste). Complète l'accueil, dont le carrousel ne montre qu'un
-   pays à la fois : ici la liste ENTIÈRE, sans doublon ni carrousel.
+   Vue /agenda — sous le titre, le carrousel de l'accueil (.section--alt,
+   Agenda.jsx, tel quel), puis la liste ENTIÈRE sous son propre titre
+   (.agenda-all), groupée par pays (une section par pays, chacune sa liste).
    ============================================================ */
+.agenda-all__head {
+  padding-top: clamp(28px, 4vw, 48px);
+}
+.agenda-all__head .section__head {
+  margin: clamp(36px, 5vw, 64px) 0 0;
+}
+/* Le carrousel sans son en-tête (vue agenda) : la bande commence sous le h1,
+   les cartes doivent paraître dès le premier écran d'un téléphone. */
+.section--alt.agenda--bare {
+  padding-top: clamp(18px, 3vw, 32px);
+}
 .agenda-list {
   display: flex;
   flex-direction: column;
@@ -3161,6 +2724,14 @@ html:lang(hy) .nav__brand {
 /* --- Don Narek post card — picture + author, no Facebook chrome --- */
 .shelf__track > .fb-card {
   flex: 0 0 clamp(238px, 74vw, 264px);
+  scroll-snap-align: start;
+}
+/* Les cartes Instagram, sur la même piste. Cette règle vivait avec l'ancienne
+   carte d'article (.card, retirée le 29 nov. 2026) et est partie avec elle :
+   sans elle, les 90 tuiles du mur tombaient à 45 px (14 px sur téléphone),
+   sans aucune erreur. softnav-check mesure désormais leur largeur. */
+.shelf__track > .ig-card {
+  flex: 0 0 clamp(238px, 74vw, 272px);
   scroll-snap-align: start;
 }
 .fb-card {
@@ -3287,6 +2858,12 @@ html:lang(hy) .nav__brand {
   font-size: 1.16rem;
   line-height: 1.1;
   color: var(--text);
+  /* Un nom de galerie en deux écritures allongeait TOUTES les cartes. */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .fb-card__cta {
   align-self: start;
@@ -3510,7 +3087,7 @@ html:lang(hy) .nav__brand {
   color: var(--apricot-ink);
   cursor: pointer;
 }
-/* Jeton de focus, pas de filet — voir `.newsfeed__tab:focus-visible`. */
+/* Jeton de focus, pas de filet — voir `.rubricbar__link:focus-visible`. */
 .ig-accounts__toggle:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
   outline-offset: 2px;
@@ -3841,7 +3418,7 @@ html:lang(hy) .nav__brand {
 .privacy[open] > summary {
   color: var(--text-soft);
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. 2,47:1 en jour avant. */
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. 2,47:1 en jour avant. */
 .privacy > summary:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
   outline-offset: 4px;
@@ -3889,12 +3466,7 @@ html.js .reveal.is-visible {
   transform: none;
 }
 @media (prefers-reduced-motion: reduce) {
-  .reveal,
-  .hero__kicker,
-  .hero__title,
-  .hero__tagline,
-  .hero .ornament,
-  .hero__date {
+  .reveal {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
@@ -3941,19 +3513,27 @@ html.js .reveal.is-visible {
     padding: 8px 0;
     max-height: 0;
     overflow: hidden;
-    transition: max-height 0.32s var(--ease);
+    /* Replié, le menu reste dans le DOM : sans `visibility: hidden`, Tab
+       parcourait ses cinq liens et le bouton du thème, invisibles. La
+       visibilité bascule APRÈS la fermeture (délai de 0.32s), et dès
+       l'ouverture : l'animation reste entière dans les deux sens. */
+    visibility: hidden;
+    transition: max-height 0.32s var(--ease), visibility 0s linear 0.32s;
   }
   /* Plafond de la transition, pas une hauteur voulue : il doit dépasser le
      menu ouvert, sinon le dernier lien est rogné sans le moindre signe.
-     Mesuré à 360px (pointer: coarse) avec sept liens (Jeux, 11 nov. 2026) :
-     scrollHeight 203px dans les sept langues — les liens sont en ligne, leur
-     rembourrage de 14px ne s'empile pas. Si un jour ils passent en bloc
-     (45px chacun), 7 × 45 + 16 = 331px : 400 garde une vraie marge dans les
-     deux cas. */
+     Cinq liens en bloc (45px chacun, 28 nov. 2026), plus la ligne du
+     thème : ~300px, sous le plafond de 400 qui garde une vraie marge. */
   .nav__links.is-open {
     max-height: 400px;
+    visibility: visible;
+    transition: max-height 0.32s var(--ease), visibility 0s;
   }
+  /* En bloc : en ligne, les 14px de rembourrage ne s'empilaient pas et les
+     cibles se chevauchaient (27px d'un lien à l'autre, mesuré à 390px).
+     Cinq liens × 45px + le thème : ~300px, sous le plafond de 400. */
   .nav__links a {
+    display: block;
     width: 100%;
     padding: 14px clamp(20px, 5vw, 56px);
   }
@@ -3963,18 +3543,31 @@ html.js .reveal.is-visible {
   .nav__toggle {
     display: inline-block;
   }
-  /* Drop the wordmark, keep the knot: the mark alone is the mobile logo.
-     :not(.ornament) matters — KnotMark is itself a <span>, so a bare
-     `.nav__brand span` hides the knot too and collapses the whole brand
-     (and its home link) to a 0×0, untappable box. */
-  .nav__brand span:not(.ornament) {
+  /* La marque garde son mot sur téléphone (le nœud seul a disparu avec le
+     héros) ; un rien plus petite, et 44px de haut pour le doigt. */
+  .nav__brand {
+    /* 1.4rem dès 390px ; en dessous elle rétrécit, sinon l'en-tête élargit la
+       page (mesuré : 16px de trop en fr, 54 en hy à 320px ; 14 en hy à 360). */
+    font-size: clamp(1.05rem, 8vw - 0.55rem, 1.4rem);
+    min-height: 44px;
+  }
+  .nav__inner {
+    gap: clamp(4px, 11.4vw - 32.5px, 12px);
+  }
+  .nav__tools {
+    gap: clamp(4px, 5.7vw - 14.2px, 8px);
+  }
+  .nav__radio {
+    width: 36px;
+    padding: 0;
+  }
+  /* Le thème passe dans le menu ☰ (Nav.jsx, themeToggle). */
+  .nav__theme--bar {
     display: none;
   }
-  /* The 26px knot is the whole home link once the wordmark is gone; padded
-     out (and pulled back by the same margin) to a 44px touch target. */
-  .nav__brand {
-    padding: 9px;
-    margin: -9px;
+  .nav__menu-theme {
+    display: block;
+    padding: 8px clamp(20px, 5vw, 56px) 4px;
   }
 }
 @media (max-width: 480px) {
@@ -3983,7 +3576,6 @@ html.js .reveal.is-visible {
     height: 36px;
     font-size: 1.35rem;
   }
-  .card,
   .shelf__track > .ig-card,
   .shelf__track > .fb-card,
   .agenda-card {
@@ -4003,6 +3595,10 @@ html.js .reveal.is-visible {
   .theme-toggle {
     width: 44px;
     height: 44px;
+  }
+  .nav__radio {
+    height: 44px;
+    min-width: 44px;
   }
   .nav__toggle {
     padding: 11px 14px;
@@ -4109,6 +3705,9 @@ html.js .reveal.is-visible {
   }
   .agenda-select__field {
     min-height: 44px;
+    /* Sous 16px, Safari sur iPhone zoome la page à l'ouverture du menu. */
+    font-size: 16px;
+    letter-spacing: 0.04em;
   }
 }
 
@@ -4131,7 +3730,7 @@ html.js .reveal.is-visible {
   font: inherit;
   cursor: zoom-in;
 }
-/* Jeton de focus — voir `.newsfeed__tab:focus-visible`. 2,72:1 en jour avant. */
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. 2,72:1 en jour avant. */
 .fb-card:focus-visible,
 .ig-card:focus-visible {
   outline: 2px solid var(--apricot-ink-strong);
@@ -4717,41 +4316,118 @@ html.js .reveal.is-visible {
   min-height: 100vh;
 }
 .brief-nav {
+  position: relative;
+  z-index: 50;
   border-bottom: 1px solid var(--line);
 }
 .brief-nav__inner {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
-  gap: 8px 24px;
-  padding-block: 18px;
+  gap: 10px 28px;
+  padding-block: 12px;
 }
+/* La marque des pages statiques est celle de Nav.jsx : Fraunces italique,
+   dégradé abricot. Le jeton (et non la référence latine en dur de
+   .nav__brand) : la convention du bloc .brief, gardée par un test. */
 .brief-nav__brand {
   font-family: var(--font-display);
   font-size-adjust: var(--fsa-display);
   font-style: italic;
-  font-size: 1.35rem;
-  color: var(--apricot-ink);
+  font-weight: 600;
+  font-size: 1.62rem;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  padding-right: 0.08em;
+  color: transparent;
+  background: linear-gradient(100deg, var(--apricot-deep), var(--apricot-bright) 55%, var(--apricot));
+  -webkit-background-clip: text;
+  background-clip: text;
   text-decoration: none;
+  white-space: nowrap;
+}
+html:lang(hy) .brief-nav__brand {
+  letter-spacing: 0;
+  font-style: normal;
 }
 .brief-nav__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 18px;
+  gap: 6px 22px;
+  margin-right: auto;
 }
 .brief-nav__links a {
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.78rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-soft);
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.97rem;
+  font-weight: 600;
+  color: var(--text);
   text-decoration: none;
+}
+.brief-nav__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
 }
 .brief-nav__links a:hover,
 .brief-nav__links a:focus-visible {
   color: var(--apricot-ink);
+}
+/* Sur téléphone, le bouton radio rejoint la marque sur la première ligne :
+   dans .brief-nav__tools, à côté des sept pastilles de langue (~315px), il
+   ne tenait pas dans 350px et prenait une rangée à lui seul (mesuré à
+   390px). `display: contents` en fait un élément de la bande, que `order`
+   place après la marque ; les liens puis les langues suivent. */
+@media (max-width: 640px) {
+  .brief-nav__tools {
+    display: contents;
+  }
+  .brief-nav .nav__radio {
+    order: 1;
+  }
+  .brief-nav__links {
+    order: 2;
+  }
+  html:not(.js) .brief-nav .lang {
+    order: 3;
+  }
+  .brief-nav__inner {
+    gap: 8px 10px;
+  }
+  .brief-nav__brand {
+    margin-right: auto;
+  }
+  .brief-nav .nav__radio {
+    width: 36px;
+    padding: 0;
+  }
+  html.js .brief-nav .lang-fold {
+    order: 1;
+  }
+  /* Le thème ferme la rangée des liens : avec lui, la première ligne (marque,
+     radio, langue) ne tient pas à 360px. */
+  html.js .brief-nav__links {
+    flex: 1;
+    min-width: min(240px, 70%);
+    /* Une seule rangée, qui défile au doigt si la langue est longue : sur deux,
+       l'en-tête prenait 170px au-dessus de chaque article. */
+    flex-wrap: nowrap;
+    column-gap: 13px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  html.js .brief-nav__links::-webkit-scrollbar {
+    display: none;
+  }
+  html.js .brief-nav__links a {
+    flex: none;
+    font-size: 0.9rem;
+  }
+  .brief-nav .theme-toggle {
+    order: 3;
+  }
 }
 .brief {
   max-width: 46rem;
@@ -4889,13 +4565,21 @@ html.js .reveal.is-visible {
   }
 }
 
-/* === Culture (pages statiques, scripts/lib/culture-pages.mjs, et bloc
-   « À lire » de l'accueil, CultureTeaser.jsx) ===
+/* === Culture (pages statiques, scripts/lib/culture-pages.mjs) ===
    Convention du fichier : chaque font-family est suivie de son
    font-size-adjust. */
-.culture {
-  max-width: 46rem;
-  padding-block: 40px 64px;
+/* Le texte reste en colonne de lecture, centrée ; la barre des rubriques, elle,
+   prend toute la largeur du site, comme sur l'index Culture et la vue
+   Actualités : dans la colonne elle passait sur deux rangées et sautait de
+   place d'une page à l'autre (demande de Nareg, 1er déc. 2026). */
+.culture,
+.article {
+  padding-block: clamp(20px, 4vw, 40px) 64px;
+}
+.culture > :not(.rubricbar),
+.article > :not(.rubricbar) {
+  max-width: calc(46rem - 2 * clamp(20px, 5vw, 56px));
+  margin-inline: auto;
 }
 .culture__kicker {
   font-family: var(--font-mono);
@@ -4964,10 +4648,12 @@ html.js .reveal.is-visible {
   border: 1px solid var(--line);
 }
 /* Le motif d'un article sans image, partout où il en manque une : en tête
-   d'article, sur une vignette, dans le carrousel de l'accueil. Une règle. */
+   d'article, sur une vignette, dans une case Culture de l'accueil. Une règle. */
 .culture__figure--motif,
 .culture-thumb--motif,
-.cc__motif {
+.ccase__motif,
+.vcard__motif,
+.une__media.culture-motif {
   background: repeating-linear-gradient(45deg, var(--line) 0 1px, transparent 1px 14px);
 }
 .culture__credit {
@@ -5027,8 +4713,12 @@ html.js .reveal.is-visible {
 .culture__video-frame {
   width: min(100%, 340px);
   aspect-ratio: 9 / 16;
+  margin-inline: auto;
   border: 1px solid var(--line-apricot);
   background: var(--surface);
+}
+.culture__video h2 {
+  text-align: center;
 }
 .culture__video-frame iframe {
   display: block;
@@ -5077,26 +4767,6 @@ html.js .reveal.is-visible {
   font-size: 0.95rem;
   line-height: 1.5;
   color: var(--text-soft);
-}
-.culture-teaser {
-  padding-block: 48px;
-}
-.culture-teaser__title {
-  font-family: var(--font-display);
-  font-size-adjust: var(--fsa-display);
-  font-size: clamp(1.6rem, 4vw, 2.2rem);
-  margin: 0 0 0.8em;
-}
-.culture-teaser__all {
-  display: inline-block;
-  margin-top: 1.2em;
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.8rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--apricot-ink);
-  text-decoration: none;
 }
 /* Le sélecteur de langue des pages statiques reprend .lang (Nav.jsx). Le
    fond semi-opaque de .lang suppose la nav sombre de l'accueil : ici, la
@@ -5316,138 +4986,10 @@ img.culture-thumb {
   }
 }
 
-/* Le carrousel de l'accueil (CultureTeaser.jsx) : un article à la fois.
-   L'image porte la diapositive ; le texte se tient à côté, aligné à gauche,
-   et passe dessous sur un téléphone. */
-.culture-teaser__head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px 24px;
-  margin-bottom: 0.8em;
-}
-.culture-teaser__head .culture-teaser__title {
-  margin: 0;
-}
-.culture-teaser__head .culture-teaser__all {
-  margin-top: 0;
-}
-.cc:focus-visible {
-  outline: 2px solid var(--apricot);
-  outline-offset: 6px;
-}
-.cc__viewport {
-  overflow: hidden;
-}
-.cc__track {
-  display: flex;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  transition: transform 0.55s var(--ease);
-}
-.cc__slide {
-  flex: 0 0 100%;
-  min-width: 0;
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  gap: clamp(20px, 4vw, 56px);
-  align-items: center;
-}
-.cc__media {
-  display: block;
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  background: var(--surface);
-}
-.cc__media img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.cc__motif {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-.cc__title {
-  font-family: var(--font-display);
-  font-size-adjust: var(--fsa-display);
-  font-size: clamp(1.5rem, 3vw, 2.3rem);
-  line-height: 1.12;
-  margin: 0 0 0.5em;
-  text-wrap: balance;
-}
-.cc__title a {
-  color: var(--text);
-  text-decoration: none;
-}
-.cc__title a:hover {
-  color: var(--apricot-ink);
-}
-.cc__desc {
-  font-family: var(--font-body);
-  font-size-adjust: var(--fsa-body);
-  font-size: 1.02rem;
-  line-height: 1.6;
-  color: var(--text-soft);
-  margin: 0 0 1.2em;
-  max-width: 34em;
-}
-.cc__read {
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.8rem;
-  letter-spacing: 0.08em;
-  color: var(--apricot-ink);
-  /* Un soulignement plutôt qu'une bordure : sous @media (pointer: coarse) le
-     lien grandit à 44px, et une bordure basse partirait loin sous le texte. */
-  text-decoration: underline;
-  text-decoration-color: var(--line-apricot);
-  text-underline-offset: 0.3em;
-}
-.cc__controls {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-top: 20px;
-}
-.cc__count {
-  margin: 0;
-  min-width: 4ch;
-  text-align: center;
-  font-family: var(--font-mono);
-  font-size-adjust: var(--fsa-util);
-  font-size: 0.8rem;
-  color: var(--text-faint);
-}
-@media (max-width: 640px) {
-  .cc__slide {
-    grid-template-columns: minmax(0, 1fr);
-    align-items: start;
-  }
-  .cc__media {
-    aspect-ratio: 3 / 2;
-  }
-  .cc__controls {
-    justify-content: center;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .cc__track {
-    transition: none;
-  }
-}
-
 @media (pointer: coarse) {
   /* Commandes isolées seulement : les liens du crédit et de l'événement sont
      au fil d'une phrase (exemptés), alors que le fil d'Ariane et les sources
      sont des cibles à part entière. */
-  .culture-teaser__all,
-  .cc__read,
   .culture__kicker a,
   .culture__sources a {
     min-height: 44px;
@@ -5573,4 +5115,1189 @@ img.culture-thumb {
   clip: rect(0 0 0 0);
   white-space: nowrap;
   border: 0;
+}
+
+/* ------------------------------------------------------------------
+   Vue « Actualités » (NewsPage) : barre des rubriques, grille « À la
+   une » façon RTS (UneGrid) et sa suite (NewsMore). Chaque
+   font-family est suivie de son font-size-adjust (pieges-rendu.md).
+   ------------------------------------------------------------------ */
+.newspage {
+  padding-top: clamp(20px, 4vw, 40px);
+}
+
+/* La barre des rubriques, façon RTS : « À la une • Arménie • Politique… »,
+   des points abricot entre les mots. Sur téléphone, une ligne qui défile à
+   l'horizontale DANS son propre conteneur (`min-width: 0`, sinon elle
+   élargirait la page — voir « un titre d'étagère ne doit jamais élargir la
+   page »).
+
+   Le filet du bas est une ombre INTERNE de la liste, pas une bordure du
+   conteneur avec une marge de −1px sur les liens : `overflow-x: auto` (téléphone) force
+   `overflow-y` hors de `visible`, et ce pixel de chevauchement rognait le
+   soulignement de la rubrique courante (et ouvrait un défilement vertical
+   d'un pixel) sur téléphone. L'ombre interne se peint sous les liens : le
+   soulignement abricot la recouvre, sans rien qui déborde. */
+.rubricbar {
+  margin-bottom: clamp(20px, 4vw, 36px);
+}
+.rubricbar__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  box-shadow: inset 0 -1px 0 var(--line);
+}
+/* Sur ordinateur la barre passe à la ligne si elle ne tient pas (colonne
+   étroite des pages Culture et résumé) ; sur téléphone, elle défile.
+
+   Le point précède CHAQUE rubrique, et la liste est décalée à gauche de la
+   largeur d'un point (4px + 2 × 14px) dans un conteneur qui rogne : le point
+   de tête de chaque rangée tombe hors champ. Avec `li + li::before`, la
+   deuxième rangée d'une barre repliée commençait par un point orphelin
+   (« • Culture • Sports • Opinion », page résumé à 1280px). */
+@media (min-width: 761px) {
+  .rubricbar {
+    overflow: hidden;
+  }
+  .rubricbar__list {
+    margin-left: -32px;
+  }
+  html:lang(hy) .rubricbar__list {
+    margin-left: -24px;
+  }
+}
+@media (max-width: 760px) {
+  .rubricbar__list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .rubricbar__list::-webkit-scrollbar {
+    display: none;
+  }
+  .rubricbar__list li:first-child::before {
+    display: none;
+  }
+}
+.rubricbar__list li {
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+.rubricbar__list li::before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  margin: 0 14px;
+  border-radius: 50%;
+  background: var(--apricot);
+  opacity: 0.7;
+}
+/* Les libellés arméniens sont les plus longs : à 14px d'écart la barre
+   débordait de 68px à la largeur plafond (--maxw), « Կարծիք » caché sans
+   indice. 10px la fait tenir (mesuré à 1280px). */
+html:lang(hy) .rubricbar__list li::before {
+  margin: 0 10px;
+}
+.rubricbar__link {
+  display: inline-block;
+  padding: 11px 0;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-soft);
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+.rubricbar__link:hover {
+  color: var(--text);
+}
+.rubricbar__link.is-current {
+  color: var(--text);
+  font-weight: 700;
+  border-bottom-color: var(--apricot);
+}
+/* JETON DE FOCUS DU SITE — les autres règles de focus y renvoient.
+   `--apricot-ink-strong` et NON `--line-apricot`, qui est le jeton des
+   FILETS : un abricot à 40 % d'alpha, fait pour poser une ligne discrète,
+   pas pour signaler un focus. Composité sur le fond il donne 2,48:1 en nuit
+   et 1,44:1 en jour, là où WCAG 2.2 (SC 1.4.11) demande 3:1 — et sur le
+   sélecteur de l'agenda il valait EXACTEMENT la couleur de la bordure déjà
+   présente au repos, soit 1,00:1 entre les deux états : prendre le focus au
+   clavier ne changeait rien de perceptible. `--apricot-ink-strong` donne
+   12,02:1 et 6,95:1, et il servait déjà à `.footer__contact a` — c'est le
+   seul des trois jetons abricot qui passe le seuil dans LES DEUX thèmes
+   (`--apricot` retombe à 2,47:1 en jour). Trois règles étaient concernées :
+   l'onglet de l'ancien fil par source (retiré le 28 nov. 2026),
+   `.agenda-select:focus-within` et `.radio__stations-toggle:focus-visible`. Ne les rebasculez pas sur un
+   jeton de filet pour « harmoniser » : un contour de focus n'est pas une
+   ligne de séparation.
+
+   Tracé VERS L'INTÉRIEUR : la barre rogne (`overflow: hidden` dès 761px, `overflow-y: hidden` du
+   défileur sur téléphone), et un contour extérieur y était coupé net. */
+.rubricbar__link:focus-visible {
+  outline: 2px solid var(--apricot-ink-strong);
+  outline-offset: -2px;
+  border-radius: 3px;
+}
+@media (pointer: coarse) {
+  .rubricbar__link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+/* L'accueil : la une juste sous la nav (plus de barre des rubriques depuis
+   le 28 nov. 2026), avec le même retrait que le haut de la vue Actualités. */
+.home-une {
+  padding-top: clamp(20px, 4vw, 40px);
+}
+
+/* La grille « À la une ». Bureau : trois colonnes, la grande carte sur
+   deux colonnes et deux rangs, deux cartes à sa droite, puis une rangée
+   de trois. */
+.une__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-bottom: 20px;
+}
+.une__heading {
+  font-size: clamp(1.9rem, 4.6vw, 3rem);
+  color: var(--text);
+  margin: 0;
+}
+/* L'âge de l'instantané (UpdatedStamp), en petit À CÔTÉ du titre, comme sur
+   la maquette — pas rejeté au bord droit. */
+.une__head:has(.une__stamp) {
+  justify-content: flex-start;
+}
+.une__stamp {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.85rem;
+  color: var(--text-faint);
+}
+.une__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 28px);
+}
+.une__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: border-color 0.2s var(--ease);
+}
+.une__card:hover {
+  border-color: var(--line-apricot);
+}
+.une__card--lead {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.une__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--surface-raised);
+}
+.une__card--lead .une__media {
+  flex: 1;
+  min-height: 0;
+}
+.une__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease);
+}
+.une__card:hover .une__media img {
+  transform: scale(1.03);
+}
+.une__media--motif {
+  background: linear-gradient(135deg, var(--c1, var(--basalt-4)), var(--c2, var(--basalt)));
+}
+.une__motif {
+  position: absolute;
+  inset: 0;
+  width: 46%;
+  height: 46%;
+  margin: auto;
+  color: var(--ink, var(--apricot));
+  opacity: 0.9;
+}
+.une__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px 16px;
+}
+.une__card--lead .une__body {
+  padding: 18px 22px 22px;
+}
+.une__rubric {
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--apricot-ink);
+}
+.une__title {
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.22;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.une__card--lead .une__title {
+  font-size: clamp(1.35rem, 2.6vw, 2rem);
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+.une__title a {
+  color: var(--text);
+}
+/* Un seul lien par carte (le titre), étendu à toute la carte. */
+.une__title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.une__card:hover .une__title a,
+.une__title a:focus-visible {
+  color: var(--apricot-ink-strong);
+}
+/* Le contour suit le focus CLAVIER du lien, pas le clic : :focus-within
+   s'allumait aussi sous la souris. `:has()` d'abord, :focus-within en repli
+   pour un moteur qui ne le connaît pas. */
+.une__card:has(a:focus-visible) {
+  outline: 2px solid var(--apricot);
+  outline-offset: 2px;
+}
+@supports not selector(:has(a)) {
+  .une__card:focus-within {
+    outline: 2px solid var(--apricot);
+    outline-offset: 2px;
+  }
+}
+.une__title a:focus-visible {
+  outline: none;
+}
+.une__meta {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+/* Tablette : deux colonnes, la grande carte sur toute la largeur. */
+@media (max-width: 960px) {
+  .une__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .une__card--lead {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+}
+
+/* Téléphone : la grande carte, puis une liste — titre à gauche, vignette
+   carrée à droite. */
+@media (max-width: 640px) {
+  .une__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .une__card--lead {
+    margin-bottom: 8px;
+  }
+  .une__card:not(.une__card--lead) {
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 14px;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--line);
+    padding: 14px 0;
+  }
+  .une__card:not(.une__card--lead) .une__media {
+    flex: 0 0 88px;
+    width: 88px;
+    aspect-ratio: 1 / 1;
+  }
+  .une__card:not(.une__card--lead) .une__body {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+  }
+  .une__card:not(.une__card--lead) .une__title {
+    font-size: 1rem;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+  }
+}
+
+/* Les cases Culture de l'accueil (CultureCases.jsx) : quatre de front, image
+   3:4 sous un dégradé sombre, rubrique et titre par-dessus. Le dégradé et le
+   texte sont en couleurs FIXES, claires sur sombre, dans les deux thèmes :
+   ils se lisent sur la photo, pas sur le fond de page. Un seul lien (le titre)
+   étendu à la case : la case est `isolation: isolate`, l'image et le dégradé
+   en z-index négatif, de sorte que le texte (non positionné) passe devant et
+   que le ::after du lien se mesure sur la case entière. */
+.ccases {
+  padding-block: clamp(32px, 5vw, 56px) 8px;
+}
+.ccases__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-bottom: 18px;
+}
+.ccases__title {
+  font-family: var(--font-display);
+  font-size-adjust: var(--fsa-display);
+  font-size: clamp(1.6rem, 3vw, 1.9rem);
+  color: var(--text);
+  margin: 0;
+}
+.ccases__all {
+  margin-left: auto;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--apricot-ink);
+}
+.ccases__all:hover {
+  color: var(--apricot-ink-strong);
+}
+.ccases__list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ccase {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--surface-raised);
+}
+.ccase img,
+.ccase__motif {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+}
+.ccase img {
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+.ccase:hover img {
+  transform: scale(1.04);
+}
+.ccase::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, transparent 35%, rgba(10, 9, 7, 0.55) 62%, rgba(10, 9, 7, 0.92));
+  pointer-events: none;
+}
+.ccase__text {
+  padding: 18px 18px 20px;
+  min-width: 0;
+}
+.ccase__rubric {
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #ffc869;
+}
+.ccase__title {
+  font-family: var(--font-display);
+  font-size-adjust: var(--fsa-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.18;
+  margin: 6px 0 0;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.ccase__title a {
+  color: #f6efe0;
+}
+.ccase__title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.ccase:hover .ccase__title a {
+  text-decoration: underline;
+  text-decoration-color: #ffc869;
+  text-underline-offset: 3px;
+}
+.ccase:has(a:focus-visible) {
+  outline: 2px solid var(--apricot);
+  outline-offset: 2px;
+}
+.ccase__title a:focus-visible {
+  outline: none;
+}
+@supports not selector(:has(a)) {
+  .ccase__title a:focus-visible {
+    outline: 2px solid #ffc869;
+  }
+}
+/* Tablette : 2 × 2, cases plus basses. */
+@media (max-width: 1000px) {
+  .ccases__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ccase {
+    aspect-ratio: 4 / 3;
+  }
+}
+/* Téléphone : une rangée qui défile au doigt, une case et un bout de la
+   suivante à l'écran. La rangée déborde dans la gouttière du conteneur
+   (marge négative = son rembourrage) pour aller d'un bord à l'autre. */
+@media (max-width: 640px) {
+  .ccases__list {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 78%;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-inline: calc(-1 * clamp(20px, 5vw, 56px));
+    padding-inline: clamp(20px, 5vw, 56px);
+    scroll-padding-inline: clamp(20px, 5vw, 56px);
+  }
+  .ccases__list::-webkit-scrollbar {
+    display: none;
+  }
+  .ccase {
+    aspect-ratio: 4 / 5;
+    scroll-snap-align: start;
+  }
+}
+@media (pointer: coarse) {
+  .ccases__all {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ccase img {
+    transition: none;
+  }
+  .ccase:hover img {
+    transform: none;
+  }
+}
+
+/* « La culture en vidéo » (VideoStrip.jsx) : une bande sur fond --surface,
+   cartes 9:16 — cinq de front sur ordinateur, trois sur tablette, environ
+   2,2 au doigt sur téléphone. Comme les cases Culture, le texte et le dégradé
+   de la carte sont en couleurs FIXES (clair sur sombre) : ils se lisent sur
+   l'image, pas sur le fond de page. */
+.videos {
+  background: var(--surface);
+  margin-top: clamp(32px, 5vw, 56px);
+  padding-block: clamp(28px, 4vw, 40px);
+}
+.videos__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-bottom: 18px;
+}
+.videos__title {
+  font-family: var(--font-display);
+  font-size-adjust: var(--fsa-display);
+  font-size: clamp(1.6rem, 3vw, 1.9rem);
+  color: var(--text);
+  margin: 0;
+}
+.videos__arrows {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+.videos__arrows button {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.videos__arrows button:hover:not(:disabled) {
+  border-color: var(--apricot);
+  color: var(--apricot-ink);
+}
+.videos__arrows button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.videos__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 4 * 16px) / 5);
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+.videos__track::-webkit-scrollbar {
+  display: none;
+}
+.videos__track > li {
+  scroll-snap-align: start;
+  min-width: 0;
+}
+.vcard {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #0b0a08;
+  color: #f6efe0;
+  text-align: left;
+  cursor: pointer;
+}
+.vcard img,
+.vcard__motif {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+}
+.vcard img {
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+.vcard:hover img {
+  transform: scale(1.04);
+}
+.vcard::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, transparent 42%, rgba(10, 9, 7, 0.88));
+  pointer-events: none;
+}
+.vcard:focus-visible {
+  outline: 2px solid var(--apricot);
+  outline-offset: 2px;
+}
+.vcard__text {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+}
+.vcard__title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+  margin-bottom: 10px;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.22;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.vcard__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 11px 4px 5px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.55);
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.vcard__play {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding-left: 2px;
+  border-radius: 50%;
+  background: #f6efe0;
+  color: #111;
+  font-size: 0.6rem;
+}
+@media (max-width: 1000px) {
+  .videos__track {
+    grid-auto-columns: calc((100% - 2 * 16px) / 3);
+  }
+}
+/* Téléphone : environ deux cartes et un bout de la troisième, la rangée
+   déborde dans la gouttière du conteneur (comme les cases Culture). Les
+   flèches restent (demande du 28 nov. 2026) : le doigt n'est pas le seul
+   geste, et sans elles rien ne dit que la bande continue. */
+@media (max-width: 640px) {
+  .videos__track {
+    grid-auto-columns: 44%;
+    gap: 10px;
+    margin-inline: calc(-1 * clamp(20px, 5vw, 56px));
+    padding-inline: clamp(20px, 5vw, 56px);
+    scroll-padding-inline: clamp(20px, 5vw, 56px);
+  }
+  .vcard__title {
+    font-size: 0.95rem;
+  }
+}
+@media (pointer: coarse) {
+  .videos__arrows button {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* Le lecteur plein écran (VideoPlayer.jsx), comportement RTS : fond presque
+   noir dans les deux thèmes (une salle de projection, pas la page), texte
+   clair fixe, la vidéo courante en abricot dans les repères. */
+.vp {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(5, 5, 5, 0.94);
+  color: #f6efe0;
+  animation: lbFade 0.25s var(--ease);
+  overscroll-behavior: contain;
+}
+.vp__top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: calc(14px + env(safe-area-inset-top, 0px)) calc(20px + env(safe-area-inset-right, 0px)) 14px
+    calc(20px + env(safe-area-inset-left, 0px));
+}
+.vp__head {
+  flex: 1;
+  min-width: 0;
+}
+.vp__title {
+  margin: 0;
+  max-width: 40rem;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+.vp__count {
+  margin: 3px 0 0;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.82rem;
+  color: #b9af9a;
+}
+.vp__close {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(0, 0, 0, 0.4);
+  color: #f6efe0;
+  cursor: pointer;
+}
+.vp__close svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+}
+.vp__close:hover,
+.vp__nav:hover:not(:disabled) {
+  border-color: #ffc869;
+}
+.vp__close:focus-visible,
+.vp__nav:focus-visible {
+  outline: 2px solid #ffc869;
+  outline-offset: 2px;
+}
+.vp__stage {
+  position: absolute;
+  inset: 76px 0 64px;
+  display: grid;
+  place-items: center;
+}
+.vp__frame {
+  position: relative;
+  height: 100%;
+  aspect-ratio: 9 / 16;
+  max-width: 92%;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #000;
+}
+.vp__frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.vp__nav {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(0, 0, 0, 0.45);
+  color: #f6efe0;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.vp__nav--prev {
+  left: 24px;
+}
+.vp__nav--next {
+  right: 24px;
+}
+.vp__nav:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+.vp__rail {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: min(90%, 72rem);
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.vp__rail span {
+  flex: 0 1 30px;
+  min-width: 3px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.3);
+}
+.vp__rail span.is-current {
+  background: #ffc869;
+}
+.vp__hint {
+  display: none;
+}
+/* Téléphone : la vidéo prend toute la largeur ; les repères montent sous le
+   titre, et une bande en bas, hors de l'iframe, reçoit le geste (un glissé
+   SUR la vidéo va au lecteur YouTube, document d'une autre origine). */
+@media (max-width: 640px) {
+  .vp__top {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent);
+  }
+  /* Deux lignes au plus : les repères sont posés à hauteur fixe dessous. */
+  .vp__title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+  /* Les flèches ‹ › (retouches du 28 nov., vague 2) : dans la bande du bas,
+     de part et d'autre de la consigne, HORS de l'iframe — ni sur la vidéo ni
+     sur les commandes du lecteur YouTube. 44 px, inactives aux bouts comme
+     sur ordinateur ; le glissement reste. */
+  .vp__nav {
+    top: auto;
+    bottom: calc(6px + env(safe-area-inset-bottom, 0px));
+    transform: none;
+    width: 44px;
+    height: 44px;
+    font-size: 1.4rem;
+  }
+  .vp__nav--prev {
+    left: calc(12px + env(safe-area-inset-left, 0px));
+  }
+  .vp__nav--next {
+    right: calc(12px + env(safe-area-inset-right, 0px));
+  }
+  .vp__rail {
+    top: calc(78px + env(safe-area-inset-top, 0px));
+    bottom: auto;
+    left: 0;
+    transform: none;
+    width: 100%;
+    height: 12px;
+    gap: 3px;
+    padding: 0 20px;
+  }
+  .vp__rail span {
+    flex: 1 1 0;
+    min-width: 2px;
+  }
+  .vp__stage {
+    inset: calc(98px + env(safe-area-inset-top, 0px)) 0 calc(56px + env(safe-area-inset-bottom, 0px));
+  }
+  .vp__frame {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: auto;
+    border-radius: 0;
+  }
+  .vp__hint {
+    display: grid;
+    place-items: center;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: calc(56px + env(safe-area-inset-bottom, 0px));
+    margin: 0;
+    /* La place des deux flèches (44 px + 12 px de bord + 8 px d'air). */
+    padding: 0 64px env(safe-area-inset-bottom, 0px);
+    font-family: var(--font-body);
+    font-size-adjust: var(--fsa-body);
+    font-size: 0.82rem;
+    color: #d6ccb6;
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .videos__track {
+    scroll-behavior: auto;
+  }
+  .vcard img {
+    transition: none;
+  }
+  .vcard:hover img {
+    transform: none;
+  }
+  .vp {
+    animation: none;
+  }
+}
+
+/* La suite de la une (NewsMore.jsx) : les cartes de .une__grid, sans grande
+   carte — rangées de trois, deux sur tablette, liste titre + vignette sur
+   téléphone (règles .une__card:not(.une__card--lead) ci-dessus). */
+.newsmore {
+  margin-top: clamp(16px, 2.4vw, 28px);
+}
+@media (max-width: 640px) {
+  .newsmore {
+    margin-top: 0;
+  }
+  /* Sous la une, la liste continue : le filet de tête de la première carte
+     ajoutée suffit, pas de marge en plus. */
+}
+.newsmore__actions {
+  display: flex;
+  justify-content: center;
+  /* Bande propre au bouton : même espace au-dessus (dernière carte) et
+     au-dessous (pied de page) — en padding, que rien ne fusionne ni ne
+     rogne. Le bouton ne doit jamais toucher le filet du pied. */
+  margin: 0;
+  padding: clamp(40px, 6vw, 72px) 0;
+}
+.newsmore__btn {
+  min-height: 44px;
+  padding: 10px 28px;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+.newsmore__btn:hover {
+  border-color: var(--apricot);
+  color: var(--apricot-ink-strong);
+}
+/* Jeton de focus — voir `.rubricbar__link:focus-visible`. */
+.newsmore__btn:focus-visible {
+  outline: 2px solid var(--apricot-ink-strong);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .newsmore__btn {
+    transition: none;
+  }
+}
+
+/* === L'onglet Culture façon « une » (pages statiques, culture-pages.mjs) ===
+   Index, rubriques et page Vidéos reprennent la présentation des Actualités :
+   la barre (.rubricbar), la une (.une__*) et sa suite (.newsmore). Seuls le
+   conteneur, l'intro de l'index et la grille de vidéos sont propres ici. */
+.culture-une {
+  padding-block: clamp(20px, 4vw, 40px) 64px;
+}
+.culture-une__intro {
+  max-width: 46rem;
+  margin: -6px 0 20px;
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--text-soft);
+}
+/* La suite au-delà des six premières cartes : masquée SOUS html.js seulement
+   (theme-init.js) — sans JavaScript, tout se lit, et le bouton, qui ne
+   ferait rien, disparaît (src/showMore.js). */
+html.js [data-more-hidden] {
+  display: none;
+}
+html:not(.js) [data-more-actions] {
+  display: none;
+}
+/* La page Vidéos : les cartes de la bande de l'accueil (.vcard), en grille —
+   cinq de front, trois sur tablette, deux sur téléphone. Ici des liens (vers
+   l'article, qui intègre la vidéo) : le texte clair fixe de la carte, même au
+   survol (`a:hover` passerait sinon le titre en abricot sur la photo). */
+.vgrid__list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.vgrid__list > li {
+  min-width: 0;
+}
+a.vcard,
+a.vcard:hover {
+  color: #f6efe0;
+}
+@media (max-width: 1000px) {
+  .vgrid__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .vgrid__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+.newspage__empty p:not(.viewpage__back) {
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  color: var(--text-soft);
+  margin: 14px 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .une__media img,
+  .une__card {
+    transition: none;
+  }
+  .une__card:hover .une__media img {
+    transform: none;
+  }
+}
+
+/* === Pages résumé d'un article (statiques, scripts/lib/article-pages.mjs) ===
+   La barre de rubriques en tête est celle de la vue Actualités (.rubricbar,
+   mêmes classes). Convention du fichier : chaque font-family est suivie de son
+   font-size-adjust. */
+.article__crumbs {
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+}
+.article__crumbs a {
+  color: var(--apricot-ink);
+  text-decoration: none;
+}
+.article__title {
+  font-family: var(--font-display);
+  font-size-adjust: var(--fsa-display);
+  font-size: clamp(1.7rem, 4.6vw, 2.5rem);
+  line-height: 1.15;
+  margin: 0.4em 0 0.3em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.article__meta,
+.article__origin,
+.article__credit {
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--text-soft);
+  margin: 0.3em 0;
+}
+.article__figure {
+  margin: 1.4em 0;
+}
+.article__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 28rem;
+  object-fit: cover;
+}
+.article__summary {
+  margin: 1.4em 0;
+  padding-left: 1em;
+  border-left: 2px solid var(--line-apricot);
+}
+.article__text {
+  font-family: var(--font-body);
+  font-size-adjust: var(--fsa-body);
+  font-size: 1.08rem;
+  line-height: 1.7;
+  margin: 0 0 0.6em;
+}
+.article__ai {
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+  margin: 0;
+}
+/* Le bouton vers l'article et, à côté, la langue de l'original (de/it). */
+.article__read {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3em 0.9em;
+}
+.article__read .article__origin {
+  margin: 0;
+}
+.article__cta {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--apricot);
+  padding-block: 6px;
+}
+.article__cta:hover {
+  color: var(--apricot-ink);
+}
+.article__more h2 {
+  font-family: var(--font-display);
+  font-size-adjust: var(--fsa-display);
+  font-size: 1.2rem;
+  margin: 1.8em 0 0.5em;
+}
+.article__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.article__list a {
+  display: block;
+  padding: 6px 0;
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+.article__list a:hover {
+  color: var(--apricot-ink);
+}
+@media (pointer: coarse) {
+  .article__crumbs a,
+  .article__cta,
+  .article__list a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .article__list a {
+    display: flex;
+  }
 }

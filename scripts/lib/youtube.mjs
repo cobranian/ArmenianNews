@@ -212,7 +212,7 @@ export function applyUploads({ queue, videos, results, today }) {
     if (had && had.youtube !== r.id) warnings.push(`${slug}/${lang} : culture-videos.json a déjà ${had.youtube}, ${r.id} non inscrit`)
     else {
       try {
-        const res = addVideos(out, [{ slug, lang, entry: entryFromMeta(meta, { youtube: r.id, uploadDate: today }) }])
+        const res = addVideos(out, [{ slug, lang, entry: entryFromMeta(meta, { youtube: r.id, uploadDate: today, duration: meta.duration }) }])
         out = res.videos
         added.push(...res.added)
       } catch (e) {

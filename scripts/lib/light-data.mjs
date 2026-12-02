@@ -30,8 +30,9 @@ export function accountsOnly(pool) {
 // liste plate. Pour les premières on ne garde que les langues servies ; pour les
 // secondes, `tabOrder` dit sous quelle langue la source paraît — une source
 // plate absente de toutes les langues servies disparaît. `generatedAt` passe
-// tel quel.
-export function newsForLangs(news, langs, tabOrder) {
+// tel quel. `extra` ([source, langue], voir EXTRA_FEEDS) ajoute des éditions
+// que la vitrine lit en plus : le .ch embarque ainsi Armenpress `en` pour de/it.
+export function newsForLangs(news, langs, tabOrder, extra = []) {
   const out = {}
   for (const [key, value] of Object.entries(news)) {
     if (key === 'generatedAt') {
@@ -43,7 +44,7 @@ export function newsForLangs(news, langs, tabOrder) {
       continue
     }
     if (value && typeof value === 'object') {
-      const kept = Object.fromEntries(Object.entries(value).filter(([l]) => langs.includes(l)))
+      const kept = Object.fromEntries(Object.entries(value).filter(([l]) => langs.includes(l) || extra.some(([s, el]) => s === key && el === l)))
       if (Object.keys(kept).length) out[key] = kept
     }
   }

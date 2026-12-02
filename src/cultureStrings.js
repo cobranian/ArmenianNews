@@ -1,7 +1,7 @@
 // Les chaînes de la section Culture, par langue.
 //
 // Module JS PLAT, lu par Node (culture-pages.mjs, site-meta.mjs, not-found.mjs)
-// ET par le bundle (Nav.jsx, Footer.jsx, CultureTeaser.jsx) — même raison que
+// ET par le bundle (Nav.jsx, Footer.jsx, CultureCases.jsx) — même raison que
 // src/briefStrings.js. Les textes hy et ru sont à faire relire une fois par un
 // lecteur de la langue (voir la spec).
 export const CULTURE_STRINGS = {
@@ -13,7 +13,7 @@ export const CULTURE_STRINGS = {
     sources: 'Sources',
     sourcesNote: 'Textes de Wikipédia (CC BY-SA 4.0) et de Wikisource (CC BY-SA 3.0), utilisés comme sources.',
     aiNote:
-      'Article rédigé avec un outil d’IA à partir des sources citées, puis vérifié et corrigé par la rédaction.',
+      'Article rédigé à partir des sources citées, vérifié et corrigé par la rédaction.',
     image: 'Image',
     video: 'En vidéo',
     event: 'À ne pas manquer',
@@ -25,6 +25,18 @@ export const CULTURE_STRINGS = {
     next: 'Article suivant',
     read: 'Lire l’article',
     carousel: 'Articles Culture',
+    rubricsLabel: 'Rubriques Culture',
+    rubric_histoire: 'Histoire',
+    rubric_patrimoine: 'Patrimoine',
+    rubric_musique: 'Musique',
+    rubric_litterature: 'Littérature',
+    rubric_arts: 'Arts',
+    rubric_cinema: 'Cinéma',
+    rubric_traditions: 'Traditions',
+    // La page « Vidéos » de Culture (CULTURE_VIDEOS_SLUGS) et son entrée dans la barre.
+    videos: 'Vidéos',
+    // Le bouton de la suite des cartes (index et rubriques), comme news.more.
+    more: 'Afficher plus de contenus',
     // Mention portée sous le titre d'une traduction que personne ne relit
     // (de, it). Vide ailleurs : la page ne l'affiche pas.
     translatedFrom: '',
@@ -39,7 +51,7 @@ export const CULTURE_STRINGS = {
     sources: 'Quellen',
     sourcesNote: 'Texte aus Wikipedia (CC BY-SA 4.0) und Wikisource (CC BY-SA 3.0), als Quellen verwendet.',
     aiNote:
-      'Mit einem KI-Werkzeug aus den genannten Quellen verfasst und von der Redaktion geprüft; automatisch aus dem geprüften französischen Text übersetzt.',
+      'Aus den genannten Quellen verfasst und von der Redaktion geprüft; automatisch aus dem geprüften französischen Text übersetzt.',
     image: 'Bild',
     video: 'Im Video',
     event: 'Nicht verpassen',
@@ -51,6 +63,16 @@ export const CULTURE_STRINGS = {
     next: 'Nächster Artikel',
     read: 'Artikel lesen',
     carousel: 'Kulturartikel',
+    rubricsLabel: 'Kulturrubriken',
+    rubric_histoire: 'Geschichte',
+    rubric_patrimoine: 'Kulturerbe',
+    rubric_musique: 'Musik',
+    rubric_litterature: 'Literatur',
+    rubric_arts: 'Kunst',
+    rubric_cinema: 'Kino',
+    rubric_traditions: 'Traditionen',
+    videos: 'Videos',
+    more: 'Weitere Inhalte anzeigen',
     translatedFrom: 'Aus dem Französischen übersetzt',
   },
   it: {
@@ -61,7 +83,7 @@ export const CULTURE_STRINGS = {
     sources: 'Fonti',
     sourcesNote: 'Testi di Wikipedia (CC BY-SA 4.0) e di Wikisource (CC BY-SA 3.0), utilizzati come fonti.',
     aiNote:
-      'Scritto con uno strumento di IA a partire dalle fonti citate e verificato dalla redazione; tradotto automaticamente dal testo francese verificato.',
+      'Scritto a partire dalle fonti citate e verificato dalla redazione; tradotto automaticamente dal testo francese verificato.',
     image: 'Immagine',
     video: 'In video',
     event: 'Da non perdere',
@@ -73,6 +95,16 @@ export const CULTURE_STRINGS = {
     next: 'Articolo successivo',
     read: 'Leggi l’articolo',
     carousel: 'Articoli di cultura',
+    rubricsLabel: 'Rubriche di Cultura',
+    rubric_histoire: 'Storia',
+    rubric_patrimoine: 'Patrimonio',
+    rubric_musique: 'Musica',
+    rubric_litterature: 'Letteratura',
+    rubric_arts: 'Arti',
+    rubric_cinema: 'Cinema',
+    rubric_traditions: 'Tradizioni',
+    videos: 'Video',
+    more: 'Mostra altri contenuti',
     translatedFrom: 'Tradotto dal francese',
   },
   en: {
@@ -83,7 +115,7 @@ export const CULTURE_STRINGS = {
     sources: 'Sources',
     sourcesNote: 'Texts from Wikipedia (CC BY-SA 4.0) and Wikisource (CC BY-SA 3.0), used as sources.',
     aiNote:
-      'Written with an AI tool from the sources cited and checked by our editors; translated automatically from the reviewed French text.',
+      'Written from the sources cited and checked by our editors; translated automatically from the reviewed French text.',
     image: 'Image',
     video: 'Watch the video',
     event: 'Don’t miss',
@@ -95,6 +127,16 @@ export const CULTURE_STRINGS = {
     next: 'Next article',
     read: 'Read the article',
     carousel: 'Culture articles',
+    rubricsLabel: 'Culture sections',
+    rubric_histoire: 'History',
+    rubric_patrimoine: 'Heritage',
+    rubric_musique: 'Music',
+    rubric_litterature: 'Literature',
+    rubric_arts: 'Arts',
+    rubric_cinema: 'Cinema',
+    rubric_traditions: 'Traditions',
+    videos: 'Videos',
+    more: 'Show more content',
     translatedFrom: '',
   },
   hy: {
@@ -105,7 +147,7 @@ export const CULTURE_STRINGS = {
     sources: 'Աղբյուրներ',
     sourcesNote: 'Վիքիպեդիայի (CC BY-SA 4.0) և Վիքիդարանի (CC BY-SA 3.0) տեքստերը՝ օգտագործված որպես աղբյուր։',
     aiNote:
-      'Հոդվածը գրվել է արհեստական բանականության գործիքով՝ նշված աղբյուրներից, ստուգվել է խմբագրության կողմից և ավտոմատ թարգմանվել ֆրանսերենից։',
+      'Հոդվածը գրվել է նշված աղբյուրների հիման վրա, ստուգվել է խմբագրության կողմից և ավտոմատ թարգմանվել ֆրանսերենից։',
     image: 'Պատկեր',
     video: 'Տեսանյութ',
     event: 'Չբաց թողնեք',
@@ -117,6 +159,16 @@ export const CULTURE_STRINGS = {
     next: 'Հաջորդ հոդվածը',
     read: 'Կարդալ հոդվածը',
     carousel: 'Մշակույթի հոդվածներ',
+    rubricsLabel: 'Մշակույթի բաժիններ',
+    rubric_histoire: 'Պատմություն',
+    rubric_patrimoine: 'Ժառանգություն',
+    rubric_musique: 'Երաժշտություն',
+    rubric_litterature: 'Գրականություն',
+    rubric_arts: 'Արվեստ',
+    rubric_cinema: 'Կինո',
+    rubric_traditions: 'Ավանդույթներ',
+    videos: 'Տեսանյութեր',
+    more: 'Ցուցադրել ավելի շատ նյութեր',
     translatedFrom: '',
   },
   ru: {
@@ -127,7 +179,7 @@ export const CULTURE_STRINGS = {
     sources: 'Источники',
     sourcesNote: 'Тексты Википедии (CC BY-SA 4.0) и Викитеки (CC BY-SA 3.0), использованные как источники.',
     aiNote:
-      'Статья написана с помощью инструмента ИИ по указанным источникам, проверена редакцией и автоматически переведена с французского.',
+      'Статья написана по указанным источникам, проверена редакцией и автоматически переведена с французского.',
     image: 'Изображение',
     video: 'Видео',
     event: 'Не пропустите',
@@ -139,6 +191,16 @@ export const CULTURE_STRINGS = {
     next: 'Следующая статья',
     read: 'Читать статью',
     carousel: 'Статьи о культуре',
+    rubricsLabel: 'Разделы «Культуры»',
+    rubric_histoire: 'История',
+    rubric_patrimoine: 'Наследие',
+    rubric_musique: 'Музыка',
+    rubric_litterature: 'Литература',
+    rubric_arts: 'Искусство',
+    rubric_cinema: 'Кино',
+    rubric_traditions: 'Традиции',
+    videos: 'Видео',
+    more: 'Показать больше материалов',
     translatedFrom: '',
   },
   es: {
@@ -149,7 +211,7 @@ export const CULTURE_STRINGS = {
     sources: 'Fuentes',
     sourcesNote: 'Textos de Wikipedia (CC BY-SA 4.0) y de Wikisource (CC BY-SA 3.0), utilizados como fuentes.',
     aiNote:
-      'Artículo redactado con una herramienta de IA a partir de las fuentes citadas, verificado por la redacción y traducido automáticamente del texto francés revisado.',
+      'Artículo redactado a partir de las fuentes citadas, verificado por la redacción y traducido automáticamente del texto francés revisado.',
     image: 'Imagen',
     video: 'En video',
     event: 'No se lo pierda',
@@ -161,6 +223,16 @@ export const CULTURE_STRINGS = {
     next: 'Artículo siguiente',
     read: 'Leer el artículo',
     carousel: 'Artículos de cultura',
+    rubricsLabel: 'Secciones de Cultura',
+    rubric_histoire: 'Historia',
+    rubric_patrimoine: 'Patrimonio',
+    rubric_musique: 'Música',
+    rubric_litterature: 'Literatura',
+    rubric_arts: 'Artes',
+    rubric_cinema: 'Cine',
+    rubric_traditions: 'Tradiciones',
+    videos: 'Vídeos',
+    more: 'Mostrar más contenidos',
     translatedFrom: '',
   },
 }

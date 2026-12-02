@@ -35,5 +35,8 @@ document.addEventListener('keydown', function (e) {
   var link = document.querySelector('.culture-pager a[data-step="' + step + '"]')
   if (!link) return
   e.preventDefault()
-  window.location.href = link.href
+  // Un clic plutôt qu'une affectation de location : la navigation sans
+  // rechargement (src/softnav.js) le prend en charge, et la radio continue.
+  // Sans elle, le lien se suit comme un lien.
+  link.click()
 })

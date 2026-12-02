@@ -42,7 +42,8 @@ Où va le reste : le **récit** d'un chantier dans son message de commit ; le
 deux vitrines d'un **même instantané horaire** de la vie arménienne, servies
 depuis une seule base de code. Le .ch sert le français (`/`), l'allemand
 (`/de/`) et l'italien (`/it/`) ; le .org l'anglais (`/`), l'espagnol (`/es/`), l'arménien
-(`/hy/`) et le russe (`/ru/`) — sept langues, 35 pages (7 × 5 vues). Actualités, agenda
+(`/hy/`) et le russe (`/ru/`) — sept langues, 105 pages React (7 × 6 vues, plus 63 pages de rubrique
+Actualités) et des pages statiques (résumés, Culture, brèves). Actualités, agenda
 et réseaux sociaux, esthétique de journal « Apricot Press » (basalte éclairé
 d'abricot), bascule **jour / nuit**.
 
@@ -70,12 +71,12 @@ npm install          # installer les dépendances
 npm run dev          # serveur de développement sur http://localhost:5173 (vitrine .ch, français)
 npm run build        # bâtit les deux vitrines dans dist/ch/ et dist/org/
 npm run build:one    # build Vite unique dans dist/ (dépannage — pas ce qui part en prod)
-npm run check        # contrôle les 35 pages produites (7 langues × 5 vues : lang, canonical, hreflang réciproques), les pages de brève, les pages Culture (index + articles, hreflang, image), les pages Agenda par pays (hreflang, Event, sitemap ⇔ noindex), les 3 cartes de liens, les 2 pages 404 et les 2 sitemaps/robots
-npm run prerender    # cuit les 35 pages avec Puppeteer (après npm run build) pour que les crawlers lisent du HTML rempli
+npm run check        # contrôle les 105 pages React (7 langues × 6 vues + 63 rubriques : lang, canonical, hreflang réciproques), les pages de brève, les pages Culture (index + articles, hreflang, image), les pages Agenda par pays (hreflang, Event, sitemap ⇔ noindex), les 3 cartes de liens, les 2 pages 404 et les 2 sitemaps/robots
+npm run prerender    # cuit les 105 pages React avec Puppeteer (après npm run build) pour que les crawlers lisent du HTML rempli
 npm run preview      # prévisualise dist/ch (la vitrine que sert armenie-info.web.app)
 npm run preview:org  # prévisualise dist/org
 npm test             # toute la suite (~855 tests), sans réseau
-npm run lint         # ESLint (config plate, eslint.config.js) — passe : 0 erreur, 5 avertissements connus
+npm run lint         # ESLint (config plate, eslint.config.js) — passe : 0 erreur, 3 avertissements connus
 npm run scrape       # rafraîchir src/data/{news,agenda,meta,instagram-feed}.json depuis les sources
 npm run ig-scrape    # rafraîchir le pool Instagram (local, Chrome connecté — jamais en CI)
 npm run newsletter -- plan --dry # aperçu local des deux lettres hebdomadaires (Buttondown ; procédure : README « Lettre et RSS »)
@@ -86,7 +87,8 @@ npm run culture:check     # contrôle strict des articles Culture (celui des PR)
 npm run ig-select    # re-tirer le mur Instagram depuis le pool (local, sans réseau)
 npm run fb-scrape    # rafraîchir Don Narek (local, Chrome connecté — jamais en CI)
 npm run screenshot   # après un build : capturer le carrousel Don Narek dans dist/ch/don-narek-{desktop,mobile}.png
-npm run hydration-check # après build + prerender : les 35 pages s'hydratent-elles sans écart ? (local, Chrome)
+npm run hydration-check # après build + prerender : les 105 pages React s'hydratent-elles sans écart ? (local, Chrome)
+npm run softnav-check # après build + prerender : navigation sans rechargement, radio continue, Retour, faux déploiement (local, Chrome, flux radio remplacés par un WAV local)
 npm run radio-check  # les 17 flux radio diffusent-ils vraiment ? (réseau, jamais dans npm test ; le tableau de bord le relance 2×/jour depuis la CI, section 📻 Radios)
 npm run videos:add -- --lang de slug=id # inscrire à la main un Short déjà publié dans culture-videos.json
 node scripts/youtube-post.mjs mark <slug> <lang> <videoId> # Short envoyé à la main : registre + culture-videos.json + retrait de la file (docs/youtube-setup.md)
@@ -119,13 +121,11 @@ trois endroits : `src/` dans un navigateur, `scripts/` dans Node, et
 - **`.cache/` est ignoré** : il contient les profils Chrome connectés des scrapes
   manuels — du code d'extension tierce, pas le nôtre.
 
-**Les 5 avertissements restants sont connus et assumés** — ne les « corrigez »
-pas mécaniquement :
+**Les 3 avertissements restants sont connus et assumés** — ne les « corrigez »
+pas mécaniquement (il y en avait 5 : les deux `exhaustive-deps` de `Radio.jsx`
+sont partis avec son `useEffect` de démontage, quand les `<audio>` ont quitté
+le composant pour `src/radio/engine.js`) :
 
-- `Radio.jsx` (×2, `react-hooks/exhaustive-deps`) — le correctif que suggère la
-  règle (capturer `audioRef.current` au montage) **introduirait un bug** : ce
-  `useEffect` de démontage veut la référence au moment du démontage, pas celle
-  figée au montage.
 - `motifs.jsx` (×2) et `i18n.jsx` (×1, `react-refresh/only-export-components`) —
   ces fichiers exportent un composant **et** un hook ou des constantes. C'est le
   motif React standard pour un contexte ; l'avertissement ne concerne que le
@@ -139,8 +139,8 @@ pas mécaniquement :
 ## Architecture
 
 **`src/App.jsx`** est l'orchestrateur : il compose les sections
-(`Nav`, `Hero`, `HeroCarousel`, `News`, `Agenda`, `Facebook`, `Instagram`,
-`Footer`). Il n'y a **pas de bibliothèque d'état global** — les données viennent
+(`Nav`, la une, `CultureCases`, `VideoStrip`, `News`, `Agenda`,
+`SocialSection`, `Footer`, ou la page d'une vue). Il n'y a **pas de bibliothèque d'état global** — les données viennent
 des fichiers JSON importés, l'internationalisation vient d'un contexte React.
 
 **Flux de données** — les scrapers écrivent des JSON dans `src/data/`, que les
@@ -194,7 +194,7 @@ sitemaps, cibles Firebase, ordre du sélecteur de langue, jeton d'audience.
 - `scripts/lib/site-meta.mjs` génère le `<head>` d'un couple (site, langue).
   Appelé par le plugin `siteMeta()` de `vite.config.js` pour la page par défaut
   de chaque site, **et** par `scripts/build-sites.mjs` pour dériver les autres.
-  Un seul générateur pour les 35 pages : des `hreflang` divergents
+  Un seul générateur pour les 105 pages React : des `hreflang` divergents
   sont ignorés en bloc par Google. Il pose aussi la balise **Cloudflare Web
   Analytics** (marqueur `<!--CF_BEACON-->` dans `index.html`) à partir du
   `cfBeaconToken` de la vitrine : **un jeton par site**, donc deux tableaux de
@@ -252,7 +252,7 @@ sitemaps, cibles Firebase, ordre du sélecteur de langue, jeton d'audience.
   desquels WhatsApp cesse de chercher l'image.
 
   **Ce bloc doit être écrit DEUX fois, et l'oublier une fois ne se voit
-  nulle part.** `site-meta.mjs` le pose sur les 35 pages React — et il ne
+  nulle part.** `site-meta.mjs` le pose sur les 105 pages React — et il ne
   voit **pas** `pages/`, dont les cartes de liens sont des HTML complets hors
   du bundle. Le bloc y a donc été recopié à la main, et il faut le tenir à
   jour des deux côtés. Le défaut a réellement été commis : l'accueil décrivait
@@ -261,7 +261,7 @@ sitemaps, cibles Firebase, ordre du sélecteur de langue, jeton d'audience.
   signaler : la page était valide, simplement moins bien décrite que sa
   jumelle, et le seul symptôme était une petite carte chez un lecteur.
   `check-build.mjs` exige désormais les six balises sur **chaque** carte de
-  liens, en plus des 35 pages.
+  liens, en plus des 105 pages React.
 
   **Ne concluez pas d'une seule capture.** Un aperçu petit après un aperçu
   grand peut n'être qu'un changement de client : mesurez la largeur de la
@@ -315,7 +315,7 @@ sitemaps, cibles Firebase, ordre du sélecteur de langue, jeton d'audience.
 
   **Le nombre de radios est écrit en toutes lettres** dans ces cartes et dans
   les sept `radio.subtitle` (`t()` ne sait pas interpoler). Rien ne les relie
-  au tableau `STATIONS` de `Radio.jsx` : `test/radio-count.test.mjs` compte les
+  au tableau `STATIONS` de `src/radio/stations.js` : `test/radio-count.test.mjs` compte les
   stations et échoue si un texte diverge. Sans lui, une dix-huitième
   station ferait mentir ces textes en sept langues, en silence.
 - `scripts/build-sites.mjs` orchestre deux `vite build` (un par site, dans des
@@ -360,13 +360,14 @@ sitemaps, cibles Firebase, ordre du sélecteur de langue, jeton d'audience.
   documenté en tête du module et figé par `test/agenda-events.test.mjs`.
 
 **Les vues.** Une page n'est plus seulement un couple (vitrine, langue) mais un
-**triplet** (vitrine, langue, vue). Cinq vues existent : `home` (l'accueil,
+**triplet** (vitrine, langue, vue). Six vues existent : `home` (l'accueil,
 déjà là sans porter de nom jusqu'ici), `radio` et `agenda` — les deux pages
 piliers qui donnent une URL propre aux deux jeux de données que ce site est
 seul à agréger — et `about` (`/a-propos/`, `/about/`), la page qui dit qui
 édite, d'où, avec quelles sources et quelles règles (ajoutée après l'audit
 SEO du 21 août 2026 : un agrégateur que personne ne signe se lit comme une
-ferme de liens), puis `games` (`/jeux/`, `/games/`). **Ajouter une vue touche sept endroits**, et deux d'entre
+ferme de liens), puis `games` (`/jeux/`, `/games/`) et `news` (`/actualites/`,
+`/news/`, avec une sous-page par rubrique). **Ajouter une vue touche sept endroits**, et deux d'entre
 eux ne préviennent pas : `VIEWS` (`sites.config.js`), `VIEW_SEO` (`src/seo.js`,
 sinon `site-meta` lance), la route d'`App.jsx`, le composant, `SANS_AGENDA`
 dans `scripts/lib/agenda-guard.mjs` (une vue inconnue fait échouer `check`,
@@ -434,8 +435,7 @@ la langue par défaut et doit porter tous ses accents (é, è, à, ê, ç…).
 par une liste déroulante** (`src/components/Agenda.jsx`) : **tous les pays sont
 sur le même rang**, triés par nom localisé. La Suisse n'est **plus épinglée en
 tête** — elle prend sa place alphabétique comme les autres, pour que le menu
-porte le même cadrage « le monde d'abord » que la baseline du Hero et le
-sous-titre de la section.
+porte le même cadrage « le monde d'abord » que le sous-titre de la section.
 
 **Mais elle reste le pays ouvert au chargement**, et cette dissociation est
 délibérée : **l'ordre porte le positionnement, le défaut porte l'usage**. Ne
@@ -469,7 +469,7 @@ sans le moindre signe** — en ajouter un quand le flux en montre un nouveau. R�
 avant le slug corrige au passage une donnée fausse (un événement en Angleterre
 listé sous le slug `greece`). Ce module reste **volontairement un `.js` à part,
 pas dans `i18n.jsx`** : y ajouter un export non-composant ferait passer le lint
-de 5 à 6 avertissements `react-refresh` (voir la section lint) — même piège que
+de 3 à 4 avertissements `react-refresh` (voir la section lint) — même piège que
 `src/seo.js` et `src/site.js` ci-dessous. Ne le reconsolidez
 pas dans `i18n.jsx`. La table `PLACE_TO_COUNTRY` ne couvre que les lieux vus dans
 le flux ; un lieu non mappé forme sa propre clé, étiquetée depuis son texte brut.
@@ -483,7 +483,7 @@ la palette « abricot sur basalte » y sont définies.
 — la convention `font-family` + `font-size-adjust` (chaque famille posée sans
 son réglage change de taille sous une seule langue), les polices
 auto-hébergées (`npm run fonts-sync`, jamais de `<link>` Google), les tambours
-mobiles, le rail des rubriques, l'opacité 0.02 du titre du héros. À lire avant
+mobiles, le rail des rubriques, la barre radio. À lire avant
 de toucher `global.css` ou un composant de rendu.
 **Le HTML prérendu est HYDRATÉ, et un seul texte divergent annule tout.**
 `main.jsx` fait `hydrateRoot` sur une racine cuite (`createRoot` jetait la
@@ -498,6 +498,31 @@ pour lire chaque écart en clair (React n'avertit qu'une fois par page). Les
 `.reveal` ne sont masqués que sous `html.js` (posé par `theme-init.js`) : le
 prérendu ne doit plus y ajouter `is-visible`. **Le LCP « simulé » de Lighthouse (~10 s)
 est un artefact** de ce site — mesurez avec `--throttling-method=devtools`.
+
+**Le script d'entrée ne doit jamais nommer le morceau App** (il porte
+`news.json`). Un `import('./mountApp.js')` dans `main.jsx` changeait l'entrée à
+chaque instantané : 1 596 fichiers sur 2 053 du .ch redéployés chaque heure, et
+la première navigation après chaque déploiement rechargée, radio coupée — sans
+une erreur (mesuré le 28 nov. 2026). L'App se charge depuis `<link data-app>`
+(`preloadApp`, `vite.config.js`) ; `npm run check` garde le graphe de l'entrée.
+
+**La navigation est sans rechargement (`src/softnav.js`), et ses deux pièges
+ne se voient qu'au son.** Un clic interne charge la page en arrière-plan et
+échange le contenu sans toucher à `#radio-bar`. (1) **Une page hors coque
+recharge** : sans `html[data-softnav]` (404, cartes `lien*.html`, `/play/`,
+toute page HTML écrite sans `pageShell` de `scripts/lib/static-shell.mjs`), ou
+d'une autre version du site (hash CSS/JS différent, un déploiement entre deux
+clics), le clic retombe sur la navigation classique — page juste, radio
+coupée, et pour seule trace `[softnav] navigation classique : …` en
+avertissement console. (2) **La radio vit dans `src/radio/engine.js`, et nulle
+part ailleurs** : ses deux `<audio>` sont attachés sous `#radio-bar`. Un
+`<audio>` créé dans un composant serait détruit avec lui à l'échange suivant :
+la radio se tairait en naviguant, sans erreur. `npm run softnav-check` joue le
+parcours avec un faux flux local et vérifie que le même `<audio>` joue encore.
+Un îlot React sur une page statique (la page Vidéos de Culture) se monte par
+l'option `islands` de `startSoftnav` (`src/videoIsland.js`), démonté avant
+chaque échange et remonté après, Retour compris : monté une seule fois au
+chargement, il mourrait au premier échange sans un mot.
 
 ## Données : ce qui est scrapé vs. curé à la main
 
@@ -627,20 +652,19 @@ de production servent toujours depuis la racine de leur domaine.
 - **Pièges par source** (récolte Instagram, dates du Courrier et
   d'ArménieInfo.tv, titres Armenpress, ArmRadio ru et son Worker) : skill
   `toucher-une-source`.
-- **Les onglets du fil sont des RUBRIQUES, pas des sources.** Neuf rubriques
-  communes (`RUBRICS`, `src/rubrics.js`) ; dans chacune, une étagère par
-  source, **la plus fraîche en tête** (Armenpress compris, voulu) ;
-  **`TAB_ORDER`** (`src/newsLangs.js`) ne fait que départager les égalités et
-  décide toujours quelle source paraît sous quelle langue — une source absente de
+- **Le fil est rangé par RUBRIQUES, pas par sources.** Neuf rubriques
+  communes (`RUBRICS`, `src/rubrics.js`), une sous-page chacune de la vue
+  Actualités (barre, une, « Afficher plus » : toutes sources mêlées, la plus
+  récente en tête — plus d'étagère par source depuis le 29 nov. 2026) ;
+  **`TAB_ORDER`** (`src/newsLangs.js`) décide quelle source paraît sous quelle langue — une source absente de
   `TAB_ORDER` n'apparaît nulle part, et seul `test/source-count.test.mjs` le
   remarque. **`RUBRIC_MAP`** replie chaque rubrique d'origine sur une rubrique
   commune ; une rubrique d'origine nouvelle doit y être déclarée, sinon elle
   tombe en silence dans Arménie — `test/rubric-map.test.mjs` la confronte au
   dernier instantané — en CI ce test est sauté (il gèlerait le job horaire,
   `npm test` précédant le scrape) : ajoutez l'entrée `RUBRIC_MAP` dans le même
-  commit que la rubrique du scraper, le seul signe est `✗ rubric:` au log. Seul l'onglet actif (Arménie) est prérendu ; chaque
+  commit que la rubrique du scraper, le seul signe est `✗ rubric:` au log. Chaque
   langue ne montrant que ses sources, le HTML reste dans la langue de la page.
-  Ne réintroduisez pas d'onglet hors-langue sans mesurer ce qu'il prérend.
 
   **Les fils fourre-tout (`{ mixed }`) sont classés au scrape par un modèle
   gratuit OpenRouter** (`scripts/lib/classify-rubrics.mjs`, secret
@@ -755,10 +779,10 @@ de production servent toujours depuis la racine de leur domaine.
 
   **Le passage à l'écriture arménienne a rouvert trois réglages** que
   `global.css` réservait au latin en s'appuyant sur « la marque ne compose que
-  du latin » — hypothèse morte. Un bloc `html:lang(hy)` dédié, juste après
-  `.hero__title em`, redonne à `.hero__title` et `.nav__brand` la cible
-  arménienne (`cap-height 0.685`) et une approche nulle, et **annule
-  l'italique** du titre : Noto Serif Armenian n'embarque aucune italique, donc
+  du latin » — hypothèse morte. Un bloc `html:lang(hy) .nav__brand`, juste
+  après `.nav__brand`, lui redonne la cible arménienne (`cap-height 0.685`)
+  et une approche nulle, et **annule l'italique** de la marque (approche et
+  italique aussi sur `.brief-nav__brand`, la barre des pages statiques) : Noto Serif Armenian n'embarque aucune italique, donc
   `font-style: italic` faisait synthétiser au navigateur un penché mécanique —
   l'arménien n'a pas d'italique de tradition. Le dégradé abricot, lui, reste.
   Si cette marque repasse un jour en latin, ces trois exceptions redeviennent
@@ -827,7 +851,7 @@ de production servent toujours depuis la racine de leur domaine.
   partis : en retirer une ligne renvoie cette semaine aux abonnés, et il est poussé
   AVANT l'envoi. (2) `check-build.mjs` compte les alternates AVEC `hreflang=` : le
   lien d'autodécouverte RSS est aussi un `rel="alternate"`, un compte sur le
-  `rel="alternate"` nu ferait échouer les 35 pages.
+  `rel="alternate"` nu ferait échouer les 105 pages React.
 - **Réseaux sociaux : le registre `src/data/social-posted.json` est la seule
   mémoire de ce qui est parti** (`scripts/social-post.mjs`, guide
   `docs/social-setup.md`). Le supprimer ne republie rien — chaque compte est
@@ -1006,7 +1030,7 @@ de production servent toujours depuis la racine de leur domaine.
     signifie que le compte existe et qu'aucun encodeur n'y est connecté ; un
     mount inexistant répond 404. Un 401 n'est donc jamais une URL périmée — la
     chercher ailleurs est du temps perdu. Im Radio (août–octobre 2026) puis
-    Gospel en sont les cas : détail dans le commentaire `offAir` de `Radio.jsx`.
+    Gospel en sont les cas : détail dans le commentaire `offAir` de `src/radio/stations.js`.
   - **Le verdict est dans les octets, pas dans le code HTTP.** Un proxy devant
     un flux mort répond 200 avec un corps vide. `radio-check` attend le premier
     octet d'audio, puis raccroche.

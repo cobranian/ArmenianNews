@@ -133,6 +133,9 @@ test('followableRedirect : même hôte, même numéro, http passé en https ; si
     'https://civilnet.am/ru/video/1015692')
   assert.equal(followableRedirect('https://civilnet.am/ru/news/1015692', '/ru/video/1015692'),
     'https://civilnet.am/ru/video/1015692')
+  // Un en-tête UTF-8 lu en latin1 par Node : demandé tel quel, l'hôte redirige encore.
+  assert.equal(followableRedirect(st, Buffer.from('http://style.news.am/eng/news/117348/“a-€420000-joke”.html', 'utf8').toString('latin1')),
+    new URL('https://style.news.am/eng/news/117348/“a-€420000-joke”.html').href)
   // Article retiré → page générique, autre article, autre hôte, rien, boucle.
   assert.equal(followableRedirect(st, 'https://style.news.am/'), null)
   assert.equal(followableRedirect(st, 'https://style.news.am/eng/news/117349/'), null)

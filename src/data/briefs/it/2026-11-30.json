@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-30",
+  "lang": "it",
+  "generatedAt": "2026-11-30T03:30:13.313Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La giornata è segnata dalle dichiarazioni del premier Nikol Pashinyan su sicurezza, basi militari e riforme costituzionali, mentre lo sport armeno conquista medaglie internazionali e si prepara l'illuminazione dell'albero di Natale a Erevan.",
+  "topics": [
+    {
+      "title": "Pashinyan: la pace come unica garanzia di sicurezza",
+      "text": "Il primo ministro Nikol Pashinyan ha ribadito che la pace è l'unica garanzia per la sicurezza dell'Armenia, affermando che ogni altra garanzia ha storicamente portato al disastro. Ha inoltre dichiarato che l'Armenia non ha bisogno della base militare russa, precisando di non aver sollevato la questione, essendo stata la Russia a parlarne.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/nikol-pachinian-la-paix-est-la-seule-garante-de-la-securite-de-larmenie-toute-autre-garantie-a-toujours-mene-au-desastre/",
+          "title": "Nikol Pachinian : La paix est la seule garante de la sécurité de l’Arménie. Toute autre garantie a toujours mené au désastre"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/nous-navons-pas-besoin-de-la-base-militaire-russe-quoi-quil-arrive-je-nai-meme-pas-souleve-la-question-cest-la-russie-qui-a-parle-affirme-nikol-pachinian/",
+          "title": "Nous n’avons pas besoin de la base militaire russe, quoi qu’il arrive. Je n’ai même pas soulevé la question, c’est la Russie qui a parlé affirme Nikol Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Riforme costituzionali e cittadinanza",
+      "text": "Pashinyan ha difeso le modifiche costituzionali che permetterebbero di revocare la cittadinanza, suscitando dibattito politico. L'opposizione, tramite Narek Karapetyan, chiede se il premier sia pronto a dimettersi qualora non votasse per quella che definisce la \"costituzione Aliyev\".",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/si-lopposition-ne-vote-pas-pour-la-constitution-aliyev-nikol-pachinian-est-il-pret-a-demissionner-comme-il-la-affirme-sinterroge-lopposant-n/",
+          "title": "« Si l’opposition ne vote pas pour la « constitution Aliyev », Nikol Pachinian est-il prêt à démissionner comme il l’a affirmé ? » s’interroge l’opposant Narek Karapetyan"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-defend-les-modifications-constitutionnelles-permettant-de-retirer-la-citoyennete/",
+          "title": "Pachinian défend les modifications constitutionnelles permettant de retirer la citoyenneté"
+        }
+      ]
+    },
+    {
+      "title": "Relazioni Armenia-Russia e pressioni del Cremlino",
+      "text": "Il Cremlino preme sull'Armenia affinché scelga tra Unione Europea e Unione Economica Eurasiatica prima dell'incontro tra Putin e Pashinyan previsto per il 3 dicembre. Nel frattempo, l'OTSC non solleva la questione dell'esclusione dell'Armenia nonostante le tensioni.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/malgre-les-menaces-proferees-par-les-membres-de-lorganisation-lotsc-ne-souleve-pas-la-question-de-lexclusion-de-larmenie/",
+          "title": "Malgré les menaces proférées par les membres de l’organisation, l’OTSC ne soulève pas la question de l’exclusion de l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-kremlin-presse-larmenie-de-faire-son-choix-entre-lue-et-luee-avant-la-rencontre-poutine-pachinian-du-3-decembre/",
+          "title": "Le Kremlin presse l’Arménie de « faire son choix » entre l’UE et l’UEE avant la rencontre Poutine-Pachinian du 3 décembre"
+        }
+      ]
+    },
+    {
+      "title": "Successi sportivi armeni a livello internazionale",
+      "text": "La coppia armena di pattinaggio ha conquistato la medaglia di bronzo all'ISU Grand Prix NHK Trophy 2026. Anna Khachatryan ha vinto la prima medaglia d'oro armena ai mondiali juniores di sollevamento pesi, mentre Arman Tsarukyan ha battuto un ex campione UFC in 45 secondi e Ani Amiraghyan ha vinto il torneo ITF W15 di Antalya.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/isu-grand-prix-2026-nhk-trophy-le-couple-sportif-armenien-remporte-la-medaille-de-bronze/",
+          "title": "ISU Grand Prix 2026 NHK Trophy : Le couple sportif arménien remporte la médaille de bronze"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/premiere-medaille-dor-au-championnat-du-monde-dhalterophilie-anna-khachatryan-sacree-championne-junior/",
+          "title": "Première médaille d’or au championnat du monde d’haltérophilie : Anna Khachatryan sacrée championne junior"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/ani-amiraghyan-armenie-remporte-le-tournoi-itf-w15-dantalya-en-turquie/",
+          "title": "Ani Amiraghyan (Arménie) remporte le tournoi ITF W15 d’Antalya en Turquie"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/larmenien-arman-tsarukyan-bat-en-raf-15-lancien-champion-de-lufc-en-45-secondes/",
+          "title": "L’Arménien Arman Tsarukyan bat en RAF 15 l’ancien champion de l’UFC en 45 secondes"
+        }
+      ]
+    },
+    {
+      "title": "Illuminazione dell'albero di Natale a Erevan con ospiti internazionali",
+      "text": "L'accensione del grande albero di Natale di Erevan è prevista per sabato 12 dicembre alle 20:00. Per l'evento è annunciata la visita di celebri influencer internazionali.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/lillumination-du-grand-sapin-de-noel-derevan-se-realisera-le-samedi-12-decembre-a-20-heures/",
+          "title": "L’illumination du grand sapin de Noël d’Erevan se réalisera le samedi 12 décembre à 20 heures"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/visite-prevue-de-celebres-influenceurs-internationaux-en-armenie-pour-lillumination-du-principal-sapin-de-noel-derevan/",
+          "title": "Visite prévue de célèbres influenceurs internationaux en Arménie pour l’illumination du principal sapin de Noël d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Cinema e patrimonio culturale",
+      "text": "Harutyun Khachatryan è stato rieletto presidente dell'Unione dei cineasti d'Armenia. Il fondo per la preservazione dei valori culturali degli ambasciatori americani sostiene la conservazione di manoscritti unici al Matenadaran.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/harutyun-khachatryan-reelu-president-de-lunion-des-cineastes-darmenie/",
+          "title": "Harutyun Khachatryan réélu président de l’Union des cinéastes d’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-fonds-de-preservation-des-valeurs-culturelles-des-ambassadeurs-americains-soutient-la-conservation-de-manuscrits-uniques-au-matenadaran/",
+          "title": "Le fonds de préservation des valeurs culturelles des ambassadeurs américains soutient la conservation de manuscrits uniques au Matenadaran"
+        }
+      ]
+    },
+    {
+      "title": "Nuova centrale nucleare e progetti infrastrutturali",
+      "text": "L'Armenia spera di ottenere chiarimenti sulla scelta della nuova centrale nucleare entro il 2027. Un consulente americano ha indicato che la costruzione del progetto TRIPP potrebbe iniziare senza attendere lo studio di fattibilità.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36337/",
+          "title": "TRIPP : la construction peut débuter sans attendre l’étude de faisabilité, selon un conseiller américain"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/larmenie-espere-obtenir-des-eclaircissements-sur-le-choix-de-sa-nouvelle-centrale-nucleaire-en-2027/",
+          "title": "L’Arménie espère obtenir des éclaircissements sur le choix de sa nouvelle centrale nucléaire en 2027"
+        }
+      ]
+    }
+  ]
+}

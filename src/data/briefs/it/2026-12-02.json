@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-02",
+  "lang": "it",
+  "generatedAt": "2026-12-02T03:30:15.420Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Rassegna delle principali notizie dall'Armenia e della diaspora armena.",
+  "topics": [
+    {
+      "title": "Nuove prospettive per la pace tra Azerbaigian e Armenia",
+      "text": "Donald Trump ha annunciato la fine della guerra tra Azerbaigian e Armenia, aprendo nuove prospettive per la regione. La notizia è stata data da Armenews e Armenews.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/de-nouvelles-perspectives-souvrent-trump-annonce-la-fin-de-la-guerre-entre-lazerbaidjan-et-larmenie/",
+          "title": "De nouvelles perspectives s’ouvrent : Trump annonce la fin de la guerre entre l’Azerbaïdjan et l’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Negoziati tra Armenia e USA su TRIPP Development Company",
+      "text": "L'Armenia e gli Stati Uniti hanno concluso le negoziazioni sull'accordo degli azionisti della TRIPP Development Company. La notizia proviene da armenieinfotv.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-et-les-etats-unis-concluent-les-negociations-sur-laccord-dactionnaires-de-tripp-development-company/",
+          "title": "L’Arménie et les États-Unis concluent les négociations sur l’accord d’actionnaires de TRIPP Development Company"
+        }
+      ]
+    },
+    {
+      "title": "Patrimonio armeno antico onorato ad Atene",
+      "text": "Il patrimonio archeologico armeno è stato al centro dell'onore al Museo dell'Acropoli di Atene. La notizia è riportata da courrier.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/le-patrimoine-de-larmenie-antique-lhonneur-au-musee-de-lacropole-dathenes",
+          "title": "Le patrimoine de l’Arménie antique à l’honneur au musée de l’Acropole d’Athènes"
+        }
+      ]
+    },
+    {
+      "title": "Samvel Karapetyan querela il Primo Ministro Pashinian",
+      "text": "L'uomo d'affari detenuto Samvel Karapetyan ha avviato una causa per diffamazione contro il Primo Ministro Nikol Pashinian. La notizia proviene da armenieinfotv.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lhomme-daffaires-detenu-samvel-karapetyan-poursuit-le-premier-ministre-armenien-nikol-pachinian-pour-diffamation/",
+          "title": "L’homme d’affaires détenu Samvel Karapetyan poursuit le Premier ministre arménien Nikol Pachinian pour diffamation"
+        }
+      ]
+    },
+    {
+      "title": "Incontro tra ministri del Lavoro Armenia e Francia",
+      "text": "Il ministro del Lavoro armeno e il ministro francese hanno discusso di cooperazione a Parigi. La notizia è di armenpress.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267091",
+          "title": "Les ministres du Travail arménien et français discutent de la coopération à Paris"
+        }
+      ]
+    },
+    {
+      "title": "Campagna dei 16 giorni contro la violenza di genere a Erevan",
+      "text": "Erevan ha lanciato la campagna nazionale dei 16 giorni di attivismo contro la violenza di genere. La notizia proviene da armenieinfotv.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lancement-national-de-la-campagne-des-16-jours-dactivisme-contre-la-violence-basee-sur-le-genre-a-erevan/",
+          "title": "Lancement national de la campagne des 16 jours d’activisme contre la violence basée sur le genre à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Sondaggi Gallup sull'adesione all'UE e popolarità di Pashinian",
+      "text": "Secondo un sondaggio Gallup, il 63% degli intervistati in Armenia si oppone all'adesione all'UE per l'aumento dei costi energetici, mentre il 55% non crede nelle promesse di dimissioni di Pashinian. Le notizie sono di armenews.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/en-armenie-63-des-personnes-interrogees-ne-soutiendraient-pas-ladhesion-de-larmenie-a-lue-si-cela-devait-entrainer-une-hausse-des-prix-du-gaz-et-de-lelectricite-selon-un-sondage-gallup/",
+          "title": "En Arménie 63 % des personnes interrogées ne soutiendraient pas l’adhésion de l’Arménie à l’UE si cela devait entraîner une hausse des prix du gaz et de l’électricité selon un sondage Gallup"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/55-des-personnes-interrogees-ne-croient-pas-aux-promesses-de-demission-de-paachinian-selon-un-sondage-gallup-en-armenie/",
+          "title": "55 % des personnes interrogées ne croient pas aux promesses de démission de Pachinian selon un sondage Gallup en Arménie"
+        }
+      ]
+    }
+  ]
+}

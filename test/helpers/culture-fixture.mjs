@@ -15,6 +15,7 @@ export const candidate = (i = 0, extra = {}) => ({
 export function meta(slug, extra = {}) {
   return {
     slug,
+    rubrique: 'musique',
     sources: [{ lang: 'fr', title: 'Komitas', url: 'https://fr.wikipedia.org/wiki/Komitas', revision: 1 }],
     candidates: [candidate(0), candidate(1)],
     imageChoice: 0,

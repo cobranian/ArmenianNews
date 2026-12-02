@@ -1,9 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useI18n, LANGS } from '../i18n.jsx'
 import { orderedLangs, SITE_ID } from '../site.js'
-import { LANG_SWITCH_LABEL, langPath, urlFor } from '../../sites.config.js'
+import { LANG_SWITCH_LABEL, langPath, pageUrl, newsRubricFromPath } from '../../sites.config.js'
 import { navLinks } from '../navLinks.js'
-import { KnotMark } from './Ornament.jsx'
+import { BRIEF_STRINGS } from '../briefStrings.js'
 import { HYDRATING, PRERENDERING } from '../renderClock.js'
 
 export function Nav({ view = 'home' }) {
@@ -12,6 +12,26 @@ export function Nav({ view = 'home' }) {
   // Sélecteur de langue replié (≤960px, voir .lang-fold dans global.css) :
   // fermé au prérendu comme à l'hydratation, il ne s'ouvre qu'au toucher.
   const [langOpen, setLangOpen] = useState(false)
+  const foldRef = useRef(null)
+  // Ouvert, le menu des langues se ferme par Échap (le focus revient au
+  // bouton) ou d'un clic ailleurs. Jumeau statique : public/static-nav.js.
+  useEffect(() => {
+    if (!langOpen) return
+    const onKey = (e) => {
+      if (e.key !== 'Escape') return
+      setLangOpen(false)
+      foldRef.current?.querySelector('.lang-fold__toggle')?.focus()
+    }
+    const onDown = (e) => {
+      if (!foldRef.current?.contains(e.target)) setLangOpen(false)
+    }
+    document.addEventListener('keydown', onKey)
+    document.addEventListener('pointerdown', onDown)
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('pointerdown', onDown)
+    }
+  }, [langOpen])
   const current = LANGS.find((l) => l.code === lang)
   // Le premier rendu d'une page hydratée doit reproduire le HTML cuit, et le
   // prérendu est fait en thème SOMBRE (aucun localStorage dans le navigateur du
@@ -41,47 +61,79 @@ export function Nav({ view = 'home' }) {
     setTheme(next)
   }
 
-  // Hors de l'accueil, les ancres ne désignent rien : /radio n'a ni #actualites
-  // ni #agenda. Elles doivent donc porter le chemin de l'accueil de LA LANGUE
-  // COURANTE — '/' sur le .ch, '/hy/' sur la page arménienne. Sans cela les
-  // pages de vue ont une nav morte, et une page sans lien entrant interne ne
-  // circule pas.
-  const home = view === 'home' ? '' : langPath(SITE_ID, lang)
-  // Liens et ORDRE partagés avec les pages statiques (src/navLinks.js) : sur
-  // l'accueil, « En direct » et « Agenda » font défiler vers leur section,
-  // ailleurs ils mènent à la page pilier.
-  const links = navLinks(lang, { home, onHome: view === 'home' })
+  // L'accueil de LA LANGUE COURANTE — '/' sur le .ch, '/hy/' sur la page
+  // arménienne : la marque y ramène, sur toutes les pages.
+  const home = langPath(SITE_ID, lang)
+  // Liens et ORDRE partagés avec les pages statiques (src/navLinks.js) : cinq
+  // pages, les mêmes partout. Le troisième champ (la vue visée) marque la page
+  // courante ; sur une sous-page de rubrique, « Actualités » est la section
+  // courante (aria-current="true"), pas la page.
+  const links = navLinks(lang)
+  // La rubrique d'une sous-page news (/actualites/politique/) : le sélecteur
+  // de langue vise la MÊME rubrique dans l'autre langue, pas « À la une ».
+  const rubric = view === 'news' ? newsRubricFromPath(SITE_ID, window.location.pathname) : null
+  const radioLive = BRIEF_STRINGS[lang].radioLive
+
+  // Le bouton jour / nuit, rendu à DEUX endroits : dans la barre, et en bas du
+  // menu ☰ — sur téléphone la barre ne garde que la marque, la radio, la
+  // langue et le menu (spec 2026-11-28, § 1 ; mesuré à 390px : avec le thème
+  // en plus, la page défilait de côté de 5 à 43px selon la langue). La CSS
+  // n'en montre qu'un selon la largeur ; même état, même gestionnaire.
+  const themeToggle = (where) => (
+    <button
+      type="button"
+      className={`theme-toggle ${where}`}
+      onClick={toggleTheme}
+      aria-pressed={theme === 'light'}
+      aria-label={BRIEF_STRINGS[lang].theme}
+      title={BRIEF_STRINGS[lang].theme}
+    >
+      {theme === 'dark' ? '☀' : '☾'}
+    </button>
+  )
 
   return (
     <nav className="nav">
       <div className="container nav__inner">
-        {/* `home` EST déjà le chemin de l'accueil hors de l'accueil, et '' sur
-            l'accueil : le recalculer dirait la même chose deux fois. */}
-        <a className="nav__brand" href={home || '#top'} aria-label={t('site.title')}>
-          <KnotMark />
-          <span>{t('site.title')}</span>
+        {/* La marque est une ligne (Fraunces italique, dégradé abricot) : le
+            grand héros a quitté l'accueil (spec 2026-11-28, § 1). */}
+        <a className="nav__brand" href={home}>
+          {t('site.title')}
         </a>
 
         <ul className={`nav__links ${open ? 'is-open' : ''}`}>
-          {links.map(([href, label]) => (
+          {links.map(([href, label, target]) => (
             <li key={href}>
-              <a href={href} onClick={() => setOpen(false)}>
+              <a
+                href={href}
+                aria-current={target === view ? (rubric ? 'true' : 'page') : undefined}
+                onClick={() => setOpen(false)}
+              >
                 {label}
               </a>
             </li>
           ))}
+          <li className="nav__menu-theme">{themeToggle('nav__theme--menu')}</li>
         </ul>
 
         <div className="nav__tools">
-          <button
-            className="theme-toggle"
-            onClick={toggleTheme}
-            aria-pressed={theme === 'light'}
-            aria-label={theme === 'dark' ? 'Mode jour' : 'Mode nuit'}
-            title={theme === 'dark' ? 'Mode jour' : 'Mode nuit'}
-          >
-            {theme === 'dark' ? '☀' : '☾'}
+          {/* « Radio en direct » : AUCUN gestionnaire React. La radio permanente
+              l'écoute par délégation sur document (même bouton, même attribut
+              sur les pages statiques : scripts/lib/static-shell.mjs), et pose
+              aria-pressed (false au rendu) à chaque changement d'état et après
+              chaque navigation sans rechargement — la CSS montre ⏸ au lieu de ▶.
+              Sous 960px, l'icône seule : le nom reste dans aria-label. */}
+          <button type="button" className="nav__radio" data-radio-toggle="" aria-pressed="false" aria-label={radioLive} title={radioLive}>
+            <span className="nav__radio-dot" aria-hidden="true" />
+            <span className="nav__radio-label" aria-hidden="true">
+              {radioLive}
+            </span>
+            <svg className="nav__radio-icon" viewBox="0 0 12 12" aria-hidden="true">
+              <path className="nav__radio-play" d="M3 1.5v9l7.5-4.5z" />
+              <path className="nav__radio-pause" d="M2.5 1.5H5v9H2.5zM7 1.5h2.5v9H7z" />
+            </svg>
           </button>
+          {themeToggle('nav__theme--bar')}
           {/* Chaque langue a son URL — le sélecteur navigue, il ne bascule pas
               un état. Ce sont donc des liens en dur (un par langue) dans le HTML de chaque
               page : le maillage réciproque entre les deux domaines, que Google
@@ -89,16 +141,14 @@ export function Nav({ view = 'home' }) {
               orderedLangs), pas de la langue affichée : la barre reste stable
               quand on navigue à l'intérieur du .org.
 
-              Sept pastilles ne tiennent pas à côté de la marque, du thème et
-              du menu sur un téléphone (mesuré : 427px de large à 360 et 390).
-              Sous 960px (pourquoi 960 : global.css, .lang-fold), le bouton
-              ne montre que la langue courante et déplie les sept liens dans
-              une bande sous la barre, comme le menu. Les
-              liens restent dans le HTML de chaque page, repli ou pas : le
-              maillage entre langues ne dépend pas du toucher. Sur grand
-              écran, les deux enveloppes sont en `display: contents` — la
-              barre est celle d'avant. */}
-          <div className={`lang-fold${langOpen ? ' is-open' : ''}`}>
+              Le bouton ne montre que la langue courante et déplie les sept
+              liens dans une bande sous la barre, comme le menu — à toutes les
+              largeurs depuis le nouvel accueil (pourquoi : global.css,
+              .lang-fold). Les liens restent dans le HTML de chaque page,
+              repli ou pas : le maillage entre langues ne dépend pas du
+              toucher. Sans JavaScript, les deux enveloppes sont en
+              `display: contents` et les sept pastilles restent en place. */}
+          <div ref={foldRef} className={`lang-fold${langOpen ? ' is-open' : ''}`}>
             <button
               type="button"
               className="lang-fold__toggle"
@@ -125,10 +175,12 @@ export function Nav({ view = 'home' }) {
                   <a
                     key={l.code}
                     // La MÊME vue dans l'autre langue (/radio/ → /hy/radio/,
-                    // /agenda/ → /events/), pas son accueil — comme le font déjà
-                    // les pages statiques (brève, Culture : langHrefsFor). Toutes
-                    // les vues existent dans chaque langue, donc jamais de 404.
-                    href={urlFor(l.code, view)}
+                    // /agenda/ → /events/), et la même rubrique de la vue news
+                    // (/actualites/politique/ → /news/politics/), pas son
+                    // accueil — comme le font déjà les pages statiques (brève,
+                    // Culture : langHrefsFor). Toutes les vues et rubriques
+                    // existent dans chaque langue, donc jamais de 404.
+                    href={pageUrl(l.code, view, rubric)}
                     // L'ancre (#agenda, #reseaux…) suit aussi : les id de section
                     // sont les mêmes dans toutes les langues. Ajoutée au clic et
                     // non au rendu, pour que le href cuit par le prérendu reste

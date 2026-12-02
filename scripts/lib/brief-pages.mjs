@@ -18,7 +18,8 @@ import { SOURCE_NAMES } from '../../src/newsLangs.js'
 import { briefHeadFor } from './site-meta.mjs'
 import { briefLangsByDate, longDate } from './brief-links.mjs'
 import { esc, pageShell } from './static-shell.mjs'
-import { shareBarHtml, SHARE_SCRIPT } from './share-html.mjs'
+import { shareBarHtml } from './share-html.mjs'
+import { assetsOf } from '../../src/softnavRules.js'
 
 // Ce qu'on partage d'une brève : sa page DATÉE, jamais /breve/ — l'index
 // change chaque jour, un lien partagé doit montrer la brève qu'on a lue.
@@ -87,10 +88,20 @@ export async function loadBriefs(dir, log = console, langs = ALL_LANGS) {
   return out
 }
 
+// La feuille CSS et le script module que Vite a hachés dans index.html : les
+// pages statiques chargent les MÊMES, pour que la navigation sans rechargement
+// (src/softnav.js) les reconnaisse comme du même build. Une seule lecture,
+// celle de la navigation (assetsOf).
 export function cssHrefFrom(html) {
-  const m = html.match(/<link[^>]+rel="stylesheet"[^>]+href="(\/assets\/[^"]+\.css)"/)
-  if (!m) throw new Error('feuille CSS de Vite introuvable dans index.html — build incomplet')
-  return m[1]
+  const { css } = assetsOf(html)
+  if (!css) throw new Error('feuille CSS de Vite introuvable dans index.html — build incomplet')
+  return css
+}
+
+export function jsHrefFrom(html) {
+  const { js } = assetsOf(html)
+  if (!js) throw new Error('script module de Vite introuvable dans index.html — build incomplet')
+  return js
 }
 
 // Les sources d'un sujet, groupées par rédaction : le modèle cite souvent
@@ -149,7 +160,7 @@ ${topicsHtml(lang, brief)}
       ${briefShare(lang, brief)}`
 }
 
-export function briefPageHtml({ siteId, lang, brief, list, byDate, cssHref }) {
+export function briefPageHtml({ siteId, lang, brief, list, byDate, cssHref, jsHref = null }) {
   const s = BRIEF_STRINGS[lang]
   const i = list.findIndex((x) => x.date === brief.date)
   const newer = i > 0 ? list[i - 1] : null
@@ -164,7 +175,7 @@ ${briefBlock(lang, brief)}
       <nav class="brief__pager">${pager}</nav>
     </main>`
   const head = briefHeadFor({ siteId, lang, date: brief.date, brief, byDate })
-  return pageShell({ siteId, lang, head, cssHref, body, langHrefs: briefLangHrefs(brief.date, byDate), scripts: [SHARE_SCRIPT] })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: briefLangHrefs(brief.date, byDate) })
 }
 
 // L'index ne RECOPIE PAS la dernière brève : il en donne le chapô et les titres,
@@ -194,7 +205,7 @@ ${titles}
       ${briefShare(lang, brief)}`
 }
 
-export function briefIndexHtml({ siteId, lang, list, byDate, cssHref }) {
+export function briefIndexHtml({ siteId, lang, list, byDate, cssHref, jsHref = null }) {
   const s = BRIEF_STRINGS[lang]
   const [latest] = list
   const archive = list
@@ -213,12 +224,12 @@ ${briefTeaser(lang, latest)}
       <p class="brief__intro">${esc(s.empty)}</p>
     </main>`
   const head = briefHeadFor({ siteId, lang, byDate, robots: latest ? null : 'noindex, follow' })
-  return pageShell({ siteId, lang, head, cssHref, body, langHrefs: briefLangHrefs(null, byDate), scripts: latest ? [SHARE_SCRIPT] : [] })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: briefLangHrefs(null, byDate) })
 }
 
 // Les pages d'UNE vitrine : seulement ses langues (sites.config.js). Le .ch
 // n'écrit jamais /brief/, le .org jamais /breve/.
-export async function writeBriefPages(site, dist, briefs, cssHref) {
+export async function writeBriefPages(site, dist, briefs, cssHref, jsHref = null) {
   const byDate = briefLangsByDate(briefs)
   let n = 0
   const put = async (rel, html) => {
@@ -230,9 +241,9 @@ export async function writeBriefPages(site, dist, briefs, cssHref) {
   for (const { lang } of site.pages) {
     if (siteOf(lang) !== site.id) continue
     const list = briefs[lang] ?? []
-    await put(briefPath(lang), briefIndexHtml({ siteId: site.id, lang, list, byDate, cssHref }))
+    await put(briefPath(lang), briefIndexHtml({ siteId: site.id, lang, list, byDate, cssHref, jsHref }))
     for (const brief of list)
-      await put(briefPath(lang, brief.date), briefPageHtml({ siteId: site.id, lang, brief, list, byDate, cssHref }))
+      await put(briefPath(lang, brief.date), briefPageHtml({ siteId: site.id, lang, brief, list, byDate, cssHref, jsHref }))
   }
   return n
 }

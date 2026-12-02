@@ -304,6 +304,20 @@ export const LANG_URL = Object.fromEntries(
 // La page servie à un visiteur dont aucune langue ne correspond.
 export const X_DEFAULT = LANG_URL.en
 
+// La vue « actualités » (fil complet, sous-pages de rubrique, pages résumé).
+// Posée dans VIEWS (`news`) ; la table vit à part parce que ses sous-pages
+// (rubriques, résumés) en dérivent aussi. Mêmes règles de slug que VIEWS :
+// latin, slash final. Déclarée AVANT VIEWS, qui la référence.
+export const NEWS_SLUGS = {
+  fr: 'actualites/',
+  de: 'nachrichten/',
+  it: 'notizie/',
+  en: 'news/',
+  es: 'noticias/',
+  hy: 'news/',
+  ru: 'news/',
+}
+
 // Les VUES — la seconde dimension d'une page, à côté de la langue.
 //
 // Une page est un triplet (vitrine, langue, vue). `home` existait déjà sans
@@ -351,6 +365,9 @@ export const VIEWS = {
   games: {
     slugs: { fr: 'jeux/', de: 'spiele/', it: 'giochi/', en: 'games/', es: 'juegos/', hy: 'games/', ru: 'games/' },
   },
+  // Actualités : le fil complet (« À la une »), et sous lui une page par
+  // rubrique (NEWS_RUBRIC_SLUGS) — voir newsRubricFromPath et reactPages.
+  news: { slugs: NEWS_SLUGS },
 }
 
 // Un slug sans ses slashes de bord. Sert à COMPARER (viewFromPath) là où
@@ -375,6 +392,97 @@ export function urlFor(lang, view = 'home') {
 export function pathFor(lang, view = 'home') {
   const host = SITES[siteOf(lang)].host
   return urlFor(lang, view).slice(host.length)
+}
+
+// Le slug de chaque rubrique commune (src/rubrics.js), par langue. La page
+// résumé d'un article vit au même niveau que les sous-pages de rubrique, et un
+// slug PEUT avoir la forme d'un id d'article (10 caractères [0-9a-z]) :
+// « wirtschaft » (de/economie) en est un. LA RUBRIQUE A TOUJOURS PRIORITÉ sur
+// l'id, au routage (newsRubricFromPath, viewFromPath) comme à la génération des
+// pages ; test/news-feed.test.mjs vérifie qu'aucun id réel ne vaut un slug.
+const RUBRIC_SLUGS_EN = {
+  armenie: 'armenia/', politique: 'politics/', economie: 'economy/', monde: 'world/',
+  societe: 'society/', diaspora: 'diaspora/', culture: 'culture/', sports: 'sports/', opinion: 'opinion/',
+}
+export const NEWS_RUBRIC_SLUGS = {
+  fr: {
+    armenie: 'armenie/', politique: 'politique/', economie: 'economie/', monde: 'monde/',
+    societe: 'societe/', diaspora: 'diaspora/', culture: 'culture/', sports: 'sports/', opinion: 'opinion/',
+  },
+  de: {
+    armenie: 'armenien/', politique: 'politik/', economie: 'wirtschaft/', monde: 'welt/',
+    societe: 'gesellschaft/', diaspora: 'diaspora/', culture: 'kultur/', sports: 'sport/', opinion: 'meinung/',
+  },
+  it: {
+    armenie: 'armenia/', politique: 'politica/', economie: 'economia/', monde: 'mondo/',
+    societe: 'societa/', diaspora: 'diaspora/', culture: 'cultura/', sports: 'sport/', opinion: 'opinione/',
+  },
+  en: RUBRIC_SLUGS_EN,
+  hy: RUBRIC_SLUGS_EN,
+  ru: RUBRIC_SLUGS_EN,
+  es: {
+    armenie: 'armenia/', politique: 'politica/', economie: 'economia/', monde: 'mundo/',
+    societe: 'sociedad/', diaspora: 'diaspora/', culture: 'cultura/', sports: 'deportes/', opinion: 'opinion/',
+  },
+}
+
+export function newsUrl(lang, rubric = null) {
+  const slug = NEWS_SLUGS[lang]
+  if (!slug) throw new Error(`pas de vue actualités en ${lang}`)
+  if (rubric === null) return LANG_URL[lang] + slug
+  const sub = NEWS_RUBRIC_SLUGS[lang]?.[rubric]
+  if (!sub) throw new Error(`rubrique inconnue : ${rubric}`)
+  return LANG_URL[lang] + slug + sub
+}
+
+export function newsPath(lang, rubric = null) {
+  return newsUrl(lang, rubric).slice(SITES[siteOf(lang)].host.length)
+}
+
+// La page résumé d'un article : `newsPath(lang) + id + '/'`.
+export function articleUrl(lang, id) {
+  return newsUrl(lang) + `${id}/`
+}
+
+export function articlePath(lang, id) {
+  return articleUrl(lang, id).slice(SITES[siteOf(lang)].host.length)
+}
+
+// La rubrique qu'un chemin désigne comme sous-page de la vue actualités, ou
+// null (accueil, vue elle-même, page résumé, autre vue).
+export function newsRubricFromPath(siteId, pathname) {
+  const lang = langFromPath(siteId, pathname)
+  const norm = pathname.endsWith('/') ? pathname : `${pathname}/`
+  const rest = norm.slice(langPath(siteId, lang).length)
+  const slug = NEWS_SLUGS[lang]
+  if (!slug || !rest.startsWith(slug)) return null
+  const sub = rest.slice(slug.length)
+  const hit = Object.entries(NEWS_RUBRIC_SLUGS[lang] ?? {}).find(([, v]) => v === sub)
+  return hit ? hit[0] : null
+}
+
+// Les rubriques qui ont une sous-page, dans l'ordre de src/rubrics.js
+// (RUBRICS) — test/news-view.test.mjs garde l'égalité.
+export const NEWS_RUBRICS = Object.keys(NEWS_RUBRIC_SLUGS.fr)
+
+// L'URL d'une page React : une vue, ou une sous-page de rubrique de `news`.
+export function pageUrl(lang, view = 'home', rubric = null) {
+  if (rubric === null) return urlFor(lang, view)
+  if (view !== 'news') throw new Error(`la vue ${view} n'a pas de rubrique`)
+  return newsUrl(lang, rubric)
+}
+
+// Toutes les pages React d'une vitrine — chaque (langue, vue), puis les neuf
+// sous-pages de rubrique de chaque langue. LA liste que parcourent la
+// dérivation (build-sites), le prérendu, `npm run check` et hydration-check :
+// une boucle sur ALL_VIEWS seule oublierait les rubriques, en silence.
+export function reactPages(siteId) {
+  const site = SITES[siteId]
+  if (!site) throw new Error(`site inconnu : ${siteId}`)
+  return site.pages.flatMap(({ lang }) => [
+    ...ALL_VIEWS.map((view) => ({ lang, view, rubric: null, path: pathFor(lang, view) })),
+    ...NEWS_RUBRICS.map((rubric) => ({ lang, view: 'news', rubric, path: newsPath(lang, rubric) })),
+  ])
 }
 
 // La brève quotidienne (scripts/lib/brief-pages.mjs). Ce n'est PAS une vue :
@@ -432,6 +540,83 @@ export function cultureUrl(lang, slug = null) {
 
 export function culturePath(lang, slug = null) {
   return cultureUrl(lang, slug).slice(SITES[siteOf(lang)].host.length)
+}
+
+// Les rubriques Culture : sept, fermées. L'id est celui de meta.json
+// (`rubrique`) ; le slug est traduit comme ceux de CULTURE_SLUGS, et porte son
+// slash final. Les pages /culture/<rubrique>/ vivent au niveau des articles :
+// un article dont le slug vaut un slug de rubrique (dans n'importe quelle
+// langue) serait écrasé, d'où le refus de culture-validate (CULTURE_RUBRIC_SLUG_SET).
+export const CULTURE_RUBRICS = ['histoire', 'patrimoine', 'musique', 'litterature', 'arts', 'cinema', 'traditions']
+const CULTURE_RUBRIC_SLUGS_EN = {
+  histoire: 'history/', patrimoine: 'heritage/', musique: 'music/', litterature: 'literature/',
+  arts: 'arts/', cinema: 'cinema/', traditions: 'traditions/',
+}
+export const CULTURE_RUBRIC_SLUGS = {
+  fr: {
+    histoire: 'histoire/', patrimoine: 'patrimoine/', musique: 'musique/', litterature: 'litterature/',
+    arts: 'arts/', cinema: 'cinema/', traditions: 'traditions/',
+  },
+  de: {
+    histoire: 'geschichte/', patrimoine: 'erbe/', musique: 'musik/', litterature: 'literatur/',
+    arts: 'kunst/', cinema: 'kino/', traditions: 'traditionen/',
+  },
+  it: {
+    histoire: 'storia/', patrimoine: 'patrimonio/', musique: 'musica/', litterature: 'letteratura/',
+    arts: 'arti/', cinema: 'cinema/', traditions: 'tradizioni/',
+  },
+  en: CULTURE_RUBRIC_SLUGS_EN,
+  hy: CULTURE_RUBRIC_SLUGS_EN,
+  ru: CULTURE_RUBRIC_SLUGS_EN,
+  es: {
+    histoire: 'historia/', patrimoine: 'patrimonio/', musique: 'musica/', litterature: 'literatura/',
+    arts: 'artes/', cinema: 'cine/', traditions: 'tradiciones/',
+  },
+}
+// Tous les slugs de rubrique, sans slash, toutes langues confondues.
+export const CULTURE_RUBRIC_SLUG_SET = new Set(
+  Object.values(CULTURE_RUBRIC_SLUGS).flatMap((m) => Object.values(m)).map((x) => x.slice(0, -1)),
+)
+
+export function cultureRubricUrl(lang, rubric) {
+  const slug = CULTURE_RUBRIC_SLUGS[lang]?.[rubric]
+  if (!slug) throw new Error(`rubrique Culture inconnue : ${lang}/${rubric}`)
+  return cultureUrl(lang) + slug
+}
+
+export function cultureRubricPath(lang, rubric) {
+  return culturePath(lang) + CULTURE_RUBRIC_SLUGS[lang][rubric]
+}
+
+// La page « Vidéos » de Culture (scripts/lib/culture-pages.mjs, retouches du
+// 28 nov. 2026) : toutes les vidéos Culture de la langue, au même niveau que
+// les rubriques et les articles (/culture/videos/, /cultura/video/). Même
+// piège que les rubriques : un article de ce slug serait écrasé, d'où
+// CULTURE_RESERVED_SLUG_SET, que culture-validate refuse.
+export const CULTURE_VIDEOS_SLUGS = {
+  fr: 'videos/',
+  de: 'videos/',
+  it: 'video/',
+  en: 'videos/',
+  es: 'videos/',
+  hy: 'videos/',
+  ru: 'videos/',
+}
+// Tous les slugs qu'un article ne peut pas porter : rubriques et page Vidéos,
+// sans slash, toutes langues confondues.
+export const CULTURE_RESERVED_SLUG_SET = new Set([
+  ...CULTURE_RUBRIC_SLUG_SET,
+  ...Object.values(CULTURE_VIDEOS_SLUGS).map((x) => x.slice(0, -1)),
+])
+
+export function cultureVideosUrl(lang) {
+  const slug = CULTURE_VIDEOS_SLUGS[lang]
+  if (!slug) throw new Error(`pas de page Vidéos Culture en ${lang}`)
+  return cultureUrl(lang) + slug
+}
+
+export function cultureVideosPath(lang) {
+  return cultureVideosUrl(lang).slice(SITES[siteOf(lang)].host.length)
 }
 
 // Le flux RSS d'une langue (scripts/lib/feed.mjs) : feed.xml sous la page de
@@ -513,7 +698,9 @@ export function viewFromPath(siteId, pathname) {
   const rest = normSlug(norm.slice(base.length))
   if (!rest) return 'home'
   const hit = ALL_VIEWS.find((v) => normSlug(VIEWS[v].slugs[lang]) === rest)
-  return hit ?? 'home'
+  if (hit) return hit
+  // Une sous-page de rubrique est la vue news (NewsPage lit la rubrique).
+  return newsRubricFromPath(siteId, pathname) ? 'news' : 'home'
 }
 
 // x-default doit suivre la vue : sur /radio il pointe sur le /radio anglais,

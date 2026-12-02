@@ -9,7 +9,8 @@ description: Use before claiming any visual, layout, CSS, mobile or responsive c
 composants déplacés de `CLAUDE.md` — `font-size-adjust`, polices, tambours,
 rail, chargement différé, cibles tactiles.
 
-Ce dépôt sert **28 pages** : sept langues × quatre vues,
+Ce dépôt sert **105 pages React** (sept langues × six vues, plus les pages de
+rubrique) et des pages statiques,
 en **deux thèmes**, sur des écritures latine, arménienne et cyrillique. Une
 mesure prise à un seul endroit ne prouve presque rien.
 
@@ -62,7 +63,10 @@ commit.
 
 - **Largeurs** : 360 et 390 (téléphones), 700 (petite tablette, la largeur qui
   révèle les césures ingrates), 1000 et 1400+ (bureau). La bascule mobile de ce
-  site est **640px**.
+  site est **640px**. **La barre radio (`#radio-bar`) est sur toutes les
+  pages, React comme statiques** : à chaque largeur, regardez-la repliée ET
+  dépliée, en lecture, et vérifiez qu'elle ne recouvre pas le bas du contenu
+  (pied de page, pager des pages statiques).
 - **Langues** : les sept. Les longueurs de noms diffèrent — une césure juste en
   français peut être laide en anglais — et l'arménien a une hauteur de ligne
   propre, qui a déjà fait tomber un bouton de 44px à 43px.
@@ -77,13 +81,13 @@ commit.
 ## 4. Les commandes qui doivent passer
 
 ```bash
-npm run lint     # 0 erreur, EXACTEMENT 5 avertissements connus (voir CLAUDE.md)
+npm run lint     # 0 erreur, EXACTEMENT 3 avertissements connus (voir CLAUDE.md)
 npm test         # toute la suite (~690 tests)
 npm run build
-npm run check    # les 28 pages, hreflang, sitemaps, cartes de partage
+npm run check    # les 105 pages React, hreflang, sitemaps, cartes de partage
 ```
 
-Un **sixième** avertissement de lint est une régression, pas un détail.
+Un **quatrième** avertissement de lint est une régression, pas un détail.
 
 ## 5. Avant de pousser
 

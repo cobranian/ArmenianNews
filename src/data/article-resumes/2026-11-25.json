@@ -773,7 +773,11 @@
   },
   "https://courrier.am/300-700-euros-de-promesses-de-dons-paris-loeuvre-dorient-celebre-170-ans-de-solidarite-avec-larmenie": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "fr": "Le 17 novembre, la Grande Crypte de l'église Saint-Honoré-d'Eylau à Paris a accueilli une soirée pour le 170e anniversaire de l'Œuvre d'Orient. L'événement a réuni 300 700 euros de promesses de dons pour les communautés chrétiennes d'Orient. Présentée par Richard Findykian, la soirée a inclus une vente aux enchères menée par Maître Delphine Frémaux-Lejeune et un concert des violonistes Sara et Yeva Harutyunyan. Angèle Melkonian a témoigné de l'engagement historique de l'association envers l'Arménie, qui a soutenu 42 projets en 2025 pour 1,4 million d'euros, notamment pour les déplacés de l'Artsakh.",
+      "de": "Am 17. November fand in der Großen Krypta der Kirche Saint-Honoré-d'Eylau in Paris eine Feier zum 170. Jubiläum des Œuvre d'Orient statt. Die Veranstaltung brachte 300.700 Euro an Spendenzusagen für christliche Gemeinden im Orient ein. Moderiert von Richard Findykian, umfasste der Abend eine Auktion unter Leitung von Maître Delphine Frémaux-Lejeune und ein Konzert der Geigerinnen Sara und Yeva Harutyunyan. Angèle Melkonian erinnerte an die historische Verbundenheit mit Armenien, wo die Organisation 2025 42 Projekte mit 1,4 Millionen Euro unterstützte, besonders für Vertriebene aus Arzach.",
+      "it": "Il 17 novembre, la Grande Cripta della chiesa di Saint-Honoré-d'Eylau a Parigi ha ospitato una serata per il 170° anniversario dell'Œuvre d'Orient. L'evento ha raccolto 300.700 euro in promesse di donazione per le comunità cristiane d'Oriente. Condotta da Richard Findykian, la serata ha incluso un'asta guidata da Maître Delphine Frémaux-Lejeune e un'esibizione delle violiniste Sara e Yeva Harutyunyan. Angèle Melkonian ha testimoniato lo storico legame con l'Armenia, dove l'associazione ha sostenuto 42 progetti nel 2025 per 1,4 milioni di euro, anche per gli sfollati dell'Artsakh."
+    },
     "url": "https://courrier.am/300-700-euros-de-promesses-de-dons-paris-loeuvre-dorient-celebre-170-ans-de-solidarite-avec-larmenie",
     "lang": "fr",
     "source": "courrier",
@@ -781,7 +785,9 @@
     "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/Screenshot_2_5.png.avif?itok=89vN5_cW",
     "rubric": "diaspora",
     "date": "2026-11-25T15:06:00.000Z",
-    "checkedAt": "2026-11-29T07:29:20.486Z"
+    "checkedAt": "2026-12-02T09:30:09.668Z",
+    "hash": "c386c49a4dad",
+    "lastCallAt": "2026-12-02T09:30:09.668Z"
   },
   "https://courrier.am/la-validite-des-documents-des-personnes-deplacees-dartsakh-prolongee-jusqua-fin-2027": {
     "attempts": 1,
@@ -1708,5 +1714,16 @@
     "checkedAt": "2026-11-29T13:42:42.577Z",
     "hash": "7528aad57393",
     "lastCallAt": "2026-11-29T13:42:42.577Z"
+  },
+  "https://www.thecaliforniacourier.com/member-of-parliament-accuses-baku-of-interference-in-armenias-internal-affairs/": {
+    "url": "https://www.thecaliforniacourier.com/member-of-parliament-accuses-baku-of-interference-in-armenias-internal-affairs/",
+    "lang": "en",
+    "source": "californiacourier",
+    "title": "Member of Parliament accuses Baku of interference in Armenia’s internal affairs",
+    "image": "/cc/b1a4f5633fb968b7.webp",
+    "rubric": "politique",
+    "date": "2026-11-25T16:38:47.000Z",
+    "checkedAt": "2026-12-02T01:37:27.680Z",
+    "stub": true
   }
 }

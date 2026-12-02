@@ -29,7 +29,7 @@ export function RadioPage() {
       <Radio more={false} stepRef={stepRef} />
 
       {/* Ce qui se passe une fois la page quittée : ⏮ / ⏭ de l'écran verrouillé
-          et du volant (Media Session, voir Radio.jsx), et le saut automatique
+          et du volant (Media Session, voir src/radio/engine.js), et le saut automatique
           d'un flux muet. La bascule reprend celle d'une commande au volant, et
           elle fonctionne : ses deux boutons appellent le même `step` que l'écran
           verrouillé (saut des stations hors antenne, lecture lancée). Les

@@ -265,5 +265,5 @@ test('partage : page datée et index visent la page datée, jamais /breve/', () 
   // Sans brève, rien à partager.
   const empty = briefIndexHtml({ siteId: 'org', lang: 'ru', list: [], byDate: new Map(), cssHref: CSS })
   assert.ok(!empty.includes('class="share"'))
-  assert.ok(!empty.includes('/share.js'))
+  assert.ok(!empty.includes('data-share-url'))
 })

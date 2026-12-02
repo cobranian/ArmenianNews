@@ -6,11 +6,11 @@
 // sinon les pages divergent — et une divergence dans les hreflang les fait
 // silencieusement ignorer par Google.
 import { readFileSync } from 'node:fs'
-import { SITES, socialFor, ALL_LANGS, urlFor, xDefaultFor, briefUrl, cultureUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
+import { SITES, socialFor, ALL_LANGS, urlFor, pageUrl, articleUrl, xDefaultFor, briefUrl, cultureUrl, cultureRubricUrl, cultureVideosUrl, cultureImagePath, agendaCountryUrl, feedUrl } from '../../sites.config.js'
 import { AGENDA_PAYS_STRINGS } from '../../src/agendaPaysStrings.js'
 import { countryLabel } from '../../src/worldPlace.js'
 import { eventLd } from '../../src/agendaEvents.js'
-import { SEO, VIEW_SEO, OG_LOCALE } from '../../src/seo.js'
+import { SEO, VIEW_SEO, NEWS_RUBRIC_SEO, OG_LOCALE } from '../../src/seo.js'
 import { BRIEF_STRINGS } from '../../src/briefStrings.js'
 import { CULTURE_STRINGS } from '../../src/cultureStrings.js'
 import { briefAlternates, longDate } from './brief-links.mjs'
@@ -246,16 +246,19 @@ function composeHead({ site, lang, url, title, description, keywords, alternates
     `<meta name="twitter:title" content="${attr(title)}" />`,
     `<meta name="twitter:description" content="${attr(description)}" />`,
     `<meta name="twitter:image" content="${image}" />`,
-    '',
-    '<!-- Données structurées (schema.org) -->',
-    `<script type="application/ld+json">${ldScript(graph)}</script>`,
   )
+  // `graph` null : aucune donnée structurée (pages résumé, noindex).
+  if (graph)
+    lines.push('', '<!-- Données structurées (schema.org) -->', `<script type="application/ld+json">${ldScript(graph)}</script>`)
 
   const body = lines.map((l) => (l ? `    ${l}` : '')).join('\n')
   return `    ${META_START}\n${body}\n    ${META_END}`
 }
 
-export function headFor({ siteId, lang, view = 'home' }) {
+// `rubric` : une sous-page de rubrique de la vue news (/actualites/politique/).
+// Ses chaînes viennent de NEWS_RUBRIC_SEO, son canonical et ses sept hreflang
+// citent la MÊME rubrique, et x-default sa version anglaise — comme une vue.
+export function headFor({ siteId, lang, view = 'home', rubric = null }) {
   const site = SITES[siteId]
   if (!site) throw new Error(`site inconnu : ${siteId}`)
   if (!SEO[lang]) throw new Error(`langue sans chaînes SEO : ${lang}`)
@@ -263,16 +266,19 @@ export function headFor({ siteId, lang, view = 'home' }) {
   if (view !== 'home' && !VIEW_SEO[view]?.[lang]) {
     throw new Error(`vue ${view} sans chaînes SEO en ${lang}`)
   }
-
-  const url = urlFor(lang, view)
+  if (rubric !== null && !NEWS_RUBRIC_SEO[lang]?.[rubric]) {
+    throw new Error(`rubrique ${rubric} sans chaînes SEO en ${lang}`)
+  }
+  // pageUrl refuse une rubrique hors de la vue news.
+  const url = pageUrl(lang, view, rubric)
+  const seo = rubric !== null ? NEWS_RUBRIC_SEO[lang][rubric] : VIEW_SEO[view]?.[lang]
   // L'accueil mène par la marque (elle est le sujet) ; une page de vue mène par
   // le mot-clé (la marque n'est pas encore cherchée, et Google tronque la fin).
   const title =
     view === 'home'
       ? `${site.brand} · ${SEO[lang].tagline}`
-      : `${VIEW_SEO[view][lang].title} · ${site.brand}`
-  const description =
-    view === 'home' ? SEO[lang].description : VIEW_SEO[view][lang].description
+      : `${seo.title} · ${site.brand}`
+  const description = view === 'home' ? SEO[lang].description : seo.description
   // `keywords` reste celui de l'ACCUEIL sur toute vue : ce meta n'a plus aucune
   // incidence sur le classement Google depuis 2009, donc lui composer une
   // variante par vue serait de l'entretien pour un signal mort. Décision du
@@ -287,8 +293,8 @@ export function headFor({ siteId, lang, view = 'home' }) {
   return composeHead({
     site, lang, url, title, description, keywords,
     alternates: [
-      ...ALL_LANGS.map((l) => [l, urlFor(l, view)]),
-      ['x-default', xDefaultFor(view)],
+      ...ALL_LANGS.map((l) => [l, pageUrl(l, view, rubric)]),
+      ['x-default', rubric !== null ? pageUrl('en', view, rubric) : xDefaultFor(view)],
     ],
     ogType: 'website',
     graph: siteGraph(site, lang),
@@ -457,6 +463,62 @@ export function cultureHeadFor({ siteId, lang, slug = null, article = null, bySl
   })
 }
 
+// L'en-tête d'une page Culture filtrée par rubrique (/culture/musique/) :
+// noindex, follow, canonical sur soi, AUCUN hreflang (la page n'existe que
+// dans les langues qui ont un article de la rubrique) et aucune donnée
+// structurée — elle ne fait que refiltrer l'index.
+export function cultureRubricHeadFor({ siteId, lang, rubric }) {
+  const site = SITES[siteId]
+  if (!site) throw new Error(`site inconnu : ${siteId}`)
+  const s = CULTURE_STRINGS[lang]
+  if (!s) throw new Error(`pas de chaînes Culture en ${lang}`)
+  return composeHead({
+    site, lang, url: cultureRubricUrl(lang, rubric),
+    title: `${s[`rubric_${rubric}`]} · ${s.title} · ${site.brand}`,
+    description: s.description,
+    alternates: [],
+    ogType: 'website',
+    graph: null,
+    robots: 'noindex, follow',
+  })
+}
+
+// La page « Vidéos » de Culture : même régime que les pages filtrées —
+// noindex, follow, canonical sur soi, sans hreflang ni données structurées
+// (ses vidéos sont déjà balisées sur leurs articles, videoLd).
+export function cultureVideosHeadFor({ siteId, lang }) {
+  const site = SITES[siteId]
+  if (!site) throw new Error(`site inconnu : ${siteId}`)
+  const s = CULTURE_STRINGS[lang]
+  if (!s) throw new Error(`pas de chaînes Culture en ${lang}`)
+  return composeHead({
+    site, lang, url: cultureVideosUrl(lang),
+    title: `${s.videos} · ${s.title} · ${site.brand}`,
+    description: s.description,
+    alternates: [],
+    ogType: 'website',
+    graph: null,
+    robots: 'noindex, follow',
+  })
+}
+
+// L'en-tête d'une page résumé d'article (scripts/lib/article-pages.mjs) :
+// noindex, follow, canonical sur soi, AUCUN hreflang (un résumé est propre à
+// une langue) et aucune donnée structurée — le titre est celui d'un tiers.
+export function articleHeadFor({ siteId, lang, id, title, description }) {
+  const site = SITES[siteId]
+  if (!site) throw new Error(`site inconnu : ${siteId}`)
+  return composeHead({
+    site, lang, url: articleUrl(lang, id),
+    title: withBrand(title, site.brand),
+    description,
+    alternates: [],
+    ogType: 'article',
+    graph: null,
+    robots: 'noindex, follow',
+  })
+}
+
 // Les alternates d'une page pays : le même pays dans les sept langues. La page
 // existe dans toutes (même données, même horloge pour les deux vitrines — voir
 // build-sites.mjs), donc le bloc est complet et réciproque par construction.
@@ -508,7 +570,10 @@ export function beaconTag(siteId) {
   // Le beacon n'est pas chargé en dur : /cf-init.js le charge, sauf sur un
   // navigateur écarté par `?mesure=non` (Cloudflare n'a aucun filtre côté
   // tableau de bord). Le jeton reste dans la page, sur la balise du chargeur.
-  return `<script src="/cf-init.js" data-cf-beacon='{"token": "${token}"}'></script>`
+  // `"spa": true` : la navigation sans rechargement (src/softnav.js) change
+  // l'URL par history.pushState, et sans ce drapeau le beacon ne compterait
+  // que la première page de la visite.
+  return `<script src="/cf-init.js" data-cf-beacon='{"token": "${token}", "spa": true}'></script>`
 }
 
 // Les deux balises GA4 de cette vitrine, ou '' si elle n'a pas d'ID — mieux vaut
@@ -561,19 +626,19 @@ export function applyAnalytics(html, siteId) {
 const setLang = (html, lang) => html.replace(/<html\s+lang="[^"]*"/, `<html lang="${lang}"`)
 
 // Pour le HTML SOURCE (index.html du dépôt), qui porte les marqueurs.
-export function applyMeta(html, { siteId, lang, view = 'home' }) {
+export function applyMeta(html, { siteId, lang, view = 'home', rubric = null }) {
   if (!html.includes(META_MARKER)) {
     throw new Error(`marqueur ${META_MARKER} absent du HTML — page sans métadonnées, refus`)
   }
   return applyAnalytics(setLang(html, lang), siteId).replace(
     META_MARKER,
-    headFor({ siteId, lang, view }).trimStart(),
+    headFor({ siteId, lang, view, rubric }).trimStart(),
   )
 }
 
 // Pour le HTML DÉJÀ BÂTI, qui porte les sentinelles. Idempotent : rejouable
 // autant de fois que voulu sur son propre résultat.
-export function replaceMeta(html, { siteId, lang, view = 'home' }) {
+export function replaceMeta(html, { siteId, lang, view = 'home', rubric = null }) {
   const from = html.indexOf(META_START)
   const to = html.indexOf(META_END)
   if (from === -1 || to === -1 || to < from) {
@@ -581,6 +646,6 @@ export function replaceMeta(html, { siteId, lang, view = 'home' }) {
       `sentinelles ${META_START}…${META_END} absentes — HTML non bâti par applyMeta, refus`,
     )
   }
-  const head = headFor({ siteId, lang, view }).trimStart()
+  const head = headFor({ siteId, lang, view, rubric }).trimStart()
   return setLang(html.slice(0, from) + head + html.slice(to + META_END.length), lang)
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-softnav>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -83,9 +83,26 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- La barre radio permanente (src/main.jsx, src/components/RadioBar.jsx) :
+         hors de #root, jamais prérendue. Deux conteneurs : #radio-bar-ui, que
+         possède la racine React de la barre, et #radio-bar-audio, où le moteur
+         (src/radio/engine.js) range ses deux <audio> — jamais dans un nœud que
+         React possède. La navigation sans rechargement garde #radio-bar
+         entier. -->
+    <div id="radio-bar"><div id="radio-bar-ui"></div><div id="radio-bar-audio"></div></div>
     <!-- set saved day/night theme before paint to avoid a flash -->
     <script src="/theme-init.js"></script>
     <script type="module" src="/src/main.jsx"></script>
+    <!-- `data-softnav` (sur <html>) : la page peut être servie par la
+         navigation sans rechargement (src/softnav.js), qui échange le contenu
+         sans jamais réexécuter un script. Les deux scripts délégués des
+         pages statiques (partage, flèches de Culture) sont donc chargés ICI
+         aussi : une page statique atteinte depuis une vue React doit les
+         trouver déjà en marche. Liste : DELEGATED_SCRIPTS,
+         scripts/lib/static-shell.mjs. -->
+    <script src="/share.js" defer></script>
+    <script src="/culture-keys.js" defer></script>
+    <script src="/static-nav.js" defer></script>
     <!-- Cloudflare Web Analytics (sans cookie, RGPD-friendly). Le domaine du
          script et celui d'envoi des données sont autorisés dans la CSP de
          firebase.json (script-src / connect-src).

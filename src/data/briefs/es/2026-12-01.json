@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "lang": "es",
+  "generatedAt": "2026-12-01T03:30:06.734Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada destaca el cierre de negociaciones entre Armenia y Estados Unidos sobre el proyecto TRIPP, la conversación telefónica entre Pashinyan y Putin, y los avances en la iniciativa Puente de Paz con Azerbaiyán. También se reportan datos económicos positivos, temas de ciudadanía y movilidad, y la situación en Georgia.",
+  "topics": [
+    {
+      "title": "Acuerdo de accionistas TRIPP entre Armenia y EE. UU.",
+      "text": "Armenia y Estados Unidos concluyeron las negociaciones del acuerdo de accionistas del proyecto TRIPP Development Company. El cierre de las conversaciones fue confirmado por ambas partes.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-estados-unidos-tripp-development-company/",
+          "title": "Armenia y Estados Unidos cierran las negociaciones del acuerdo de accionistas de TRIPP Development Company"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267015",
+          "title": "Armenia y Estados Unidos concluyeron las negociaciones sobre el acuerdo de accionistas del proyecto TRIPP"
+        }
+      ]
+    },
+    {
+      "title": "Llamada Pashinyan-Putin antes de la cumbre del 3 de diciembre",
+      "text": "El primer ministro Nikol Pashinyan y el presidente Vladimir Putin mantuvieron una conversación telefónica previa a la cumbre del 3 de diciembre para discutir nuevas reglas bilaterales. Un general ruso subrayó la importancia de mantener la base militar en Armenia para la influencia regional de Rusia.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-putin-conversacion-telefonica-cumbre/",
+          "title": "Conversación telefónica entre Pashinyan y Putin antes de la cumbre del 3 de diciembre sobre nuevas reglas bilaterales"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1266991",
+          "title": "El primer ministro de Armenia y el presidente de Rusia conversaron telefónicamente"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1266997",
+          "title": "Un general ruso destacó la importancia de mantener la base militar en Armenia para preservar la influencia de Rusia en la región"
+        }
+      ]
+    },
+    {
+      "title": "Avances en la iniciativa Puente de Paz con Azerbaiyán",
+      "text": "En el quinto encuentro de la iniciativa Puente de Paz se abordaron las preocupaciones armenias por la retórica del \"Azerbaiyán Occidental\" y cuestiones de prisioneros y desaparecidos. La próxima mesa redonda se celebrará en Azerbaiyán.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-azerbaiyan-occidental-proxima-mesa-redonda/",
+          "title": "Delegación armenia de “Puente de la Paz” alerta sobre retórica de “Azerbaiyán Occidental” y prevé próxima cita en Azerbaiyán"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1266978",
+          "title": "La parte armenia expresó su preocupación por el discurso sobre el denominado “Azerbaiyán Occidental” en el marco de Puente de Paz"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1266968",
+          "title": "En el quinto encuentro de la iniciativa Puente de Paz también se abordaron las cuestiones de los prisioneros y las personas desaparecidas"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1266953",
+          "title": "La próxima mesa redonda de la iniciativa Puente de Paz se celebrará en Azerbaiyán"
+        }
+      ]
+    },
+    {
+      "title": "Pobreza en Armenia cae 4,4 puntos en 2025",
+      "text": "La tasa de pobreza en Armenia disminuyó 4,4 puntos porcentuales en 2025, mientras que la pobreza extrema bajó al 0,5 %. Los datos reflejan una mejora en los indicadores sociales del país.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tasa-pobreza-armenia-baja-2025-pobreza-extrema/",
+          "title": "Tasa de pobreza en Armenia cae 4,4 puntos en 2025 y pobreza extrema baja al 0,5 %"
+        }
+      ]
+    },
+    {
+      "title": "Debate sobre privación de ciudadanía como castigo político",
+      "text": "El defensor de derechos humanos Galyan advirtió que la privación de la ciudadanía no puede utilizarse como castigo político. La declaración surge en el contexto de discusiones legales y políticas internas.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267012",
+          "title": "Galyan: “La privación de la ciudadanía no puede utilizarse como castigo político”"
+        }
+      ]
+    },
+    {
+      "title": "Protestas proeuropeas en Georgia a dos años de pausa con la UE",
+      "text": "Se registraron manifestaciones proeuropeas en Georgia al cumplirse dos años de la suspensión de las negociaciones de adhesión con la Unión Europea. Las protestas reflejan el descontento con el estancamiento del proceso de integración.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/protestas-integracion-union-europea-georgia/",
+          "title": "Protestas proeuropeas en Georgia al cumplirse dos años de la pausa en las negociaciones con la Unión Europea"
+        }
+      ]
+    },
+    {
+      "title": "Resultados preliminares de elecciones municipales en Armenia",
+      "text": "Se dieron a conocer los resultados preliminares de las elecciones municipales en comunidades de Armenia, junto con reportes de irregularidades durante la jornada electoral.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/elecciones-municipales-armenia-2026/",
+          "title": "Elecciones municipales en Armenia: resultados preliminares en comunidades y reportes de irregularidades"
+        }
+      ]
+    }
+  ]
+}

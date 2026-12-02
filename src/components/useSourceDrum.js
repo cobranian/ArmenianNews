@@ -2,7 +2,8 @@ import { useEffect, useRef } from 'react'
 
 // Le tambour de source — la mécanique, pas l'apparence.
 //
-// Sous 640px, le rail d'onglets de NewsBrowser devient un CYLINDRE : les
+// Sous 640px, une rangée de boutons (aujourd'hui les stations de Radio.jsx ;
+// naguère les onglets du fil par source, retiré) devient un CYLINDRE : les
 // marques sont réparties autour d'un axe horizontal, on le fait tourner au
 // doigt, et il BOUCLE — après la dernière marque revient la première, dans les
 // deux sens. Ce hook pose sur chaque rang son angle (`--a`) et son opacité
@@ -365,8 +366,8 @@ export function useSourceDrum({ trackRef, itemRefs, ids, activeId, onSettle, ena
   // montage — y baisser le drapeau ferait tourner ce premier placement. ---
   //
   // La dépendance est la LISTE APLATIE, pas le tableau : `ids` est reconstruit
-  // à chaque rendu de NewsBrowser, donc en dépendre relancerait la roue à
-  // chaque tour d'horloge des cartes (useNow bat toutes les 60 s). ---
+  // à chaque rendu de l'appelant, donc en dépendre relancerait la roue à
+  // chaque nouveau rendu (une horloge qui bat, par exemple). ---
   // Allumer ou éteindre la roue passe par le MÊME `sync` que la media query :
   // un second chemin de mise en service divergerait du premier au premier
   // correctif, et c'est lui qui porte le nettoyage des variables en ligne.

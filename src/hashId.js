@@ -16,3 +16,8 @@ export function hashId(hash) {
     return ''
   }
 }
+
+// La page est rendue par Retour ou par un rechargement, à sa position quittée :
+// rejouer l'ancre de l'adresse la reprendrait (App.jsx, Social.jsx).
+export const restoringScroll = () =>
+  document.documentElement.hasAttribute('data-restore') || (window.history.state?.y ?? 0) > 0

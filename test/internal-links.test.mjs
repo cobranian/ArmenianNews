@@ -15,19 +15,25 @@ const i18n = lire('../src/i18n.jsx')
 test('le pied de page lie les trois pages du site, dans la langue de la page', () => {
   const src = lire('../src/components/Footer.jsx')
   assert.match(src, /pathFor\(lang, 'home'\)/)
+  assert.match(src, /pathFor\(lang, 'news'\)/)
   assert.match(src, /pathFor\(lang, 'radio'\)/)
   assert.match(src, /pathFor\(lang, 'agenda'\)/)
   assert.match(src, /className="footer__pages"/)
   // Les ancres portent le <title> des vues, pas un libellé maison.
   assert.match(src, /VIEW_SEO\.radio\[lang\]\.title/)
   assert.match(src, /VIEW_SEO\.agenda\[lang\]\.title/)
+  assert.match(src, /VIEW_SEO\.news\[lang\]\.title/)
 })
 
-test('hors de l’accueil, la nav mène aux pages piliers et non aux ancres', () => {
+// Depuis le nouvel accueil (28 nov. 2026), plus aucune ancre, même sur
+// l'accueil : la section Radio n'y est plus, et Actualités a sa page.
+test('la nav mène aux pages piliers et non aux ancres, sur toutes les pages', () => {
   const src = lire('../src/navLinks.js')
-  assert.match(src, /onHome \? '#direct' : pathFor\(lang, 'radio'\)/)
-  assert.match(src, /onHome \? '#agenda' : pathFor\(lang, 'agenda'\)/)
-  assert.match(lire('../src/components/Nav.jsx'), /navLinks\(lang, \{ home, onHome: view === 'home' \}\)/)
+  assert.match(src, /pathFor\(lang, 'news'\)/)
+  assert.match(src, /pathFor\(lang, 'radio'\)/)
+  assert.match(src, /pathFor\(lang, 'agenda'\)/)
+  assert.doesNotMatch(src, /'#/)
+  assert.match(lire('../src/components/Nav.jsx'), /navLinks\(lang\)/)
 })
 
 test('radio ⇄ agenda : chaque page pilier lie l’autre', () => {
@@ -49,11 +55,17 @@ test('les trois chaînes du maillage existent dans chaque langue', () => {
 })
 
 test('les cartes d’actualité n’annoncent pas trois fois le même lien', () => {
-  const src = lire('../src/components/NewsBrowser.jsx')
-  // Le lien-image est retiré de l'arbre d'accessibilité et du parcours
-  // clavier ; le « Lire la suite » porte la cible en aria-label.
-  assert.match(src, /className=\{`card__media[\s\S]{0,200}aria-hidden="true"[\s\S]{0,40}tabIndex=\{-1\}/)
-  assert.match(src, /className="card__more"[\s\S]{0,200}aria-label=\{item\.title \? `\$\{t\('news\.readmore'\)\}/)
+  // Depuis le 29 nov. 2026 la seule carte d'actualité React est UneCard (la
+  // une et sa suite) : l'ancienne carte d'étagère (NewsBrowser.jsx) est partie
+  // avec les carrousels par source. Même invariant : UN lien par carte, le
+  // titre — l'image n'est pas un second lien (elle serait sans texte), et la
+  // ligne de la source n'est pas un lien au texte répété d'une carte à l'autre.
+  const src = lire('../src/components/UneGrid.jsx')
+  const card = src.slice(src.indexOf('export function UneCard'), src.indexOf('export function UneGrid'))
+  assert.ok(card.length > 0, 'UneCard introuvable')
+  assert.equal((card.match(/<a\b/g) || []).length, 1, 'une carte de la une porte un seul lien')
+  assert.match(card, /<div\s+className=\{`une__media/)
+  assert.match(card, /<Title className="une__title"[^>]*>\s*<a href=\{articlePath\(lang, a\.id\)\}>/)
 })
 
 test('les cartes de l’agenda de l’accueil sont des h3 sous le h2 de section', () => {

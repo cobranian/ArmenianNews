@@ -19,13 +19,17 @@
 import { access, readdir, readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, urlFor, pathFor, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
+import { newsletterAction, SITES, ALL_LANGS, LANG_SWITCH_LABEL, ALL_VIEWS, BRIEF_SLUGS, CULTURE_SLUGS, VIEWS, NEWS_RUBRICS, NEWS_SLUGS, NEWS_RUBRIC_SLUGS, reactPages, pageUrl, urlFor, pathFor, newsUrl, newsPath, articleUrl, primaryLang, briefUrl, briefPath, cultureUrl, culturePath, CULTURE_RUBRICS, cultureRubricUrl, cultureRubricPath, cultureVideosUrl, cultureVideosPath, cultureImagePath, feedUrl, feedPath } from '../sites.config.js'
 import { loadCulture } from './lib/culture-load.mjs'
+import { loadCultureVideos, videosFor } from './lib/culture-videos.mjs'
+import { parseVideoData } from '../src/videoData.js'
 import { cultureLangsBySlug, cultureAlternates } from './lib/culture-links.mjs'
 import { evenementComplet, evenementsAVenir } from '../src/agendaEvents.js'
 import { agendaGuardChecks } from './lib/agenda-guard.mjs'
-import { loadBriefs, briefLangHrefs } from './lib/brief-pages.mjs'
-import { cultureLangHrefs } from './lib/culture-pages.mjs'
+import { loadBriefs, briefLangHrefs, jsHrefFrom } from './lib/brief-pages.mjs'
+import { appChunkOf, assetsOf } from '../src/softnavRules.js'
+import { entryCoupling, entryGraph } from './lib/entry-graph.mjs'
+import { cultureLangHrefs, rubricsOf } from './lib/culture-pages.mjs'
 import { agendaPaysAlternates } from './lib/site-meta.mjs'
 
 // Les contrôles d'audience (GA4 + beacon Cloudflare) d'une page de la vitrine
@@ -98,8 +102,62 @@ const SECTION_LOC = new RegExp(
 const AGENDA_SLUGS = [...new Set(Object.values(VIEWS.agenda.slugs))].map((x) => x.slice(0, -1))
 const PAYS_LOC = new RegExp(`<loc>[^<]*/(${AGENDA_SLUGS.join('|')})/[a-z0-9-]+/</loc>`)
 
+// Une sous-page de rubrique de la vue news : un slug de rubrique SOUS le slug
+// de la vue (/actualites/politique/, /hy/news/politics/). Comptée à part, comme
+// PAYS_LOC : le slug seul est la vue, que le décompte des vues garde.
+const unique = (xs) => [...new Set(xs)].map((x) => x.slice(0, -1))
+const NEWS_LOC = new RegExp(
+  `<loc>[^<]*/(${unique(Object.values(NEWS_SLUGS)).join('|')})/` +
+    `(${unique(Object.values(NEWS_RUBRIC_SLUGS).flatMap((t) => Object.values(t))).join('|')})/</loc>`,
+)
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 let bad = 0
+
+// La coque de la navigation sans rechargement (src/softnav.js), sur chaque page
+// qu'elle peut servir — vues React ET pages statiques : html[data-softnav], un
+// seul #radio-bar (la barre radio et ses <audio> y vivent : deux, et le moteur
+// n'en servirait qu'un), et le script module de CE build. Une page statique
+// sans lui n'aurait pas de radio à l'arrivée directe ; avec celui d'un autre
+// build, la navigation la refuserait (sameVersion) et rechargerait à chaque
+// clic — dans les deux cas sans la moindre erreur visible. Rien ici ne dépend
+// du prérendu : le contrôle vaut aux deux stades (CI et poste de travail).
+const BUILD_JS = {}
+const APP_JS = {}
+const NEWS_STAMP = JSON.parse(await readFile(path.join(root, 'src/data/news.json'), 'utf-8')).generatedAt
+for (const site of Object.values(SITES)) {
+  try {
+    const index = await readFile(path.join(root, 'dist', site.id, 'index.html'), 'utf-8')
+    BUILD_JS[site.id] = jsHrefFrom(index)
+    APP_JS[site.id] = appChunkOf(index)
+    if (!APP_JS[site.id]) throw new Error('morceau App (link[data-app]) introuvable')
+  } catch (err) {
+    console.error(`✗ dist/${site.id}/index.html — ${err.message}`)
+    bad++
+    continue
+  }
+  // L'entrée de la coque ne dépend pas des données (vite.config.js, preloadApp ;
+  // scripts/lib/entry-graph.mjs) : ni le nom du morceau App ni news.json dans
+  // son graphe. Sinon son hachage suit chaque instantané horaire — toutes les
+  // pages statiques redéployées chaque heure, et la première navigation après
+  // chaque déploiement rechargée (radio coupée). Aucun autre contrôle ne le voit.
+  const assets = path.join(root, 'dist', site.id, 'assets')
+  const graph = await entryGraph(path.basename(BUILD_JS[site.id]), (f) => readFile(path.join(assets, f), 'utf-8').catch(() => null))
+  const why = entryCoupling(graph, { appChunk: path.basename(APP_JS[site.id]), dataMarks: [NEWS_STAMP] })
+  for (const w of why) console.error(`✗ dist/${site.id} — entrée liée aux données : ${w}`)
+  bad += why.length
+}
+const RADIO_BAR_SHELL = /<div id="radio-bar">\s*<div id="radio-bar-ui"><\/div>\s*<div id="radio-bar-audio"><\/div>\s*<\/div>/
+function shellChecks(site, html) {
+  return [
+    ['html[data-softnav]', /<html\b[^>]*\sdata-softnav[\s>=]/.test(html)],
+    ['un seul #radio-bar', (html.match(/id="radio-bar"/g) || []).length === 1],
+    // Les deux conteneurs, à l'intérieur : la vue React et les <audio> du
+    // moteur — un <audio> rangé sous une racine React peut en être retiré.
+    ['#radio-bar = #radio-bar-ui + #radio-bar-audio', RADIO_BAR_SHELL.test(html)],
+    [`script module du build (${BUILD_JS[site.id]})`, !!BUILD_JS[site.id] && assetsOf(html).js === BUILD_JS[site.id]],
+  ]
+}
 
 // Le plugin `agendaEventsJsonLd` (vite.config.js) n'injecte son @graph que s'il
 // a des événements à baliser. On lit le même fichier avec le même filtre pour
@@ -136,108 +194,113 @@ const { agendaAttendu, agendaAVenir } = await (async () => {
   }
 })()
 
+// Chaque page React : les vues ET les sous-pages de rubrique de la vue news
+// (reactPages) — mêmes contrôles, canonical et hreflang de LA rubrique.
 for (const site of Object.values(SITES)) {
-  for (const page of site.pages) {
-    for (const view of ALL_VIEWS) {
-      const dir = pathFor(page.lang, view).replace(/^\//, '')
-      const rel = path.join('dist', site.id, dir, 'index.html')
-      let html
-      try {
-        html = await readFile(path.join(root, rel), 'utf-8')
-      } catch {
-        console.error(`✗ ${rel} — absent`)
-        bad++
-        continue
-      }
+  for (const { lang, view, rubric, path: pagePath } of reactPages(site.id)) {
+    const dir = pagePath.replace(/^\//, '')
+    const rel = path.join('dist', site.id, dir, 'index.html')
+    let html
+    try {
+      html = await readFile(path.join(root, rel), 'utf-8')
+    } catch {
+      console.error(`✗ ${rel} — absent`)
+      bad++
+      continue
+    }
 
-      // Compter, pas seulement constater la présence. Un `includes` ne distingue
-      // pas « présent une fois » de « présent trois fois » — or le mode d'échec
-      // qui compte ici est justement la DUPLICATION : si replaceMeta cessait
-      // d'être idempotent, chaque page accumulerait plusieurs blocs <head>, donc
-      // plusieurs canonical et plusieurs jeux de hreflang. C'est pire que rien :
-      // Google n'arbitre pas, il écarte.
-      const count = (re) => (html.match(re) || []).length
+    // Compter, pas seulement constater la présence. Un `includes` ne distingue
+    // pas « présent une fois » de « présent trois fois » — or le mode d'échec
+    // qui compte ici est justement la DUPLICATION : si replaceMeta cessait
+    // d'être idempotent, chaque page accumulerait plusieurs blocs <head>, donc
+    // plusieurs canonical et plusieurs jeux de hreflang. C'est pire que rien :
+    // Google n'arbitre pas, il écarte.
+    const count = (re) => (html.match(re) || []).length
 
-      const checks = [
-        [`<html lang="${page.lang}">`, html.includes(`<html lang="${page.lang}"`)],
-        ['un seul <html>', count(/<html\s/g) === 1],
-        [
-          `canonical ${urlFor(page.lang, view)}`,
-          html.includes(`rel="canonical" href="${urlFor(page.lang, view)}" />`),
-        ],
-        ['un seul canonical', count(/rel="canonical"/g) === 1],
-        [
-          // Le formulaire d'inscription : seulement si la liste de la langue
-          // de la page a un compte. Vu après prérendu (avant, la racine est
-          // vide : la garde ne peut alors pas échouer).
-          'formulaire newsletter : seulement si la liste de cette langue a un compte',
-          !html.includes('footer__newsletter') || newsletterAction(site.id, page.lang) !== null,
-        ],
-        [`og:site_name "${site.brand}"`, html.includes(`og:site_name" content="${site.brand}"`)],
-        ['un seul og:site_name', count(/og:site_name"/g) === 1],
-        ['un seul <title>', count(/<title>/g) === 1],
-        [
-          `les ${ALL_LANGS.length} hreflang, réciproques ET de la bonne vue`,
-          ALL_LANGS.every((l) => html.includes(`hreflang="${l}" href="${urlFor(l, view)}"`)),
-        ],
-        [
-          `${ALL_LANGS.length + 1} alternate exactement (${ALL_LANGS.length} langues + x-default)`,
-          count(/rel="alternate" hreflang=/g) === ALL_LANGS.length + 1,
-        ],
-        ['x-default', html.includes('hreflang="x-default"')],
-        ['une seule paire de sentinelles', count(/<!--SITE_META:START-->/g) === 1],
-        ['theme-color préservé, une fois', count(/name="theme-color"/g) === 1],
-        // Le @graph du PLUGIN est injecté hors des sentinelles, donc dérivé
-        // avec le reste du HTML par défaut : sans retrait explicite (voir
-        // scripts/lib/agenda-ld.mjs), il se recopierait dans toutes les pages
-        // dérivées. Il ne doit vivre QUE sur l'accueil — /agenda/ pose le sien
-        // (le composant, exact et filtré) et un second graphe y dupliquerait
-        // les entités ; /radio/ n'affiche aucun événement. La garde porte sur
-        // l'ATTRIBUT du plugin, pas sur la chaîne "@type":"Event" : cette
-        // dernière est légitime sur /agenda/ (posée par le composant) et ne
-        // permettrait donc pas de distinguer « le bon graphe » du « graphe du
-        // plugin recopié à tort ». Logique isolée dans
-        // scripts/lib/agenda-guard.mjs, testée par test/agenda-guard.test.mjs
-        // — aucun autre lint ni test unitaire ne lit le ld+json du build, donc
-        // ce contrôle est le seul à voir le fichier réellement déployé.
-        ...agendaGuardChecks(view, html, { agendaAttendu, agendaAVenir }),
-        ...analyticsChecks(site, html),
-        // Même mode d'échec pour la vérification Search Console : une page portant
-        // le jeton de l'autre vitrine se déploie sans erreur et ne valide jamais.
-        [
-          site.gscToken ? `vérification GSC ${site.id}` : 'sans balise GSC',
-          site.gscToken
-            ? count(new RegExp(`content="${site.gscToken}"`, 'g')) === 1
-            : !html.includes('google-site-verification'),
-        ],
-        [
-          'aucun jeton GSC étranger',
-          Object.values(SITES)
-            .filter((s) => s.id !== site.id && s.gscToken)
-            .every((s) => !html.includes(s.gscToken)),
-        ],
-        // Même famille de piège : la carte de partage porte la marque ET la
-        // langue du domaine. Une page du .org annonçant la carte du .ch se
-        // déploie sans erreur et sert un aperçu français sous un titre anglais.
-        [
-          `og:image ${site.ogImage}`,
-          html.includes(`content="${site.host}${site.ogImage}"`),
-        ],
-        [
-          'aucune carte de partage étrangère',
-          Object.values(SITES)
-            .filter((s) => s.id !== site.id)
-            .every((s) => !html.includes(s.ogImage)),
-        ],
-      ]
+    const checks = [
+      [`<html lang="${lang}">`, html.includes(`<html lang="${lang}"`)],
+      ['un seul <html>', count(/<html\s/g) === 1],
+      [
+        `canonical ${pageUrl(lang, view, rubric)}`,
+        html.includes(`rel="canonical" href="${pageUrl(lang, view, rubric)}" />`),
+      ],
+      ['un seul canonical', count(/rel="canonical"/g) === 1],
+      [
+        // Le formulaire d'inscription : seulement si la liste de la langue
+        // de la page a un compte. Vu après prérendu (avant, la racine est
+        // vide : la garde ne peut alors pas échouer).
+        'formulaire newsletter : seulement si la liste de cette langue a un compte',
+        !html.includes('footer__newsletter') || newsletterAction(site.id, lang) !== null,
+      ],
+      [`og:site_name "${site.brand}"`, html.includes(`og:site_name" content="${site.brand}"`)],
+      ['un seul og:site_name', count(/og:site_name"/g) === 1],
+      ['un seul <title>', count(/<title>/g) === 1],
+      [
+        `les ${ALL_LANGS.length} hreflang, réciproques ET de la bonne vue`,
+        ALL_LANGS.every((l) => html.includes(`hreflang="${l}" href="${pageUrl(l, view, rubric)}"`)),
+      ],
+      [
+        `${ALL_LANGS.length + 1} alternate exactement (${ALL_LANGS.length} langues + x-default)`,
+        count(/rel="alternate" hreflang=/g) === ALL_LANGS.length + 1,
+      ],
+      ['x-default', html.includes('hreflang="x-default"')],
+      ['une seule paire de sentinelles', count(/<!--SITE_META:START-->/g) === 1],
+      ['theme-color préservé, une fois', count(/name="theme-color"/g) === 1],
+      // Le @graph du PLUGIN est injecté hors des sentinelles, donc dérivé
+      // avec le reste du HTML par défaut : sans retrait explicite (voir
+      // scripts/lib/agenda-ld.mjs), il se recopierait dans toutes les pages
+      // dérivées. Il ne doit vivre QUE sur l'accueil — /agenda/ pose le sien
+      // (le composant, exact et filtré) et un second graphe y dupliquerait
+      // les entités ; /radio/ n'affiche aucun événement. La garde porte sur
+      // l'ATTRIBUT du plugin, pas sur la chaîne "@type":"Event" : cette
+      // dernière est légitime sur /agenda/ (posée par le composant) et ne
+      // permettrait donc pas de distinguer « le bon graphe » du « graphe du
+      // plugin recopié à tort ». Logique isolée dans
+      // scripts/lib/agenda-guard.mjs, testée par test/agenda-guard.test.mjs
+      // — aucun autre lint ni test unitaire ne lit le ld+json du build, donc
+      // ce contrôle est le seul à voir le fichier réellement déployé.
+      ...agendaGuardChecks(view, html, { agendaAttendu, agendaAVenir }),
+      ...analyticsChecks(site, html),
+      ...shellChecks(site, html),
+      // Le morceau App annoncé dans le <head> (plugin preloadApp, vite.config.js) :
+      // sans lui l'hydratation attend un aller-retour de plus, sans erreur.
+      // C'est aussi l'adresse d'où main.jsx et softnav chargent l'App (data-app).
+      [`morceau App du build (${APP_JS[site.id]})`, !!APP_JS[site.id] && appChunkOf(html) === APP_JS[site.id]],
+      // Même mode d'échec pour la vérification Search Console : une page portant
+      // le jeton de l'autre vitrine se déploie sans erreur et ne valide jamais.
+      [
+        site.gscToken ? `vérification GSC ${site.id}` : 'sans balise GSC',
+        site.gscToken
+          ? count(new RegExp(`content="${site.gscToken}"`, 'g')) === 1
+          : !html.includes('google-site-verification'),
+      ],
+      [
+        'aucun jeton GSC étranger',
+        Object.values(SITES)
+          .filter((s) => s.id !== site.id && s.gscToken)
+          .every((s) => !html.includes(s.gscToken)),
+      ],
+      // Même famille de piège : la carte de partage porte la marque ET la
+      // langue du domaine. Une page du .org annonçant la carte du .ch se
+      // déploie sans erreur et sert un aperçu français sous un titre anglais.
+      [
+        `og:image ${site.ogImage}`,
+        html.includes(`content="${site.host}${site.ogImage}"`),
+      ],
+      [
+        'aucune carte de partage étrangère',
+        Object.values(SITES)
+          .filter((s) => s.id !== site.id)
+          .every((s) => !html.includes(s.ogImage)),
+      ],
+    ]
 
-      const failed = checks.filter(([, ok]) => !ok).map(([name]) => name)
-      if (failed.length) {
-        console.error(`✗ ${rel}\n    ${failed.join('\n    ')}`)
-        bad += failed.length
-      } else {
-        console.log(`✓ ${rel} (${page.lang}, ${view})`)
-      }
+    const failed = checks.filter(([, ok]) => !ok).map(([name]) => name)
+    if (failed.length) {
+      console.error(`✗ ${rel}\n    ${failed.join('\n    ')}`)
+      bad += failed.length
+    } else {
+      console.log(`✓ ${rel} (${lang}, ${view}${rubric ? `/${rubric}` : ''})`)
     }
   }
 }
@@ -258,6 +321,9 @@ for (const site of Object.values(SITES)) {
     const kos = [
       [`<html lang="${primaryLang(site.id)}">`, nf.includes(`<html lang="${primaryLang(site.id)}">`)],
       ['noindex', /<meta name="robots" content="noindex/.test(nf)],
+      // Jamais servie par la navigation sans rechargement : un lien cassé
+      // doit charger la vraie 404 (statut compris), pas l'échanger.
+      ['pas de data-softnav', !nf.includes('data-softnav')],
       // Mesurée comme le reste de la vitrine : sans balise, les visiteurs
       // arrivés par un lien cassé seraient invisibles, sans aucun signe.
       ['ID GA de la vitrine', !site.gaMeasurementId || nf.includes(`data-ga-id="${site.gaMeasurementId}"`)],
@@ -347,6 +413,7 @@ for (const site of Object.values(SITES)) {
         // en concurrent de la page qu'elle annonce. Le partage social n'en a
         // pas besoin : Facebook et WhatsApp lisent l'Open Graph, pas robots.
         ['noindex', /<meta name="robots" content="noindex/.test(lien)],
+        ['pas de data-softnav', !lien.includes('data-softnav')],
         // Les six balises, pas la seule `og:image`. Ces pages sont des HTML
         // complets hors du bundle : `site-meta.mjs` ne les voit pas, donc le
         // bloc complet qu'il pose sur les pages React n'y arrive JAMAIS
@@ -394,16 +461,27 @@ for (const site of Object.values(SITES)) {
   // compte ici que les entrées de vue.
   const vues = xml
     .split('<url>')
-    .filter((b) => !SECTION_LOC.test(b) && !PAYS_LOC.test(b))
+    .filter((b) => !SECTION_LOC.test(b) && !PAYS_LOC.test(b) && !NEWS_LOC.test(b))
     .join('<url>')
   const urls = (vues.match(/<url>/g) || []).length
   const dates = (vues.match(/<lastmod>/g) || []).length
   const alts = (vues.match(/xhtml:link/g) || []).length
   const attendu = site.pages.length * ALL_VIEWS.length
+  // Les sous-pages de rubrique : toutes indexables, donc toutes listées, et
+  // chacune avec ses 7 hreflang + x-default de LA MÊME rubrique.
+  const rubriques = xml.split('<url>').filter((b) => NEWS_LOC.test(b))
+  const rubAttendu = site.pages.length * NEWS_RUBRICS.length
+  const rubLocs = site.pages.flatMap((p) => NEWS_RUBRICS.map((r) => newsUrl(p.lang, r)))
   const checks = [
     [`${attendu} <url>`, urls === attendu],
     [`${attendu} <lastmod>`, dates === attendu],
     [`${attendu * (ALL_LANGS.length + 1)} xhtml:link`, alts === attendu * (ALL_LANGS.length + 1)],
+    [`${rubAttendu} sous-pages de rubrique`, rubriques.length === rubAttendu],
+    ['chaque sous-page de rubrique listée', rubLocs.every((u) => xml.includes(`<loc>${u}</loc>`))],
+    [
+      `${ALL_LANGS.length + 1} xhtml:link par sous-page de rubrique`,
+      rubriques.every((b) => (b.match(/xhtml:link/g) || []).length === ALL_LANGS.length + 1),
+    ],
     ['host du site dans les <loc>', xml.includes(`<loc>${site.host}/`)],
   ]
   const rates = checks.filter(([, ok]) => !ok).map(([n]) => n)
@@ -503,7 +581,8 @@ function langBarProblem(html, expected, lang) {
         const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
         const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
         if (!html) { fail('absent'); continue }
-        if (!html.includes(`<html lang="${lang}">`)) fail(`<html lang="${lang}"> manquant`)
+        if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
         if (!html.includes(`<link rel="canonical" href="${briefUrl(lang, date)}" />`)) fail('canonical')
         const got = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]])
         if (JSON.stringify(got) !== JSON.stringify(briefAlternates(date, byDate, lang))) fail('hreflang')
@@ -526,6 +605,7 @@ function langBarProblem(html, expected, lang) {
 {
   const culture = await loadCulture(path.join(root, 'src/data/culture'), { warn: () => {} })
   const bySlug = cultureLangsBySlug(culture)
+  const cultureVideos = await loadCultureVideos(path.join(root, 'src/data/culture-videos.json'), { warn: () => {} })
   for (const site of Object.values(SITES)) {
     const other = Object.values(SITES).find((s) => s.id !== site.id).host
     const sitemap = await readFile(path.join(root, 'dist', site.id, 'sitemap.xml'), 'utf-8').catch(() => '')
@@ -536,7 +616,8 @@ function langBarProblem(html, expected, lang) {
         const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
         const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
         if (!html) { fail('absent'); continue }
-        if (!html.includes(`<html lang="${lang}">`)) fail(`<html lang="${lang}"> manquant`)
+        if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
         if (!html.includes(`<link rel="canonical" href="${cultureUrl(lang, slug)}" />`)) fail('canonical')
         const got = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]])
         if (JSON.stringify(got) !== JSON.stringify(cultureAlternates(slug, bySlug, lang))) fail('hreflang')
@@ -551,6 +632,53 @@ function langBarProblem(html, expected, lang) {
             const img = path.join(root, 'dist', site.id, cultureImagePath(slug, ext).replace(/^\//, ''))
             await access(img).catch(() => fail(`image.${ext} absente de dist`))
           }
+        }
+      }
+      // Les pages filtrées par rubrique : écrites pour les rubriques qui ont un
+      // article dans cette langue (et pour elles seules), noindex + follow,
+      // canonical sur soi, sans hreflang, jamais au sitemap.
+      const full = rubricsOf(lang, culture)
+      for (const r of CULTURE_RUBRICS) {
+        const rel = path.join('dist', site.id, cultureRubricPath(lang, r).replace(/^\//, ''), 'index.html')
+        const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
+        const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
+        if (!full.includes(r)) {
+          if (html) fail('rubrique sans article dans cette langue : page à ne pas écrire')
+          continue
+        }
+        if (!html) { fail('absente'); continue }
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
+        if (!html.includes('<meta name="robots" content="noindex, follow" />')) fail('noindex, follow manquant')
+        if (!html.includes(`<link rel="canonical" href="${cultureRubricUrl(lang, r)}" />`)) fail('canonical')
+        if (html.includes('<link rel="alternate" hreflang')) fail('hreflang inattendu')
+        if (sitemap.includes(`<loc>${cultureRubricUrl(lang, r)}</loc>`)) fail('présente au sitemap (noindex)')
+      }
+      // La page Vidéos : écrite si la langue a au moins une vidéo (et alors
+      // seulement), noindex + follow, canonical sur soi, sans hreflang ni
+      // JSON-LD, jamais au sitemap, la coque radio entière, et un îlot dont les
+      // données se relisent et comptent autant de vidéos que de cartes.
+      {
+        const expected = videosFor(cultureVideos, culture, lang)
+        const rel = path.join('dist', site.id, cultureVideosPath(lang).replace(/^\//, ''), 'index.html')
+        const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
+        const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
+        if (!expected.length) {
+          if (html) fail('aucune vidéo dans cette langue : page à ne pas écrire')
+        } else if (!html) {
+          fail('absente')
+        } else {
+          if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+          for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
+          if (!html.includes('<meta name="robots" content="noindex, follow" />')) fail('noindex, follow manquant')
+          if (!html.includes(`<link rel="canonical" href="${cultureVideosUrl(lang)}" />`)) fail('canonical')
+          if (html.includes('<link rel="alternate" hreflang')) fail('hreflang inattendu')
+          if (html.includes('application/ld+json')) fail('JSON-LD présent')
+          if (sitemap.includes(`<loc>${cultureVideosUrl(lang)}</loc>`)) fail('présente au sitemap (noindex)')
+          if (!html.includes('data-video-grid')) fail('îlot [data-video-grid] absent')
+          const data = parseVideoData(html.match(/<script type="application\/json" data-video-data="">([\s\S]*?)<\/script>/)?.[1])
+          const cards = (html.match(/ data-video-index="/g) || []).length
+          if (data.length !== expected.length || cards !== expected.length)
+            fail(`îlot : ${data.length} vidéos lisibles, ${cards} cartes, ${expected.length} attendues`)
         }
       }
     }
@@ -582,7 +710,8 @@ function langBarProblem(html, expected, lang) {
         const key = html.match(/data-agenda-pays="([a-z]+)"/)?.[1]
         if (!key) { fail('data-agenda-pays absent'); continue }
         const url = `${urlFor(lang, 'agenda')}${d.name}/`
-        if (!html.includes(`<html lang="${lang}">`)) fail(`<html lang="${lang}"> manquant`)
+        if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
         if (!html.includes(`<link rel="canonical" href="${url}" />`)) fail('canonical')
         const got = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]])
         if (JSON.stringify(got) !== JSON.stringify(agendaPaysAlternates(key))) fail('hreflang')
@@ -601,6 +730,42 @@ function langBarProblem(html, expected, lang) {
       await access(path.join(root, rel)).catch(() => { console.error(`✗ sitemap → ${rel} absent`); bad++ })
     }
     console.log(`✓ dist/${site.id} : ${n} pages Agenda par pays contrôlées`)
+  }
+}
+
+// Les pages résumé des articles : tout dossier de la vue actualités qui n'est
+// pas une rubrique. Jugées sur ce que le build a ÉCRIT (la liste change chaque
+// heure) : langue, noindex, canonical sur soi, aucun hreflang ni JSON-LD,
+// absente du sitemap, mesure d'audience. Au moins une page par langue.
+{
+  for (const site of Object.values(SITES)) {
+    const sitemap = await readFile(path.join(root, 'dist', site.id, 'sitemap.xml'), 'utf-8').catch(() => '')
+    let n = 0
+    for (const { lang } of site.pages) {
+      const reserved = new Set(Object.values(NEWS_RUBRIC_SLUGS[lang]).map((v) => v.replace(/\/$/, '')))
+      const base = path.join('dist', site.id, newsPath(lang).replace(/^\//, ''))
+      const dirs = (await readdir(path.join(root, base), { withFileTypes: true }).catch(() => []))
+        .filter((d) => d.isDirectory() && !reserved.has(d.name))
+      if (!dirs.length) { console.error(`✗ ${base} — aucune page résumé`); bad++ }
+      for (const d of dirs) {
+        const rel = path.join(base, d.name, 'index.html')
+        const fail = (why) => { console.error(`✗ ${rel} — ${why}`); bad++ }
+        const html = await readFile(path.join(root, rel), 'utf-8').catch(() => null)
+        if (!html) { fail('absent'); continue }
+        n++
+        const url = articleUrl(lang, d.name)
+        if (!html.includes(`<html lang="${lang}"`)) fail(`<html lang="${lang}"> manquant`)
+        for (const [label, ok] of shellChecks(site, html)) if (!ok) fail(label)
+        if (!html.includes('<meta name="robots" content="noindex, follow" />')) fail('noindex, follow manquant')
+        if (!html.includes(`<link rel="canonical" href="${url}" />`)) fail('canonical')
+        if (!html.includes(`data-article="${d.name}"`)) fail('data-article')
+        if (/<link rel="alternate" hreflang=/.test(html)) fail('hreflang présent')
+        if (html.includes('application/ld+json')) fail('JSON-LD présent')
+        if (sitemap.includes(`<loc>${url}</loc>`)) fail('listée au sitemap')
+        for (const [label, ok] of analyticsChecks(site, html)) if (!ok) fail(label)
+      }
+    }
+    console.log(`✓ dist/${site.id} : ${n} pages résumé contrôlées`)
   }
 }
 

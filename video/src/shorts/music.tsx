@@ -67,7 +67,9 @@ const RAMP = 0.25 // s
 // Posée sous le TransitionSeries : la composition entière, fondu au début et
 // à la fin calés sur sa durée réelle. `speech` : les fenêtres où la voix
 // parle (timing.mjs#speechWindows) ; absent (Garni), la musique reste pleine.
-export const ShortMusic: React.FC<{ slug: string; speech?: [number, number][] }> = ({ slug, speech = [] }) => {
+// `track` : une piste imposée, hors classement par slug (un Short hors file
+// qui reprend la photo d'un article mais pas sa musique : erebuni-rome/).
+export const ShortMusic: React.FC<{ slug: string; speech?: [number, number][]; track?: TrackId }> = ({ slug, speech = [], track }) => {
   const { fps, durationInFrames } = useVideoConfig()
   const end = durationInFrames
   const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const
@@ -79,7 +81,7 @@ export const ShortMusic: React.FC<{ slug: string; speech?: [number, number][] }>
     )
   return (
     <Audio
-      src={staticFile(trackFor(slug).file)}
+      src={staticFile((track ? TRACKS[track] : trackFor(slug)).file)}
       volume={(f) => interpolate(f, [0, FADE_IN * fps, end - FADE_OUT * fps, end], [0, 1, 1, 0], clamp) * duck(f)}
     />
   )

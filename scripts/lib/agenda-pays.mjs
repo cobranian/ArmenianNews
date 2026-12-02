@@ -50,7 +50,7 @@ export function paysIndexables(pays, lang) {
     .sort((a, b) => countryLabel(a, lang).localeCompare(countryLabel(b, lang), lang))
 }
 
-export function agendaPaysHtml({ siteId, lang, key, events, pays, cssHref }) {
+export function agendaPaysHtml({ siteId, lang, key, events, pays, cssHref, jsHref = null }) {
   const s = AGENDA_PAYS_STRINGS[lang]
   const country = countryLabel(key, lang)
   const items = events
@@ -89,14 +89,14 @@ ${items}
     robots: indexable(events) ? null : 'noindex, follow',
   })
   const langHrefs = Object.fromEntries(ALL_LANGS.map((l) => [l, agendaCountryUrl(l, key)]))
-  return pageShell({ siteId, lang, head, cssHref, body, langHrefs })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs, current: 'agenda' })
 }
 
 // Les pages d'UNE vitrine, dans ses langues. `pays` vient de paysDeLAgenda,
 // calculé UNE fois pour les deux vitrines (build-sites.mjs) : deux horloges
 // pourraient donner un pays au .ch et pas au .org, et les hreflang croisés
 // pointeraient alors sur un 404.
-export async function writeAgendaPaysPages(site, dist, pays, cssHref) {
+export async function writeAgendaPaysPages(site, dist, pays, cssHref, jsHref = null) {
   let n = 0
   for (const { lang } of site.pages) {
     for (const [key, events] of pays) {
@@ -104,7 +104,7 @@ export async function writeAgendaPaysPages(site, dist, pays, cssHref) {
       await mkdir(dir, { recursive: true })
       await writeFile(
         path.join(dir, 'index.html'),
-        agendaPaysHtml({ siteId: site.id, lang, key, events, pays, cssHref }),
+        agendaPaysHtml({ siteId: site.id, lang, key, events, pays, cssHref, jsHref }),
         'utf-8',
       )
       n++

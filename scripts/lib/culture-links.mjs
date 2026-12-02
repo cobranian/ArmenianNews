@@ -9,8 +9,15 @@
 // index qui ont au moins un article, plus lui-même.
 //
 // Sans node:fs : vite.config.js l'importe aussi.
-import { ALL_LANGS, cultureUrl } from '../../sites.config.js'
+import { ALL_LANGS, CULTURE_RUBRICS, cultureUrl } from '../../sites.config.js'
 import { focusY } from './culture-focus.mjs'
+
+// La rubrique d'un article, ou null (absente, ou hors de la liste fermée : au
+// build elle n'est qu'une note, l'article n'apparaît alors que sous « Tous »).
+export function rubriqueOf(article) {
+  const r = article?.meta?.rubrique
+  return CULTURE_RUBRICS.includes(r) ? r : null
+}
 
 export function cultureLangsBySlug(articles) {
   return new Map(articles.map((a) => [a.slug, ALL_LANGS.filter((l) => a.langs[l])]))
@@ -44,6 +51,7 @@ export function teaserFor(articles, langs, n = 3) {
           image: Boolean(a.image),
           // Cadrage vertical (culture-focus.mjs) : null = centre.
           focus: focusY(a.image),
+          rubrique: rubriqueOf(a),
         })),
     ]),
   )

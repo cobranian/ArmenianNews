@@ -17,10 +17,11 @@ for (const f of ['navLinks.js', 'components/Footer.jsx']) {
   })
 }
 
-test('l’accueil monte le bloc « À lire »', async () => {
+test('l’accueil monte les cases Culture', async () => {
   const s = await src('App.jsx')
-  assert.match(s, /<CultureTeaser \/>/)
-  assert.match(await src('components/CultureTeaser.jsx'), /virtual:culture-teaser/)
+  assert.match(s, /<CultureCases items=/)
+  assert.match(s, /virtual:culture-teaser/)
+  assert.match(await src('components/CultureCases.jsx'), /culturePath\(lang\)/)
 })
 
 test('vite.config.js déclare le module virtuel', async () => {

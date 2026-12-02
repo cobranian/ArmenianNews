@@ -16,7 +16,9 @@ export function KnotMark({ className }) {
   )
 }
 
-// Mount Ararat silhouette (twin peaks: Masis + Sis) for the hero base.
+// Mount Ararat silhouette (twin peaks: Masis + Sis). Plus montée depuis le
+// retrait du héros (28 nov. 2026), mais gardée : scripts/fb-cover.mjs et
+// scripts/og-image.mjs citent ce tracé comme leur référence.
 export function Ararat({ className }) {
   return (
     <svg

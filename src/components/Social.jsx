@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useI18n } from '../i18n.jsx'
 import { useReveal } from '../hooks/useReveal.js'
-import { hashId } from '../hashId.js'
+import { hashId, restoringScroll } from '../hashId.js'
 import { Carousel } from './Carousel.jsx'
 import { Lightbox } from './Lightbox.jsx'
 import { Motif, hash, THEMES } from './motifs.jsx'
@@ -33,10 +33,9 @@ import igImg from 'virtual:ig-images'
  * This file already learned that lesson once, twenty lines below, about
  * calling `institutions` "the first strand".
  *
- * THE ORDER IS EDITORIAL: the Instagram strands come first, Don Narek's
- * wall closes the section. Instagram is redrawn every hour and is what the
- * section is for; the Facebook wall is a single curated author, so it reads
- * as the coda rather than the opening. Nothing computes this order — it is
+ * THE ORDER IS EDITORIAL: Don Narek's art opens the section, above the
+ * Armenian creators and the other Instagram strands (Nareg's call of 28 Nov
+ * 2026 — it closed the section before). Nothing computes this order — it is
  * the order these two blocks are written in, below.
  *
  * The shelves stay horizontal, swipeable carousels with ‹ › arrows — desktop
@@ -292,7 +291,7 @@ export function SocialWall() {
   useEffect(() => {
     const id = hashId(window.location.hash)
     const wall = wallRef.current
-    if (!id || !wall || performance.now() > 15000) return
+    if (!id || !wall || performance.now() > 15000 || restoringScroll()) return
     const el = document.getElementById(id)
     if (!el) return
     const inOrAfter = wall.contains(el) || wall.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING
@@ -376,7 +375,8 @@ export function SocialWall() {
   // called it "the first strand" was true only by accident, and went silently
   // false the day `createurs` took the lead.
   //
-  // The order is editorial, not derived: makers open the wall because that is
+  // The order is editorial, not derived: makers open the Instagram strands (Don
+  // Narek's Facebook wall sits above them, see the JSX) because that is
   // what this site is for. Nothing computes it, so nothing will restore it if
   // someone sorts this array.
   //
@@ -394,10 +394,35 @@ export function SocialWall() {
   return (
     <>
         <div className="social" ref={wallRef}>
+          {/* Don Narek's art OPENS the wall, above the Armenian creators —
+              Nareg's call of 28 Nov 2026. Facebook is outside igStrands, so its
+              place is this position in the JSX, not an entry of the array. */}
+          {fbPosts.length > 0 && (
+            <div className="social__strand" id="facebook">
+              <Carousel
+                label={t('fb.title')}
+                title={
+                  <StrandTitle network="Facebook" name={t('fb.title')} by={t('fb.by')} />
+                }
+              >
+                {fbPosts.map((p, i) => (
+                  <FacebookCard
+                    key={p.id || p.url}
+                    post={p}
+                    author={fb.page}
+                    img={p.img}
+                    cta={t('fb.zoom')}
+                    enlarge={t('social.enlarge')}
+                    onOpen={() => setBox({ items: fbItems, index: i })}
+                  />
+                ))}
+              </Carousel>
+            </div>
+          )}
           {/* The networks were linked to as #facebook and #instagram for months.
               Those anchors now land on their own strand, not just the section.
-              Moving Facebook last did not move #facebook: the anchor rides on
-              the strand, not on a position in this list. */}
+              Moving Facebook did not move #facebook: the anchor rides on the
+              strand, not on a position in this list. */}
           {igStrands.map(({ id, group, title }) => {
             const posts = igPosts.filter(inGroup(group))
             if (!posts.length) return null
@@ -446,28 +471,6 @@ export function SocialWall() {
             )
           })}
 
-          {fbPosts.length > 0 && (
-            <div className="social__strand" id="facebook">
-              <Carousel
-                label={t('fb.title')}
-                title={
-                  <StrandTitle network="Facebook" name={t('fb.title')} by={t('fb.by')} />
-                }
-              >
-                {fbPosts.map((p, i) => (
-                  <FacebookCard
-                    key={p.id || p.url}
-                    post={p}
-                    author={fb.page}
-                    img={p.img}
-                    cta={t('fb.zoom')}
-                    enlarge={t('social.enlarge')}
-                    onOpen={() => setBox({ items: fbItems, index: i })}
-                  />
-                ))}
-              </Carousel>
-            </div>
-          )}
         </div>
 
       {box && (

@@ -1,32 +1,44 @@
 // Les deux barres de navigation — Nav.jsx (accueil, vues) et la coquille des
-// pages statiques (brève, Culture, agenda par pays) — affichent la MÊME liste,
-// dans le MÊME ordre, tirée de src/navLinks.js. Elles avaient divergé : sur
-// une page Culture manquaient Actualités, Jeux et Réseaux (12 nov. 2026).
+// pages statiques (brève, Culture, agenda par pays, résumés) — affichent la
+// MÊME liste, dans le MÊME ordre, tirée de src/navLinks.js. Elles avaient
+// divergé : sur une page Culture manquaient Actualités, Jeux et Réseaux
+// (12 nov. 2026).
+//
+// Depuis le nouvel accueil (28 nov. 2026) : cinq liens, tous vers une PAGE
+// (plus aucune ancre de l'accueil), et un bouton « Radio en direct » dans les
+// deux barres, que la radio permanente écoute par délégation.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { navLinks } from '../src/navLinks.js'
 import { pageShell } from '../scripts/lib/static-shell.mjs'
-import { SITES, ALL_LANGS, langPath, pathFor, briefPath, culturePath } from '../sites.config.js'
+import { SITES, ALL_LANGS, pathFor, culturePath } from '../sites.config.js'
 import { BRIEF_STRINGS } from '../src/briefStrings.js'
+import { CULTURE_STRINGS } from '../src/cultureStrings.js'
 
-test('ordre voulu : En direct, Brève, Actualités, Agenda, Culture, Réseaux, Jeux', () => {
-  const l = navLinks('fr', { home: '/' })
+const attendu = (lang) => [
+  [pathFor(lang, 'news'), BRIEF_STRINGS[lang].news],
+  [culturePath(lang), CULTURE_STRINGS[lang].nav],
+  [pathFor(lang, 'agenda'), BRIEF_STRINGS[lang].agenda],
+  [pathFor(lang, 'radio'), BRIEF_STRINGS[lang].radioNav],
+  [pathFor(lang, 'games'), BRIEF_STRINGS[lang].games],
+]
+
+test('ordre voulu : Actualités, Culture, Agenda, Radio, Jeux', () => {
   assert.deepEqual(
-    l.map(([, label]) => label),
-    ['En direct', 'Brève', 'Actualités', 'Agenda', 'Culture', 'Réseaux', 'Jeux'],
-  )
-  assert.deepEqual(
-    l.map(([href]) => href),
-    [pathFor('fr', 'radio'), briefPath('fr'), '/#actualites', pathFor('fr', 'agenda'), culturePath('fr'), '/#reseaux', pathFor('fr', 'games')],
+    navLinks('fr').map(([, label]) => label),
+    ['Actualités', 'Culture', 'Agenda', 'Radio', 'Jeux'],
   )
 })
 
-test('sur l’accueil, En direct et Agenda sont des ancres', () => {
-  const l = navLinks('fr', { onHome: true })
-  assert.equal(l[0][0], '#direct')
-  assert.equal(l[2][0], '#actualites')
-  assert.equal(l[3][0], '#agenda')
+test('le même ordre, vers les mêmes pages, dans les sept langues', () => {
+  for (const lang of ALL_LANGS) {
+    assert.deepEqual(navLinks(lang).map(([h, l]) => [h, l]), attendu(lang), lang)
+  }
+})
+
+test('aucune ancre : chaque lien mène à une page', () => {
+  for (const lang of ALL_LANGS) for (const [href] of navLinks(lang)) assert.doesNotMatch(href, /#/, `${lang} ${href}`)
 })
 
 test('chaque page statique porte la liste entière, dans l’ordre, pour chaque langue', () => {
@@ -35,20 +47,37 @@ test('chaque page statique porte la liste entière, dans l’ordre, pour chaque 
       const html = pageShell({ siteId: site.id, lang, head: '', cssHref: '/x.css', body: '' })
       const bloc = html.match(/<nav class="brief-nav__links">([\s\S]*?)<\/nav>/)[1]
       const hrefs = [...bloc.matchAll(/href="([^"]+)"/g)].map((m) => m[1])
-      assert.deepEqual(hrefs, navLinks(lang, { home: langPath(site.id, lang) }).map(([h]) => h), `${site.id}/${lang}`)
+      assert.deepEqual(hrefs, navLinks(lang).map(([h]) => h), `${site.id}/${lang}`)
     }
   }
 })
 
-test('Nav.jsx ne garde aucune liste de liens à lui', () => {
+test('les pages statiques portent le bouton « Radio en direct »', () => {
+  for (const site of Object.values(SITES)) {
+    for (const { lang } of site.pages) {
+      const html = pageShell({ siteId: site.id, lang, head: '', cssHref: '/x.css', body: '' })
+      const btn = html.match(/<button[^>]*data-radio-toggle[^>]*>/)
+      assert.ok(btn, `${site.id}/${lang}`)
+      assert.match(btn[0], /type="button"/)
+      assert.ok(btn[0].includes(`aria-label="${BRIEF_STRINGS[lang].radioLive}"`), `${site.id}/${lang}`)
+    }
+  }
+})
+
+test('Nav.jsx ne garde aucune liste de liens à lui, et porte le bouton radio', () => {
   const src = readFileSync(new URL('../src/components/Nav.jsx', import.meta.url), 'utf-8')
-  assert.match(src, /navLinks\(lang,/)
+  assert.match(src, /navLinks\(lang\)/)
   assert.doesNotMatch(src, /t\('nav\.(radio|news|agenda|games|social)'\)/)
+  assert.match(src, /data-radio-toggle/)
+  // Le bouton n'a AUCUN gestionnaire React : la radio permanente l'écoute par
+  // délégation sur document, pour qu'il marche aussi sur les pages statiques.
+  const btn = src.match(/<button[^>]*?data-radio-toggle[\s\S]*?>/)[0]
+  assert.doesNotMatch(btn, /onClick/)
 })
 
 test('tous les libellés existent dans chaque langue', () => {
   for (const lang of ALL_LANGS) {
-    for (const [, label] of navLinks(lang, { home: '/' })) assert.ok(label?.trim(), `${lang} : ${label}`)
+    for (const [, label] of navLinks(lang)) assert.ok(label?.trim(), `${lang} : ${label}`)
+    assert.ok(BRIEF_STRINGS[lang].radioLive?.trim(), `${lang} radioLive`)
   }
-  assert.ok(BRIEF_STRINGS.fr.games)
 })

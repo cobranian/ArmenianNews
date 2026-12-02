@@ -19,15 +19,17 @@ test('le scrape résume les articles après l’agenda', () => {
   assert.ok(a > 0 && b > a)
 })
 
-// Étape invisible : aucune source du site ne lit encore ces résumés.
-test('aucun fichier de src/ ne référence article-resumes', () => {
+// L'archive est lue par scripts/ seulement (pages résumé statiques, build-sites) :
+// un import ou un glob depuis src/ la mettrait dans le bundle des deux vitrines.
+// Le nom peut figurer dans un commentaire ; une chaîne de chemin, non.
+test('aucun fichier de src/ n’importe l’archive article-resumes', () => {
   const files = readdirSync(new URL('../src/', import.meta.url), { recursive: true }).filter((f) =>
     /\.(jsx?|mjs)$/.test(f),
   )
   for (const f of files)
     assert.doesNotMatch(
       readFileSync(new URL('../src/' + f.replaceAll(String.fromCharCode(92), '/'), import.meta.url), 'utf8'),
-      /article-resumes/,
+      /['"`][^'"`\n]*article-resumes[^'"`\n]*['"`]/,
       f,
     )
 })

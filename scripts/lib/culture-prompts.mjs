@@ -3,6 +3,7 @@
 // fournit AUCUNE URL publiée : sources, liens et événement sont ajoutés par
 // le code (leçon de la brève). Ses réponses sont des JSON qu'on extrait d'un
 // texte éventuellement enrobé (clôtures ```json, phrase d'introduction).
+import { CULTURE_RUBRICS } from '../../sites.config.js'
 import { SHORT_FACTS, SHORT_MAX_TEXT, SHORT_MAX_SPOKEN, YT_TITLE_MAX, HASHTAG } from './culture-short.mjs'
 
 export const MAX_EXTRACT = 24000
@@ -17,6 +18,11 @@ const LANG_NAME = {
   it: 'italien',
   es: 'espagnol latino-américain neutre (ustedes, pas de voseo)',
 }
+
+// Le brouillon choisit aussi la rubrique Culture de l'article, dans la liste
+// fermée de sites.config.js : une valeur hors liste vaut null (parseArticleJson),
+// et culture:check le signale au relecteur.
+const DRAFT_SHAPE = `Réponds UNIQUEMENT par un objet JSON {"title": "…", "description": "… (160 caractères au plus)", "body": "… (Markdown)", "rubrique": "${CULTURE_RUBRICS.join('|')}"}, sans aucun texte autour. "rubrique" : celle qui décrit le mieux le sujet, une seule, exactement l'un de ces mots.`
 
 const JSON_SHAPE = 'Réponds UNIQUEMENT par un objet JSON {"title": "…", "description": "… (160 caractères au plus)", "body": "… (Markdown)"}, sans aucun texte autour.'
 
@@ -76,7 +82,7 @@ export function buildDraftMessages({ topic, entity = null, sources, facts = [], 
     ...SHARED_RULES,
     ...DRAFT_RULES,
     event ? '- Termine par un paragraphe qui invite à l’événement à venir indiqué.' : '',
-    JSON_SHAPE,
+    DRAFT_SHAPE,
   ]
     .filter(Boolean)
     .join('\n')
@@ -327,7 +333,10 @@ export function parseArticleJson(text) {
   const description = clean(o?.description)
   const body = typeof o?.body === 'string' ? o.body.replace(/\r\n/g, '\n').trim() : ''
   if (!title || !description || !body) return null
-  return { title, description: clip(description, 160), body }
+  // Rubrique Culture : la liste fermée, sinon null (aucune supposition).
+  const wanted = typeof o?.rubrique === 'string' ? o.rubrique.trim().toLowerCase() : ''
+  const rubrique = CULTURE_RUBRICS.includes(wanted) ? wanted : null
+  return { title, description: clip(description, 160), body, rubrique }
 }
 
 export function parseClaims(text) {

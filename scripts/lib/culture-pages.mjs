@@ -9,17 +9,17 @@
  */
 import { copyFile, mkdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
-import { ALL_LANGS, culturePath, cultureUrl, cultureImagePath, langHrefsFor, siteOf } from '../../sites.config.js'
+import { ALL_LANGS, CULTURE_RUBRICS, culturePath, cultureUrl, cultureRubricPath, cultureVideosPath, cultureImagePath, langHrefsFor, siteOf } from '../../sites.config.js'
 import { CULTURE_STRINGS } from '../../src/cultureStrings.js'
-import { cultureHeadFor } from './site-meta.mjs'
+import { cultureHeadFor, cultureRubricHeadFor, cultureVideosHeadFor } from './site-meta.mjs'
 import { focusY, objectPosition } from './culture-focus.mjs'
-import { shareBarHtml, SHARE_SCRIPT } from './share-html.mjs'
-import { cultureLangsBySlug } from './culture-links.mjs'
+import { shareBarHtml } from './share-html.mjs'
+import { cultureLangsBySlug, rubriqueOf } from './culture-links.mjs'
 import { longDate } from './brief-links.mjs'
 import { renderMarkdown } from './culture-markdown.mjs'
 import { esc, pageShell } from './static-shell.mjs'
 import { validEvent, pageSources } from './culture-validate.mjs'
-import { videoFor, embedUrl } from './culture-videos.mjs'
+import { videoFor, videosFor, embedUrl } from './culture-videos.mjs'
 
 // Le Short d'un article, dans SA langue seulement (culture-videos.mjs). Lecteur
 // youtube-nocookie en chargement différé : rien ne part vers YouTube tant que
@@ -48,6 +48,97 @@ function thumb(x) {
 
 const card = (lang) => (x) =>
   `<li class="culture-card"><a href="${culturePath(lang, x.slug)}">${thumb(x)}<span class="culture-card__title">${esc(x.langs[lang].title)}</span><span class="culture-card__desc">${esc(x.langs[lang].description)}</span></a></li>`
+
+// Les rubriques qui ont au moins un article dans la langue, dans l'ordre de
+// CULTURE_RUBRICS : une rubrique vide n'a ni lien ni page (writeCulturePages).
+export const rubricsOf = (lang, list) =>
+  CULTURE_RUBRICS.filter((r) => list.some((x) => x.langs[lang] && rubriqueOf(x) === r))
+
+// La barre des rubriques Culture : les classes de la barre Actualités
+// (.rubricbar, global.css) pour que les deux se lisent pareil. `current` :
+// 'tous', une rubrique, 'videos', ou null (article sans rubrique : rien de
+// courant). « Vidéos » ferme la barre, seulement si la langue a au moins une
+// vidéo (`hasVideos`) : sinon sa page n'existe pas (writeCulturePages).
+function rubricBar(lang, list, current, hasVideos = false, mark = 'page') {
+  const s = CULTURE_STRINGS[lang]
+  const rubrics = rubricsOf(lang, list)
+  if (!rubrics.length) return ''
+  const item = (id, href, label) =>
+    `<li><a class="rubricbar__link${id === current ? ' is-current' : ''}" href="${href}"${id === current ? ` aria-current="${mark}"` : ''}>${esc(label)}</a></li>`
+  const items = [
+    item('tous', culturePath(lang), s.all),
+    ...rubrics.map((r) => item(r, cultureRubricPath(lang, r), s[`rubric_${r}`])),
+    ...(hasVideos ? [item('videos', cultureVideosPath(lang), s.videos)] : []),
+  ]
+  return `<nav class="rubricbar" aria-label="${esc(s.rubricsLabel)}"><ul class="rubricbar__list">${items.join('')}</ul></nav>`
+}
+
+// Les vidéos de la langue dont l'article est publié dans la langue, la plus
+// récente d'abord — la même liste que la bande de l'accueil (videosFor).
+const videosOf = (lang, list, videos) => videosFor(videos, list, lang)
+
+// --- La présentation « une », celle des Actualités (UneGrid.jsx, NewsMore.jsx)
+// Mêmes classes, donc même cadre : une grande carte et cinq autour (rangées de
+// trois sur ordinateur ; sur téléphone la grande puis la liste titre +
+// vignette), puis la suite, six visibles et neuf de plus par clic sur
+// « Afficher plus ». Page statique : TOUTES les cartes sont dans le HTML ;
+// celles au-delà sont marquées data-more-hidden, que global.css ne masque que
+// sous html.js (theme-init.js) — sans JavaScript, tout se lit. Le bouton est
+// servi par src/showMore.js (bundle d'entrée, délégué sur document).
+const UNE_SIZE = 6
+const MORE_FIRST = 6
+
+// Une carte « une » d'article Culture : son image (la grande carte la charge
+// tout de suite, elle est au premier écran ; les autres attendent — loading
+// AVANT src, img-lazy.test), la rubrique Culture en abricot, le titre, seul
+// lien, étendu à la carte en CSS.
+function uneCard(lang, x, { lead = false, hidden = false } = {}) {
+  const s = CULTURE_STRINGS[lang]
+  const pos = objectPosition(focusY(x.image))
+  const media = x.image
+    ? `<div class="une__media"><img loading="${lead ? 'eager' : 'lazy'}" src="${cultureImagePath(x.slug, 'webp')}" alt="" width="${Number(x.image.width) || 1200}" height="${Number(x.image.height) || 800}" decoding="async"${pos ? ` style="object-position: ${pos}"` : ''}></div>`
+    : '<div class="une__media une__media--motif culture-motif" aria-hidden="true"></div>'
+  const rubric = rubriqueOf(x)
+  return `<article class="une__card${lead ? ' une__card--lead' : ''}"${hidden ? ' data-more-hidden' : ''}>${media}<div class="une__body"><span class="une__rubric">${esc((rubric && s[`rubric_${rubric}`]) || s.nav)}</span><h2 class="une__title"><a href="${culturePath(lang, x.slug)}">${esc(x.langs[lang].title)}</a></h2></div></article>`
+}
+
+// La une, puis la suite. `items` : les articles de la page, le plus récent
+// d'abord (loadCulture les trie ainsi).
+function uneHtml(lang, items, heading, intro = '') {
+  const s = CULTURE_STRINGS[lang]
+  const une = items.slice(0, UNE_SIZE)
+  const rest = items.slice(UNE_SIZE)
+  const grid = `<section class="une">
+        <div class="une__head"><h1 class="une__heading">${esc(heading)}</h1></div>
+        ${intro ? `<p class="culture-une__intro">${esc(intro)}</p>` : ''}
+        <div class="une__grid">${une.map((x, i) => uneCard(lang, x, { lead: i === 0 })).join('')}</div>
+      </section>`
+  if (!rest.length) return grid
+  const more = rest.length > MORE_FIRST
+  return `${grid}
+      <section class="newsmore" data-more="" aria-label="${esc(s.carousel)}">
+        <div class="une__grid">${rest.map((x, i) => uneCard(lang, x, { hidden: i >= MORE_FIRST })).join('')}</div>
+        ${more ? `<p class="newsmore__actions" data-more-actions=""><button type="button" class="newsmore__btn" data-more-btn="">${esc(s.more)}</button></p>` : ''}
+      </section>`
+}
+
+// Les données de l'îlot vidéo, dans un <script type="application/json"> : du
+// JSON dont « < », « > », « & » et les deux séparateurs de ligne Unicode sont
+// écrits en \uXXXX — un titre « </script> » ne peut pas fermer la balise, et
+// JSON.parse rend le texte exact.
+export const jsonForScript = (value) =>
+  JSON.stringify(value).replace(/[<>&\u2028\u2029]/g, (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, '0')}`)
+
+// Une carte de la page Vidéos : la carte de la bande de l'accueil
+// (VideoStrip.jsx, .vcard 9:16, image de l'article), mais en LIEN vers
+// l'article, qui intègre la vidéo : sans JavaScript, le clic mène quand même à
+// elle. Avec, src/videoIsland.jsx l'intercepte et ouvre le lecteur plein écran.
+function videoCard(lang, v, i) {
+  const media = v.image
+    ? `<img loading="lazy" decoding="async" src="${cultureImagePath(v.slug, 'webp')}" alt="">`
+    : '<span class="vcard__motif" aria-hidden="true"></span>'
+  return `<li><a class="vcard" href="${culturePath(lang, v.slug)}" data-video-index="${i}">${media}<span class="vcard__text"><span class="vcard__title">${esc(v.title)}</span><span class="vcard__pill" aria-hidden="true"><span class="vcard__play">▶</span></span></span></a></li>`
+}
 
 // Le sélecteur de langue : le même article dans l'autre langue s'il y est
 // traduit, sinon l'index Culture de cette langue (cultureAlternates ne cite
@@ -155,7 +246,7 @@ function translatedFrom(lang, slug) {
   return `<p class="culture__translated"><a href="${cultureUrl('fr', slug)}" hreflang="fr">${esc(label)}</a></p>`
 }
 
-export function cultureArticleHtml({ siteId, lang, article, list, bySlug, cssHref, now = Date.now(), videos = {}, seoTitles = {} }) {
+export function cultureArticleHtml({ siteId, lang, article, list, bySlug, cssHref, jsHref = null, now = Date.now(), videos = {}, seoTitles = {} }) {
   const s = CULTURE_STRINGS[lang]
   const a = article.langs[lang]
   const video = videoFor(videos, article.slug, lang)
@@ -164,6 +255,7 @@ export function cultureArticleHtml({ siteId, lang, article, list, bySlug, cssHre
     .map((x) => `<li><a href="${esc(x.url)}" rel="noopener">${esc(x.title ?? x.url)}</a>${sourceLabel(x)}</li>`)
     .join('')
   const body = `    <main class="container culture" data-culture="${article.slug}">
+      ${rubricBar(lang, list, rubriqueOf(article), videosOf(lang, list, videos).length > 0, 'true')}
       <p class="culture__kicker"><a href="${culturePath(lang)}">${esc(s.title)}</a></p>
       <h1 class="culture__title">${esc(a.title)}</h1>
       <p class="culture__date"><time datetime="${a.date}">${esc(longDate(lang, a.date))}</time></p>
@@ -191,30 +283,71 @@ ${renderMarkdown(a.body)}
     lang,
     head,
     cssHref,
+    jsHref,
     body,
     langHrefs: cultureLangHrefs(article.slug, bySlug),
-    scripts: ['/culture-keys.js', SHARE_SCRIPT],
+    current: 'culture',
   })
 }
 
-export function cultureIndexHtml({ siteId, lang, list, bySlug, cssHref }) {
+// L'index Culture, présenté comme « À la une » des Actualités : la barre des
+// rubriques, puis la une et sa suite (uneHtml). Il reste indexable comme
+// avant (cultureHeadFor : canonical, hreflang, sitemap inchangés).
+export function cultureIndexHtml({ siteId, lang, list, bySlug, cssHref, jsHref = null, videos = {} }) {
   const s = CULTURE_STRINGS[lang]
   const items = list.filter((x) => x.langs[lang])
   const content = items.length
-    ? `<ul class="culture-list">${items.map(card(lang)).join('')}</ul>`
-    : `<p class="culture__intro">${esc(s.empty)}</p>`
-  const body = `    <main class="container culture" data-culture="index">
-      <h1 class="culture__title">${esc(s.title)}</h1>
-      <p class="culture__intro">${esc(s.description)}</p>
+    ? uneHtml(lang, items, s.title, s.description)
+    : `<h1 class="une__heading">${esc(s.title)}</h1>
+      <p class="culture-une__intro">${esc(s.empty)}</p>`
+  const body = `    <main class="container culture-une" data-culture="index">
+      ${rubricBar(lang, list, 'tous', videosOf(lang, list, videos).length > 0)}
       ${content}
     </main>`
   const head = cultureHeadFor({ siteId, lang, bySlug, robots: items.length ? null : 'noindex, follow' })
-  return pageShell({ siteId, lang, head, cssHref, body, langHrefs: cultureLangHrefs(null, bySlug) })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: cultureLangHrefs(null, bySlug), current: 'culture', currentPage: true })
+}
+
+// L'index filtré par rubrique : la même présentation, restreinte à la
+// rubrique, qui donne son titre à la page (comme une rubrique des
+// Actualités). noindex, follow, hors sitemap (cultureRubricHeadFor) : un
+// doublon partiel de l'index n'a rien à faire dans un moteur de recherche.
+export function cultureRubricHtml({ siteId, lang, rubric, list, bySlug, cssHref, jsHref = null, videos = {} }) {
+  const s = CULTURE_STRINGS[lang]
+  const items = list.filter((x) => x.langs[lang] && rubriqueOf(x) === rubric)
+  const body = `    <main class="container culture-une" data-culture="rubrique" data-rubrique="${rubric}">
+      ${rubricBar(lang, list, rubric, videosOf(lang, list, videos).length > 0)}
+      ${uneHtml(lang, items, s[`rubric_${rubric}`])}
+    </main>`
+  const head = cultureRubricHeadFor({ siteId, lang, rubric })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: cultureLangHrefs(null, bySlug), current: 'culture' })
+}
+
+// La page « Vidéos » : toutes les vidéos Culture de la langue, en cartes
+// verticales 9:16 (celles de la bande de l'accueil), en grille. Le lecteur
+// plein écran est celui de l'accueil (VideoPlayer.jsx), monté par le bundle
+// d'entrée sur l'îlot [data-video-grid] (src/videoIsland.jsx) avec les
+// données sérialisées dans la page. noindex, follow, hors sitemap, comme les
+// pages filtrées. Une langue sans vidéo n'a pas cette page (writeCulturePages).
+export function cultureVideosHtml({ siteId, lang, list, bySlug, cssHref, jsHref = null, videos = {} }) {
+  const s = CULTURE_STRINGS[lang]
+  const items = videosOf(lang, list, videos)
+  const data = items.map(({ slug, youtube, title }) => ({ slug, youtube, title }))
+  const body = `    <main class="container culture-une" data-culture="videos">
+      ${rubricBar(lang, list, 'videos', items.length > 0)}
+      <section class="vgrid" data-video-grid="">
+        <div class="une__head"><h1 class="une__heading">${esc(s.videos)}</h1></div>
+        <ul class="vgrid__list">${items.map((v, i) => videoCard(lang, v, i)).join('')}</ul>
+        <script type="application/json" data-video-data="">${jsonForScript(data)}</script>
+      </section>
+    </main>`
+  const head = cultureVideosHeadFor({ siteId, lang })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: cultureLangHrefs(null, bySlug), current: 'culture' })
 }
 
 // Les pages d'UNE vitrine : seulement ses langues. Les images ne sont copiées
 // que pour les articles publiés dans au moins une de ses langues.
-export async function writeCulturePages(site, dist, articles, cssHref, srcDir, now = Date.now(), videos = {}, seoTitles = {}) {
+export async function writeCulturePages(site, dist, articles, cssHref, srcDir, now = Date.now(), videos = {}, seoTitles = {}, jsHref = null) {
   const bySlug = cultureLangsBySlug(articles)
   let n = 0
   const put = async (rel, html) => {
@@ -225,11 +358,15 @@ export async function writeCulturePages(site, dist, articles, cssHref, srcDir, n
   }
   const langs = site.pages.map((p) => p.lang).filter((l) => siteOf(l) === site.id)
   for (const lang of langs) {
-    await put(culturePath(lang), cultureIndexHtml({ siteId: site.id, lang, list: articles, bySlug, cssHref }))
+    await put(culturePath(lang), cultureIndexHtml({ siteId: site.id, lang, list: articles, bySlug, cssHref, jsHref, videos }))
+    for (const rubric of rubricsOf(lang, articles))
+      await put(cultureRubricPath(lang, rubric), cultureRubricHtml({ siteId: site.id, lang, rubric, list: articles, bySlug, cssHref, jsHref, videos }))
+    if (videosOf(lang, articles, videos).length)
+      await put(cultureVideosPath(lang), cultureVideosHtml({ siteId: site.id, lang, list: articles, bySlug, cssHref, jsHref, videos }))
     for (const article of articles.filter((a) => a.langs[lang]))
       await put(
         culturePath(lang, article.slug),
-        cultureArticleHtml({ siteId: site.id, lang, article, list: articles, bySlug, cssHref, now, videos, seoTitles }),
+        cultureArticleHtml({ siteId: site.id, lang, article, list: articles, bySlug, cssHref, jsHref, now, videos, seoTitles }),
       )
   }
   for (const a of articles) {

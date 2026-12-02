@@ -38,6 +38,7 @@ export function Footer() {
   // cible annonce à Google.
   const pages = [
     [pathFor(lang, 'home'), t('footer.home')],
+    [pathFor(lang, 'news'), VIEW_SEO.news[lang].title],
     [pathFor(lang, 'radio'), VIEW_SEO.radio[lang].title],
     [pathFor(lang, 'agenda'), VIEW_SEO.agenda[lang].title],
     [briefPath(lang), BRIEF_STRINGS[lang].title],

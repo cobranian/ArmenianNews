@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo } from 'react'
+import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { LANGS, langFromPath } from '../sites.config.js'
 import { SITE_ID } from './site.js'
 import { hyLongDate, hyMonthAbbr, hyWeekdayTime } from './hyDate.js'
@@ -13,9 +13,6 @@ export { LANGS }
 const STRINGS = {
   fr: {
     'site.title': 'Arménie Info',
-    'site.tagline': 'Un instantané horaire de la vie arménienne, du monde et de Suisse',
-    'site.snapshot': 'Instantané du',
-    'site.cadence': 'chaque heure',
 
     'nav.news': 'Actualités',
     'nav.radio': 'En direct',
@@ -77,6 +74,20 @@ const STRINGS = {
     'news.next': 'Suivant',
     'news.source': 'Source',
     'news.empty': 'Aucun article pour le moment.',
+    'news.une': 'À la une',
+    'video.title': 'La culture en vidéo',
+    'video.stripPrev': 'Vidéos précédentes',
+    'video.stripNext': 'Vidéos suivantes',
+    'video.prev': 'Vidéo précédente',
+    'video.next': 'Vidéo suivante',
+    'video.counter': '{i} sur {n}',
+    'video.swipe': 'Glissez vers le haut ou le bas pour changer de vidéo',
+    'news.updated': 'Mis à jour il y a {age}',
+    'news.latest': 'Dernières nouvelles',
+    'news.more': 'Afficher plus de contenus',
+    'news.rubrics': 'Rubriques',
+    'news.empty.rubric': 'Aucun article dans cette rubrique pour le moment.',
+    'news.backToUne': 'Retour à la une',
     // Mention « articles en français » de la section Actualités : remplie sous
     // de/it seulement, où le fil est celui de fr (aucune rédaction n'écrit en
     // allemand ni en italien). Vide ailleurs : rien ne s'affiche.
@@ -205,9 +216,6 @@ const STRINGS = {
     'aitcats.politique': 'Politique',
     'aitcats.un-autre-regard': 'Un autre regard',
     'aitcats.non-classe': 'Actualité',
-
-    'browser.subtitle': 'Toutes les rubriques, source par source',
-    'news.sources': '{n} rédactions arméniennes',
     'browser.armradio': 'Radio publique d’Arménie',
     'browser.asbarez': 'Asbarez — quotidien arménien de Los Angeles',
     'browser.armenianweekly': 'The Armenian Weekly — hebdomadaire arménien de Boston',
@@ -223,7 +231,6 @@ const STRINGS = {
     'browser.artzakank': 'Écho des Arméniens de Suisse',
     'browser.armenieinfotv': 'armenieinfo.tv',
     'browser.armenpress': 'Armenpress',
-    'browser.live': 'En direct',
     // Rubric names as Armenpress itself labels them in each edition — the
     // source is trilingual, so the fr dictionary only ever renders fr rubrics.
     'apcats.armenia': 'Arménie',
@@ -247,6 +254,7 @@ const STRINGS = {
     'radio.pause': 'Mettre en pause',
     'radio.loading': 'Connexion au flux…',
     'radio.error': 'Flux indisponible.',
+    'radio.resume': 'Reprendre',
     'radio.retry': 'Réessayer',
     // Porté par la puce d'une station que sa propre régie n'alimente plus (voir
     // `offAir` dans Radio.jsx). Dit l'état de LA STATION, pas une panne du
@@ -326,12 +334,6 @@ const STRINGS = {
   // ailleurs (test/radio-count.test.mjs).
   de: {
     'site.title': 'Arménie Info',
-    'site.tagline': 'Eine stündliche Momentaufnahme des armenischen Lebens, aus der Welt und der Schweiz',
-    // « Stand vom », pas « Momentaufnahme vom » : le composé de 14 lettres
-    // élargissait la pastille de date du héros à 354px, coupée au bord à 360
-    // ET 390. « Stand vom » est la tournure allemande d'un horodatage.
-    'site.snapshot': 'Stand vom',
-    'site.cadence': 'stündlich',
     'nav.news': 'Nachrichten',
     'nav.radio': 'Live',
     'nav.agenda': 'Agenda',
@@ -386,6 +388,20 @@ const STRINGS = {
     'news.next': 'Weiter',
     'news.source': 'Quelle',
     'news.empty': 'Im Moment keine Artikel.',
+    'news.une': 'Schlagzeilen',
+    'video.title': 'Kultur im Video',
+    'video.stripPrev': 'Vorherige Videos',
+    'video.stripNext': 'Nächste Videos',
+    'video.prev': 'Vorheriges Video',
+    'video.next': 'Nächstes Video',
+    'video.counter': '{i} von {n}',
+    'video.swipe': 'Nach oben oder unten wischen, um das Video zu wechseln',
+    'news.updated': 'Aktualisiert vor {age}',
+    'news.latest': 'Neueste Meldungen',
+    'news.more': 'Weitere Inhalte anzeigen',
+    'news.rubrics': 'Rubriken',
+    'news.empty.rubric': 'Im Moment keine Artikel in dieser Rubrik.',
+    'news.backToUne': 'Zurück zu den Schlagzeilen',
     'news.originalLang': 'Artikel auf Französisch',
     'agenda.title': 'Agenda',
     'agenda.subtitle': 'Armenische Veranstaltungen weltweit und in der Schweiz',
@@ -491,8 +507,6 @@ const STRINGS = {
     'aitcats.politique': 'Politik',
     'aitcats.un-autre-regard': 'Ein anderer Blick',
     'aitcats.non-classe': 'Aktuelles',
-    'browser.subtitle': 'Alle Rubriken, Quelle für Quelle',
-    'news.sources': '{n} armenische Redaktionen',
     'browser.armradio': 'Öffentlicher Rundfunk Armeniens',
     'browser.asbarez': 'Asbarez – armenische Tageszeitung aus Los Angeles',
     'browser.armenianweekly': 'The Armenian Weekly – armenische Wochenzeitung aus Boston',
@@ -508,7 +522,6 @@ const STRINGS = {
     'browser.artzakank': 'Écho des Arméniens de Suisse',
     'browser.armenieinfotv': 'armenieinfo.tv',
     'browser.armenpress': 'Armenpress',
-    'browser.live': 'Live',
     'apcats.armenia': 'Armenien',
     'apcats.economy': 'Wirtschaft',
     'apcats.world': 'Welt',
@@ -525,6 +538,7 @@ const STRINGS = {
     'radio.pause': 'Pausieren',
     'radio.loading': 'Verbindung wird hergestellt …',
     'radio.error': 'Stream nicht verfügbar.',
+    'radio.resume': 'Fortsetzen',
     'radio.retry': 'Erneut versuchen',
     'radio.offair': 'nicht auf Sendung',
     'radio.volume': 'Lautstärke',
@@ -587,9 +601,6 @@ const STRINGS = {
   // valeur restent entre apostrophes droites, que lisent les tests.
   it: {
     'site.title': 'Arménie Info',
-    'site.tagline': 'Un’istantanea oraria della vita armena, dal mondo e dalla Svizzera',
-    'site.snapshot': 'Istantanea del',
-    'site.cadence': 'ogni ora',
     'nav.news': 'Notizie',
     'nav.radio': 'In diretta',
     'nav.agenda': 'Eventi',
@@ -644,6 +655,20 @@ const STRINGS = {
     'news.next': 'Successivo',
     'news.source': 'Fonte',
     'news.empty': 'Nessun articolo per il momento.',
+    'news.une': 'In primo piano',
+    'video.title': 'La cultura in video',
+    'video.stripPrev': 'Video precedenti',
+    'video.stripNext': 'Video successivi',
+    'video.prev': 'Video precedente',
+    'video.next': 'Video successivo',
+    'video.counter': '{i} di {n}',
+    'video.swipe': 'Scorri verso l’alto o il basso per cambiare video',
+    'news.updated': 'Aggiornato {age} fa',
+    'news.latest': 'Ultime notizie',
+    'news.more': 'Mostra altri contenuti',
+    'news.rubrics': 'Rubriche',
+    'news.empty.rubric': 'Nessun articolo in questa rubrica per il momento.',
+    'news.backToUne': 'Torna in primo piano',
     'news.originalLang': 'Articoli in francese',
     'agenda.title': 'Eventi',
     'agenda.subtitle': 'Eventi armeni nel mondo e in Svizzera',
@@ -749,8 +774,6 @@ const STRINGS = {
     'aitcats.politique': 'Politica',
     'aitcats.un-autre-regard': 'Un altro sguardo',
     'aitcats.non-classe': 'Attualità',
-    'browser.subtitle': 'Tutte le rubriche, fonte per fonte',
-    'news.sources': '{n} redazioni armene',
     'browser.armradio': 'Radio pubblica armena',
     'browser.asbarez': 'Asbarez – quotidiano armeno di Los Angeles',
     'browser.armenianweekly': 'The Armenian Weekly – settimanale armeno di Boston',
@@ -766,7 +789,6 @@ const STRINGS = {
     'browser.artzakank': 'Écho des Arméniens de Suisse',
     'browser.armenieinfotv': 'armenieinfo.tv',
     'browser.armenpress': 'Armenpress',
-    'browser.live': 'In diretta',
     'apcats.armenia': 'Armenia',
     'apcats.economy': 'Economia',
     'apcats.world': 'Mondo',
@@ -783,6 +805,7 @@ const STRINGS = {
     'radio.pause': 'Metti in pausa',
     'radio.loading': 'Connessione al flusso…',
     'radio.error': 'Flusso non disponibile.',
+    'radio.resume': 'Riprendi',
     'radio.retry': 'Riprova',
     'radio.offair': 'fuori onda',
     'radio.volume': 'Volume',
@@ -847,9 +870,6 @@ const STRINGS = {
     // translittération arménienne ou russe, qui rouvrirait la même
     // divergence marque/métadonnées sous une autre forme.
     'site.title': 'Armenia News',
-    'site.tagline': 'An hourly snapshot of Armenian life, from the world and Switzerland',
-    'site.snapshot': 'Snapshot of',
-    'site.cadence': 'hourly',
 
     'nav.news': 'News',
     'nav.radio': 'Live',
@@ -906,6 +926,20 @@ const STRINGS = {
     'news.next': 'Next',
     'news.source': 'Source',
     'news.empty': 'No articles yet.',
+    'news.une': 'Top stories',
+    'video.title': 'Culture on video',
+    'video.stripPrev': 'Previous videos',
+    'video.stripNext': 'Next videos',
+    'video.prev': 'Previous video',
+    'video.next': 'Next video',
+    'video.counter': '{i} of {n}',
+    'video.swipe': 'Swipe up or down to change video',
+    'news.updated': 'Updated {age} ago',
+    'news.latest': 'Latest news',
+    'news.more': 'Show more content',
+    'news.rubrics': 'Sections',
+    'news.empty.rubric': 'No articles in this section yet.',
+    'news.backToUne': 'Back to top stories',
     'news.originalLang': '',
 
     'agenda.title': 'Events',
@@ -1025,9 +1059,6 @@ const STRINGS = {
     'aitcats.politique': 'Politics',
     'aitcats.un-autre-regard': 'Another view',
     'aitcats.non-classe': 'News',
-
-    'browser.subtitle': 'Every rubric, source by source',
-    'news.sources': '{n} Armenian newsrooms',
     'browser.armradio': 'Public Radio of Armenia',
     'browser.asbarez': 'Asbarez — Los Angeles Armenian daily',
     'browser.armenianweekly': 'The Armenian Weekly — Boston Armenian weekly',
@@ -1043,7 +1074,6 @@ const STRINGS = {
     'browser.artzakank': 'Echo of Armenians in Switzerland',
     'browser.armenieinfotv': 'armenieinfo.tv',
     'browser.armenpress': 'Armenpress',
-    'browser.live': 'Live',
     'apcats.armenia': 'Armenia',
     'apcats.economy': 'Economy',
     'apcats.world': 'World',
@@ -1061,6 +1091,7 @@ const STRINGS = {
     'radio.pause': 'Pause',
     'radio.loading': 'Connecting to the stream…',
     'radio.error': 'Stream unavailable.',
+    'radio.resume': 'Tap to resume',
     'radio.retry': 'Retry',
     'radio.offair': 'off air',
     'radio.volume': 'Volume',
@@ -1134,26 +1165,23 @@ const STRINGS = {
     // Elle rend en Noto Serif Armenian : Fraunces n'a pas d'arménien, donc la
     // pile de --font-display y descend d'elle-même. Trois réglages de
     // global.css étaient justifiés par « la marque ne compose que du latin »
-    // et ont dû être rouverts pour cette seule langue — la taille apparente
-    // et l'approche de `.hero__title`/`.nav__brand`, plus l'italique du héros
-    // (Noto Serif Armenian n'en a pas, le navigateur la synthétisait en
-    // penché). Si vous repassez cette marque en latin, ces trois exceptions
-    // redeviennent inutiles.
+    // et ont dû être rouverts pour cette seule langue, sur `.nav__brand` —
+    // la taille apparente, l'approche et l'italique (les deux derniers aussi
+    // sur `.brief-nav__brand`, la barre des pages statiques) (Noto Serif Armenian n'en a pas, le
+    // navigateur la synthétisait en penché). Si vous repassez cette marque en
+    // latin, ces trois exceptions redeviennent inutiles.
     //
     // Cela déroge à la règle « la marque suit le domaine » que porte
     // sites.config.js, et il faut savoir ce que ça implique : `SITES[id].brand`
     // reste « Armenia News », et le <title> se composant `${brand} · ${tagline}`,
     // l'onglet du navigateur, l'og:title et le JSON-LD de /hy/ annoncent
     // toujours « Armenia News ». L'écart est donc entre le texte VU dans la
-    // page (nav, héros, pied) et les métadonnées. Il est assumé et demandé ;
+    // page (en-tête, pied) et les métadonnées. Il est assumé et demandé ;
     // pour l'effacer il faudrait une marque par langue dans sites.config.js,
     // ce qui touche le SEO et la carte de partage (un JPG cuit qui dit
     // « Armenia News »). Ne « corrigez » pas l'un des deux côtés seul en
     // croyant réparer une incohérence : les deux valeurs sont voulues.
     'site.title': 'Արմենիա Ինֆո',
-    'site.tagline': 'Հայկական կյանքի ժամային պատկեր՝ աշխարհից եւ Շվեյցարիայից',
-    'site.snapshot': 'Պատկեր՝',
-    'site.cadence': 'ամեն ժամ',
 
     'nav.news': 'Լուրեր',
     'nav.radio': 'Ուղիղ',
@@ -1210,10 +1238,24 @@ const STRINGS = {
     'news.next': 'Հաջորդ',
     'news.source': 'Աղբյուր',
     'news.empty': 'Դեռ հոդվածներ չկան։',
+    'news.une': 'Գլխավոր լուրեր',
+    'video.title': 'Մշակույթը տեսանյութերով',
+    'video.stripPrev': 'Նախորդ տեսանյութերը',
+    'video.stripNext': 'Հաջորդ տեսանյութերը',
+    'video.prev': 'Նախորդ տեսանյութը',
+    'video.next': 'Հաջորդ տեսանյութը',
+    'video.counter': '{i}՝ {n}-ից',
+    'video.swipe': 'Սահեցրեք վեր կամ վար՝ տեսանյութը փոխելու համար',
+    'news.updated': 'Թարմացվել է {age} առաջ',
+    'news.latest': 'Վերջին լուրեր',
+    'news.more': 'Ցուցադրել ավելի շատ նյութեր',
+    'news.rubrics': 'Բաժիններ',
+    'news.empty.rubric': 'Այս բաժնում դեռ հոդվածներ չկան։',
+    'news.backToUne': 'Վերադառնալ գլխավոր լուրերին',
     'news.originalLang': '',
 
     'agenda.title': 'Միջոցառումներ',
-    'agenda.subtitle': 'Հայկական միջոցառումներ աշխարհում եւ Շվեյցարիայում',
+    'agenda.subtitle': 'Հայկական միջոցառումներ աշխարհում և Շվեյցարիայում',
     'agenda.switzerland': 'Շվեյցարիա',
     'agenda.world': 'Աշխարհ',
     'agenda.country': 'Երկիր',
@@ -1295,7 +1337,7 @@ const STRINGS = {
     'sections.actualite': 'Լուրեր',
     'sections.societe': 'Հասարակություն',
     'sections.economie': 'Տնտեսություն',
-    'sections.arts-et-culture': 'Արվեստ եւ մշակույթ',
+    'sections.arts-et-culture': 'Արվեստ և մշակույթ',
     'sections.francophonie': 'Ֆրանսախոս Հայաստան',
     'sections.opinions': 'Կարծիքներ',
     'sections.region': 'Տարածաշրջան',
@@ -1329,9 +1371,6 @@ const STRINGS = {
     'aitcats.politique': 'Քաղաքականություն',
     'aitcats.un-autre-regard': 'Այլ հայացք',
     'aitcats.non-classe': 'Լուրեր',
-
-    'browser.subtitle': 'Բոլոր բաժինները՝ ըստ աղբյուրի',
-    'news.sources': '{n} հայկական խմբագրություն',
     'browser.armradio': 'Հայաստանի հանրային ռադիո',
     'browser.asbarez': 'Ասպարէզ — Լոս Անճելըսի հայ օրաթերթ',
     'browser.armenianweekly': 'The Armenian Weekly — Բոստոնի հայկական շաբաթաթերթ',
@@ -1347,7 +1386,6 @@ const STRINGS = {
     'browser.artzakank': 'Շվեյցարիայի հայերի արձագանք',
     'browser.armenieinfotv': 'armenieinfo.tv',
     'browser.armenpress': 'Արմենպրես',
-    'browser.live': 'Ուղիղ եթեր',
     'apcats.armenia': 'Հայաստան',
     'apcats.economy': 'Տնտեսություն',
     'apcats.world': 'Աշխարհ',
@@ -1365,6 +1403,7 @@ const STRINGS = {
     'radio.pause': 'Դադարեցնել',
     'radio.loading': 'Միանում է հեռարձակմանը…',
     'radio.error': 'Հեռարձակումն անհասանելի է։',
+    'radio.resume': 'Շարունակել',
     'radio.retry': 'Կրկնել',
     'radio.offair': 'եթերից դուրս',
     'radio.volume': 'Ձայն',
@@ -1437,9 +1476,6 @@ const STRINGS = {
     // News), pas la langue — voir sites.config.js et le commentaire jumeau
     // dans le bloc `en`.
     'site.title': 'Armenia News',
-    'site.tagline': 'Ежечасный снимок армянской жизни, со всего мира и из Швейцарии',
-    'site.snapshot': 'Снимок от',
-    'site.cadence': 'каждый час',
 
     'nav.news': 'Новости',
     'nav.radio': 'В эфире',
@@ -1506,6 +1542,20 @@ const STRINGS = {
     'news.next': 'Вперёд',
     'news.source': 'Источник',
     'news.empty': 'Пока нет статей.',
+    'news.une': 'Главное',
+    'video.title': 'Культура в видео',
+    'video.stripPrev': 'Предыдущие видео',
+    'video.stripNext': 'Следующие видео',
+    'video.prev': 'Предыдущее видео',
+    'video.next': 'Следующее видео',
+    'video.counter': '{i} из {n}',
+    'video.swipe': 'Проведите вверх или вниз, чтобы сменить видео',
+    'news.updated': 'Обновлено {age} назад',
+    'news.latest': 'Последние новости',
+    'news.more': 'Показать больше материалов',
+    'news.rubrics': 'Рубрики',
+    'news.empty.rubric': 'В этой рубрике пока нет статей.',
+    'news.backToUne': 'Вернуться к главному',
     'news.originalLang': '',
 
     'agenda.title': 'Афиша',
@@ -1625,9 +1675,6 @@ const STRINGS = {
     'aitcats.politique': 'Политика',
     'aitcats.un-autre-regard': 'Другой взгляд',
     'aitcats.non-classe': 'Новости',
-
-    'browser.subtitle': 'Все рубрики, источник за источником',
-    'news.sources': '{n} армянских редакций',
     'browser.armradio': 'Общественное радио Армении',
     'browser.asbarez': 'Аспарез — армянская ежедневная газета из Лос-Анджелеса',
     'browser.armenianweekly': 'The Armenian Weekly — армянский еженедельник из Бостона',
@@ -1643,7 +1690,6 @@ const STRINGS = {
     'browser.artzakank': 'Эхо армян Швейцарии',
     'browser.armenieinfotv': 'armenieinfo.tv',
     'browser.armenpress': 'Арменпресс',
-    'browser.live': 'В прямом эфире',
     'apcats.armenia': 'Армения',
     'apcats.economy': 'Экономика',
     'apcats.world': 'Мир',
@@ -1661,6 +1707,7 @@ const STRINGS = {
     'radio.pause': 'Пауза',
     'radio.loading': 'Подключение к потоку…',
     'radio.error': 'Поток недоступен.',
+    'radio.resume': 'Продолжить',
     'radio.retry': 'Повторить',
     'radio.offair': 'не в эфире',
     'radio.volume': 'Громкость',
@@ -1726,9 +1773,6 @@ const STRINGS = {
   // Comme en/ru, la marque suit le domaine (.org = Armenia News).
   es: {
     'site.title': 'Armenia News',
-    'site.tagline': 'Una instantánea horaria de la vida armenia, del mundo y de Suiza',
-    'site.snapshot': 'Instantánea del',
-    'site.cadence': 'cada hora',
 
     'nav.news': 'Noticias',
     'nav.radio': 'En vivo',
@@ -1785,6 +1829,20 @@ const STRINGS = {
     'news.next': 'Siguiente',
     'news.source': 'Fuente',
     'news.empty': 'Aún no hay artículos.',
+    'news.une': 'Portada',
+    'video.title': 'La cultura en video',
+    'video.stripPrev': 'Videos anteriores',
+    'video.stripNext': 'Videos siguientes',
+    'video.prev': 'Video anterior',
+    'video.next': 'Video siguiente',
+    'video.counter': '{i} de {n}',
+    'video.swipe': 'Desliza hacia arriba o abajo para cambiar de video',
+    'news.updated': 'Actualizado hace {age}',
+    'news.latest': 'Últimas noticias',
+    'news.more': 'Mostrar más contenidos',
+    'news.rubrics': 'Secciones',
+    'news.empty.rubric': 'Aún no hay artículos en esta sección.',
+    'news.backToUne': 'Volver a la portada',
     'news.originalLang': '',
 
     'agenda.title': 'Eventos',
@@ -1904,9 +1962,6 @@ const STRINGS = {
     'aitcats.politique': 'Política',
     'aitcats.un-autre-regard': 'Otra mirada',
     'aitcats.non-classe': 'Actualidad',
-
-    'browser.subtitle': 'Todas las secciones, fuente por fuente',
-    'news.sources': '{n} redacciones armenias',
     'browser.armradio': 'Radio Pública de Armenia',
     'browser.asbarez': 'Asbarez — diario armenio de Los Ángeles',
     'browser.armenianweekly': 'The Armenian Weekly — semanario armenio de Boston',
@@ -1922,7 +1977,6 @@ const STRINGS = {
     'browser.artzakank': 'Eco de los armenios de Suiza',
     'browser.armenieinfotv': 'armenieinfo.tv',
     'browser.armenpress': 'Armenpress',
-    'browser.live': 'En vivo',
     'apcats.armenia': 'Armenia',
     'apcats.economy': 'Economía',
     'apcats.world': 'Mundo',
@@ -1940,6 +1994,7 @@ const STRINGS = {
     'radio.pause': 'Pausar',
     'radio.loading': 'Conectando con la transmisión…',
     'radio.error': 'Transmisión no disponible.',
+    'radio.resume': 'Reanudar',
     'radio.retry': 'Reintentar',
     'radio.offair': 'fuera del aire',
     'radio.volume': 'Volumen',
@@ -2009,6 +2064,8 @@ const LOCALES = { fr: 'fr-FR', de: 'de-CH', it: 'it-CH', en: 'en-GB', hy: 'hy-AM
 
 const LanguageContext = createContext(null)
 
+const readLang = () => langFromPath(SITE_ID, typeof location !== 'undefined' ? location.pathname : '/')
+
 export function LanguageProvider({ children }) {
   // La langue vient de l'URL, jamais de localStorage.
   //
@@ -2021,9 +2078,16 @@ export function LanguageProvider({ children }) {
   //
   // Ce qu'on perd — « le site se souvient de ma langue » — est repris par
   // l'URL, qui se met en favori, revient dans l'historique et se partage.
-  const lang = useMemo(() => {
-    const path = typeof location !== 'undefined' ? location.pathname : '/'
-    return langFromPath(SITE_ID, path)
+  //
+  // Lue au MONTAGE : la navigation sans rechargement (src/softnav.js) remonte
+  // l'App après avoir poussé l'URL visée, elle lit donc la bonne langue. La
+  // barre radio, elle, ne se remonte jamais : son fournisseur relit l'URL à
+  // l'événement `softnav` (même valeur pour celui de l'App, qui n'en fait rien).
+  const [lang, setLang] = useState(readLang)
+  useEffect(() => {
+    const onNav = () => setLang(readLang())
+    addEventListener('softnav', onNav)
+    return () => removeEventListener('softnav', onNav)
   }, [])
 
   useEffect(() => {

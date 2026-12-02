@@ -7,6 +7,7 @@ import { Lightbox } from './Lightbox.jsx'
 import { loadResume } from '../agendaResumes.js'
 import { Motif, hash, THEMES } from './motifs.jsx'
 import agenda from '../data/agenda.json'
+import { imageFailed } from '../cardImage.js'
 import { pathFor, urlFor } from '../../sites.config.js'
 import { eventAnchor } from '../agendaEvents.js'
 
@@ -73,6 +74,7 @@ function EventCard({ ev, place, onOpen }) {
             loading="lazy"
             src={ev.image}
             alt={ev.title}
+            ref={(el) => imageFailed(el) && setBroken(true)}
             onError={() => setBroken(true)}
           />
         ) : (
@@ -100,7 +102,15 @@ function EventCard({ ev, place, onOpen }) {
   )
 }
 
-export function Agenda() {
+// `more` : le lien vers /agenda/ sous le carrousel — faux sur la vue agenda
+// elle-même, qui ne se lie pas à soi (même prop que Radio.jsx sur /radio/).
+// `fromHash` : ouvrir la visionneuse sur l'événement d'une ancre partagée
+// (/#e-…) — faux sur la vue agenda, où la même ancre désigne l'événement de la
+// liste complète (son <li id>, AgendaPage.jsx) et y fait défiler.
+// `head` : l'en-tête de section (« Agenda » + sous-titre) — faux sur la vue
+// agenda, où il doublerait le h1 juste au-dessus. Un h2 reste, masqué à l'œil,
+// pour que les titres des cartes (h3) gardent leur parent dans le plan.
+export function Agenda({ more = true, fromHash = true, head = true }) {
   const { t, lang, formatDayNum, formatMonthAbbr, formatWeekdayTime } = useI18n()
 
   // Bucket every event under a canonical country key — Switzerland straight from
@@ -127,7 +137,7 @@ export function Agenda() {
     // Every country on the same footing, alphabetical by localized name.
     // Switzerland used to be pinned to the top; it now takes its alphabetical
     // place like the rest, so the menu carries the same world-first framing as
-    // the section subtitle and the Hero baseline.
+    // the section subtitle.
     //
     // The order is NOT the default selection — that is `useState` below, which
     // still opens on Switzerland. Sorting and defaulting are deliberately kept
@@ -200,7 +210,7 @@ export function Agenda() {
   // état initial qui en dépendrait casserait l'hydratation. Ancre inconnue
   // (événement passé, retiré) : l'accueil s'affiche normalement.
   useEffect(() => {
-    const m = /^#(e-[0-9a-z]+)$/.exec(location.hash)
+    const m = fromHash && /^#(e-[0-9a-z]+)$/.exec(location.hash)
     if (!m) return
     for (const key of Object.keys(groups)) {
       const index = groups[key].findIndex((ev) => eventAnchor(ev) === m[1])
@@ -217,19 +227,25 @@ export function Agenda() {
   // recharger la page ne la rouvrirait pas.
   const closeBox = () => {
     if (box?.fromLink && /^#e-[0-9a-z]+$/.test(location.hash)) {
-      history.replaceState(null, '', location.pathname + location.search)
+      // L'état de l'entrée est gardé : la navigation sans rechargement y range
+      // sa clé et la position de défilement (src/softnav.js).
+      history.replaceState(history.state, '', location.pathname + location.search)
     }
     setBox(null)
   }
 
   return (
-    <section className="section section--alt" id="agenda">
+    <section className={`section section--alt${head ? '' : ' agenda--bare'}`} id="agenda">
       <div className="container">
-        <SectionHead
-          eyebrow="Armenopole"
-          title={t('agenda.title')}
-          subtitle={t('agenda.subtitle')}
-        />
+        {head ? (
+          <SectionHead
+            eyebrow="Armenopole"
+            title={t('agenda.title')}
+            subtitle={t('agenda.subtitle')}
+          />
+        ) : (
+          <h2 className="visually-hidden">{t('agenda.title')}</h2>
+        )}
 
         <div className="agenda reveal">
           {active ? (
@@ -284,11 +300,13 @@ export function Agenda() {
             profondeur. Son TEXTE porte la requête ; aucun nombre dedans, le
             compte d'événements bouge à chaque scrape horaire — voir Radio.jsx
             pour le même motif appliqué à /radio/. */}
-        <p className="section__more">
-          <a href={pathFor(lang, 'agenda')}>
-            {t('agenda.more')} <span aria-hidden="true">→</span>
-          </a>
-        </p>
+        {more && (
+          <p className="section__more">
+            <a href={pathFor(lang, 'agenda')}>
+              {t('agenda.more')} <span aria-hidden="true">→</span>
+            </a>
+          </p>
+        )}
       </div>
 
       {box && (
