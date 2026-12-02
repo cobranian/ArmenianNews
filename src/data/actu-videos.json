@@ -1,3 +1,96 @@
 {
-  "videos": []
+  "videos": [
+    {
+      "id": "2026-12-02/inscription-du-vin-d-areni-et-du-vardavar-au-pat-fr",
+      "lang": "fr",
+      "date": "2026-12-02T22:52:45.364Z",
+      "rubrique": "culture",
+      "title": "Le vin d'Areni et le Vardavar au patrimoine de l'UNESCO",
+      "duration": 47,
+      "src": "https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/actu/2026-12-02/inscription-du-vin-d-areni-et-du-vardavar-au-pat-fr.mp4",
+      "poster": "https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/actu/2026-12-02/inscription-du-vin-d-areni-et-du-vardavar-au-pat-fr.jpg",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267172"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/la-tradition-viticole-dareni-et-le-vardavar-inscrits-sous-les-couleurs-de-larmenie-sur-la-liste-representative-du-patrimoine-culturel-immateriel-de-lunesco/"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/la-unesco-incorporo-la-tradicion-vitivinicola-de-areni-armenia-al-patrimonio-cultural-inmaterial-de-la-humanidad/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02/taux-de-change-et-cours-des-metaux-precieux-de-l-fr",
+      "lang": "fr",
+      "date": "2026-12-02T22:52:45.364Z",
+      "rubrique": "economie",
+      "title": "Baisse des devises et cours des métaux précieux en Arménie",
+      "duration": 51,
+      "src": "https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/actu/2026-12-02/taux-de-change-et-cours-des-metaux-precieux-de-l-fr.mp4",
+      "poster": "https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/actu/2026-12-02/taux-de-change-et-cours-des-metaux-precieux-de-l-fr.jpg",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267206"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078628"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02/visite-de-nikol-pachinian-a-moscou-et-rencontre-fr",
+      "lang": "fr",
+      "date": "2026-12-02T22:52:45.364Z",
+      "rubrique": "politique",
+      "title": "Nikol Pachinian rencontre Vladimir Poutine à Moscou",
+      "duration": 57,
+      "src": "https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/actu/2026-12-02/visite-de-nikol-pachinian-a-moscou-et-rencontre-fr.mp4",
+      "poster": "https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/actu/2026-12-02/visite-de-nikol-pachinian-a-moscou-et-rencontre-fr.jpg",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267185"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015762"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078493"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1078624"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02/restitution-d-un-jardin-d-enfants-a-la-propriete-fr",
+      "lang": "fr",
+      "date": "2026-12-02T22:52:45.364Z",
+      "rubrique": "armenie",
+      "title": "Abovyan récupère un ancien jardin d'enfants et ses terrains",
+      "duration": 50,
+      "src": "https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/actu/2026-12-02/restitution-d-un-jardin-d-enfants-a-la-propriete-fr.mp4",
+      "poster": "https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/actu/2026-12-02/restitution-d-un-jardin-d-enfants-a-la-propriete-fr.jpg",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/hy/article/1267146"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/hy/news/1078524"
+        }
+      ]
+    }
+  ]
 }
