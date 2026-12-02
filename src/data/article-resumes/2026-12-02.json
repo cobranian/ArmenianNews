@@ -49,6 +49,18 @@
     "checkedAt": "2026-12-02T15:30:44.699Z",
     "stub": true
   },
+  "https://armenianweekly.com/2026/12/02/providence-makes-it-five/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenianweekly.com/2026/12/02/providence-makes-it-five/",
+    "lang": "en",
+    "source": "armenianweekly",
+    "title": "Providence makes it five",
+    "image": "https://armenianweekly.com/wp-content/uploads/2026/12/providence-makes-it-five-feature-768x512.jpg",
+    "rubric": "societe",
+    "date": "2026-12-02T18:06:51.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z"
+  },
   "https://armenianweekly.com/2026/12/02/why-hundreds-of-harvard-students-are-studying-armenia/": {
     "attempts": 1,
     "resumes": {
@@ -155,16 +167,29 @@
     "hash": "804e0e23c6bc",
     "lastCallAt": "2026-12-02T12:30:00.184Z"
   },
+  "https://armenieinfo.tv/pachinian-se-rend-en-russie-pour-rencontrer-poutine/": {
+    "url": "https://armenieinfo.tv/pachinian-se-rend-en-russie-pour-rencontrer-poutine/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Pachinian se rend en Russie pour rencontrer Poutine",
+    "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796216545-5757.jpg",
+    "rubric": "politique",
+    "date": "2026-12-02T16:30:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
   "https://armenieinfo.tv/un-general-russe-affirme-que-la-base-militaire-en-armenie-est-essentielle-pour-linfluence-de-moscou/": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenieinfo.tv/un-general-russe-affirme-que-la-base-militaire-en-armenie-est-essentielle-pour-linfluence-de-moscou/",
     "lang": "fr",
     "source": "armenieinfotv",
     "title": "Un général russe affirme que la base militaire en Arménie est essentielle pour l’influence de Moscou",
     "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-55442.jpg",
     "rubric": "politique",
-    "date": "2026-12-02T16:30:00.000Z",
-    "checkedAt": "2026-12-02T17:31:42.065Z",
-    "stub": true
+    "date": "2026-12-02T17:30:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "8af3ddf7f5f7"
   },
   "https://armenpress.am/en/article/1267136": {
     "attempts": 1,
@@ -742,6 +767,17 @@
     "hash": "6165bcd70ef6",
     "lastCallAt": "2026-12-02T15:30:44.699Z"
   },
+  "https://armenpress.am/en/article/1267228": {
+    "url": "https://armenpress.am/en/article/1267228",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Start of construction announced for new Yerevan Arena sports school",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/bdBHYsjOWKFPI1BkWWbcHuSkHe3CJesMHfSzUwPp.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T17:40:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
   "https://armenpress.am/en/article/1267230": {
     "attempts": 1,
     "resumes": {
@@ -759,6 +795,78 @@
     "checkedAt": "2026-12-02T15:30:44.699Z",
     "hash": "20003925ccd5",
     "lastCallAt": "2026-12-02T15:30:44.699Z"
+  },
+  "https://armenpress.am/en/article/1267231": {
+    "url": "https://armenpress.am/en/article/1267231",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Armenian ministry working to resolve backlog of lorries carrying Armenian brandy at Georgian terminal",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/Gun75ZfNewZe7HtGbdvHVRb2hKoxXbFuWXwohWEn.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T17:42:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://armenpress.am/en/article/1267232": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/en/article/1267232",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Kim Kardashian buys remaining tickets for ‘My Sweet Land’ screening, making admission free",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/LNQi93pLnLjdtfihkuzpkzVYuC3nZniK2kKq3mpJ.webp",
+    "rubric": "monde",
+    "date": "2026-12-02T17:45:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "a016e36009da"
+  },
+  "https://armenpress.am/en/article/1267237": {
+    "url": "https://armenpress.am/en/article/1267237",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Armenia’s EU membership plans pose a challenge for Russia, Putin tells Pashinyan",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/2xnda5fcQPjZxoSy6MTsJBYebft8t7MrPdqjvRjG.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T17:49:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://armenpress.am/en/article/1267238": {
+    "url": "https://armenpress.am/en/article/1267238",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Pashinyan sees new opportunities to develop relations with Russia",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/LrkAtH3dtTEgLQzwtDkoWYXeDWztUP6GhP67FGm0.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T17:52:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://armenpress.am/en/article/1267239": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/en/article/1267239",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Putin says Russia remains Armenia’s main trade and economic partner",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/1NVqx0zObvUFe9RcaIDGX4MgD8t5RXTYDXlV8FDy.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T17:56:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "47441ded6bd5"
+  },
+  "https://armenpress.am/en/article/1267241": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/en/article/1267241",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Football Federation of Armenia presidential candidate Denis Djorkaeff meets Pyunik Football Club and GOALS Armenia representatives",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/5Xl0D9ydouZcihXDpaBw6vMhGw6SpQSafjm8SBXH.webp",
+    "rubric": "sports",
+    "date": "2026-12-02T17:58:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "f3b4727ca407"
   },
   "https://armenpress.am/es/article/1267129": {
     "attempts": 1,
@@ -911,6 +1019,19 @@
     "checkedAt": "2026-12-02T16:30:02.770Z",
     "stub": true
   },
+  "https://armenpress.am/fr/article/1267185": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/fr/article/1267185",
+    "lang": "fr",
+    "source": "armenpress",
+    "title": "Dmitri Peskov précise l’ordre du jour de la rencontre entre Nikol Pashinyan et Vladimir Poutine",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/lFXj2Rz8TblZ9Xzmxq70ciSuK3tyjc69af62rVrn.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T13:28:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "89bcbb068d6c"
+  },
   "https://armenpress.am/fr/article/1267193": {
     "url": "https://armenpress.am/fr/article/1267193",
     "lang": "fr",
@@ -932,7 +1053,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/02/BZpaWB3u1N1N9l8MhE9Khjt282AAp4HpFpwaZHCx.webp",
     "rubric": "monde",
     "date": "2026-12-02T15:36:00.000Z",
-    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
     "hash": "3b9a37a67cb0"
   },
   "https://armenpress.am/hy/article/1267043": {
@@ -2097,6 +2218,30 @@
     "checkedAt": "2026-12-02T17:31:42.065Z",
     "hash": "362a1cb9f2d1"
   },
+  "https://armenpress.am/hy/article/1267244": {
+    "url": "https://armenpress.am/hy/article/1267244",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ՀՀ տարածքում ավտոճանապարհները հիմնականում անցանելի են",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/qIm317vS8pgZKuN1cWfD2IRvWkdDlAzZcvgihEZt.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T17:35:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1267245": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1267245",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Դավթաշենի համայնքային ոստիկանները կանխել են թմրանյութի իրացումը․ առգրավվել է 50 գրամ կոկաին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/Iix9jNy4TAPMfEwAT87rbgmNGrkSoYssOZPe8yfs.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T17:56:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "9cc03f19393a"
+  },
   "https://armenpress.am/ru/article/1267133": {
     "attempts": 1,
     "resumes": {
@@ -2822,6 +2967,45 @@
     "checkedAt": "2026-12-02T17:31:42.065Z",
     "hash": "9b7fe571518e"
   },
+  "https://armenpress.am/ru/article/1267243": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/ru/article/1267243",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Президент США высказался об участии России в саммите G20",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/ynnOFmMmw50LwA5P01n0fqdMHCQeOVUswZkdCnYQ.webp",
+    "rubric": "monde",
+    "date": "2026-12-02T17:19:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "c87e426bec89"
+  },
+  "https://armenpress.am/ru/article/1267244": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/ru/article/1267244",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "На территории Республики Армения все автодороги в основном проходимы",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/02/qIm317vS8pgZKuN1cWfD2IRvWkdDlAzZcvgihEZt.webp",
+    "rubric": "armenie",
+    "date": "2026-12-02T17:35:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "73bb0d705d36"
+  },
+  "https://asbarez.com/congressional-leader-outraged-at-trumps-reward-for-azerbaijans-ethnic-cleansing-of-armenians/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://asbarez.com/congressional-leader-outraged-at-trumps-reward-for-azerbaijans-ethnic-cleansing-of-armenians/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Congressional Leader Outraged at Trump’s Reward for Azerbaijan’s Ethnic Cleansing of Armenians",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/02101958/120126_Trump_Aliyev_friend1-300x225.jpg",
+    "rubric": "politique",
+    "date": "2026-12-02T18:20:33.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "ee746852881a"
+  },
   "https://civilnet.am/en/news/1015753": {
     "attempts": 2,
     "resumes": {
@@ -3250,6 +3434,17 @@
     "rubric": "sports",
     "date": "2026-12-02T12:23:55.000Z",
     "checkedAt": "2026-12-02T13:30:36.529Z",
+    "stub": true
+  },
+  "https://en.armradio.am/2026/12/02/pashinyan-and-putin-hold-talks-at-the-kremlin/": {
+    "url": "https://en.armradio.am/2026/12/02/pashinyan-and-putin-hold-talks-at-the-kremlin/",
+    "lang": "en",
+    "source": "armradio",
+    "title": "Pashinyan and Putin hold talks at the Kremlin",
+    "image": "https://en.armradio.am/wp-content/uploads/2026/12/71926_b-768x512.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T18:12:30.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
     "stub": true
   },
   "https://en.armradio.am/2026/12/02/pashinyan-arrives-in-moscow-for-meeting-with-putin/": {
@@ -3699,6 +3894,17 @@
     "lastCallAt": "2026-12-02T15:30:44.699Z",
     "geminiAt": "2026-12-02T15:30:44.699Z"
   },
+  "https://hy.armradio.am/archives/774299": {
+    "url": "https://hy.armradio.am/archives/774299",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "«Ռադիոյի հեքիաթի մարդիկ»․ Հանրային ռադիոյի 100-ամյա պատմությունը՝ առաջին վավերագրական ֆիլմում",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/933122226_1479608710256676_4486867264524710256_n-768x512.jpg",
+    "rubric": "societe",
+    "date": "2026-12-02T15:31:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
   "https://hy.armradio.am/archives/774311": {
     "url": "https://hy.armradio.am/archives/774311",
     "lang": "hy",
@@ -3798,6 +4004,28 @@
     "rubric": "societe",
     "date": "2026-12-02T12:41:00.000Z",
     "checkedAt": "2026-12-02T17:31:42.065Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43273": {
+    "url": "https://med.news.am/en/news/43273",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Chronic pain after knee replacement: new treatment helped 80% of patients",
+    "image": "https://med.news.am/static/news/b/2024/11/37269.jpg",
+    "rubric": "societe",
+    "date": "2026-12-02T14:32:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43274": {
+    "url": "https://med.news.am/en/news/43274",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Fat around organs may reveal the risk of serious diseases: Scientists train AI to analyze CT scans",
+    "image": "https://med.news.am/storage/media/26/12/02/axoFwE1svnv9rAZ7.webp",
+    "rubric": "societe",
+    "date": "2026-12-02T16:19:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
     "stub": true
   },
   "https://med.news.am/hy/news/43268": {
@@ -5600,6 +5828,41 @@
     "checkedAt": "2026-12-02T15:30:44.699Z",
     "stub": true
   },
+  "https://news.am/hy/news/1078672": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1078672",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ford-ը հետ է կանչում ավելի քան 704 հազար ավտոմեքենա՝ սրահ շմոլ գազի ներթափանցման վտանգի պատճառով",
+    "image": "https://news.am/storage/media/26/06/11/hMqirw7q0QJ2yeoN.webp",
+    "rubric": "societe",
+    "date": "2026-12-02T17:38:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "06db1669b71b"
+  },
+  "https://news.am/hy/news/1078673": {
+    "url": "https://news.am/hy/news/1078673",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Երուսաղեմի պաղեստինյան քունջութով հացն ընդգրկվել է ՅՈՒՆԵՍԿՕ-ի ոչ նյութական ժառանգության ցանկում",
+    "image": "https://news.am/storage/media/26/12/02/0xy1tIlm99hoj71D.webp",
+    "rubric": "culture",
+    "date": "2026-12-02T17:53:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078677": {
+    "url": "https://news.am/hy/news/1078677",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՌԴ ԱԳՆ-ն բողոք է հայտնել Ալբանիայի և Լիբիայի դեսպաններին՝ Բենղազիի նավահանգստի վրա հարձակման կապակցությամբ",
+    "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T18:09:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1078682": {
     "url": "https://news.am/hy/news/1078682",
     "lang": "hy",
@@ -5667,6 +5930,54 @@
     "date": "2026-12-02T16:48:58.000Z",
     "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
+  },
+  "https://news.am/hy/news/1078702": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1078702",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սիրիան 2012 թվականից ի վեր առաջին անգամ բացել է իր դեսպանատունը Թուրքիայում",
+    "image": "https://news.am/storage/media/26/07/27/jHgvTa9mC3x7IGmg.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T18:24:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "17f825529c68"
+  },
+  "https://news.am/hy/news/1078707": {
+    "url": "https://news.am/hy/news/1078707",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ի՞նչ է տեսել Վճռաբեկը, որը տեսագրությունը դիտող որևէ ողջամիտ մարդ չի տեսնում. Դավիթ Համբարձումյանի փաստաբան",
+    "image": "https://news.am/storage/media/26/12/02/0OpNsn7jcNuOaGbi.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T17:58:06.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078708": {
+    "url": "https://news.am/hy/news/1078708",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գյումրիում ռուսական ռազմաբազայի պահպանումը մեծապես կախված է Հայաստանի ցանկությունից․ ՌԴ պաշտպանության փոխնախարար",
+    "image": "https://news.am/storage/media/26/12/02/vkgOXdigwWNmjvbp.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T17:58:22.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078713": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1078713",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԵԱՏՄ-ից Հայաստանի հնարավոր դուրս գալու ռիսկերը նախապես հաշվարկված են․ Օվերչուկ",
+    "image": "https://news.am/storage/media/26/06/07/tHwxs36W1QaoDP4G.webp",
+    "rubric": "economie",
+    "date": "2026-12-02T18:26:19.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "d4a883707bcc"
   },
   "https://news.am/ru/news/1078490": {
     "attempts": 1,
@@ -6791,6 +7102,41 @@
     "checkedAt": "2026-12-02T15:30:44.699Z",
     "stub": true
   },
+  "https://news.am/ru/news/1078672": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1078672",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Ford отзывает более 704 тысяч автомобилей из-за риска утечки угарного газа в салон",
+    "image": "https://news.am/storage/media/26/06/11/hMqirw7q0QJ2yeoN.webp",
+    "rubric": "societe",
+    "date": "2026-12-02T17:38:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "edfc51b6fd49"
+  },
+  "https://news.am/ru/news/1078673": {
+    "url": "https://news.am/ru/news/1078673",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Палестинский кунжутный хлеб из Иерусалима включили в список нематериального наследия ЮНЕСКО",
+    "image": "https://news.am/storage/media/26/12/02/0xy1tIlm99hoj71D.webp",
+    "rubric": "culture",
+    "date": "2026-12-02T17:53:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078677": {
+    "url": "https://news.am/ru/news/1078677",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "МИД России выразил протест послам Албании и Ливии из-за атаки на порт Бенгази",
+    "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T18:09:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1078682": {
     "url": "https://news.am/ru/news/1078682",
     "lang": "ru",
@@ -6858,6 +7204,41 @@
     "date": "2026-12-02T16:48:58.000Z",
     "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
+  },
+  "https://news.am/ru/news/1078702": {
+    "url": "https://news.am/ru/news/1078702",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Сирия впервые с 2012 года открыла посольство в Турции",
+    "image": "https://news.am/storage/media/26/07/27/jHgvTa9mC3x7IGmg.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T18:24:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078708": {
+    "url": "https://news.am/ru/news/1078708",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Замминистра обороны РФ: Сохранение российской военной базы в Гюмри во многом зависит от желания Армении",
+    "image": "https://news.am/storage/media/26/12/02/vkgOXdigwWNmjvbp.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T17:58:22.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078713": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1078713",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Оверчук: Риски возможного выхода Армении из ЕАЭС просчитаны заранее",
+    "image": "https://news.am/storage/media/26/06/07/tHwxs36W1QaoDP4G.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T18:26:19.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "acbc4d4793bd"
   },
   "https://ru.armradio.am/2026/12/02/%d0%b2%d0%b0%d1%80%d0%b4%d0%b0%d0%b2%d0%b0%d1%80-%d0%b8-%d1%82%d1%80%d0%b0%d0%b4%d0%b8%d1%86%d0%b8%d1%8f-%d0%b2%d0%b8%d0%bd%d0%be%d0%b4%d0%b5%d0%bb%d0%b8%d1%8f-%d0%b2-%d0%b0%d1%80%d0%b5%d0%bd%d0%b8/": {
     "url": "https://ru.armradio.am/2026/12/02/%d0%b2%d0%b0%d1%80%d0%b4%d0%b0%d0%b2%d0%b0%d1%80-%d0%b8-%d1%82%d1%80%d0%b0%d0%b4%d0%b8%d1%86%d0%b8%d1%8f-%d0%b2%d0%b8%d0%bd%d0%be%d0%b4%d0%b5%d0%bb%d0%b8%d1%8f-%d0%b2-%d0%b0%d1%80%d0%b5%d0%bd%d0%b8/",
@@ -7249,7 +7630,7 @@
     "image": "https://soyarmenio.com/wp-content/uploads/bozkurtlar-lobos-grises-550x330.jpg",
     "rubric": "monde",
     "date": "2026-12-02T17:00:00.000Z",
-    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
     "hash": "ec9a7ba7e385"
   },
   "https://soyarmenio.com/financiacion-estatal-ciencia-armenia-2020-2025/": {
@@ -7323,7 +7704,7 @@
     "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-servicios-digitales-768x432.jpg",
     "rubric": "economie",
     "date": "2026-12-02T15:30:00.000Z",
-    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
     "hash": "5df1176ad3da"
   },
   "https://soyarmenio.com/mkrtich-malkhasyan-director-hayfilm-armenia/": {
@@ -7661,7 +8042,7 @@
     "image": "https://sport.news.am/static/news/s/2026/12/170636.jpg",
     "rubric": "sports",
     "date": "2026-12-02T17:29:00.000Z",
-    "checkedAt": "2026-12-02T17:31:42.065Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
     "hash": "98e89e195246"
   },
   "https://sport.news.am/eng/news/170618/": {
@@ -8003,6 +8384,19 @@
     "hash": "74f7a7ef0952",
     "lastCallAt": "2026-12-02T14:31:15.389Z"
   },
+  "https://sport.news.am/rus/news/170636/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/rus/news/170636/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Объявлен стартовый состав «Реала»",
+    "image": "https://sport.news.am/static/news/s/2026/12/170636.jpg",
+    "rubric": "sports",
+    "date": "2026-12-02T17:29:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "f9032aed5cb1"
+  },
   "https://style.news.am/arm/news/117404/": {
     "attempts": 2,
     "resumes": {
@@ -8234,6 +8628,19 @@
     "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
   },
+  "https://style.news.am/arm/news/117420/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://style.news.am/arm/news/117420/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Մեկ տոնածառի համար՝ 125 հազար դոլար․ միլիոնատերերը Սուրբ Ծննդյան տան զարդարանքը վերածել են շքեղության մրցավազքի",
+    "image": "https://style.news.am/static/news/s/2026/12/117420.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T18:27:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "dc92867358ae"
+  },
   "https://style.news.am/arm/news/117422/": {
     "url": "https://style.news.am/arm/news/117422/",
     "lang": "hy",
@@ -8441,6 +8848,19 @@
     "date": "2026-12-02T17:14:00.000Z",
     "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
+  },
+  "https://style.news.am/eng/news/117420/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://style.news.am/eng/news/117420/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "$125,000 for a Single Christmas Tree: Millionaires Turn Holiday Decorating into a Luxury Arms Race",
+    "image": "https://style.news.am/static/news/s/2026/12/117420.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T18:27:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "081bf1ccd09a"
   },
   "https://style.news.am/eng/news/117422/": {
     "url": "https://style.news.am/eng/news/117422/",
@@ -8683,6 +9103,19 @@
     "checkedAt": "2026-12-02T17:31:42.065Z",
     "stub": true
   },
+  "https://style.news.am/rus/news/117420/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://style.news.am/rus/news/117420/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "$125 тысяч за одну елку: миллионеры превратили украшение дома к Рождеству в гонку роскоши",
+    "image": "https://style.news.am/static/news/s/2026/12/117420.jpg",
+    "rubric": "culture",
+    "date": "2026-12-02T18:27:00.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "hash": "30eb4dcc552a"
+  },
   "https://style.news.am/rus/news/117422/": {
     "url": "https://style.news.am/rus/news/117422/",
     "lang": "ru",
@@ -8731,7 +9164,7 @@
     "lastCallAt": "2026-12-02T08:30:00.970Z"
   },
   "https://www.armenews.com/concert-de-noel-a-leglise-evangelique-dissy-les-moulineaux-le-5-decembre/": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://www.armenews.com/concert-de-noel-a-leglise-evangelique-dissy-les-moulineaux-le-5-decembre/",
     "lang": "fr",
@@ -8740,7 +9173,7 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/12/Capture.jpg",
     "rubric": "culture",
     "date": "2026-12-02T16:12:10.000Z",
-    "checkedAt": "2026-12-02T17:31:42.065Z"
+    "checkedAt": "2026-12-02T18:30:41.507Z"
   },
   "https://www.armenews.com/davit-chaloyan-armenie-simpose-sur-un-azerbaidjanais-en-demi-finale-se-qualifie-pour-la-finale-de-la-coupe-du-monde-de-boxe/": {
     "attempts": 1,
@@ -9131,5 +9564,16 @@
     "checkedAt": "2026-12-02T04:31:49.195Z",
     "hash": "fc8d75ae3864",
     "lastCallAt": "2026-12-02T04:31:49.195Z"
+  },
+  "https://www.thecaliforniacourier.com/anca-mobilizes-congress-against-trumps-reward-for-azerbaijans-ethnic-cleansing-of-armenians/": {
+    "url": "https://www.thecaliforniacourier.com/anca-mobilizes-congress-against-trumps-reward-for-azerbaijans-ethnic-cleansing-of-armenians/",
+    "lang": "en",
+    "source": "californiacourier",
+    "title": "ANCA Mobilizes Congress Against Trump’s Reward for Azerbaijan’s Ethnic Cleansing of Armenians",
+    "image": "/cc/9a2488c1ca0e8373.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T18:19:54.000Z",
+    "checkedAt": "2026-12-02T18:30:41.507Z",
+    "stub": true
   }
 }
