@@ -197,9 +197,6 @@
   mix-blend-mode: multiply;
   opacity: 0.05;
 }
-[data-theme='light'] .nav {
-  background: rgba(244, 237, 219, 0.8);
-}
 /* Le fond opaque ne sert qu'au menu déroulant mobile : posé à toutes les
    largeurs, il dessinait sur ordinateur une boîte claire sur le flou de la
    barre, très visible dès que les liens passaient sur deux rangs. */
@@ -500,9 +497,9 @@ html:lang(hy) {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(16, 15, 13, 0.78);
-  backdrop-filter: blur(14px) saturate(1.2);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  /* Opaque, sans flou : Safari iOS 26 peint alors la zone sous sa barre d'adresse de
+     cette couleur au lieu d'y laisser voir les articles (test/nav-opaque.test.mjs). */
+  background: var(--basalt);
   border-bottom: 1px solid var(--line);
 }
 .nav__inner {
