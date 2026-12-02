@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useI18n } from '../i18n.jsx'
 import { cultureImagePath } from '../../sites.config.js'
 import { VideoPlayer } from './VideoPlayer.jsx'
+import { formatDuration, itemKey } from '../videoItem.js'
 
 // « La culture en vidéo » (spec 2026-11-28, § 2.3) : une bande de cartes
 // verticales 9:16, cinq de front et des flèches ‹ › sur ordinateur, environ
@@ -16,7 +17,13 @@ import { VideoPlayer } from './VideoPlayer.jsx'
 // qu'après un clic, donc rien ici ne dépend de l'écran au premier rendu. Les
 // flèches partent de l'état du prérendu (‹ inactive, › active) et ne se
 // recalent qu'au montage.
-export function VideoStrip({ videos }) {
+//
+// La même bande sert « L'actualité en vidéo » (plan 3) : titleKey et id
+// propres, carte = l'affiche R2 (v.poster) et la durée mesurée ; `playlist`
+// (par défaut `videos`) est la liste que reçoit le lecteur — les nouvelles
+// du jour PUIS la Culture, si bien qu'un clic sur la 3e nouvelle ouvre
+// l'index 2 et enchaîne ensuite sur les Shorts.
+export function VideoStrip({ videos, titleKey = 'video.title', id = 'videos', playlist }) {
   const { t } = useI18n()
   const [open, setOpen] = useState(null)
   const [edges, setEdges] = useState({ start: true, end: false })
@@ -61,11 +68,11 @@ export function VideoStrip({ videos }) {
   }
 
   return (
-    <section className="videos" id="videos" aria-labelledby="videos-title">
+    <section className="videos" id={id} aria-labelledby={`${id}-title`}>
       <div className="container">
         <div className="videos__head">
-          <h2 id="videos-title" className="videos__title">
-            {t('video.title')}
+          <h2 id={`${id}-title`} className="videos__title">
+            {t(titleKey)}
           </h2>
           <div className="videos__arrows">
             <button type="button" onClick={() => page(-1)} disabled={edges.start} aria-label={t('video.stripPrev')}>
@@ -78,7 +85,7 @@ export function VideoStrip({ videos }) {
         </div>
         <ul className="videos__track" ref={trackRef}>
           {videos.map((v, i) => (
-            <li key={v.youtube}>
+            <li key={itemKey(v)}>
               <button
                 type="button"
                 className="vcard"
@@ -88,7 +95,16 @@ export function VideoStrip({ videos }) {
                   setOpen(i)
                 }}
               >
-                {v.image && !broken[v.slug] ? (
+                {v.poster && !broken[itemKey(v)] ? (
+                  <img
+                    // Sous le pli : différée (loading AVANT src, img-lazy.test).
+                    loading="lazy"
+                    decoding="async"
+                    src={v.poster}
+                    alt=""
+                    onError={() => setBroken((b) => ({ ...b, [itemKey(v)]: true }))}
+                  />
+                ) : v.image && !broken[v.slug] ? (
                   <img
                     // Sous le pli : différée (loading AVANT src, img-lazy.test).
                     loading="lazy"
@@ -108,6 +124,7 @@ export function VideoStrip({ videos }) {
                       que les durées ne sont pas mesurées sur les vraies vidéos. */}
                   <span className="vcard__pill" aria-hidden="true">
                     <span className="vcard__play">▶</span>
+                    {formatDuration(v.duration) && <span className="vcard__time">{formatDuration(v.duration)}</span>}
                   </span>
                 </span>
               </button>
@@ -115,7 +132,7 @@ export function VideoStrip({ videos }) {
           ))}
         </ul>
       </div>
-      {open != null && <VideoPlayer videos={videos} index={open} onClose={close} />}
+      {open != null && <VideoPlayer videos={playlist ?? videos} index={open} onClose={close} />}
     </section>
   )
 }

@@ -27,3 +27,10 @@ export function track(name, v) {
     /* mesure perdue, lecture intacte */
   }
 }
+
+/** Durée mesurée d'une vidéo d'actualité en « m:ss », ou null (les Shorts n'ont pas de durée fiable). */
+export function formatDuration(s) {
+  if (!Number.isFinite(s) || s <= 0) return null
+  const r = Math.round(s)
+  return `${Math.floor(r / 60)}:${String(r % 60).padStart(2, '0')}`
+}
