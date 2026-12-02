@@ -4,7 +4,9 @@
 import { ambiguousNumbers, numberWords, numbersIn, unbackedNumbers } from './actu-numbers.mjs'
 import { translationScriptProblem } from './brief-script.mjs'
 import { NARRATION_RULES } from './actu-narration.mjs'
-import { sceneStructureProblems } from './actu-fiche.mjs'
+import { mentions, sceneStructureProblems } from './actu-fiche.mjs'
+
+const LATIN = new Set(['fr', 'en', 'de', 'it', 'es'])
 
 // Débit de la voix, en caractères (espaces compris) par seconde.
 export const RATE = { fr: 17.9, ru: 14.8, hy: 15.5 }
@@ -103,8 +105,14 @@ export function parseScript(reply, fiche, lang) {
   const data = parseJson(reply)
   if (!data || typeof data !== 'object' || !Array.isArray(data.scenes) || !data.scenes.length) return null
   if (!data.outro || typeof data.outro !== 'object') return null
-  // La virgule décimale partout sauf en anglais (les sources écrivent « 84.88 % »).
-  const txt = v => (lang === 'en' ? str(v) : str(v).replace(/(?<![\d.,])(\d{1,3})\.(\d{1,2})(?=[ \u00a0\u202f]?%)/g, '$1,$2'))
+  // La virgule décimale partout sauf en anglais (les sources écrivent « 84.88 % », « 470.27 drams ») ; jamais une
+  // date « 30.11.2026 » ni « 1.216 ». Milliers d'un entier de 5 chiffres et plus : « 42074 » → « 42 074 » (une année reste).
+  const txt = v =>
+    lang === 'en'
+      ? str(v)
+      : str(v)
+          .replace(/(?<![\d.,])(\d+)\.(\d{1,2})(?![\d]|[.,]\d)/g, '$1,$2')
+          .replace(/(?<![\d.,\u00a0])\d{5,}(?![\d]|[.,]\d)/g, n => n.replace(/\B(?=(\d{3})+$)/g, '\u00a0'))
   const scenes = data.scenes.map(sc => ({
     spoken: txt(sc?.spoken),
     eyebrow: txt(sc?.eyebrow),
@@ -139,6 +147,13 @@ export function checkScript(script, fiche, places, lang) {
     if (fiche.scenes[i]) {
       const attendu = expectedLabels(fiche.scenes[i])
       if (s.labels.length !== attendu) problems.push(`${où} : ${s.labels.length} libellé(s) pour ${attendu} attendu(s)`)
+    }
+    // Portrait : la personne montrée est nommée à l'écran ou dans la voix (défaut du 1er déc. : Poutine sous « Peskov »).
+    // Écritures latines seulement : en hy/ru le nom est transcrit.
+    const who = fiche.scenes[i]?.template === 'portrait' ? String(fiche.scenes[i].person ?? '') : ''
+    if (who && LATIN.has(lang)) {
+      const nom = who.split(/\s+/).at(-1)
+      if (![s.spoken, s.title, s.eyebrow].some(t => mentions(t, nom))) problems.push(`${où} : portrait de « ${who} », que ni la phrase dite ni le titre ne nomment`)
     }
     noter(où, s.spoken, `${où} (dit)`)
     noter(où, s.eyebrow, `${où} (surtitre)`)

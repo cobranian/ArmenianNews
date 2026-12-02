@@ -299,3 +299,43 @@ test('isDateIn et withPercent : une date n’est pas un chiffre clé ; le « % �
 test('une date est refusée en chiffre clé comme en comparaison', () => {
   casse(f => { f.facts[3].text = '10 communes votent depuis 2012 et 2 le 4 mars.'; f.scenes[4].values = ['2', '2012'] }, /est une date, pas une grandeur/)
 })
+
+// Défaut du 1er déc. (Moscou) : f4 cite Peskov qui parle d'une rencontre avec Poutine → portrait de Poutine. La
+// personne montrée doit être la PREMIÈRE personne nommée par un des faits cités (celle qui parle ou agit).
+test('portrait : refusé si la personne n’est que mentionnée après une autre (qui parle)', () =>
+  casse(f => {
+    avecPortrait(f)
+    f.facts[4].text = "Dmitri Peskov indique que le Contrat civil de Nikol Pachinian n'a pas de concurrent à Achtarak."
+    f.people = [{ name: 'Nikol Pachinian' }, { name: 'Dmitri Peskov' }]
+  }, /portrait.*Nikol Pachinian.*Dmitri Peskov/))
+
+// Défaut du 1er déc. (Moscou) : « le 3 décembre » puis « la date a été modifiée du 3 au 2 décembre ».
+test('dates : un fait qui donne une date qu’un autre fait corrige est refusé', async () => {
+  const { staleDateProblems } = await import('../scripts/lib/actu-fiche.mjs')
+  const facts = [
+    { id: 'f1', text: 'Nikol Pachinian doit rencontrer Vladimir Poutine à Moscou le 3 décembre.' },
+    { id: 'f2', text: 'La date de la visite a été modifiée du 3 au 2 décembre.' },
+    { id: 'f3', text: 'Les 2 dirigeants se sont parlé le 30 novembre.' },
+  ]
+  const p = staleDateProblems(facts)
+  assert.equal(p.length, 1)
+  assert.match(p[0], /f1.*3 décembre.*f2.*2 décembre/)
+  assert.deepEqual(staleDateProblems([facts[0], { id: 'f2', text: 'La visite est avancée au 2 décembre.' }]).length, 0)
+  for (const t of ['reportée du 3 au 5 décembre', 'avancée du 3 au 1er décembre', 'déplacée du 3 décembre au 5 décembre']) {
+    assert.equal(staleDateProblems([facts[0], { id: 'f2', text: `La visite est ${t}.` }]).length, 1, t)
+  }
+  casse(f => { f.facts.push({ ...facts[0], sourceId: 'a3', quote: sent('a3', 0) }, { ...facts[1], id: 'f7', sourceId: 'a3', quote: sent('a3', 0) }); f.facts[5].id = 'f6' }, /f6.*3 décembre/)
+  assert.match(fichePrompt(topic)[0].content, /date.*corrig/i)
+})
+
+// Défaut du 1er déc. (métaux) : or 42 074 contre argent 509,82 en barres. Au-delà d'un rapport de 20, la petite barre
+// n'est plus lisible : la scène devient un tally (deux chiffres, sans barre).
+test('compare : valeurs d’ordres trop différents → tally ; rapport raisonnable → compare gardé', () => {
+  const r = parse(valide())
+  assert.deepEqual(r.problems, [])
+  assert.equal(r.fiche.scenes[2].template, 'tally') // 49 000 contre 73
+  const ok = valide()
+  ok.scenes[4] = { template: 'compare', factIds: ['f4'], values: ['10', '2'] } // rapport 5
+  assert.equal(parse(ok).fiche.scenes[4].template, 'compare')
+  assert.match(fichePrompt(topic)[0].content, /compare.*même grandeur/i)
+})

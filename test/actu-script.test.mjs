@@ -258,3 +258,27 @@ test('parseScript : « 84.88 % » devient « 84,88 % » partout sauf en anglais 
   assert.equal(fr.outro.spoken, 'Fin à 3,5 %.')
   assert.match(parse(reply, {}, 'en').scenes[0].spoken, /84\.88 %/)
 })
+
+// Défaut du 1er déc. (taux de change) : « 470.27 drams », « 0.06 dram », « 42074 drams » à l'écran et dans la voix.
+test('parseScript : virgule décimale hors pourcentages, milliers séparés (5 chiffres et plus) ; dates et années intactes', () => {
+  const reply = JSON.stringify({ scenes: [{ spoken: 'La livre baisse de 0.06 dram à 470.27 drams ; l\'or atteint 42074 drams, 1250000 en 2025, le 30.11.2026.', eyebrow: '', title: 'Or à 42074 drams', labels: ['360.06'], quoteText: '' }], outro: { spoken: 'Fin.', kicker: 'k' } })
+  const fr = parseScript(reply, {}, 'fr')
+  assert.equal(fr.scenes[0].spoken, 'La livre baisse de 0,06 dram à 470,27 drams ; l\'or atteint 42\u00a0074 drams, 1\u00a0250\u00a0000 en 2025, le 30.11.2026.')
+  assert.equal(fr.scenes[0].title, 'Or à 42\u00a0074 drams')
+  assert.deepEqual(fr.scenes[0].labels, ['360,06'])
+  assert.match(parseScript(reply, {}, 'en').scenes[0].spoken, /470\.27 drams.*42074/)
+})
+
+// Défaut du 1er déc. (Moscou) : portrait de Poutine sous une phrase qui ne le nomme pas (« les précisions de Peskov »).
+test('portrait : la personne montrée doit être nommée dans la phrase dite ou le titre (écritures latines)', () => {
+  const f = structuredClone(fiche)
+  f.people = [{ name: 'Nikol Pachinian' }]
+  const i = f.scenes.findIndex(s => s.template === 'photos')
+  f.scenes[i] = { ...f.scenes[i], template: 'portrait', person: 'Nikol Pachinian' }
+  delete f.scenes[i].places
+  const s = fr()
+  assert.ok(checkScript(s, f, places, 'fr').some(p => new RegExp(`scène ${i + 1}.*Pachinian`).test(p)))
+  s.scenes[i].title = 'Le choix de Pachinian'
+  assert.ok(!checkScript(s, f, places, 'fr').some(p => /Pachinian/.test(p)))
+  assert.ok(!checkScript({ ...fr(), lang: 'hy' }, f, places, 'hy').some(p => /Pachinian/.test(p)))
+})

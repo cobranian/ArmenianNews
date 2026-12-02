@@ -80,10 +80,12 @@ export function fichePrompt(topic) {
         `- Scènes : de 5 à 9, gabarits parmi ${TEMPLATES.join(', ')}. La 1re scène (l'accroche) est keyNumber, compare, map ou locator.\n` +
         '- Chaque scène cite au moins un fait (factIds). Chaque « value » / « values » / « bubbles[].value » est un nombre présent dans les faits cités ; « places » ne contient que des noms de « places ». tally : 2 ou 3 values ; compare : exactement 2.\n' +
         "- tally et compare : toutes les « values » viennent d'UN SEUL et même fait cité (des grandeurs comparables, mesurées ensemble).\n" +
+        "- compare (des barres) : la MÊME grandeur mesurée sur deux choses (électeurs de deux communes, voix de deux partis) ; jamais deux choses de nature différente (prix de l'or et de l'argent, deux devises) : alors tally.\n" +
+        "- Dates : quand un article corrige une date (« avancée du 3 au 2 décembre »), ne garde QUE la date corrigée ; aucun fait ne donne l'ancienne.\n" +
         '- Deux scènes ne citent jamais le même ensemble de factIds, et deux scènes du même gabarit ne montrent jamais les mêmes valeurs.\n' +
         "- « people » : personnes nommées dans tes faits français, nom complet tel qu'écrit (« Nikol Pachinian »), jamais un titre seul (« le Premier ministre »).\n" +
         "- « subjects » : 4 au plus, les choses précises qui illustrent le sujet et que tes faits nomment : institution, bâtiment, organisation, entreprise, monument « name » = le titre exact de son article Wikipédia français, sans ambiguïté (« Assemblée nationale (Arménie) », « Bourse de Francfort »), « mention » = la forme employée dans ton fait (« Assemblée nationale », « OTSC ») ; jamais une notion vague (« l'économie »), ni une personne, ni un lieu déjà dans « places ».\n" +
-        "- Gabarit portrait : la photo d'UNE personne de « people » (« person »), qu'un des faits cités nomme ; il cite des faits qu'aucune autre scène ne cite (même ensemble de factIds interdit) ; sans « value », « values » ni « places » ; jamais en 1re scène ; 2 au plus par fiche.\n" +
+        "- Gabarit portrait : la photo d'UNE personne de « people » (« person »), celle qui parle ou agit dans un des faits cités (la première nommée), jamais une personne seulement mentionnée ; il cite des faits qu'aucune autre scène ne cite (même ensemble de factIds interdit) ; sans « value », « values » ni « places » ; jamais en 1re scène ; 2 au plus par fiche.\n" +
         "- Gabarit quote (« d'après la source ») : cite EXACTEMENT 1 fait, sans « value », « values » ni « places » ; jamais en 1re scène ; à réserver à un propos ou une formulation de la source qui vaut d'être montrée.\n" +
         '- « quote » : une phrase entière (5 mots ou 25 caractères au moins), jamais un nombre seul.\n' +
         `- « theme » : un seul parmi ${THEMES.join(', ')} : le thème visuel du sujet.
@@ -109,9 +111,12 @@ function parseJson(reply) {
 
 // Insensible à la casse et aux accents, sur mots entiers (« Armé » n'est pas dans « Arménie »).
 const fold = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
-export function mentions(text, name) {
+function wordIndex(text, name) {
   const esc = fold(name).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-  return new RegExp(`(?<![\\p{L}\\p{N}])${esc}(?![\\p{L}\\p{N}])`, 'u').test(fold(text))
+  return fold(text).search(new RegExp(`(?<![\\p{L}\\p{N}])${esc}(?![\\p{L}\\p{N}])`, 'u'))
+}
+export function mentions(text, name) {
+  return wordIndex(text, name) >= 0
 }
 
 const MONTHS = 'janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre'
@@ -122,6 +127,36 @@ export function isDateIn(value, text) {
   if (/^(1[89]|20)\d\d$/.test(v)) return new RegExp(`(${MONTHS}|en|de|depuis|jusqu'en|année|krach de|d'ici)\\s+${v}(?!\\s?[%\\d])`, 'iu').test(text)
   return false
 }
+// Une date qu'un autre fait corrige (« modifiée du 3 au 2 décembre ») : le fait qui donne l'ancienne date est périmé.
+// Défaut du 1er déc. 2026 : la vidéo annonçait la visite « le 3 décembre », puis « avancée au 2 décembre ».
+const CHANGE = new RegExp(String.raw`(?:modifi|avanc|report|déplac|décal|chang)\p{L}*\s+du\s+(\d{1,2})(?:er)?(?:\s+(${MONTHS}))?\s+au\s+(\d{1,2})(?:er)?\s+(${MONTHS})`, 'iu')
+export function staleDateProblems(facts) {
+  const problems = []
+  for (const c of facts) {
+    const m = CHANGE.exec(str(c?.text))
+    if (!m) continue
+    const [, oldDay, oldMonth = m[4], newDay, newMonth] = m
+    const old = new RegExp(String.raw`(?<!\d)${oldDay}(?:er)?\s+${oldMonth}`, 'iu')
+    for (const f of facts) {
+      if (f === c || !old.test(str(f?.text))) continue
+      problems.push(`fait ${f.id} : « ${oldDay} ${oldMonth} » est une date que le fait ${c.id} corrige (${newDay} ${newMonth}) — retirer ce fait ou donner la date corrigée`)
+    }
+  }
+  return problems
+}
+
+/** La personne nommée EN PREMIER dans le texte (celle qui parle ou agit), parmi `names` ; nom complet ou nom de famille. */
+export function firstPerson(text, names) {
+  let best = null
+  for (const n of names) {
+    for (const form of [n, n.split(/\s+/).at(-1)]) {
+      const at = wordIndex(text, form)
+      if (at >= 0 && (!best || at < best.at)) best = { name: n, at }
+    }
+  }
+  return best?.name ?? null
+}
+
 /** « 78 » → « 78 % » quand les faits cités l'écrivent ainsi. */
 export function withPercent(value, text) {
   const v = str(value).trim()
@@ -149,6 +184,7 @@ export function quoteTooShort(quote) {
   return words.length < MIN_QUOTE_WORDS && [...q].length < MIN_QUOTE_CHARS
 }
 
+export const COMPARE_MAX_RATIO = 20
 const arr = x => (Array.isArray(x) ? x : [])
 const str = x => (typeof x === 'string' ? x : '')
 
@@ -235,6 +271,8 @@ export function parseFiche(reply, topic) {
   }).length
   if (withSignal < 3) problems.push(`seulement ${withSignal} fait(s) avec un nombre ou un lieu (3 au moins)`)
 
+  problems.push(...staleDateProblems(facts))
+
   const scenes = arr(data.scenes)
   problems.push(...sceneStructureProblems(scenes))
 
@@ -318,6 +356,10 @@ export function parseFiche(reply, topic) {
       if (!who) problems.push(`${label} : portrait sans « person »`)
       else if (!personNames.has(who)) problems.push(`${label} : portrait, personne « ${who} » absente de people`)
       else if (!ids.some(id => mentions(factText.get(id) ?? '', who))) problems.push(`${label} : portrait, « ${who} » n'est nommée par aucun fait cité`)
+      else if (!ids.some(id => firstPerson(factText.get(id) ?? '', [...personNames]) === who)) {
+        const firsts = [...new Set(ids.map(id => firstPerson(factText.get(id) ?? '', [...personNames])).filter(Boolean))]
+        problems.push(`${label} : portrait, « ${who} » n'est que mentionnée ; les faits cités parlent d'abord de ${firsts.map(n => `« ${n} »`).join(', ')} — montrer cette personne, ou un autre gabarit`)
+      }
       if (sc.value !== undefined || sc.values !== undefined || sc.bubbles !== undefined || arr(sc.places).length) problems.push(`${label} : portrait est sans valeur ni lieu`)
     }
     if (sc.template === 'locator' && (arr(sc.places).length < 1 || arr(sc.places).length > 3)) problems.push(`${label} : locator demande de 1 à 3 lieux (${arr(sc.places).length})`)
@@ -344,7 +386,13 @@ export function parseFiche(reply, topic) {
       scenes: outScenes.map(sc => {
         const said = arr(sc?.factIds).map(id => factText.get(id) ?? '').join(' ')
         if (sc?.template === 'keyNumber') return { ...sc, value: withPercent(sc.value, said) }
-        return sc?.template === 'tally' || sc?.template === 'compare' ? { ...sc, values: arr(sc.values).map(v => withPercent(v, said)) } : sc
+        if (sc?.template === 'compare') {
+          // Rapport > 20 : la petite barre n'est plus lisible (or 42 074 contre argent 509,82) → deux chiffres, sans barre.
+          const n = arr(sc.values).map(v => Number(String(v).replace(/[\s\u00a0\u202f%]/g, '').replace(',', '.')))
+          const tooFar = n.length === 2 && n.every(x => x > 0) && Math.max(...n) / Math.min(...n) > COMPARE_MAX_RATIO
+          return { ...sc, ...(tooFar ? { template: 'tally' } : {}), values: arr(sc.values).map(v => withPercent(v, said)) }
+        }
+        return sc?.template === 'tally' ? { ...sc, values: arr(sc.values).map(v => withPercent(v, said)) } : sc
       }),
     },
     problems: [],
