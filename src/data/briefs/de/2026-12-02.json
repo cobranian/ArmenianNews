@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "lang": "de",
+  "generatedAt": "2026-12-02T03:30:15.420Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Heute gibt es zahlreiche Entwicklungen aus Armenien und der Diaspora. Hier sind die wichtigsten Nachrichten des Tages.",
+  "topics": [
+    {
+      "title": "USA und Armenien: TRIPP Development Company abschließen",
+      "text": "Armenien und die USA haben die Verhandlungen über den Aktionärsvertrag von TRIPP Development Company abgeschlossen. Es geht um konkrete Schritte zur weiteren Zusammenarbeit.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-et-les-etats-unis-concluent-les-negociations-sur-laccord-dactionnaires-de-tripp-development-company/",
+          "title": "L’Arménie et les États-Unis concluent les négociations sur l’accord d’actionnaires de TRIPP Development Company"
+        }
+      ]
+    },
+    {
+      "title": "Armenische Kirche in Türkei: Transformation zum Museum",
+      "text": "Eine armenische Kirche in der Türkei wurde in ein Museum-Bibliothek umgewandelt. Dies ist Teil umfassenderer Veränderungen im kulturellen Erbe der Region.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/une-eglise-armenienne-en-turquie-transformee-en-musee-bibliotheque-turc/",
+          "title": "Une église arménienne en Turquie transformée en musée-bibliothèque turc"
+        }
+      ]
+    },
+    {
+      "title": "Präsident Ashot Saghyan gewählt",
+      "text": "Der Akademiker Ashot Saghyan wurde zum Präsidenten der Armenischen Akademie der Wissenschaften gewählt. Dies markiert eine wichtige personelle Veränderung in der Wissenschaftslandschaft des Landes.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/lacademicien-ashot-saghyan-elu-president-de-lacademie-nationale-des-sciences-darmenie/",
+          "title": "L’académicien Ashot Saghyan élu président de l’Académie nationale des sciences d’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Premier Pashinian wegen Diffamierung verklagt",
+      "text": "Der festgenommene Geschäftsmann Samvel Karapetyan verklagt Premierminister Nikol Pashinian auf Schadenersatz wegen Diffamierung. Der Rechtsstreit wirft Fragen zur Pressefreiheit auf.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lhomme-daffaires-detenu-samvel-karapetyan-poursuit-le-premier-ministre-armenien-nikol-pachinian-pour-diffamation/",
+          "title": "L’homme d’affaires détenu Samvel Karapetyan poursuit le Premier ministre arménien Nikol Pachinian pour diffamation"
+        }
+      ]
+    },
+    {
+      "title": "Umfrage: Ablehnung EU-Beitritt bei Preissteigerungen",
+      "text": "Laut einer Gallup-Umfrage würden 63 Prozent der Befragten in Armenien einen EU-Beitritt ablehnen, wenn dies zu höheren Preisen für Gas und Strom führen würde. Dies zeigt die aktuellen wirtschaftlichen Bedenken der Bevölkerung.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/en-armenie-63-des-personnes-interrogees-ne-soutiendraient-pas-ladhesion-de-larmenie-a-lue-si-cela-devait-entrainer-une-hausse-des-prix-du-gaz-et-de-lelectricite-selon-un-sondage-gallup/",
+          "title": "En Arménie 63 % des personnes interrogées ne soutiendraient pas l’adhésion de l’Arménie à l’UE si cela devait entraîner une hausse des prix du gaz et de l’électricité selon un sondage Gallup"
+        }
+      ]
+    },
+    {
+      "title": "EU-Beauftragte: Frieden zwischen Armenien und Aserbaidschan nah",
+      "text": "Die Vertreterin der EU lobte die Begegnung zwischen Vertretern der Zivilgesellschaft aus Armenien und Aserbaidschan. Sie betonte, dass die Gesellschaften näher an Frieden denn je seien.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267098",
+          "title": "La représentante spéciale de l’UE salue la rencontre entre des représentants des sociétés civiles arménienne et azerbaïdjanaise"
+        }
+      ]
+    },
+    {
+      "title": "Forum FT Live in Armenien",
+      "text": "Diese Woche findet das erste FT Live Forum in Armenien statt. Unter dem Titel „Building Armenia’s Next Phase of Growth“ sollen Zukunftsperspektiven für die wirtschaftliche Entwicklung diskutiert werden.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267087",
+          "title": "Le premier Forum FT Live en Arménie, intitulé « Building Armenia’s Next Phase of Growth », se tiendra cette semaine"
+        }
+      ]
+    }
+  ]
+}
