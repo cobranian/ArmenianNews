@@ -34,3 +34,23 @@ export function formatDuration(s) {
   const r = Math.round(s)
   return `${Math.floor(r / 60)}:${String(r % 60).padStart(2, '0')}`
 }
+
+/**
+ * Verrou « une fois par passage » : le lecteur peut annoncer deux fois le
+ * début ou la fin d'une même vidéo (onStateChange et infoDelivery de YouTube),
+ * mais revenir sur une vidéo déjà finie ouvre un NOUVEAU passage, qui doit
+ * encore mesurer et enchaîner (revue finale du plan 3, #1).
+ */
+export function visitGate() {
+  let fired = new Set()
+  return {
+    enter() {
+      fired = new Set()
+    },
+    once(kind) {
+      if (fired.has(kind)) return false
+      fired.add(kind)
+      return true
+    },
+  }
+}

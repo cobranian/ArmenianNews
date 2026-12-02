@@ -1,9 +1,9 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useI18n } from '../i18n.jsx'
 import { listen, playerSrc } from '../ytBridge.js'
 import { videoKeyAction, windowVideoSession } from '../videoSession.js'
-import { itemKey, itemKind, track } from '../videoItem.js'
+import { itemKey, itemKind, track, visitGate } from '../videoItem.js'
 
 // Le lecteur plein écran de « La culture en vidéo » (spec 2026-11-28, § 6),
 // sur le modèle de Lightbox.jsx : un calque en portail sur <body>, la page
@@ -56,24 +56,29 @@ export function VideoPlayer({ videos, index, onClose }) {
 
   const go = useCallback((d) => setCur((i) => Math.min(Math.max(i + d, 0), n - 1)), [n])
 
-  // Fin d'une vidéo, quelle que soit sa sorte : mesure, puis la suivante (la
-  // dernière reste à l'écran). Une seule fois par vidéo.
-  const endedRef = useRef(-1)
+  // Début et fin d'une vidéo, quelle que soit sa sorte, UNE fois par passage
+  // (src/videoItem.js, visitGate) : à la fin, mesure puis la suivante (la
+  // dernière reste à l'écran).
+  const [gate] = useState(visitGate)
+  const videoRef = useRef(null)
+  // Chaque changement de vidéo ouvre un passage, et un MP4 est lancé par
+  // play() : au premier rendu, cet effet tourne encore dans le geste du clic
+  // sur la carte (iPhone : son permis) ; ensuite c'est le MÊME élément
+  // <video>, dont la permission survit à l'enchaînement.
+  useLayoutEffect(() => {
+    gate.enter(cur)
+    const el = videoRef.current
+    if (el) el.play()?.catch(() => {})
+  }, [cur, gate])
   const onVideoEnd = useCallback(() => {
-    if (endedRef.current === cur) return
-    endedRef.current = cur
+    if (!gate.once('end')) return
     track('video_complete', videos[cur])
     if (cur < n - 1) track('video_chain', videos[cur + 1])
     go(1)
-  }, [cur, n, videos, go])
-
-  // Début de lecture, une fois par vidéo affichée.
-  const startedRef = useRef(-1)
+  }, [cur, n, videos, go, gate])
   const onVideoStart = useCallback(() => {
-    if (startedRef.current === cur) return
-    startedRef.current = cur
-    track('video_start', videos[cur])
-  }, [cur, videos])
+    if (gate.once('start')) track('video_start', videos[cur])
+  }, [cur, videos, gate])
 
   // Ouverture : radio baissée, entrée d'historique, défilement de la page
   // bloqué, focus sur la croix. Le bouton Retour ferme (popstate, routé par
@@ -210,11 +215,11 @@ export function VideoPlayer({ videos, index, onClose }) {
         <div className="vp__frame">
           {itemKind(v) === 'mp4' ? (
             <video
-              key={itemKey(v)}
+              key="mp4"
+              ref={videoRef}
               src={v.src}
               poster={v.poster}
               playsInline
-              autoPlay
               controls
               preload="metadata"
               onPlay={onVideoStart}

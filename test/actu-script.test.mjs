@@ -282,3 +282,15 @@ test('portrait : la personne montrée doit être nommée dans la phrase dite ou 
   assert.ok(!checkScript(s, f, places, 'fr').some(p => /Pachinian/.test(p)))
   assert.ok(!checkScript({ ...fr(), lang: 'hy' }, f, places, 'hy').some(p => /Pachinian/.test(p)))
 })
+
+// Revue finale #3 : la fiche écrit le nom à la française ; seul le script fr peut être confronté à cette graphie.
+test('portrait : en anglais, « Pashinyan » n’est pas refusé faute de « Pachinian »', () => {
+  const f = structuredClone(fiche)
+  f.people = [{ name: 'Nikol Pachinian' }]
+  const i = f.scenes.findIndex(s => s.template === 'photos')
+  f.scenes[i] = { ...f.scenes[i], template: 'portrait', person: 'Nikol Pachinian' }
+  delete f.scenes[i].places
+  const s = { ...fr(), lang: 'en' }
+  s.scenes[i].spoken = 'Nikol Pashinyan spoke.'
+  assert.ok(!checkScript(s, f, places, 'en').some(p => /portrait de/.test(p)))
+})

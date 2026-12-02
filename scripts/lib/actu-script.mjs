@@ -6,8 +6,6 @@ import { translationScriptProblem } from './brief-script.mjs'
 import { NARRATION_RULES } from './actu-narration.mjs'
 import { mentions, sceneStructureProblems } from './actu-fiche.mjs'
 
-const LATIN = new Set(['fr', 'en', 'de', 'it', 'es'])
-
 // Débit de la voix, en caractères (espaces compris) par seconde.
 export const RATE = { fr: 17.9, ru: 14.8, hy: 15.5 }
 const DEFAULT_RATE = 15.5
@@ -149,9 +147,10 @@ export function checkScript(script, fiche, places, lang) {
       if (s.labels.length !== attendu) problems.push(`${où} : ${s.labels.length} libellé(s) pour ${attendu} attendu(s)`)
     }
     // Portrait : la personne montrée est nommée à l'écran ou dans la voix (défaut du 1er déc. : Poutine sous « Peskov »).
-    // Écritures latines seulement : en hy/ru le nom est transcrit.
+    // Français seulement : la fiche écrit le nom à la française (« Pachinian »), que l'anglais écrit
+    // « Pashinyan » et l'allemand « Paschinjan » (revue finale du plan 3, #3).
     const who = fiche.scenes[i]?.template === 'portrait' ? String(fiche.scenes[i].person ?? '') : ''
-    if (who && LATIN.has(lang)) {
+    if (who && lang === 'fr') {
       const nom = who.split(/\s+/).at(-1)
       if (![s.spoken, s.title, s.eyebrow].some(t => mentions(t, nom))) problems.push(`${où} : portrait de « ${who} », que ni la phrase dite ni le titre ne nomment`)
     }

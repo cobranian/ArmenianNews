@@ -42,3 +42,26 @@ test('VideoPlayer : lit un MP4 en <video playsInline>, clés par itemKey, mesure
   assert.doesNotMatch(src, /key=\{(v|x)\.youtube\}/)
   for (const e of ['video_start', 'video_complete', 'video_chain']) assert.match(src, new RegExp(e))
 })
+
+// Revue finale #1 : revenir sur une vidéo déjà finie doit encore mesurer ET enchaîner (le verrou est par passage,
+// pas par index — régression du lecteur Culture sinon).
+test('visitGate : une fois par passage sur une vidéo, de nouveau après y être revenu', async () => {
+  const { visitGate } = await import('../src/videoItem.js')
+  const g = visitGate()
+  g.enter(0)
+  assert.equal(g.once('end'), true)
+  assert.equal(g.once('end'), false)
+  assert.equal(g.once('start'), true)
+  g.enter(1)
+  g.enter(0)
+  assert.equal(g.once('end'), true)
+  assert.equal(g.once('start'), true)
+})
+
+// Revue finale #2 (iPhone) : UN SEUL <video> pour tous les MP4 (sa permission de son survit à l'enchaînement),
+// et play() appelé tout de suite à l'ouverture et à chaque changement (pendant le geste au premier rendu).
+test('VideoPlayer : un seul élément <video> (clé fixe) et play() explicite', () => {
+  const src = readFileSync(new URL('../src/components/VideoPlayer.jsx', import.meta.url), 'utf8')
+  assert.match(src, /<video[^>]*\n?\s*key="mp4"/)
+  assert.match(src, /useLayoutEffect\([\s\S]*?\.play\(\)/)
+})

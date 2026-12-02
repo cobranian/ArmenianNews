@@ -56,3 +56,11 @@ test('1 à 5 clés seulement ; adresse https obligatoire', () => {
 test('hors français, le titre vient de la 1re scène du script de la langue', () => {
   assert.equal(planPublish(opts({ lang: 'ru' })).entries[0].title, 'Titre ru')
 })
+
+// Revue finale #4 : une vidéo corrigée garde la même clé R2 ; « immutable » la ferait servir 7 jours périmée.
+test('envois : jamais « immutable », cache court', () => {
+  for (const u of planPublish(opts()).uploads) {
+    assert.doesNotMatch(u.cacheControl, /immutable/)
+    assert.match(u.cacheControl, /max-age=3600\b/)
+  }
+})

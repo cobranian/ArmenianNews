@@ -15,6 +15,7 @@ import { addVideos, purgeVideos, removeVideo, videoKey } from './lib/actu-videos
 
 export const BUCKET = 'actu-video'
 const MAX_KEYS = 5
+const CACHE = 'public, max-age=3600'
 
 /**
  * Ce qu'il faut envoyer et écrire pour publier `keys` ; tout ou rien (`problems` non vide → rien).
@@ -54,7 +55,8 @@ export function planPublish({ date, lang, keys, outDir, dataDir, base, nowIso, e
       poster: `${base}/actu/${id}.jpg`,
       sources: (fiche.sources ?? []).map(s => ({ source: s.source, url: s.url })),
     })
-    uploads.push({ file: mp4, key: `actu/${id}.mp4`, contentType: 'video/mp4' }, { file: jpg, key: `actu/${id}.jpg`, contentType: 'image/jpeg' })
+    // Cache court, jamais « immutable » : une vidéo corrigée garde la même clé (revue finale du plan 3, #4).
+    uploads.push({ file: mp4, key: `actu/${id}.mp4`, contentType: 'video/mp4', cacheControl: CACHE }, { file: jpg, key: `actu/${id}.jpg`, contentType: 'image/jpeg', cacheControl: CACHE })
   }
   return problems.length ? { entries: [], uploads: [], problems } : { entries, uploads, problems }
 }
@@ -72,7 +74,7 @@ function wrangler(args, dry) {
   if (r.status !== 0) throw new Error(`wrangler a échoué (${r.status}) : ${shown}`)
 }
 const put = (u, dry) =>
-  wrangler(['r2', 'object', 'put', `${BUCKET}/${u.key}`, '--file', u.file, '--content-type', u.contentType, '--cache-control', 'public, max-age=604800, immutable', '--remote'], dry)
+  wrangler(['r2', 'object', 'put', `${BUCKET}/${u.key}`, '--file', u.file, '--content-type', u.contentType, '--cache-control', u.cacheControl, '--remote'], dry)
 const del = (key, dry) => wrangler(['r2', 'object', 'delete', `${BUCKET}/${key}`, '--remote'], dry)
 const r2Keys = v => [`actu/${v.id}.mp4`, `actu/${v.id}.jpg`]
 
