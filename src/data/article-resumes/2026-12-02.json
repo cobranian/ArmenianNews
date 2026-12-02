@@ -121,6 +121,53 @@
     "lastCallAt": "2026-12-02T04:31:49.195Z",
     "geminiAt": "2026-12-02T04:31:49.195Z"
   },
+  "https://hy.armradio.am/archives/774148": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/774148",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Լարսը փակ է կցորդիչով բեռնատարների համար. Հայաստանում կան դժվարանցանելի ճանապարհներ",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/03/chanapar02-768x576.jpg",
+    "rubric": "societe",
+    "date": "2026-12-02T04:20:36.000Z",
+    "checkedAt": "2026-12-02T04:55:42.963Z",
+    "hash": "d8a275ca8670",
+    "lastCallAt": "2026-12-02T04:55:42.963Z"
+  },
+  "https://med.news.am/hy/news/43268": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Վիրջինիայի տեխնոլոգիական համալսարանի գիտնականները PNAS հանդեսում հրապարակված հետազոտությամբ բացահայտել են սրտամկանի բջիջների միջև էլեկտրական ազդակների փոխանցման լրացուցիչ մեխանիզմ։ Սյաոբո Վուի ղեկավարած աշխատանքում մկների սրտի բջիջներով փորձերը համադրվել են Օհայոյի պետական համալսարանի համակարգչային մոդելավորման հետ։ Պարզվել է, որ պերինեքսուսի նատրիումական անցուղիները և էլեկտրական դաշտի փոփոխությունները նույնպես ապահովում են ազդակի փոխանցումը։ Այս էֆապտիկ կապը կարող է ակտիվացնել հարևան բջիջը նույնիսկ ճեղքային հպումների արգելափակման դեպքում։"
+    },
+    "url": "https://med.news.am/hy/news/43268",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Էլեկտրական բռնկում բջիջների միջև․ սրտի աշխատանքի նոր մեխանիզմ է բացահայտվել",
+    "image": "https://med.news.am/static/news/b/2026/10/42115.jpg",
+    "rubric": "societe",
+    "date": "2026-12-02T04:46:00.000Z",
+    "checkedAt": "2026-12-02T04:55:42.963Z",
+    "hash": "331933fcdd04",
+    "lastCallAt": "2026-12-02T04:55:42.963Z",
+    "geminiAt": "2026-12-02T04:55:42.963Z"
+  },
+  "https://med.news.am/ru/news/43268": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Ученые Технологического университета Вирджинии обнаружили дополнительный механизм передачи электрических сигналов между клетками сердечной мышцы. Исследование, опубликованное в PNAS, показало, что натриевые каналы и перинексус — узкое пространство между клетками — способствуют распространению импульса через изменения электрического поля. Исследование возглавил Сяобо Ву; эксперименты проводились на клетках мышей с использованием компьютерного моделирования. Ученые установили, что этот механизм, называемый эфаптической связью, работает даже при ослаблении щелевых контактов, если сохраняется концентрация натрия."
+    },
+    "url": "https://med.news.am/ru/news/43268",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Электрическая вспышка между клетками: раскрыт новый механизм работы сердца",
+    "image": "https://med.news.am/static/news/b/2026/10/42115.jpg",
+    "rubric": "societe",
+    "date": "2026-12-02T04:46:00.000Z",
+    "checkedAt": "2026-12-02T04:55:42.963Z",
+    "hash": "fbbb6f86f506",
+    "lastCallAt": "2026-12-02T04:55:42.963Z"
+  },
   "https://news.am/hy/news/1078483": {
     "attempts": 2,
     "resumes": {
@@ -232,6 +279,38 @@
     "hash": "f1ba38629aef",
     "lastCallAt": "2026-12-02T04:31:49.195Z"
   },
+  "https://news.am/ru/news/1078493": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент РФ Владимир Путин и премьер-министр Армении Никол Пашинян обсудят вопросы европейских устремлений Еревана и пребывания военной базы России в Гюмри. Повестка включает определение выбора Армении между ЕАЭС и ЕС, причем Пашинян отметил, что республика не готова к членству в Евросоюзе, но планирует обратиться с заявкой в 2027–2028 годах. Также стороны затронут вопросы безопасности, в том числе судьбу 102-й российской военной базы в Гюмри, где Пашинян заявлял о необходимости ее вывода, а Путин готов вывести войска при соответствующем решении Еревана."
+    },
+    "url": "https://news.am/ru/news/1078493",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Что будут обсуждать Путин и Пашинян на встрече в Москве",
+    "image": "https://news.am/storage/media/26/09/16/vjZWF1Z8YZXRq5Kj.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T04:31:00.000Z",
+    "checkedAt": "2026-12-02T04:55:42.963Z",
+    "hash": "1ec355b48979",
+    "lastCallAt": "2026-12-02T04:55:42.963Z"
+  },
+  "https://news.am/ru/news/1078494": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Спецпосланник президента США и его зять Джаред Кушнер заявил, что США не собираются отказываться от усилий по прекращению конфликта на Украине. Кушнер подчеркнул, что Вашингтон воодушевлен позитивными переговорами с европейскими и украинскими партнерами и стремится положить конец конфликту."
+    },
+    "url": "https://news.am/ru/news/1078494",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Кушнер заявил, что США не отказываются от идеи урегулировать украинский конфликт",
+    "image": "https://news.am/storage/media/26/11/05/hSxwgQlXl9cybCK1.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T04:46:00.000Z",
+    "checkedAt": "2026-12-02T04:55:42.963Z",
+    "hash": "ad0cd9ad3a5a",
+    "lastCallAt": "2026-12-02T04:55:42.963Z"
+  },
   "https://soyarmenio.com/trump-declara-fin-conflicto-armenia-azerbaiyan/": {
     "attempts": 1,
     "resumes": {
@@ -247,6 +326,22 @@
     "checkedAt": "2026-12-02T01:37:27.680Z",
     "hash": "080fb556cca8",
     "lastCallAt": "2026-12-02T01:37:27.680Z"
+  },
+  "https://soyarmenio.com/victor-yengibaryan-pragmatismo-armenio-alemania/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El embajador de Armenia en Alemania, Victor Yengibaryan, afirmó que Alemania valora el pragmatismo del Gobierno armenio en su acercamiento a la UE. Señaló que Armenia y Alemania firmaron una declaración conjunta el 9 de diciembre de 2025, una semana después de suscribir la Agenda estratégica Armenia-UE el 2 de diciembre de 2025. Yengibaryan destacó la exposición inaugurada el 21 de septiembre de 2026 en el Museo de Historia de Armenia, con motivo del 35.º aniversario de la independencia armenia y el bicentenario de la Isla de los Museos de Berlín."
+    },
+    "url": "https://soyarmenio.com/victor-yengibaryan-pragmatismo-armenio-alemania/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Victor Yengibaryan destaca el pragmatismo del gobierno armenio ante Alemania",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pragmatismo-armenio-alemania-767x511.jpg",
+    "rubric": "politique",
+    "date": "2026-12-02T04:41:00.000Z",
+    "checkedAt": "2026-12-02T04:55:42.963Z",
+    "hash": "0975ca50d1e9",
+    "lastCallAt": "2026-12-02T04:55:42.963Z"
   },
   "https://www.oragark.com/hy/anca-mobilizes-congress-against-trumps-reward-for-azerbaijans-ethnic-cleansing-of-armenians/": {
     "attempts": 0,
