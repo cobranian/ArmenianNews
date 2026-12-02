@@ -157,6 +157,8 @@
     "lastCallAt": "2026-12-01T01:30:11.712Z"
   },
   "https://armenieinfo.tv/mer-oughin-36252/": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenieinfo.tv/mer-oughin-36252/",
     "lang": "fr",
     "source": "armenieinfotv",
@@ -164,8 +166,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/visuel-53693-maj.jpg",
     "rubric": "armenie",
     "date": "2026-11-30T09:30:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T02:30:30.143Z",
+    "hash": "31944d16abcc",
+    "lastCallAt": "2026-12-02T02:30:30.143Z"
   },
   "https://armenpress.am/en/article/1266919": {
     "attempts": 1,
@@ -204,6 +207,12 @@
     "lastCallAt": "2026-11-30T05:30:10.285Z"
   },
   "https://armenpress.am/en/article/1266923": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The U.S. military said it destroyed an Iranian unmanned surface vessel in the Strait of Hormuz on Sunday. CENTCOM stated U.S. forces observed Iran's IRGC launch the sea drone attempting to lay sea mines. A U.S. military aircraft launched a precision munition that destroyed the vessel before any mines were laid. The report follows IRGC claims that at least three tankers caught fire on Sunday after striking mines in the strait.",
+      "de": "Das US-Militär gab an, am Sonntag ein iranisches unbemanntes Wasserfahrzeug in der Straße von Hormus zerstört zu haben. CENTCOM teilte mit, US-Streitkräfte hätten den Start der Seendrohne durch die IRGC beobachtet, die Minen legen sollte. Ein US-Militärflugzeug habe eine Präzisionsmunition abgefeuert, die das Fahrzeug vor der Minenlegung zerstörte. Der Bericht folgt auf IRGC-Angaben, wonach am Sonntag mindestens drei Tanker nach Minentreffern in der Meerenge in Brand gerieten.",
+      "it": "L'esercito statunitense ha dichiarato di aver distrutto domenica un'imbarcazione di superficie iraniana senza equipaggio nello Stretto di Hormuz. Il CENTCOM ha affermato che le forze statunitensi hanno osservato il lancio del drone marino da parte dell'IRGC iraniano nel tentativo di posare mine marine. Un aereo militare statunitense ha lanciato una munizione di precisione che ha distrutto il mezzo prima che venissero posate mine. La notizia segue le affermazioni dell'IRGC secondo cui domenica almeno tre petroliere hanno preso fuoco dopo aver colpito mine nello stretto."
+    },
     "url": "https://armenpress.am/en/article/1266923",
     "lang": "en",
     "source": "armenpress",
@@ -211,8 +220,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/11/30/1mYQQp0uY8O2EiBpnfqLwDVxwtbhOWPiWdpFHLMy.webp",
     "rubric": "monde",
     "date": "2026-11-30T05:39:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T02:30:30.143Z",
+    "hash": "8e583370b462",
+    "lastCallAt": "2026-12-02T02:30:30.143Z"
   },
   "https://armenpress.am/en/article/1266924": {
     "attempts": 1,
@@ -233,6 +243,12 @@
     "lastCallAt": "2026-11-30T06:29:38.832Z"
   },
   "https://armenpress.am/en/article/1266926": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Armenian Film Festival London will hold events on December 2 and 5, 2024, promoting Armenian cinema and cultural and environmental initiatives. On December 2, the Embassy of Armenia in the UK and Armenian Film Society London host a closed-door opening featuring the UK premiere of Seda Grigoryan's short film Fading Whispers, developed by the hosq Foundation. On December 5, the professional forum AFSLab 2026 takes place at the Institute of Contemporary Arts, addressing international co-productions, film markets, and distribution. The hosq Foundation, represented by Lusine Mlke-Galstian, will participate in discussions and screenings, marking the first time its films are presented at the festival.",
+      "de": "Das Armenian Film Festival London findet am 2. und 5. Dezember 2024 statt und fördert armenisches Kino sowie kulturelle und ökologische Initiativen. Am 2. Dezember veranstalten die Botschaft Armeniens im Vereinigten Königreich und die Armenian Film Society London eine geschlossene Eröffnungsfeier mit der UK-Premiere von Seda Grigoryans Kurzfilm Fading Whispers, entwickelt von der hosq Foundation. Am 5. Dezember findet das professionelle Forum AFSLab 2026 im Institute of Contemporary Arts statt, das internationale Koproduktionen, Filmvertrieb und Streaming-Plattformen thematisiert. Die hosq Foundation, vertreten durch Lusine Mlke-Galstian, nimmt an Diskussionen und Vorführungen teil; ihre Filme werden erstmals beim Festival gezeigt.",
+      "it": "L'Armenian Film Festival London si terrà il 2 e il 5 dicembre 2024, promuovendo il cinema armeno e iniziative culturali e ambientali. Il 2 dicembre, l'Ambasciata dell'Armenia nel Regno Unito e l'Armenian Film Society London ospiteranno un evento di apertura a porte chiuse con la prima britannica del cortometraggio Fading Whispers di Seda Grigoryan, sviluppato dalla Fondazione hosq. Il 5 dicembre, il forum professionale AFSLab 2026 avrà luogo all'Institute of Contemporary Arts, affrontando coproduzioni internazionali, mercati cinematografici e distribuzione. La Fondazione hosq, rappresentata da Lusine Mlke-Galstian, parteciperà a discussioni e proiezioni, segnando la prima presentazione dei suoi film al festival."
+    },
     "url": "https://armenpress.am/en/article/1266926",
     "lang": "en",
     "source": "armenpress",
@@ -240,8 +256,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/11/30/dkfSRSPDCQmKqU6itppr6NPA2p65wzmjwBxsrCgh.webp",
     "rubric": "culture",
     "date": "2026-11-30T06:24:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T02:30:30.143Z",
+    "hash": "020bb3fbe98a",
+    "lastCallAt": "2026-12-02T02:30:30.143Z"
   },
   "https://armenpress.am/en/article/1266930": {
     "attempts": 1,
@@ -2770,6 +2787,12 @@
     "lastCallAt": "2026-11-30T08:30:45.005Z"
   },
   "https://civilnet.am/fr/news/1015719": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Lors des élections municipales du 29 novembre dans douze communes arméniennes, le parti au pouvoir Contrat civil a été devancé à Kapan, Sevan, Baghramyan et Noyemberyan. À Kapan, l'alliance Shant du maire sortant Gevorg Parsyan a obtenu 84,88 % des voix. À Sevan, l'alliance Confiance de Sargis Muradyan l'a emporté avec 52,30 %. À Baghramyan, le parti Homme d'affaires a recueilli 55,38 % et à Noyemberyan, le parti Pays à vivre d'Arsen Aghababyan a obtenu 49,94 %.",
+      "de": "Bei den Kommunalwahlen am 29. November in zwölf armenischen Gemeinden wurde die regierende Partei Zivilvertrag in Kapan, Sewan, Baghramjan und Nojemberjan von Konkurrenten geschlagen. In Kapan erhielt das Bündnis Schant des amtierenden Bürgermeisters Gevorg Parsjan 84,88 %. In Sewan gewann das Bündnis Vertrauen von Sargis Muradjan mit 52,30 %. In Baghramjan kam die Partei Geschäftsmann auf 55,38 % und in Nojemberjan die Partei Lebendiges Land von Arsen Aghababjan auf 49,94 %.",
+      "it": "Alle elezioni comunali del 29 novembre in dodici comuni armeni, il partito al potere Contratto civile è stato superato a Kapan, Sevan, Baghramyan e Noyemberyan. A Kapan, l'alleanza Shant del sindaco uscente Gevorg Parsyan ha ottenuto l'84,88%. A Sevan, l'alleanza Fiducia di Sargis Muradyan ha vinto con il 52,30%. A Baghramyan, il partito Uomo d'affari ha raccolto il 55,38% e a Noyemberyan il partito Paese da vivere di Arsen Aghababyan il 49,94%."
+    },
     "url": "https://civilnet.am/fr/news/1015719",
     "lang": "fr",
     "source": "civilnet",
@@ -2777,8 +2800,9 @@
     "image": "https://civilnet.am/storage/media/26/11/30/y5kpcZCxxdkWVWCk.webp",
     "rubric": "politique",
     "date": "2026-11-30T11:34:59.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T02:30:30.143Z",
+    "hash": "d6828b86d79f",
+    "lastCallAt": "2026-12-02T02:30:30.143Z"
   },
   "https://civilnet.am/hy/news/1015714": {
     "attempts": 1,
@@ -7734,6 +7758,12 @@
     "checkedAt": "2026-12-01T00:29:50.196Z"
   },
   "https://www.armenews.com/a-saint-denis-un-hommage-au-dernier-roi-darmenie-vu-par-lydia-kasparian/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le 29 novembre 2024, la basilique de Saint-Denis a accueilli une messe en mémoire de Léon de Lusignan, dernier roi d'Arménie de Cilicie, mort le 29 novembre 1393. La cérémonie œcuménique, organisée à l'invitation de Philippe Roux de Lusignan pour le 633e anniversaire du décès, a été célébrée par Mgr Élie Yeghiayan et Mgr Étienne Guillet. La chorale Sipan-Komitas et l'organiste Nareg Kechichian ont animé l'office, suivi d'un recueillement devant le gisant au son du duduk de Gérard Madilian. Le fruit de la quête servira à la reconstruction de la tour de la cathédrale.",
+      "de": "Am 29. November 2024 fand in der Basilika von Saint-Denis ein Gedenkgottesdienst für Léon de Lusignan statt, den letzten König des armenischen Zilizien, der am 29. November 1393 starb. Die ökumenische Zeremonie auf Einladung von Philippe Roux de Lusignan zum 633. Todestag wurde von Msgr. Élie Yeghiayan und Msgr. Étienne Guillet zelebriert. Der Chor Sipan-Komitas und Organist Nareg Kechichian gestalteten die Messe, danach erfolgte eine Andacht vor dem Grabmal mit Duduk-Spiel von Gérard Madilian. Die Kollekte fließt in den Wiederaufbau des Kirchturms.",
+      "it": "Il 29 novembre 2024, la basilica di Saint-Denis ha ospitato una messa in memoria di Léon de Lusignan, ultimo re d'Armenia di Cilicia, morto il 29 novembre 1393. La cerimonia ecumenica, organizzata su invito di Philippe Roux de Lusignan per il 633º anniversario della morte, è stata celebrata da Mons. Élie Yeghiayan e Mons. Étienne Guillet. Il coro Sipan-Komitas e l'organista Nareg Kechichian hanno accompagnato la funzione, seguita da un raccoglimento davanti al gisant al suono del duduk di Gérard Madilian. Il ricavato della questua finanzierà la ricostruzione della torre della cattedrale."
+    },
     "url": "https://www.armenews.com/a-saint-denis-un-hommage-au-dernier-roi-darmenie-vu-par-lydia-kasparian/",
     "lang": "fr",
     "source": "armenews",
@@ -7741,8 +7771,9 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/11/Capture-decran-2026-11-30-a-08.25.03.png",
     "rubric": "diaspora",
     "date": "2026-11-30T07:41:01.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T02:30:30.143Z",
+    "hash": "f65864871139",
+    "lastCallAt": "2026-12-02T02:30:30.143Z"
   },
   "https://www.armenews.com/declaration-de-la-fra-dachnaktsoutioun-nous-ne-renoncerons-jamais-aux-droits-et-aux-revendications-du-peuple-armenien/": {
     "attempts": 1,
@@ -7799,6 +7830,12 @@
     "lastCallAt": "2026-11-30T13:30:31.141Z"
   },
   "https://www.armenews.com/exploit-historique-les-patineurs-representant-larmenie-decrochent-une-medaille-de-bronze-a-tokyo/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le couple arménien Karina Akopova et Nikita Rakhmanin a remporté la médaille de bronze le 28 novembre lors du NHK Trophy à Tokyo, totalisant 178,39 points. C'est la première médaille de l'histoire pour l'Arménie lors d'une étape du Grand Prix de patinage artistique. Les Allemands Minerva Fabienne Hase et Nikita Volodin ont gagné l'or, tandis que les Japonais Yuna Nagaoka et Sumitada Moriguchi ont pris l'argent. En mars, le duo s'était classé huitième aux Championnats du monde de Prague.",
+      "de": "Das armenische Paar Karina Akopova und Nikita Rakhmanin gewann am 28. November beim NHK Trophy in Tokio mit 178,39 Punkten die Bronzemedaille. Es ist die erste Medaille in der Geschichte Armeniens bei einem Grand-Prix-Wettbewerb im Eiskunstlauf. Gold ging an die Deutschen Minerva Fabienne Hase und Nikita Volodin, Silber an die Japaner Yuna Nagaoka und Sumitada Moriguchi. Im März belegte das Duo Platz acht bei der Weltmeisterschaft in Prag.",
+      "it": "La coppia armena Karina Akopova e Nikita Rakhmanin ha conquistato la medaglia di bronzo il 28 novembre all'NHK Trophy di Tokyo con 178,39 punti. È la prima medaglia nella storia dell'Armenia in una tappa del Grand Prix di pattinaggio artistico. L'oro è andato ai tedeschi Minerva Fabienne Hase e Nikita Volodin, l'argento ai giapponesi Yuna Nagaoka e Sumitada Moriguchi. A marzo il duo si era classificato ottavo ai Mondiali di Praga."
+    },
     "url": "https://www.armenews.com/exploit-historique-les-patineurs-representant-larmenie-decrochent-une-medaille-de-bronze-a-tokyo/",
     "lang": "fr",
     "source": "armenews",
@@ -7806,8 +7843,9 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-07-39-10-%D5%8A%D5%A1%D5%BF%D5%B4%D5%A1%D5%AF%D5%A1%D5%B6-%D5%B6%D5%BE%D5%A1%D5%B3%D5%B8%D6%82%D5%B4%E2%80%A4-%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6%D5%A8-%D5%B6%D5%A5%D6%80%D5%AF%D5%A1%D5%B5%D5%A1%D6%81%D5%B6%D5%B8%D5%B2-%D5%A3%D5%A5%D5%B2%D5%A1%D5%BD%D5%A1%D5%B0%D5%B8%D6%80%D5%A4%D5%B6%D5%A5%D6%80%D5%A8-%D5%8F%D5%B8%D5%AF%D5%AB%D5%B8%D5%B5%D5%B8%D6%82%D5%B4-%D5%A2%D6%80%D5%B8%D5%B6%D5%A6%D5%A5-%D5%B4%D5%A5%D5%A4%D5%A1%D5%AC-%D5%A5%D5%B6-%D5%B6%D5%BE%D5%A1%D5%B3%D5%A5%D5%AC.png",
     "rubric": "sports",
     "date": "2026-11-30T07:30:12.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T02:30:30.143Z",
+    "hash": "acb4db4783cd",
+    "lastCallAt": "2026-12-02T02:30:30.143Z"
   },
   "https://www.armenews.com/justice-pain-et-liberte-des-milliers-de-personnes-manifestent-a-istanbul/": {
     "attempts": 1,
@@ -7840,6 +7878,12 @@
     "lastCallAt": "2026-12-01T00:29:50.196Z"
   },
   "https://www.armenews.com/le-gymnase-de-la-rosiere-a-marseille-renomme-en-hommage-a-serge-tachtchian/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "La Ville de Marseille a renommé le gymnase de la Rosière, dans le 12e arrondissement, en hommage à Serge Tachtchian, ancien basketteur international et entraîneur. Ce dernier s'est investi pendant plus de trente ans dans le basket-ball marseillais, développant notamment le basket féminin. Une cérémonie a eu lieu ce vendredi en présence de sa veuve, de son fils et de plus de 80 personnes venues de toute la France.",
+      "de": "Die Stadt Marseille hat die Sporthalle La Rosière im 12. Arrondissement zu Ehren von Serge Tachtchian umbenannt, einem ehemaligen internationalen Basketballspieler und Trainer. Er engagierte sich über 30 Jahre lang im Marseille-Basketball und förderte den Frauenbasketball. Eine Zeremonie fand diesen Freitag in Anwesenheit seiner Witwe, seines Sohnes und über 80 Gästen aus ganz Frankreich statt.",
+      "it": "La Città di Marsiglia ha rinominato la palestra della Rosière, nel 12° arrondissement, in onore di Serge Tachtchian, ex cestista internazionale e allenatore. Si è dedicato per oltre trent'anni al basket marsigliese, contribuendo allo sviluppo del basket femminile. Una cerimonia si è svolta venerdì alla presenza della vedova, del figlio e di oltre 80 persone giunte da tutta la Francia."
+    },
     "url": "https://www.armenews.com/le-gymnase-de-la-rosiere-a-marseille-renomme-en-hommage-a-serge-tachtchian/",
     "lang": "fr",
     "source": "armenews",
@@ -7847,10 +7891,17 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/11/82665b7a-41ac-44f8-bc1d-abb9b972df94.jpg",
     "rubric": "diaspora",
     "date": "2026-11-30T10:37:12.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T02:30:30.143Z",
+    "hash": "86ef9d293e10",
+    "lastCallAt": "2026-12-02T02:30:30.143Z"
   },
   "https://www.armenews.com/le-gymnase-de-la-rosiere-renomme-en-hommage-a-serge-tachtchian/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "La Ville de Marseille a renommé le gymnase de la Rosière (12e) en hommage à Serge Tachtchian, ancien basketteur international et entraîneur investi pendant plus de trente ans dans le basket marseillais. Une cérémonie a eu lieu ce vendredi en présence de sa veuve et de son fils, réunissant plus de 80 personnes venues de toute la France, dont des personnalités du sport et du basket-ball français.",
+      "de": "Die Stadt Marseille hat die Sporthalle La Rosière (12. Arrondissement) zu Ehren von Serge Tachtchian umbenannt, einem ehemaligen internationalen Basketballspieler und Trainer, der sich über 30 Jahre lang für den Basketball in Marseille engagierte. Am Freitag fand eine Zeremonie in Anwesenheit seiner Witwe und seines Sohnes statt, an der über 80 Personen aus ganz Frankreich teilnahmen, darunter Persönlichkeiten des Sports und des französischen Basketballs.",
+      "it": "La Città di Marsiglia ha rinominato la palestra della Rosière (12° arrondissement) in onore di Serge Tachtchian, ex cestista internazionale e allenatore impegnato per oltre trent'anni nel basket marsigliese. Venerdì si è tenuta una cerimonia alla presenza della vedova e del figlio, con oltre 80 persone arrivate da tutta la Francia, tra cui personalità dello sport e del basket francese."
+    },
     "url": "https://www.armenews.com/le-gymnase-de-la-rosiere-renomme-en-hommage-a-serge-tachtchian/",
     "lang": "fr",
     "source": "armenews",
@@ -7858,8 +7909,9 @@
     "image": "https://www.armenews.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-08-05-30-20261127-CP-Hommage-a-Serge-Tachtchian-_20261127-CP-Hommage-a-Serge-Tachtchian.pdf.png",
     "rubric": "diaspora",
     "date": "2026-11-30T07:30:21.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-02T02:30:30.143Z",
+    "hash": "ad04cd5ca107",
+    "lastCallAt": "2026-12-02T02:30:30.143Z"
   },
   "https://www.armenews.com/le-premier-ministre-armenien-a-assiste-a-la-ceremonie-commemorant-la-creation-de-la-societe-de-television-publique-et-le-70e-anniversaire-de-la-television-armenienne/": {
     "attempts": 1,
