@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom'
 import { useI18n } from '../i18n.jsx'
 import { listen, playerSrc } from '../ytBridge.js'
 import { videoKeyAction, windowVideoSession } from '../videoSession.js'
+import { itemKey, itemKind, track } from '../videoItem.js'
 
 // Le lecteur plein écran de « La culture en vidéo » (spec 2026-11-28, § 6),
 // sur le modèle de Lightbox.jsx : un calque en portail sur <body>, la page
@@ -25,6 +26,12 @@ import { videoKeyAction, windowVideoSession } from '../videoSession.js'
 // La radio et l'historique passent par src/videoSession.js : `radio:duck` à
 // l'ouverture, `radio:unduck` à la fermeture, une fois chacun ; une entrée
 // d'historique pour que le bouton Retour du téléphone ferme le calque.
+//
+// Deux sortes d'entrées (src/videoItem.js) : un Short YouTube (iframe et pont)
+// ou un MP4 de « L'actualité en vidéo » (plan 3), lu par un <video playsInline>
+// — sans playsInline l'iPhone passe en plein écran natif et l'enchaînement
+// casse. La lecture part du clic sur la carte, donc le son est permis.
+// Mesure GA4 : video_start, video_complete, video_chain (src/videoItem.js).
 //
 // Rendu seulement après un clic (jamais au prérendu) : rien ici ne touche
 // l'hydratation.
@@ -49,6 +56,25 @@ export function VideoPlayer({ videos, index, onClose }) {
 
   const go = useCallback((d) => setCur((i) => Math.min(Math.max(i + d, 0), n - 1)), [n])
 
+  // Fin d'une vidéo, quelle que soit sa sorte : mesure, puis la suivante (la
+  // dernière reste à l'écran). Une seule fois par vidéo.
+  const endedRef = useRef(-1)
+  const onVideoEnd = useCallback(() => {
+    if (endedRef.current === cur) return
+    endedRef.current = cur
+    track('video_complete', videos[cur])
+    if (cur < n - 1) track('video_chain', videos[cur + 1])
+    go(1)
+  }, [cur, n, videos, go])
+
+  // Début de lecture, une fois par vidéo affichée.
+  const startedRef = useRef(-1)
+  const onVideoStart = useCallback(() => {
+    if (startedRef.current === cur) return
+    startedRef.current = cur
+    track('video_start', videos[cur])
+  }, [cur, videos])
+
   // Ouverture : radio baissée, entrée d'historique, défilement de la page
   // bloqué, focus sur la croix. Le bouton Retour ferme (popstate, routé par
   // src/videoSession.js). Démonté encore ouvert — la page a changé sous lui —,
@@ -70,7 +96,7 @@ export function VideoPlayer({ videos, index, onClose }) {
   const focusables = useCallback(() => {
     const root = dialogRef.current
     if (!root) return []
-    return [...root.querySelectorAll('button, iframe')].filter((el) => !el.disabled && el.getClientRects().length > 0)
+    return [...root.querySelectorAll('button, iframe, video')].filter((el) => !el.disabled && el.getClientRects().length > 0)
   }, [])
 
   useEffect(() => {
@@ -123,13 +149,11 @@ export function VideoPlayer({ videos, index, onClose }) {
   useEffect(() => {
     const el = iframeRef.current
     if (!el) return
-    let ended = false
     return listen(el, (state) => {
-      if (state !== 0 || ended) return
-      ended = true
-      go(1)
+      if (state === 1) onVideoStart()
+      if (state === 0) onVideoEnd()
     })
-  }, [cur, go])
+  }, [cur, onVideoStart, onVideoEnd])
 
   const onTouchStart = (e) => {
     const p = e.touches[0]
@@ -184,8 +208,21 @@ export function VideoPlayer({ videos, index, onClose }) {
 
       <div className="vp__stage">
         <div className="vp__frame">
+          {itemKind(v) === 'mp4' ? (
+            <video
+              key={itemKey(v)}
+              src={v.src}
+              poster={v.poster}
+              playsInline
+              autoPlay
+              controls
+              preload="metadata"
+              onPlay={onVideoStart}
+              onEnded={onVideoEnd}
+            />
+          ) : (
           <iframe
-            key={v.youtube}
+            key={itemKey(v)}
             ref={iframeRef}
             src={playerSrc(v.youtube, window.location.origin)}
             title={v.title}
@@ -193,6 +230,7 @@ export function VideoPlayer({ videos, index, onClose }) {
             allowFullScreen
             referrerPolicy="strict-origin-when-cross-origin"
           />
+          )}
         </div>
       </div>
 
@@ -212,7 +250,7 @@ export function VideoPlayer({ videos, index, onClose }) {
           trop petites. */}
       <div className="vp__rail" aria-hidden="true">
         {videos.map((x, k) => (
-          <span key={x.youtube} className={k === cur ? 'is-current' : undefined} />
+          <span key={itemKey(x)} className={k === cur ? 'is-current' : undefined} />
         ))}
       </div>
 

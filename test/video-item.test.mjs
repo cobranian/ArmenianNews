@@ -1,0 +1,44 @@
+// Garde : le lecteur plein écran lit deux sortes de vidéos (plan 3 de « L'actualité en vidéo ») — un Short YouTube
+// (Culture) ou un MP4 hébergé sur R2 (actualité), dans une même liste. src/videoItem.js est plat : lu depuis Node.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { itemKey, itemKind, track } from '../src/videoItem.js'
+
+const short = { slug: 'alphabet', youtube: 'qixjDSmLxfE', title: 'Alphabet' }
+const mp4 = { id: '2026-12-02/a-fr', src: 'https://pub-x.r2.dev/actu/2026-12-02/a-fr.mp4', poster: 'https://pub-x.r2.dev/actu/2026-12-02/a-fr.jpg', title: 'A', lang: 'fr' }
+
+test('itemKind : youtube, mp4 en https, sinon null', () => {
+  assert.equal(itemKind(short), 'youtube')
+  assert.equal(itemKind(mp4), 'mp4')
+  assert.equal(itemKind({ ...mp4, src: 'http://pub-x.r2.dev/a.mp4' }), null)
+  assert.equal(itemKind({ ...mp4, src: 'https://pub-x.r2.dev/a.webm' }), null)
+  assert.equal(itemKind({}), null)
+  assert.equal(itemKind(null), null)
+})
+
+test('itemKey : identifiant YouTube ou id du manifeste', () => {
+  assert.equal(itemKey(short), 'qixjDSmLxfE')
+  assert.equal(itemKey(mp4), '2026-12-02/a-fr')
+})
+
+test('track : événement GA4 si gtag existe, jamais d’exception sinon', () => {
+  const calls = []
+  globalThis.window = { gtag: (...a) => calls.push(a) }
+  track('video_start', mp4)
+  assert.deepEqual(calls, [['event', 'video_start', { video_kind: 'mp4', video_id: '2026-12-02/a-fr', lang: 'fr' }]])
+  globalThis.window = {}
+  assert.doesNotThrow(() => track('video_complete', short))
+  globalThis.window = { gtag: () => { throw new Error('bloqué') } }
+  assert.doesNotThrow(() => track('video_chain', short))
+  delete globalThis.window
+  assert.doesNotThrow(() => track('video_start', short))
+})
+
+test('VideoPlayer : lit un MP4 en <video playsInline>, clés par itemKey, mesure les lectures', () => {
+  const src = readFileSync(new URL('../src/components/VideoPlayer.jsx', import.meta.url), 'utf8')
+  assert.match(src, /<video[\s\S]*playsInline/)
+  assert.match(src, /onEnded=/)
+  assert.doesNotMatch(src, /key=\{(v|x)\.youtube\}/)
+  for (const e of ['video_start', 'video_complete', 'video_chain']) assert.match(src, new RegExp(e))
+})

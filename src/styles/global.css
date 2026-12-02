@@ -5906,7 +5906,8 @@ html:lang(hy) .rubricbar__list li::before {
   overflow: hidden;
   background: #000;
 }
-.vp__frame iframe {
+.vp__frame iframe,
+.vp__frame video {
   position: absolute;
   inset: 0;
   width: 100%;
