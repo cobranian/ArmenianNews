@@ -14,7 +14,7 @@ import { pickUne } from './newsFeed.js'
 import { UneGrid } from './components/UneGrid.jsx'
 import { UpdatedStamp } from './components/UpdatedStamp.jsx'
 import { CultureCases } from './components/CultureCases.jsx'
-import { pickCultureCases } from './cultureCases.js'
+import { CULTURE_STRIP, pickCultureCases } from './cultureCases.js'
 import { VideoStrip } from './components/VideoStrip.jsx'
 import { BriefLead } from './components/BriefLead.jsx'
 import { contentLang } from './newsLangs.js'
@@ -84,7 +84,7 @@ export default function App() {
           <VideoStrip id="actu-videos" titleKey="actu.videoTitle" videos={ACTU[lang] ?? []} />
           {/* de/it lisent le fil français : leur brève passe en tête. */}
           {contentLang(lang) !== lang && <BriefLead />}
-          <VideoStrip videos={VIDEOS[lang] ?? []} />
+          <VideoStrip videos={(VIDEOS[lang] ?? []).slice(0, CULTURE_STRIP)} />
           <Agenda />
           <SocialSection />
           <CultureCases items={pickCultureCases(TEASER[lang] ?? [], VIDEOS[lang] ?? [])} />

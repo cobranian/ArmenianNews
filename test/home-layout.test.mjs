@@ -17,7 +17,7 @@ const home = app.slice(app.indexOf("view === 'news'"))
 // Vague 2 des retouches (28 nov.) : les vidéos remontent sous la brève, les
 // cases Culture descendent tout en bas, juste avant le pied de page.
 test('l’accueil monte, dans l’ordre, la une, l’actualité en vidéo, la brève, la culture en vidéo, l’agenda, les réseaux, la Culture', () => {
-  const tags = ['<UneGrid', 'titleKey="actu.videoTitle"', '<BriefLead', '<VideoStrip videos={VIDEOS', '<Agenda />', '<SocialSection />', '<CultureCases']
+  const tags = ['<UneGrid', 'titleKey="actu.videoTitle"', '<BriefLead', '<VideoStrip videos={(VIDEOS', '<Agenda />', '<SocialSection />', '<CultureCases']
   const pos = tags.map((s) => home.indexOf(s))
   for (const [i, p] of pos.entries()) assert.ok(p > 0, `absent : ${tags[i]}`)
   assert.deepEqual([...pos].sort((a, b) => a - b), pos)
@@ -87,7 +87,7 @@ test('/radio/ garde son lecteur', () => {
 
 test('les cases Culture : quatre articles hors des cinq premières vidéos, lien vers l’index', () => {
   assert.match(home, /<CultureCases items=\{pickCultureCases\(TEASER\[lang\] \?\? \[\], VIDEOS\[lang\] \?\? \[\]\)\} \/>/)
-  assert.match(app, /import \{ pickCultureCases \} from '\.\/cultureCases\.js'/)
+  assert.match(app, /import \{ CULTURE_STRIP, pickCultureCases \} from '\.\/cultureCases\.js'/)
   // Les cases ferment l'accueil : rien entre elles et la fin de <main>.
   assert.match(home, /<CultureCases[^\n]*\/>\s*<\/main>/)
   const cc = lire('../src/components/CultureCases.jsx')
