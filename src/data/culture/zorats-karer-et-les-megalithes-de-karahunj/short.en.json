@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Zorats Karer",
+      "title": "80 Perforated Stones",
+      "text": "At the top of 80 megaliths, regular conical holes were bored through the basalt rock.",
+      "spoken": "At the top of 80 megaliths, regular holes pierce the basalt.",
+      "big": false
+    },
+    {
+      "eyebrow": "Sisian Plateau",
+      "title": "223",
+      "text": "Researchers documented 223 standing stones weighing up to 8.5 to 10 tons.",
+      "spoken": "Researchers documented 223 stones weighing up to 10 tons.",
+      "big": true
+    },
+    {
+      "eyebrow": "Megalithic Architecture",
+      "title": "The Central Circle",
+      "text": "A central circle of 40 stones surrounds ruins with proportions close to the temple of Garni.",
+      "spoken": "A circle of 40 stones echoes the proportions of Garni temple.",
+      "big": false
+    },
+    {
+      "eyebrow": "Armenian Tradition",
+      "title": "The Voice of the Stones",
+      "text": "The name Karahunj evokes speaking stones, recalling the wind whistling through the cavities.",
+      "spoken": "Karahunj evokes the voice of the stones as the wind blows.",
+      "big": false
+    },
+    {
+      "eyebrow": "Astronomical Theory",
+      "title": "7,500 Years",
+      "text": "For Paris Herouni, the site dates back more than 7,500 years as an observatory of sun and moon.",
+      "spoken": "Paris Herouni saw it as an observatory over 7,500 years old.",
+      "big": true
+    },
+    {
+      "eyebrow": "Scientific Debate",
+      "title": "4,000 Years",
+      "text": "Archaeologist Ashot Piliposyan sees a vast necropolis dated to around 4,000 years ago.",
+      "spoken": "Archaeology sees a huge necropolis about 4,000 years old.",
+      "big": true
+    },
+    {
+      "eyebrow": "Syunik's Heritage",
+      "title": "Eternal Memory",
+      "text": "Celestial observatory or ancestral necropolis, Zorats Karer remains an invaluable landmark.",
+      "spoken": "Observatory or necropolis, Zorats Karer keeps its full mystery.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Zorats Karer",
+  "ytTitle": "Zorats Karer: Armenia's Stonehenge and the Mystery of Its Perforated Stones",
+  "ytLead": "Perched at an altitude of 1,770 meters in Syunik, Zorats Karer brings together over two hundred standing megaliths. Between ancient astronomical observatory and monumental necropolis, the site fascinates with its perforated stones.",
+  "sourceHash": "b742f9b52366c6108f2ebd154b1b65bf88b96411ae7b6a26acd091b9d134f7aa",
+  "model": "gemini-flash-latest"
+}

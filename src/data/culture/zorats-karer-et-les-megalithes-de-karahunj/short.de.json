@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Zorats Karer",
+      "title": "80 durchbohrte Steine",
+      "text": "Im oberen Teil von 80 Megalithen wurden regelmässige Öffnungen durch den Basalt gebohrt.",
+      "spoken": "In 80 Megalithen wurden regelmässige Löcher durch den Basalt gebohrt.",
+      "big": false
+    },
+    {
+      "eyebrow": "Hochebene von Sisian",
+      "title": "223",
+      "text": "Forscher erfassten 223 aufrecht stehende Steine, die bis zu 8,5 oder 10 Tonnen wiegen können.",
+      "spoken": "Forscher erfassten 223 Steine, die bis zu 10 Tonnen wiegen.",
+      "big": true
+    },
+    {
+      "eyebrow": "Megalitharchitektur",
+      "title": "Der zentrale Kreis",
+      "text": "Ein zentraler Kreis aus 40 Steinen birgt eine Struktur, deren Proportionen an den Tempel von Garni erinnern.",
+      "spoken": "Ein Kreis aus 40 Steinen erinnert an den Tempel von Garni.",
+      "big": false
+    },
+    {
+      "eyebrow": "Armenische Überlieferung",
+      "title": "Die Stimme der Steine",
+      "text": "Der Name Karahunj verbindet Stein und Stimme und erinnert an den Wind, der durch die Hohlräume streicht.",
+      "spoken": "Karahunj erinnert an die Stimme der Steine im pfeifenden Wind.",
+      "big": false
+    },
+    {
+      "eyebrow": "Astronomische Spur",
+      "title": "7500 Jahre",
+      "text": "Für Paris Heruni war die über 7500 Jahre alte Stätte ein Observatorium zur Beobachtung von Sonne und Mond.",
+      "spoken": "Paris Heruni sah darin ein über 7500 Jahre altes Observatorium.",
+      "big": true
+    },
+    {
+      "eyebrow": "Wissenschaftliche Debatte",
+      "title": "4000 Jahre",
+      "text": "Der Archäologe Aschot Piliposjan datiert die Anlage auf rund 4000 Jahre und deutet sie als Nekropole.",
+      "spoken": "Die Archäologie sieht darin eine rund 4000 Jahre alte Nekropole.",
+      "big": true
+    },
+    {
+      "eyebrow": "Erbe von Sjunik",
+      "title": "Ewiges Gedächtnis",
+      "text": "Ob Gestirnsobservatorium oder Nekropole: Das Heiligtum von Zorakarer bleibt ein unschätzbares Zeugnis.",
+      "spoken": "Ob Observatorium oder Nekropole: Zorakarer hütet sein Geheimnis.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Zorakarer",
+  "ytTitle": "Zorakarer: Das armenische Stonehenge und das Rätsel der Lochsteine",
+  "ytLead": "Auf 1770 Metern Höhe in Sjunik vereint Zorakarer über zweihundert Megalithen. Zwischen uraltem Observatorium und monumentaler Nekropole fasziniert die Stätte durch ihre durchbohrten Steine.",
+  "sourceHash": "b742f9b52366c6108f2ebd154b1b65bf88b96411ae7b6a26acd091b9d134f7aa",
+  "model": "gemini-flash-latest"
+}
