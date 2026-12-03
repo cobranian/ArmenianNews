@@ -1107,7 +1107,7 @@
     "geminiAt": "2026-12-02T14:31:15.389Z"
   },
   "https://armenpress.am/fr/article/1267156": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/fr/article/1267156",
     "lang": "fr",
@@ -1116,7 +1116,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/02/jq20WNmGOfoxr9T7GXovvTTgws9VYnem1ECuC1od.webp",
     "rubric": "armenie",
     "date": "2026-12-02T08:09:00.000Z",
-    "checkedAt": "2026-12-03T10:31:54.529Z"
+    "checkedAt": "2026-12-03T11:55:01.337Z"
   },
   "https://armenpress.am/fr/article/1267163": {
     "attempts": 1,
@@ -3777,6 +3777,17 @@
     "checkedAt": "2026-12-03T01:30:26.708Z",
     "hash": "e9fe02682bde",
     "lastCallAt": "2026-12-03T01:30:26.708Z"
+  },
+  "https://civilnet.am/hy/news/1015767": {
+    "url": "https://civilnet.am/hy/news/1015767",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "Փոքր պետությունները՝ մեծ տերությունների մրցակցության պայմաններում. Հնդկական օվկիանոսի փորձը",
+    "image": "https://civilnet.am/storage/media/26/12/02/vXqACni42JekqFw2.webp",
+    "rubric": "monde",
+    "date": "2026-12-02T19:49:54.000Z",
+    "checkedAt": "2026-12-03T11:55:01.337Z",
+    "stub": true
   },
   "https://civilnet.am/ru/news/1015758": {
     "attempts": 1,
