@@ -10,7 +10,12 @@
 // Module PLAT, sans React : test/culture-cases.test.mjs l'importe depuis Node.
 // Pure et déterministe (données du build seulement) : le prérendu et le
 // premier rendu client donnent la même sélection, aucun écart d'hydratation.
-export function pickCultureCases(articles, videos, n = 4, skip = 5) {
+//
+// Depuis le 3 déc. 2026 (décision de Nareg), la bande garde les CULTURE_STRIP
+// dernières vidéos et les cases prennent la suite : un nouvel article pousse
+// le plus ancien de la bande vers les cases, sans intervention.
+export const CULTURE_STRIP = 10
+export function pickCultureCases(articles, videos, n = 4, skip = CULTURE_STRIP) {
   const shown = new Set((videos ?? []).slice(0, skip).map((v) => v.slug))
   // Tri stable par date décroissante : à date égale, l'ordre reçu.
   const byDate = (articles ?? [])

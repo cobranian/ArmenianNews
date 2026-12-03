@@ -1,0 +1,54 @@
+{
+  "lang": "fr",
+  "scenes": [
+    {
+      "spoken": "En Arménie, 233,494 citoyens ont le droit de voter dans 317 bureaux de vote répartis dans 12 municipalités.",
+      "eyebrow": "Élections locales",
+      "title": "233,494 électeurs attendus aux urnes",
+      "labels": [
+        "Électeurs inscrits"
+      ]
+    },
+    {
+      "spoken": "Les disparités sont marquées entre les localités d'Achtarak et de Metsadsor.",
+      "eyebrow": "Participation locale",
+      "title": "Achtarak et Metsadsor",
+      "labels": []
+    },
+    {
+      "spoken": "Achtarak compte le plus grand nombre d'électeurs avec 49,000 inscrits, tandis que Metsadsor en compte le moins avec 73.",
+      "eyebrow": "Électeurs par commune",
+      "title": "Le grand écart du nombre d'inscrits",
+      "labels": [
+        "Achtarak",
+        "Metsadsor"
+      ]
+    },
+    {
+      "spoken": "Tous les 317 bureaux de vote fonctionnent de 08:00 à 20:00 avant le début du dépouillement des votes.",
+      "eyebrow": "Horaires du scrutin",
+      "title": "317 bureaux ouverts de 08:00 à 20:00",
+      "labels": [
+        "Bureaux de vote"
+      ]
+    },
+    {
+      "spoken": "À Spitak, Sevan et Kapan, les électeurs votent au système proportionnel, tandis qu'Arevut et Metsadsor utilisent le système majoritaire.",
+      "eyebrow": "Modes de scrutin",
+      "title": "Le vote dans les municipalités",
+      "labels": []
+    },
+    {
+      "spoken": "Le vote se déroule selon le système proportionnel dans 10 municipalités, dont Spitak, Sevan, Amasia, Ashotsk, Kapan, Baghramyan, Metsamor, Aparan, Achtarak et Noyemberian.",
+      "eyebrow": "Système électoral",
+      "title": "10 municipalités à la proportionnelle",
+      "labels": [
+        "Communes à la proportionnelle"
+      ]
+    }
+  ],
+  "outro": {
+    "spoken": "Dans la province d'Aragatsotn, les élections se tiennent au système majoritaire à Arevut et Metsadsor.",
+    "kicker": "Élections municipales en Arménie"
+  }
+}

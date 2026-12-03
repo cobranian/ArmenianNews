@@ -1,8 +1,9 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useI18n } from '../i18n.jsx'
 import { listen, playerSrc } from '../ytBridge.js'
-import { videoKeyAction, windowVideoSession } from '../videoSession.js'
+import { fullscreenMode, toggleFullscreen, videoKeyAction, windowVideoSession } from '../videoSession.js'
+import { appleTouch, itemKey, itemKind, track, visitGate } from '../videoItem.js'
 
 // Le lecteur plein écran de « La culture en vidéo » (spec 2026-11-28, § 6),
 // sur le modèle de Lightbox.jsx : un calque en portail sur <body>, la page
@@ -26,6 +27,12 @@ import { videoKeyAction, windowVideoSession } from '../videoSession.js'
 // l'ouverture, `radio:unduck` à la fermeture, une fois chacun ; une entrée
 // d'historique pour que le bouton Retour du téléphone ferme le calque.
 //
+// Deux sortes d'entrées (src/videoItem.js) : un Short YouTube (iframe et pont)
+// ou un MP4 de « L'actualité en vidéo » (plan 3), lu par un <video playsInline>
+// — sans playsInline l'iPhone passe en plein écran natif et l'enchaînement
+// casse. La lecture part du clic sur la carte, donc le son est permis.
+// Mesure GA4 : video_start, video_complete, video_chain (src/videoItem.js).
+//
 // Rendu seulement après un clic (jamais au prérendu) : rien ici ne touche
 // l'hydratation.
 const SWIPE_PX = 50
@@ -47,7 +54,52 @@ export function VideoPlayer({ videos, index, onClose }) {
   }, [onClose])
   const [session] = useState(() => windowVideoSession(() => onCloseRef.current()))
 
+  // Plein écran : le calque entier (ordinateur, Android, iPad), sinon la vidéo native (iPhone, MP4 seulement).
+  // L'état suit fullscreenchange : Échap ou le geste du système en sortent sans passer par le bouton.
+  const [fs, setFs] = useState({ on: false, can: false })
+  const readFs = useCallback(() => {
+    const mode = fullscreenMode({ doc: document, dialog: dialogRef.current, video: videoRef.current })
+    setFs({ on: mode === 'exit', can: mode !== null })
+  }, [])
+  useEffect(() => {
+    document.addEventListener('fullscreenchange', readFs)
+    document.addEventListener('webkitfullscreenchange', readFs)
+    return () => {
+      document.removeEventListener('fullscreenchange', readFs)
+      document.removeEventListener('webkitfullscreenchange', readFs)
+      // Fermé en plein écran : la page ne doit pas y rester.
+      if (document.fullscreenElement) document.exitFullscreen?.().catch?.(() => {})
+    }
+  }, [readFs])
+  const onFullscreen = () => toggleFullscreen({ doc: document, dialog: dialogRef.current, video: videoRef.current })
+
   const go = useCallback((d) => setCur((i) => Math.min(Math.max(i + d, 0), n - 1)), [n])
+
+  // Début et fin d'une vidéo, quelle que soit sa sorte, UNE fois par passage
+  // (src/videoItem.js, visitGate) : à la fin, mesure puis la suivante (la
+  // dernière reste à l'écran).
+  const [gate] = useState(visitGate)
+  const videoRef = useRef(null)
+  // Chaque changement de vidéo ouvre un passage, et un MP4 est lancé par
+  // play() : au premier rendu, cet effet tourne encore dans le geste du clic
+  // sur la carte (iPhone : son permis) ; ensuite c'est le MÊME élément
+  // <video>, dont la permission survit à l'enchaînement.
+  useLayoutEffect(() => {
+    gate.enter(cur)
+    const el = videoRef.current
+    if (el) el.play()?.catch(() => {})
+  }, [cur, gate])
+  // La sorte de la vidéo courante décide du moyen sur iPhone (MP4 : oui, Short : non).
+  useLayoutEffect(readFs, [cur, readFs])
+  const onVideoEnd = useCallback(() => {
+    if (!gate.once('end')) return
+    track('video_complete', videos[cur])
+    if (cur < n - 1) track('video_chain', videos[cur + 1])
+    go(1)
+  }, [cur, n, videos, go, gate])
+  const onVideoStart = useCallback(() => {
+    if (gate.once('start')) track('video_start', videos[cur])
+  }, [cur, videos, gate])
 
   // Ouverture : radio baissée, entrée d'historique, défilement de la page
   // bloqué, focus sur la croix. Le bouton Retour ferme (popstate, routé par
@@ -70,7 +122,7 @@ export function VideoPlayer({ videos, index, onClose }) {
   const focusables = useCallback(() => {
     const root = dialogRef.current
     if (!root) return []
-    return [...root.querySelectorAll('button, iframe')].filter((el) => !el.disabled && el.getClientRects().length > 0)
+    return [...root.querySelectorAll('button, iframe, video')].filter((el) => !el.disabled && el.getClientRects().length > 0)
   }, [])
 
   useEffect(() => {
@@ -123,13 +175,11 @@ export function VideoPlayer({ videos, index, onClose }) {
   useEffect(() => {
     const el = iframeRef.current
     if (!el) return
-    let ended = false
     return listen(el, (state) => {
-      if (state !== 0 || ended) return
-      ended = true
-      go(1)
+      if (state === 1) onVideoStart()
+      if (state === 0) onVideoEnd()
     })
-  }, [cur, go])
+  }, [cur, onVideoStart, onVideoEnd])
 
   const onTouchStart = (e) => {
     const p = e.touches[0]
@@ -165,6 +215,13 @@ export function VideoPlayer({ videos, index, onClose }) {
             {counter}
           </p>
         </div>
+        {fs.can && (
+          <button className="vp__close vp__fs" type="button" onClick={onFullscreen} aria-label={t(fs.on ? 'video.fullscreenExit' : 'video.fullscreen')} aria-pressed={fs.on}>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d={fs.on ? 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5' : 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'} />
+            </svg>
+          </button>
+        )}
         <button className="vp__close" type="button" ref={closeRef} onClick={() => session.close()} aria-label={t('lb.close')}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M6 6l12 12M18 6L6 18" />
@@ -184,15 +241,29 @@ export function VideoPlayer({ videos, index, onClose }) {
 
       <div className="vp__stage">
         <div className="vp__frame">
+          {itemKind(v) === 'mp4' ? (
+            <video
+              key="mp4"
+              ref={videoRef}
+              src={v.src}
+              poster={v.poster}
+              playsInline
+              controls
+              preload="metadata"
+              onPlay={onVideoStart}
+              onEnded={onVideoEnd}
+            />
+          ) : (
           <iframe
-            key={v.youtube}
+            key={itemKey(v)}
             ref={iframeRef}
-            src={playerSrc(v.youtube, window.location.origin)}
+            src={playerSrc(v.youtube, window.location.origin, { muted: appleTouch(navigator) })}
             title={v.title}
             allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
             allowFullScreen
             referrerPolicy="strict-origin-when-cross-origin"
           />
+          )}
         </div>
       </div>
 
@@ -212,7 +283,7 @@ export function VideoPlayer({ videos, index, onClose }) {
           trop petites. */}
       <div className="vp__rail" aria-hidden="true">
         {videos.map((x, k) => (
-          <span key={x.youtube} className={k === cur ? 'is-current' : undefined} />
+          <span key={itemKey(x)} className={k === cur ? 'is-current' : undefined} />
         ))}
       </div>
 

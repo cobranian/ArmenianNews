@@ -7,13 +7,14 @@ import { viewFromPath } from '../sites.config.js'
 import { Nav } from './components/Nav.jsx'
 import TEASER from 'virtual:culture-teaser'
 import VIDEOS from 'virtual:culture-videos'
+import ACTU from 'virtual:actu-videos'
 import meta from './data/meta.json'
 import { articlesFor } from './newsSources.js'
 import { pickUne } from './newsFeed.js'
 import { UneGrid } from './components/UneGrid.jsx'
 import { UpdatedStamp } from './components/UpdatedStamp.jsx'
 import { CultureCases } from './components/CultureCases.jsx'
-import { pickCultureCases } from './cultureCases.js'
+import { CULTURE_STRIP, pickCultureCases } from './cultureCases.js'
 import { VideoStrip } from './components/VideoStrip.jsx'
 import { BriefLead } from './components/BriefLead.jsx'
 import { contentLang } from './newsLangs.js'
@@ -78,9 +79,12 @@ export default function App() {
               stamp={<UpdatedStamp iso={meta.generatedAt} />}
             />
           </div>
+          {/* L'actualité en vidéo (plan 3) : sous la une. Son lecteur ne lit que
+              les nouvelles, séparées de la Culture (décision de Nareg, 3 déc.). */}
+          <VideoStrip id="actu-videos" titleKey="actu.videoTitle" videos={ACTU[lang] ?? []} />
           {/* de/it lisent le fil français : leur brève passe en tête. */}
           {contentLang(lang) !== lang && <BriefLead />}
-          <VideoStrip videos={VIDEOS[lang] ?? []} />
+          <VideoStrip videos={(VIDEOS[lang] ?? []).slice(0, CULTURE_STRIP)} />
           <Agenda />
           <SocialSection />
           <CultureCases items={pickCultureCases(TEASER[lang] ?? [], VIDEOS[lang] ?? [])} />

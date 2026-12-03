@@ -5,6 +5,7 @@ import { Banner } from "./channel/Banner";
 import { ErebuniRome, erebuniRomeDuration } from "./erebuni-rome/ErebuniRome";
 import { SHORTS } from "./shorts/all";
 import { ShortVideo, shortDuration } from "./shorts/ShortVideo";
+import { ACTU_DEFAULT, ActuSujet, calculateActuMetadata } from "./actu/ActuSujet";
 
 // Shorts : 1080×1920, 30 i/s. Une composition par langue — le .ch publie en
 // français, allemand et italien, le .org en anglais, arménien, russe et espagnol.
@@ -76,6 +77,21 @@ export const RemotionRoot: React.FC = () => (
           />
         )),
       )}
+    </Folder>
+    {/* L'actualité en vidéo : un sujet par rendu, piloté par son dossier sous public/
+        (props.dir). Coordonnées du prototype (1080×1920) ; le rendu passe --scale=0.6667
+        pour sortir en 720×1280. La durée vient des mots (calculateMetadata). */}
+    <Folder name="Actu">
+      <Composition
+        id="ActuSujet"
+        component={ActuSujet}
+        defaultProps={ACTU_DEFAULT}
+        calculateMetadata={calculateActuMetadata}
+        durationInFrames={300}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
     </Folder>
     <Folder name="Chaine">
       <Still

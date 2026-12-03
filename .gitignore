@@ -13,3 +13,12 @@ dist
 
 # worktrees isolés créés pour l'exécution des plans
 .claude/worktrees/
+
+video/public/actu-data/
+video/out/
+
+# Banque de fonds de l actualite en video : candidats, choix et depense restent locaux.
+video/backdrops/candidates/
+video/backdrops/choices.json
+video/backdrops/spend.json
+video/public/actu-backdrops/

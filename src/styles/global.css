@@ -5875,6 +5875,10 @@ html:lang(hy) .rubricbar__list li::before {
   color: #f6efe0;
   cursor: pointer;
 }
+/* Plein écran puis croix : une paire, plus serrée que l'écart titre-boutons. */
+.vp__fs + .vp__close {
+  margin-left: -8px;
+}
 .vp__close svg {
   width: 20px;
   height: 20px;
@@ -5906,7 +5910,8 @@ html:lang(hy) .rubricbar__list li::before {
   overflow: hidden;
   background: #000;
 }
-.vp__frame iframe {
+.vp__frame iframe,
+.vp__frame video {
   position: absolute;
   inset: 0;
   width: 100%;

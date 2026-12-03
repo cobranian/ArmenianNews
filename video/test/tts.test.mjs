@@ -107,3 +107,16 @@ test('synthesize : échecs sur les deux modèles → rejet', async () => {
   assert.equal(f.calls.filter((m) => m === PRIMARY).length, 3)
   assert.equal(f.calls.filter((m) => m === FALLBACK).length, 3)
 })
+
+test('requestBody : style optionnel, défaut = style historique des Shorts', () => {
+  const b = requestBody({ text: 'x', voice: 'Kore', model: PRIMARY, style: 'X' })
+  assert.equal(b.input[0].content[0].annotations[0].style, 'X')
+  assert.equal(requestBody({ text: 'x', voice: 'Kore', model: PRIMARY }).input[0].content[0].annotations[0].style, STYLE)
+})
+
+test('synthesize : le style est transmis au corps de la requête', async () => {
+  let sent
+  const f = async (u, init) => { sent = JSON.parse(init.body); return okRes() }
+  await synthesize({ text: 'x', voice: 'Kore', fetch: f, sleep: noSleep, apiKey: 'k', style: 'S' })
+  assert.equal(sent.input[0].content[0].annotations[0].style, 'S')
+})

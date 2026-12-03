@@ -7,17 +7,30 @@
 // d'hydratation possible.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { pickCultureCases } from '../src/cultureCases.js'
+import { readFileSync } from 'node:fs'
+import { CULTURE_STRIP, pickCultureCases } from '../src/cultureCases.js'
 
 const art = (slug, date) => ({ slug, date, title: slug })
 const vid = (slug) => ({ slug, youtube: `y-${slug}` })
 const slugs = (xs) => xs.map((x) => x.slug)
 
-test('les cinq premières vidéos sont sautées, les quatre plus récents restants retenus', () => {
-  const articles = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'].map((s, k) => art(s, `2026-11-${String(20 - k).padStart(2, '0')}`))
-  const videos = ['a', 'b', 'c', 'd', 'e', 'f'].map(vid)
-  // f a une vidéo, mais en 6e position : invisible sur ordinateur, gardé.
-  assert.deepEqual(slugs(pickCultureCases(articles, videos)), ['f', 'g', 'h', 'i'])
+// Décision de Nareg (3 déc.) : la bande garde les 10 dernières vidéos ; les cases prennent automatiquement la suite
+// (les quatre articles les plus récents qui ne sont pas dans la bande) — chaque nouvel article décale le tout.
+test('la bande garde 10 vidéos ; les cases prennent les quatre articles suivants', () => {
+  assert.equal(CULTURE_STRIP, 10)
+  const letters = 'abcdefghijklmn'.split('')
+  const articles = letters.map((s, k) => art(s, `2026-11-${String(28 - k).padStart(2, '0')}`))
+  const videos = letters.slice(0, 11).map(vid)
+  // k a une vidéo, mais en 11e position : hors de la bande, donc dans les cases.
+  assert.deepEqual(slugs(pickCultureCases(articles, videos)), ['k', 'l', 'm', 'n'])
+  // Un nouvel article (et sa vidéo) en tête : tout se décale d'un cran.
+  const plus = [art('nouveau', '2026-11-30'), ...articles]
+  assert.deepEqual(slugs(pickCultureCases(plus, [vid('nouveau'), ...videos])), ['j', 'k', 'l', 'm'])
+})
+
+test('App : la bande Culture montre CULTURE_STRIP vidéos', () => {
+  const app = readFileSync(new URL('../src/App.jsx', import.meta.url), 'utf8')
+  assert.ok(app.includes('<VideoStrip videos={(VIDEOS[lang] ?? []).slice(0, CULTURE_STRIP)} />'))
 })
 
 test('ordre : la date de l’article, pas l’ordre reçu', () => {

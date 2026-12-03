@@ -338,3 +338,30 @@ test('câblage : le module virtuel, l’accueil, le portail et la CSP', () => {
   // Pas de script tiers : script-src ne l'ouvre pas.
   assert.doesNotMatch(player + readFileSync(new URL('../src/ytBridge.js', import.meta.url), 'utf8'), /youtube\.com\/iframe_api|createElement\(['"]script/)
 })
+
+// Plein écran (3 déc. 2026) : le calque entier quand le navigateur sait le faire, la vidéo native sur iPhone
+// (MP4 seulement), aucun bouton sinon ; un second appui sort.
+test('fullscreenMode : calque, vidéo native, sortie, ou rien', async () => {
+  const { fullscreenMode, toggleFullscreen } = await import('../src/videoSession.js')
+  const dialog = { requestFullscreen: () => Promise.resolve() }
+  const iosVideo = { webkitEnterFullscreen() {} }
+  assert.equal(fullscreenMode({ doc: {}, dialog, video: null }), 'element')
+  assert.equal(fullscreenMode({ doc: {}, dialog: {}, video: iosVideo }), 'video', 'iPhone : la vidéo native')
+  assert.equal(fullscreenMode({ doc: {}, dialog: {}, video: null }), null, 'iPhone + Short YouTube : pas de bouton')
+  assert.equal(fullscreenMode({ doc: { fullscreenElement: dialog }, dialog, video: null }), 'exit')
+  let calls = 0
+  await toggleFullscreen({ doc: {}, dialog: { requestFullscreen: () => { calls++; return Promise.reject(new Error('geste')) } } })
+  assert.equal(calls, 1, 'un refus du navigateur reste sans suite')
+  let exited = false
+  await toggleFullscreen({ doc: { fullscreenElement: {}, exitFullscreen: () => { exited = true; return Promise.resolve() } }, dialog })
+  assert.ok(exited)
+})
+
+test('lecteur : bouton plein écran branché, libellés dans les sept langues', () => {
+  const src = readFileSync(new URL('../src/components/VideoPlayer.jsx', import.meta.url), 'utf8')
+  assert.match(src, /toggleFullscreen/)
+  assert.match(src, /fullscreenchange/)
+  const i18n = readFileSync(new URL('../src/i18n.jsx', import.meta.url), 'utf8')
+  assert.equal(i18n.match(/'video\.fullscreen':/g)?.length, 7)
+  assert.equal(i18n.match(/'video\.fullscreenExit':/g)?.length, 7)
+})

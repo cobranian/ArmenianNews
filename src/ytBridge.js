@@ -18,8 +18,11 @@ export const YT_ORIGIN = 'https://www.youtube-nocookie.com'
 // lecteur poste ses messages vers cette page ; l'iframe doit en outre partir
 // avec referrerpolicy="strict-origin-when-cross-origin" (sans référent,
 // YouTube répond « Erreur 153 », constaté sur la maquette).
-export function playerSrc(id, origin) {
-  return `${YT_ORIGIN}/embed/${id}?autoplay=1&playsinline=1&enablejsapi=1&rel=0&origin=${encodeURIComponent(origin)}`
+// `muted` : démarrage muet (iPhone/iPad, où Safari refuse la lecture AVEC son
+// d'une iframe sans un toucher dans le lecteur ; YouTube affiche alors son
+// bouton « réactiver le son »).
+export function playerSrc(id, origin, { muted = false } = {}) {
+  return `${YT_ORIGIN}/embed/${id}?autoplay=1${muted ? '&mute=1' : ''}&playsinline=1&enablejsapi=1&rel=0&origin=${encodeURIComponent(origin)}`
 }
 
 // Le lecteur peut ne pas être prêt au `load` de l'iframe : on répète

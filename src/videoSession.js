@@ -127,3 +127,30 @@ export function windowVideoSession(onClose) {
     shared: SHARED,
   })
 }
+
+// Plein écran du lecteur (demande de Nareg, 3 déc. 2026). Le CALQUE entier passe en plein écran, pas la vidéo :
+// les flèches, le compteur et l'enchaînement restent. L'iPhone n'a pas de plein écran d'élément (Fullscreen API
+// absente de Safari iOS, présente sur iPad) : il ne reste que le plein écran natif d'un <video>, sans flèches ni
+// enchaînement garanti ; un Short YouTube y garde le bouton de son propre lecteur, et le nôtre est masqué.
+//   → 'exit' | 'element' | 'video' | null (null = aucun moyen : pas de bouton)
+export function fullscreenMode({ doc, dialog, video }) {
+  if (doc?.fullscreenElement || doc?.webkitFullscreenElement) return 'exit'
+  if (dialog && (dialog.requestFullscreen || dialog.webkitRequestFullscreen)) return 'element'
+  if (video?.webkitEnterFullscreen) return 'video'
+  return null
+}
+
+/** Applique fullscreenMode ; une promesse refusée (geste absent, iframe) est sans suite. */
+export function toggleFullscreen({ doc, dialog, video }) {
+  const quiet = (p) => p?.catch?.(() => {})
+  switch (fullscreenMode({ doc, dialog, video })) {
+    case 'exit':
+      return quiet(doc.exitFullscreen ? doc.exitFullscreen() : doc.webkitExitFullscreen?.())
+    case 'element':
+      return quiet(dialog.requestFullscreen ? dialog.requestFullscreen() : dialog.webkitRequestFullscreen())
+    case 'video':
+      return video.webkitEnterFullscreen()
+    default:
+      return undefined
+  }
+}

@@ -20,6 +20,7 @@
     "culture:backfill": "node --env-file-if-exists=.env scripts/culture-backfill.mjs",
     "culture:check": "node scripts/culture-check.mjs",
     "culture:status": "node scripts/culture-status.mjs",
+    "actu:edition": "node scripts/actu-edition.mjs",
     "scrape": "node --env-file-if-exists=.env scripts/scrape.mjs",
     "brief": "node scripts/brief.mjs",
     "ig-scrape": "node scripts/ig-scrape.mjs",
@@ -38,7 +39,9 @@
     "reels:add": "node scripts/reels-add.mjs",
     "jeux:sync": "node scripts/jeux-sync.mjs",
     "resumes:probe": "node scripts/article-resumes-probe.mjs",
-    "culture:short-images": "node scripts/culture-short-images.mjs"
+    "culture:short-images": "node scripts/culture-short-images.mjs",
+    "actu:publish": "node scripts/actu-publish.mjs",
+    "actu:langs": "node scripts/actu-langs.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
