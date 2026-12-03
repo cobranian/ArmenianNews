@@ -155,3 +155,15 @@ test('une adresse d’article qui n’est pas http(s) ne devient jamais un lien'
   assert.doesNotMatch(html, /javascript:/)
   assert.ok(articleHtml({ siteId: 'ch', lang: 'fr', article: { ...a, url: 'https://courrier.am/x' }, list: [a], cssHref: '/x.css' }).includes('href="https://courrier.am/x"'))
 })
+
+test('l’image d’en-tête est entière sur un fond flouté décoratif', () => {
+  // Un portrait était forcé à l'horizontale (cover + max-height) et coupé du
+  // front au nez (3 déc. 2026). Le fond flouté a la même URL : une requête.
+  const p = page('fr', U(10))
+  const m = p.html.match(
+    /<figure class="article__figure"><div class="article__frame"><img class="article__backdrop" src="([^"]+)" alt="" aria-hidden="true"[^>]*><img class="article__photo" src="([^"]+)"[^>]*><\/div><figcaption /,
+  )
+  assert.ok(m, 'figure attendue : cadre, fond décoratif, photo, légende')
+  assert.equal(m[1], m[2])
+  assert.ok(m[1].includes(encodeURIComponent('https://armenpress.am/storage/10.webp')))
+})
