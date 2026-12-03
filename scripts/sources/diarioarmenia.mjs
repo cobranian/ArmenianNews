@@ -1,6 +1,7 @@
 import * as cheerio from 'cheerio'
 import { fetchText } from '../lib/http.mjs'
 import { clean, safeUrl } from '../lib/util.mjs'
+import { wpImageUrl } from '../lib/wp-image.mjs'
 
 // Diario Armenia (diarioarmenia.org.ar) — le quotidien de la communauté arménienne
 // d'Argentine. WordPress sans Cloudflare (mesuré le 31 octobre 2026 : ~3 articles
@@ -50,9 +51,7 @@ export function imageMap(mediaJson) {
   const map = new Map()
   if (!Array.isArray(list)) return map
   for (const m of list) {
-    const sizes = m.media_details?.sizes || {}
-    const pick = sizes.medium_large || sizes.large || sizes.medium
-    const url = safeUrl(clean(pick?.source_url || m.source_url))
+    const url = safeUrl(clean(wpImageUrl(m)))
     if (m.id && url) map.set(m.id, url)
   }
   return map

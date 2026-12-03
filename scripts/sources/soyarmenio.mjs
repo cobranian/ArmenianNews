@@ -1,6 +1,7 @@
 import * as cheerio from 'cheerio'
 import { fetchText } from '../lib/http.mjs'
 import { clean, safeUrl } from '../lib/util.mjs'
+import { wpImageUrl } from '../lib/wp-image.mjs'
 
 // Soy Armenio (soyarmenio.com) — le quotidien en espagnol de la diaspora
 // d'Amérique latine. Un WordPress derrière Cloudflare, mais notre UA (qui ne se
@@ -31,15 +32,13 @@ function decodeEntities(html) {
   return clean(cheerio.load(`<x>${html || ''}</x>`)('x').text())
 }
 
-// id de média → URL d'image (medium_large de préférence, sinon l'original).
+// id de média → URL d'image (wpImageUrl : medium_large, large, sinon l'original).
 function imageMap(mediaJson) {
   const list = JSON.parse(mediaJson)
   const map = new Map()
   if (!Array.isArray(list)) return map
   for (const m of list) {
-    const sizes = m.media_details?.sizes || {}
-    const pick = sizes.medium_large || sizes.large || sizes.medium
-    const url = safeUrl(clean(pick?.source_url || m.source_url))
+    const url = safeUrl(clean(wpImageUrl(m)))
     if (m.id && url) map.set(m.id, url)
   }
   return map

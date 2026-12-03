@@ -1,6 +1,7 @@
 import * as cheerio from 'cheerio'
 import { fetchText } from '../lib/http.mjs'
 import { clean, safeUrl } from '../lib/util.mjs'
+import { wpImageUrl } from '../lib/wp-image.mjs'
 
 // Nouvelles d'Arménie (armenews.com) is a French WordPress site, so we pull each
 // rubric's latest posts through the REST API — picture-ready via _embed — exactly
@@ -26,9 +27,7 @@ function decodeEntities(html) {
 function embeddedImage(p) {
   const media = p._embedded?.['wp:featuredmedia']?.[0]
   if (!media) return null
-  const sizes = media.media_details?.sizes || {}
-  const pick = sizes.medium_large || sizes.large || sizes.medium
-  return safeUrl(clean(pick?.source_url || media.source_url))
+  return safeUrl(clean(wpImageUrl(media)))
 }
 
 // WordPress REST posts → {title, url, date, image}.

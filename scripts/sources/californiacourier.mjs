@@ -2,6 +2,7 @@ import { rememberBody } from '../lib/article-bodies.mjs'
 import * as cheerio from 'cheerio'
 import { fetchText } from '../lib/http.mjs'
 import { clean, safeUrl } from '../lib/util.mjs'
+import { wpImageUrl } from '../lib/wp-image.mjs'
 
 // The California Courier (thecaliforniacourier.com) — the Glendale Armenian
 // weekly. One WordPress REST install, like oragark. Since 17 Oct 2026 it sits
@@ -40,9 +41,7 @@ function decodeEntities(html) {
 function embeddedImage(p) {
   const media = p._embedded?.['wp:featuredmedia']?.[0]
   if (!media) return null
-  const sizes = media.media_details?.sizes || {}
-  const pick = sizes.medium_large || sizes.large || sizes.medium
-  return safeUrl(clean(pick?.source_url || media.source_url))
+  return safeUrl(clean(wpImageUrl(media)))
 }
 
 // WordPress REST posts → {title, url, date, image}.
