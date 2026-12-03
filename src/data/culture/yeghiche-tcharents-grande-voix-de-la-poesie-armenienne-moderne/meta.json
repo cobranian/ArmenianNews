@@ -1,0 +1,180 @@
+{
+  "slug": "yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne",
+  "qid": "Q739413",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Yéghiché Tcharents",
+      "url": "https://fr.wikipedia.org/wiki/Y%C3%A9ghich%C3%A9_Tcharents",
+      "revision": 238671073,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Yeghishe Charents",
+      "url": "https://en.wikipedia.org/wiki/Yeghishe_Charents",
+      "revision": 1384734217,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Եղիշե Չարենց",
+      "url": "https://hy.wikipedia.org/wiki/%D4%B5%D5%B2%D5%AB%D5%B7%D5%A5_%D5%89%D5%A1%D6%80%D5%A5%D5%B6%D6%81",
+      "revision": 10989283,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Чаренц, Егише",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%80%D0%B5%D0%BD%D1%86%2C_%D0%95%D0%B3%D0%B8%D1%88%D0%B5",
+      "revision": 156112468,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "de",
+      "title": "Jeghische Tscharenz",
+      "url": "https://de.wikipedia.org/wiki/Jeghische_Tscharenz",
+      "revision": 258597671,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "it",
+      "title": "Yeghishe Charents",
+      "url": "https://it.wikipedia.org/wiki/Yeghishe_Charents",
+      "revision": 138147796,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "es",
+      "title": "Yeghishe Charents",
+      "url": "https://es.wikipedia.org/wiki/Yeghishe_Charents",
+      "revision": 172184411,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Yeghishe Charents Armenian poet.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Yeghishe_Charents_Armenian_poet.jpg/1920px-Yeghishe_Charents_Armenian_poet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2550,
+      "height": 3407,
+      "mime": "image/jpeg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yeghishe_Charents_Armenian_poet.jpg"
+    },
+    {
+      "file": "File:Yeghishe Charents bust 30.12.2017.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Yeghishe_Charents_bust_30.12.2017.jpg/1920px-Yeghishe_Charents_bust_30.12.2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3508,
+      "height": 3275,
+      "mime": "image/jpeg",
+      "author": "Armenak Margarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yeghishe_Charents_bust_30.12.2017.jpg"
+    },
+    {
+      "file": "File:Yeghishe Charent statue.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Yeghishe_Charent_statue.jpg/1920px-Yeghishe_Charent_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2824,
+      "height": 4893,
+      "mime": "image/jpeg",
+      "author": "Armenak Margarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yeghishe_Charent_statue.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Yeghishe Charents Armenian poet.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Yeghishe_Charents_Armenian_poet.jpg/1920px-Yeghishe_Charents_Armenian_poet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1603,
+    "mime": "image/jpeg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yeghishe_Charents_Armenian_poet.jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0.004,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Yeghishe Charents bust 30.12.2017.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Yeghishe_Charents_bust_30.12.2017.jpg/1920px-Yeghishe_Charents_bust_30.12.2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3508,
+      "height": 3275,
+      "mime": "image/jpeg",
+      "author": "Armenak Margarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yeghishe_Charents_bust_30.12.2017.jpg"
+    },
+    {
+      "file": "File:Yeghishe Charent statue.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Yeghishe_Charent_statue.jpg/1920px-Yeghishe_Charent_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2824,
+      "height": 4893,
+      "mime": "image/jpeg",
+      "author": "Armenak Margarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yeghishe_Charent_statue.jpg"
+    },
+    {
+      "file": "File:1,000 Armenian dram - 1999 (obverse).png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/1%2C000_Armenian_dram_-_1999_%28obverse%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 830,
+      "height": 440,
+      "mime": "image/png",
+      "author": "Central Bank of Armenia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:1,000_Armenian_dram_-_1999_(obverse).png"
+    },
+    {
+      "file": "File:1958 CPA 2126.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/1958_CPA_2126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 933,
+      "height": 1234,
+      "mime": "image/jpeg",
+      "author": "Post of USSR",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:1958_CPA_2126.jpg"
+    },
+    {
+      "file": "File:Arc-charents.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Arc-charents.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 800,
+      "mime": "image/jpeg",
+      "author": "Bouarf",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Arc-charents.jpg"
+    },
+    {
+      "file": "File:Arc-tcharents.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Arc-tcharents.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1521,
+      "height": 1014,
+      "mime": "image/jpeg",
+      "author": "Bouarf",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Arc-tcharents.JPG"
+    }
+  ]
+}

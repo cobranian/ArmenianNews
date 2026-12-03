@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Charents · Coded Message",
+      "title": "The Secret Call",
+      "text": "In his censored book, Charents concealed a call: \"Armenian people, your sole salvation lies in your collective power of unity.\"",
+      "spoken": "Charents concealed a secret call for the unity of the Armenian people.",
+      "big": false
+    },
+    {
+      "eyebrow": "Caucasus Front",
+      "title": "1915",
+      "text": "At eighteen, he volunteered and drew his poignant Dantean Legend from the horror of the Armenian Genocide.",
+      "spoken": "In 1915, at eighteen, he faced the horror of the genocide in the Caucasus.",
+      "big": true
+    },
+    {
+      "eyebrow": "National Poetry",
+      "title": "“Sweet Homeland”",
+      "text": "Between 1920 and 1921, he composed Yes im anush Hayastani, celebrating the sun-kissed fruits and language of his homeland.",
+      "spoken": "His famous ode fervently celebrates the language and sun of Armenia.",
+      "big": false
+    },
+    {
+      "eyebrow": "Stalinist Repression",
+      "title": "1937",
+      "text": "Arrested by the NKVD on false charges, the poet died in prison on November 27, 1937, at just forty years old.",
+      "spoken": "In 1937, arrested by the NKVD, he died in prison at forty.",
+      "big": true
+    },
+    {
+      "eyebrow": "Tragic Mystery",
+      "title": "Unknown Grave",
+      "text": "After his death in Yerevan Central Prison's hospital, the exact location of his burial place remains forever unknown.",
+      "spoken": "The exact location where the poet's body rests remains a mystery.",
+      "big": false
+    },
+    {
+      "eyebrow": "Clandestine Rescue",
+      "title": "Underground",
+      "text": "His friend Regina Ghazaryan saved his notebooks and manuscripts by burying them underground during the purges.",
+      "spoken": "Artist Regina Ghazaryan buried his manuscripts to save them.",
+      "big": false
+    },
+    {
+      "eyebrow": "Legacy",
+      "title": "Facing Mount Ararat",
+      "text": "Rehabilitated in 1955, he gave his name to a city, and a famous arch framing Mount Ararat was built in his honor in 1957.",
+      "spoken": "Rehabilitated, he now has a famous arch standing before Mount Ararat.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Yeghishe Charents",
+  "ytTitle": "Yeghishe Charents, the Incandescent Poet Broken by Stalinist Purges",
+  "ytLead": "A major figure of modern Armenian literature, Yeghishe Charents celebrated his homeland while defying Soviet censorship. Dying in prison in 1937, his untamed voice still resonates facing Mount Ararat.",
+  "sourceHash": "e4f4222d487b4846047a6aa8eb7376d3ecdec81a77290365dfaa5efb8af34d78",
+  "model": "gemini-flash-latest"
+}

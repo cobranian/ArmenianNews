@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Charents · Mensaje oculto",
+      "title": "El llamado secreto",
+      "text": "En su libro censurado ocultó: «Pueblo armenio, tu única salvación está en la fuerza de tu unidad».",
+      "spoken": "Charents ocultó un llamado secreto a la unidad del pueblo armenio.",
+      "big": false
+    },
+    {
+      "eyebrow": "Frente del Cáucaso",
+      "title": "1915",
+      "text": "A los dieciocho años se enlistó y plasmó el genocidio armenio en su «Leyenda dantesca».",
+      "spoken": "En 1915, a los dieciocho años, enfrentó el horror del genocidio en el Cáucaso.",
+      "big": true
+    },
+    {
+      "eyebrow": "Poesía nacional",
+      "title": "«Dulce patria»",
+      "text": "Entre 1920 y 1921 compuso «Yes im anush Hayastani», oda a los frutos y al verbo de su patria.",
+      "spoken": "Su célebre oda canta con fervor al verbo y a la tierra de Armenia.",
+      "big": false
+    },
+    {
+      "eyebrow": "Represión estalinista",
+      "title": "1937",
+      "text": "Detenido por el NKVD, murió en prisión el 27 de noviembre de 1937 a los cuarenta años de edad.",
+      "spoken": "En 1937, arrestado por el NKVD, murió en prisión a los cuarenta años.",
+      "big": true
+    },
+    {
+      "eyebrow": "Misterio trágico",
+      "title": "Tumba desconocida",
+      "text": "Tras morir en la prisión central de Ereván, la ubicación exacta de su tumba sigue siendo desconocida.",
+      "spoken": "El lugar exacto donde descansa el cuerpo del poeta sigue siendo un misterio.",
+      "big": false
+    },
+    {
+      "eyebrow": "Rescate clandestino",
+      "title": "Bajo tierra",
+      "text": "Su amiga Regina Ghazaryan salvó sus cuadernos y manuscritos enterrándolos durante las purgas.",
+      "spoken": "La artista Regina Ghazaryan enterró sus manuscritos para salvarlos.",
+      "big": false
+    },
+    {
+      "eyebrow": "Posteridad",
+      "title": "Frente al Ararat",
+      "text": "Rehabilitado en 1955, dio nombre a una ciudad y un célebre arco se alza frente al monte Ararat desde 1957.",
+      "spoken": "Ya rehabilitado, un célebre arco se erige en su honor frente al monte Ararat.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Yeghishe Charents",
+  "ytTitle": "Yeghishe Charents, la voz ardiente que desafió las purgas soviéticas",
+  "ytLead": "Figura clave de las letras armenias del siglo XX, Yeghishe Charents cantó a su patria y desafió la censura soviética. Murió en prisión en 1937, dejando un legado indestructible frente al monte Ararat.",
+  "sourceHash": "e4f4222d487b4846047a6aa8eb7376d3ecdec81a77290365dfaa5efb8af34d78",
+  "model": "gemini-flash-latest"
+}
