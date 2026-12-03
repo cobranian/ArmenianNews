@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react
 import { createPortal } from 'react-dom'
 import { useI18n } from '../i18n.jsx'
 import { listen, playerSrc } from '../ytBridge.js'
-import { videoKeyAction, windowVideoSession } from '../videoSession.js'
+import { fullscreenMode, toggleFullscreen, videoKeyAction, windowVideoSession } from '../videoSession.js'
 import { appleTouch, itemKey, itemKind, track, visitGate } from '../videoItem.js'
 
 // Le lecteur plein écran de « La culture en vidéo » (spec 2026-11-28, § 6),
@@ -54,6 +54,25 @@ export function VideoPlayer({ videos, index, onClose }) {
   }, [onClose])
   const [session] = useState(() => windowVideoSession(() => onCloseRef.current()))
 
+  // Plein écran : le calque entier (ordinateur, Android, iPad), sinon la vidéo native (iPhone, MP4 seulement).
+  // L'état suit fullscreenchange : Échap ou le geste du système en sortent sans passer par le bouton.
+  const [fs, setFs] = useState({ on: false, can: false })
+  const readFs = useCallback(() => {
+    const mode = fullscreenMode({ doc: document, dialog: dialogRef.current, video: videoRef.current })
+    setFs({ on: mode === 'exit', can: mode !== null })
+  }, [])
+  useEffect(() => {
+    document.addEventListener('fullscreenchange', readFs)
+    document.addEventListener('webkitfullscreenchange', readFs)
+    return () => {
+      document.removeEventListener('fullscreenchange', readFs)
+      document.removeEventListener('webkitfullscreenchange', readFs)
+      // Fermé en plein écran : la page ne doit pas y rester.
+      if (document.fullscreenElement) document.exitFullscreen?.().catch?.(() => {})
+    }
+  }, [readFs])
+  const onFullscreen = () => toggleFullscreen({ doc: document, dialog: dialogRef.current, video: videoRef.current })
+
   const go = useCallback((d) => setCur((i) => Math.min(Math.max(i + d, 0), n - 1)), [n])
 
   // Début et fin d'une vidéo, quelle que soit sa sorte, UNE fois par passage
@@ -70,6 +89,8 @@ export function VideoPlayer({ videos, index, onClose }) {
     const el = videoRef.current
     if (el) el.play()?.catch(() => {})
   }, [cur, gate])
+  // La sorte de la vidéo courante décide du moyen sur iPhone (MP4 : oui, Short : non).
+  useLayoutEffect(readFs, [cur, readFs])
   const onVideoEnd = useCallback(() => {
     if (!gate.once('end')) return
     track('video_complete', videos[cur])
@@ -194,6 +215,13 @@ export function VideoPlayer({ videos, index, onClose }) {
             {counter}
           </p>
         </div>
+        {fs.can && (
+          <button className="vp__close vp__fs" type="button" onClick={onFullscreen} aria-label={t(fs.on ? 'video.fullscreenExit' : 'video.fullscreen')} aria-pressed={fs.on}>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d={fs.on ? 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5' : 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'} />
+            </svg>
+          </button>
+        )}
         <button className="vp__close" type="button" ref={closeRef} onClick={() => session.close()} aria-label={t('lb.close')}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M6 6l12 12M18 6L6 18" />

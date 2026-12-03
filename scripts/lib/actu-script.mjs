@@ -6,8 +6,10 @@ import { translationScriptProblem } from './brief-script.mjs'
 import { NARRATION_RULES } from './actu-narration.mjs'
 import { mentions, sceneStructureProblems } from './actu-fiche.mjs'
 
-// Débit de la voix, en caractères (espaces compris) par seconde.
-export const RATE = { fr: 17.9, ru: 14.8, hy: 15.5 }
+// Débit de la voix, en caractères DITS (spokenLength) par seconde. fr : 46 voix du 30 nov. 2026 ; les six autres
+// langues : les 19 voix traduites acceptées du 2 déc. (écart à la mesure ≤ 12 %, « taux de change » compris, que
+// l'ancien compte brut refusait à 18-34 % : ses nombres à virgule se disent longuement dans toutes les langues).
+export const RATE = { fr: 17.9, en: 16.2, es: 16.9, de: 16.8, it: 16.8, hy: 16.6, ru: 15.6 }
 const DEFAULT_RATE = 15.5
 export const MIN_S = 35
 export const MAX_S = 75
@@ -19,10 +21,10 @@ export const LANG_NAME = { fr: 'français', de: 'allemand', it: 'italien', en: '
 const rate = lang => RATE[lang] ?? DEFAULT_RATE
 
 // Longueur DITE : « 1,08% » compte 5 caractères et se dit en 30. Poids ajustés (avec RATE.fr) sur 46 voix
-// françaises du 30 nov. 2026 (erreur type 8,6 % → 5 %) ; les autres langues gardent leur débit brut.
-export function spokenLength(text, lang) {
+// françaises du 30 nov. 2026 (erreur type 8,6 % → 5 %), appliqués à toutes les langues depuis le 3 déc. : un
+// « 359,97 » se dit aussi en lettres en anglais ou en russe (voix refusées à 30 % quand seul le fr les comptait).
+export function spokenLength(text) {
   const n = [...String(text)].length
-  if (lang !== 'fr') return n
   const count = re => (String(text).match(re) ?? []).length
   return n + 2.5 * count(/\d/g) + 4 * count(/%/g) + 6 * count(/\d[.,]\d/g)
 }
