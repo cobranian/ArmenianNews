@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-03",
+  "lang": "es",
+  "generatedAt": "2026-12-03T03:29:54.092Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada destaca la visita oficial del primer ministro armenio a Rusia, la decisión de Estados Unidos de levantar restricciones a Azerbaiyán y el reconocimiento de la UNESCO a la tradición vitivinícola de Areni, junto a otros temas de política, economía y diáspora.",
+  "topics": [
+    {
+      "title": "Visita de Pashinyan a Rusia y reunión con Putin",
+      "text": "El primer ministro Nikol Pashinyan llegó a Rusia para una visita oficial y se reunirá con el presidente Vladimir Putin en el Kremlin. El portavoz Dmitri Peskov adelantó detalles de la agenda del encuentro.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267193",
+          "title": "El primer ministro de Armenia llegó a Rusia: en el Kremlin tendrá lugar el encuentro entre Pashinyan y Putin"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267185",
+          "title": "Dmitri Peskov dio detalles sobre la agenda del encuentro entre Pashinyan y Putin"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267156",
+          "title": "Nikol Pashinyan viajó a Rusia en una visita oficial"
+        }
+      ]
+    },
+    {
+      "title": "EE. UU. elimina restricciones a Azerbaiyán y declara finalizado el conflicto",
+      "text": "El presidente Donald Trump firmó una declaración que levanta las restricciones de la Enmienda 907, vigentes desde 1992, y considera concluido el conflicto entre Armenia y Azerbaiyán. Analistas advierten que la medida eleva el costo de la paz en el Cáucaso Sur.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267212",
+          "title": "Volodya Hakobyan: “La eliminación de las restricciones de la Enmienda 907 no supone cambios en la práctica”"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/aliyev-washington-seccion-907-acuerdos/",
+          "title": "Lo que Aliyev obtuvo en Washington y los interrogantes que siguen abiertos sobre la Sección 907"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267199",
+          "title": "Armen Petrosyan: “El encuentro entre Trump y Aliyev eleva considerablemente el costo de la paz en el Cáucaso Sur”"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267137",
+          "title": "Trump eliminó las restricciones a la cooperación con Azerbaiyán vigentes desde 1992"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267134",
+          "title": "El presidente de Estados Unidos firmó una declaración que considera finalizado el conflicto entre Armenia y Azerbaiyán"
+        }
+      ]
+    },
+    {
+      "title": "UNESCO inscribe la tradición vitivinícola de Areni y la fiesta de Vardavar",
+      "text": "La UNESCO incorporó la tradición vitivinícola de Areni y la celebración de Vardavar a la lista de Patrimonio Cultural Inmaterial de la Humanidad. Medios armenios destacan el reconocimiento internacional de estas manifestaciones culturales.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/vardavar-areni-armenia-patrimonio-unesco-2026/",
+          "title": "Vardavar y la tradición vitivinícola de Areni ingresan en la lista de Patrimonio Inmaterial de la UNESCO"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/la-unesco-incorporo-la-tradicion-vitivinicola-de-areni-armenia-al-patrimonio-cultural-inmaterial-de-la-humanidad/",
+          "title": "La UNESCO incorporó la tradición vitivinícola de Areni, Armenia, al Patrimonio Cultural Inmaterial de la Humanidad"
+        }
+      ]
+    },
+    {
+      "title": "Fondos de pensiones y gasto en servicios digitales en Armenia",
+      "text": "Los fondos de pensiones armenios alcanzaron 1,681 billones de dracmas, fortaleciendo el capital interno. En paralelo, el país gastó unos 105 millones de dólares en servicios digitales extranjeros durante los primeros nueve meses de 2026.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/gasto-armenia-servicios-digitales-extranjeros-2026/",
+          "title": "En Armenia gastan unos 105 millones de dólares en servicios digitales extranjeros en nueve meses de 2026"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/fondos-pensiones-armenia-capital-interno/",
+          "title": "Los fondos de pensiones de Armenia alcanzan AMD1,681 billones y fortalecen el capital interno"
+        }
+      ]
+    },
+    {
+      "title": "Comercio bilateral y proyectos de infraestructura entre Armenia e Irán",
+      "text": "Autoridades de Armenia e Irán se reunieron en Teherán para impulsar el comercio bilateral y avanzar en proyectos conjuntos de infraestructura. La iniciativa busca profundizar la cooperación económica entre ambos países.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-iran-comercio-proyectos-infraestructura/",
+          "title": "Armenia e Irán impulsan en Teherán el comercio bilateral y sus proyectos conjuntos de infraestructura"
+        }
+      ]
+    },
+    {
+      "title": "Centenario de la Unión Cultural Armenia y debate sobre el futuro de la diáspora",
+      "text": "La Unión Cultural Armenia celebró su centenario en Buenos Aires con actos conmemorativos. Simultáneamente, se abrió un debate sobre el futuro que proyecta la comunidad armenia en la diáspora.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/la-union-cultural-armenia-celebro-su-centenario-en-buenos-aires/",
+          "title": "La Unión Cultural Armenia celebró su centenario en Buenos Aires"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/que-futuro-proyectamos-como-diaspora-un-debate-sobre-la-comunidad-armenia/",
+          "title": "“¿Qué futuro proyectamos como diáspora?”: un debate sobre la comunidad armenia"
+        }
+      ]
+    },
+    {
+      "title": "Armenia supera a Azerbaiyán e Irán en el Índice de Desarrollo Humano",
+      "text": "Según el PNUD, Armenia alcanzó el puesto 76 en el Índice de Desarrollo Humano, ubicándose por delante de Azerbaiyán e Irán. El informe refleja avances en indicadores de salud, educación e ingresos.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-desarrollo-humano-pnud-2026/",
+          "title": "Armenia alcanza el puesto 76 en el Índice de Desarrollo Humano del PNUD y supera a Azerbaiyán e Irán"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-03",
+  "lang": "fr",
+  "generatedAt": "2026-12-03T03:29:54.092Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La visite du Premier ministre arménien Nikol Pachinian à Moscou pour rencontrer Vladimir Poutine domine l'actualité, marquée par des discussions sur les relations bilatérales et le rapprochement de l'Arménie avec l'UE. Parallèlement, le patrimoine culturel arménien est honoré à l'UNESCO et à l'étranger, tandis que des accords stratégiques sont signés entre les États-Unis et l'Azerbaïdjan.",
+  "topics": [
+    {
+      "title": "Visite de Pachinian à Moscou et rencontre avec Poutine",
+      "text": "Le Premier ministre arménien Nikol Pachinian s'est rendu en Russie pour rencontrer le président Vladimir Poutine. Les discussions portent sur les relations bilatérales, les « divergences » à surmonter selon Pachinian, et les inquiétudes russes concernant le processus d'adhésion de l'Arménie à l'Union européenne. Le porte-parole du Kremlin, Dmitri Peskov, a précisé l'ordre du jour de cette rencontre qualifiée de « difficile » par des observateurs.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267239",
+          "title": "Rencontre entre le Premier ministre arménien et le président russe"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-premier-ministre-armenien-dit-a-poutine-vouloir-surmonter-les-divergences/",
+          "title": "Le Premier ministre arménien dit à Poutine vouloir surmonter les « divergences »"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/vladimir-poutine-a-pachinian-les-projets-dadhesion-de-larmenie-a-lue-representent-un-defi-pour-la-russie/",
+          "title": "Vladimir Poutine à Pachinian : Les projets d’adhésion de l’Arménie à l’UE représentent un défi pour la Russie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-se-rend-en-russie-pour-rencontrer-poutine/",
+          "title": "Pachinian se rend en Russie pour rencontrer Poutine"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267185",
+          "title": "Dmitri Peskov précise l’ordre du jour de la rencontre entre Nikol Pashinyan et Vladimir Poutine"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267193",
+          "title": "Le Premier ministre est arrivé en Russie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36359/",
+          "title": "Mehrabian: une rencontre « difficile » attendue avec Poutine, Erevan prêt à des décisions unilatérales"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267156",
+          "title": "Le Premier ministre Nikol Pashinyan s’est rendu en Russie"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/visite-a-moscou-du-premier-ministre-armenien-son-virage-europeen-au-menu/",
+          "title": "Visite à Moscou du Premier ministre arménien, son virage européen au menu"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-visite-du-premier-ministre-armenien-nikol-pachinian-en-russie-confirmee/",
+          "title": "La visite du Premier ministre arménien Nikol Pachinian en Russie confirmée"
+        }
+      ]
+    },
+    {
+      "title": "Patrimoine culturel arménien inscrit à l'UNESCO",
+      "text": "La tradition viticole d'Aréni et la fête de Vardavar ont été inscrites sur la Liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO. Cette reconnaissance place ces deux éléments emblématiques de la culture arménienne sous la protection internationale.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267172",
+          "title": "La tradition viticole d’Areni et la fête de Vardavar inscrites sur la Liste du patrimoine culturel immatériel de l’UNESCO"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/la-tradition-viticole-dareni-et-le-vardavar-inscrits-sous-les-couleurs-de-larmenie-sur-la-liste-representative-du-patrimoine-culturel-immateriel-de-lunesco/",
+          "title": "La tradition viticole d’Aréni et le Vardavar inscrits sous les couleurs de l’Arménie sur la Liste représentative du patrimoine culturel immatériel de l’UNESCO"
+        }
+      ]
+    },
+    {
+      "title": "Accord stratégique entre les États-Unis et l'Azerbaïdjan",
+      "text": "Le président américain Donald Trump et le président azerbaïdjanais Ilham Aliev se sont rencontrés à la Maison-Blanche et ont signé des accords de partenariat stratégique couvrant la défense, l'intelligence artificielle et la coopération énergétique. Washington et Bakou préparent également un accord commercial présenté comme historique, ce qui modifie les enjeux régionaux.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/aliyev-et-trump-se-rencontrent-a-la-maison-blanche-signent-des-accords-sur-la-defense-lia-et-la-cooperation-energetique/",
+          "title": "Aliyev et Trump se rencontrent à la Maison-Blanche, signent des accords sur la défense, l’IA et la coopération énergétique"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/washington-et-bakou-preparent-un-accord-commercial-presente-comme-historique",
+          "title": "Washington et Bakou préparent un accord commercial présenté comme historique"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015751",
+          "title": "Trump et Aliev signent un accord de partenariat stratégique"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/trump-renforce-les-liens-entre-les-etats-unis-et-lazerbaidjan-ce-qui-augmente-les-enjeux-regionaux/",
+          "title": "Trump renforce les liens entre les États-Unis et l’Azerbaïdjan, ce qui augmente les enjeux régionaux"
+        }
+      ]
+    },
+    {
+      "title": "Situation socio-économique en Arménie",
+      "text": "Si le taux de pauvreté recule en Arménie, les conditions de vie se dégradent pour une partie de la population, selon un rapport de Civilnet. Par ailleurs, la mairie d'Erevan alerte sur l'augmentation du nombre de véhicules qui aggrave les embouteillages, tandis que le pays fait face au défi du stockage de l'énergie solaire.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015758",
+          "title": "En Arménie, la pauvreté recule, mais les conditions de vie se dégradent pour une partie de la population"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015753",
+          "title": "Anna Hakobyan accentue ses critiques sur les embouteillages à Erevan, le maire alerte sur la hausse du nombre de voitures"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015305",
+          "title": "Énergie solaire : l’Arménie face au défi du stockage"
+        }
+      ]
+    },
+    {
+      "title": "Actualité diplomatique et consulaire",
+      "text": "Le ministre arménien du Travail a rencontré son homologue français à Paris. Par ailleurs, Sos Avetisyan a succédé à Tigran Balayan au poste d'ambassadeur d'Arménie en Belgique, et le nouvel ambassadeur d'Arménie en Russie, Samvel Mkrtchyan, a présenté ses lettres de créance.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-ministre-armenien-du-travail-rencontre-son-homologue-francais-a-paris/",
+          "title": "Le ministre arménien du Travail rencontre son homologue français à Paris"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/sos-avetisyan-succede-tigran-balayan-au-poste-dambassadeur-darmenie-en-belgique",
+          "title": "Sos Avetisyan succède à Tigran Balayan au poste d'ambassadeur d'Arménie en Belgique"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/samvel-mkrtchyan-le-nouvel-ambassadeur-darmenie-en-russie-a-presente-une-copie-de-ses-lettres-de-creance-a-mikhail-galuzine/",
+          "title": "Samvel Mkrtchyan, le nouvel ambassadeur d’Arménie en Russie a présenté une copie de ses lettres de créance à Mikhaïl Galuzine"
+        }
+      ]
+    },
+    {
+      "title": "Arménie antique à l'honneur en Grèce",
+      "text": "Le Musée de l'Acropole d'Athènes consacre une exposition au patrimoine de l'Arménie antique. Cette mise en lumière culturelle intervient en parallèle d'autres événements culturels dans la diaspora, notamment en France.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/le-patrimoine-de-larmenie-antique-lhonneur-au-musee-de-lacropole-dathenes",
+          "title": "Le patrimoine de l’Arménie antique à l’honneur au musée de l’Acropole d’Athènes"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/athenes-le-musee-de-lacropole-consacre-une-exposition-a-larmenie-antique/",
+          "title": "Athènes : le Musée de l’Acropole consacre une exposition à l’Arménie antique"
+        }
+      ]
+    },
+    {
+      "title": "Sport : boxe et football",
+      "text": "Le boxeur arménien Davit Chaloyan s'est qualifié pour la finale de la Coupe du monde de boxe en battant un adversaire azerbaïdjanais en demi-finale. En football, Henrikh Mkhitaryan a délivré une passe décisive permettant à l'Inter Milan de se qualifier pour les quarts de finale de la Coupe d'Italie.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/davit-chaloyan-armenie-simpose-sur-un-azerbaidjanais-en-demi-finale-se-qualifie-pour-la-finale-de-la-coupe-du-monde-de-boxe/",
+          "title": "Davit Chaloyan (Arménie) s’impose sur un Azerbaïdjanais en demi-finale se qualifie pour la finale de la Coupe du monde de boxe"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/linter-milan-se-qualifie-pour-les-quarts-de-finale-de-la-coupe-ditalie-par-un-but-de-benjamin-pavard-sur-une-passe-decisive-dhenrikh-mkhitaryan/",
+          "title": "L’Inter Milan se qualifie pour les quarts de finale de la Coupe d’Italie par un but de Benjamin Pavard sur une passe décisive d’Henrikh Mkhitaryan"
+        }
+      ]
+    }
+  ]
+}
