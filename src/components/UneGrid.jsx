@@ -28,13 +28,20 @@ export function UneCard({ a, lead, level, now }) {
   return (
     <article className={`une__card${lead ? ' une__card--lead' : ''}`}>
       <div
-        className={`une__media${src ? '' : ' une__media--motif'}`}
+        className={`une__media${src ? '' : ' une__media--motif'}${lead && src ? ' une__media--fit' : ''}`}
         style={src ? undefined : { '--c1': theme.c1, '--c2': theme.c2, '--ink': theme.ink }}
       >
+        {/* La carte de tête montre son image ENTIÈRE, sur un fond flouté
+            d'elle-même (même URL : une seule requête). Une affiche perdait son
+            titre, un portrait son menton (une-fit.test). */}
+        {lead && src && (
+          <img className="une__backdrop" loading="eager" src={src} alt="" aria-hidden="true" referrerPolicy="no-referrer" />
+        )}
         {src ? (
           // La grande carte est au premier écran de la vue : chargée tout de
           // suite. Les autres attendent (loading AVANT src, img-lazy.test).
           <img
+            className="une__photo"
             loading={lead ? 'eager' : 'lazy'}
             src={src}
             alt=""

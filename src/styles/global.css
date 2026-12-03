@@ -5331,6 +5331,24 @@ html:lang(hy) .rubricbar__list li::before {
 .une__card:hover .une__media img {
   transform: scale(1.03);
 }
+/* Carte de tête : l'image ENTIÈRE (contain), sur un fond flouté d'elle-même
+   qui remplit le cadre. Le fond est agrandi pour cacher le bord transparent
+   du flou, et le reste au survol comme sous reduced-motion (spécificité
+   0,4,0 contre 0,3,1). Le premier plan ne zoome plus : zoomé, il serait coupé.
+   Le mode est lié à --fit, jamais à .une__card--lead : les pages Culture
+   réutilisent .une__media en tête sans fond (une-fit.test). */
+.une__media--fit .une__photo {
+  object-fit: contain;
+}
+.une__card .une__media--fit .une__backdrop,
+.une__card:hover .une__media--fit .une__backdrop {
+  object-fit: cover;
+  filter: blur(24px) brightness(0.7);
+  transform: scale(1.15);
+}
+.une__card:hover .une__media--fit .une__photo {
+  transform: none;
+}
 .une__media--motif {
   background: linear-gradient(135deg, var(--c1, var(--basalt-4)), var(--c2, var(--basalt)));
 }
