@@ -2887,6 +2887,10 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1267184": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Пресс-секретарь президента России Дмитрий Песков заявил, что милитаризация Европы, включая Германию, носит конфронтационный характер по отношению к России. В связи с этим Москва принимает меры для обеспечения собственной безопасности. Песков прокомментировал сообщения о подготовке Германии к размещению бригады в Литве к 2027 году. По его словам, ЕС постепенно приобретает черты военного союза, что видно невооруженным глазом."
+    },
     "url": "https://armenpress.am/ru/article/1267184",
     "lang": "ru",
     "source": "armenpress",
@@ -2894,8 +2898,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/09/24/MxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp",
     "rubric": "monde",
     "date": "2026-12-02T10:53:00.000Z",
-    "checkedAt": "2026-12-02T11:32:37.785Z",
-    "stub": true
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "cef699726ce1",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
   "https://armenpress.am/ru/article/1267185": {
     "url": "https://armenpress.am/ru/article/1267185",
@@ -4893,6 +4898,10 @@
     "stub": true
   },
   "https://news.am/en/news/1078554": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The New York Post reports that Pope Leo XIV may be the keynote speaker at the World Economic Forum in Davos, Switzerland, from January 18 to 22. He is expected to address the economic and spiritual pitfalls of artificial intelligence, a topic covered in his encyclical Magnifica Humanitas. WEF co-chair Larry Fink is in direct talks with the Vatican and plans to meet the pope soon. No pope has previously attended the Davos forum."
+    },
     "url": "https://news.am/en/news/1078554",
     "lang": "en",
     "source": "newsam",
@@ -4900,8 +4909,9 @@
     "image": "https://news.am/storage/media/26/12/02/1J646F0mss7vBjsH.webp",
     "rubric": "economie",
     "date": "2026-12-02T10:54:00.000Z",
-    "checkedAt": "2026-12-02T14:31:15.389Z",
-    "stub": true
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "890e0f528af6",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
   "https://news.am/en/news/1078556": {
     "attempts": 1,
@@ -5179,6 +5189,54 @@
     "checkedAt": "2026-12-03T02:30:09.041Z",
     "hash": "64e740f98da9",
     "lastCallAt": "2026-12-03T02:30:09.041Z"
+  },
+  "https://news.am/en/news/1078682": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian President Vladimir Putin and Armenian Prime Minister Nikol Pashinyan began a meeting in the Kremlin. Putin noted that bilateral trade has decreased somewhat but remains at a good level. He stated that Armenia's simultaneous membership in the European Union and the Eurasian Economic Union is incompatible and suggested discussing Yerevan's plans to join the EU."
+    },
+    "url": "https://news.am/en/news/1078682",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Russia, Armenia leaders’ meeting kicks off in Kremlin",
+    "image": "https://news.am/storage/media/26/12/02/jmhyy4voRP4jKH4T.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T15:57:00.000Z",
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "a5bfd8226fdd",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
+  },
+  "https://news.am/en/news/1078686": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian President Vladimir Putin met Armenian Prime Minister Nikol Pashinyan in the Kremlin. Putin stated Russia remains Armenia's main trade and economic partner, with bilateral trade reaching $6.4 billion last year. He noted Russian direct investments exceed $4 billion and Armenian workers in Russia send about $4 billion annually, roughly 13% of Armenia's GDP. Putin described relations as strategic with solid historical foundations and mentioned upcoming 2027 anniversaries."
+    },
+    "url": "https://news.am/en/news/1078686",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Putin to Pashinyan: Russia remains Armenia's main trade, economic partner",
+    "image": "https://news.am/storage/media/26/11/18/wMSweIcDAc6IkSIF.webp",
+    "rubric": "economie",
+    "date": "2026-12-02T16:10:00.000Z",
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "4ad8c789d7f9",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
+  },
+  "https://news.am/en/news/1078689": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian President Vladimir Putin met with Armenian Prime Minister Nikol Pashinyan in the Kremlin on Wednesday to discuss Yerevan's plans to join the European Union. Putin stated that simultaneous membership in the EU and the Eurasian Economic Union is incompatible. He also noted that nearly three million Armenians live in Russia and have successfully integrated into society. Putin emphasized the long history of close ties between the two nations."
+    },
+    "url": "https://news.am/en/news/1078689",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Russia's Putin on Armenia's EU membership plans: Simultaneous membership in both organizations is incompatible",
+    "image": "https://news.am/storage/media/26/11/06/ntj4261mUVvGZ7av.webp",
+    "rubric": "politique",
+    "date": "2026-12-02T16:21:00.000Z",
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "894a4045863c",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
   "https://news.am/hy/news/1078483": {
     "attempts": 2,
@@ -5753,6 +5811,10 @@
     "lastCallAt": "2026-12-02T10:30:33.351Z"
   },
   "https://news.am/hy/news/1078550": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ Տեխասի Ռիո Գրանդեի հովտում՝ Էդինբերգ քաղաքում գտնվող «Ալ-Խայր» մզկիթը և Ուեսլակո քաղաքում գտնվող երկրորդ մզկիթը մեկ օրում հրկվել են։ Էդինբերգի մզկիթը ամբողջությամբ ոչնչացել է, իսկ Ուեսլակոյի մզկիթը լուրջ վնասներ է կրել։ CAIR կազմակերպությունը 10 հազար դոլար պարգևավճար է հայտարարել հրկիզների մեղավորների մասին տեղեկության համար։ Իրավապաշտպանները կապում են դեպքերը 2023 թվականի հոկտեմբերյանից հետո ավելացրած հակամուսուլմանական հանցագործությունների հետ։"
+    },
     "url": "https://news.am/hy/news/1078550",
     "lang": "hy",
     "source": "newsam",
@@ -5760,8 +5822,9 @@
     "image": "https://news.am/storage/media/26/12/02/sv0Zqb5BiX7pCOdX.webp",
     "rubric": "societe",
     "date": "2026-12-02T10:38:00.000Z",
-    "checkedAt": "2026-12-02T11:32:37.785Z",
-    "stub": true
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "13f5bf798c00",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
   "https://news.am/hy/news/1078552": {
     "url": "https://news.am/hy/news/1078552",
@@ -7276,6 +7339,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1078554": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "New York Post сообщает, что папа Римский Лев XIV может выступить главным спикером на ВЭФ в Давосе, который пройдет с 18 по 22 января. Понтифик планирует обсудить экономические и духовные аспекты искусственного интеллекта, тему своей первой энциклики. Сопредседатель форума Ларри Финк ведет переговоры с Ватиканом и должен встретиться с папой в ближайшие дни. Еще ни один папа не посещал ВЭФ в Давосе ранее."
+    },
     "url": "https://news.am/ru/news/1078554",
     "lang": "ru",
     "source": "newsam",
@@ -7283,8 +7350,9 @@
     "image": "https://news.am/storage/media/26/12/02/1J646F0mss7vBjsH.webp",
     "rubric": "economie",
     "date": "2026-12-02T10:54:00.000Z",
-    "checkedAt": "2026-12-02T11:32:37.785Z",
-    "stub": true
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "1772094ddb8f",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
   "https://news.am/ru/news/1078556": {
     "url": "https://news.am/ru/news/1078556",
@@ -8386,6 +8454,10 @@
     "geminiAt": "2026-12-02T15:30:44.699Z"
   },
   "https://ru.armradio.am/2026/12/02/%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b2%d1%82%d0%bf%d0%b8%d0%b8-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bd%d0%b0%d1%87%d0%b0%d1%82-%d0%b2%d1%82%d0%be%d1%80%d0%be%d0%b9-%d1%8d%d1%82/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Министр высокотехнологичной промышленности и ИИ Армении Давид Тадевосян 2 декабря в Национальном Собрании подтвердил старт второго этапа расширения центра ИИ Firebird. Проект предусматривает инвестиции в несколько миллиардов долларов, точная сумма будет названа позже; строительные работы уже идут. Тадевосян отверг опасения по поводу удара Ирана по центру, подчеркнув его армянский характер, несмотря на использование американских чипов и инвестиций. Первый комплекс под Разданом открылся 8 августа 2026 года за 500 млн долларов, а 21 ноября Firebird объявила о партнерстве с Dell Technologies для следующего этапа."
+    },
     "url": "https://ru.armradio.am/2026/12/02/%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b2%d1%82%d0%bf%d0%b8%d0%b8-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bd%d0%b0%d1%87%d0%b0%d1%82-%d0%b2%d1%82%d0%be%d1%80%d0%be%d0%b9-%d1%8d%d1%82/",
     "lang": "ru",
     "source": "armradio",
@@ -8393,8 +8465,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/hkc8kh7w4aauga-768x432.jpeg",
     "rubric": "economie",
     "date": "2026-12-02T10:45:00.000Z",
-    "checkedAt": "2026-12-02T12:30:00.184Z",
-    "stub": true
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "c3a73dfbcb95",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
   "https://ru.armradio.am/2026/12/02/%d0%bd%d0%b8%d0%ba%d0%be%d0%bb-%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%be%d1%82%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb%d1%81%d1%8f-%d1%81-%d1%80%d0%b0%d0%b1%d0%be%d1%87%d0%b8%d0%bc-%d0%b2%d0%b8-3/": {
     "attempts": 1,
@@ -10064,6 +10137,8 @@
     "lastCallAt": "2026-12-02T10:30:33.351Z"
   },
   "https://style.news.am/eng/news/117413/": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://style.news.am/eng/news/117413/",
     "lang": "en",
     "source": "newsam",
@@ -10071,8 +10146,9 @@
     "image": "https://style.news.am/static/news/s/2026/12/117413.jpg",
     "rubric": "culture",
     "date": "2026-12-02T10:41:00.000Z",
-    "checkedAt": "2026-12-02T11:32:37.785Z",
-    "stub": true
+    "checkedAt": "2026-12-03T05:30:02.321Z",
+    "hash": "bfdf7017b80f",
+    "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
   "https://style.news.am/eng/news/117414/": {
     "attempts": 1,

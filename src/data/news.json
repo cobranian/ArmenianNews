@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:23:31.559Z",
+  "generatedAt": "2026-12-03T05:23:46.675Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Nvidia-ի ղեկավարի և ընկերության գլխավոր իրավաբանի ցուցմունքներում հակասություններ են հայտնաբերվել",
+            "url": "https://hy.armradio.am/archives/774377",
+            "date": "2026-12-03T05:00:34.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/nvida-300x181.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Ուկրաինայի պատերազմը կարող է «մետաստազներ տալ»․ ԱՄՆ պետքարտուղար",
             "url": "https://hy.armradio.am/archives/774347",
             "date": "2026-12-02T18:48:00.000Z",
@@ -1436,13 +1443,6 @@
             "date": "2026-12-01T15:26:57.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/afgan-woman--768x439.jpg",
             "category": "Միջազգային"
-          },
-          {
-            "title": "Էստոնիան փակում է սահմանը, Գերմանիան ապաստարաններ է փնտրում․ Եվրոպան պատրաստվում է վատագույնին",
-            "url": "https://hy.armradio.am/archives/774055",
-            "date": "2026-12-01T14:08:32.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/estonia-sahman-768x510.jpg",
-            "category": "Կարևոր"
           }
         ]
       },
@@ -3732,6 +3732,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "The first FT Live forum in Armenia opens in Yerevan",
+            "url": "https://armenpress.am/en/article/1267234",
+            "date": "2026-12-03T05:00:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/02/CGzELUKDeGlK3Kuyg3SBU0W0RDiSM0fXVVGRM9C0.webp"
+          },
+          {
             "title": "Putin says Russia remains Armenia’s main trade and economic partner",
             "url": "https://armenpress.am/en/article/1267239",
             "date": "2026-12-02T17:56:00.000Z",
@@ -3784,18 +3790,42 @@
             "url": "https://armenpress.am/en/article/1267208",
             "date": "2026-12-02T13:15:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/02/8NkKf45GY52brZofZBOGNpkKHfDuLL4oSACwvFht.webp"
-          },
-          {
-            "title": "Trump-Aliyev meeting to positively impact Armenia-Azerbaijan peace process, analyst says",
-            "url": "https://armenpress.am/en/article/1267201",
-            "date": "2026-12-02T12:50:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/02/Jr1LXF2dV4kxoofiZJ3JfJiYejr41sFv9vsj9Hmd.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "US stocks - 02-12-26",
+            "url": "https://armenpress.am/en/article/1267248",
+            "date": "2026-12-03T05:12:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/Oh0dVkA8H1VWOMoQtwULKQU2giHugvvi9gaFjp4Y.webp"
+          },
+          {
+            "title": "European Stocks - 02-12-26",
+            "url": "https://armenpress.am/en/article/1267249",
+            "date": "2026-12-03T05:12:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/KaCAsOt9nOjUy2ohEw8XZ6y2B8vGedsn3T9uMv1c.webp"
+          },
+          {
+            "title": "Oil Prices Up - 02-12-26",
+            "url": "https://armenpress.am/en/article/1267246",
+            "date": "2026-12-03T05:11:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/y3bRCRcyTQOcqgcooQAeyKOwc07YrcaCWpxxUgPZ.webp"
+          },
+          {
+            "title": "NYMEX: Precious Metals Prices Up - 02-12-26",
+            "url": "https://armenpress.am/en/article/1267247",
+            "date": "2026-12-03T05:11:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/tFZ79tLDBbYskQJC9ZWK0gQHQOgktkYKzjRqdZuQ.webp"
+          },
+          {
+            "title": "The first FT Live forum in Armenia opens in Yerevan",
+            "url": "https://armenpress.am/en/article/1267234",
+            "date": "2026-12-03T05:00:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/02/CGzELUKDeGlK3Kuyg3SBU0W0RDiSM0fXVVGRM9C0.webp"
+          },
           {
             "title": "Putin says Russia remains Armenia’s main trade and economic partner",
             "url": "https://armenpress.am/en/article/1267239",
@@ -3825,36 +3855,6 @@
             "url": "https://armenpress.am/en/article/1267206",
             "date": "2026-12-02T12:45:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/02/uumk0mtGdGZopSXs72RWB7p746CgfbUDcEIS5RS4.webp"
-          },
-          {
-            "title": "European Stocks - 01-12-26",
-            "url": "https://armenpress.am/en/article/1267140",
-            "date": "2026-12-02T05:45:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/26/lAJbeJeLKOZDgxtcqxik8hf7gDTfc98s4pNdcywX.webp"
-          },
-          {
-            "title": "NYMEX: Precious Metals Prices - 01-12-26",
-            "url": "https://armenpress.am/en/article/1267139",
-            "date": "2026-12-02T05:44:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/28/c7KGzq8pCQ9Ifbtqy8Ni1zUrb9ozNqxOhCyameq1.webp"
-          },
-          {
-            "title": "Oil Prices Up - 01-12-26",
-            "url": "https://armenpress.am/en/article/1267138",
-            "date": "2026-12-02T05:43:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/07/08/nZl1l7uRbHdyjjQxS7UQKgA93TjDZdD097Kr6krS.webp"
-          },
-          {
-            "title": "Armenian, Iranian deputy FMs discuss trade and economic cooperation",
-            "url": "https://armenpress.am/en/article/1267106",
-            "date": "2026-12-01T13:29:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/01/nojYTsMKXYhcyfhgrpGmjvYAy8MRnVRFJwFjZWGe.webp"
-          },
-          {
-            "title": "Central Bank of Armenia: exchange rates and prices of precious metals - 01-12-26",
-            "url": "https://armenpress.am/en/article/1267108",
-            "date": "2026-12-01T13:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/12/fhWfSPsNo9vVXCdHTnzBpYl4BFpLc1FDsjnOrwib.webp"
           }
         ]
       },
@@ -4209,6 +4209,18 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Սամվել Կարապետյանի կալանքը փոխարինվել է տնային կալանքով",
+            "url": "https://armenpress.am/hy/article/1267251",
+            "date": "2026-12-03T05:21:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/HClJheP8tYqiff3QUXbtVJM0l7sWzMZMGu4pXdHr.webp"
+          },
+          {
+            "title": "Երևանում մեկնարկեց Հայաստանում առաջին FT Live ֆորումը. մասնակցում են 42 երկրի և տարածքի ներկայացուցիչներ՝ շուրջ 180-ը Մատենադարանում, ավելի քան 800-ը՝ առցանց",
+            "url": "https://armenpress.am/hy/article/1267234",
+            "date": "2026-12-03T05:00:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/02/CGzELUKDeGlK3Kuyg3SBU0W0RDiSM0fXVVGRM9C0.webp"
+          },
+          {
             "title": "Դավթաշենի համայնքային ոստիկանները կանխել են թմրանյութի իրացումը․ առգրավվել է 50 գրամ կոկաին",
             "url": "https://armenpress.am/hy/article/1267245",
             "date": "2026-12-02T17:56:00.000Z",
@@ -4255,24 +4267,42 @@
             "url": "https://armenpress.am/hy/article/1267229",
             "date": "2026-12-02T14:41:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/02/vK8rJjYhHsh8DZS7GQoaMVlN4h0ShrlA2ZSxGqw8.webp"
-          },
-          {
-            "title": "Նոր մարզադպրոց՝ Երևանում. ազդարարվել է «Երևան արենա»-ի շինարարական աշխատանքների մեկնարկը",
-            "url": "https://armenpress.am/hy/article/1267228",
-            "date": "2026-12-02T14:31:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/02/bdBHYsjOWKFPI1BkWWbcHuSkHe3CJesMHfSzUwPp.webp"
-          },
-          {
-            "title": "«Սևան» ազգային պարկի տիրապետմանն է վերադարձվել 1614 քմ մակերեսով հողատարածք",
-            "url": "https://armenpress.am/hy/article/1267226",
-            "date": "2026-12-02T14:05:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/02/CPQ8cKgYJoiRmK61xrs68ZcAzCH0L6aTP3YR3J8D.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Երևանում մեկնարկեց Հայաստանում առաջին FT Live ֆորումը. մասնակցում են 42 երկրի և տարածքի ներկայացուցիչներ՝ շուրջ 180-ը Մատենադարանում, ավելի քան 800-ը՝ առցանց",
+            "url": "https://armenpress.am/hy/article/1267234",
+            "date": "2026-12-03T05:00:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/02/CGzELUKDeGlK3Kuyg3SBU0W0RDiSM0fXVVGRM9C0.webp"
+          },
+          {
+            "title": "Եվրոպական ինդեքսներ - 02/12/26",
+            "url": "https://armenpress.am/hy/article/1267249",
+            "date": "2026-12-03T04:37:10.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/KaCAsOt9nOjUy2ohEw8XZ6y2B8vGedsn3T9uMv1c.webp"
+          },
+          {
+            "title": "Ամերիկյան ինդեքսներ - 02/12/26",
+            "url": "https://armenpress.am/hy/article/1267248",
+            "date": "2026-12-03T04:36:11.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/Oh0dVkA8H1VWOMoQtwULKQU2giHugvvi9gaFjp4Y.webp"
+          },
+          {
+            "title": "NYMEX. Թանկարժեք մետաղների գներն աճել են - 02/12/26",
+            "url": "https://armenpress.am/hy/article/1267247",
+            "date": "2026-12-03T04:35:21.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/tFZ79tLDBbYskQJC9ZWK0gQHQOgktkYKzjRqdZuQ.webp"
+          },
+          {
+            "title": "Նավթի գներն աճել են - 02/12/26",
+            "url": "https://armenpress.am/hy/article/1267246",
+            "date": "2026-12-03T04:34:23.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/y3bRCRcyTQOcqgcooQAeyKOwc07YrcaCWpxxUgPZ.webp"
+          },
           {
             "title": "Պուտինը Ռուսաստանը համարում է Հայաստանի հիմնական առևտրատնտեսական գործընկերը",
             "url": "https://armenpress.am/hy/article/1267239",
@@ -4302,42 +4332,18 @@
             "url": "https://armenpress.am/hy/article/1267206",
             "date": "2026-12-02T12:42:21.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/02/uumk0mtGdGZopSXs72RWB7p746CgfbUDcEIS5RS4.webp"
-          },
-          {
-            "title": "Ասիական ինդեքսներ - 02/12/26",
-            "url": "https://armenpress.am/hy/article/1267205",
-            "date": "2026-12-02T12:41:10.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/02/VucucygjYXEAqiCkVwYPznd8i8brNmolkIOP2vXC.webp"
-          },
-          {
-            "title": "Եվրոպական ինդեքսներ - 01/12/26",
-            "url": "https://armenpress.am/hy/article/1267140",
-            "date": "2026-12-02T05:45:40.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/26/lAJbeJeLKOZDgxtcqxik8hf7gDTfc98s4pNdcywX.webp"
-          },
-          {
-            "title": "NYMEX. Թանկարժեք մետաղների գներ - 01/12/26",
-            "url": "https://armenpress.am/hy/article/1267139",
-            "date": "2026-12-02T05:44:34.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/28/c7KGzq8pCQ9Ifbtqy8Ni1zUrb9ozNqxOhCyameq1.webp"
-          },
-          {
-            "title": "Նավթի գներն աճել են - 01/12/26",
-            "url": "https://armenpress.am/hy/article/1267138",
-            "date": "2026-12-02T05:43:28.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/07/08/nZl1l7uRbHdyjjQxS7UQKgA93TjDZdD097Kr6krS.webp"
-          },
-          {
-            "title": "ՀՀ ԿԲ. թանկարժեք մետաղների գներ և փոխարժեքներ-01/12/26",
-            "url": "https://armenpress.am/hy/article/1267108",
-            "date": "2026-12-01T13:20:51.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/12/fhWfSPsNo9vVXCdHTnzBpYl4BFpLc1FDsjnOrwib.webp"
           }
         ]
       },
       {
         "categoryKey": "world",
         "articles": [
+          {
+            "title": "Հեզբոլլահի կողմնակիցները երկրորդ օրն անընդմեջ բողոքի ցույցեր են անցկացրել Բեյրութում",
+            "url": "https://armenpress.am/hy/article/1267250",
+            "date": "2026-12-03T05:19:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/C8tMA2OhDzWxHXXMHuUyGlkrAgxrxT81vWuVSoxU.webp"
+          },
           {
             "title": "Դոնալդ Թրամփը խոսել է G20-ի գագաթնաժողովին Ռուսաստանի մասնակցության մասին",
             "url": "https://armenpress.am/hy/article/1267243",
@@ -4391,12 +4397,6 @@
             "url": "https://armenpress.am/hy/article/1267213",
             "date": "2026-12-02T13:15:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/02/gEkOTB0PH0w6d9D3PuYyk2t4oo61hgCI45MMZkTs.webp"
-          },
-          {
-            "title": "Ռուբիոն Վարշավային խորհուրդ է տվել Կիևի հետ քննարկել Ուկրաինայի օդային տարածքում հրթիռների ոչնչացման հարցը",
-            "url": "https://armenpress.am/hy/article/1267207",
-            "date": "2026-12-02T12:52:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/02/FMYRoPQ5cGwzMjydCwKNHUKcDmT6hpE1SA32Abq0.webp"
           }
         ]
       },
@@ -4686,6 +4686,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Первый форум FT Live в Армении открылся в Ереване: принимают участие около 180 участников в зале и более 800 онлайн из 42 стран и территорий",
+            "url": "https://armenpress.am/ru/article/1267234",
+            "date": "2026-12-03T05:00:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/02/CGzELUKDeGlK3Kuyg3SBU0W0RDiSM0fXVVGRM9C0.webp"
+          },
+          {
             "title": "На территории Республики Армения все автодороги в основном проходимы",
             "url": "https://armenpress.am/ru/article/1267244",
             "date": "2026-12-02T17:35:00.000Z",
@@ -4738,18 +4744,42 @@
             "url": "https://armenpress.am/ru/article/1267201",
             "date": "2026-12-02T13:16:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/02/Jr1LXF2dV4kxoofiZJ3JfJiYejr41sFv9vsj9Hmd.webp"
-          },
-          {
-            "title": "Встреча Трампа и Алиева значительно повышает цену мира на Южном Кавказе - Армен Петросян",
-            "url": "https://armenpress.am/ru/article/1267199",
-            "date": "2026-12-02T12:49:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/02/WAFyKW03hqSzK2YwCTLR8ExsuFUc9vPHMs0judaI.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Первый форум FT Live в Армении открылся в Ереване: принимают участие около 180 участников в зале и более 800 онлайн из 42 стран и территорий",
+            "url": "https://armenpress.am/ru/article/1267234",
+            "date": "2026-12-03T05:00:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/02/CGzELUKDeGlK3Kuyg3SBU0W0RDiSM0fXVVGRM9C0.webp"
+          },
+          {
+            "title": "Европейские индексы - 02-12-26",
+            "url": "https://armenpress.am/ru/article/1267249",
+            "date": "2026-12-03T04:37:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/KaCAsOt9nOjUy2ohEw8XZ6y2B8vGedsn3T9uMv1c.webp"
+          },
+          {
+            "title": "Американские индексы - 02-12-26",
+            "url": "https://armenpress.am/ru/article/1267248",
+            "date": "2026-12-03T04:36:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/Oh0dVkA8H1VWOMoQtwULKQU2giHugvvi9gaFjp4Y.webp"
+          },
+          {
+            "title": "Цены на драгоценные металлы выросли - 02-12-26",
+            "url": "https://armenpress.am/ru/article/1267247",
+            "date": "2026-12-03T04:35:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/tFZ79tLDBbYskQJC9ZWK0gQHQOgktkYKzjRqdZuQ.webp"
+          },
+          {
+            "title": "Цены на нефть выросли - 02-12-26",
+            "url": "https://armenpress.am/ru/article/1267246",
+            "date": "2026-12-03T04:34:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/03/y3bRCRcyTQOcqgcooQAeyKOwc07YrcaCWpxxUgPZ.webp"
+          },
           {
             "title": "Путин считает Россию основным торгово-экономическим партнером Армении",
             "url": "https://armenpress.am/ru/article/1267239",
@@ -4779,36 +4809,6 @@
             "url": "https://armenpress.am/ru/article/1267205",
             "date": "2026-12-02T12:41:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/02/VucucygjYXEAqiCkVwYPznd8i8brNmolkIOP2vXC.webp"
-          },
-          {
-            "title": "Европейские индексы - 01-12-26",
-            "url": "https://armenpress.am/ru/article/1267140",
-            "date": "2026-12-02T05:45:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/26/lAJbeJeLKOZDgxtcqxik8hf7gDTfc98s4pNdcywX.webp"
-          },
-          {
-            "title": "Цены на драгоценные металлы - 01-12-26",
-            "url": "https://armenpress.am/ru/article/1267139",
-            "date": "2026-12-02T05:44:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/28/c7KGzq8pCQ9Ifbtqy8Ni1zUrb9ozNqxOhCyameq1.webp"
-          },
-          {
-            "title": "Цены на нефть выросли - 01-12-26",
-            "url": "https://armenpress.am/ru/article/1267138",
-            "date": "2026-12-02T05:43:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/07/08/nZl1l7uRbHdyjjQxS7UQKgA93TjDZdD097Kr6krS.webp"
-          },
-          {
-            "title": "Ваан Костанян и Хамид Гамбари обсудили возможности расширения армяно-иранского экономического сотрудничества",
-            "url": "https://armenpress.am/ru/article/1267106",
-            "date": "2026-12-01T13:24:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/01/nojYTsMKXYhcyfhgrpGmjvYAy8MRnVRFJwFjZWGe.webp"
-          },
-          {
-            "title": "Центробанк Армении: Цены на драгоценные металлы и курсы валют - 01-12-26",
-            "url": "https://armenpress.am/ru/article/1267108",
-            "date": "2026-12-01T13:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/12/fhWfSPsNo9vVXCdHTnzBpYl4BFpLc1FDsjnOrwib.webp"
           }
         ]
       },
@@ -10465,6 +10465,18 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "Russia's Putin on Armenia's EU membership plans: Simultaneous membership in both organizations is incompatible",
+            "url": "https://news.am/en/news/1078689",
+            "date": "2026-12-02T16:21:00.000Z",
+            "image": "https://news.am/storage/media/26/11/06/ntj4261mUVvGZ7av.webp"
+          },
+          {
+            "title": "Russia, Armenia leaders’ meeting kicks off in Kremlin",
+            "url": "https://news.am/en/news/1078682",
+            "date": "2026-12-02T15:57:00.000Z",
+            "image": "https://news.am/storage/media/26/12/02/jmhyy4voRP4jKH4T.webp"
+          },
+          {
             "title": "Erdogan reacts to Trump's remarks on selling F-35 fighter jets to Turkey",
             "url": "https://news.am/en/news/1078646",
             "date": "2026-12-02T14:37:00.000Z",
@@ -10511,18 +10523,6 @@
             "url": "https://news.am/en/news/1078598",
             "date": "2026-12-02T11:23:00.000Z",
             "image": "https://news.am/storage/media/26/12/02/OkJ0bLS9sWbx1BO1.webp"
-          },
-          {
-            "title": "China president announces important agreements with North Korea leader on cooperation",
-            "url": "https://news.am/en/news/1078556",
-            "date": "2026-12-02T11:08:00.000Z",
-            "image": "https://news.am/storage/media/26/11/19/NYwzTcXw81qIZNZK.webp"
-          },
-          {
-            "title": "Who left for Moscow with Armenia premier?",
-            "url": "https://news.am/en/news/1078597",
-            "date": "2026-12-02T10:06:00.000Z",
-            "image": "https://news.am/storage/media/26/12/02/EmJBhhJOdy2uuUNi.webp"
           }
         ]
       },
@@ -10597,6 +10597,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Achraf Hakimi named Africa’s best player for the second consecutive year",
+            "url": "https://sport.news.am/eng/news/170645/",
+            "date": "2026-12-03T05:04:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/12/170645.jpg"
+          },
+          {
             "title": "Barcelona beat Atletico (video)",
             "url": "https://sport.news.am/eng/news/170648/",
             "date": "2026-12-02T22:27:00.000Z",
@@ -10649,12 +10655,6 @@
             "url": "https://sport.news.am/eng/news/170626/",
             "date": "2026-12-02T08:37:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/12/170626.jpg"
-          },
-          {
-            "title": "NBA: Game results, highlights of the day",
-            "url": "https://sport.news.am/eng/news/170625/",
-            "date": "2026-12-02T08:02:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/12/170625.jpg"
           }
         ]
       },
@@ -10662,6 +10662,12 @@
         "categoryKey": "economics",
         "label": "Economics",
         "articles": [
+          {
+            "title": "Putin to Pashinyan: Russia remains Armenia's main trade, economic partner",
+            "url": "https://news.am/en/news/1078686",
+            "date": "2026-12-02T16:10:00.000Z",
+            "image": "https://news.am/storage/media/26/11/18/wMSweIcDAc6IkSIF.webp"
+          },
           {
             "title": "Armeconombank and the European Investment Bank Sign Finance Contract",
             "url": "https://news.am/en/news/1078634",
@@ -10715,12 +10721,6 @@
             "url": "https://news.am/en/news/1078439",
             "date": "2026-12-01T16:28:00.000Z",
             "image": "https://news.am/storage/media/26/07/16/rr9Ca2nzSU1mReen.webp"
-          },
-          {
-            "title": "Economy minister: Armenia gets European-level recognition in 3 areas of accreditation, Armenian products’ entry into international markets will be easier",
-            "url": "https://news.am/en/news/1078392",
-            "date": "2026-12-01T13:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/01/B93cJvLpiZdtSjxd.webp"
           }
         ]
       },
@@ -11127,10 +11127,46 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "ՔՊ–ն կարգապահական վարույթ է հարուցել Արտակ Բեգլարյանին թիրախավորած ՔՊ–ականի նկատմամբ",
+            "url": "https://news.am/hy/news/1078748",
+            "date": "2026-12-03T05:20:00.000Z",
+            "image": "https://news.am/storage/media/26/12/03/FVt6figMPyurnDBv.webp"
+          },
+          {
+            "title": "Սա փոքր հաղթանակ է` դեպի ուժեղ Հայաստան և դեպի ալիևյան սահմանադրության պարտադրանքի չեղարկում. «Ուժեղ Հայաստան»",
+            "url": "https://news.am/hy/news/1078747",
+            "date": "2026-12-03T05:11:00.000Z",
+            "image": "https://news.am/storage/media/26/12/03/b53DP9V1YPlAiO14.webp"
+          },
+          {
+            "title": "«Ադրբեջան» գրառմամբ ՀՀ անձնագիր վերցնելը պարտադիր չէ` բնակարանային ծրագրից օգտվելու համար. Գեղամ Ստեփանյան (վիդեո)",
+            "url": "https://news.am/hy/news/1078746",
+            "date": "2026-12-03T05:04:00.000Z",
+            "image": "https://news.am/storage/media/26/12/03/RUnc0VF8fKt1Uckh.webp"
+          },
+          {
+            "title": "«Փաստ». Անվտանգային վակուումի վտանգը. ինքնիշխանության ամրապնդո՞ւմ, թե՞ խորքային ռիսկեր",
+            "url": "https://news.am/hy/news/1078740",
+            "date": "2026-12-03T04:38:10.000Z",
+            "image": "https://news.am/storage/media/26/12/03/VmFs8pUcCX6UZUq4.webp"
+          },
+          {
+            "title": "«Հրապարակ»․ Սարգիս Մուրադյանը մեծ խնջույք է կազմակերպել",
+            "url": "https://news.am/hy/news/1078739",
+            "date": "2026-12-03T04:32:00.000Z",
+            "image": "https://news.am/storage/media/26/12/03/z9glTIJKkeMRttKS.webp"
+          },
+          {
             "title": "«Ժողովուրդ». Պուտինը՝ մարտահրավերների, Փաշինյանը՝ նոր հնարավորությունների մասին. ի՞նչ մնաց Կրեմլի փակ դռների հետևում",
             "url": "https://news.am/hy/news/1078737",
             "date": "2026-12-03T04:26:00.000Z",
             "image": "https://news.am/storage/media/26/12/03/kPI6uCjVFQ0HkCEm.webp"
+          },
+          {
+            "title": "Սամվել Կարապետյանին արգելվել է շփվել մամուլի հետ. նման իրավունք ունեն միայն ընտանիքի անդամները",
+            "url": "https://news.am/hy/news/1078738",
+            "date": "2026-12-03T04:22:00.000Z",
+            "image": "https://news.am/storage/media/26/12/03/bAaqU7cKYKK808Wh.webp"
           },
           {
             "title": "«Հրապարակ»․ ՔՊ-ում նեղսրտած են. հետին պլան են մղվել",
@@ -11149,42 +11185,6 @@
             "url": "https://news.am/hy/news/1078736",
             "date": "2026-12-03T04:04:00.000Z",
             "image": "https://news.am/storage/media/26/12/03/tJ9t0mGXGKXC3sbe.webp"
-          },
-          {
-            "title": "«Փաստ». Փորձում են բովանդակային քննարկման իմիտացիա ստեղծել",
-            "url": "https://news.am/hy/news/1078730",
-            "date": "2026-12-03T04:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/03/cDRo9Jt9MsHSxKLU.webp"
-          },
-          {
-            "title": "Պետք է այդ ՔՊ-ականը ներողություն խնդրի ու պատասխանատվության ենթարկվի. Արտակ Բեգլարյան",
-            "url": "https://news.am/hy/news/1078732",
-            "date": "2026-12-03T03:57:00.000Z",
-            "image": "https://news.am/storage/media/26/12/03/cHBaVPqoGEQeF1tF.webp"
-          },
-          {
-            "title": "«Փաստ». Ընդդիմության «բետոնե պատը». վեց մանդատի սահմանադրական փակուղին",
-            "url": "https://news.am/hy/news/1078728",
-            "date": "2026-12-03T03:40:00.000Z",
-            "image": "https://news.am/storage/media/26/12/03/fBSgMiDb6Nd3Biwt.webp"
-          },
-          {
-            "title": "Թրամփը թույլատրել է Սիրիան դիտարկել որպես ԱՄՆ ռազմական օգնության ստացող",
-            "url": "https://news.am/hy/news/1078722",
-            "date": "2026-12-02T20:41:00.000Z",
-            "image": "https://news.am/storage/media/26/11/19/aTQwNt9mq7waG087.webp"
-          },
-          {
-            "title": "Հայաստանը հեռանում է Ռուսաստանից, Ադրբեջանն ամրապնդում է կապերն ԱՄՆ-ի հետ, իսկ Վրաստանը կորցնում է դիրքերը․ Սաակաշվիլի",
-            "url": "https://news.am/hy/news/1078720",
-            "date": "2026-12-02T20:26:00.000Z",
-            "image": "https://news.am/storage/media/26/08/11/TkkHKs0cY3cP2FOG.webp"
-          },
-          {
-            "title": "Լեհաստանի վարչապետը երկրի նախկին կառավարությանը մեղադրել է Pegasus-ի միջոցով իր խոսակցություններն ապօրինի գաղտնալսելու մեջ",
-            "url": "https://news.am/hy/news/1078719",
-            "date": "2026-12-02T20:11:00.000Z",
-            "image": "https://news.am/storage/media/26/05/18/XUQrAvsjCy1CaRjD.webp"
           }
         ]
       },
@@ -11259,6 +11259,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Հակիմին երկրորդ տարին անընդմեջ՝ Աֆրիկայի լավագույն ֆուտբոլիստ",
+            "url": "https://sport.news.am/arm/news/170645/",
+            "date": "2026-12-03T05:04:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/12/170645.jpg"
+          },
+          {
             "title": "«Բարսելոնան» պարտության մատնեց Մադրիդի «Աթլետիկոյին» (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/170648/",
             "date": "2026-12-02T22:27:00.000Z",
@@ -11311,12 +11317,6 @@
             "url": "https://sport.news.am/arm/news/170635/",
             "date": "2026-12-02T16:20:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/12/170635.jpg"
-          },
-          {
-            "title": "Թալանել են «Ռեալի» նախկին խաղացող Սոլդադոյի տունը",
-            "url": "https://sport.news.am/arm/news/170633/",
-            "date": "2026-12-02T15:07:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/12/170633.jpg"
           }
         ]
       },
@@ -11391,6 +11391,12 @@
         "label": "NEWS.am Style",
         "articles": [
           {
+            "title": "ԴԵԿՏԵՄԲԵՐԻ 3-Ի ՁԵՐ ՌՈՄԱՆՏԻԿ ՀՈՐՈՍԿՈՊԸ",
+            "url": "https://style.news.am/arm/news/117423/",
+            "date": "2026-12-03T05:00:00.000Z",
+            "image": "https://style.news.am/static/news/s/2026/12/117423.jpg"
+          },
+          {
             "title": "Ozempic-ը թանկարժեք ռեստորանների այցելուներին հասցրել է փսխման",
             "url": "https://style.news.am/arm/news/117421/",
             "date": "2026-12-02T19:01:00.000Z",
@@ -11443,12 +11449,6 @@
             "url": "https://style.news.am/arm/news/117414/",
             "date": "2026-12-02T11:25:00.000Z",
             "image": "https://style.news.am/static/news/s/2026/12/117414.jpg"
-          },
-          {
-            "title": "«Ես տասը տարի ապրել եմ վախի մեջ». K-pop աստղը առաջին անգամ խոսել է իր կարիերան կործանած սեքս սկանդալի մասին",
-            "url": "https://style.news.am/arm/news/117413/",
-            "date": "2026-12-02T10:41:00.000Z",
-            "image": "https://style.news.am/static/news/s/2026/12/117413.jpg"
           }
         ]
       },
@@ -11921,6 +11921,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Ашраф Хакими второй год подряд стал лучшим футболистом Африки",
+            "url": "https://sport.news.am/rus/news/170645/",
+            "date": "2026-12-03T05:04:00.000Z",
+            "image": "https://sport.news.am/static/news/s/2026/12/170645.jpg"
+          },
+          {
             "title": "«Барселона» оказалась сильнее «Атлетико» (видео)",
             "url": "https://sport.news.am/rus/news/170648/",
             "date": "2026-12-02T22:27:00.000Z",
@@ -11973,12 +11979,6 @@
             "url": "https://sport.news.am/rus/news/170632/",
             "date": "2026-12-02T14:06:00.000Z",
             "image": "https://sport.news.am/static/news/s/2026/12/170632.jpg"
-          },
-          {
-            "title": "Главный тренер сборной Армении по футзалу: Матч со Швецией имеет для нас решающее значение",
-            "url": "https://sport.news.am/rus/news/170631/",
-            "date": "2026-12-02T13:04:00.000Z",
-            "image": "https://sport.news.am/static/news/s/2026/12/170631.jpg"
           }
         ]
       },
@@ -12053,6 +12053,12 @@
         "label": "NEWS.am Style",
         "articles": [
           {
+            "title": "ВАШ РОМАНТИЧЕСКИЙ ГОРОСКОП НА 3 ДЕКАБРЯ",
+            "url": "https://style.news.am/rus/news/117423/",
+            "date": "2026-12-03T05:00:00.000Z",
+            "image": "https://style.news.am/static/news/s/2026/12/117423.jpg"
+          },
+          {
             "title": "Ozempic довел посетителей дорогих ресторанов до рвоты",
             "url": "https://style.news.am/rus/news/117421/",
             "date": "2026-12-02T19:01:00.000Z",
@@ -12105,12 +12111,6 @@
             "url": "https://style.news.am/rus/news/117414/",
             "date": "2026-12-02T11:25:00.000Z",
             "image": "https://style.news.am/static/news/s/2026/12/117414.jpg"
-          },
-          {
-            "title": "«Десять лет я жила в страхе»: звезда K-pop впервые рассказала о секс-скандале, уничтожившем ее карьеру",
-            "url": "https://style.news.am/rus/news/117413/",
-            "date": "2026-12-02T10:41:00.000Z",
-            "image": "https://style.news.am/static/news/s/2026/12/117413.jpg"
           }
         ]
       },
