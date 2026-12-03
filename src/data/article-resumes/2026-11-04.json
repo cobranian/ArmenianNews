@@ -76,8 +76,12 @@
     "lastCallAt": "2026-12-02T14:31:15.389Z"
   },
   "https://armenpress.am/fr/article/1264759": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le livre « L’histoire d’un journaliste », consacré au Libanais Talal Khraïss, a été présenté le 3 novembre à Rome au Palazzo Grazioli, siège de l’Association de la presse étrangère. Publié par Difesa Online avec une préface de la sénatrice Stefania Craxi, l’ouvrage retrace sa carrière via des entretiens avec Andrea Cucco. La cérémonie a réuni des diplomates dont l’ambassadeur d’Arménie Vladimir Karapetyan et l’ambassadrice du Liban Carla Jazzar.",
+      "de": "Das Buch „L’histoire d’un journaliste“ über den libanesischen Journalisten Talal Khraïss wurde am 3. November in Rom im Palazzo Grazioli vorgestellt. Verlegt von Difesa Online mit einem Vorwort von Senatorin Stefania Craxi, schildert es seine Karriere basierend auf Interviews mit Andrea Cucco. Anwesend waren Diplomaten wie Armeniens Botschafter Vladimir Karapetyan und die libanesische Botschafterin Carla Jazzar.",
+      "it": "Il libro « L’histoire d’un journaliste » sul giornalista libanese Talal Khraïss è stato presentato il 3 novembre a Roma a Palazzo Grazioli, sede dell’Associazione della stampa estera. Pubblicato da Difesa Online con prefazione della senatrice Stefania Craxi, ripercorre la sua carriera tramite interviste ad Andrea Cucco. Hanno partecipato diplomatici tra cui l’ambasciatore armeno Vladimir Karapetyan e quella libanese Carla Jazzar."
+    },
     "url": "https://armenpress.am/fr/article/1264759",
     "lang": "fr",
     "source": "armenpress",
@@ -85,9 +89,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/11/04/sxqHwqBAcFYVta8P6vzecc344zqdVe1LmLQJJcaq.webp",
     "rubric": "culture",
     "date": "2026-11-04T15:07:00.000Z",
-    "checkedAt": "2026-12-02T14:31:15.389Z",
+    "checkedAt": "2026-12-03T10:31:54.529Z",
     "hash": "1a5b558cf944",
-    "lastCallAt": "2026-12-02T14:31:15.389Z"
+    "lastCallAt": "2026-12-03T10:31:54.529Z"
   },
   "https://armenpress.am/fr/article/1264764": {
     "attempts": 1,

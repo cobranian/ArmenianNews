@@ -85,8 +85,12 @@
     "geminiAt": "2026-12-02T15:30:44.699Z"
   },
   "https://armenieinfo.tv/aliyev-et-trump-se-rencontrent-a-la-maison-blanche-signent-des-accords-sur-la-defense-lia-et-la-cooperation-energetique/": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le président azerbaïdjanais Ilham Aliyev et le président américain Donald Trump se sont rencontrés mardi à la Maison-Blanche. Ils ont signé une charte de coopération stratégique et plusieurs accords bilatéraux couvrant la défense, l'IA, l'énergie et les infrastructures. Trump a signé une détermination présidentielle levant définitivement les restrictions de la Section 907 sur l'aide américaine à l'Azerbaïdjan. Les deux dirigeants ont évoqué le processus de paix avec l'Arménie et la question nucléaire iranienne.",
+      "de": "Der aserbaidschanische Präsident Ilham Aliyev und US-Präsident Donald Trump trafen sich am Dienstag im Weißen Haus. Sie unterzeichneten eine Charta zur strategischen Zusammenarbeit und mehrere bilaterale Abkommen zu Verteidigung, KI, Energie und Infrastruktur. Trump unterzeichnete eine präsidentielle Bestimmung, die die Beschränkungen des Section 907 für US-Hilfe an Aserbaidschan dauerhaft aufhebt. Beide sprachen über den Friedensprozess mit Armenien und die iranische Atomfrage.",
+      "it": "Il presidente azero Ilham Aliyev e il presidente statunitense Donald Trump si sono incontrati martedì alla Casa Bianca. Hanno firmato una carta di cooperazione strategica e diversi accordi bilaterali su difesa, IA, energia e infrastrutture. Trump ha firmato una determinazione presidenziale che revoca definitivamente le restrizioni della Sezione 907 sugli aiuti statunitensi all'Azerbaigian. I due leader hanno discusso del processo di pace con l'Armenia e della questione nucleare iraniana."
+    },
     "url": "https://armenieinfo.tv/aliyev-et-trump-se-rencontrent-a-la-maison-blanche-signent-des-accords-sur-la-defense-lia-et-la-cooperation-energetique/",
     "lang": "fr",
     "source": "armenieinfotv",
@@ -94,8 +98,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796178909-3072.jpg",
     "rubric": "politique",
     "date": "2026-12-02T18:30:00.000Z",
-    "checkedAt": "2026-12-02T19:30:45.915Z",
-    "hash": "1303173ce5f0"
+    "checkedAt": "2026-12-03T10:31:54.529Z",
+    "hash": "1303173ce5f0",
+    "lastCallAt": "2026-12-03T10:31:54.529Z"
   },
   "https://armenieinfo.tv/athenes-le-musee-de-lacropole-consacre-une-exposition-a-larmenie-antique/": {
     "attempts": 1,
@@ -224,8 +229,12 @@
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
   "https://armenieinfo.tv/un-general-russe-affirme-que-la-base-militaire-en-armenie-est-essentielle-pour-linfluence-de-moscou/": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le lieutenant-général russe Nikolay Staskov a affirmé que la base militaire en Arménie est essentielle pour l'influence de Moscou dans la région. Il a déclaré à l'agence NSN que la Russie ne la retirera pas. Le Premier ministre Nikol Pachinian a répondu qu'Erevan ne voit pas la nécessité de cette présence, mais reste ouvert aux discussions si Moscou le souhaite. Pachinian a précisé que c'est la partie russe qui a soulevé le sujet, notamment via Dmitri Peskov avant sa visite du 3 décembre.",
+      "de": "Der russische Generalleutnant Nikolaj Staskow betonte, der Militärstützpunkt in Armenien sei entscheidend für Moskaus Einfluss in der Region. Gegenüber der Agentur NSN schloss er einen Abzug aus. Ministerpräsident Nikol Paschinjan erklärte, Armenien sehe keine Notwendigkeit für die Basis, sei aber zu Gesprächen bereit, falls Russland den Verbleib wünsche. Paschinjan stellte klar, dass die russische Seite das Thema angesprochen habe, auch vor seinem Besuch am 3. Dezember.",
+      "it": "Il tenente generale russo Nikolay Staskov ha affermato che la base militare in Armenia è essenziale per l'influenza di Mosca nella regione. Ha dichiarato all'agenzia NSN che la Russia non la ritirerà. Il premier Nikol Pashinyan ha risposto che Erevan non vede la necessità della presenza russa, ma è aperto a discuterne se Mosca lo desidera. Pashinyan ha precisato che la questione è stata sollevata dalla parte russa, anche prima della sua visita del 3 dicembre."
+    },
     "url": "https://armenieinfo.tv/un-general-russe-affirme-que-la-base-militaire-en-armenie-est-essentielle-pour-linfluence-de-moscou/",
     "lang": "fr",
     "source": "armenieinfotv",
@@ -233,8 +242,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-55442.jpg",
     "rubric": "politique",
     "date": "2026-12-02T17:30:00.000Z",
-    "checkedAt": "2026-12-02T18:30:41.507Z",
-    "hash": "8af3ddf7f5f7"
+    "checkedAt": "2026-12-03T10:31:54.529Z",
+    "hash": "8af3ddf7f5f7",
+    "lastCallAt": "2026-12-03T10:31:54.529Z"
   },
   "https://armenpress.am/en/article/1267136": {
     "attempts": 1,
@@ -916,17 +926,22 @@
     "hash": "d827431efd6d"
   },
   "https://armenpress.am/en/article/1267239": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian President Vladimir Putin met Armenian Prime Minister Nikol Pashinyan in Moscow on 2 December. Putin stated Russia remains Armenia's main trade and economic partner, citing bilateral trade of around $6.4 billion last year. He noted Russian direct investment in Armenia exceeds $4 billion and annual remittances from Armenian citizens in Russia total about $4 billion, roughly 13% of Armenia's GDP. Putin also highlighted the nearly three million-strong Armenian community in Russia.",
+      "de": "Der russische Präsident Wladimir Putin traf am 2. Dezember in Moskau den armenischen Ministerpräsidenten Nikol Paschinjan. Putin erklärte, Russland bleibe Armeniens wichtigster Handels- und Wirtschaftspartner und nannte ein bilaterales Handelsvolumen von rund 6,4 Milliarden Dollar im Vorjahr. Russische Direktinvestitionen in Armenien beliefen sich auf über 4 Milliarden Dollar, jährliche Rücküberweisungen armenischer Staatsbürger in Russland auf etwa 4 Milliarden Dollar, rund 13 % des armenischen BIP. Putin hob zudem die fast drei Millionen starke armenische Gemeinschaft in Russland hervor.",
+      "it": "Il presidente russo Vladimir Putin ha incontrato il primo ministro armeno Nikol Pashinyan a Mosca il 2 dicembre. Putin ha affermato che la Russia rimane il principale partner commerciale ed economico dell'Armenia, citando un interscambio bilaterale di circa 6,4 miliardi di dollari lo scorso anno. Gli investimenti diretti russi in Armenia superano i 4 miliardi di dollari e le rimesse annuali dei cittadini armeni in Russia ammontano a circa 4 miliardi, pari a circa il 13% del PIL armeno. Putin ha anche evidenziato la comunità armena in Russia, forte di quasi tre milioni di persone."
+    },
     "url": "https://armenpress.am/en/article/1267239",
     "lang": "en",
     "source": "armenpress",
     "title": "Putin says Russia remains Armenia’s main trade and economic partner",
     "image": "https://armenpress.am/storage/images/articles/2026/12/02/1NVqx0zObvUFe9RcaIDGX4MgD8t5RXTYDXlV8FDy.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-02T17:56:00.000Z",
-    "checkedAt": "2026-12-02T21:30:55.074Z",
-    "hash": "47441ded6bd5"
+    "checkedAt": "2026-12-03T10:31:54.529Z",
+    "hash": "47441ded6bd5",
+    "lastCallAt": "2026-12-03T10:31:54.529Z"
   },
   "https://armenpress.am/en/article/1267241": {
     "attempts": 1,
@@ -1092,7 +1107,7 @@
     "geminiAt": "2026-12-02T14:31:15.389Z"
   },
   "https://armenpress.am/fr/article/1267156": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/fr/article/1267156",
     "lang": "fr",
@@ -1101,7 +1116,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/02/jq20WNmGOfoxr9T7GXovvTTgws9VYnem1ECuC1od.webp",
     "rubric": "armenie",
     "date": "2026-12-02T08:09:00.000Z",
-    "checkedAt": "2026-12-03T00:32:44.231Z"
+    "checkedAt": "2026-12-03T10:31:54.529Z"
   },
   "https://armenpress.am/fr/article/1267163": {
     "attempts": 1,
@@ -1140,8 +1155,12 @@
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
   "https://armenpress.am/fr/article/1267185": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le porte-parole du Kremlin Dmitri Peskov a précisé l'ordre du jour de la rencontre entre le Premier ministre arménien Nikol Pashinyan et le président russe Vladimir Poutine prévue le 2 décembre. Les discussions porteront sur les relations bilatérales, le choix entre l'adhésion à l'Union européenne et le maintien dans l'Union économique eurasiatique, ainsi que sur la situation régionale et internationale. La rencontre est attendue après 15 heures heure de Moscou (16 heures à Erevan).",
+      "de": "Kreml-Sprecher Dmitri Peskov hat die Agenda für das Treffen zwischen dem armenischen Ministerpräsidenten Nikol Pashinyan und dem russischen Präsidenten Wladimir Putin am 2. Dezember präzisiert. Es geht um bilaterale Beziehungen, die Wahl zwischen EU-Beitritt und Verbleib in der Eurasischen Wirtschaftsunion sowie regionale und internationale Themen. Das Treffen wird nach 15 Uhr Moskauer Zeit (16 Uhr Jerewan) erwartet.",
+      "it": "Il portavoce del Cremlino Dmitri Peskov ha precisato l'agenda dell'incontro tra il premier armeno Nikol Pashinyan e il presidente russo Vladimir Putin previsto per il 2 dicembre. I colloqui verteranno sulle relazioni bilaterali, la scelta tra l'adesione all'UE e la permanenza nell'Unione economica eurasiatica, oltre che sulla situazione regionale e internazionale. L'incontro è atteso dopo le 15 ora di Mosca (16 a Erevan)."
+    },
     "url": "https://armenpress.am/fr/article/1267185",
     "lang": "fr",
     "source": "armenpress",
@@ -1149,8 +1168,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/02/lFXj2Rz8TblZ9Xzmxq70ciSuK3tyjc69af62rVrn.webp",
     "rubric": "armenie",
     "date": "2026-12-02T13:28:00.000Z",
-    "checkedAt": "2026-12-02T18:30:41.507Z",
-    "hash": "89bcbb068d6c"
+    "checkedAt": "2026-12-03T10:31:54.529Z",
+    "hash": "89bcbb068d6c",
+    "lastCallAt": "2026-12-03T10:31:54.529Z"
   },
   "https://armenpress.am/fr/article/1267193": {
     "attempts": 1,
@@ -1207,8 +1227,12 @@
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
   "https://armenpress.am/fr/article/1267239": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le Premier ministre arménien Nikol Pashinyan a rencontré le président russe Vladimir Poutine au Kremlin. Les deux dirigeants ont qualifié leurs relations bilatérales d'axe stratégique. Poutine a souligné les forts liens commerciaux, avec un volume d'échanges de 6,4 milliards de dollars en 2023, et l'importance de la diaspora arménienne en Russie. Il a également évoqué l'incompatibilité entre l'adhésion de l'Arménie à l'UE et son appartenance à l'Union économique eurasiatique.",
+      "de": "Der armenische Premierminister Nikol Pashinyan traf den russischen Präsidenten Wladimir Putin im Kreml. Beide bezeichneten die bilateralen Beziehungen als strategische Achse. Putin hob den Handelsumsatz von 6,4 Milliarden Dollar (2023) und die große armenische Diaspora in Russland hervor. Er sprach auch die Unvereinbarkeit eines EU-Beitritts Armeniens mit der Mitgliedschaft in der Eurasischen Wirtschaftsunion an.",
+      "it": "Il Primo Ministro armeno Nikol Pashinyan ha incontrato il Presidente russo Vladimir Putin al Cremlino. Entrambi hanno definito le relazioni bilaterali un asse strategico. Putin ha evidenziato gli intensi legami commerciali, con un interscambio di 6,4 miliardi di dollari nel 2023, e l'importanza della diaspora armena in Russia. Ha inoltre sollevato l'incompatibilità tra l'adesione dell'Armenia all'UE e l'appartenenza all'Unione economica eurasiatica."
+    },
     "url": "https://armenpress.am/fr/article/1267239",
     "lang": "fr",
     "source": "armenpress",
@@ -1216,8 +1240,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/02/1NVqx0zObvUFe9RcaIDGX4MgD8t5RXTYDXlV8FDy.webp",
     "rubric": "armenie",
     "date": "2026-12-02T17:19:00.000Z",
-    "checkedAt": "2026-12-02T20:30:49.147Z",
-    "hash": "4447385171fb"
+    "checkedAt": "2026-12-03T10:31:54.529Z",
+    "hash": "4447385171fb",
+    "lastCallAt": "2026-12-03T10:31:54.529Z"
   },
   "https://armenpress.am/hy/article/1267043": {
     "attempts": 1,
