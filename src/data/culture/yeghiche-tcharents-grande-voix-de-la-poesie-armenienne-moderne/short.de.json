@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Tscharenz · Versteckte Botschaft",
+      "title": "Geheimer Appell",
+      "text": "Im zensierten Buch verbarg Tscharenz den Ruf: «Armenisches Volk, deine einzige Rettung liegt in deiner geeinten Kraft».",
+      "spoken": "Tscharenz verbarg einen geheimen Ruf nach Einheit des armenischen Volkes.",
+      "big": false
+    },
+    {
+      "eyebrow": "Kaukasusfront",
+      "title": "1915",
+      "text": "Mit achtzehn Jahren meldete er sich freiwillig und verarbeitete den Völkermord in der ergreifenden Dantesken Legende.",
+      "spoken": "1915 erlebte er mit achtzehn Jahren das Entsetzen an der Kaukasusfront.",
+      "big": true
+    },
+    {
+      "eyebrow": "Nationale Poesie",
+      "title": "«Geliebte Heimat»",
+      "text": "Zwischen 1920 und 1921 verfasste er Jes im anusch Hajastani und feierte das Wort und die Sonne seiner Heimat.",
+      "spoken": "Seine berühmte Ode feiert inbrünstig das Wort und die Sonne Armeniens.",
+      "big": false
+    },
+    {
+      "eyebrow": "Grosse Säuberung",
+      "title": "1937",
+      "text": "Vom NKWD verhaftet, starb der Dichter am 27. November 1937 im Gefängnis von Jerewan mit nur vierzig Jahren.",
+      "spoken": "1937 vom NKWD verhaftet, starb er im Gefängnis mit vierzig Jahren.",
+      "big": true
+    },
+    {
+      "eyebrow": "Tragisches Rätsel",
+      "title": "Unbekanntes Grab",
+      "text": "Nach seinem Tod im Gefängnis von Jerewan blieb die genaue Lage seines Grabs bis heute unbekannt.",
+      "spoken": "Die genaue Lage des Grabs des Dichters bleibt bis heute ein Rätsel.",
+      "big": false
+    },
+    {
+      "eyebrow": "Heimliche Rettung",
+      "title": "In der Erde",
+      "text": "Seine Freundin Regina Ghasarjan rettete Notizbücher und Manuskripte, indem sie diese in der Erde vergrub.",
+      "spoken": "Die Künstlerin Regina Ghasarjan vergrub seine Manuskripte in der Erde.",
+      "big": false
+    },
+    {
+      "eyebrow": "Nachwelt",
+      "title": "Blick auf den Ararat",
+      "text": "1955 rehabilitiert, gab er einer Stadt den Namen, und der 1957 erbaute Tscharenz-Bogen blickt auf den Ararat.",
+      "spoken": "Rehabilitiert, ehrt ihn heute ein berühmter Bogen mit Blick auf den Ararat.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Jeghische Tscharenz",
+  "ytTitle": "Jeghische Tscharenz, das glühende Wort des modernen Armeniens",
+  "ytLead": "Als herausragende Figur der armenischen Literatur feierte Jeghische Tscharenz seine Heimat und trotzte der Zensur. 1937 im Gefängnis gestorben, hallt sein unbezwingbares Wort bis heute am Berg Ararat nach.",
+  "sourceHash": "e4f4222d487b4846047a6aa8eb7376d3ecdec81a77290365dfaa5efb8af34d78",
+  "model": "gemini-flash-latest"
+}
