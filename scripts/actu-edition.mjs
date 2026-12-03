@@ -47,14 +47,24 @@ const dry = args.includes('--dry')
 const fixtureBackdrops = args.includes('--fixture-backdrops')
 
 const RESERVE = 6 // sujets de réserve : un sujet refusé cède sa place au suivant
-const sticky = {}
+// Le repli (modèles :free) reste collé pour UN sujet seulement : le 3 déc., un repli pris après le 1er sujet a
+// écrit les 13 suivants, tous refusés (citations hors résumé, titres trop longs). Chaque sujet retente Gemini.
+let sticky = {}
+const fellBackOnce = new Set()
 let written = 0
 let refused = 0
 const refuse = (lang, key, why) => {
   refused++
   console.log(`✗ actu-video/${lang} : ${key} — ${why}`)
 }
-const ask = async (messages, temperature = 0.2) => (await chatResilient({ messages, temperature, sticky })).text
+const ask = async (messages, temperature = 0.2) => {
+  const r = await chatResilient({ messages, temperature, sticky })
+  if (r.fellBack && !fellBackOnce.has(sticky)) {
+    fellBackOnce.add(sticky)
+    console.log(`  (repli sur ${r.model} : ${String(r.primaryError?.message ?? r.primaryError ?? '').split('\n')[0].slice(0, 120)})`)
+  }
+  return r.text
+}
 const errMsg = e => String(e?.message ?? e).split('\n')[0].slice(0, 200)
 
 const day = JSON.parse(await readFile(path.join(root, 'src/data/article-resumes', `${date}.json`), 'utf-8'))
@@ -137,6 +147,7 @@ try {
 let kept = 0
 for (const topic of topics) {
   if (kept >= max) break
+  sticky = {}
   try {
     if (await doTopic(topic)) kept++
   } catch (e) {
