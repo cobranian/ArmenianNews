@@ -34,7 +34,7 @@
     "stub": true
   },
   "https://armenianweekly.com/2026/12/03/thank-you-harry-derderian/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/03/thank-you-harry-derderian/",
     "lang": "en",
@@ -43,7 +43,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/thank-you-harry-derderian-feature-768x512.jpg",
     "rubric": "diaspora",
     "date": "2026-12-03T17:25:27.000Z",
-    "checkedAt": "2026-12-03T17:30:13.271Z"
+    "checkedAt": "2026-12-03T18:32:43.437Z"
   },
   "https://armenieinfo.tv/a-paris-lexposition-regards-croises-celebre-dix-ans-dengagement-de-muscari-pour-la-culture-armenienne/": {
     "attempts": 1,
@@ -98,6 +98,24 @@
     "checkedAt": "2026-12-03T10:31:54.529Z",
     "hash": "fd9d03d2d51a",
     "lastCallAt": "2026-12-03T10:31:54.529Z"
+  },
+  "https://armenieinfo.tv/je-ne-suis-pas-ne-en-azerbaidjan-les-armeniens-du-haut-karabagh-protestent-contre-la-mention-du-lieu-de-naissance-dans-les-passeports/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "En novembre, le gouvernement arménien a commencé à délivrer de nouveaux passeports biométriques indiquant l'Azerbaïdjan comme lieu de naissance pour les natifs du Haut-Karabagh. Cette standardisation obligatoire a provoqué une campagne de protestation sur les réseaux sociaux sous le hashtag « Je ne suis pas né en Azerbaïdjan », lancée par l'ancien Défenseur des droits de l'homme Gegham Stepanyan. Artak Beglaryan, chef de l'Union Artsakh, a dénoncé une négation de leur histoire et proposé d'utiliser les noms soviétiques ou de laisser le champ vide. Le Premier ministre Nikol Pachinian a répliqué que ces revendications ne soutiennent pas l'agenda de paix.",
+      "de": "Im November begann die armenische Regierung, neue biometrische Pässe auszustellen, die für in Bergkarabach Geborene Aserbaidschan als Geburtsort angeben. Diese verpflichtende Standardisierung löste eine Protestkampagne in sozialen Medien mit dem Hashtag „Ich wurde nicht in Aserbaidschan geboren“ aus, initiiert vom ehemaligen Menschenrechtsverteidiger Gegham Stepanyan. Artak Beglaryan, Leiter der Union Artsakh, kritisierte dies als Leugnung ihrer Geschichte und schlug sowjetische Namen oder ein leeres Feld vor. Ministerpräsident Nikol Paschinjan entgegnete, diese Forderungen unterstützten nicht die Friedensagenda.",
+      "it": "A novembre il governo armeno ha iniziato a rilasciare nuovi passaporti biometrici che indicano l'Azerbaigian come luogo di nascita per i nativi dell'Alto Karabakh. Questa standardizzazione obbligatoria ha scatenato una campagna di protesta sui social media con l'hashtag «Non sono nato in Azerbaigian», lanciata dall'ex Difensore dei diritti umani Gegham Stepanyan. Artak Beglaryan, capo dell'Unione Artsakh, ha denunciato una negazione della loro storia proponendo nomi sovietici o di lasciare il campo vuoto. Il Premier Nikol Pashinyan ha risposto che tali rivendicazioni non sostengono l'agenda di pace."
+    },
+    "url": "https://armenieinfo.tv/je-ne-suis-pas-ne-en-azerbaidjan-les-armeniens-du-haut-karabagh-protestent-contre-la-mention-du-lieu-de-naissance-dans-les-passeports/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "« Je ne suis pas né en Azerbaïdjan » : Les Arméniens du Haut-Karabagh protestent contre la mention du lieu de naissance dans les passeports",
+    "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796265331-1555.jpg",
+    "rubric": "politique",
+    "date": "2026-12-03T17:30:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "85fea3c658df",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
   },
   "https://armenieinfo.tv/laccord-entre-larmenie-et-les-etats-unis-sur-tripp-est-entre-en-vigueur/": {
     "attempts": 1,
@@ -891,8 +909,12 @@
     "lastCallAt": "2026-12-03T12:16:49.770Z"
   },
   "https://armenpress.am/en/article/1267327": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "en": "Central Bank Governor Martin Galstyan spoke at the \"Building Armenia's Next Phase of Growth\" forum organized by the Financial Times and Wilco Wealth Management. He stated Armenia aims to become a hub of macroeconomic stability to attract international investors. Galstyan reviewed past crises, including the 2020 pandemic and war, and outlined current priorities: balancing traditional and innovative industries, developing a cryptoasset legal framework, and advancing open finance. He noted foreign investors now buy 50% of dram-denominated government securities and emphasized the importance of regional connectivity.",
+      "de": "Zentralbankgouverneur Martin Galstyan sprach beim von der Financial Times und Wilco Wealth Management organisierten Forum \"Building Armenia's Next Phase of Growth\". Er erklärte, Armenien strebe an, ein Zentrum makroökonomischer Stabilität zu werden, um internationale Investoren anzuziehen. Galstyan blickte auf vergangene Krisen wie Pandemie und Krieg 2020 zurück und nannte Prioritäten: Ausgleich traditioneller und innovativer Industrien, rechtlicher Rahmen für Kryptoassets und Open Finance. Ausländische Investoren kauften nun 50 % der in Dram denominierten Staatsanleihen.",
+      "it": "Il governatore della Banca Centrale Martin Galstyan ha parlato al forum \"Building Armenia's Next Phase of Growth\" organizzato da Financial Times e Wilco Wealth Management. Ha affermato che l'Armenia mira a diventare un hub di stabilità macroeconomica per attrarre investitori internazionali. Galstyan ha rivisto le crisi passate, inclusi pandemia e guerra del 2020, e delineato le priorità: bilanciare industrie tradizionali e innovative, quadro legale per cryptoasset e open finance. Gli investitori esteri acquistano ora il 50% dei titoli di Stato in dram."
+    },
     "url": "https://armenpress.am/en/article/1267327",
     "lang": "en",
     "source": "armenpress",
@@ -900,9 +922,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/03/Cd8yDUcOgYM0cOwKmTwHHA5wErYG68UPqhtQ9BB3.webp",
     "rubric": "armenie",
     "date": "2026-12-03T14:31:00.000Z",
-    "checkedAt": "2026-12-03T17:30:13.271Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
     "hash": "2b535638d054",
-    "lastCallAt": "2026-12-03T17:30:13.271Z"
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
   },
   "https://armenpress.am/en/article/1267330": {
     "attempts": 1,
@@ -1520,6 +1542,42 @@
     "checkedAt": "2026-12-03T14:31:02.252Z",
     "hash": "cf505cedc019",
     "lastCallAt": "2026-12-03T14:31:02.252Z"
+  },
+  "https://armenpress.am/fr/article/1267327": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le président de la Banque centrale d'Arménie, Martin Galstyan, a déclaré lors du forum \"Building Armenia's Next Phase of Growth\" organisé par le Financial Times que la prochaine phase de développement doit équilibrer secteurs traditionnels et innovants. Il a souligné l'importance de la stabilité macroéconomique, de la transparence décisionnelle et du rôle accru du secteur privé. Galstyan a rappelé les crises de 2020 (COVID-19, guerre) et l'évolution depuis les transferts de la diaspora (80% du PIB dans les années 90) vers l'industrie et les technologies. Il a cité le projet Firebird (IA) financé par des banques arméniennes pour 500 millions de dollars initiaux.",
+      "de": "Der Präsident der Zentralbank Armeniens, Martin Galstyan, erklärte auf dem Forum \"Building Armenia's Next Phase of Growth\", organisiert von der Financial Times, dass die nächste Entwicklungsphase ein Gleichgewicht zwischen traditionellen und innovativen Sektoren erfordere. Er betonte die Bedeutung makroökonomischer Stabilität, transparenter Entscheidungsfindung und einer stärkeren Rolle des Privatsektors. Galstyan erinnerte an die Krisen 2020 (COVID-19, Krieg) und den Wandel seit Diaspora-Überweisungen (80% des BIP in den 90ern) hin zu Industrie und Technologie. Er nannte das Firebird-KI-Projekt, initial mit 500 Mio. Dollar von armenischen Banken finanziert.",
+      "it": "Il presidente della Banca centrale armena, Martin Galstyan, ha dichiarato al forum \"Building Armenia's Next Phase of Growth\" organizzato dal Financial Times che la prossima fase di sviluppo deve bilanciare settori tradizionali e innovativi. Ha sottolineato l'importanza della stabilità macroeconomica, della trasparenza decisionale e del ruolo crescente del settore privato. Galstyan ha ricordato le crisi del 2020 (COVID-19, guerra) e l'evoluzione dalle rimesse della diaspora (80% del PIL negli anni '90) all'industria e tecnologie. Ha citato il progetto Firebird (IA) finanziato da banche armene per 500 milioni di dollari iniziali."
+    },
+    "url": "https://armenpress.am/fr/article/1267327",
+    "lang": "fr",
+    "source": "armenpress",
+    "title": "Martin Galstyan: l'Arménie aspire à devenir un pôle de stabilité macroéconomique",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/03/Cd8yDUcOgYM0cOwKmTwHHA5wErYG68UPqhtQ9BB3.webp",
+    "rubric": "armenie",
+    "date": "2026-12-03T14:38:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "b34dced30758",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
+  "https://armenpress.am/fr/article/1267348": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Lors du forum « Building Armenia’s Next Phase of Growth » en Arménie, une table ronde a réuni Natalia Novta (FMI), Raymond Zakaria (BERD), Alexander Gevorkyan (Université St. John’s) et Marie Lou Papazian (TUMO). Novta a identifié quatre axes prioritaires : infrastructures, dynamisme des entreprises, accès aux marchés et capital humain. Zakaria a souligné le rôle des infrastructures dans l’initiative « Carrefour de la paix », citant les investissements de la BERD dans l’aéroport d’Erevan, les postes-frontières et la route Nord-Sud. Gevorkyan a averti sur l’écart salarial entre le secteur informatique et les secteurs traditionnels, appelant à une meilleure intégration. Papazian a insisté sur la formation précoce d’une main-d’œuvre flexible via une réforme de l’enseignement général.",
+      "de": "Beim Forum „Building Armenia’s Next Phase of Growth“ in Armenien diskutierten Natalia Novta (IWF), Raymond Zakaria (EBRD), Alexander Gevorkyan (St. John’s University) und Marie Lou Papazian (TUMO). Novta nannte vier Schwerpunkte: Infrastruktur, Unternehmensdynamik, Marktzugang und Humankapital. Zakaria betonte die Infrastruktur im Kontext der „Peace Crossroads“-Initiative und verwies auf EBRD-Investitionen in den Flughafen Jerewan, Grenzübergänge und die Nord-Süd-Straße. Gevorkyan warnte vor der Lohnlücke zwischen IT- und traditionellen Sektoren und forderte stärkere Integration. Papazian plädierte für frühe Ausbildung einer flexiblen Arbeitskraft durch Reform des allgemeinen Bildungssystems.",
+      "it": "Durante il forum \"Building Armenia’s Next Phase of Growth\" in Armenia, una tavola rotonda ha riunito Natalia Novta (FMI), Raymond Zakaria (BERS), Alexander Gevorkyan (St. John’s University) e Marie Lou Papazian (TUMO). Novta ha indicato quattro priorità: infrastrutture, dinamismo imprenditoriale, accesso ai mercati e capitale umano. Zakaria ha evidenziato il ruolo delle infrastrutture nell’iniziativa \"Crossroads of Peace\", citando investimenti BERS nell’aeroporto di Erevan, valichi di frontiera e la strada Nord-Sud. Gevorkyan ha avvertito sul divario salariale tra settore IT e settori tradizionali, chiedendo maggiore integrazione. Papazian ha sottolineato la formazione precoce di una forza lavoro flessibile tramite riforma dell’istruzione generale."
+    },
+    "url": "https://armenpress.am/fr/article/1267348",
+    "lang": "fr",
+    "source": "armenpress",
+    "title": "La prochaine phase de la croissance économique de l'Arménie, des infrastructures au capital humain : les experts ont identifié les principaux axes de développement",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/03/8rtWP30waHhNM4Z7opNqa3NxAXYvw4Rt3pUOCRPB.webp",
+    "rubric": "armenie",
+    "date": "2026-12-03T16:01:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "202eb5dbf584",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
   },
   "https://armenpress.am/hy/article/1267234": {
     "attempts": 1,
@@ -2858,6 +2916,28 @@
     "lastCallAt": "2026-12-03T17:30:13.271Z",
     "geminiAt": "2026-12-03T17:30:13.271Z"
   },
+  "https://armenpress.am/hy/article/1267362": {
+    "url": "https://armenpress.am/hy/article/1267362",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ԵՄ ՆԳ նախարարները քննարկել են միգրացիոն և սահմանային քաղաքականությունը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/03/ObxOduCV8dxb3ZUYxcljTczB66mBZTqmmKNYnvtt.webp",
+    "rubric": "monde",
+    "date": "2026-12-03T17:34:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1267363": {
+    "url": "https://armenpress.am/hy/article/1267363",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Սաուդյան Արաբիայում հութիների հարձակման հետևանքով զոհված 4 սիրիացի սպաների թվում ռազմածովային ուժերի հրամանատար է",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/03/mCjz9Zk962esmiQRhPXA6ktUaTzRBUTyF238CGFA.webp",
+    "rubric": "monde",
+    "date": "2026-12-03T17:57:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
   "https://armenpress.am/ru/article/1267234": {
     "attempts": 1,
     "resumes": {
@@ -4006,6 +4086,17 @@
     "checkedAt": "2026-12-03T16:34:46.068Z",
     "stub": true
   },
+  "https://civilnet.am/ru/news/1015791": {
+    "url": "https://civilnet.am/ru/news/1015791",
+    "lang": "ru",
+    "source": "civilnet",
+    "title": "Россия уходит с армянских границ: что дальше? Сергей Маркедонов I Александр Искандарян",
+    "image": "https://civilnet.am/storage/media/26/12/03/0V6Br67c627iX7yE.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T17:35:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
   "https://courrier.am/de-bucarest-la-mer-noire-sur-les-traces-des-armeniens-de-roumanie": {
     "attempts": 1,
     "resumes": {
@@ -4906,6 +4997,17 @@
     "checkedAt": "2026-12-03T16:34:46.068Z",
     "stub": true
   },
+  "https://hy.armradio.am/archives/774605": {
+    "url": "https://hy.armradio.am/archives/774605",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Ինչպե՞ս դյուրացնել դեղերի ստուգումն ու գրանցումը․ օրենսդիրը փոփոխություններ է նախատեսում «Դեղերի մասին» օրենքում",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/80e04293-11af-4c62-8e94-59c7ba65c292-768x512.avif",
+    "rubric": "societe",
+    "date": "2026-12-03T17:30:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
   "https://hy.armradio.am/archives/774610": {
     "url": "https://hy.armradio.am/archives/774610",
     "lang": "hy",
@@ -4954,6 +5056,39 @@
     "date": "2026-12-03T16:00:02.000Z",
     "checkedAt": "2026-12-03T16:34:46.068Z",
     "stub": true
+  },
+  "https://hy.armradio.am/archives/774632": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ Կոնգրեսի 38 անդամներ դեկտեմբերի 2-ին պատրաստել են նամակ նախագահ Դոնալդ Թրամփին և պետքարտուղար Մարկո Ռուբիոյին՝ պահանջելով հատուկ բանագնաց Սթիվեն Ուիթքոֆին հեռացնել ռուս-ուկրաինական բանակցություններից։ Նրանք մատնանշում են, որ Ուիթքոֆի վարած դիվանագիտությունը և Կրեմլին կատարած միակողմանի զիջումները չեն տվել արդյունք, իսկ նրա World Liberty Financial կրիպտոարժութային նախագծի հետ կապված ֆինանսական շահերը բախում են դիվանագիտական պրոֆեսիոնալիզմին։ Օրենսդիրները պահանջում են՝ փոխարինել Ուիթքոֆին փորձառու դիվանագետով, իսկ Միացյալ Նահանգները չպետք է ճնշի Կիևին՝ տարածքի կամ ինքնիշխանության հարցում զիջումներ կատարելու համար։"
+    },
+    "url": "https://hy.armradio.am/archives/774632",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Կոնգրեսում նամակ են պատրաստել՝ Ուիթքոֆին բանակցություններից հեռացնելու պահանջով",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3885-300x157.png",
+    "rubric": "monde",
+    "date": "2026-12-03T18:02:10.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "32be5ffedc30",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
+  "https://hy.armradio.am/archives/774639": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Կառավարությունը որոշում է ընդունել անհայտ կորած զինծառայողների ընտանիքներին սոցիալական աջակցության տրամադրման շարունակականությունն ապահովելու նպատակով։ Զինծառայողի ընտանիքին տրամադրվող սոցիալական աջակցության ամսական չափը կազմում է 300,000 դրամ։ Այն վճարվում է մինչև զինծառայողին դատական կարգով անհայտ բացակայող ճանաչելը։ Ընդունված որոշմամբ կապահովվի նման դատական ակտեր դեռևս չունեցող թվով 20 զինծառայողների ընտանիքների աջակցության տրամադրումը։"
+    },
+    "url": "https://hy.armradio.am/archives/774639",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Անհայտ կորած զինծառայողների ընտանիքները կշարունակեն ստանալ սոցիալական աջակցություն",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/1101087-300x201.jpg",
+    "rubric": "societe",
+    "date": "2026-12-03T18:18:47.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "227179b863de",
+    "lastCallAt": "2026-12-03T18:32:43.437Z",
+    "geminiAt": "2026-12-03T18:32:43.437Z"
   },
   "https://med.news.am/en/news/43275": {
     "url": "https://med.news.am/en/news/43275",
@@ -7113,6 +7248,17 @@
     "hash": "886615628f55",
     "lastCallAt": "2026-12-03T17:30:13.271Z"
   },
+  "https://news.am/hy/news/1078936": {
+    "url": "https://news.am/hy/news/1078936",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գերմանիայում ծայրահեղ աջ երիտասարդական խմբերին անդամակցում են 12 տարեկանից. զեկույց",
+    "image": "https://news.am/storage/media/26/12/03/bjwH01zEoQU9SqsD.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T17:37:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1078939": {
     "attempts": 2,
     "resumes": {
@@ -7129,6 +7275,82 @@
     "hash": "f3ad5ccaaac3",
     "lastCallAt": "2026-12-03T16:34:46.068Z",
     "geminiAt": "2026-12-03T16:34:46.068Z"
+  },
+  "https://news.am/hy/news/1078942": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հոկտեմբերի կեսերից ԱՄՆ Պետքարտուղարությունից առնվազն վեց բարձրաստիճան պաշտոնյա հեռացել է պաշտոնից, 그중 որոշները թոշակի են անցել կամ հրաժարական տվել, մյուսները ազատվել են աշխատությունից։ Դրանց մեջ են իրավախորհրդատու Բրոք Դալը, կադրային դիվանագետ Լիզա Քեննան, դեսպան Քիմբերլի Գիլֆոյլը և ռազմավարական պլանավորման բաժնի ղեկավար Ջերեմի Լևինը։ Կադրային փոփոխությունները տեղի ունեն Դոնալդ Թրամփի վարչակազմի արտաքին քաղաքական որոշումների հետաքննությունների նախապատրաստման ժամանակ, որոնք կանցկացվեն հունվարին Կոնգրեսի վերահսկողությունը դեմոկրատներին անցնելուց հետո։"
+    },
+    "url": "https://news.am/hy/news/1078942",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հոկտեմբերից ԱՄՆ Պետքարտուղարությունից առնվազն վեց բարձրաստիճան պաշտոնյա է հեռացել. AP",
+    "image": "https://news.am/storage/media/26/05/27/a62jJykzwWD5Z6Fu.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T18:23:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "26985ca75b93",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
+  "https://news.am/hy/news/1078952": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայաստանում առաջին անգամ կազմակերպվել է Financial Times-ի FT Live ֆորումը՝ «Կառուցելով Հայաստանի աճի հաջորդ փուլը» խորագրով, որտեղ մասնակցել են 42 երկրների 180 պատվիրակ և 800-ից ավելին առցանց։ Կենտրոնական բանկի նախագահ Մարտին Գալստյանը նշել է, որ տնտեսությունը անցնում է շինարարությունից արդյունաբերություն և արտահանում, իսկ հիմնական շարժիչը ՏՏ և ֆինանսական ծառայությունները են։ Պրոֆեսոր Ալեքսանդր Գևորկյանը ասել է, որ ներդրումների մինչև 60 տոկոսն իրականացվում է սփյուռքի միջոցով, իսկ Ելենա Խաչվանկյանը ընդգծել է ընտանեկան բիզնեսի սերնդափոխության համար կորպորատիվ կառավարումն անհրաժեշտ լինելը։ Fitch Ratings և Moody’s 2026 թվականին Հայաստանի վարկանիշի հեռանկարը բարելավել են մինչև «դրական»։"
+    },
+    "url": "https://news.am/hy/news/1078952",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Կառուցելով Հայաստանի աճի հաջորդ փուլը». Առաջին FT Live ֆորումը Հայաստանում",
+    "image": "https://img.youtube.com/vi/uJIXvRCwQqw/maxresdefault.jpg",
+    "rubric": "economie",
+    "date": "2026-12-03T17:36:59.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "70917f979092",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
+  "https://news.am/hy/news/1078954": {
+    "url": "https://news.am/hy/news/1078954",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Արցախի հարցով առավելագույնը, որ կարող ենք անել, արցախահայերի` իրենց տներում ապրելու իրավունքի պաշտպանությունն է. Նարեկ Կարապետյան",
+    "image": "https://news.am/storage/media/26/11/04/Z0dBUOHX0qne0b3g.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T17:40:51.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078957": {
+    "url": "https://news.am/hy/news/1078957",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Աննա Գրիգորյանը՝ Փաշինյանի քաղաքական ուղեգծի մասին. ինչպե՞ս կարող ես գնալ ԵՄ. նայի՛ր քարտեզին",
+    "image": "https://news.am/storage/media/26/11/11/Pv6tMcKziQyGqFkE.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T17:58:58.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078960": {
+    "url": "https://news.am/hy/news/1078960",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Փաշինյանը փորձում է մի կրшկոցով մի քանի նապաստակ խփել. ի՞նչ կորոշի ընդդիմությունը",
+    "image": "https://i.ytimg.com/vi/MrKEol0grhU/hqdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-03T18:08:39.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1078962": {
+    "url": "https://news.am/hy/news/1078962",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հայաստանում հանրաքվեները պետք է տեղի ունենան հայ ժողովրդի պահանջով. Սաղաթելյան",
+    "image": "https://news.am/storage/media/26/11/19/EAVpT8QfWB9XvS2z.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T18:16:16.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
   },
   "https://news.am/ru/news/1078571": {
     "attempts": 1,
@@ -8553,6 +8775,17 @@
     "hash": "b5ca409a82b2",
     "lastCallAt": "2026-12-03T17:30:13.271Z"
   },
+  "https://news.am/ru/news/1078936": {
+    "url": "https://news.am/ru/news/1078936",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Доклад: В Германии в ультраправые молодёжные группы вступают дети с 12 лет",
+    "image": "https://news.am/storage/media/26/12/03/bjwH01zEoQU9SqsD.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T17:37:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1078939": {
     "attempts": 1,
     "resumes": {
@@ -8568,6 +8801,71 @@
     "checkedAt": "2026-12-03T16:34:46.068Z",
     "hash": "6fe7c6835349",
     "lastCallAt": "2026-12-03T16:34:46.068Z"
+  },
+  "https://news.am/ru/news/1078942": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По данным Associated Press, с середины октября не менее шести высокопоставленных чиновников покинули Госдепартамент США. Среди ушедших — юридический советник Брок Дал, исполнительский секретарь Лиза Кенна, Даррен Битти, посол в Греции Кимберли Гилфойл, специальный посланник Паоло Замполли и глава отдела стратегического планирования Джереми Левин. Некоторые ушли в отставку или на пенсию, другие были уволены. Кадровые изменения происходят на фоне подготовки демократами к расследованиям решений администрации Трампа после получения контроля над Конгрессом в январе."
+    },
+    "url": "https://news.am/ru/news/1078942",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "АР: Не менее шести высокопоставленных чиновников ушли из Госдепартамента США с октября",
+    "image": "https://news.am/storage/media/26/05/27/a62jJykzwWD5Z6Fu.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T18:23:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "ee18e1f01b0f",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
+  "https://news.am/ru/news/1078952": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В Ереване в Матенадаране прошел первый форум FT Live Financial Times «Формируя следующий этап роста Армении» в партнерстве с Wilco Wealth Management. Участвовали 180 делегатов из 42 стран и более 800 онлайн. Председатель ЦБ Мартин Галстян заявил о переходе экономики к промышленности и экспорту, драйверами являются ИТ и финансовые услуги. Профессор Александр Геворкян отметил, что до 60% инвестиций идет через диаспору. Елена Хачванкян подчеркнула необходимость корпоративного управления для смены поколений в семейном бизнесе. Fitch и Moody’s в 2026 году улучшили прогноз рейтинга до «позитивного»."
+    },
+    "url": "https://news.am/ru/news/1078952",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Формируя следующий этап роста Армении»: первый форум FT Live в Армении",
+    "image": "https://img.youtube.com/vi/uJIXvRCwQqw/maxresdefault.jpg",
+    "rubric": "economie",
+    "date": "2026-12-03T17:36:59.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "62339f0aa5a9",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
+  "https://news.am/ru/news/1078954": {
+    "url": "https://news.am/ru/news/1078954",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Нарек Карапетян об армянах Арцаха: Все люди имеют право жить в своих домах",
+    "image": "https://news.am/storage/media/26/11/04/Z0dBUOHX0qne0b3g.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T17:40:51.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078957": {
+    "url": "https://news.am/ru/news/1078957",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Анна Григорян — о курсе Пашиняна: Как ты можешь идти в ЕС? Посмотри на карту",
+    "image": "https://news.am/storage/media/26/11/11/Pv6tMcKziQyGqFkE.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T17:58:58.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1078962": {
+    "url": "https://news.am/ru/news/1078962",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Сагателян: Референдумы в Армении должны проводиться по требованию армянского народа",
+    "image": "https://news.am/storage/media/26/11/19/EAVpT8QfWB9XvS2z.webp",
+    "rubric": "politique",
+    "date": "2026-12-03T18:16:16.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
   },
   "https://ru.armradio.am/2026/12/03/%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%b0%d0%b3%d0%b8%d1%81%d1%82%d1%80%d0%b0%d0%bb%d0%b8-%d0%b2-%d1%80%d0%b5%d1%81%d0%bf%d1%83%d0%b1%d0%bb%d0%b8%d0%ba%d0%b5-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f/": {
     "url": "https://ru.armradio.am/2026/12/03/%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%b0%d0%b3%d0%b8%d1%81%d1%82%d1%80%d0%b0%d0%bb%d0%b8-%d0%b2-%d1%80%d0%b5%d1%81%d0%bf%d1%83%d0%b1%d0%bb%d0%b8%d0%ba%d0%b5-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f/",
@@ -8864,6 +9162,38 @@
     "date": "2026-12-03T13:00:00.000Z",
     "checkedAt": "2026-12-03T13:30:36.013Z"
   },
+  "https://soyarmenio.com/armenia-aprueba-programa-emprendedores-noveles/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El Gobierno de Armenia aprobó el 3 de diciembre de 2026 el programa anual de apoyo a PYME, que incluye un plan piloto para emprendedores noveles en 2027 con 100 millones de drams. El plan destina 75 millones a apoyo financiero, 15 millones a capacitación y preincubación, y 10 millones a una conferencia público-privada. Al menos 100 participantes recibirán 30 horas de formación, se evaluarán 50 planes de negocio y 30 beneficiarios obtendrán subvenciones de hasta 2,5 millones de drams más aporte equivalente del operador. En la misma sesión, el gabinete aprobó 1.580,9 millones de drams en compensaciones para exportadores de frutas frescas y alimentos despachados en noviembre de 2026."
+    },
+    "url": "https://soyarmenio.com/armenia-aprueba-programa-emprendedores-noveles/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "El Gobierno de Armenia aprueba un plan piloto para emprendedores noveles y amplía subsidios a exportadores",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/venta-minorista-767x431.jpg",
+    "rubric": "economie",
+    "date": "2026-12-03T18:30:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "a4d9c69700b2",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
+  "https://soyarmenio.com/armenia-azerbaiyan-apoyan-resolucion-onu-palestina/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Armenia y Azerbaiyán votaron a favor de la resolución de la ONU \"Solución pacífica de la cuestión palestina\" en la Asamblea General, junto a 151 países. Georgia se abstuvo, integrando el grupo de 17 naciones que no se pronunciaron. El texto reafirma el derecho palestino a la autodeterminación, exige el cese de asentamientos israelíes y respalda dos Estados en fronteras previas a 1967. Ocho países, entre ellos Israel, Estados Unidos y Argentina, votaron en contra."
+    },
+    "url": "https://soyarmenio.com/armenia-azerbaiyan-apoyan-resolucion-onu-palestina/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Armenia y Azerbaiyán respaldan la resolución de la ONU sobre Palestina mientras Georgia se abstiene",
+    "image": "https://soyarmenio.com/wp-content/uploads/2024/06/palestina.jpg",
+    "rubric": "monde",
+    "date": "2026-12-03T18:30:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "9dd591f02ca6",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
   "https://soyarmenio.com/armenia-control-fronteras-iran-turquia-2029/": {
     "url": "https://soyarmenio.com/armenia-control-fronteras-iran-turquia-2029/",
     "lang": "es",
@@ -8873,6 +9203,17 @@
     "rubric": "politique",
     "date": "2026-12-03T17:10:00.000Z",
     "checkedAt": "2026-12-03T17:30:13.271Z",
+    "stub": true
+  },
+  "https://soyarmenio.com/armenia-georgia-camiones-conac-terminal-gezi/": {
+    "url": "https://soyarmenio.com/armenia-georgia-camiones-conac-terminal-gezi/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Armenia gestiona con Georgia el desbloqueo de decenas de camiones con coñac retenidos en la terminal de Gezi",
+    "image": "https://soyarmenio.com/wp-content/uploads/2025/05/camiones-lars.jpg",
+    "rubric": "economie",
+    "date": "2026-12-03T17:35:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
     "stub": true
   },
   "https://soyarmenio.com/armenios-nagorno-karabaj-protestan-no-naci-en-azerbaiyan/": {
@@ -8890,6 +9231,22 @@
     "checkedAt": "2026-12-03T16:34:46.068Z",
     "hash": "8c55a867846c",
     "lastCallAt": "2026-12-03T16:34:46.068Z"
+  },
+  "https://soyarmenio.com/arrestan-nagorno-karabaj-karen-sargsyan-armenia/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El Comité Anticorrupción de Armenia confirmó el 3 de diciembre de 2026 el arresto del exministro del Interior de Nagorno-Karabaj, el general Karen Sargsyan. El juez Sargis Petrosyan del Tribunal Anticorrupción ordenó dos meses de prisión preventiva por apropiación indebida a gran escala y lavado de dinero. En el mismo proceso se imputó a otras seis personas por blanqueo de capitales. La investigación se centra en la presunta privatización ilegal de unos 20 vehículos oficiales del Ministerio del Interior de Artsaj, cartera que Sargsyan dirigió desde 2021."
+    },
+    "url": "https://soyarmenio.com/arrestan-nagorno-karabaj-karen-sargsyan-armenia/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Arrestan por dos meses al exministro del Interior de Nagorno-Karabaj Karen Sargsyan por malversación y lavado de dinero",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/karen-sargsyan-armenia-767x511.jpg",
+    "rubric": "politique",
+    "date": "2026-12-03T18:03:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "d9d11e55f509",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
   },
   "https://soyarmenio.com/azerbaiyan-orkhan-sultanov-casa-blanca/": {
     "attempts": 1,
@@ -8922,6 +9279,22 @@
     "checkedAt": "2026-12-03T04:29:31.731Z",
     "hash": "10e3bd984617",
     "lastCallAt": "2026-12-03T04:29:31.731Z"
+  },
+  "https://soyarmenio.com/homenaje-leon-ultimo-rey-armenia-saint-denis-francia/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El 29 de noviembre de 2026, la Basílica de Saint-Denis en Francia acogió una ceremonia conmemorativa en honor a León V de Lusignan, último rey del Reino armenio de Cilicia. El evento fue organizado por invitación del príncipe Philippe Roux de Lusignan y contó con la presencia del embajador Arman Khachatryan. Mons. Elie Yeghiayan presidió una misa según el rito católico armenio, acompañada por el Coro Sipan-Komitas. Los asistentes rindieron homenaje ante el cenotafio del monarca, ubicado en la basílica."
+    },
+    "url": "https://soyarmenio.com/homenaje-leon-ultimo-rey-armenia-saint-denis-francia/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Rinden homenaje al último rey de Armenia, León V de Lusignan, en la basílica de Saint-Denis en Francia",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/rey-armenia-leon-768x694.jpg",
+    "rubric": "culture",
+    "date": "2026-12-03T17:30:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "e1c1b1ebca67",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
   },
   "https://soyarmenio.com/kim-kardashian-my-sweet-land-glendale/": {
     "attempts": 1,
@@ -9237,6 +9610,34 @@
     "hash": "161cbc121385",
     "lastCallAt": "2026-12-03T17:30:13.271Z"
   },
+  "https://sport.news.am/arm/news/170662/": {
+    "url": "https://sport.news.am/arm/news/170662/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "World Boxing Cup Finals․ Դավիթ Չալոյանն՝ արծաթե մեդալակիր",
+    "image": "https://sport.news.am/static/news/s/2026/12/170662.jpg",
+    "rubric": "sports",
+    "date": "2026-12-03T17:32:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://sport.news.am/arm/news/170665/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ֆուտբոլի Հայաստանի ազգային հավաքականի երկրպագուների ՖԱՖ շարժումը հանդես է եկել հայտարարությամբ: Ըստ շարժման՝ «Ազգային ստադիոն. Ֆուտբոլ 2030» քննարկման ժամանակ ՀՖՖ նախագահի թեկնածու Դենիս Ջորկաեֆի թիմակից և Արմեն Մելիքբեկյանի գլխավոր խորհրդական Ռուբեն Նազարեթյանը ծածուկ վիրավորանքներ ու սպառնալիքներ է հնչեցրել երկրպագուների հասցեին: ՖԱՖ-ը նշել է, որ այդ մարդիկ եկել են հայկական ֆուտբոլը վերջնականապես կործանելու: ՀՖՖ նախագահի ընտրությունը տեղի է ունենալու դեկտեմբերի 21-ին, որտեղ առաջադրվել են Գեւորգ Ղազարյանն ու Դենիս Ջորկաեֆը:"
+    },
+    "url": "https://sport.news.am/arm/news/170665/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՖԱՖ․ Այս մարդիկ հերթական անգամ գալիս են հայկական ֆուտբոլը վերջնականապես կործանելու",
+    "image": "https://sport.news.am/static/news/s/2026/12/170665.jpg",
+    "rubric": "sports",
+    "date": "2026-12-03T18:11:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "55d70e1062ae",
+    "lastCallAt": "2026-12-03T18:32:43.437Z",
+    "geminiAt": "2026-12-03T18:32:43.437Z"
+  },
   "https://sport.news.am/eng/news/170638/": {
     "attempts": 1,
     "resumes": {
@@ -9414,6 +9815,22 @@
     "hash": "ce39fe235bee",
     "lastCallAt": "2026-12-03T17:30:13.271Z"
   },
+  "https://sport.news.am/eng/news/170662/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's Davit Chaloyan won a silver medal at the World Boxing Cup Finals in Uzbekistan on December 3. In the super-heavyweight final, he was defeated by Uzbekistan's Jakhongir Zakirov. Chaloyan had previously defeated Azerbaijan's Mahammad Abdullayev in the semi-final bout. The event featured the eight strongest boxers in the world in each weight category."
+    },
+    "url": "https://sport.news.am/eng/news/170662/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "World Boxing Cup Finals: Davit Chaloyan – silver medalist",
+    "image": "https://sport.news.am/static/news/s/2026/12/170662.jpg",
+    "rubric": "sports",
+    "date": "2026-12-03T17:32:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "63568996b935",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
   "https://sport.news.am/rus/news/170638/": {
     "attempts": 1,
     "resumes": {
@@ -9579,6 +9996,22 @@
     "checkedAt": "2026-12-03T17:30:13.271Z",
     "hash": "8f6c5ae8b867",
     "lastCallAt": "2026-12-03T17:30:13.271Z"
+  },
+  "https://sport.news.am/rus/news/170662/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Армянский боксер Давид Чалоян стал серебряным призером Кубка мира по боксу (World Boxing Cup Finals), проходившего в Узбекистане. В финале супертяжелой весовой категории он проиграл узбекскому спортсмену Жахонгиру Закирову. Соревнования завершились 3 декабря."
+    },
+    "url": "https://sport.news.am/rus/news/170662/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "World Boxing Cup Finals: Давид Чалоян - серебряный призером",
+    "image": "https://sport.news.am/static/news/s/2026/12/170662.jpg",
+    "rubric": "sports",
+    "date": "2026-12-03T17:32:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "3f6333b03a10",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
   },
   "https://style.news.am/arm/news/117423/": {
     "attempts": 1,
@@ -9794,6 +10227,33 @@
     "checkedAt": "2026-12-03T16:34:46.068Z",
     "hash": "c1f6e081f388",
     "lastCallAt": "2026-12-03T16:34:46.068Z"
+  },
+  "https://style.news.am/arm/news/117438/": {
+    "url": "https://style.news.am/arm/news/117438/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Ես ցանկանում եմ ապրել մինչև 100 տարեկանը». Մարինա Աբրամովիչը պատմել է իր սեփական հուղարկավորության, էրոտիկ արվեստի և ապագայի ծրագրերի մասին",
+    "image": "https://style.news.am/static/news/s/2026/12/117438.jpg",
+    "rubric": "culture",
+    "date": "2026-12-03T17:33:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://style.news.am/arm/news/117439/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Tinder-ը ներկայացրել է 2027 թվականի ծանոթությունների հինգ հիմնական միտումները Year in Swipe տարեկան զեկույցում։ Ըստ Mashable-ի, փոփոխությունները արտացոլում են տնտեսական իրավիճակը և թվային հաղորդակցությունից առաջացած հոգնածությունը։ Առաջին միտումն է Soft Auditing՝ հավանական զուգընկերոջ «մեղմ ստուգում» փոքր փորձությունների միջոցով՝ վստահելիությունը և համապատասխանությունը գնահատելու համար։ Օգտատերերը ավելի քիչ կհավատան խոստումներին, ավելի հաճախ կհանդիպեն ընկերների շրջապատում և թանկարժեք ռեստորանների փոխարեն կնախընտրեն զբոսանքները կամ մեկ գավաթ սուրճ։"
+    },
+    "url": "https://style.news.am/arm/news/117439/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Առանց թանկարժեք ռեստորանների ժամադրություններ և անտարբեր ձևանալու խաղեր. Tinder-ը ներկայացրել է 2027 թվականի ծանոթությունների հինգ գլխավոր միտումները",
+    "image": "https://style.news.am/static/news/s/2026/12/117439.jpg",
+    "rubric": "culture",
+    "date": "2026-12-03T18:24:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "7c7e153164d9",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
   },
   "https://style.news.am/arm/news/117441/": {
     "attempts": 1,
@@ -10044,6 +10504,33 @@
     "hash": "0eb54e3677d1",
     "lastCallAt": "2026-12-03T16:34:46.068Z"
   },
+  "https://style.news.am/eng/news/117438/": {
+    "url": "https://style.news.am/eng/news/117438/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "“I Want to Live to 100”: Marina Abramović Opens Up About Her Own Funeral, Erotic Art and Plans for the Future",
+    "image": "https://style.news.am/static/news/s/2026/12/117438.jpg",
+    "rubric": "culture",
+    "date": "2026-12-03T17:33:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://style.news.am/eng/news/117439/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The article title claims Tinder revealed five major dating trends for 2027, but the provided text contains no information from Tinder or about 2027 trends. Instead, the text lists multiple unrelated lifestyle articles covering topics such as a Chanel fashion show in Rome, Kim Kardashian buying tickets for an Artsakh documentary screening in Glendale, and various relationship studies from British and Dutch researchers. Other summarized pieces discuss declining sexual activity in the UK, personality traits linked to staying single, the impact of GTA 6 on relationships, and shifting preferences away from alpha males."
+    },
+    "url": "https://style.news.am/eng/news/117439/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "No Expensive Restaurants or Playing Hard to Get: Tinder Reveals Five Major Dating Trends for 2027",
+    "image": "https://style.news.am/static/news/s/2026/12/117439.jpg",
+    "rubric": "culture",
+    "date": "2026-12-03T18:24:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "fe1a66ca3368",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
   "https://style.news.am/eng/news/117441/": {
     "attempts": 1,
     "resumes": {
@@ -10291,6 +10778,33 @@
     "hash": "5df08e3d983c",
     "lastCallAt": "2026-12-03T16:34:46.068Z"
   },
+  "https://style.news.am/rus/news/117438/": {
+    "url": "https://style.news.am/rus/news/117438/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Я хочу дожить до 100 лет»: Марина Абрамович рассказала о собственных похоронах, эротическом искусстве и планах на будущее",
+    "image": "https://style.news.am/static/news/s/2026/12/117438.jpg",
+    "rubric": "culture",
+    "date": "2026-12-03T17:33:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "stub": true
+  },
+  "https://style.news.am/rus/news/117439/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Tinder в ежегодном отчете Year in Swipe назвал пять главных трендов знакомств на 2027 год. По данным Mashable, пользователи будут реже полагаться на красивые обещания и чаще встречаться в компании друзей. Экономия станет приоритетом: прогулки и кофе заменят дорогие ужины в ресторанах. Тенденции отражают экономическую ситуацию и усталость от цифрового общения."
+    },
+    "url": "https://style.news.am/rus/news/117439/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Свидания без дорогих ресторанов и игры в равнодушие: Tinder назвал пять главных трендов знакомств в 2027 году",
+    "image": "https://style.news.am/static/news/s/2026/12/117439.jpg",
+    "rubric": "culture",
+    "date": "2026-12-03T18:24:00.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "fae9038a5e17",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
+  },
   "https://style.news.am/rus/news/117441/": {
     "attempts": 1,
     "resumes": {
@@ -10340,6 +10854,24 @@
     "checkedAt": "2026-12-03T12:16:49.770Z",
     "hash": "4d12ce2f4547",
     "lastCallAt": "2026-12-03T12:16:49.770Z"
+  },
+  "https://www.armenews.com/a-200-metres-de-la-place-de-la-republique-a-erevan-le-complexe-residentiel-fidus-prime-residence-est-termine-avec-11-mois-davance/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le promoteur Artkompani a achevé le gros œuvre du 14e bâtiment du complexe Firdus Prime Residence à Erevan, situé à 200 mètres de la place de la République, avec onze mois d'avance sur le calendrier initial qui prévoyait octobre 2027. La phase de décoration intérieure a débuté en novembre 2026. L'entreprise explique ce résultat par une organisation efficace, la collaboration avec des partenaires fiables et un contrôle qualité rigoureux. Ce projet, l'un des plus grands du centre-ville, a obtenu la certification de classe supérieure de l'Association arménienne des promoteurs immobiliers.",
+      "de": "Der Bauträger Artkompani hat den Rohbau des 14. Gebäudes des Wohnkomplexes Firdus Prime Residence in Jerewan, nur 200 Meter vom Republikplatz entfernt, mit elf Monaten Vorsprung fertiggestellt. Der Termin war ursprünglich für Oktober 2027 angesetzt, der Rohbau endete bereits im November 2026. Die Innenausbauphase hat begonnen. Als Gründe nennt das Unternehmen effiziente Prozesse, zuverlässige Partner und strenge Qualitätskontrolle. Das Großprojekt im Stadtzentrum erhielt die Spitzenzertifizierung des Armenischen Entwicklerverbands.",
+      "it": "Il costruttore Artkompani ha completato la struttura del 14° edificio del complesso Firdus Prime Residence a Erevan, a 200 metri da Piazza della Repubblica, con undici mesi di anticipo rispetto alla scadenza prevista per ottobre 2027. I lavori strutturali sono terminati a novembre 2026 ed è iniziata la fase di finitura interna. L'azienda attribuisce il risultato a un'organizzazione efficiente, partner affidabili e rigorosi controlli qualità. Il progetto, tra i maggiori del centro cittadino, ha ottenuto la certificazione di classe superiore dall'Associazione armena degli sviluppatori immobiliari."
+    },
+    "url": "https://www.armenews.com/a-200-metres-de-la-place-de-la-republique-a-erevan-le-complexe-residentiel-fidus-prime-residence-est-termine-avec-11-mois-davance/",
+    "lang": "fr",
+    "source": "armenews",
+    "title": "A 200 mètres de la Place de la République à Erevan, le complexe résidentiel Fidus Prime Residence est terminé avec 11 mois d’avance",
+    "image": "https://www.armenews.com/wp-content/uploads/2026/12/9967.jpg",
+    "rubric": "economie",
+    "date": "2026-12-03T17:27:03.000Z",
+    "checkedAt": "2026-12-03T18:32:43.437Z",
+    "hash": "8e913d59a5eb",
+    "lastCallAt": "2026-12-03T18:32:43.437Z"
   },
   "https://www.armenews.com/apres-sa-rencontre-avec-poutine-pachinian-propose-dorganiser-un-referendum-sur-lue-en-meme-temps-que-celui-sur-la-nouvelle-constitution/": {
     "attempts": 1,
