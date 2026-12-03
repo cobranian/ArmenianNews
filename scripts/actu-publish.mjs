@@ -17,7 +17,8 @@ import { fileURLToPath } from 'node:url'
 import { ACTU_VIDEO_HOST, addVideos, purgeVideos, removeVideo, videoKey } from './lib/actu-videos.mjs'
 
 export const BUCKET = 'actu-video'
-const MAX_KEYS = 5
+// 10 au plus (5 jusqu'au 3 déc. : ce jour-là, Nareg a validé les 9 vidéos d'une édition).
+const MAX_KEYS = 10
 const CACHE = 'public, max-age=3600'
 
 /**

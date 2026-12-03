@@ -46,9 +46,9 @@ test('affiche ou fiche absente → refus', () => {
   assert.ok(planPublish(opts(fs(['b/fiche.json']))).problems.length)
 })
 
-test('1 à 5 clés seulement ; adresse https obligatoire', () => {
-  assert.ok(planPublish(opts({ keys: [] })).problems.some(p => /1 à 5/.test(p)))
-  assert.ok(planPublish(opts({ keys: ['a', 'b', 'c', 'd', 'e', 'f'] })).problems.some(p => /1 à 5/.test(p)))
+test('1 à 10 clés seulement ; adresse https obligatoire', () => {
+  assert.ok(planPublish(opts({ keys: [] })).problems.some(p => /1 à 10/.test(p)))
+  assert.ok(planPublish(opts({ keys: 'abcdefghijk'.split('') })).problems.some(p => /1 à 10/.test(p)))
   assert.ok(planPublish(opts({ base: 'http://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev' })).problems.some(p => /https/.test(p)))
   assert.ok(planPublish(opts({ base: undefined })).problems.some(p => /ACTU_VIDEO_BASE/.test(p)))
 })
