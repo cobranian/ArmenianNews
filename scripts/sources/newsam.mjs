@@ -125,8 +125,11 @@ async function scrapeMain(lang, slug, limit, host = MAIN_HOST) {
 
 // ─── the legacy verticals ───────────────────────────────────────────────────
 
-// The legacy CMS files every article's thumbnail at a fixed, guessable path:
-//   https://<host>/static/news/s/<YYYY>/<MM>/<articleId>.jpg
+// The legacy CMS files every article's image at a fixed, guessable path:
+//   https://<host>/static/news/b/<YYYY>/<MM>/<articleId>.jpg
+// `b/` is the large rendition (623–700 px wide, sometimes portrait); `s/` is a
+// 215×148 (sport) or 340×230 (style) thumbnail, blurry on a 430 px card —
+// measured 3 Dec. 2026.
 // keyed on the article's **Yerevan-local** publication month. The RSS carries no
 // <enclosure>, <media:content> or <media:thumbnail> of any kind, so deriving the
 // path is what keeps these cards from all falling back to motifs — and it costs
@@ -137,7 +140,7 @@ export function legacyImage(host, id, date) {
   const local = new Date(date.getTime() + YEREVAN_OFFSET_MS)
   const yyyy = local.getUTCFullYear()
   const mm = String(local.getUTCMonth() + 1).padStart(2, '0')
-  return `https://${host}/static/news/s/${yyyy}/${mm}/${id}.jpg`
+  return `https://${host}/static/news/b/${yyyy}/${mm}/${id}.jpg`
 }
 
 const articleId = (href) => (String(href).match(/\/news\/(\d+)/) || [])[1] || null
