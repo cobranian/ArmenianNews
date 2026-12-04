@@ -2,6 +2,7 @@ import { rememberBody } from '../lib/article-bodies.mjs'
 import * as cheerio from 'cheerio'
 import { fetchText } from '../lib/http.mjs'
 import { clean, safeUrl } from '../lib/util.mjs'
+import { wpImageUrl } from '../lib/wp-image.mjs'
 
 // The Armenian Weekly (armenianweekly.com) — the ARF's English-language weekly,
 // published from Watertown, Massachusetts. English only: no Armenian, Russian or
@@ -70,9 +71,7 @@ function decodeEntities(html) {
 function embeddedImage(p) {
   const media = p._embedded?.['wp:featuredmedia']?.[0]
   if (!media) return null
-  const sizes = media.media_details?.sizes || {}
-  const pick = sizes.medium_large || sizes.large || sizes.medium
-  return safeUrl(clean(pick?.source_url || media.source_url))
+  return safeUrl(clean(wpImageUrl(media)))
 }
 
 // WordPress REST posts → {title, url, date, image}.

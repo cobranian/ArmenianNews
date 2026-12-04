@@ -2,6 +2,7 @@ import { rememberBody } from '../lib/article-bodies.mjs'
 import * as cheerio from 'cheerio'
 import { fetchText } from '../lib/http.mjs'
 import { clean, safeUrl } from '../lib/util.mjs'
+import { wpImageUrl } from '../lib/wp-image.mjs'
 
 // Public Radio of Armenia (en.armradio.am) is a WordPress site behind
 // Cloudflare, which serves a 403 "managed challenge" to datacenter IPs (e.g.
@@ -31,14 +32,12 @@ function decodeEntities(html) {
   return clean(cheerio.load(`<x>${html || ''}</x>`)('x').text())
 }
 
-// Featured image from an _embedded post. Prefer a mid-size rendition (lighter
-// than the full original) and fall back to the source URL.
+// Featured image from an _embedded post: wpImageUrl (medium_large, large, or
+// the original — never the 300 px thumbnail).
 function embeddedImage(p) {
   const media = p._embedded?.['wp:featuredmedia']?.[0]
   if (!media) return null
-  const sizes = media.media_details?.sizes || {}
-  const pick = sizes.medium_large || sizes.large || sizes.medium
-  return safeUrl(clean(pick?.source_url || media.source_url))
+  return safeUrl(clean(wpImageUrl(media)))
 }
 
 // Real topic for a post. WordPress tags most items into a generic "Top"

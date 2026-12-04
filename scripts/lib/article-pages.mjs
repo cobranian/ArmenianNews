@@ -199,7 +199,7 @@ export function articleHtml({ siteId, lang, article, list, archive = {}, cssHref
       ${crumbs(siteId, lang, article.rubric)}
       <h1 class="article__title"${itemLang}>${esc(article.title)}</h1>
       <p class="article__meta">${esc(src)}${day ? ` · <time datetime="${day}">${esc(longDate(lang, day))}</time>` : ''}</p>
-      ${img ? `<figure class="article__figure"><img src="${esc(img)}" alt="" referrerpolicy="no-referrer" decoding="async"><figcaption class="article__credit">${esc(CULTURE_STRINGS[lang].image)} : ${esc(src)}</figcaption></figure>` : ''}
+      ${img ? `<figure class="article__figure"><div class="article__frame"><img class="article__backdrop" src="${esc(img)}" alt="" aria-hidden="true" referrerpolicy="no-referrer" decoding="async"><img class="article__photo" src="${esc(img)}" alt="" referrerpolicy="no-referrer" decoding="async"></div><figcaption class="article__credit">${esc(CULTURE_STRINGS[lang].image)} : ${esc(src)}</figcaption></figure>` : ''}
       ${summary ? `<div class="article__summary"><p class="article__text">${esc(summary)}</p><p class="article__ai">${esc(s.aiNote)}</p></div>` : ''}
       <p class="article__read">${cta}${origin ? `<span class="article__origin">${esc(origin)}</span>` : ''}</p>
       ${more}
