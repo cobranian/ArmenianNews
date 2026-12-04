@@ -19,6 +19,7 @@ import { briefHeadFor } from './site-meta.mjs'
 import { briefLangsByDate, longDate } from './brief-links.mjs'
 import { esc, pageShell } from './static-shell.mjs'
 import { shareBarHtml } from './share-html.mjs'
+import { rubricBar } from './article-pages.mjs'
 import { assetsOf } from '../../src/softnavRules.js'
 
 // Ce qu'on partage d'une brève : sa page DATÉE, jamais /breve/ — l'index
@@ -63,7 +64,7 @@ function cleanBrief(b, lang, date) {
 // Toutes les brèves, par langue, la plus récente d'abord. Un fichier illisible
 // ou dont la date ne correspond pas à son nom est IGNORÉ avec un avertissement :
 // une brève corrompue ne doit pas empêcher le déploiement horaire.
-// `langs` restreint la lecture (brief-lead.mjs n'en veut qu'une).
+// `langs` restreint la lecture.
 export async function loadBriefs(dir, log = console, langs = ALL_LANGS) {
   const out = Object.fromEntries(langs.map((l) => [l, []]))
   for (const lang of langs) {
@@ -171,11 +172,12 @@ export function briefPageHtml({ siteId, lang, brief, list, byDate, cssHref, jsHr
     newer ? `<a rel="next" href="${briefPath(lang, newer.date)}">${esc(s.next)}</a>` : '<span></span>',
   ].join('')
   const body = `    <main class="container brief" data-brief="${brief.date}">
+      ${rubricBar(lang, 'resume')}
 ${briefBlock(lang, brief)}
       <nav class="brief__pager">${pager}</nav>
     </main>`
   const head = briefHeadFor({ siteId, lang, date: brief.date, brief, byDate })
-  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: briefLangHrefs(brief.date, byDate) })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: briefLangHrefs(brief.date, byDate), current: 'news' })
 }
 
 // L'index ne RECOPIE PAS la dernière brève : il en donne le chapô et les titres,
@@ -213,6 +215,7 @@ export function briefIndexHtml({ siteId, lang, list, byDate, cssHref, jsHref = n
     .join('')
   const body = latest
     ? `    <main class="container brief" data-brief="index">
+      ${rubricBar(lang, 'resume')}
 ${briefTeaser(lang, latest)}
       <section class="brief__archive">
         <h2>${esc(s.archive)}</h2>
@@ -220,11 +223,12 @@ ${briefTeaser(lang, latest)}
       </section>
     </main>`
     : `    <main class="container brief" data-brief="index">
+      ${rubricBar(lang, 'resume')}
       <h1 class="brief__date">${esc(s.title)}</h1>
       <p class="brief__intro">${esc(s.empty)}</p>
     </main>`
   const head = briefHeadFor({ siteId, lang, byDate, robots: latest ? null : 'noindex, follow' })
-  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: briefLangHrefs(null, byDate) })
+  return pageShell({ siteId, lang, head, cssHref, jsHref, body, langHrefs: briefLangHrefs(null, byDate), current: 'news' })
 }
 
 // Les pages d'UNE vitrine : seulement ses langues (sites.config.js). Le .ch

@@ -267,3 +267,22 @@ test('partage : page datée et index visent la page datée, jamais /breve/', () 
   assert.ok(!empty.includes('class="share"'))
   assert.ok(!empty.includes('data-share-url'))
 })
+
+// Demande de Nareg (4 déc. 2026) : la brève est la rubrique « Résumé »
+// d'Actualités. Ses pages portent la barre des rubriques, « Résumé » courant,
+// et la barre de navigation y marque Actualités.
+test('pages de la brève : barre des rubriques d’Actualités, « Résumé » courant', () => {
+  const list = [b('de', '2026-12-04'), b('de', '2026-12-03')]
+  const byDate = briefLangsByDate({ de: list })
+  for (const html of [
+    briefPageHtml({ siteId: 'ch', lang: 'de', brief: list[0], list, byDate, cssHref: CSS }),
+    briefIndexHtml({ siteId: 'ch', lang: 'de', list, byDate, cssHref: CSS }),
+    briefIndexHtml({ siteId: 'ch', lang: 'de', list: [], byDate: briefLangsByDate({ de: [] }), cssHref: CSS }),
+  ]) {
+    const main = html.slice(html.indexOf('<main'))
+    assert.ok(main.indexOf('class="rubricbar"') > 0 && main.indexOf('class="rubricbar"') < main.indexOf('<h1'), 'la barre en tête du contenu')
+    const cur = [...main.matchAll(/class="rubricbar__link is-current" href="([^"]+)" aria-current="true">([^<]+)</g)]
+    assert.deepEqual(cur.map((m) => [m[1], m[2]]), [[briefPath('de'), 'In Kürze']])
+    assert.match(html, /<a href="\/de\/nachrichten\/" aria-current="true">/, 'Actualités marqué dans la barre de navigation')
+  }
+})

@@ -9,6 +9,8 @@ export const BRIEF_STRINGS = {
   fr: {
     title: 'La brève du jour',
     nav: 'Brève',
+    // L'entrée de la brève dans la barre des rubriques d'Actualités.
+    rubric: 'Résumé',
     brand: 'Arménie Info',
     description:
       'Chaque matin, les sujets du jour croisés entre les rédactions arméniennes, avec les liens vers leurs articles.',
@@ -38,6 +40,8 @@ export const BRIEF_STRINGS = {
   de: {
     title: 'Der Tag in Kürze',
     nav: 'In Kürze',
+    // L'entrée de la brève dans la barre des rubriques d'Actualités.
+    rubric: 'In Kürze',
     brand: 'Arménie Info',
     description:
       'Jeden Morgen die Themen des Tages, aus den armenischen Redaktionen zusammengetragen und abgeglichen, mit Links zu ihren Artikeln.',
@@ -62,6 +66,8 @@ export const BRIEF_STRINGS = {
   it: {
     title: 'Il giorno in breve',
     nav: 'In breve',
+    // L'entrée de la brève dans la barre des rubriques d'Actualités.
+    rubric: 'In breve',
     brand: 'Arménie Info',
     description:
       'Ogni mattina i temi del giorno, messi a confronto tra le redazioni armene, con i link ai loro articoli.',
@@ -86,6 +92,8 @@ export const BRIEF_STRINGS = {
   en: {
     title: 'The daily brief',
     nav: 'Brief',
+    // L'entrée de la brève dans la barre des rubriques d'Actualités.
+    rubric: 'Daily brief',
     brand: 'Armenia News',
     description:
       'Every morning, the day’s stories cross-checked across Armenian newsrooms, with links to their articles.',
@@ -110,6 +118,8 @@ export const BRIEF_STRINGS = {
   hy: {
     title: 'Օրվա ամփոփում',
     nav: 'Ամփոփում',
+    // L'entrée de la brève dans la barre des rubriques d'Actualités.
+    rubric: 'Ամփոփում',
     brand: 'Արմենիա Ինֆո',
     description:
       'Ամեն առավոտ՝ օրվա թեմաները հայկական խմբագրությունների համադրությամբ, նրանց հոդվածների հղումներով։',
@@ -134,6 +144,8 @@ export const BRIEF_STRINGS = {
   ru: {
     title: 'Сводка дня',
     nav: 'Сводка',
+    // L'entrée de la brève dans la barre des rubriques d'Actualités.
+    rubric: 'Сводка',
     brand: 'Armenia News',
     description:
       'Каждое утро — главные темы дня по материалам армянских редакций, со ссылками на их статьи.',
@@ -158,6 +170,8 @@ export const BRIEF_STRINGS = {
   es: {
     title: 'El resumen del día',
     nav: 'Resumen',
+    // L'entrée de la brève dans la barre des rubriques d'Actualités.
+    rubric: 'Resumen',
     brand: 'Armenia News',
     description:
       'Cada mañana, los temas del día contrastados entre las redacciones armenias, con enlaces a sus artículos.',

@@ -16,8 +16,6 @@ import { UpdatedStamp } from './components/UpdatedStamp.jsx'
 import { CultureCases } from './components/CultureCases.jsx'
 import { CULTURE_STRIP, pickCultureCases } from './cultureCases.js'
 import { VideoStrip } from './components/VideoStrip.jsx'
-import { BriefLead } from './components/BriefLead.jsx'
-import { contentLang } from './newsLangs.js'
 import { Agenda } from './components/Agenda.jsx'
 import { SocialSection } from './components/SocialSection.jsx'
 import { RadioPage } from './components/RadioPage.jsx'
@@ -82,8 +80,6 @@ export default function App() {
           {/* L'actualité en vidéo (plan 3) : sous la une. Son lecteur ne lit que
               les nouvelles, séparées de la Culture (décision de Nareg, 3 déc.). */}
           <VideoStrip id="actu-videos" titleKey="actu.videoTitle" videos={ACTU[lang] ?? []} />
-          {/* de/it lisent le fil français : leur brève passe en tête. */}
-          {contentLang(lang) !== lang && <BriefLead />}
           <VideoStrip videos={(VIDEOS[lang] ?? []).slice(0, CULTURE_STRIP)} />
           <Agenda />
           <SocialSection />

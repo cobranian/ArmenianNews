@@ -16,7 +16,6 @@ import { loadCulture } from './scripts/lib/culture-load.mjs'
 import { teaserFor } from './scripts/lib/culture-links.mjs'
 import { loadCultureVideos, videosFor } from './scripts/lib/culture-videos.mjs'
 import { actuVideosModule } from './scripts/lib/actu-videos.mjs'
-import { latestBrief } from './scripts/lib/brief-lead.mjs'
 import { feedImageFiles, igImagesModule } from './scripts/lib/ig-images.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
@@ -274,28 +273,7 @@ function actuVideos() {
   }
 }
 
-// La brève du jour en tête de l'accueil de/it (BriefLead.jsx) : la dernière
-// brève de chaque langue de CETTE vitrine, réduite à sa date, son intro et
-// ses trois premiers titres. null → pas de bloc, et pas d'erreur : de/it se
-// bâtissent avant leur première brève.
-function briefLead() {
-  const ID = 'virtual:brief-lead'
-  const langs = SITES[SITE_ID].pages.map((p) => p.lang)
-  return {
-    name: 'brief-lead',
-    resolveId(id) {
-      return id === ID ? `\0${ID}` : null
-    },
-    async load(id) {
-      if (id !== `\0${ID}`) return null
-      const dir = join(__dirname, 'src/data/briefs')
-      const entries = await Promise.all(langs.map(async (l) => [l, await latestBrief(dir, l)]))
-      return `export default ${JSON.stringify(Object.fromEntries(entries))}`
-    },
-  }
-}
-
 export default defineConfig({
   base,
-  plugins: [react(), lightData(), igFeedImages(), cultureTeaser(), cultureVideos(), actuVideos(), briefLead(), siteMeta(), agendaEventsJsonLd(), preloadApp()],
+  plugins: [react(), lightData(), igFeedImages(), cultureTeaser(), cultureVideos(), actuVideos(), siteMeta(), agendaEventsJsonLd(), preloadApp()],
 })

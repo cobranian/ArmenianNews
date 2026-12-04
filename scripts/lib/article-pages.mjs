@@ -23,7 +23,7 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import {
-  NEWS_RUBRICS, NEWS_RUBRIC_SLUGS, ALL_LANGS, articlePath, articleUrl, langHrefsFor, langPath, newsPath, newsUrl, siteOf,
+  NEWS_RUBRICS, NEWS_RUBRIC_SLUGS, ALL_LANGS, articlePath, briefPath, articleUrl, langHrefsFor, langPath, newsPath, newsUrl, siteOf,
 } from '../../sites.config.js'
 import { ARTICLE_STRINGS } from '../../src/articleStrings.js'
 import { BRIEF_STRINGS } from '../../src/briefStrings.js'
@@ -118,11 +118,13 @@ export function pageArticles(lang, { news, archive = {}, now = Date.now(), log =
 }
 
 // La barre de rubriques : la MÊME structure et les mêmes classes que
-// src/components/RubricBar.jsx, rendue ici à la main.
-function rubricBar(lang, current) {
+// src/components/RubricBar.jsx, rendue ici à la main. Les pages de la brève
+// (brief-pages.mjs) la portent aussi, « Résumé » en entrée courante.
+export function rubricBar(lang, current) {
   const s = ARTICLE_STRINGS[lang]
   const items = [
     ['une', newsPath(lang), s.une],
+    ['resume', briefPath(lang), BRIEF_STRINGS[lang].rubric],
     ...NEWS_RUBRICS.map((r) => [r, newsPath(lang, r), RUBRIC_LABELS[lang][r]]),
   ]
   const lis = items
