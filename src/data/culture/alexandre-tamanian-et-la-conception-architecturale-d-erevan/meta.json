@@ -1,0 +1,173 @@
+{
+  "slug": "alexandre-tamanian-et-la-conception-architecturale-d-erevan",
+  "qid": "Q533947",
+  "rubrique": "patrimoine",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Alexandre Tamanian",
+      "url": "https://fr.wikipedia.org/wiki/Alexandre_Tamanian",
+      "revision": 217340548,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Alexander Tamanian",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Tamanian",
+      "revision": 1335604093,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Ալեքսանդր Թամանյան",
+      "url": "https://hy.wikipedia.org/wiki/%D4%B1%D5%AC%D5%A5%D6%84%D5%BD%D5%A1%D5%B6%D5%A4%D6%80_%D4%B9%D5%A1%D5%B4%D5%A1%D5%B6%D5%B5%D5%A1%D5%B6",
+      "revision": 10988421,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Таманян, Александр Ованесович",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BC%D0%B0%D0%BD%D1%8F%D0%BD%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9E%D0%B2%D0%B0%D0%BD%D0%B5%D1%81%D0%BE%D0%B2%D0%B8%D1%87",
+      "revision": 156424771,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "de",
+      "title": "Alexander Tamanjan",
+      "url": "https://de.wikipedia.org/wiki/Alexander_Tamanjan",
+      "revision": 270678958,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "it",
+      "title": "Aleksandr Tamanian",
+      "url": "https://it.wikipedia.org/wiki/Aleksandr_Tamanian",
+      "revision": 147860011,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Alexander Tamanian monument 04.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Alexander_Tamanian_monument_04.jpg/1920px-Alexander_Tamanian_monument_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 4000,
+      "mime": "image/jpeg",
+      "author": "AKB7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanian_monument_04.jpg"
+    },
+    {
+      "file": "File:Yerevan Alexander Tamanian 02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yerevan_Alexander_Tamanian_02.jpg/1920px-Yerevan_Alexander_Tamanian_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "mime": "image/jpeg",
+      "author": "Beko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yerevan_Alexander_Tamanian_02.jpg"
+    },
+    {
+      "file": "File:Alexander Tamanian monument 01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Alexander_Tamanian_monument_01.jpg/1920px-Alexander_Tamanian_monument_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5705,
+      "height": 3803,
+      "mime": "image/jpeg",
+      "author": "AKB7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanian_monument_01.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Alexander Tamanian monument 04.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Alexander_Tamanian_monument_04.jpg/1920px-Alexander_Tamanian_monument_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 800,
+    "mime": "image/jpeg",
+    "author": "AKB7",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanian_monument_04.jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0.003,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Yerevan Alexander Tamanian 02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yerevan_Alexander_Tamanian_02.jpg/1920px-Yerevan_Alexander_Tamanian_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2576,
+      "height": 1932,
+      "mime": "image/jpeg",
+      "author": "Beko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yerevan_Alexander_Tamanian_02.jpg"
+    },
+    {
+      "file": "File:Alexander Tamanian monument 01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Alexander_Tamanian_monument_01.jpg/1920px-Alexander_Tamanian_monument_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5705,
+      "height": 3803,
+      "mime": "image/jpeg",
+      "author": "AKB7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanian_monument_01.jpg"
+    },
+    {
+      "file": "File:Aleksandr Tamanyan grave 02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aleksandr_Tamanyan_grave_02.jpg/1920px-Aleksandr_Tamanyan_grave_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2448,
+      "height": 3264,
+      "mime": "image/jpeg",
+      "author": "Arman musikyan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Aleksandr_Tamanyan_grave_02.jpg"
+    },
+    {
+      "file": "File:16092012371 Комплекс бывшего санатория для больных туберкулезом, главное здание.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/16092012371_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%B1%D1%8B%D0%B2%D1%88%D0%B5%D0%B3%D0%BE_%D1%81%D0%B0%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7%D0%BE%D0%BC%2C_%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.jpg/1920px-16092012371_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%B1%D1%8B%D0%B2%D1%88%D0%B5%D0%B3%D0%BE_%D1%81%D0%B0%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7%D0%BE%D0%BC%2C_%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "mime": "image/jpeg",
+      "author": "Elena rapsodia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:16092012371_%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%B1%D1%8B%D0%B2%D1%88%D0%B5%D0%B3%D0%BE_%D1%81%D0%B0%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D1%85_%D1%82%D1%83%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%B5%D0%B7%D0%BE%D0%BC,_%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.jpg"
+    },
+    {
+      "file": "File:500 Armenian dram - 1999 (obverse).png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/500_Armenian_dram_-_1999_%28obverse%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 830,
+      "height": 467,
+      "mime": "image/png",
+      "author": "Central Bank of Armenia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:500_Armenian_dram_-_1999_(obverse).png"
+    },
+    {
+      "file": "File:Monument of Alexander Tamanyan (4).JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Monument_of_Alexander_Tamanyan_%284%29.JPG/1920px-Monument_of_Alexander_Tamanyan_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "mime": "image/jpeg",
+      "author": "23artashes",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Monument_of_Alexander_Tamanyan_(4).JPG"
+    }
+  ]
+}
