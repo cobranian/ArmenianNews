@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-04",
+  "lang": "es",
+  "generatedAt": "2026-12-04T03:29:56.266Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La agenda política armenia está dominada por la presentación del proyecto de nueva Constitución y las condiciones para referéndums, mientras se registran avances en la gestión fronteriza y tensiones judiciales y diplomáticas.",
+  "topics": [
+    {
+      "title": "Proyecto de nueva Constitución y referéndums",
+      "text": "El gobierno de Nikol Pashinyan presentó su proyecto de Nueva Constitución y prevé debatirlo con distintos sectores de la sociedad. Pashinyan propuso celebrar los referéndums sobre la Unión Europea y la nueva Constitución el mismo día, propuesta que fue rechazada por la FRA. El primer ministro también ve nuevas oportunidades con Rusia y plantea vincular un referéndum sobre la UE y la UEE a la nueva Carta Magna.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "norsevan",
+          "url": "https://www.norsevan.com/post/el-gobierno-de-pashinyan-presento-su-proyecto-de-nueva-constitucion",
+          "title": "El gobierno de Pashinyan presentó su proyecto de Nueva Constitución"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267345",
+          "title": "El presidente de Armenia recibió a los embajadores de los países miembros de la Unión Europea acreditados en el país"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-rusia-putin-referendum-armenia-constitucion/",
+          "title": "Pashinyan ve “nuevas oportunidades” con Rusia y plantea vincular un referéndum sobre la UE y la UEE a la nueva Constitución de Armenia"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/tras-reunirse-con-putin-pashinyan-propuso-celebrar-los-referendums-sobre-la-union-europea-y-la-nueva-constitucion-el-mismo-dia-la-fra-rechazo-la-propuesta/",
+          "title": "Tras reunirse con Putin, Pashinyan propuso celebrar los referéndums sobre la Unión Europea y la nueva Constitución el mismo día: la FRA rechazó la propuesta"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267316",
+          "title": "Pashinyan prevé debatir el proyecto de nueva Constitución con distintos sectores de la sociedad"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267312",
+          "title": "Galyan y Maragos abordaron el proyecto de nueva Constitución de Armenia y la realización de amplios debates públicos al respecto"
+        }
+      ]
+    },
+    {
+      "title": "Detención del exministro del Interior de Nagorno-Karabaj",
+      "text": "Karen Sargsyan, exministro del Interior de Nagorno-Karabaj, fue arrestado por dos meses acusado de malversación y lavado de dinero. La detención fue confirmada por Armenpress, que lo identifica como exministro del Interior de Nagorno Karabaj.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/arrestan-nagorno-karabaj-karen-sargsyan-armenia/",
+          "title": "Arrestan por dos meses al exministro del Interior de Nagorno-Karabaj Karen Sargsyan por malversación y lavado de dinero"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267307",
+          "title": "Exministro del Interior de Nagorno Karabaj fue detenido"
+        }
+      ]
+    },
+    {
+      "title": "Control fronterizo y relaciones con Irán y Turquía",
+      "text": "Pashinyan anunció que Armenia asumirá el control total de sus fronteras con Irán y Turquía en 2029. Paralelamente, se gestiona con Georgia el desbloqueo de decenas de camiones con coñac retenidos en la terminal de Gezi.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-georgia-camiones-conac-terminal-gezi/",
+          "title": "Armenia gestiona con Georgia el desbloqueo de decenas de camiones con coñac retenidos en la terminal de Gezi"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-control-fronteras-iran-turquia-2029/",
+          "title": "Pashinyan anuncia que Armenia asumirá el control total de sus fronteras con Irán y Turquía en 2029"
+        }
+      ]
+    },
+    {
+      "title": "Cuestionamientos al sistema judicial",
+      "text": "Pashinyan cuestionó al sistema judicial tras el pase de Samvel Karapetyan de prisión a arresto domiciliario. El Defensor de los Derechos Humanos condenó que un miembro de Contrato Civil haya señalado la discapacidad de Artak Beglaryan.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-critica-arresto-domiciliario-samvel-karapetyan/",
+          "title": "Pashinyan cuestiona al sistema judicial tras pasar Samvel Karapetyan de prisión a arresto domiciliario"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267264",
+          "title": "El Defensor de los Derechos Humanos condenó que un miembro de Contrato Civil haya señalado la discapacidad de Artak Beglaryan"
+        }
+      ]
+    },
+    {
+      "title": "Diplomacia y comercio exterior",
+      "text": "Armenia y Azerbaiyán respaldaron la resolución de la ONU sobre Palestina mientras Georgia se abstuvo. El comercio entre Armenia y Alemania ronda los 600 millones de euros pero no colma su potencial. Putin considera a Rusia el principal socio comercial y económico de Armenia, aunque la cuestión del precio del gas no fue tratada en la reunión con Pashinyan.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-azerbaiyan-apoyan-resolucion-onu-palestina/",
+          "title": "Armenia y Azerbaiyán respaldan la resolución de la ONU sobre Palestina mientras Georgia se abstiene"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/azerbaiyan-orkhan-sultanov-casa-blanca/",
+          "title": "El jefe de la inteligencia exterior de Azerbaiyán acompañó a Aliyev en la Casa Blanca sin el ministro de Defensa"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267301",
+          "title": "La cuestión del precio del gas no fue tratada en la reunión entre Pashinyan y Putin"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267239",
+          "title": "Putin considera a Rusia el principal socio comercial y económico de Armenia"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/comercio-armenia-alemania-600-millones-euros/",
+          "title": "El comercio entre Armenia y Alemania ronda los 600 millones de euros pero no colma su potencial"
+        }
+      ]
+    },
+    {
+      "title": "Iniciativas económicas y apoyo a emprendedores",
+      "text": "El Gobierno de Armenia aprobó un plan piloto para emprendedores noveles y amplió subsidios a exportadores. Además, Pashinyan señaló que Armenia necesita al menos un gigavatio de nueva capacidad nuclear.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-aprueba-programa-emprendedores-noveles/",
+          "title": "El Gobierno de Armenia aprueba un plan piloto para emprendedores noveles y amplía subsidios a exportadores"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267326",
+          "title": "Pashinyan: “Armenia necesita al menos un gigavatio de nueva capacidad nuclear”"
+        }
+      ]
+    },
+    {
+      "title": "Diaspora y cultura",
+      "text": "Armenios de Nagorno-Karabaj protestan con la campaña #NoNacíEnAzerbaiyán por los nuevos pasaportes biométricos. Kim Kardashian sorprendió en la proyección de “My Sweet Land” en Glendale tras comprar todas las entradas. Se rindió homenaje al último rey de Armenia, León V de Lusignan, en la basílica de Saint-Denis en Francia.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/homenaje-leon-ultimo-rey-armenia-saint-denis-francia/",
+          "title": "Rinden homenaje al último rey de Armenia, León V de Lusignan, en la basílica de Saint-Denis en Francia"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenios-nagorno-karabaj-protestan-no-naci-en-azerbaiyan/",
+          "title": "Armenios de Nagorno-Karabaj protestan con la campaña #NoNacíEnAzerbaiyán por los nuevos pasaportes biométricos"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/kim-kardashian-my-sweet-land-glendale/",
+          "title": "Kim Kardashian sorprende en la proyección de “My Sweet Land” en Glendale tras comprar todas las entradas"
+        }
+      ]
+    }
+  ]
+}

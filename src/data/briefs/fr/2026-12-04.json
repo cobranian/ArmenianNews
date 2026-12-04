@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-04",
+  "lang": "fr",
+  "generatedAt": "2026-12-04T03:29:56.266Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La journée est marquée par l'annonce de réformes constitutionnelles majeures et de perspectives d'adhésion à l'UE, présentées par le Premier ministre Nikol Pachinian à son retour de Moscou. Sur le plan économique, l'accord TRIPP avec les États-Unis entre en vigueur et l'Arménie prévoit de reprendre le contrôle total de ses frontières avec l'Iran et la Turquie d'ici 2029.",
+  "topics": [
+    {
+      "title": "Nouvelle Constitution et perspective d'adhésion à l'UE",
+      "text": "Le Premier ministre Nikol Pachinian plaide pour une nouvelle Constitution fondant une « Quatrième République » basée sur la paix et propose d'organiser un référendum sur l'adhésion à l'Union européenne en 2027, potentiellement couplé au vote constitutionnel. Cette annonce, faite lors d'un briefing à Erevan après sa rencontre avec Vladimir Poutine, suscite des réactions contrastées, le parti Dachnaktsoutioun rejetant ce « double référendum » tandis que le Kremlin souligne les défis que pose une adhésion à l'UE pour l'intégration eurasienne.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36263/",
+          "title": "Pachinian plaide pour une nouvelle Constitution et une « Quatrième République » fondée sur la paix"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015783",
+          "title": "Pachinian fait le bilan de ses discussions avec Poutine et envisage un référendum sur l’UE en 2027"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267312",
+          "title": "Galyan et Maragos ont évoqué le projet de nouvelle Constitution de l’Arménie et l’organisation d’un vaste débat public à ce sujet"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/351957-2/",
+          "title": "« Nous ne participerons pas à ce petit marchandage ni à ces combines » : le Dachnaktsoutioun rejette la nouvelle proposition de double référendum de Pachinian"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/apres-sa-rencontre-avec-poutine-pachinian-propose-dorganiser-un-referendum-sur-lue-en-meme-temps-que-celui-sur-la-nouvelle-constitution/",
+          "title": "Après sa rencontre avec Poutine, Pachinian propose d’organiser un référendum sur l’UE en même temps que celui sur la nouvelle Constitution"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/poutine-les-projets-dadhesion-de-larmenie-a-lue-posent-un-defi-pour-la-russie/",
+          "title": "Poutine : Les projets d’adhésion de l’Arménie à l’UE posent un défi pour la Russie"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/pashinyan-poutine-les-relations-avec-la-russie-constituent-un-axe-strategique-pour-larmenie",
+          "title": "Pashinyan à Poutine : « Les relations avec la Russie constituent un axe stratégique pour l’Arménie »"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/laccord-entre-larmenie-et-les-etats-unis-sur-tripp-est-entre-en-vigueur/",
+          "title": "L’accord entre l’Arménie et les États-Unis sur TRIPP est entré en vigueur"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-presente-les-reformes-constitutionnelles-lexamen-de-lue-et-les-progres-du-tripp-lors-dun-briefing-a-erevan/",
+          "title": "Pachinian présente les réformes constitutionnelles, l’examen de l’UE et les progrès du TRIPP lors d’un briefing à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Relations arméno-russes et position de Moscou",
+      "text": "Lors de sa visite à Moscou, Nikol Pachinian a affirmé que les relations avec la Russie restaient un axe stratégique pour l'Arménie, tout en évoquant de nouvelles opportunités de coopération malgré des divergences persistantes. Vladimir Poutine a pour sa part indiqué que les projets d'adhésion de l'Arménie à l'UE constituaient un défi pour la Russie, notant que l'Arménie devra choisir entre l'UE et l'Union économique eurasiatique (UEE) en 2027. Le prix du gaz russe n'a pas été abordé lors de l'entretien.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-voit-de-nouvelles-opportunites-avec-la-russie-malgre-des-divergences/",
+          "title": "Le Premier ministre arménien voit de nouvelles opportunités avec la Russie malgré des divergences"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015783",
+          "title": "Pachinian fait le bilan de ses discussions avec Poutine et envisage un référendum sur l’UE en 2027"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267312",
+          "title": "Galyan et Maragos ont évoqué le projet de nouvelle Constitution de l’Arménie et l’organisation d’un vaste débat public à ce sujet"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/poutine-les-projets-dadhesion-de-larmenie-a-lue-posent-un-defi-pour-la-russie/",
+          "title": "Poutine : Les projets d’adhésion de l’Arménie à l’UE posent un défi pour la Russie"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/pashinyan-poutine-les-relations-avec-la-russie-constituent-un-axe-strategique-pour-larmenie",
+          "title": "Pashinyan à Poutine : « Les relations avec la Russie constituent un axe stratégique pour l’Arménie »"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/prix-du-gaz-livre-a-larmenie-par-la-russie-na-pas-ete-aborde-lors-de-lentretien-pachinian-poutine-hier-a-moscou/",
+          "title": "Prix du gaz livré à l’Arménie par la Russie n’a pas été abordé lors de l’entretien Pachinian-Poutine hier à Moscou"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-presente-les-reformes-constitutionnelles-lexamen-de-lue-et-les-progres-du-tripp-lors-dun-briefing-a-erevan/",
+          "title": "Pachinian présente les réformes constitutionnelles, l’examen de l’UE et les progrès du TRIPP lors d’un briefing à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Mise en œuvre du corridor TRIPP et contrôle des frontières",
+      "text": "L'accord entre l'Arménie et les États-Unis sur le projet de corridor de transport TRIPP est entré en vigueur, et les travaux de construction ont débuté sur le territoire arménien, une avancée saluée par Bakou. Parallèlement, Erevan annonce qu'elle reprendra l'intégralité du contrôle de ses frontières avec l'Iran et la Turquie d'ici le 1er janvier 2029. Le Premier ministre a assuré que toutes les sensibilités de l'Iran seraient prises en compte dans la mise en œuvre du projet.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267356",
+          "title": "Robert Abisoghomonyan et le secrétaire d’État adjoint américain évoquent les progrès accomplis dans la mise en œuvre du projet TRIPP."
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/toutes-les-sensibilites-de-liran-seront-prises-en-compte-dans-le-cadre-de-la-mise-en-oeuvre-du-projet-tripp-declare-le-premier-ministre-armenien/",
+          "title": "Toutes les sensibilités de l’Iran seront prises en compte dans le cadre de la mise en œuvre du projet TRIPP déclare le Premier ministre arménien"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/nous-saluons-le-recent-lancement-des-travaux-de-construction-du-tripp-directement-sur-le-territoire-armenien-affirme-le-ministre-azerbaidjanais-des-affaires-etrangeres/",
+          "title": "Nous saluons le récent lancement des travaux de construction du TRIPP directement sur le territoire arménien affirme le ministre azerbaïdjanais des Affaires étrangères"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/laccord-entre-larmenie-et-les-etats-unis-sur-tripp-est-entre-en-vigueur/",
+          "title": "L’accord entre l’Arménie et les États-Unis sur TRIPP est entré en vigueur"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/larmenie-reprendra-lintegralite-du-controle-de-ses-frontieres-avec-liran-et-la-turquie-dici-le-1er-janvier-2029/",
+          "title": "L’Arménie reprendra l’intégralité du contrôle de ses frontières avec l’Iran et la Turquie d’ici le 1er janvier 2029"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267288",
+          "title": "L’Arménie assurera pleinement la protection de ses frontières avec l’Iran et la Turquie d’ici au 1er janvier 2029"
+        }
+      ]
+    },
+    {
+      "title": "Protestations des Arméniens du Haut-Karabagh sur les passeports",
+      "text": "Des Arméniens originaires du Haut-Karabagh protestent contre la mention du lieu de naissance « Azerbaïdjan » dans leurs nouveaux passeports arméniens, scandant « Je ne suis pas né en Azerbaïdjan ». Cette mesure administrative ravive les tensions identitaires pour les populations déplacées du territoire.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/je-ne-suis-pas-ne-en-azerbaidjan-les-armeniens-du-haut-karabagh-protestent-contre-la-mention-du-lieu-de-naissance-dans-les-passeports/",
+          "title": "« Je ne suis pas né en Azerbaïdjan » : Les Arméniens du Haut-Karabagh protestent contre la mention du lieu de naissance dans les passeports"
+        }
+      ]
+    },
+    {
+      "title": "Développement économique et attractivité de l'Arménie",
+      "text": "Les experts identifient les infrastructures et le capital humain comme les principaux axes de la prochaine phase de croissance économique, l'Arménie aspirant à devenir un pôle de stabilité macroéconomique. Le potentiel de la diaspora est jugé crucial pour stimuler le développement, tandis que les investisseurs étrangers manifestent un intérêt croissant, illustré par l'achèvement anticipé du complexe résidentiel Fidus Prime Residence à Erevan et la tenue du premier Forum FT Live rassemblant des représentants de 42 pays.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267344",
+          "title": "Le potentiel de la Diaspora doit se traduire par une coopération structurée afin de stimuler le développement économique de l’Arménie"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/a-200-metres-de-la-place-de-la-republique-a-erevan-le-complexe-residentiel-fidus-prime-residence-est-termine-avec-11-mois-davance/",
+          "title": "A 200 mètres de la Place de la République à Erevan, le complexe résidentiel Fidus Prime Residence est terminé avec 11 mois d’avance"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267348",
+          "title": "La prochaine phase de la croissance économique de l'Arménie, des infrastructures au capital humain : les experts ont identifié les principaux axes de développement"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267327",
+          "title": "Martin Galstyan: l'Arménie aspire à devenir un pôle de stabilité macroéconomique"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267319",
+          "title": "La directrice générale de Wilco Wealth Management : les investisseurs étrangers manifestent un intérêt croissant pour l’Arménie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267234",
+          "title": "Le premier Forum FT Live organisé en Arménie a débuté à Erevan : des représentants de 42 pays et territoires y participent, environ 180 au Matenadaran et plus de 800 en ligne"
+        }
+      ]
+    },
+    {
+      "title": "Patrimoine culturel et actualité sportive",
+      "text": "L'UNESCO a inscrit la vinification arménienne et un festival commun irano-arménien au patrimoine culturel immatériel. Dans le sport, le boxeur arménien Davit Chaloyan a remporté la médaille d'argent aux championnats du monde des super-lourds. Par ailleurs, le projet culturel « Menk » organise une vente aux enchères à Paris le 15 décembre.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lunesco-accorde-le-statut-de-patrimoine-a-la-vinification-armenienne-et-au-festival-commun-iran-armenie/",
+          "title": "L’UNESCO accorde le statut de patrimoine à la vinification arménienne et au festival commun Iran-Arménie"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/davit-chaloyan-armenie-vice-champion-du-monde-de-boxe-des-super-lourds/",
+          "title": "Davit Chaloyan (Arménie), vice-champion du monde de boxe des super-lourds"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/kim-kardashian-la-culture-armenienne-a-toujours-ete-tres-importante-pour-moi/",
+          "title": "Kim Kardashian : La culture arménienne a toujours été très importante pour moi"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/projet-menk-vente-aux-encheres-le-15-decembre-a-paris/",
+          "title": "Projet Menk : Vente aux enchères le 15 décembre à Paris"
+        }
+      ]
+    },
+    {
+      "title": "Affaires intérieures et justice",
+      "text": "L'homme d'affaires Samvel Karapetian a été placé en résidence surveillée avec des restrictions de communication. Le CCAF (Conseil de coordination des Arméniens de France) critique vivement la FRA (Dachnaktsoutioun), l'accusant de propagande antieuropéenne et de « naufrage dans un verre d'eau » suite au rejet de la proposition de double référendum.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015768",
+          "title": "Samvel Karapetian placé en résidence surveillée avec des restrictions de communication"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/351957-2/",
+          "title": "« Nous ne participerons pas à ce petit marchandage ni à ces combines » : le Dachnaktsoutioun rejette la nouvelle proposition de double référendum de Pachinian"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-ccaf-naufrage-dans-un-verre-deau-et-propagande-antieuropeenne-de-la-fra/",
+          "title": "Le CCAF : naufrage dans un verre d’eau et propagande antieuropéenne de la FRA"
+        }
+      ]
+    }
+  ]
+}

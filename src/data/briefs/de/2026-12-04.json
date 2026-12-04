@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-04",
+  "lang": "de",
+  "generatedAt": "2026-12-04T03:29:56.266Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Die heutige Berichterstattung wird von der geplanten Verfassungsreform und den geopolitischen Weichenstellungen Armeniens dominiert, während wirtschaftliche Fortschritte und kulturelle Ereignisse weitere Schwerpunkte setzen.",
+  "topics": [
+    {
+      "title": "Verfassungsreform und Vierte Republik",
+      "text": "Ministerpräsident Paschinjan setzt sich für eine neue Verfassung und die Ausrufung einer Vierten Republik ein, die auf Frieden gegründet sein soll. Mehrere Quellen berichten über die Präsentation der Reformen und die Ankündigung eines umfassenden öffentlichen Diskurses. Die Opposition, insbesondere die Daschnakzjutjun, lehnt den Vorschlag eines doppelten Referendums ab.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36263/",
+          "title": "Pachinian plaide pour une nouvelle Constitution et une « Quatrième République » fondée sur la paix"
+        },
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/la-constitution-proposee-par-pashinyan-depasse-les-attentes-daliyev/",
+          "title": "La Constitution proposée par Pashinyan Dépasse les attentes d’Aliyev"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015783",
+          "title": "Pachinian fait le bilan de ses discussions avec Poutine et envisage un référendum sur l’UE en 2027"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267312",
+          "title": "Galyan et Maragos ont évoqué le projet de nouvelle Constitution de l’Arménie et l’organisation d’un vaste débat public à ce sujet"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/351957-2/",
+          "title": "« Nous ne participerons pas à ce petit marchandage ni à ces combines » : le Dachnaktsoutioun rejette la nouvelle proposition de double référendum de Pachinian"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/apres-sa-rencontre-avec-poutine-pachinian-propose-dorganiser-un-referendum-sur-lue-en-meme-temps-que-celui-sur-la-nouvelle-constitution/",
+          "title": "Après sa rencontre avec Poutine, Pachinian propose d’organiser un référendum sur l’UE en même temps que celui sur la nouvelle Constitution"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-presente-les-reformes-constitutionnelles-lexamen-de-lue-et-les-progres-du-tripp-lors-dun-briefing-a-erevan/",
+          "title": "Pachinian présente les réformes constitutionnelles, l’examen de l’UE et les progrès du TRIPP lors d’un briefing à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Geopolitische Ausrichtung: EU, Russland und Eurasische Union",
+      "text": "Nach Gesprächen mit Präsident Putin in Moskau sprach Paschinjan von neuen Chancen in den Beziehungen zu Russland, während der Kreml die EU-Ambitionen Armeniens als Herausforderung bezeichnet. Für 2027 wird ein Referendum über einen EU-Beitritt in Aussicht gestellt, wobei die Wahl zwischen EU und Eurasischer Wirtschaftsunion fallen soll. Der armenische Regierungschef betonte zugleich die strategische Bedeutung der Partnerschaft mit Moskau.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-voit-de-nouvelles-opportunites-avec-la-russie-malgre-des-divergences/",
+          "title": "Le Premier ministre arménien voit de nouvelles opportunités avec la Russie malgré des divergences"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015783",
+          "title": "Pachinian fait le bilan de ses discussions avec Poutine et envisage un référendum sur l’UE en 2027"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/toutes-les-sensibilites-de-liran-seront-prises-en-compte-dans-le-cadre-de-la-mise-en-oeuvre-du-projet-tripp-declare-le-premier-ministre-armenien/",
+          "title": "Toutes les sensibilités de l’Iran seront prises en compte dans le cadre de la mise en œuvre du projet TRIPP déclare le Premier ministre arménien"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/nikol-pachinian-a-annonce-que-larmenie-pourra-choisir-entre-lue-et-lueea-en-2027-affrme-dmitri-peskov/",
+          "title": "Nikol Pachinian a annoncé que l’Arménie pourra choisir entre l’UE et l’UEE en 2027 affirme Dmitri Peskov"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/poutine-les-projets-dadhesion-de-larmenie-a-lue-posent-un-defi-pour-la-russie/",
+          "title": "Poutine : Les projets d’adhésion de l’Arménie à l’UE posent un défi pour la Russie"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/pashinyan-poutine-les-relations-avec-la-russie-constituent-un-axe-strategique-pour-larmenie",
+          "title": "Pashinyan à Poutine : « Les relations avec la Russie constituent un axe stratégique pour l’Arménie »"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/prix-du-gaz-livre-a-larmenie-par-la-russie-na-pas-ete-aborde-lors-de-lentretien-pachinian-poutine-hier-a-moscou/",
+          "title": "Prix du gaz livré à l’Arménie par la Russie n’a pas été abordé lors de l’entretien Pachinian-Poutine hier à Moscou"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-presente-les-reformes-constitutionnelles-lexamen-de-lue-et-les-progres-du-tripp-lors-dun-briefing-a-erevan/",
+          "title": "Pachinian présente les réformes constitutionnelles, l’examen de l’UE et les progrès du TRIPP lors d’un briefing à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Fortschritte beim TRIPP-Korridor",
+      "text": "Das Abkommen zwischen Armenien und den USA zum Transportkorridor TRIPP ist in Kraft getreten. Der armenische Premierminister versicherte, dass alle iranischen Interessen bei der Umsetzung berücksichtigt würden, während Aserbaidschan den Baubeginn auf armenischem Territorium begrüsste. US-Vertreter und armenische Beamte diskutierten kürzlich über die Fortschritte des Projekts.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267356",
+          "title": "Robert Abisoghomonyan et le secrétaire d’État adjoint américain évoquent les progrès accomplis dans la mise en œuvre du projet TRIPP."
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/toutes-les-sensibilites-de-liran-seront-prises-en-compte-dans-le-cadre-de-la-mise-en-oeuvre-du-projet-tripp-declare-le-premier-ministre-armenien/",
+          "title": "Toutes les sensibilités de l’Iran seront prises en compte dans le cadre de la mise en œuvre du projet TRIPP déclare le Premier ministre arménien"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/nous-saluons-le-recent-lancement-des-travaux-de-construction-du-tripp-directement-sur-le-territoire-armenien-affirme-le-ministre-azerbaidjanais-des-affaires-etrangeres/",
+          "title": "Nous saluons le récent lancement des travaux de construction du TRIPP directement sur le territoire arménien affirme le ministre azerbaïdjanais des Affaires étrangères"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/laccord-entre-larmenie-et-les-etats-unis-sur-tripp-est-entre-en-vigueur/",
+          "title": "L’accord entre l’Arménie et les États-Unis sur TRIPP est entré en vigueur"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-presente-les-reformes-constitutionnelles-lexamen-de-lue-et-les-progres-du-tripp-lors-dun-briefing-a-erevan/",
+          "title": "Pachinian présente les réformes constitutionnelles, l’examen de l’UE et les progrès du TRIPP lors d’un briefing à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Wirtschaftliche Entwicklung und Investitionsklima",
+      "text": "Experten haben die Hauptachsen für die nächste Wachstumsphase Armeniens identifiziert, die von Infrastruktur bis zum Humankapital reichen. Die Zentralbank strebt an, das Land zu einem Anker makroökonomischer Stabilität zu machen. Ausländische Investoren zeigen wachsendes Interesse, und die Diaspora soll stärker in strukturierte Kooperationen eingebunden werden. Ein grosses Wohnprojekt in Jerewan wurde elf Monate vor Planfertigstellung abgeschlossen.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267344",
+          "title": "Le potentiel de la Diaspora doit se traduire par une coopération structurée afin de stimuler le développement économique de l’Arménie"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/a-200-metres-de-la-place-de-la-republique-a-erevan-le-complexe-residentiel-fidus-prime-residence-est-termine-avec-11-mois-davance/",
+          "title": "A 200 mètres de la Place de la République à Erevan, le complexe résidentiel Fidus Prime Residence est terminé avec 11 mois d’avance"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267348",
+          "title": "La prochaine phase de la croissance économique de l'Arménie, des infrastructures au capital humain : les experts ont identifié les principaux axes de développement"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267327",
+          "title": "Martin Galstyan: l'Arménie aspire à devenir un pôle de stabilité macroéconomique"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267319",
+          "title": "La directrice générale de Wilco Wealth Management : les investisseurs étrangers manifestent un intérêt croissant pour l’Arménie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267234",
+          "title": "Le premier Forum FT Live organisé en Arménie a débuté à Erevan : des représentants de 42 pays et territoires y participent, environ 180 au Matenadaran et plus de 800 en ligne"
+        }
+      ]
+    },
+    {
+      "title": "Grenzschutz und regionale Sicherheit",
+      "text": "Armenien will bis zum 1. Januar 2029 die volle Kontrolle über seine Grenzen zum Iran und zur Türkei übernehmen. Dies wurde sowohl von Regierungsstellen als auch von der staatlichen Nachrichtenagentur bestätigt. Gleichzeitig prüfen die OSZE-Aussenminister in Lugano die nächste Präsidentschaft der Organisation, wobei Aserbaidschan zu den Kandidaten zählt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/larmenie-reprendra-lintegralite-du-controle-de-ses-frontieres-avec-liran-et-la-turquie-dici-le-1er-janvier-2029/",
+          "title": "L’Arménie reprendra l’intégralité du contrôle de ses frontières avec l’Iran et la Turquie d’ici le 1er janvier 2029"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/des-echantillons-de-bois-vieux-de-4300-ans-decouverts-pres-du-mont-ararat/",
+          "title": "Des échantillons de bois vieux de 4300 ans découverts près du mont Ararat"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267288",
+          "title": "L’Arménie assurera pleinement la protection de ses frontières avec l’Iran et la Turquie d’ici au 1er janvier 2029"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267287",
+          "title": "Les ministres des Affaires étrangères de l’OSCE examineront à Lugano la question de la prochaine présidence de l’organisation; l’Azerbaïdjan figure parmi les candidats"
+        }
+      ]
+    },
+    {
+      "title": "Kulturelles Erbe und Diaspora-Aktivitäten",
+      "text": "Die UNESCO hat die armenische Weinherstellung und ein gemeinsames Festival mit dem Iran in die Liste des immateriellen Kulturerbes aufgenommen. In Paris findet eine Auktion zugunsten des Projekts Menk statt, und das Inalco veranstaltet ein monatliches Seminar zu armenischen Studien. Ausserdem unterzeichneten das Bildungsministerium und eine uruguayische Universität eine Vereinbarung für Armenischkurse.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lunesco-accorde-le-statut-de-patrimoine-a-la-vinification-armenienne-et-au-festival-commun-iran-armenie/",
+          "title": "L’UNESCO accorde le statut de patrimoine à la vinification arménienne et au festival commun Iran-Arménie"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/kim-kardashian-la-culture-armenienne-a-toujours-ete-tres-importante-pour-moi/",
+          "title": "Kim Kardashian : La culture arménienne a toujours été très importante pour moi"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/projet-menk-vente-aux-encheres-le-15-decembre-a-paris/",
+          "title": "Projet Menk : Vente aux enchères le 15 décembre à Paris"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/seminaire-mensuel-etudes-armeniennes-de-linalco-et-de-la-societe-des-etudes-armeniennes-le-10-decembre/",
+          "title": "Séminaire mensuel Études arméniennes de l’Inalco et de la Société des études arméniennes le 10 décembre"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-ministere-de-leducation-et-luniversite-duruguay-signent-un-accord-special-pour-des-cours-darmenien/",
+          "title": "Le ministère de l’Éducation et l’université d’Uruguay signent un accord spécial pour des cours d’arménien"
+        }
+      ]
+    },
+    {
+      "title": "Sportliche Erfolge und innenpolitische Entwicklungen",
+      "text": "Der armenische Boxer Dawit Tschalojan wurde Vize-Weltmeister im Superschwergewicht. Innenpolitisch sorgt die Hausarrest-Anordnung gegen Samwel Karapetjan mit Kommunikationsbeschränkungen für Aufmerksamkeit. Zudem protestieren Armenier aus Bergkarabach gegen die Eintragung des Geburtsorts Aserbaidschan in ihre Pässe.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/je-ne-suis-pas-ne-en-azerbaidjan-les-armeniens-du-haut-karabagh-protestent-contre-la-mention-du-lieu-de-naissance-dans-les-passeports/",
+          "title": "« Je ne suis pas né en Azerbaïdjan » : Les Arméniens du Haut-Karabagh protestent contre la mention du lieu de naissance dans les passeports"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/davit-chaloyan-armenie-vice-champion-du-monde-de-boxe-des-super-lourds/",
+          "title": "Davit Chaloyan (Arménie), vice-champion du monde de boxe des super-lourds"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015768",
+          "title": "Samvel Karapetian placé en résidence surveillée avec des restrictions de communication"
+        }
+      ]
+    }
+  ]
+}
