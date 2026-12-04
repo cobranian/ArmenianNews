@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Alexander Tamanian · 1924",
+      "title": "150,000",
+      "text": "In 1924, Tamanian designed Yerevan's plan as a garden city for 150,000 residents.",
+      "spoken": "In 1924, Tamanian planned Yerevan as a garden city for 150,000 people.",
+      "big": true
+    },
+    {
+      "eyebrow": "Northern Avenue",
+      "title": "The Ararat Axis",
+      "text": "He conceived Northern Avenue to open up a direct and magnificent view toward Mount Ararat.",
+      "spoken": "He designed Northern Avenue to open a direct view toward Mount Ararat.",
+      "big": false
+    },
+    {
+      "eyebrow": "Neoclassical Architecture",
+      "title": "Pink Tuff",
+      "text": "By facing buildings with pink volcanic tuff, he gave Yerevan its moniker as the \"Pink City\".",
+      "spoken": "By using pink volcanic tuff, he created the famous \"Pink City\".",
+      "big": false
+    },
+    {
+      "eyebrow": "Medieval Heritage",
+      "title": "Ani and Zvartnots",
+      "text": "He studied the masterpieces of Ani and Zvartnots to incorporate their motifs into his buildings.",
+      "spoken": "He studied the masterpieces of Ani and Zvartnots to revive their motifs.",
+      "big": false
+    },
+    {
+      "eyebrow": "Yerevan Opera",
+      "title": "1937",
+      "text": "The design of the Opera Theatre won the Grand Prix at the 1937 Paris World's Fair.",
+      "spoken": "His Opera design won the Grand Prix at the 1937 Paris World's Fair.",
+      "big": true
+    },
+    {
+      "eyebrow": "National Urban Planning",
+      "title": "City Builder",
+      "text": "Tamanian also designed master plans for towns like Leninakan, Stepanakert, and Etchmiadzin.",
+      "spoken": "Tamanian also designed plans for towns like Stepanakert or Etchmiadzin.",
+      "big": false
+    },
+    {
+      "eyebrow": "Legacy",
+      "title": "The Armenian Haussmann",
+      "text": "Hailed as the \"Armenian Haussmann\", his portrait has graced Armenia's 500-dram banknotes.",
+      "spoken": "Hailed as the Armenian Haussmann, his face graced the 500-dram banknotes.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Alexander Tamanian",
+  "ytTitle": "Alexander Tamanian, the Architect Who Built Modern Yerevan",
+  "ytLead": "In 1924, Alexander Tamanian designed Yerevan's master plan as a garden city facing Mount Ararat. Blending neoclassicism with medieval Armenian architecture in pink tuff, he shaped the nation's capital.",
+  "sourceHash": "5a8fd467619204409676c655f9679cedca800022d7d2285b4052553805e0a93b",
+  "model": "gemini-flash-latest"
+}

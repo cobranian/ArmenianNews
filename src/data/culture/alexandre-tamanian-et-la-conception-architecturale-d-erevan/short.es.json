@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Alexandre Tamanian · 1924",
+      "title": "150 000",
+      "text": "En 1924, Tamanian concibió el plan de Ereván como una ciudad jardín proyectada para 150 000 habitantes.",
+      "spoken": "En 1924, concibió Ereván como una ciudad jardín para 150 000 habitantes.",
+      "big": true
+    },
+    {
+      "eyebrow": "La avenida del Norte",
+      "title": "El eje del Ararat",
+      "text": "Imaginó la avenida del Norte para abrir una vista directa y grandiosa hacia el monte Ararat.",
+      "spoken": "Imaginó la avenida del Norte en un eje con vista directa al monte Ararat.",
+      "big": false
+    },
+    {
+      "eyebrow": "Arquitectura neoclásica",
+      "title": "La toba rosa",
+      "text": "Al revestir los edificios con toba volcánica rosa, dotó a Ereván de su identidad como «ciudad rosa».",
+      "spoken": "Con revestimientos de toba volcánica, creó la célebre «ciudad rosa».",
+      "big": false
+    },
+    {
+      "eyebrow": "Herencia medieval",
+      "title": "Ani y Zvartnóts",
+      "text": "Estudió las obras maestras de Ani y Zvartnóts para integrar sus motivos en sus edificios.",
+      "spoken": "Estudió las obras maestras de Ani y Zvartnóts para reinventar sus motivos.",
+      "big": false
+    },
+    {
+      "eyebrow": "Ópera de Ereván",
+      "title": "1937",
+      "text": "El Teatro de Ópera obtuvo el Gran Premio en la Exposición Universal de París de 1937.",
+      "spoken": "Su proyecto de Ópera obtuvo el Gran Premio en París en 1937.",
+      "big": true
+    },
+    {
+      "eyebrow": "Urbanismo nacional",
+      "title": "Constructor de ciudades",
+      "text": "Tamanian también trazó los planos de otras ciudades como Leninakan, Stepanakert y Echmiadzin.",
+      "spoken": "Trazó también los planos de urbes como Stepanakert o Echmiadzin.",
+      "big": false
+    },
+    {
+      "eyebrow": "Posteridad",
+      "title": "El Haussmann armenio",
+      "text": "Aclamado como el «Haussmann armenio», su efigie adornó los billetes de 500 drams de Armenia.",
+      "spoken": "Aclamado como el Haussmann armenio, su efigie adornó billetes de 500 drams.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Alexandre Tamanian",
+  "ytTitle": "Alexandre Tamanian, el arquitecto que inventó la ciudad rosa de Ereván",
+  "ytLead": "En 1924, Alexandre Tamanian concibió el plan de Ereván como una ciudad jardín frente al monte Ararat. Al combinar el neoclasicismo y la arquitectura armenia medieval en toba rosa, forjó el rostro de la capital.",
+  "sourceHash": "5a8fd467619204409676c655f9679cedca800022d7d2285b4052553805e0a93b",
+  "model": "gemini-flash-latest"
+}

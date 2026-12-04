@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Alexander Tamanjan · 1924",
+      "title": "150 000",
+      "text": "1924 entwirft Tamanjan den Plan für Jerewan als Gartenstadt für 150 000 Einwohner.",
+      "spoken": "1924 plant Tamanjan Jerewan als Gartenstadt für 150 000 Einwohner.",
+      "big": true
+    },
+    {
+      "eyebrow": "Die Nord-Avenue",
+      "title": "Achse zum Ararat",
+      "text": "Er konzipiert die Nord-Avenue für eine grandiose Sichtachse auf den Berg Ararat.",
+      "spoken": "Er plant die Nord-Avenue mit direkter Sicht auf den Berg Ararat.",
+      "big": false
+    },
+    {
+      "eyebrow": "Neoklassizismus",
+      "title": "Der rosa Tuffstein",
+      "text": "Mit Fassaden aus rosa Vulkantuff verleiht er Jerewan die Identität als «rosa Stadt».",
+      "spoken": "Mit rosa Vulkantuff schafft er die berühmte «rosa Stadt».",
+      "big": false
+    },
+    {
+      "eyebrow": "Mittelalterliches Erbe",
+      "title": "Ani und Swartnoz",
+      "text": "Er studiert die Meisterwerke von Ani und Swartnoz, um deren Motive aufzugreifen.",
+      "spoken": "Er studiert Bauten in Ani und Swartnoz für neue Entwürfe.",
+      "big": false
+    },
+    {
+      "eyebrow": "Opernhaus Jerewan",
+      "title": "1937",
+      "text": "Sein Entwurf für das Opernhaus erhält 1937 den Grand Prix auf der Weltausstellung in Paris.",
+      "spoken": "Sein Opernhaus gewinnt 1937 den Grand Prix in Paris.",
+      "big": true
+    },
+    {
+      "eyebrow": "Nationale Stadtplanung",
+      "title": "Erbauer von Städten",
+      "text": "Tamanjan entwarf auch Pläne für Städte wie Leninakan, Stepanakert und Etschmiadsin.",
+      "spoken": "Tamanjan plante auch Städte wie Stepanakert und Etschmiadsin.",
+      "big": false
+    },
+    {
+      "eyebrow": "Nachwirkung",
+      "title": "Der armenische Haussmann",
+      "text": "Als «armenischer Haussmann» geehrt, zierte sein Porträt die 500-Dram-Banknoten Armeniens.",
+      "spoken": "Als armenischer Haussmann zierte er die 500-Dram-Banknoten.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Alexander Tamanjan",
+  "ytTitle": "Alexander Tamanjan, Erbauer der rosa Stadt Jerewan",
+  "ytLead": "1924 entwarf Alexander Tamanjan den Plan für Jerewan als Gartenstadt mit Blick auf den Berg Ararat. Durch die Verbindung von Neoklassizismus und mittelalterlicher Bautradition aus rosa Tuffstein prägte er die Hauptstadt.",
+  "sourceHash": "5a8fd467619204409676c655f9679cedca800022d7d2285b4052553805e0a93b",
+  "model": "gemini-flash-latest"
+}
