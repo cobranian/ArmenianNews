@@ -4,19 +4,16 @@ import { readFile } from 'node:fs/promises'
 
 // Node ne sait pas importer du JSX : on lit les composants comme du texte,
 // comme test/img-lazy.test.mjs. Une page sans lien interne ne circule pas.
-// La barre de navigation ne lie plus la brève depuis le nouvel accueil
-// (28 nov. 2026 : Actualités, Culture, Agenda, Radio, Jeux) ; ses liens
-// entrants sont le pied de page, la 404, et le bloc de tête de l'accueil
-// de/it (BriefLead).
-for (const f of ['components/Footer.jsx', 'components/BriefLead.jsx']) {
-  test(`${f} lie la brève`, async () => {
-    const src = await readFile(new URL(`../src/${f}`, import.meta.url), 'utf-8')
-    assert.match(src, /briefPath\(lang/)
-  })
-}
-test('le pied de page nomme la brève par son titre', async () => {
+// Depuis le 4 déc. 2026 (demande de Nareg), la brève est une rubrique
+// d'Actualités : « Résumé » dans la barre des rubriques, React comme statique.
+// Le pied de page et l'accueil de/it ne la lient plus ; la 404 si.
+test('la barre des rubriques lie la brève, juste après « À la une »', async () => {
+  const src = await readFile(new URL('../src/components/RubricBar.jsx', import.meta.url), 'utf-8')
+  assert.match(src, /\['une', newsPath\(lang\)[^\n]*\n\s*\['resume', briefPath\(lang\), BRIEF_STRINGS\[lang\]\.rubric\]/)
+})
+test('le pied de page ne lie plus la brève', async () => {
   const src = await readFile(new URL('../src/components/Footer.jsx', import.meta.url), 'utf-8')
-  assert.match(src, /BRIEF_STRINGS\[lang\]/)
+  assert.doesNotMatch(src, /briefPath/)
 })
 
 test('chaque font-family .brief est suivie de son font-size-adjust', async () => {

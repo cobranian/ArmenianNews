@@ -16,8 +16,8 @@ const home = app.slice(app.indexOf("view === 'news'"))
 
 // Vague 2 des retouches (28 nov.) : les vidéos remontent sous la brève, les
 // cases Culture descendent tout en bas, juste avant le pied de page.
-test('l’accueil monte, dans l’ordre, la une, l’actualité en vidéo, la brève, la culture en vidéo, l’agenda, les réseaux, la Culture', () => {
-  const tags = ['<UneGrid', 'titleKey="actu.videoTitle"', '<BriefLead', '<VideoStrip videos={(VIDEOS', '<Agenda />', '<SocialSection />', '<CultureCases']
+test('l’accueil monte, dans l’ordre, la une, l’actualité en vidéo, la culture en vidéo, l’agenda, les réseaux, la Culture', () => {
+  const tags = ['<UneGrid', 'titleKey="actu.videoTitle"', '<VideoStrip videos={(VIDEOS', '<Agenda />', '<SocialSection />', '<CultureCases']
   const pos = tags.map((s) => home.indexOf(s))
   for (const [i, p] of pos.entries()) assert.ok(p > 0, `absent : ${tags[i]}`)
   assert.deepEqual([...pos].sort((a, b) => a - b), pos)

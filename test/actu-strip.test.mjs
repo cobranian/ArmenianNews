@@ -15,10 +15,10 @@ test('actu.videoTitle : déclaré dans les sept blocs STRINGS', () => {
 })
 
 // Décision de Nareg (3 déc.) : les nouvelles restent SÉPARÉES de la Culture — leur lecteur ne lit que les nouvelles.
-test('App : le bandeau d’actualité vient avant la brève, et son lecteur ne lit que les nouvelles', () => {
+test('App : le bandeau d’actualité vient avant la culture en vidéo, et son lecteur ne lit que les nouvelles', () => {
   assert.match(app, /from 'virtual:actu-videos'/)
   const actu = app.indexOf('titleKey="actu.videoTitle"')
-  assert.ok(actu > 0 && actu < app.indexOf('<BriefLead />'), 'bandeau avant BriefLead')
+  assert.ok(actu > 0 && actu < app.indexOf('<VideoStrip videos={(VIDEOS'), 'bandeau avant la culture en vidéo')
   assert.doesNotMatch(app, /playlist=/)
   assert.doesNotMatch(strip, /playlist/)
 })
