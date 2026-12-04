@@ -79,8 +79,7 @@
         "culture:zorats-karer-et-les-megalithes-de-karahunj": "2026-12-02T07:04:16.011Z",
         "reel:zorats-karer-et-les-megalithes-de-karahunj": "2026-12-02T20:01:37.064Z",
         "culture:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T11:59:53.467Z",
-        "reel:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T20:35:56.231Z",
-        "culture:alexandre-tamanian-et-la-conception-architecturale-d-erevan": "2026-12-04T14:56:53.637Z"
+        "reel:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T20:35:56.231Z"
       },
       "failed": {
         "reel:lavash": {
@@ -137,6 +136,11 @@
           "attempts": 3,
           "last": "2026-11-10T18:32:20.209Z",
           "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+        },
+        "culture:alexandre-tamanian-et-la-conception-architecturale-d-erevan": {
+          "attempts": 1,
+          "last": "2026-12-04T14:57:20.909Z",
+          "error": "facebook : HTTP 400 The url you supplied is invalid"
         }
       }
     },
@@ -985,8 +989,7 @@
         "culture:zorats-karer-et-les-megalithes-de-karahunj": "2026-12-02T07:04:16.011Z",
         "reel:zorats-karer-et-les-megalithes-de-karahunj": "2026-12-02T20:01:37.064Z",
         "culture:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T11:59:53.467Z",
-        "reel:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T20:35:56.231Z",
-        "culture:alexandre-tamanian-et-la-conception-architecturale-d-erevan": "2026-12-04T14:56:53.637Z"
+        "reel:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T20:35:56.231Z"
       },
       "failed": {
         "reel:lavash": {
@@ -1043,6 +1046,11 @@
           "attempts": 3,
           "last": "2026-11-10T18:32:20.209Z",
           "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+        },
+        "culture:alexandre-tamanian-et-la-conception-architecturale-d-erevan": {
+          "attempts": 1,
+          "last": "2026-12-04T14:57:20.909Z",
+          "error": "facebook : HTTP 400 The url you supplied is invalid"
         }
       }
     },
