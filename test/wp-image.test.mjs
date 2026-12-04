@@ -35,3 +35,21 @@ test('aucune source ne réécrit sa propre sélection', () => {
     assert.doesNotMatch(readFileSync(new URL(f, dir), 'utf-8'), /sizes\.medium\b(?!_)/, f)
   }
 })
+
+const media = (o, width) => ({ ...sizes(o), media_details: { ...sizes(o).media_details, width } })
+
+test('original géant sans taille intermédiaire : la plus grande taille raisonnable, pas 6000 px', () => {
+  // Une source qui désactive medium_large et large servirait sinon un
+  // original de plusieurs Mo à chaque carte.
+  const m = { source_url: 'o', media_details: { width: 6000, sizes: {
+    thumbnail: { source_url: 't', width: 150 }, medium: { source_url: 'm', width: 300 }, '1536x1536': { source_url: 'x', width: 1536 } } } }
+  assert.equal(wpImageUrl(m), 'x')
+  m.media_details.sizes = { thumbnail: { source_url: 't', width: 150 }, medium: { source_url: 'm', width: 300 } }
+  assert.equal(wpImageUrl(m), 'm')
+})
+
+test('original raisonnable ou de largeur inconnue : l’original', () => {
+  assert.equal(wpImageUrl(media({ medium: 'm' }, 576)), 'o')
+  assert.equal(wpImageUrl(media({ medium: 'm' }, 1600)), 'o')
+  assert.equal(wpImageUrl(media({ medium: 'm' }, undefined)), 'o')
+})
