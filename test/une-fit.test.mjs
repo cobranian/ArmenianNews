@@ -42,3 +42,30 @@ test('contain vit sous une__media--fit, jamais sous la seule carte de tête', ()
 test('les pages Culture ne posent pas le mode image entière', () => {
   assert.ok(!lire('../scripts/lib/culture-pages.mjs').includes('une__media--fit'))
 })
+
+test('le fond flouté déborde du cadre d’au moins trois fois son flou, sans zoom', () => {
+  // Un scale(1.15) ne débordait que de ~26 px sur un cadre de téléphone : le
+  // bord transparent du flou (24 px d'écart type) laissait une frange claire
+  // en thème jour (revue du 3 déc. 2026). Un débord fixe tient à toute taille.
+  const fonds = regles.filter((r) => /backdrop/.test(r.sel) && /blur\(/.test(r.corps))
+  assert.ok(fonds.length >= 2, 'fonds de la une et de l’article attendus')
+  for (const r of fonds) {
+    const flou = Number(r.corps.match(/blur\((\d+)px\)/)[1])
+    const debord = r.corps.match(/inset:\s*-(\d+)px/)
+    assert.ok(debord, `inset négatif absent : ${r.sel}`)
+    assert.ok(Number(debord[1]) >= 3 * flou, `débord ${debord[1]} px < 3 × ${flou} : ${r.sel}`)
+    assert.match(r.corps, /width:\s*calc\(100% \+ (\d+)px\)/, r.sel)
+    assert.match(r.corps, /height:\s*calc\(100% \+ (\d+)px\)/, r.sel)
+    assert.doesNotMatch(r.corps, /scale\(/, r.sel)
+    // La règle globale img { max-width: 100% } ramenait la largeur à 100 % :
+    // le fond, décalé de 72 px, laissait une bande claire à droite.
+    assert.match(r.corps, /max-width:\s*none/, r.sel)
+  }
+})
+
+test('le cadre de la photo d’article centre sans étirer', () => {
+  // align-items: stretch étirait une <img> en hauteur dans un flex sous
+  // d'anciens WebKit.
+  const cadre = regles.find((r) => /(^|\s)\.article__frame$/.test(r.sel))
+  assert.match(cadre.corps, /align-items:\s*center/)
+})

@@ -5339,8 +5339,9 @@ html:lang(hy) .rubricbar__list li::before {
   transform: scale(1.03);
 }
 /* Carte de tête : l'image ENTIÈRE (contain), sur un fond flouté d'elle-même
-   qui remplit le cadre. Le fond est agrandi pour cacher le bord transparent
-   du flou, et le reste au survol comme sous reduced-motion (spécificité
+   qui remplit le cadre. Le fond déborde de 72 px (3 × le flou) pour cacher le
+   bord transparent du flou — un scale() ne suffisait pas sur un petit cadre
+   (frange claire en thème jour) —, et ne zoome pas au survol comme sous reduced-motion (spécificité
    0,4,0 contre 0,3,1). Le premier plan ne zoome plus : zoomé, il serait coupé.
    Le mode est lié à --fit, jamais à .une__card--lead : les pages Culture
    réutilisent .une__media en tête sans fond (une-fit.test). */
@@ -5350,9 +5351,13 @@ html:lang(hy) .rubricbar__list li::before {
 }
 .une__card .une__media--fit .une__backdrop,
 .une__card:hover .une__media--fit .une__backdrop {
+  inset: -72px;
+  width: calc(100% + 144px);
+  max-width: none;
+  height: calc(100% + 144px);
   object-fit: cover;
   filter: blur(24px) brightness(0.7);
-  transform: scale(1.15);
+  transform: none;
 }
 .une__card:hover .une__media--fit .une__photo {
   transform: none;
@@ -6252,11 +6257,13 @@ a.vcard:hover {
 /* La photo d'en-tête est ENTIÈRE : un portrait forcé à l'horizontale (cover +
    max-height) perdait le haut de la tête et le menton (3 déc. 2026). Elle
    garde sa forme, centrée, et le reste du cadre est rempli par la même image
-   floutée (même URL, une requête) — agrandie pour cacher le bord du flou. */
+   floutée (même URL, une requête), qui déborde de 72 px pour cacher le bord
+   du flou. align-items: center — stretch étirait l'<img> sous d'anciens WebKit. */
 .article__frame {
   position: relative;
   display: flex;
   justify-content: center;
+  align-items: center;
   overflow: hidden;
   max-height: 28rem;
   background: var(--surface);
@@ -6271,12 +6278,12 @@ a.vcard:hover {
 }
 .article__backdrop {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  inset: -72px;
+  width: calc(100% + 144px);
+  max-width: none;
+  height: calc(100% + 144px);
   object-fit: cover;
   filter: blur(24px) brightness(0.7);
-  transform: scale(1.15);
 }
 .article__summary {
   margin: 1.4em 0;
