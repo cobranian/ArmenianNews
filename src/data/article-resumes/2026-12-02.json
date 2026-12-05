@@ -3779,6 +3779,8 @@
     "lastCallAt": "2026-12-03T01:30:26.708Z"
   },
   "https://civilnet.am/hy/news/1015767": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://civilnet.am/hy/news/1015767",
     "lang": "hy",
     "source": "civilnet",
@@ -3786,8 +3788,9 @@
     "image": "https://civilnet.am/storage/media/26/12/02/vXqACni42JekqFw2.webp",
     "rubric": "monde",
     "date": "2026-12-02T19:49:54.000Z",
-    "checkedAt": "2026-12-03T11:55:01.337Z",
-    "stub": true
+    "checkedAt": "2026-12-05T06:29:48.507Z",
+    "hash": "19c0713ebe07",
+    "lastCallAt": "2026-12-05T06:29:48.507Z"
   },
   "https://civilnet.am/ru/news/1015758": {
     "attempts": 1,
@@ -3983,6 +3986,10 @@
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
   "https://en.armradio.am/2026/12/02/vardavar-and-winemaking-in-areni-two-armenian-traditions-added-to-unesco-list/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Two Armenian cultural traditions — winemaking in the Areni community and the water festival Tirgan/Vardavar — were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity. The decision was adopted today at the 21st session of the UNESCO Intergovernmental Committee in Xiamen, China, held from November 30 to December 5. The Areni winemaking tradition involves hand-harvesting grapes and fermenting them in clay vessels without fixed timelines, relying on taste and appearance. Tirgan/Vardavar, a joint nomination with Iran, celebrates water and rain through public water games, family festivities, and floral customs near mountain springs associated with the summer solstice. With these additions, Armenia now has ten elements on the UNESCO list."
+    },
     "url": "https://en.armradio.am/2026/12/02/vardavar-and-winemaking-in-areni-two-armenian-traditions-added-to-unesco-list/",
     "lang": "en",
     "source": "armradio",
@@ -3990,8 +3997,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/12/19988-768x431.webp",
     "rubric": "culture",
     "date": "2026-12-02T09:51:03.000Z",
-    "checkedAt": "2026-12-02T10:30:33.351Z",
-    "stub": true
+    "checkedAt": "2026-12-05T06:29:48.507Z",
+    "hash": "bd16e818db68",
+    "lastCallAt": "2026-12-05T06:29:48.507Z"
   },
   "https://hy.armradio.am/archives/774142": {
     "attempts": 1,
@@ -4210,6 +4218,8 @@
     "stub": true
   },
   "https://hy.armradio.am/archives/774192": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/774192",
     "lang": "hy",
     "source": "armradio",
@@ -4217,8 +4227,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/%D5%80%D5%A1%D5%B5%D5%AF-%D4%B1%D5%AC%D5%B8%D5%B5%D5%A1%D5%B6-768x432.jpg",
     "rubric": "economie",
     "date": "2026-12-02T10:05:09.000Z",
-    "checkedAt": "2026-12-02T10:30:33.351Z",
-    "stub": true
+    "checkedAt": "2026-12-05T06:29:48.507Z",
+    "hash": "1d93005e7cf3",
+    "lastCallAt": "2026-12-05T06:29:48.507Z"
   },
   "https://hy.armradio.am/archives/774214": {
     "attempts": 1,
