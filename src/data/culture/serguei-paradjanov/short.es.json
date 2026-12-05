@@ -1,50 +1,58 @@
 {
   "facts": [
     {
+      "eyebrow": "Serguéi Paradzhánov",
+      "title": "Tapas de kéfir",
+      "text": "Sin cámara en el campo de trabajo, el cineasta grababa con un clavo medallones en tapas de kéfir.",
+      "spoken": "En el campo, Paradzhánov grababa con un clavo medallones en tapas de kéfir.",
+      "big": false
+    },
+    {
       "eyebrow": "Tiflis · 1924",
-      "title": "Serguéi Paradzhánov",
-      "text": "«Todo el mundo sabe que tengo tres patrias»: Georgia, Ucrania y Armenia, declaró en 1988.",
+      "title": "Sarkis Paradjanyan",
+      "text": "Nacido en Tiflis en una familia armenia, creció junto a un padre anticuario rodeado de obras de arte.",
+      "spoken": "Nacido en Tiflis, creció junto a su padre, un anticuario armenio.",
       "big": false
     },
     {
-      "eyebrow": "1964",
-      "title": "Los caballos de fuego",
-      "text": "Rodada en los Cárpatos en dialecto hutsul, premiada en particular en los festivales de Roma y Mar del Plata.",
-      "big": false
-    },
-    {
-      "eyebrow": "1968",
+      "eyebrow": "Armenfilm · 1968",
       "title": "El color de la granada",
-      "text": "La vida de Sayat-Nova en cuadros vivos. Las autoridades imponen cortes y un nuevo montaje.",
+      "text": "Inspirada en Sayat-Nova, su película revolucionó el cine mediante hieráticos cuadros vivos.",
+      "spoken": "En 1968, El color de la granada revolucionó el cine con cuadros vivos.",
       "big": false
     },
     {
-      "eyebrow": "Abril de 1974",
-      "title": "Cinco años de campo de trabajo",
-      "text": "Arrestado en diciembre de 1973, es condenado a régimen severo tras un juicio prefabricado.",
+      "eyebrow": "Condena soviética",
+      "title": "1974",
+      "text": "En abril de 1974, la justicia soviética lo condenó a cinco años en un campo de régimen severo.",
+      "spoken": "En abril de 1974, fue condenado a cinco años en un campo de régimen severo.",
+      "big": true
+    },
+    {
+      "eyebrow": "Movilización mundial",
+      "title": "Fellini y Truffaut",
+      "text": "Truffaut, Godard, Fellini y Aragon se movilizaron en Occidente, logrando su liberación en 1977.",
+      "spoken": "Fellini, Godard, Truffaut y Aragon se movilizan: es liberado en 1977.",
       "big": false
     },
     {
-      "eyebrow": "En prisión",
-      "title": "Crear sin cámara",
-      "text": "Cientos de dibujos, muñecas, collages, medallones grabados con un clavo en tapas de botellas de kéfir.",
-      "big": false
+      "eyebrow": "Ereván · 20 de julio de 1990",
+      "title": "66 años",
+      "text": "Afectado por un cáncer de pulmón, el maestro murió en Ereván a los 66 años y yace en el Panteón.",
+      "spoken": "A los 66 años, el maestro murió en Ereván y reposa en el Panteón.",
+      "big": true
     },
     {
-      "eyebrow": "Diciembre de 1977",
-      "title": "Liberado antes de tiempo",
-      "text": "Fellini, Tarkovski, Godard o Truffaut se movilizan; Louis Aragon interviene ante Brézhnev.",
-      "big": false
-    },
-    {
-      "eyebrow": "Ereván · 1991",
-      "title": "Museo Serguéi Paradzhánov",
-      "text": "Fallecido en Ereván el 20 de julio de 1990, reposa en el Panteón. El museo custodia sus dibujos y collages.",
+      "eyebrow": "Memoria viva",
+      "title": "El Museo de Ereván",
+      "text": "Inaugurado en 1991, su museo en Ereván custodia sus mágicos collages, muñecas y dibujos.",
+      "spoken": "Inaugurado en 1991 en Ereván, su museo exhibe sus mágicos collages y dibujos.",
       "big": false
     }
   ],
   "outroTitle": "Serguéi Paradzhánov",
-  "ytTitle": "Serguéi Paradzhánov, el cineasta que nunca dejó de crear",
-  "ytLead": "Nacido en Tiflis en 1924 en una familia armenia, Serguéi Paradzhánov firmó Los caballos de fuego y El color de la granada, y siguió creando incluso en un campo de trabajo.",
-  "sourceHash": "e158ecbaeca30171bc5d758729bf084554f90d5bcd3f9f671943ea354582c090"
+  "ytTitle": "Serguéi Paradzhánov, el maestro rebelde que reinventó el cine",
+  "ytLead": "Cineasta visionario de origen armenio, Serguéi Paradzhánov transformó el séptimo arte con obras poéticas como El color de la granada. Pese a la censura y los campos soviéticos, su audacia plástica se mantuvo indomable.",
+  "sourceHash": "bcc92610d62eceb59b1938f103f5c9b4208ef1d5f6a12eb487c1fb59883bc2e6",
+  "model": "gemini-flash-latest"
 }

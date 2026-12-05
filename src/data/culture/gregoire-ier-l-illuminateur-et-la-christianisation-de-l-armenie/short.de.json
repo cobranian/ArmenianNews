@@ -1,51 +1,58 @@
 {
   "facts": [
     {
-      "eyebrow": "Kappadokien und Armenien",
-      "title": "Die Ablehnung der Götzen",
-      "text": "In Eriza weigert sich Gregor, Anahit zu opfern, und erleidet zwölf Qualen durch König Tiridates III.",
+      "eyebrow": "Gregor der Erleuchter",
+      "title": "Chor Virap",
+      "text": "In eine schlangenerfüllte Grube geworfen, überlebt Gregor dreizehn bis vierzehn Jahre dank des Brots einer Witwe.",
+      "spoken": "In eine schlangenerfüllte Grube geworfen, überlebt Gregor dreizehn bis vierzehn Jahre.",
       "big": false
     },
     {
-      "eyebrow": "Chor Virap",
-      "title": "Die finstere Grube",
-      "text": "In eine von Skorpionen und Schlangen verseuchte Grube geworfen, überlebt er dank dem Brot einer Witwe.",
+      "eyebrow": "Die Weigerung vor Anahit",
+      "title": "Zwölf Qualen",
+      "text": "Da er heidnische Opfer ablehnt, erduldet Gregor zwölf Qualen, die den Prüfungen der Apostel glichen.",
+      "spoken": "Nach der Verweigerung heidnischer Opfer erduldet Gregor zwölf Qualen.",
       "big": false
     },
     {
-      "eyebrow": "Heilung des Königs",
-      "title": "Der erlöste König",
-      "text": "Geleitet von einer Vision der Prinzessin Chosroviducht befreit Oda Amatuni Gregor, der den Herrscher heilt.",
+      "eyebrow": "Die Heilung des Königs",
+      "title": "Eine himmlische Vision",
+      "text": "Von Umnachtung befallen nach dem Martyrium der heiligen Hripsime, wird König Tiridates III. geheilt.",
+      "spoken": "Von Umnachtung befallen, wird König Tiridates III. durch Gregors Gebet geheilt.",
       "big": false
     },
     {
-      "eyebrow": "Erste christliche Nation",
+      "eyebrow": "Königliche Taufe",
       "title": "301",
-      "text": "Aus Dankbarkeit nimmt Tiridates III. den Glauben an und erhebt Armenien zum ersten christlichen Staat.",
+      "text": "Dankbar nimmt Tiridates III. den Glauben an und macht Armenien 301 zum ersten christlichen Staat.",
+      "spoken": "Im Jahr 301 kommt Armenien allen Reichen zuvor und wird christlich.",
       "big": true
     },
     {
-      "eyebrow": "Wagharschapat",
+      "eyebrow": "Herabkunft des Einziggeborenen",
       "title": "303",
-      "text": "Nach einer Vision von Christus mit einem goldenen Hammer weiht Gregor die Kathedrale von Etschmiadsin.",
+      "text": "Nach einer Vision von Christus mit einem goldenen Hammer weiht Gregor 303 die Kathedrale von Etschmiadsin.",
+      "spoken": "Im Jahr 303 weiht Gregor Etschmiadsin nach einer Vision von Christus.",
       "big": true
     },
     {
-      "eyebrow": "Heiliger Stuhl von Etschmiadsin",
-      "title": "Die Heilige Rechte",
-      "text": "Die heilige Reliquie seines rechten Arms dient alle sieben Jahre zur Weihe des heiligen Myrons.",
+      "eyebrow": "Kontemplative Einsamkeit",
+      "title": "Berg Sepuh",
+      "text": "Nachdem er die Kirche Aristakes übergab, zieht sich Gregor in die Höhle von Mane zurück und stirbt um 326 oder 331.",
+      "spoken": "Gregor beschliesst sein Leben als Eremit in einer Höhle auf dem Berg Sepuh.",
       "big": false
     },
     {
-      "eyebrow": "Geistlicher Leuchtturm",
-      "title": "Der Lusaworitsch",
-      "text": "Als erster Katholikos aller Armenier bleibt der heilige Gregor der unvergängliche Wegweiser der Nation.",
+      "eyebrow": "Heiliges Erbe",
+      "title": "Die Heilige Rechte",
+      "text": "Als Symbol des Katholikats dient die Reliquie seines rechten Arms alle sieben Jahre zur Weihe des heiligen Myrons.",
+      "spoken": "Seine Heilige Rechte dient alle sieben Jahre zur Weihe des heiligen Myrons.",
       "big": false
     }
   ],
   "outroTitle": "Gregor der Erleuchter",
-  "ytTitle": "Gregor der Erleuchter führte Armenien im Jahr 301 zur historischen Taufe",
-  "ytLead": "In die Grube von Chor Virap geworfen und zur Heilung von König Tiridates III. befreit, begründete der heilige Gregor die armenische Kirche. Bereits 301 erhob Armenien das Christentum offiziell zur Staatsreligion.",
-  "sourceHash": "e378d8f75e8b03f6d58f1c8bf04316d5f1d6e8b531b199ab5cc13b9c55929111",
+  "ytTitle": "Wie Gregor der Erleuchter Armenien ab 301 bekehrte",
+  "ytLead": "In die Grube von Chor Virap geworfen, überlebte Gregor der Erleuchter, heilte König Tiridates III. und führte Armenien 301 zur historischen Taufe. Als erster Katholikos gründete er danach die Kathedrale von Etschmiadsin.",
+  "sourceHash": "fc6cb938644852ce7382ab39da9abeaf0c7eaf8415dbe389ae85aa2e80656d95",
   "model": "gemini-flash-latest"
 }

@@ -1,51 +1,58 @@
 {
   "facts": [
     {
-      "eyebrow": "Nor-Nachitschewan · 1880",
-      "title": "Martiros Sarjan",
-      "text": "An den Ufern des Don geboren, wird er zum unbestrittenen Vater der modernen armenischen Malerei.",
+      "eyebrow": "Martiros Sarjan · 1928",
+      "title": "15. März 1928",
+      "text": "Am 15. März 1928 gerät das Schiff Phrygie in Brand und vernichtet fünfunddreissig aus Paris mitgebrachte Bilder Sarjans.",
+      "spoken": "1928 gerät das Schiff Phrygie in Brand und fünfunddreissig Bilder Sarjans verbrennen.",
+      "big": true
+    },
+    {
+      "eyebrow": "Land der Ahnen · 1901",
+      "title": "Die Offenbarung",
+      "text": "Seine erste Reise nach Armenien 1901 prägt seinen Blick und begründet den symbolistischen Zyklus Märchen und Träume.",
+      "spoken": "1901 inspiriert ihn seine erste Reise nach Armenien zum Zyklus Märchen und Träume.",
       "big": false
     },
     {
-      "eyebrow": "Erste Reise",
-      "title": "1901",
-      "text": "Seine erste Reise nach Armenien offenbart ihm die leuchtende Schönheit seines historischen Landes.",
-      "big": true
-    },
-    {
-      "eyebrow": "Hilfe für Flüchtlinge",
-      "title": "1915",
-      "text": "In Etschmiadsin hilft er an der Seite von Howhannes Tumanjan den Überlebenden des Völkermords.",
-      "big": true
+      "eyebrow": "Etschmiadsin · 1915",
+      "title": "Am Krankenbett des Volkes",
+      "text": "Angesichts des Völkermords hilft er 1915 Flüchtlingen mit Tumanjan, bevor er in ein Spital nach Tiflis evakuiert wird.",
+      "spoken": "Angesichts des Völkermords hilft er 1915 Flüchtlingen in Etschmiadsin.",
+      "big": false
     },
     {
       "eyebrow": "Eriwan · 1921",
-      "title": "Erbauer von Institutionen",
-      "text": "In Eriwan ansässig, entwirft er mit Hakob Kodschojan das Wappen Sowjetarmeniens.",
+      "title": "Das Wappen",
+      "text": "1921 lässt er sich in Eriwan nieder und entwirft mit Hakob Kodschojan das Wappen Sowjetarmeniens.",
+      "spoken": "1921 lässt er sich in Eriwan nieder und gestaltet mit Hakob Kodschojan das Wappen.",
       "big": false
     },
     {
-      "eyebrow": "Galerie Gérard · 1928",
-      "title": "Das Drama der Phrygie",
-      "text": "Das Schiff mit seinen Bildern gerät in Brand und zerstört einen Grossteil seines Pariser Schaffens.",
-      "big": false
+      "eyebrow": "Stalins Säuberungen · 1937",
+      "title": "1937",
+      "text": "1937 verbrennt das NKWD elf Porträts von Sarjan, von denen einzig das von Jeghische Tscharenz heimlich gerettet wird.",
+      "spoken": "1937 verbrennt das NKWD elf seiner Porträts, ausser jenem von Tscharenz.",
+      "big": true
     },
     {
-      "eyebrow": "Lob von Louis Aragon",
-      "title": "«Maler des Glücks»",
-      "text": "1960 würdigt Aragon den Maler des Glücks, dessen Bilder der Welt das Licht Armeniens offenbaren.",
+      "eyebrow": "Louis Aragon · 1960",
+      "title": "Der Maler des Glücks",
+      "text": "1960 würdigt ihn Louis Aragon als Maler des Glücks, der der Welt das Licht Armeniens schenkt.",
+      "spoken": "1960 würdigt Louis Aragon in ihm den Maler des Lichts Armeniens.",
       "big": false
     },
     {
       "eyebrow": "Komitas-Pantheon · 1972",
-      "title": "20 000",
-      "text": "Neben Komitas beigesetzt, ziert sein Bildnis in Eriwan die 20'000-Dram-Banknote.",
-      "big": true
+      "title": "Die Ruhe des Meisters",
+      "text": "Nach fast viertausend Werken stirbt er am 5. Mai 1972 und wird in Eriwan im Komitas-Pantheon beigesetzt.",
+      "spoken": "Nach fast viertausend Werken stirbt er 1972 und ruht im Komitas-Pantheon.",
+      "big": false
     }
   ],
   "outroTitle": "Martiros Sarjan",
-  "ytTitle": "Martiros Sarjan, der Meister, der die Seele und das Licht Armeniens malte",
-  "ytLead": "Als Vater der modernen armenischen Malerei fing Martiros Sarjan das strahlende Licht seiner Heimat ein. Sein leuchtendes Werk bleibt im Pantheon unvergessen.",
-  "sourceHash": "fcfbf8d46e91efa71431d4ed5a8b68638caf659eb6ab597f7f4cb0688ff27e74",
+  "ytTitle": "Martiros Sarjan: Der Meister, der die Seele und das Licht Armeniens malte",
+  "ytLead": "Als Vater der modernen armenischen Malerei widmete Martiros Sarjan sein Leben der Verherrlichung seiner Heimat. Inmitten der Prüfungen seines Jahrhunderts schuf er mit fast viertausend Werken die kulturelle Wiedergeburt Eriwans.",
+  "sourceHash": "de90c6497c57aeb14050d29a8c3de08704fce430512d8ffc013985b969975503",
   "model": "gemini-flash-latest"
 }

@@ -1,51 +1,58 @@
 {
   "facts": [
     {
-      "eyebrow": "Cappadocia e Armenia",
-      "title": "Il rifiuto degli idoli",
-      "text": "A Eriza, Gregorio rifiuta di sacrificare ad Anahit e sopporta dodici supplizi inflitti dal re Tiridate III.",
+      "eyebrow": "Gregorio Illuminatore",
+      "title": "Khor Virap",
+      "text": "Gettato in una fossa infestata da serpenti, Gregorio sopravvive tredici o quattordici anni grazie al pane di una pia vedova.",
+      "spoken": "Gettato in una fossa piena di serpenti, Gregorio sopravvive tredici o quattordici anni.",
       "big": false
     },
     {
-      "eyebrow": "Khor Virap",
-      "title": "La tenebrosa fossa",
-      "text": "Gettato in una fossa infestata da scorpioni e serpenti, vi sopravvive miracolosamente grazie al pane di una pia vedova.",
+      "eyebrow": "Il rifiuto di Anahit",
+      "title": "Dodici supplizi",
+      "text": "Rifiutando i sacrifici pagani per la dea Anahit, Gregorio sopporta dodici supplizi paragonati a quelli degli apostoli.",
+      "spoken": "Rifiutando i sacrifici pagani, Gregorio sopporta dodici supplizi.",
       "big": false
     },
     {
-      "eyebrow": "Guarigione reale",
-      "title": "Il re liberato",
-      "text": "Guidato da una visione della principessa Khosrovidukht, Oda Amatuni libera Gregorio, che guarisce il sovrano.",
+      "eyebrow": "La guarigione del re",
+      "title": "Una visione celeste",
+      "text": "Caduto in un tragico smarrimento dopo il martirio di santa Ripsima, il re Tiridate III è guarito dalla preghiera di Gregorio.",
+      "spoken": "Caduto nello smarrimento, il re Tiridate III è guarito dalle preghiere del santo.",
       "big": false
     },
     {
-      "eyebrow": "Prima nazione cristiana",
+      "eyebrow": "Battesimo reale",
       "title": "301",
-      "text": "Riconoscente, Tiridate III abbraccia la fede di Cristo e fa dell'Armenia il primo Stato cristiano al mondo.",
+      "text": "Riconoscente, Tiridate III abbraccia la fede di Cristo, facendo dell'Armenia il primo Stato cristiano già nel 301.",
+      "spoken": "Nel 301, l'Armenia precede tutti gli imperi e diventa cristiana.",
       "big": true
     },
     {
-      "eyebrow": "Vagharshapat",
+      "eyebrow": "La discesa dell'Unigenito",
       "title": "303",
-      "text": "Dopo la visione di Cristo che percuote la terra con un martello d'oro, Gregorio consacra la cattedrale di Echmiadzin.",
+      "text": "Guidato da una visione di Cristo col martello d'oro, Gregorio consacra la cattedrale madre di Echmiadzin nel 303.",
+      "spoken": "Nel 303, Gregorio consacra Echmiadzin, nata da una visione di Cristo.",
       "big": true
     },
     {
-      "eyebrow": "Santa Sede di Echmiadzin",
-      "title": "La Santa Destra",
-      "text": "La santa reliquia del braccio destro del confessore serve per la benedizione del sacro crisma ogni sette anni.",
+      "eyebrow": "Ritiro contemplativo",
+      "title": "Monte Sepuh",
+      "text": "Affidata la Chiesa al figlio Aristakes, Gregorio si ritira nella caverna di Mane fino alla morte, verso il 326 o il 331.",
+      "spoken": "Gregorio finisce la sua vita da eremita in una caverna sul monte Sepuh.",
       "big": false
     },
     {
-      "eyebrow": "Faro spirituale",
-      "title": "Il Lusavorich",
-      "text": "Divenuto il primo catholicos di tutti gli Armeni, san Gregorio rimane l'immortale guida della nazione.",
+      "eyebrow": "Sacra eredità",
+      "title": "La Santa Destra",
+      "text": "Simbolo patriarcale, la reliquia del suo braccio destro serve per la benedizione del sacro crisma ogni sette anni.",
+      "spoken": "La sua Santa Destra serve a benedire il sacro crisma ogni sette anni.",
       "big": false
     }
   ],
   "outroTitle": "Gregorio Illuminatore",
-  "ytTitle": "Gregorio Illuminatore, l'apostolo che guidò l'Armenia al battesimo nel 301",
-  "ytLead": "Gettato nella fossa di Khor Virap e poi liberato per guarire il re Tiridate III, san Gregorio è il fondatore della Chiesa armena. Dal 301, la sua azione rese l'Armenia la prima nazione ad abbracciare ufficialmente il cristianesimo.",
-  "sourceHash": "e378d8f75e8b03f6d58f1c8bf04316d5f1d6e8b531b199ab5cc13b9c55929111",
+  "ytTitle": "Come Gregorio Illuminatore convertì l'Armenia già nel 301",
+  "ytLead": "Gettato nella fossa di Khor Virap, Gregorio Illuminatore sopravvisse prima di guarire il re Tiridate III e guidare l'Armenia verso lo storico battesimo nel 301. Divenuto primo catholicos di tutti gli Armeni, fondò poi la cattedrale madre di Echmiadzin.",
+  "sourceHash": "fc6cb938644852ce7382ab39da9abeaf0c7eaf8415dbe389ae85aa2e80656d95",
   "model": "gemini-flash-latest"
 }

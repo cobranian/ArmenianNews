@@ -1,50 +1,57 @@
 {
   "facts": [
     {
-      "eyebrow": "Cappadoce et Arménie",
-      "title": "Le refus des idoles",
-      "text": "À Ériza, Grégoire refuse de sacrifier à Anahit et endure douze supplices infligés par le roi Tiridate III.",
+      "eyebrow": "Grégoire l'Illuminateur",
+      "title": "Khor Virap",
+      "text": "Jeté dans une fosse infestée de serpents, Grégoire survit treize à quatorze années grâce au pain offert par une veuve.",
+      "spoken": "Jeté dans une fosse infestée de serpents, Grégoire y survit treize à quatorze années.",
       "big": false
     },
     {
-      "eyebrow": "Khor Virap",
-      "title": "Le cachot ténébreux",
-      "text": "Jeté dans une fosse infestée de scorpions et de serpents, il y survit miraculeusement grâce au pain d'une veuve.",
+      "eyebrow": "Le refus d'Anahit",
+      "title": "Douze supplices",
+      "text": "Avant la fosse, il refuse de sacrifier aux idoles et endure douze supplices comparés aux épreuves des apôtres.",
+      "spoken": "Ayant refusé les sacrifices païens, Grégoire endure douze supplices.",
       "big": false
     },
     {
-      "eyebrow": "Guérison royale",
-      "title": "Le roi délivré",
-      "text": "Guidé par une vision de la princesse Khosrovidoukht, Oda Amatouni libère Grégoire, qui guérit le souverain.",
+      "eyebrow": "La guérison du roi",
+      "title": "Une vision céleste",
+      "text": "Frappé d'égarement après le martyre de sainte Hripsimé, le roi Tiridate III est guéri par la prière de Grégoire.",
+      "spoken": "Frappé de folie, le roi Tiridate III est guéri par les prières du saint.",
       "big": false
     },
     {
-      "eyebrow": "Première nation chrétienne",
+      "eyebrow": "Baptême royal",
       "title": "301",
-      "text": "Reconnaissant, Tiridate III embrasse la foi du Christ et fait de l'Arménie le premier État chrétien au monde.",
+      "text": "Reconnaissant, Tiridate III adopte la foi chrétienne, faisant de l'Arménie le premier État chrétien du monde en 301.",
+      "spoken": "En 301, l'Arménie devance tous les empires et devient chrétienne.",
       "big": true
     },
     {
-      "eyebrow": "Vagharshapat",
+      "eyebrow": "La descente du Fils unique",
       "title": "303",
-      "text": "Après une vision du Christ frappant la terre d'un marteau d'or, Grégoire consacre la cathédrale d'Etchmiadzin.",
+      "text": "Guidé par une vision du Christ frappant la terre d'un marteau d'or, Grégoire consacre la cathédrale d'Etchmiadzin en 303.",
+      "spoken": "En 303, Grégoire consacre Etchmiadzin, née d'une vision du Christ.",
       "big": true
     },
     {
-      "eyebrow": "Saint-Siège d'Etchmiadzin",
-      "title": "La Sainte Dextre",
-      "text": "La sainte relique du bras droit du confesseur sert à la bénédiction du saint chrême tous les sept ans.",
+      "eyebrow": "Retraite contemplative",
+      "title": "Mont Sepouh",
+      "text": "Après avoir confié l'Église à son fils Aristakès, Grégoire se retire dans la caverne de Mané jusqu'à sa mort vers 326 ou 331.",
+      "spoken": "Grégoire finit sa vie en ermite dans une caverne du mont Sepouh.",
       "big": false
     },
     {
-      "eyebrow": "Phare spirituel",
-      "title": "Le Lusavoritch",
-      "text": "Devenu le premier catholicos de tous les Arméniens, saint Grégoire demeure le guide immortel de la nation.",
+      "eyebrow": "Héritage sacré",
+      "title": "La Sainte Dextre",
+      "text": "Symbole du catholicossat, la sainte relique de son bras droit sert encore à la bénédiction du saint chrême tous les sept ans.",
+      "spoken": "Sa Sainte Dextre sert à la bénédiction du saint chrême tous les sept ans.",
       "big": false
     }
   ],
   "outroTitle": "Grégoire l'Illuminateur",
-  "ytTitle": "Grégoire l'Illuminateur, l'apôtre qui guida l'Arménie vers le baptême en 301",
-  "ytLead": "Jeté dans la fosse de Khor Virap puis libéré pour guérir le roi Tiridate III, saint Grégoire est le père fondateur de l'Église arménienne. Dès 301, son action fit de l'Arménie la première nation à embrasser officiellement le christianisme.",
-  "music": "mazia"
+  "ytTitle": "Comment Grégoire l'Illuminateur a converti l'Arménie dès 301",
+  "ytLead": "Jeté dans la fosse de Khor Virap, Grégoire l'Illuminateur a survécu avant de guérir le roi Tiridate III et de guider l'Arménie vers son baptême historique en 301. Premier catholicos de tous les Arméniens, il fonda ensuite la sainte cathédrale d'Etchmiadzin.",
+  "music": "atlas"
 }

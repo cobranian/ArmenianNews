@@ -1,51 +1,58 @@
 {
   "facts": [
     {
-      "eyebrow": "Nor Nakhichevan · 1880",
-      "title": "Martiros Saryan",
-      "text": "Born on the banks of the Don, he established himself as the father of modern Armenian painting.",
+      "eyebrow": "Martiros Saryan · 1928",
+      "title": "March 15, 1928",
+      "text": "On March 15, 1928, the ship Phrygie caught fire, destroying thirty-five paintings Saryan brought from Paris.",
+      "spoken": "In 1928, the Phrygie caught fire and thirty-five of Saryan's paintings burned.",
+      "big": true
+    },
+    {
+      "eyebrow": "Ancestral Land · 1901",
+      "title": "The Revelation",
+      "text": "His first trip to Armenia in 1901 transformed his vision, inspiring the cycle Fairy Tales and Dreams.",
+      "spoken": "In 1901, his first trip to Armenia inspired the cycle Fairy Tales and Dreams.",
       "big": false
     },
     {
-      "eyebrow": "First Journey",
-      "title": "1901",
-      "text": "His first trip to Armenia revealed to him the luminous beauty of his ancestral homeland.",
-      "big": true
-    },
-    {
-      "eyebrow": "Relief for Refugees",
-      "title": "1915",
-      "text": "In Etchmiadzin, he aided genocide survivors alongside Hovhannes Tumanyan.",
-      "big": true
+      "eyebrow": "Etchmiadzin · 1915",
+      "title": "At His People's Bedside",
+      "text": "During the 1915 genocide, he aided refugees alongside Tumanyan before being evacuated to a Tiflis hospital.",
+      "spoken": "During the 1915 genocide, he aided refugees in Etchmiadzin.",
+      "big": false
     },
     {
       "eyebrow": "Yerevan · 1921",
-      "title": "Builder of Institutions",
-      "text": "Settled in Yerevan, he designed Soviet Armenia's coat of arms with Hakob Kojoyan.",
+      "title": "The Coat of Arms",
+      "text": "Settling in Yerevan in 1921, he designed the coat of arms of Soviet Armenia with Hakob Kojoyan.",
+      "spoken": "Settled in Yerevan in 1921, he designed its coat of arms with Hakob Kojoyan.",
       "big": false
     },
     {
-      "eyebrow": "Gérard Gallery · 1928",
-      "title": "The Tragedy of the Phrygie",
-      "text": "The ship carrying his paintings caught fire, destroying much of his Parisian work.",
-      "big": false
+      "eyebrow": "Stalinist Purges · 1937",
+      "title": "1937",
+      "text": "In 1937, the NKVD burned eleven portraits by Saryan; only that of Yeghishe Charents was secretly saved.",
+      "spoken": "In 1937, the NKVD burned eleven of his portraits, except Charents's.",
+      "big": true
     },
     {
-      "eyebrow": "Praise from Louis Aragon",
-      "title": "“Painter of Happiness”",
-      "text": "In 1960, Aragon praised the painter of happiness whose canvases reveal Armenia's light to the world.",
+      "eyebrow": "Louis Aragon · 1960",
+      "title": "Painter of Happiness",
+      "text": "In 1960, Louis Aragon hailed him as the painter of happiness who brings Armenia's light to the world.",
+      "spoken": "In 1960, Louis Aragon praised him as the painter of Armenia's light.",
       "big": false
     },
     {
       "eyebrow": "Komitas Pantheon · 1972",
-      "title": "20,000",
-      "text": "Laid to rest near Komitas, his portrait is engraved in Yerevan on the 20,000-dram banknote.",
-      "big": true
+      "title": "The Master's Rest",
+      "text": "Dying on May 5, 1972, after creating nearly four thousand works, he was buried at the Komitas Pantheon.",
+      "spoken": "Dying in 1972 after nearly four thousand works, he rests at the Komitas Pantheon.",
+      "big": false
     }
   ],
   "outroTitle": "Martiros Saryan",
   "ytTitle": "Martiros Saryan, the Master Who Painted the Soul and Light of Armenia",
-  "ytLead": "Father of modern Armenian painting, Martiros Saryan captured the radiant light of his ancestral land. A cultural builder in Yerevan, his luminous oeuvre endures in the pantheon of giants.",
-  "sourceHash": "fcfbf8d46e91efa71431d4ed5a8b68638caf659eb6ab597f7f4cb0688ff27e74",
+  "ytLead": "Father of modern Armenian painting, Martiros Saryan devoted his life to capturing the light of his homeland. Through nearly four thousand works, he forged Yerevan's cultural rebirth.",
+  "sourceHash": "de90c6497c57aeb14050d29a8c3de08704fce430512d8ffc013985b969975503",
   "model": "gemini-flash-latest"
 }

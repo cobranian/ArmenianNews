@@ -110,5 +110,73 @@
   },
   "agendaEvent": null,
   "overlap": 0.001,
-  "model": "gemini-flash-latest"
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Sergei Parajanov Museum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sergei_Parajanov_Museum.jpg/1920px-Sergei_Parajanov_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4046,
+      "height": 2920,
+      "mime": "image/jpeg",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sergei_Parajanov_Museum.jpg"
+    },
+    {
+      "file": "File:Sergei Parajanov Museum 10.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sergei_Parajanov_Museum_10.jpg/1280px-Sergei_Parajanov_Museum_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1836,
+      "height": 3264,
+      "mime": "image/jpeg",
+      "author": "23artashes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sergei_Parajanov_Museum_10.jpg"
+    },
+    {
+      "file": "File:Parajanov Tbilisi.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Parajanov_Tbilisi.JPG/1920px-Parajanov_Tbilisi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2000,
+      "height": 1500,
+      "mime": "image/jpeg",
+      "author": "Mr.Rosewater",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Parajanov_Tbilisi.JPG"
+    },
+    {
+      "file": "File:Mastroianni Butsa Parajanov 1990.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mastroianni_Butsa_Parajanov_1990.jpg/1920px-Mastroianni_Butsa_Parajanov_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 2592,
+      "mime": "image/jpeg",
+      "author": "Sololackey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mastroianni_Butsa_Parajanov_1990.jpg"
+    },
+    {
+      "file": "File:Raffi kojian-Parajanov-103631828.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Raffi_kojian-Parajanov-103631828.jpg/1920px-Raffi_kojian-Parajanov-103631828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "mime": "image/jpeg",
+      "author": "RaffiKojian",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Raffi_kojian-Parajanov-103631828.jpg"
+    },
+    {
+      "file": "File:AM 100 dram Ag 2012 Parajanov a.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/AM_100_dram_Ag_2012_Parajanov_a.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1330,
+      "height": 1900,
+      "mime": "image/png",
+      "author": "Central Bank of Armenia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:AM_100_dram_Ag_2012_Parajanov_a.png"
+    }
+  ]
 }

@@ -1,50 +1,57 @@
 {
   "facts": [
     {
-      "eyebrow": "Nor-Nakhitchevan · 1880",
-      "title": "Martiros Sarian",
-      "text": "Né sur les rives du Don, il s'impose comme le père incontesté de la peinture arménienne moderne.",
+      "eyebrow": "Martiros Sarian · 1928",
+      "title": "15 mars 1928",
+      "text": "Le 15 mars 1928, le navire Phrygie prend feu : trente-cinq tableaux de Sarian ramenés de Paris sont détruits.",
+      "spoken": "En 1928, le navire Phrygie prend feu et trente-cinq toiles de Sarian brûlent.",
+      "big": true
+    },
+    {
+      "eyebrow": "Terre ancestrale · 1901",
+      "title": "La révélation",
+      "text": "Son premier voyage en Arménie en 1901 bouleverse son regard et fait naître le cycle symboliste Contes et Rêves.",
+      "spoken": "En 1901, son premier voyage en Arménie lui inspire le cycle Contes et Rêves.",
       "big": false
     },
     {
-      "eyebrow": "Premier voyage",
-      "title": "1901",
-      "text": "Son premier voyage en Arménie lui révèle la beauté lumineuse de sa terre historique.",
-      "big": true
-    },
-    {
-      "eyebrow": "Secours aux réfugiés",
-      "title": "1915",
-      "text": "À Etchmiadzin, il vient en aide aux rescapés du génocide aux côtés de Hovhannès Toumanian.",
-      "big": true
+      "eyebrow": "Etchmiadzin · 1915",
+      "title": "Au chevet du peuple",
+      "text": "Face au génocide en 1915, il secourt les réfugiés avec Toumanian avant d'être évacué vers un hôpital de Tiflis.",
+      "spoken": "Face au génocide en 1915, il secourt les réfugiés à Etchmiadzin.",
+      "big": false
     },
     {
       "eyebrow": "Erevan · 1921",
-      "title": "Bâtisseur d'institutions",
-      "text": "Établi à Erevan, il conçoit avec Hakob Kodjoyan les armoiries de l'Arménie soviétique.",
+      "title": "Les armoiries",
+      "text": "Établi à Erevan en 1921, il conçoit avec Hakob Kodjoyan les armoiries de l’Arménie soviétique.",
+      "spoken": "Établi à Erevan en 1921, il en dessine les armoiries avec Hakob Kodjoyan.",
       "big": false
     },
     {
-      "eyebrow": "Galerie Gérard · 1928",
-      "title": "Le drame du Phrygie",
-      "text": "Le navire qui transporte ses toiles prend feu, détruisant une grande partie de sa production parisienne.",
-      "big": false
+      "eyebrow": "Purges staliniennes · 1937",
+      "title": "1937",
+      "text": "En 1937, le NKVD brûle onze portraits peints par Sarian ; seul celui de Yéghiché Tcharents est sauvé en secret.",
+      "spoken": "En 1937, le NKVD brûle onze de ses portraits, sauf celui de Tcharents.",
+      "big": true
     },
     {
-      "eyebrow": "Éloge de Louis Aragon",
-      "title": "« Peintre du bonheur »",
-      "text": "En 1960, Aragon salue le peintre du bonheur dont les toiles révèlent au monde la lumière d'Arménie.",
+      "eyebrow": "Louis Aragon · 1960",
+      "title": "Le peintre du bonheur",
+      "text": "En 1960, Louis Aragon le salue comme le peintre du bonheur qui apporte au monde la lumière d'Arménie.",
+      "spoken": "En 1960, Louis Aragon célèbre en lui le peintre de la lumière d'Arménie.",
       "big": false
     },
     {
       "eyebrow": "Panthéon Komitas · 1972",
-      "title": "20 000",
-      "text": "Inhumé auprès de Komitas, son effigie est gravée à Erevan sur le billet de 20 000 drams.",
-      "big": true
+      "title": "Le repos du maître",
+      "text": "Mort le 5 mai 1972 après avoir créé près de quatre mille œuvres, il est inhumé à Erevan au Panthéon Komitas.",
+      "spoken": "Mort en 1972 après près de quatre mille œuvres, il repose au Panthéon Komitas.",
+      "big": false
     }
   ],
   "outroTitle": "Martiros Sarian",
-  "ytTitle": "Martiros Sarian, le maître qui a peint l’âme et la lumière de l’Arménie",
-  "ytLead": "Père de la peinture arménienne moderne, Martiros Sarian a capté la lumière éclatante de sa terre ancestrale. Bâtisseur culturel à Erevan, son œuvre lumineuse demeure au Panthéon des géants.",
-  "music": "otar"
+  "ytTitle": "Martiros Sarian, le maître qui a peint l'âme et la lumière d'Arménie",
+  "ytLead": "Père de la peinture arménienne moderne, Martiros Sarian a consacré sa vie à magnifier sa terre ancestrale. Face aux drames de son siècle, il a bâti la renaissance culturelle d'Erevan à travers près de quatre mille œuvres.",
+  "music": "medina"
 }

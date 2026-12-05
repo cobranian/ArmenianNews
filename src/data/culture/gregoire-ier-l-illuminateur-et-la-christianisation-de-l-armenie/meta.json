@@ -109,5 +109,73 @@
   },
   "agendaEvent": null,
   "overlap": 0,
-  "model": "gemini-flash-latest"
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Saint Gregory the Illuminator Cathedral, Yerevan (2026).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Saint_Gregory_the_Illuminator_Cathedral%2C_Yerevan_%282026%29.jpg/1920px-Saint_Gregory_the_Illuminator_Cathedral%2C_Yerevan_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8256,
+      "height": 5504,
+      "mime": "image/jpeg",
+      "author": "Petar Milošević",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Saint_Gregory_the_Illuminator_Cathedral,_Yerevan_(2026).jpg"
+    },
+    {
+      "file": "File:Saint Gregory the Illuminator church in Arevik.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Saint_Gregory_the_Illuminator_church_in_Arevik.jpg/1920px-Saint_Gregory_the_Illuminator_church_in_Arevik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3803,
+      "height": 2964,
+      "mime": "image/jpeg",
+      "author": "Armenak Margarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Saint_Gregory_the_Illuminator_church_in_Arevik.jpg"
+    },
+    {
+      "file": "File:Istanbul - Chiesa Pammacaristos (Fetiye camii) - San Gregorio armeniaco - Foto G. Dall'Orto 26-5-2006.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Istanbul_-_Chiesa_Pammacaristos_%28Fetiye_camii%29_-_San_Gregorio_armeniaco_-_Foto_G._Dall%27Orto_26-5-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 1200,
+      "mime": "image/jpeg",
+      "author": "G.dallorto",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Istanbul_-_Chiesa_Pammacaristos_(Fetiye_camii)_-_San_Gregorio_armeniaco_-_Foto_G._Dall%27Orto_26-5-2006.jpg"
+    },
+    {
+      "file": "File:Statue-Saint-Gregory-the-Illuminator-Rome-May-2009.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Statue-Saint-Gregory-the-Illuminator-Rome-May-2009.jpg/1920px-Statue-Saint-Gregory-the-Illuminator-Rome-May-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2373,
+      "height": 3264,
+      "mime": "image/jpeg",
+      "author": "Acediscovery",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Statue-Saint-Gregory-the-Illuminator-Rome-May-2009.jpg"
+    },
+    {
+      "file": "File:Echmiadzin-cathedral.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Echmiadzin-cathedral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 600,
+      "mime": "image/jpeg",
+      "author": "Author of the photo is Heretiq",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Echmiadzin-cathedral.jpg"
+    },
+    {
+      "file": "File:Grégoire, Agathange and Tiridates, 1569.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gr%C3%A9goire%2C_Agathange_and_Tiridates%2C_1569.jpg/1920px-Gr%C3%A9goire%2C_Agathange_and_Tiridates%2C_1569.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8588,
+      "height": 12850,
+      "mime": "image/jpeg",
+      "author": "Vardan of Bales",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Gr%C3%A9goire,_Agathange_and_Tiridates,_1569.jpg"
+    }
+  ]
 }

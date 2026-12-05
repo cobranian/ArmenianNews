@@ -1,50 +1,58 @@
 {
   "facts": [
     {
+      "eyebrow": "Sergei Parajanov",
+      "title": "Kefir Bottle Caps",
+      "text": "Deprived of a camera in the camp, the director etched medallions onto kefir bottle caps with a nail.",
+      "spoken": "In the camp, Parajanov etched medallions onto kefir bottle caps with a nail.",
+      "big": false
+    },
+    {
       "eyebrow": "Tbilisi · 1924",
-      "title": "Sergei Parajanov",
-      "text": "“Everyone knows that I have three motherlands”: Georgia, Ukraine and Armenia, he said in 1988.",
+      "title": "Sarkis Hovsepi Paradjanyan",
+      "text": "Born in Tbilisi to an Armenian family, he grew up surrounded by art objects with his antique dealer father.",
+      "spoken": "Born in Tbilisi, the director grew up with his Armenian antique dealer father.",
       "big": false
     },
     {
-      "eyebrow": "1964",
-      "title": "Shadows of Forgotten Ancestors",
-      "text": "Filmed in the Carpathians in the Hutsul dialect, it won awards at the Rome and Mar del Plata festivals.",
-      "big": false
-    },
-    {
-      "eyebrow": "1968",
+      "eyebrow": "Armenfilm · 1968",
       "title": "The Color of Pomegranates",
-      "text": "The life of Sayat-Nova told in tableaux vivants. The authorities imposed cuts and a re-edit.",
+      "text": "Inspired by troubadour Sayat-Nova, his film revolutionized cinema through hieratic tableaux vivants.",
+      "spoken": "In 1968, The Color of Pomegranates revolutionized cinema with tableaux vivants.",
       "big": false
     },
     {
-      "eyebrow": "April 1974",
-      "title": "Five years of hard labor",
-      "text": "Arrested in December 1973, he was sentenced to a strict-regime camp after a fabricated trial.",
+      "eyebrow": "Soviet Conviction",
+      "title": "1974",
+      "text": "In April 1974, he was sentenced to five years of hard labor in a strict-regime prison camp.",
+      "spoken": "In April 1974, he was sentenced to five years in a strict-regime prison camp.",
+      "big": true
+    },
+    {
+      "eyebrow": "Global Mobilization",
+      "title": "Fellini and Truffaut",
+      "text": "Truffaut, Godard, Fellini, and Aragon rallied in the West, securing his release in December 1977.",
+      "spoken": "Fellini, Godard, Truffaut, and Aragon mobilized: he was freed in 1977.",
       "big": false
     },
     {
-      "eyebrow": "In prison",
-      "title": "Creating without a camera",
-      "text": "Hundreds of drawings, small dolls, collages, and medallions etched with a nail onto kefir bottle caps.",
-      "big": false
+      "eyebrow": "Yerevan · July 20, 1990",
+      "title": "66",
+      "text": "Struck by lung cancer, the master died in Yerevan at the age of 66 and rests in the Pantheon.",
+      "spoken": "At the age of 66, the master died in Yerevan and rests in the Pantheon.",
+      "big": true
     },
     {
-      "eyebrow": "December 1977",
-      "title": "Released early",
-      "text": "Fellini, Tarkovsky, Godard and Truffaut rallied; Louis Aragon personally intervened with Brezhnev.",
-      "big": false
-    },
-    {
-      "eyebrow": "Yerevan · 1991",
-      "title": "The Parajanov Museum",
-      "text": "He died in Yerevan on July 20, 1990, and rests in the Pantheon. The museum houses his drawings and collages.",
+      "eyebrow": "Living Memory",
+      "title": "The Yerevan Museum",
+      "text": "Opened in 1991, his museum in Yerevan houses his magical collages, dolls, and drawings.",
+      "spoken": "Opened in 1991 in Yerevan, his museum preserves his magical collages and drawings.",
       "big": false
     }
   ],
   "outroTitle": "Sergei Parajanov",
-  "ytTitle": "Sergei Parajanov, the filmmaker who never stopped creating",
-  "ytLead": "Born in Tbilisi in 1924 into an Armenian family, Sergei Parajanov made Shadows of Forgotten Ancestors and The Color of Pomegranates, and kept creating even in a Soviet prison camp.",
-  "sourceHash": "e158ecbaeca30171bc5d758729bf084554f90d5bcd3f9f671943ea354582c090"
+  "ytTitle": "Sergei Parajanov: The Rebel Master Who Reinvented Cinema",
+  "ytLead": "A visionary Armenian filmmaker, Sergei Parajanov revolutionized cinema with poetic masterpieces like The Color of Pomegranates. Despite Soviet censorship and prison camps, his artistic audacity remained indomitable.",
+  "sourceHash": "bcc92610d62eceb59b1938f103f5c9b4208ef1d5f6a12eb487c1fb59883bc2e6",
+  "model": "gemini-flash-latest"
 }

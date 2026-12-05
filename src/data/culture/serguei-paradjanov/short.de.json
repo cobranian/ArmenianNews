@@ -1,50 +1,58 @@
 {
   "facts": [
     {
+      "eyebrow": "Sergei Paradschanow",
+      "title": "Kefir-Flaschendeckel",
+      "text": "Ohne Kamera im Gulag ritzte der Filmemacher mit einem Nagel Medaillons in Deckel von Kefirflaschen.",
+      "spoken": "Im sowjetischen Lager ritzte Paradschanow Medaillons in Kefir-Flaschendeckel.",
+      "big": false
+    },
+    {
       "eyebrow": "Tiflis · 1924",
-      "title": "Sergei Paradschanow",
-      "text": "«Jeder weiss, dass ich drei Heimatländer habe»: Georgien, die Ukraine und Armenien, sagte er 1988.",
+      "title": "Sarkis Paradschanjan",
+      "text": "In Tiflis in einer armenischen Familie geboren, wuchs er bei seinem Vater auf, einem Antiquar umgeben von Kunst.",
+      "spoken": "In Tiflis geboren, wuchs der Filmemacher bei einem armenischen Antiquar auf.",
       "big": false
     },
     {
-      "eyebrow": "1964",
-      "title": "Feuerpferde",
-      "text": "In den Karpaten im huzulischen Dialekt gedreht, ausgezeichnet unter anderem in Rom und Mar del Plata.",
-      "big": false
-    },
-    {
-      "eyebrow": "1968",
+      "eyebrow": "Armenfilm · 1968",
       "title": "Die Farbe des Granatapfels",
-      "text": "Das Leben von Sayat Nova in lebenden Bildern. Die Behörden erzwingen Kürzungen und einen Neuschnitt.",
+      "text": "Inspiriert vom Troubadour Sayat Nova revolutioniert sein Film das Kino durch hieratische lebende Bilder.",
+      "spoken": "1968 revolutioniert Die Farbe des Granatapfels das Kino mit lebenden Bildern.",
       "big": false
     },
     {
-      "eyebrow": "April 1974",
-      "title": "Fünf Jahre Lager",
-      "text": "Im Dezember 1973 verhaftet, wird er nach einem fabrizierten Prozess zu strengem Lagerarrest verurteilt.",
+      "eyebrow": "Sowjetische Verurteilung",
+      "title": "1974",
+      "text": "Im April 1974 verurteilt ihn die sowjetische Justiz zu fünf Jahren strengem Lagerarrest in einem Arbeitslager.",
+      "spoken": "Im April 1974 verurteilt ihn die Sowjetunion zu fünf Jahren strengem Lager.",
+      "big": true
+    },
+    {
+      "eyebrow": "Weltweite Mobilisierung",
+      "title": "Fellini und Truffaut",
+      "text": "Truffaut, Godard, Fellini und Aragon mobilisieren den Westen und erwirken im Dezember 1977 seine Freilassung.",
+      "spoken": "Fellini, Godard, Truffaut und Aragon protestieren: 1977 kommt er frei.",
       "big": false
     },
     {
-      "eyebrow": "In Haft",
-      "title": "Schaffen ohne Kamera",
-      "text": "Hunderte Zeichnungen, Puppen, Collagen, mit einem Nagel in Kefir-Flaschendeckel geritzte Medaillons.",
-      "big": false
+      "eyebrow": "Jerewan · 20. Juli 1990",
+      "title": "66 Jahre",
+      "text": "An Lungenkrebs erkrankt, stirbt der Meister mit 66 Jahren in Jerewan und ruht seither im Pantheon.",
+      "spoken": "Mit 66 Jahren stirbt der Meister in Jerewan und ruht seither im Pantheon.",
+      "big": true
     },
     {
-      "eyebrow": "Dezember 1977",
-      "title": "Vorzeitig freigelassen",
-      "text": "Fellini, Tarkowski, Godard und Truffaut setzen sich ein; Louis Aragon interveniert bei Breschnew.",
-      "big": false
-    },
-    {
-      "eyebrow": "Jerewan · 1991",
-      "title": "Das Paradschanow-Museum",
-      "text": "Am 20. Juli 1990 in Jerewan gestorben, ruht er im Pantheon. Das Museum hütet seine Zeichnungen und Collagen.",
+      "eyebrow": "Lebendige Erinnerung",
+      "title": "Das Museum in Jerewan",
+      "text": "Das 1991 in Jerewan eingeweihte Museum hütet seine zauberhaften Collagen, Puppen und Zeichnungen.",
+      "spoken": "Sein 1991 in Jerewan eingeweihtes Museum hütet zauberhafte Collagen.",
       "big": false
     }
   ],
   "outroTitle": "Sergei Paradschanow",
-  "ytTitle": "Sergei Paradschanow, der Filmemacher, der nie aufhörte zu erschaffen",
-  "ytLead": "1924 in Tiflis in einer armenischen Familie geboren, drehte Sergei Paradschanow «Feuerpferde» und «Die Farbe des Granatapfels» und schuf weiter, selbst im Arbeitslager.",
-  "sourceHash": "e158ecbaeca30171bc5d758729bf084554f90d5bcd3f9f671943ea354582c090"
+  "ytTitle": "Sergei Paradschanow: Der Meister, der das Kino revolutionierte",
+  "ytLead": "Als visionärer Filmemacher armenischer Herkunft veränderte Sergei Paradschanow das Weltkino mit poetischen Meisterwerken wie Die Farbe des Granatapfels für immer.",
+  "sourceHash": "bcc92610d62eceb59b1938f103f5c9b4208ef1d5f6a12eb487c1fb59883bc2e6",
+  "model": "gemini-flash-latest"
 }
