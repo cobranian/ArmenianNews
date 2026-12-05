@@ -92,12 +92,28 @@ const MORE_FIRST = 6
 // tout de suite, elle est au premier écran ; les autres attendent — loading
 // AVANT src, img-lazy.test), la rubrique Culture en abricot, le titre, seul
 // lien, étendu à la carte en CSS.
+//
+// Un PORTRAIT (plus haut que large) est montré ENTIER, sur un fond flouté de
+// lui-même (le mode --fit de la carte de tête de l'accueil, une-fit.test) : le
+// cadre 16:9 n'en garde que ~40 % de la hauteur, et la tête d'un portrait serré
+// en occupe 45 à 75 % — Tcharents, Khatchatourian et Paradjanov réduits à leurs
+// yeux (5 déc. 2026), quel que soit le point de cadrage. Une image paysage
+// garde la coupe (focusY, culture-focus.mjs).
+function uneMedia(x, lead) {
+  const w = Number(x.image.width) || 1200
+  const h = Number(x.image.height) || 800
+  const src = cultureImagePath(x.slug, 'webp')
+  const loading = lead ? 'eager' : 'lazy'
+  if (h > w) {
+    return `<div class="une__media une__media--fit"><img class="une__backdrop" loading="${loading}" src="${src}" alt="" aria-hidden="true" decoding="async"><img class="une__photo" loading="${loading}" src="${src}" alt="" width="${w}" height="${h}" decoding="async"></div>`
+  }
+  const pos = objectPosition(focusY(x.image))
+  return `<div class="une__media"><img loading="${loading}" src="${src}" alt="" width="${w}" height="${h}" decoding="async"${pos ? ` style="object-position: ${pos}"` : ''}></div>`
+}
+
 function uneCard(lang, x, { lead = false, hidden = false } = {}) {
   const s = CULTURE_STRINGS[lang]
-  const pos = objectPosition(focusY(x.image))
-  const media = x.image
-    ? `<div class="une__media"><img loading="${lead ? 'eager' : 'lazy'}" src="${cultureImagePath(x.slug, 'webp')}" alt="" width="${Number(x.image.width) || 1200}" height="${Number(x.image.height) || 800}" decoding="async"${pos ? ` style="object-position: ${pos}"` : ''}></div>`
-    : '<div class="une__media une__media--motif culture-motif" aria-hidden="true"></div>'
+  const media = x.image ? uneMedia(x, lead) : '<div class="une__media une__media--motif culture-motif" aria-hidden="true"></div>'
   const rubric = rubriqueOf(x)
   return `<article class="une__card${lead ? ' une__card--lead' : ''}"${hidden ? ' data-more-hidden' : ''}>${media}<div class="une__body"><span class="une__rubric">${esc((rubric && s[`rubric_${rubric}`]) || s.nav)}</span><h2 class="une__title"><a href="${culturePath(lang, x.slug)}">${esc(x.langs[lang].title)}</a></h2></div></article>`
 }

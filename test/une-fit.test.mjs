@@ -39,8 +39,18 @@ test('contain vit sous une__media--fit, jamais sous la seule carte de tête', ()
   for (const r of contain) assert.match(r.sel, /une__media--fit/, `contain hors de --fit : ${r.sel}`)
 })
 
-test('les pages Culture ne posent pas le mode image entière', () => {
-  assert.ok(!lire('../scripts/lib/culture-pages.mjs').includes('une__media--fit'))
+test('les pages Culture ne posent le mode image entière qu’avec son fond, pour un portrait', () => {
+  // Sans fond, contain laisserait des bandes vides ; une image paysage garde
+  // la coupe. Un portrait, lui, perdait sa tête dans le 16:9 (5 déc. 2026).
+  const code = lire('../scripts/lib/culture-pages.mjs')
+  const fn = code.slice(code.indexOf('function uneMedia'), code.indexOf('function uneCard'))
+  assert.match(fn, /if \(h > w\)/)
+  const fit = fn.match(/`<div class="une__media une__media--fit">[^`]*`/)
+  assert.ok(fit, 'mode --fit absent pour les portraits')
+  assert.match(fit[0], /<img class="une__backdrop"[^>]*aria-hidden="true"/)
+  assert.match(fit[0], /<img class="une__photo"/)
+  // Ailleurs dans le module, jamais de --fit.
+  assert.equal(code.split('une__media--fit').length - 1, 1)
 })
 
 test('le fond flouté déborde du cadre d’au moins trois fois son flou, sans zoom', () => {
