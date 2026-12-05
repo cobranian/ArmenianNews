@@ -3,6 +3,7 @@
 // est du Markdown GitHub : GitHub l'assainit, rien n'y est exécuté.
 import { OVERLAP_THRESHOLD } from './culture-overlap.mjs'
 import { AUTO_START, AUTO_END, FACTS_CHECKED, factsChecked } from './culture-checkbox.mjs'
+import { contentProblems } from './culture-markdown.mjs'
 
 const pct = (x) => `${(x * 100).toFixed(1)} %`
 
@@ -22,46 +23,92 @@ function sourceLabel(s) {
   return `Wikipédia ${s.lang}, révision ${s.revision}`
 }
 
+// La PR doit montrer EXACTEMENT ce que le site publiera (revue de sécurité du
+// 5 déc. 2026, F2) : le texte vient d'un modèle qui a lu des pages que tout le
+// monde peut éditer. Rendu tel quel, GitHub cachait un « <!-- … --> » (que le
+// site affiche), le HTML brut, les définitions de liens et la cible des liens
+// [t](https://…) (que le site rend cliquables). Échappés, ils s'affichent en
+// toutes lettres ; le gras et l'italique, seuls à rester, sont ceux du site.
+// `@` est désarmé aussi : une mention dans la PR notifierait un inconnu.
+export const mdEscape = (s) =>
+  String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/\[/g, '&#91;')
+    .replace(/\]/g, '&#93;')
+    .replace(/@/g, '&#64;')
+
+// Un texte tiers (crédit Commons…) en code en ligne : le relecteur en voit
+// les octets exacts, sans rendu Markdown ni lien caché.
+export const inlineCode = (s) => {
+  const t = String(s ?? '').replace(/[`\r\n]+/g, ' ').trim()
+  return t ? `\`${t}\`` : '*(vide)*'
+}
+const attr = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+
 // Le texte d'un Short tel que la PR le montre (aussi le résumé de
 // culture-translate quand il le rédige à la publication).
 export function shortLines(short) {
   return [
     `Piste : \`${short.music}\``,
     '',
-    ...short.facts.map((f, i) => `${i + 1}. ${f.eyebrow} · **${f.title}** — ${f.text}`),
+    ...short.facts.map((f, i) => `${i + 1}. ${mdEscape(f.eyebrow)} · **${mdEscape(f.title)}** — ${mdEscape(f.text)}`),
     '',
-    `Titre de fin : ${short.outroTitle}`,
-    `Titre YouTube : ${short.ytTitle}`,
-    `Description YouTube : ${short.ytLead}`,
+    `Titre de fin : ${mdEscape(short.outroTitle)}`,
+    `Titre YouTube : ${mdEscape(short.ytTitle)}`,
+    `Description YouTube : ${mdEscape(short.ytLead)}`,
     '',
   ]
+}
+
+// Les images de la vidéo relues sur Commons à la publication (F8), telles
+// que le résumé de culture-translate les montre : la marque en tête de chaque
+// ligne (articles-publish.yml la cherche), l'auteur et la licence en code.
+export function refetchedImageLines(refetched = [], mark) {
+  return refetched.flatMap(({ place, entry }) => [
+    `- ⏸️ image ${place} de la vidéo — ${mark} : [${mdEscape(entry.file)}](${entry.commonsUrl}) — ${inlineCode(entry.author)}, ${inlineCode(entry.license)} ; la case cochée ne l’a pas vue, relisez-la`,
+    `  <img src="${attr(entry.thumbUrl)}" width="160">`,
+  ])
 }
 
 // La partie que le robot réécrit à chaque révision (entre les marqueurs).
 // `short` : le texte de la vidéo (short.fr.json) ; sans lui, `shortError` dit
 // pourquoi il manque.
-export function buildAutoSection({ title, frBody = '', meta, unsupported, editorial = [], overlap, warnings = [], short = null, shortError = null }) {
-  const lines = [`## ${title}`, '']
+// `description` : la phrase des cartes, des moteurs et des réseaux (F10) —
+// publiée, donc montrée et contrôlée comme le reste.
+export function buildAutoSection({ title, description, frBody = '', meta, unsupported, editorial = [], overlap, warnings = [], short = null, shortError = null }) {
+  const lines = [`## ${mdEscape(title)}`, '']
+  lines.push(
+    description == null || String(description).trim() === ''
+      ? '**Description** : ⚠️ absente'
+      : `**Description** (cartes, moteurs de recherche, réseaux) : ${mdEscape(description)}`,
+    '',
+  )
   // Les alertes passent avant tout : c'est ce que le relecteur doit voir d'abord.
   const alerts = []
+  // La règle « aucun lien » : culture-check REFUSE la publication tant qu'il en
+  // reste (validateArticle) ; la PR le dit en tête, adresse comprise.
+  for (const [field, text] of [['titre', title], ['description', description], ['texte', frBody]])
+    for (const p of contentProblems(text)) alerts.push(`🚫 ${field} : ${mdEscape(p)} — publication refusée tant qu’il reste (aucun lien ni HTML)`)
   if (unsupported === null) {
     alerts.push('Vérification automatique des faits indisponible (réponse du modèle illisible) : vérifiez à la main toutes les dates, tous les chiffres et tous les noms propres.')
   } else {
-    for (const f of unsupported.facts) alerts.push(`⚠️ ${f} — introuvable tel quel dans les sources`)
+    for (const f of unsupported.facts) alerts.push(`⚠️ ${mdEscape(f)} — introuvable tel quel dans les sources`)
   }
-  for (const e of editorial) alerts.push(`ligne éditoriale : ${e}`)
+  for (const e of editorial) alerts.push(`ligne éditoriale : ${mdEscape(e)}`)
   if (overlap > OVERLAP_THRESHOLD) {
     alerts.push(`recouvrement avec Wikipédia : ${pct(overlap)}, au-dessus du seuil de ${pct(OVERLAP_THRESHOLD)} — reformulez les passages trop proches de la source`)
   }
   for (const w of warnings) alerts.push(w)
   if (alerts.length) lines.push('### ⚠️ À vérifier en premier', ...alerts.map((a) => `- ${a}`))
   else lines.push('Rien à signaler : les faits extraits se retrouvent dans les sources, la ligne éditoriale et le recouvrement sont dans les limites.')
-  lines.push('', '### Texte', '', lowerHeadings(frBody), '')
+  lines.push('', '### Texte', '', lowerHeadings(mdEscape(frBody)), '')
   const names = unsupported?.names ?? []
   if (names.length) {
     const shown = names.slice(0, MAX_NAMES)
     const more = names.length - shown.length
-    lines.push(`<details><summary>Noms à confirmer (${names.length})</summary>`, '', ...shown.map((n) => `- ${n}`), ...(more ? [`- … (${more} de plus)`] : []), '', '</details>', '')
+    lines.push(`<details><summary>Noms à confirmer (${names.length})</summary>`, '', ...shown.map((n) => `- ${mdEscape(n)}`), ...(more ? [`- … (${more} de plus)`] : []), '', '</details>', '')
   }
   lines.push('### 🎬 La vidéo')
   // TOUT ce qui sera publié est montré : cocher « Faits vérifiés » approuve
@@ -77,8 +124,8 @@ export function buildAutoSection({ title, frBody = '', meta, unsupported, editor
   if (meta.candidates?.length) {
     meta.candidates.forEach((c, i) => {
       lines.push(
-        `${i}. ${i === meta.imageChoice ? '**choisie** ' : ''}[${c.file}](${c.commonsUrl}) — ${c.author}, ${c.license}`,
-        `   <img src="${c.thumbUrl}" width="240">`,
+        `${i}. ${i === meta.imageChoice ? '**choisie** ' : ''}[${mdEscape(c.file)}](${c.commonsUrl}) — ${inlineCode(c.author)}, ${inlineCode(c.license)}`,
+        `   <img src="${attr(c.thumbUrl)}" width="240">`,
       )
     })
     lines.push('', 'Pour en changer : modifiez `"imageChoice"` dans `meta.json` (0, 1 ou 2) **avant** de cocher la case.')
@@ -91,15 +138,15 @@ export function buildAutoSection({ title, frBody = '', meta, unsupported, editor
   if (meta.shortImages?.length) {
     lines.push('1. photo de l’article (ci-dessus)')
     meta.shortImages.forEach((c, i) => {
-      lines.push(`${i + 2}. [${c.file}](${c.commonsUrl}) — ${c.author}, ${c.license}`, `   <img src="${c.thumbUrl}" width="160">`)
+      lines.push(`${i + 2}. [${mdEscape(c.file)}](${c.commonsUrl}) — ${inlineCode(c.author)}, ${inlineCode(c.license)}`, `   <img src="${attr(c.thumbUrl)}" width="160">`)
     })
     lines.push('', 'Pour en remplacer une : changez son `"file"` dans `meta.json` → `shortImages` par un autre fichier Commons (`File:…`), **avant** de cocher la case.')
   } else {
     lines.push('Le Short n’aura que la photo de l’article.')
   }
-  lines.push('', '### Sources', ...meta.sources.map((s) => `- [${s.title}](${s.url}) — ${sourceLabel(s)}`))
+  lines.push('', '### Sources', ...meta.sources.map((s) => `- [${mdEscape(s.title)}](${s.url}) — ${sourceLabel(s)}`))
   const ev = meta.agendaEvent
-  if (ev) lines.push('', '### Événement lié', `- [${ev.title}](${ev.url}) — ${String(ev.date).slice(0, 10)}${ev.location ? `, ${ev.location}` : ''}`)
+  if (ev) lines.push('', '### Événement lié', `- [${mdEscape(ev.title)}](${ev.url}) — ${String(ev.date).slice(0, 10)}${ev.location ? `, ${mdEscape(ev.location)}` : ''}`)
   lines.push('', '### Modèle', `- Rédaction : \`${meta.model}\``, '')
   return lines.join('\n')
 }

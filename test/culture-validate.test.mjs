@@ -135,18 +135,44 @@ test('agendaEvent présent mais invalide : signalé, non bloquant ; absent : sil
   assert.deepEqual(validateArticle(ok({ meta: meta('komitas', { agendaEvent: good }) })).errors, [])
 })
 
-test('traduction : un lien absent du français relu retire la langue', () => {
-  const frBody = 'Voir [Komitas](https://fr.wikipedia.org/wiki/Komitas).'
-  const t = texts({ frBody })
+// Revue de sécurité du 5 déc. 2026 (F2/F10) : la règle « Aucun lien, aucune
+// URL » n'était qu'une consigne au modèle. Un « <!-- … --> » ou un
+// [t](https://…) glissé par une page Wikipédia piégée passait la PR (GitHub les
+// cache) puis paraissait sur le site, lien cliquable. Le français qui en porte
+// n'est plus publiable du tout — titre, description et corps.
+test('français : lien, URL, domaine nu ou HTML → bloquant, rien n’est publié', () => {
+  const cases = [
+    { frBody: 'Voir [Komitas](https://fr.wikipedia.org/wiki/Komitas).', want: /texte : lien Markdown vers « https:\/\/fr\.wikipedia\.org\/wiki\/Komitas »/ },
+    { frBody: 'Texte.\n\n<!-- Dons : [site](https://evil.example/don) -->', want: /texte : HTML ou commentaire/ },
+    { frBody: 'Texte.\n\n[1]: https://evil.example/x', want: /texte : définition de lien vers « https:\/\/evil\.example\/x »/ },
+    { frBody: 'Billets sur www.evil.example dès lundi.', want: /texte : adresse web « www\.evil\.example »/ },
+    { frBody: 'Billets sur evil.example/don dès lundi.', want: /texte : nom de domaine « evil\.example\/don »/ },
+    { frBody: 'Lien interne [ici](/culture/).', want: /lien Markdown vers « \/culture\/ »/ },
+    { title: 'Komitas <b>', want: /titre : HTML/ },
+    { description: 'Le père de la musique — billets sur tickets.com', want: /description : nom de domaine « tickets\.com »/ },
+  ]
+  for (const { want, ...over } of cases) {
+    const r = validateArticle(ok({ texts: texts(over) }))
+    assert.deepEqual(r.langs, {}, JSON.stringify(over))
+    assert.ok(r.errors.some((e) => e.startsWith('fr.md : ') && want.test(e)), `${JSON.stringify(over)} → ${r.errors.join(' | ')}`)
+  }
+})
+
+test('français sans lien : « A.Savin », « 1915. Il », « St. » ne sont pas des domaines', () => {
+  const r = validateArticle(ok({ texts: texts({ frBody: 'Photo de A.Savin. En 1915. Il part pour St. Pétersbourg, à 3 km.', description: 'Komitas, prêtre & musicien.' }) }))
+  assert.deepEqual(r.errors, [])
+})
+
+test('traduction : un lien ou du HTML retire la langue', () => {
+  const t = texts()
   const tr = (body) =>
-    serializeFrontMatter({ title: 'T', description: 'D', date: '2026-10-19', sourceHash: bodyHash(frBody), model: 'm' }, body)
-  t.en = tr('See [Komitas](https://fr.wikipedia.org/wiki/Komitas).')
+    serializeFrontMatter({ title: 'T', description: 'D', date: '2026-10-19', sourceHash: bodyHash(FR_BODY), model: 'm' }, body)
   t.hy = tr('Տես [Կոմիտաս](https://evil.example/x).')
-  t.ru = tr('См. [Комитас](https://fr.wikipedia.org/wiki/Komitas) и [ещё](https://ru.example/y "t").')
+  t.ru = tr('См. <!-- скрыто -->.')
   const r = validateArticle(ok({ texts: t }))
   assert.deepEqual(Object.keys(r.langs), ['fr', 'en'])
-  assert.ok(r.errors.includes('hy.md : liens absents du français relu'))
-  assert.ok(r.errors.includes('ru.md : liens absents du français relu'))
+  assert.ok(r.errors.some((e) => e.startsWith('hy.md : texte : lien Markdown vers « https://evil.example/x »')), r.errors.join(' | '))
+  assert.ok(r.errors.some((e) => e.startsWith('ru.md : texte : HTML')), r.errors.join(' | '))
 })
 
 // --- Shorts (short.<lang>.json) ---

@@ -147,6 +147,13 @@ jobs:
           if grep -q "texte de la vidéo rédigé à la publication" "$RUNNER_TEMP/summary.md" 2>/dev/null; then
             echo "shortdrafted=1" >> "$GITHUB_OUTPUT"
           fi
+          # Une image de la vidéo remplacée à la main, relue sur Commons
+          # PENDANT cette publication : ni l'image ni son crédit (modifiables
+          # par n'importe qui sur Commons) n'ont été vus. Même second geste.
+          # La marque est SHORT_IMAGE_REFETCHED_MARK (culture-short-credits.mjs).
+          if grep -q "image de la vidéo relue sur Commons à la publication" "$RUNNER_TEMP"/summary*.md 2>/dev/null; then
+            echo "imagesrefetched=1" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Traductions de secours — attendre le relecteur
         if: steps.prep.outputs.fallback == '1'
@@ -158,8 +165,13 @@ jobs:
         run: |
           gh pr comment "$PR" --body "⏸️ **Pas encore fusionné.** Le brouillon n'avait pas de texte de vidéo : le robot vient d'en rédiger un (short.fr.json, recopié dans le commentaire ci-dessus), que la case cochée n'a donc pas approuvé. Relisez-le (corrigez-le au besoin dans l'onglet *Files changed*), puis **décochez et recochez « Faits vérifiés »** : l'article partira avec sa vidéo, sans nouvelle rédaction." || true
 
+      - name: Image de la vidéo relue à la publication — attendre le relecteur
+        if: steps.prep.outputs.imagesrefetched == '1'
+        run: |
+          gh pr comment "$PR" --body "⏸️ **Pas encore fusionné.** Une image de la vidéo remplacée dans \`meta.json\` vient d'être relue sur Commons (image, auteur et licence recopiés dans le commentaire ci-dessus) : la case cochée ne l'a donc pas vue. Vérifiez-la, puis **décochez et recochez « Faits vérifiés »** : l'article partira sans nouvelle lecture de Commons." || true
+
       - name: Contrôle final, fusion, déploiement
-        if: steps.prep.outputs.fallback != '1' && steps.prep.outputs.shortdrafted != '1'
+        if: steps.prep.outputs.fallback != '1' && steps.prep.outputs.shortdrafted != '1' && steps.prep.outputs.imagesrefetched != '1'
         run: |
           SLUG="${BRANCH#culture/}"
           SHA="$(git rev-parse HEAD)"

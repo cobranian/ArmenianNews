@@ -4,6 +4,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { SHORT_DRAFTED_MARK } from '../scripts/lib/culture-short.mjs'
+import { SHORT_IMAGE_REFETCHED_MARK } from '../scripts/lib/culture-short-credits.mjs'
 
 const FILES = ['articles.yml', 'articles-translate.yml', 'articles-check.yml', 'articles-closed.yml', 'articles-publish.yml', 'articles-revise.yml', 'articles-ideas.yml', 'articles-backfill.yml']
 // Fins de ligne normalisées : sous Windows (core.autocrlf), git extrait les
@@ -196,7 +197,7 @@ test('texte de vidéo rédigé à la publication : la fusion attend, la fusion �
 
   const merged = (await readFile(new URL('../.github/workflows/articles-merged.yml', import.meta.url), 'utf-8')).replace(/\r\n/g, '\n')
   assert.ok(merged.includes(`grep -q "${SHORT_DRAFTED_MARK}"`))
-  assert.match(merged, /if \[ -z "\$drafted" \]; then gh workflow run video\.yml/)
+  assert.match(merged, /if \[ -z "\$drafted" \](?: && \[ -z "\$imgheld" \])?; then gh workflow run video\.yml/)
 })
 
 // Le résumé n'est écrit qu'à la fin de culture-translate : un passage qui
@@ -210,4 +211,24 @@ test('texte de vidéo rédigé : la retenue se décide aussi sur le fichier, pas
   const merged = await read('articles-merged.yml')
   assert.ok(merged.indexOf('short_avant=;') < merged.indexOf('node scripts/culture-translate.mjs'), 'mesuré avant la traduction')
   assert.match(merged, /if \[ -z "\$short_avant" \] && \[ -f "\$D\/short\.fr\.json" \]; then drafted=1; fi/)
+})
+
+// Revue de sécurité du 5 déc. 2026 (F8) : une image de la vidéo remplacée à
+// la main est relue sur Commons PENDANT la publication — ni elle ni son crédit
+// n'ont été vus. Même retenue que le texte de vidéo rédigé à la publication ;
+// la marque relie quatre fichiers, un seul renommé et elle partirait.
+test('image de la vidéo relue à la publication : la fusion attend, la fusion à la main ne rend rien', async () => {
+  const src = (await readFile(new URL('../scripts/culture-translate.mjs', import.meta.url), 'utf-8')).replace(/\r\n/g, '\n')
+  assert.match(src, /refetchedImageLines\(shortSync\.refetched, SHORT_IMAGE_REFETCHED_MARK\)/)
+  // Écrit avant la suite : un passage qui meurt plus loin garde sa marque.
+  assert.ok(src.includes('if (shortSync.refetched.length && values.summary) await writeFile(values.summary'))
+
+  const pub = await read('articles-publish.yml')
+  assert.ok(pub.includes(`grep -q "${SHORT_IMAGE_REFETCHED_MARK}"`))
+  assert.match(pub, /imagesrefetched=1/)
+  assert.match(pub, /- name: Contrôle final, fusion, déploiement\n\s*if: .*steps\.prep\.outputs\.imagesrefetched != '1'/)
+
+  const merged = await read('articles-merged.yml')
+  assert.ok(merged.includes(`grep -q "${SHORT_IMAGE_REFETCHED_MARK}"`))
+  assert.match(merged, /if \[ -z "\$drafted" \] && \[ -z "\$imgheld" \]; then gh workflow run video\.yml/)
 })

@@ -27,8 +27,8 @@ export function meta(slug, extra = {}) {
   }
 }
 
-export function texts({ date = '2026-10-19', title = 'Komitas', frBody = FR_BODY } = {}) {
-  const fr = serializeFrontMatter({ title, description: 'Le père de la musique arménienne.', date }, frBody)
+export function texts({ date = '2026-10-19', title = 'Komitas', frBody = FR_BODY, description = 'Le père de la musique arménienne.' } = {}) {
+  const fr = serializeFrontMatter({ title, description, date }, frBody)
   const tr = (l) =>
     serializeFrontMatter(
       { title: `${title} ${l}`, description: `Desc ${l}`, date, sourceHash: bodyHash(frBody), model: 'm' },

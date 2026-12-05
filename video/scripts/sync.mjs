@@ -19,7 +19,7 @@ import { existsSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
-import { usableShortImages } from '../../scripts/lib/culture-short-credits.mjs'
+import { usableShortImages, cleanCredit } from '../../scripts/lib/culture-short-credits.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const culture = path.resolve(root, '../src/data/culture')
@@ -97,7 +97,7 @@ for (const slug of slugs) {
     const info = await sharp(webp).jpeg({ quality: 88 }).toFile(first)
     size = { width: info.width, height: info.height }
   } else await copyFile(path.join(culture, slug, 'image.jpg'), first)
-  const list = [{ author: meta.image.author, license: meta.image.license, commonsUrl: meta.image.commonsUrl, ...size }]
+  const list = [{ author: cleanCredit(meta.image.author), license: cleanCredit(meta.image.license), commonsUrl: meta.image.commonsUrl, ...size }]
   // Les suivantes (une par fait) : celles qu'usableShortImages garde — la
   // liste même que crédite la description YouTube (video-publish.mjs).
   const usable = usableShortImages(path.join(culture, slug), meta)
@@ -105,7 +105,7 @@ for (const slug of slugs) {
   if (skipped) console.warn(`⚠ ${slug} : ${skipped} image(s) de la vidéo sautée(s) — lancer node scripts/culture-short-images.mjs ${slug}`)
   for (const { entry, src } of usable) {
     await copyFile(src, path.join(root, 'public/photos', `${slug}-${list.length}.jpg`))
-    list.push({ author: entry.author, license: entry.license, commonsUrl: entry.commonsUrl, width: entry.width, height: entry.height })
+    list.push({ author: cleanCredit(entry.author), license: cleanCredit(entry.license), commonsUrl: entry.commonsUrl, width: entry.width, height: entry.height })
   }
   credits[slug] = list
 }
