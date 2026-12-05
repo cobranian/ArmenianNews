@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:23:33.628Z",
+  "generatedAt": "2026-12-05T22:24:40.136Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -240,16 +240,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/marie.jpg.avif?itok=uhgx7YDF"
         },
         {
-          "title": "Le film biographique « Monte », consacré à Monte Melkonyan, présenté à Erevan",
-          "url": "https://courrier.am/le-film-biographique-monte-consacre-monte-melkonyan-presente-erevan",
-          "date": "2026-11-26T05:48:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/l-LC2ISkTM6O.jpg.avif?itok=9mmyzCFS"
-        },
-        {
           "title": "À Venise, les centres d’études arméniennes veulent renforcer leur coopération internationale",
           "url": "https://courrier.am/venise-les-centres-detudes-armeniennes-veulent-renforcer-leur-cooperation-internationale",
           "date": "2026-11-27T06:30:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/The%20third%20conference-60.jpg.avif?itok=bWSBh_M4"
+        },
+        {
+          "title": "Le film biographique « Monte », consacré à Monte Melkonyan, présenté à Erevan",
+          "url": "https://courrier.am/le-film-biographique-monte-consacre-monte-melkonyan-presente-erevan",
+          "date": "2026-11-26T05:48:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/l-LC2ISkTM6O.jpg.avif?itok=9mmyzCFS"
         },
         {
           "title": "Narine Poladian : “Je ne veux pas voir les khatchkars uniquement dans les livres d’histoire”",
@@ -310,17 +310,17 @@
           "rubric": "culture"
         },
         {
-          "title": "Cinq films français pour changer notre regard sur la biodiversité",
-          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
-          "rubric": "monde"
-        },
-        {
           "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
           "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
+          "rubric": "monde"
+        },
+        {
+          "title": "Cinq films français pour changer notre regard sur la biodiversité",
+          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
           "rubric": "monde"
         },
         {
@@ -10575,6 +10575,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Barcelona beat Celta (video)",
+            "url": "https://sport.news.am/eng/news/170712/",
+            "date": "2026-12-05T22:00:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170712.jpg"
+          },
+          {
             "title": "Inter avoided defeat in stoppage time (video)",
             "url": "https://sport.news.am/eng/news/170706/",
             "date": "2026-12-05T18:58:00.000Z",
@@ -10627,12 +10633,6 @@
             "url": "https://sport.news.am/eng/news/170678/",
             "date": "2026-12-04T08:42:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170678.jpg"
-          },
-          {
-            "title": "Bundesliga: Matchweek 12 to kick off",
-            "url": "https://sport.news.am/eng/news/170668/",
-            "date": "2026-12-04T08:08:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170668.jpg"
           }
         ]
       },
@@ -11237,6 +11237,24 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Բարսելոնան» ուժեղ էր «Սելտայից»՝ 4:1 (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170712/",
+            "date": "2026-12-05T22:00:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170712.jpg"
+          },
+          {
+            "title": "«Մանչեսթեր Սիթին» բաց թողեց հաղթանակը (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170711/",
+            "date": "2026-12-05T21:54:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170711.jpg"
+          },
+          {
+            "title": "«Նապոլին» պարտվեց «Լեչեին»",
+            "url": "https://sport.news.am/arm/news/170710/",
+            "date": "2026-12-05T21:38:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170710.jpg"
+          },
+          {
             "title": "Ռոբերտ Արզումանյան․ Բոլորն այնքան լուրջ են խաղում իրենց դերերը, որ սա արդեն հասարակությանը հիմարի տեղ դնելու յուրօրինակ արվեստ է",
             "url": "https://sport.news.am/arm/news/170708/",
             "date": "2026-12-05T19:58:00.000Z",
@@ -11277,24 +11295,6 @@
             "url": "https://sport.news.am/arm/news/170701/",
             "date": "2026-12-05T16:27:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170701.jpg"
-          },
-          {
-            "title": "«Ուրարտուն» ուժեղ էր «Ալաշկերտից» (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/170700/",
-            "date": "2026-12-05T12:25:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170700.jpg"
-          },
-          {
-            "title": "Օրվա հանդիպումների անոնս",
-            "url": "https://sport.news.am/arm/news/170695/",
-            "date": "2026-12-05T05:07:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170695.jpg"
-          },
-          {
-            "title": "«Ռոման» պարտվեց «Բոլոնիային»",
-            "url": "https://sport.news.am/arm/news/170699/",
-            "date": "2026-12-04T21:49:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170699.jpg"
           }
         ]
       },
@@ -11899,6 +11899,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Барселона» оказалась сильнее «Сельты» (видео)",
+            "url": "https://sport.news.am/rus/news/170712/",
+            "date": "2026-12-05T22:00:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170712.jpg"
+          },
+          {
+            "title": "«Манчестер Сити» упустил победу (видео)",
+            "url": "https://sport.news.am/rus/news/170711/",
+            "date": "2026-12-05T21:54:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170711.jpg"
+          },
+          {
             "title": "«Интер» ушел от поражения в компенсированное время (видео)",
             "url": "https://sport.news.am/rus/news/170706/",
             "date": "2026-12-05T18:58:00.000Z",
@@ -11945,18 +11957,6 @@
             "url": "https://sport.news.am/rus/news/170698/",
             "date": "2026-12-04T21:46:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170698.jpg"
-          },
-          {
-            "title": "«Бавария» победила благодаря голу Олисе (видео)",
-            "url": "https://sport.news.am/rus/news/170696/",
-            "date": "2026-12-04T21:24:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170696.jpg"
-          },
-          {
-            "title": "Роналду забил 988-й гол в карьере (видео)",
-            "url": "https://sport.news.am/rus/news/170694/",
-            "date": "2026-12-04T19:33:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170694.jpg"
           }
         ]
       },
