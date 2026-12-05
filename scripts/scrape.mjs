@@ -20,7 +20,7 @@ import { scrapeDiarioArmenia } from './sources/diarioarmenia.mjs'
 import { scrapeDiarioAgenda, mergeDiarioIntoWorld, isDiarioEvent } from './sources/diarioarmenia-agenda.mjs'
 import { scrapeArmenianWeekly } from './sources/armenianweekly.mjs'
 import { scrapeCaliforniaCourier } from './sources/californiacourier.mjs'
-import { mirrorImages, pruneMirror } from './lib/mirror-images.mjs'
+import { MIRROR_HOSTS, mirrorImages, pruneMirror } from './lib/mirror-images.mjs'
 import { encode } from './lib/image.mjs'
 import { scrapeCivilnet } from './sources/civilnet.mjs'
 import { scrapeNewsam } from './sources/newsam.mjs'
@@ -274,7 +274,7 @@ async function main() {
   // articles resservis.
   const ccArticles = Object.values(californiacourier).flat().flatMap((s) => s.articles || [])
   const ccMirror = { dir: join(__dirname, '..', 'public', 'cc'), prefix: '/cc/' }
-  const { copied, failed } = await mirrorImages(ccArticles, { ...ccMirror, encode })
+  const { copied, failed } = await mirrorImages(ccArticles, { ...ccMirror, encode, hosts: MIRROR_HOSTS.californiacourier })
   const removed = pruneMirror(ccArticles, ccMirror)
   console.log(`  ✓ californiacourier images: ${copied} recopiées, ${failed} en échec, ${removed} retirées`)
 
@@ -363,7 +363,7 @@ async function main() {
   // réécrites en /da/ avant que news.json et agenda.json ne soient écrits.
   const daItems = [...diarioarmenia.flatMap((s) => s.articles || []), ...agenda.world.filter(isDiarioEvent)]
   const daMirror = { dir: join(__dirname, '..', 'public', 'da'), prefix: '/da/' }
-  const daCopy = await mirrorImages(daItems, { ...daMirror, encode })
+  const daCopy = await mirrorImages(daItems, { ...daMirror, encode, hosts: MIRROR_HOSTS.diarioarmenia })
   const daRemoved = pruneMirror(daItems, daMirror)
   console.log(`  ✓ diarioarmenia images: ${daCopy.copied} recopiées, ${daCopy.failed} en échec, ${daRemoved} retirées`)
 

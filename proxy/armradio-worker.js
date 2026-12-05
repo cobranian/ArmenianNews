@@ -139,7 +139,7 @@ export default {
     if (env.CACHE) await warm(env)
   },
 
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     const { searchParams } = new URL(request.url)
 
     // Image mode — relay one media file as bytes (article thumbnails).
@@ -183,12 +183,14 @@ export default {
       const hit = env?.CACHE ? await env.CACHE.get(key) : null
       if (hit) return json(hit, 200, 'kv')
 
+      // The relay only READS KV; the cron (`warm()`) is its only writer. This
+      // Worker is public and unauthenticated: a write here stored one KV entry
+      // per distinct caller-chosen `path` (`…&n=1`, `…&n=2`…), billed to the
+      // account and able to exhaust a write quota that warm() needs (security
+      // review of 5 Dec. 2026, F5). warm() already writes every key the scraper
+      // asks for, so nothing legitimate depended on this write.
       const res = await fromOrigin(target, 'application/json')
-      const body = await res.text()
-      if (res.ok && env?.CACHE) {
-        ctx.waitUntil(env.CACHE.put(key, body, { expirationTtl: KV_TTL }))
-      }
-      return json(body, res.status, 'origin')
+      return json(await res.text(), res.status, 'origin')
     }
 
     // Default mode — newswire headlines. Prefer clean JSON from the REST API.

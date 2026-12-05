@@ -17,6 +17,9 @@ import {
   resumeModels,
   CONCURRENCY,
   MAX_PER_SNAPSHOT,
+  isAllowedAgendaUrl,
+  fetchAgendaPage,
+  PAGE_DEADLINE_MS,
 } from '../scripts/lib/agenda-resumes.mjs'
 
 // Extrait RÉEL de la page armenopole « Young Prodigies of Armenia in
@@ -350,4 +353,35 @@ test('summarizeAgenda : traite plusieurs événements à la fois, sans dépasser
   assert.ok(CONCURRENCY >= 2 && peak === CONCURRENCY, `pic ${peak}, attendu ${CONCURRENCY}`)
   assert.equal(Object.values(out).filter((e) => resumeLangs(e).length === 7).length, 8)
   assert.ok(MAX_PER_SNAPSHOT >= 40)
+})
+
+// Revue de sécurité du 5 déc. 2026 (F12) : l'URL d'un événement vient d'un
+// href armenopole. Seul armenopole.com (et www), en https, est jamais lu — et
+// avec une échéance globale, redirection refusée.
+test('isAllowedAgendaUrl : armenopole en https seulement', () => {
+  for (const u of ['https://armenopole.com/armenian/events/x.html', 'https://www.armenopole.com/e/1'])
+    assert.equal(isAllowedAgendaUrl(u), true, u)
+  for (const u of [
+    'http://armenopole.com/e/1',
+    'https://armenopole.com:8080/e/1',
+    'https://u:p@armenopole.com/e/1',
+    'https://evil.armenopole.com/e/1',
+    'https://armenopole.com.evil.example/e/1',
+    'https://10.1.0.4/admin',
+    'https://127.0.0.1/',
+    'https://[::1]/',
+    'https://169.254.169.254/latest/meta-data',
+    'https://www.diarioarmenia.org.ar/e/',
+    'pas une url',
+  ])
+    assert.equal(isAllowedAgendaUrl(u), false, u)
+})
+
+test('fetchAgendaPage : refuse sans requête, sinon redirection manuelle et échéance', async () => {
+  const calls = []
+  const stub = async (url, opts) => (calls.push([url, opts]), '<html></html>')
+  await assert.rejects(fetchAgendaPage('http://10.1.0.4:8080/admin', stub), /URL refusée/)
+  assert.equal(calls.length, 0)
+  await fetchAgendaPage('https://armenopole.com/e/1', stub)
+  assert.deepEqual(calls, [['https://armenopole.com/e/1', { redirect: 'manual', deadline: PAGE_DEADLINE_MS }]])
 })

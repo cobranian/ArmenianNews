@@ -199,14 +199,41 @@ export function resumesFor(cache, lang) {
 // Renvoie le cache purgé des événements passés. La clé n'est jamais loguée.
 export const BUDGET_MS = 180000
 
+// Garde SSRF de la lecture d'une page d'événement (revue de sécurité du 5 déc.
+// 2026, F12). L'URL vient du href d'une page armenopole : sans cette garde, un
+// lien modifié faisait GET n'importe quel hôte depuis le runner — IP internes
+// comprises — et le texte trouvé partait au modèle puis en ligne. Même règle
+// qu'isAllowedArticleUrl (article-text.mjs), sur le seul domaine armenopole.
+export const AGENDA_PAGE_HOSTS = ['armenopole.com', 'www.armenopole.com']
+export const PAGE_DEADLINE_MS = 30000
+
+export function isAllowedAgendaUrl(url) {
+  let u
+  try {
+    u = new URL(url)
+  } catch {
+    return false
+  }
+  if (u.protocol !== 'https:' || u.username || u.password) return false
+  if (u.port && u.port !== '443') return false
+  return AGENDA_PAGE_HOSTS.includes(u.hostname.toLowerCase())
+}
+
+// Redirection REFUSÉE : une page d'événement retirée peut renvoyer (302) vers
+// une page générique, dont le texte serait résumé à la place de l'événement.
+// Même parade que scripts/sources/armenopole.mjs. Échéance globale : une page
+// qui distille ses octets ne retient pas le scrape au-delà de 30 s.
+export function fetchAgendaPage(url, fetchTextImpl = fetchText) {
+  if (!isAllowedAgendaUrl(url)) return Promise.reject(new Error('URL refusée'))
+  return fetchTextImpl(url, { redirect: 'manual', deadline: PAGE_DEADLINE_MS })
+}
+
 export async function summarizeAgenda({
   events,
   cache,
   apiKey = process.env.OPENROUTER_API_KEY,
-  // Redirection REFUSÉE : une page d'événement retirée peut renvoyer (302) vers
-  // une page générique, dont le texte serait résumé à la place de l'événement.
-  // Même parade que scripts/sources/armenopole.mjs.
-  fetchPage = (url) => fetchText(url, { redirect: 'manual' }),
+  // Garde d'hôte, redirection refusée et échéance : voir fetchAgendaPage.
+  fetchPage = (url) => fetchAgendaPage(url),
   fetchImpl = fetch,
   now = new Date(),
   budgetMs = BUDGET_MS,

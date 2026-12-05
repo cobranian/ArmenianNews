@@ -14,9 +14,23 @@
 // follows the interface language. The card's place badge is translated too, by
 // `placeLabel` (table PLACES below); an unmapped place keeps its French text.
 
+// LES TROIS TABLES SONT SANS PROTOTYPE (revue de sécurité du 5 déc. 2026, F11).
+// Leurs clés viennent d'un texte scrapé (`location` d'armenopole) : sur un
+// objet ordinaire, « constructor » ou « __proto__ » trouvaient un membre HÉRITÉ
+// (la fonction Object, Object.prototype) au lieu d'un pays, countryLabel le
+// rendait tel quel, et le tri de /agenda/ (`.localeCompare`) levait une
+// TypeError — page blanche dans toutes les langues, prérendu interrompu. Sans
+// prototype, seule une clé écrite ici répond ; tout lecteur de ces tables
+// (agendaEvents.js, AgendaPage.jsx, sites.config.js, diarioarmenia-agenda.mjs)
+// en profite sans rien changer. Ne les repassez pas en littéral nu.
+const table = (o) => Object.freeze(Object.assign(Object.create(null), o))
+// hasOwnProperty.call plutôt qu'Object.hasOwn : ce module part dans le bundle
+// navigateur, et Object.hasOwn manque à Safari avant 15.4 (non transpilé).
+const own = (t, k) => (typeof k === 'string' && Object.prototype.hasOwnProperty.call(t, k) ? t[k] : undefined)
+
 // Exporté pour test/i18n-parity.test.mjs : countryLabel() retombe sur le
 // français, donc seul un contrôle de la table voit un nom de/it manquant.
-export const COUNTRIES = {
+export const COUNTRIES = table({
   switzerland:   { fr: 'Suisse',      de: 'Schweiz', it: 'Svizzera', en: 'Switzerland',    hy: 'Շվեյցարիա',      ru: 'Швейцария', es: 'Suiza',      flag: '🇨🇭' },
   armenia:       { fr: 'Arménie',     de: 'Armenien', it: 'Armenia', en: 'Armenia',        hy: 'Հայաստան',       ru: 'Армения', es: 'Armenia',        flag: '🇦🇲' },
   france:        { fr: 'France',      de: 'Frankreich', it: 'Francia', en: 'France',         hy: 'Ֆրանսիա',        ru: 'Франция', es: 'Francia',        flag: '🇫🇷' },
@@ -51,14 +65,14 @@ export const COUNTRIES = {
   china:         { fr: 'Chine',       de: 'China', it: 'Cina', en: 'China',          hy: 'Չինաստան',       ru: 'Китай', es: 'China',          flag: '🇨🇳' },
   spain:         { fr: 'Espagne',     de: 'Spanien', it: 'Spagna', en: 'Spain',          hy: 'Իսպանիա',        ru: 'Испания', es: 'España',        flag: '🇪🇸' },
   sweden:        { fr: 'Suède',       de: 'Schweden', it: 'Svezia', en: 'Sweden',         hy: 'Շվեդիա',         ru: 'Швеция', es: 'Suecia',         flag: '🇸🇪' },
-}
+})
 
 // Free-text `location` values (accent-folded, lowercased) → canonical country
 // key. Covers the country names as they appear in the French feed, the Swiss
 // cantons/cities (so a Geneva event listed on a world page still lands under
 // Switzerland), plus the sub-national places seen in the feed (US states, a
 // Dutch region) so "New York" resolves to the United States.
-export const PLACE_TO_COUNTRY = {
+export const PLACE_TO_COUNTRY = table({
   // Switzerland — cantons and cities seen in the feed
   suisse: 'switzerland', geneve: 'switzerland', valais: 'switzerland',
   zurich: 'switzerland', vaud: 'switzerland', fribourg: 'switzerland',
@@ -81,7 +95,7 @@ export const PLACE_TO_COUNTRY = {
   autriche: 'austria', vienne: 'austria', bruxelles: 'belgium', anvers: 'belgium',
   'sao paulo': 'brazil', chine: 'china', shanghai: 'china', espagne: 'spain',
   catalogne: 'spain', 'communaute de madrid': 'spain', suede: 'sweden',
-}
+})
 
 const fold = (s) =>
   s
@@ -98,7 +112,7 @@ const fold = (s) =>
 // noms de pays seuls n'ont donc pas à figurer ici. `fr` est absent : le
 // français affiche le texte de la source tel quel.
 // Exporté pour test/place-label.test.mjs, qui vérifie les sept langues.
-export const PLACES = {
+const PLACES_SRC = {
   // Suisse
   geneve:     { de: 'Genf', it: 'Ginevra', en: 'Geneva', hy: 'Ժնև', ru: 'Женева', es: 'Ginebra' },
   tessin:     { de: 'Tessin', it: 'Ticino', en: 'Ticino', hy: 'Տիչինո', ru: 'Тичино', es: 'Tesino' },
@@ -161,8 +175,9 @@ export const PLACES = {
   'communaute de madrid': { de: 'Autonome Gemeinschaft Madrid', it: 'Comunità di Madrid', en: 'Community of Madrid', hy: 'Մադրիդի համայնք', ru: 'Сообщество Мадрида', es: 'Comunidad de Madrid' },
 }
 // Variantes d'écriture d'un même lieu : une seule entrée, pas deux copies.
-PLACES.californie = PLACES.california
-PLACES.yerevan = PLACES.erevan
+PLACES_SRC.californie = PLACES_SRC.california
+PLACES_SRC.yerevan = PLACES_SRC.erevan
+export const PLACES = table(PLACES_SRC)
 
 // Le lieu d'un événement dans la langue du lecteur. Ordre : la table PLACES,
 // puis un nom de pays (« Russie », « Australie ») via COUNTRIES, sinon le texte
@@ -170,9 +185,9 @@ PLACES.yerevan = PLACES.erevan
 export function placeLabel(location, lang) {
   if (!location || lang === 'fr') return location || ''
   const k = fold(location)
-  const p = PLACES[k]?.[lang]
-  if (p) return p
-  const c = COUNTRIES[PLACE_TO_COUNTRY[k] || k]
+  const p = own(PLACES, k)?.[lang]
+  if (typeof p === 'string' && p) return p
+  const c = own(COUNTRIES, own(PLACE_TO_COUNTRY, k) || k)
   // Un nom de pays (« Russie », ou l'alias « Cyprus »), pas une ville qui y
   // mène : celles-ci sont dans PLACES.
   if (c && (fold(c.fr) === k || fold(c.en) === k)) return c[lang] || location
@@ -185,22 +200,23 @@ export function placeLabel(location, lang) {
 // still groups its own events together (labeled from the raw text, never a bare
 // slug).
 export function worldCountryKey(ev) {
-  const loc = fold(ev.location || '')
-  if (PLACE_TO_COUNTRY[loc]) return PLACE_TO_COUNTRY[loc]
-  const slug = fold(ev.country || '')
-  if (COUNTRIES[slug]) return slug
-  if (PLACE_TO_COUNTRY[slug]) return PLACE_TO_COUNTRY[slug]
+  const loc = fold(String(ev.location || ''))
+  if (own(PLACE_TO_COUNTRY, loc)) return own(PLACE_TO_COUNTRY, loc)
+  const slug = fold(String(ev.country || ''))
+  if (own(COUNTRIES, slug)) return slug
+  if (own(PLACE_TO_COUNTRY, slug)) return own(PLACE_TO_COUNTRY, slug)
   return loc || slug || 'other'
 }
 
 export function countryFlag(key) {
-  return COUNTRIES[key]?.flag || '🌍'
+  return own(COUNTRIES, key)?.flag || '🌍'
 }
 
 // Localized country name for the selector. Known keys are translated; an
 // unmapped key falls back to the event's raw place text so it stays readable.
+// Toujours une chaîne : le tri de /agenda/ appelle `.localeCompare` dessus.
 export function countryLabel(key, lang, fallback = '') {
-  const c = COUNTRIES[key]
-  if (c) return c[lang] || c.fr
-  return fallback || key
+  const c = own(COUNTRIES, key)
+  if (c) return String(c[lang] || c.fr)
+  return String(fallback || key || '')
 }
