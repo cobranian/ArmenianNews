@@ -2097,6 +2097,23 @@
     "hash": "d94be82c7d31",
     "lastCallAt": "2026-12-05T13:34:51.170Z"
   },
+  "https://med.news.am/en/news/43299": {
+    "attempts": 2,
+    "resumes": {
+      "en": "In a ten-week study published in The American Journal of Clinical Nutrition, researchers at the University of Auckland in New Zealand evaluated 78 healthy adults aged 18 to 35. Participants who ate grass-fed beef or lamb maintained their levels of docosapentaenoic acid (DPA), an omega-3 fatty acid linked to brain health, whereas levels declined in vegetarians. Associate Professor Andrea Braakhuis reported that neither group showed significant differences in blood pressure, cholesterol, or blood glucose and insulin levels."
+    },
+    "url": "https://med.news.am/en/news/43299",
+    "lang": "en",
+    "source": "newsam",
+    "title": "AJCN: Moderate red meat consumption helps maintain levels of a fatty acid important for the brain",
+    "image": "https://med.news.am/static/news/b/2019/02/21287.jpg",
+    "rubric": "societe",
+    "date": "2026-12-05T14:31:00.000Z",
+    "checkedAt": "2026-12-05T14:38:29.753Z",
+    "hash": "6909779419f0",
+    "lastCallAt": "2026-12-05T14:38:29.753Z",
+    "geminiAt": "2026-12-05T14:38:29.753Z"
+  },
   "https://med.news.am/en/news/43304": {
     "attempts": 1,
     "resumes": {
@@ -2254,6 +2271,22 @@
     "checkedAt": "2026-12-05T13:34:51.170Z",
     "hash": "f7549f73d56f",
     "lastCallAt": "2026-12-05T13:34:51.170Z"
+  },
+  "https://med.news.am/ru/news/43299": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Исследователи Оклендского университета (Новая Зеландия) провели десятинедельное исследование с участием 78 здоровых взрослых 18–35 лет. Участники, употреблявшие говядину и баранину с пастбищ примерно три раза в неделю, сохранили уровень докозапентаеновой кислоты (DPA) — омега-3 жирной кислоты, важной для мозга и противовоспалительных процессов. У вегетарианцев концентрация DPA снизилась. Показатели холестерина, давления, глюкозы и инсулина в обеих группах были сопоставимы. Результаты опубликованы в The American Journal of Clinical Nutrition."
+    },
+    "url": "https://med.news.am/ru/news/43299",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "AJCN: Умеренное потребление красного мяса помогает сохранить уровень жирной кислоты, важной для мозга",
+    "image": "https://med.news.am/static/news/b/2019/02/21287.jpg",
+    "rubric": "societe",
+    "date": "2026-12-05T14:31:00.000Z",
+    "checkedAt": "2026-12-05T14:38:29.753Z",
+    "hash": "130a7cc35352",
+    "lastCallAt": "2026-12-05T14:38:29.753Z"
   },
   "https://med.news.am/ru/news/43304": {
     "attempts": 1,
@@ -3741,6 +3774,22 @@
     "checkedAt": "2026-12-05T13:34:51.170Z",
     "stub": true
   },
+  "https://news.am/ru/news/1079300": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "5 декабря министр МИД и международной торговли Армении Арарат Мирзоян выступил на 3-м деловом семинаре по укреплению конкурентоспособности. Он заявил, что после установления мира и разблокирования коммуникаций открылись принципиально новые возможности для диверсификации экспорта. Мирзоян привел примеры поставок армянских цветов в Туркменистан, Турцию и Латвию, персиков в Латвию и Оман, перца в Болгарию и помидоров во Францию. Министр подчеркнул, что спрос существует во всем мире, а не только на традиционных рынках РФ или в ЕС, и призвал к тесному взаимодействию государства и частного сектора."
+    },
+    "url": "https://news.am/ru/news/1079300",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Мы всегда, возможно подсознательно, думаем: если не в Россию, то отправим в ЕС, но мир гораздо больше - Мирзоян",
+    "image": "https://news.am/storage/media/26/12/05/LaqfInFFx8MP1kLm.webp",
+    "rubric": "economie",
+    "date": "2026-12-05T13:55:13.000Z",
+    "checkedAt": "2026-12-05T14:38:29.753Z",
+    "hash": "260ebce4d4ba",
+    "lastCallAt": "2026-12-05T14:38:29.753Z"
+  },
   "https://news.am/ru/news/1079304": {
     "attempts": 1,
     "resumes": {
@@ -3788,6 +3837,22 @@
     "checkedAt": "2026-12-05T14:30:30.898Z",
     "hash": "7cc3b28bbf8f",
     "lastCallAt": "2026-12-05T14:30:30.898Z"
+  },
+  "https://soyarmenio.com/universidad-estatal-de-erevan-fisica-ranking-gras/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "La Universidad Estatal de Ereván (YSU) ingresó en el rango 401-500 mundial de física en el ranking GRAS 2026 de Shanghai Ranking, siendo la única institución armenia en la lista. La clasificación evalúa 57 disciplinas usando datos de publicaciones del periodo 2021-2025 e indicadores como citas, impacto y coautoría internacional. Como ejemplo de la actividad investigadora, se cita un estudio de Suren Sukiasyan y colegas de Alemania y Corea del Sur publicado en 2025 en Physical Review Letters. El logro otorga visibilidad internacional para alianzas, subvenciones y formación de investigadores en Armenia."
+    },
+    "url": "https://soyarmenio.com/universidad-estatal-de-erevan-fisica-ranking-gras/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "La Universidad Estatal de Ereván entra en el top 500 mundial de física del ranking GRAS 2026",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Universidad-Estatal-de-Erevan-ysu-768x432.jpg",
+    "rubric": "economie",
+    "date": "2026-12-05T14:30:00.000Z",
+    "checkedAt": "2026-12-05T14:38:29.753Z",
+    "hash": "28c84b3f4a7f",
+    "lastCallAt": "2026-12-05T14:38:29.753Z"
   },
   "https://sport.news.am/arm/news/170695/": {
     "attempts": 1,
