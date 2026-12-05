@@ -62,6 +62,17 @@
   ],
   "candidates": [
     {
+      "file": "File:Sergei Parajanov. 1. Yuri Mechitov.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sergei_Parajanov._1._Yuri_Mechitov.jpg/1920px-Sergei_Parajanov._1._Yuri_Mechitov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2573,
+      "height": 3661,
+      "mime": "image/jpeg",
+      "author": "Мечитов, Юрий Михайлович",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sergei_Parajanov._1._Yuri_Mechitov.jpg"
+    },
+    {
       "file": "File:Sergei Parajanov Museum.jpg",
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sergei_Parajanov_Museum.jpg/1920px-Sergei_Parajanov_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "width": 4046,
@@ -82,30 +93,20 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sergei_Parajanov_Museum_10.jpg"
-    },
-    {
-      "file": "File:Sergei Parajanov Museum 05.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sergei_Parajanov_Museum_05.jpg/1280px-Sergei_Parajanov_Museum_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 1836,
-      "height": 3264,
-      "mime": "image/jpeg",
-      "author": "23artashes",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sergei_Parajanov_Museum_05.jpg"
     }
   ],
   "imageChoice": 0,
   "image": {
-    "file": "File:Sergei Parajanov Museum.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sergei_Parajanov_Museum.jpg/1920px-Sergei_Parajanov_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file": "File:Sergei Parajanov. 1. Yuri Mechitov.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sergei_Parajanov._1._Yuri_Mechitov.jpg/1920px-Sergei_Parajanov._1._Yuri_Mechitov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "width": 1200,
-    "height": 866,
+    "height": 1708,
     "mime": "image/jpeg",
-    "author": "Tiia Monto",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sergei_Parajanov_Museum.jpg"
+    "author": "Мечитов, Юрий Михайлович",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sergei_Parajanov._1._Yuri_Mechitov.jpg",
+    "focusY": 0.52
   },
   "agendaEvent": null,
   "overlap": 0.001,
