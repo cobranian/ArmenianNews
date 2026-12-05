@@ -26,7 +26,7 @@ import { SITES, siteOf, briefUrl, cultureUrl, cultureImagePath } from '../../sit
 import { BRIEF_STRINGS } from '../../src/briefStrings.js'
 import { longDate } from './brief-links.mjs'
 import { createHmac, randomBytes } from 'node:crypto'
-import { creditedShortImages } from './culture-short-credits.mjs'
+import { creditedShortImages, cleanCredit } from './culture-short-credits.mjs'
 
 // Un canal = un compte sur une plateforme, pour UNE langue. Les noms sont ceux
 // des secrets GitHub : un canal n'est actif que si TOUS ses secrets sont posés.
@@ -489,6 +489,9 @@ function credit(item, s) {
   // Un Reel à plusieurs images crédite chacune, une ligne par photo, dans
   // l'ordre de la vidéo.
   const lines = [item.image, ...(item.moreImages ?? [])]
+    // Texte Commons, éditable par tous : nettoyé (cleanCredit) avant de
+    // partir sous le nom du site — ni lien, ni @mention, ni #hashtag.
+    .map((img) => img && { author: cleanCredit(img.author), license: cleanCredit(img.license) })
     .filter((img) => img?.author || img?.license)
     .map((img) => `${s.image}${s.colon}${[img.author, img.license].filter(Boolean).join(', ')}`)
   return [...new Set(lines)].join('\n') || null

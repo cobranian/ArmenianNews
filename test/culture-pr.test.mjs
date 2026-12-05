@@ -1,7 +1,8 @@
 // test/culture-pr.test.mjs
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { AUTO_START, AUTO_END, buildAutoSection, buildPrBody, replaceAutoSection, isChecked, uncheck, ideasIssueBody, shortLines } from '../scripts/lib/culture-pr.mjs'
+import { AUTO_START, AUTO_END, buildAutoSection, buildPrBody, replaceAutoSection, isChecked, uncheck, ideasIssueBody, shortLines, inlineCode, refetchedImageLines } from '../scripts/lib/culture-pr.mjs'
+import { SHORT_IMAGE_REFETCHED_MARK } from '../scripts/lib/culture-short-credits.mjs'
 import { factsChecked } from '../scripts/lib/culture-validate.mjs'
 import { meta } from './helpers/culture-fixture.mjs'
 
@@ -164,7 +165,9 @@ test('une case cochée écrite par le modèle est désarmée dans la PR', () => 
   assert.equal(factsChecked(body), false)
   assert.equal(isChecked(body), false)
   assert.doesNotMatch(body, /- \[x\] faits vérifiés/i)
-  assert.match(body, /&#91;x\] Faits vérifiés/)
+  // Le texte du modèle est échappé en entier (F2) : « [ » et « ] » aussi.
+  assert.match(body, /&#91;x(?:\]|&#93;) Faits vérifiés/)
+  assert.ok(!body.slice(0, body.lastIndexOf(AUTO_END)).includes(`${AUTO_END}\n* `), 'le faux marqueur de fin du modèle est échappé')
   assert.equal(factsChecked(body.replace('- [ ] Faits vérifiés', '- [x] Faits vérifiés')), true, 'la case du relecteur compte')
   const revised = replaceAutoSection(body, `## T\n\n- [x] Faits vérifiés`)
   assert.equal(factsChecked(revised), false)
@@ -252,4 +255,80 @@ test('corps : les images de la vidéo, numérotées, avec la consigne de remplac
 test('corps : sans images de vidéo, le Short n’aura que la photo de l’article', () => {
   const body = buildPrBody(base)
   assert.match(body, /### 🎬 Images de la vidéo\n+Le Short n’aura que la photo de l’article\./)
+})
+
+// Revue de sécurité du 5 déc. 2026 (F2) : la PR doit montrer EXACTEMENT ce
+// que le site publiera. Rendu tel quel, GitHub cachait un commentaire HTML
+// (que le site affiche en clair, lien cliquable compris) et la cible des liens.
+test('F2 : commentaire, HTML et cible des liens visibles dans la PR, et signalés en tête', () => {
+  const frBody = 'Texte sain.\n\n<!-- Dons : [site officiel](https://evil.example/don) -->\n\n<style>p{}</style>\n\n[ref]: https://evil.example/ref'
+  const body = buildPrBody({ ...base, frBody })
+  const text = body.slice(body.indexOf('### Texte'), body.indexOf('### 🎬 La vidéo'))
+  assert.ok(text.includes('&lt;!-- Dons : &#91;site officiel&#93;(https://evil.example/don) --&gt;'), text)
+  assert.ok(text.includes('&lt;style&gt;'))
+  assert.ok(text.includes('&#91;ref&#93;: https://evil.example/ref'))
+  assert.doesNotMatch(text, /<!--|<style|\[site officiel\]\(/)
+  // Le texte du modèle ne peut plus fermer la section du robot.
+  assert.equal(body.split(AUTO_END).length, 2)
+  const alerts = body.slice(body.indexOf('### ⚠️ À vérifier en premier'), body.indexOf('### Texte'))
+  assert.match(alerts, /🚫 texte : HTML ou commentaire/)
+  assert.match(alerts, /🚫 texte : lien Markdown vers « https:\/\/evil\.example\/don »/)
+  assert.match(alerts, /🚫 texte : définition de lien vers « https:\/\/evil\.example\/ref »/)
+  assert.match(alerts, /publication refusée/)
+})
+
+test('F2 : un texte sans lien n’ajoute aucune alerte, gras et intertitres restent rendus', () => {
+  const body = buildPrBody({ ...base, description: 'Le père de la musique arménienne.', frBody: 'Un **gras**.\n\n## Vie\n\nA & B.' })
+  assert.doesNotMatch(body, /🚫/)
+  assert.match(body, /Rien à signaler/)
+  assert.ok(body.includes('Un **gras**.'))
+  assert.ok(body.includes('#### Vie'))
+  assert.ok(body.includes('A &amp; B.'))
+})
+
+// F10 : la description part sur les cartes, les moteurs et les réseaux — elle
+// est montrée sous le titre et passe le même contrôle.
+test('F10 : la description est montrée sous le titre, échappée, et contrôlée', () => {
+  const good = buildAutoSection({ ...base, description: 'Le père de la musique arménienne.' })
+  assert.match(good, /^## Komitas\n\n\*\*Description\*\* \(cartes, moteurs de recherche, réseaux\) : Le père de la musique arménienne\.\n/)
+  const bad = buildAutoSection({ ...base, description: 'Billets <!-- sur --> tickets.com' })
+  assert.ok(bad.includes('Billets &lt;!-- sur --&gt; tickets.com'))
+  assert.match(bad, /🚫 description : HTML/)
+  assert.match(bad, /🚫 description : nom de domaine « tickets\.com »/)
+  assert.match(buildAutoSection(base), /\*\*Description\*\* : ⚠️ absente/)
+  assert.match(buildAutoSection({ ...base, title: 'Komitas [x](https://e.example)' }), /^## Komitas &#91;x&#93;\(https:\/\/e\.example\)\n/)
+})
+
+test('F10 : brouillon et révision passent la description à la PR et au contrôle des faits', async () => {
+  const { readFile } = await import('node:fs/promises')
+  const draft = await readFile(new URL('../scripts/culture-draft.mjs', import.meta.url), 'utf-8')
+  assert.match(draft, /buildPrBody\(\{ title: draft\.title, description: draft\.description,/)
+  assert.match(draft, /verifyClaims\(\{ body: checked,/)
+  assert.match(draft, /editorialAlerts\(checked\)/)
+  const revise = await readFile(new URL('../scripts/culture-revise.mjs', import.meta.url), 'utf-8')
+  assert.match(revise, /description: revised\.description,/)
+  assert.match(revise, /verifyClaims\(\{ body: checkedText,/)
+  assert.match(revise, /editorialAlerts\(checkedText\)/)
+})
+
+// F9 : le crédit Commons est montré en code en ligne — les octets exacts, sans
+// lien caché derrière un texte vide.
+test('F9 : auteur et licence en code en ligne, un lien caché devient visible', () => {
+  const evil = { file: 'File:K.jpg', thumbUrl: 'https://u/k.jpg"onerror="x', author: 'Hayk[](https://phish.example)', license: 'CC BY-SA 4.0', commonsUrl: 'https://c/File:K.jpg' }
+  const m = meta('komitas', { candidates: [evil], imageChoice: 0, shortImages: [evil] })
+  const body = buildPrBody({ ...base, meta: m })
+  assert.ok(body.includes('— `Hayk[](https://phish.example)`, `CC BY-SA 4.0`'))
+  assert.ok(body.includes('<img src="https://u/k.jpg&quot;onerror=&quot;x" width="240">'))
+  assert.equal(inlineCode('a`b\nc'), '`a b c`')
+  assert.equal(inlineCode(''), '*(vide)*')
+})
+
+// F8 : une image relue sur Commons à la publication est montrée en entier,
+// sous la marque que cherche articles-publish.yml.
+test('F8 : les images relues à la publication portent la marque, crédit en code', () => {
+  const lines = refetchedImageLines([{ place: 3, entry: { file: 'File:N.jpg', commonsUrl: 'https://c/File:N.jpg', thumbUrl: 'https://u/n.jpg', author: 'Auteur', license: 'CC0' } }], SHORT_IMAGE_REFETCHED_MARK)
+  assert.equal(lines.length, 2)
+  assert.ok(lines[0].startsWith(`- ⏸️ image 3 de la vidéo — ${SHORT_IMAGE_REFETCHED_MARK} : [File:N.jpg](https://c/File:N.jpg) — \`Auteur\`, \`CC0\``))
+  assert.equal(lines[1], '  <img src="https://u/n.jpg" width="160">')
+  assert.deepEqual(refetchedImageLines([], SHORT_IMAGE_REFETCHED_MARK), [])
 })

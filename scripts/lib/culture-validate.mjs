@@ -9,7 +9,7 @@
 // Une NOTE n'est jamais bloquante : elle concerne une langue facultative
 // (de, it), que culture-check imprime sans échouer.
 import { ALL_LANGS, CULTURE_SLUG, CULTURE_RUBRICS, CULTURE_RUBRIC_SLUG_SET, CULTURE_RESERVED_SLUG_SET } from '../../sites.config.js'
-import { parseFrontMatter, bodyHash } from './culture-markdown.mjs'
+import { parseFrontMatter, bodyHash, contentProblems } from './culture-markdown.mjs'
 import { isFreeLicense } from './culture-license.mjs'
 import { validateShort, shortHash, parseShortJson, shortReference, shortReferenceOf, needSpoken } from './culture-short.mjs'
 
@@ -38,6 +38,16 @@ export const pageSources = (sources, lang) => sources.filter((s) => !translation
 export const draftSources = (sources) => sources.filter((s) => !translationOnly(s))
 const DATE = /^\d{4}-\d{2}-\d{2}$/
 const nonEmpty = (v) => typeof v === 'string' && v.trim() !== ''
+
+// La règle « aucun lien » sur tout ce qu'une langue publie : titre,
+// description (cartes, réseaux, moteurs) et corps (F2/F10, 5 déc. 2026).
+export function linkProblems({ title, description, body }) {
+  return [
+    ...contentProblems(title).map((p) => `titre : ${p}`),
+    ...contentProblems(description).map((p) => `description : ${p}`),
+    ...contentProblems(body).map((p) => `texte : ${p}`),
+  ]
+}
 
 function parseLang(text) {
   const { data, body } = parseFrontMatter(text)
@@ -174,6 +184,10 @@ export function validateArticle({ slug, meta, texts, images, shorts, videos }) {
   } catch (e) {
     fatal.push(`fr.md : ${e.message}`)
   }
+  // Aucun lien, aucune URL, aucun HTML dans le français : BLOQUANT. Ni la PR
+  // (GitHub cache commentaires et cibles de liens) ni la consigne au modèle ne
+  // suffisaient à le garantir ; le site les publierait, liens cliquables.
+  if (fr) for (const p of linkProblems(fr)) fatal.push(`fr.md : ${p} — aucun lien ni HTML (retirez-le)`)
   if (fatal.length) return { errors: [...fatal, ...errors], notes: [], langs: {}, shorts: {}, frShort: null }
 
   const langs = { fr }
@@ -198,6 +212,11 @@ export function validateArticle({ slug, meta, texts, images, shorts, videos }) {
     }
     if (t.sourceHash !== hash) {
       report.push(`${l}.md : traduction périmée — reposez l'étiquette « traduire »`)
+      continue
+    }
+    const bad = linkProblems(t)
+    if (bad.length) {
+      report.push(`${l}.md : ${bad.join(' ; ')} — aucun lien ni HTML`)
       continue
     }
     // Une traduction ne publie aucun lien que le français relu ne porte pas :

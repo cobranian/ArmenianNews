@@ -112,16 +112,24 @@ jobs:
           drafted=
           if grep -q "texte de la vidéo rédigé à la publication" "$RUNNER_TEMP/summary.md" 2>/dev/null; then drafted=1; fi
           if [ -z "$short_avant" ] && [ -f "$D/short.fr.json" ]; then drafted=1; fi
+          # Une image de la vidéo relue sur Commons ICI (SHORT_IMAGE_REFETCHED_MARK) :
+          # ni elle ni son crédit n'ont été vus — pas de vidéo avant relecture.
+          imgheld=
+          if grep -q "image de la vidéo relue sur Commons à la publication" "$RUNNER_TEMP"/summary*.md 2>/dev/null; then imgheld=1; fi
           for i in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               # Un push par GITHUB_TOKEN ne déclenche pas le déploiement.
               gh workflow run hourly.yml --ref main
               # Les traductions sont sur main : les Shorts peuvent partir —
               # sauf d'un texte de vidéo que personne n'a relu.
-              if [ -z "$drafted" ]; then gh workflow run video.yml --ref main -f slug="$SLUG" || true; fi
+              if [ -z "$drafted" ] && [ -z "$imgheld" ]; then gh workflow run video.yml --ref main -f slug="$SLUG" || true; fi
               {
                 echo "Fusionnée avant ses traductions : elles ont été faites sur main et déployées."
                 echo
+                if [ -n "$imgheld" ]; then
+                  echo "⏸️ **Vidéos non rendues** : une image de la vidéo (\`src/data/culture/$SLUG/meta.json\` → \`shortImages\`) vient d'être relue sur Commons, sans relecture (image, auteur et licence ci-dessous). Vérifiez-la (corrigez par une PR au besoin), puis lancez \`gh workflow run video.yml --ref main -f slug=$SLUG\`."
+                  echo
+                fi
                 if [ -n "$drafted" ]; then
                   echo "⏸️ **Vidéos non rendues** : le texte de la vidéo (\`src/data/culture/$SLUG/short.fr.json\`, recopié ci-dessous) vient d'être rédigé sur main, sans relecture. Relisez-le (corrigez-le par une PR au besoin), puis lancez \`gh workflow run video.yml --ref main -f slug=$SLUG\`."
                   echo

@@ -48,7 +48,9 @@ Worker can put in its own request to undo that.
 A **Cron Trigger has no visitor**. Every ten minutes `scheduled()` fetches the
 22 REST responses the scraper asks for and stores them in a **KV namespace**
 (`CACHE`, one-hour TTL); the relay answers from KV first and goes upstream only
-on a miss. The response header `x-armradio-source: kv | origin` says which way
+on a miss. The relay never writes KV itself — the cron is the only writer, so a
+caller cannot fill the namespace with keys of its choosing (security review of
+5 Dec. 2026). The response header `x-armradio-source: kv | origin` says which way
 an answer came.
 
 One-time setup, from this directory:

@@ -102,11 +102,13 @@ if (res.fellBack) warnings.push(`Révisé par le modèle de secours ${res.model}
 // La vérification des faits est un contrôle, pas une condition : sa panne
 // donne `null` (« vérifiez tout à la main »), jamais « rien à signaler ».
 const haystack = [...sources.filter(checksFacts).map((s) => s.extract), ...(entity?.facts ?? []), ...eventFacts(meta.agendaEvent), ...entityTexts(entity)]
-const verdict = await verifyClaims({ body: revised.body, haystack, chat: chatDraft })
+// La description est publiée (cartes, réseaux) : contrôlée comme le corps (F10).
+const checkedText = `${revised.description ?? ''}\n\n${revised.body}`
+const verdict = await verifyClaims({ body: checkedText, haystack, chat: chatDraft })
 if (verdict.error) console.warn(`✗ claims : ${verdict.error}`)
 warnings.push(...verdict.warnings)
 const { unsupported } = verdict
-const editorial = editorialAlerts(revised.body)
+const editorial = editorialAlerts(checkedText)
 const overlap = overlapRatio(revised.body, sources.filter(measuresOverlap).map((s) => s.extract))
 
 // Tout le front-matter est gardé (la date d'abord) ; seuls titre et description suivent la révision.
@@ -124,6 +126,7 @@ if (video.action === 'deleted') {
 
 const auto = buildAutoSection({
   title: revised.title,
+  description: revised.description,
   frBody: revised.body,
   meta: { ...meta, model: `${meta.model} ; révision : ${res.model}` },
   unsupported,

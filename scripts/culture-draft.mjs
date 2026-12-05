@@ -179,11 +179,13 @@ async function draftArticle({ topic, event }) {
   const haystack = [...sources.filter(checksFacts).map((s) => s.extract), ...facts, ...eventFacts(event), ...entityTexts(entity)]
   // Panne ou réponse illisible : null, jamais « rien à signaler » — et le
   // brouillon fini est gardé.
-  const verdict = await verifyClaims({ body: draft.body, haystack, chat: chatDraft })
+  // La description est publiée (cartes, réseaux) : contrôlée comme le corps (F10).
+  const checked = `${draft.description ?? ''}\n\n${draft.body}`
+  const verdict = await verifyClaims({ body: checked, haystack, chat: chatDraft })
   if (verdict.error) console.warn(`✗ claims : ${verdict.error}`)
   warnings.push(...verdict.warnings)
   const { unsupported } = verdict
-  const editorial = editorialAlerts(draft.body)
+  const editorial = editorialAlerts(checked)
   const overlap = overlapRatio(draft.body, sources.filter(measuresOverlap).map((s) => s.extract))
 
   const meta = {
@@ -234,7 +236,7 @@ async function draftArticle({ topic, event }) {
   })
   if (video.error) console.warn(`✗ short : ${video.error}`)
   warnings.push(...video.warnings)
-  const body = buildPrBody({ title: draft.title, frBody: draft.body, meta, unsupported, editorial, overlap, warnings, short: video.short, shortError: video.error })
+  const body = buildPrBody({ title: draft.title, description: draft.description, frBody: draft.body, meta, unsupported, editorial, overlap, warnings, short: video.short, shortError: video.error })
 
   if (values.dry) {
     console.log(`\n${frText}\n----\n${video.short ? `${JSON.stringify(video.short, null, 2)}\n----\n` : ''}${body}`)

@@ -56,7 +56,7 @@ test('article publié (gatherIfMissing: false) : sans liste, rien n’est rassem
   const meta = { image: info('File:A.jpg') }
   const r = await syncShortImages(dir, meta, { ...fakes([]), gatherIfMissing: false })
   assert.equal(meta.shortImages, undefined)
-  assert.deepEqual(r, { lines: [], failed: 0 })
+  assert.deepEqual(r, { lines: [], failed: 0, refetched: [] })
   assert.deepEqual(await readdir(dir), [])
 })
 
@@ -153,4 +153,27 @@ test('gatherShortImages : chaque langue a sa part des 50 titres, le français ne
   await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: async ({ files }) => ((asked = files), []) })
   assert.ok(asked.some((f) => f.startsWith('File:en')), 'des fichiers de la page anglaise sont examinés')
   assert.ok(asked.length <= 50)
+})
+
+// Revue de sécurité du 5 déc. 2026 (F8) : une entrée remplacée à la main est
+// relue sur Commons APRÈS la case cochée. Ce qui est relu (image, auteur,
+// licence — éditables par tous) est rendu à l'appelant, qui le montre et
+// suspend la fusion ; une entrée à jour n'est jamais relue, donc au second
+// geste plus rien ne l'est et l'article part.
+test('une entrée relue sur Commons est rendue dans `refetched` ; au second passage, plus rien', async () => {
+  const dir = await tmp()
+  await put(dir, 'File:G1.jpg')
+  const f = fakes(['File:Neuf.jpg'])
+  const meta = { shortImages: [info('File:G1.jpg'), { ...info('File:G2.jpg'), file: 'File:Neuf.jpg' }] }
+  const r = await syncShortImages(dir, meta, f)
+  assert.deepEqual(r.refetched, [{ place: 3, entry: info('File:Neuf.jpg') }])
+  const again = await syncShortImages(dir, meta, f)
+  assert.deepEqual(again.refetched, [])
+})
+
+test('relecture refusée : rien dans `refetched`', async () => {
+  const dir = await tmp()
+  const r = await syncShortImages(dir, { shortImages: [{ file: 'File:Refusé.jpg' }] }, fakes([]))
+  assert.equal(r.failed, 1)
+  assert.deepEqual(r.refetched, [])
 })

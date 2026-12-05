@@ -109,6 +109,17 @@ export function lireStations() {
 
 // --- Sonde ------------------------------------------------------------------
 //
+// Même régie : mêmes deux derniers libellés du nom d'hôte (stream4cast.com),
+// jamais une IP littérale qui n'était pas déjà la cible.
+export function memeDomaine(a, b) {
+  a = a.toLowerCase()
+  b = b.toLowerCase()
+  if (a === b) return true
+  if (/^[\d.]+$/.test(a) || a.includes(':') || a.startsWith('[')) return false
+  const racine = (h) => h.split('.').slice(-2).join('.')
+  return racine(a) === racine(b)
+}
+
 // Résout { vivant, detail }. Ne rejette jamais : une panne réseau est un
 // résultat, pas une exception — le rapport doit rester complet même si trois
 // hôtes sont injoignables.
@@ -196,13 +207,24 @@ export function sonder(url, sauts = 0) {
       if (!code) return finir(false, `réponse illisible : ${lignes[0].slice(0, 60)}`)
 
       // Un flux peut légitimement rediriger (Armenian Gospel Radio le fait
-      // depuis sa forme en chemin). On suit, mais pas en rond.
+      // depuis sa forme en chemin). On suit, mais pas en rond — et pas hors du
+      // domaine de la régie (revue de sécurité du 5 déc. 2026, F7) : la sonde
+      // tourne depuis la CI, et ce qu'un serveur tiers renvoie finit au tableau
+      // de bord public. eu1.stream4cast.com → eu.stream4cast.com reste suivi.
       const lieu = entetes.get('location')
       if (code >= 300 && code < 400 && lieu && sauts < 3) {
+        let suite = null
+        try {
+          suite = new URL(lieu, cible)
+        } catch {
+          /* Location illisible : traitée comme hors domaine */
+        }
+        if (!suite || !memeDomaine(suite.hostname, cible.hostname) || !/^https?:$/.test(suite.protocol))
+          return finir(false, `HTTP ${code} — redirection hors domaine non suivie`)
         fini = true
         clearTimeout(minuteur)
         socket.destroy()
-        return resolve(sonder(new URL(lieu, cible).href, sauts + 1))
+        return resolve(sonder(suite.href, sauts + 1))
       }
 
       if (code !== 200 && code !== 206) {

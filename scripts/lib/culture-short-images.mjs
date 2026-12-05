@@ -20,7 +20,7 @@ import { api, downloadImage, fetchCommonsCandidates as commons, getJson } from '
 import { makeShortImage as shrink } from './culture-image.mjs'
 import { isStale, SHORT_FILE, shortImageFile } from './culture-short-credits.mjs'
 
-export { isStale, shortImageFile, creditedShortImages, usableShortImages, shortImagesNeedSync } from './culture-short-credits.mjs'
+export { isStale, shortImageFile, creditedShortImages, usableShortImages, shortImagesNeedSync, SHORT_IMAGE_REFETCHED_MARK } from './culture-short-credits.mjs'
 
 export const SHORT_EXTRA = 6
 const PAGE_LANGS = ['fr', 'en', 'hy', 'ru']
@@ -97,7 +97,9 @@ export async function gatherShortImages(meta, { fetchCommonsCandidates = commons
 // Le nom du fichier suit la page Commons : une entrée retirée, déplacée ou
 // renouvelée ne peut pas garder l'image d'une autre. Les fichiers qu'aucune
 // entrée ne nomme sont supprimés. Modifie `meta` ; à l'appelant d'écrire
-// meta.json.
+// meta.json. `refetched` : les entrées relues sur Commons à CET appel (place
+// dans la vidéo, entrée adoptée) — à la publication, personne ne les a vues :
+// l'appelant doit les montrer et suspendre (SHORT_IMAGE_REFETCHED_MARK).
 export async function syncShortImages(base, meta, deps = {}) {
   const {
     fetchCommonsCandidates = commons,
@@ -108,8 +110,9 @@ export async function syncShortImages(base, meta, deps = {}) {
     gatherIfMissing = true,
     wait = 1000,
   } = deps
-  if (!Array.isArray(meta.shortImages) && !gatherIfMissing && !refresh) return { lines: [], failed: 0 }
+  if (!Array.isArray(meta.shortImages) && !gatherIfMissing && !refresh) return { lines: [], failed: 0, refetched: [] }
   const lines = []
+  const refetched = []
   let failed = 0
   if (!Array.isArray(meta.shortImages) || refresh) meta.shortImages = await gather(meta)
   let downloads = 0
@@ -120,6 +123,7 @@ export async function syncShortImages(base, meta, deps = {}) {
         // fetchCommonsCandidates écarte aussi ce qui fait moins de 800 px.
         if (!fresh) throw new Error('introuvable, trop petit ou licence non libre')
         meta.shortImages[i] = fresh
+        refetched.push({ place: i + 2, entry: fresh })
       }
       const file = path.join(base, shortImageFile(meta.shortImages[i]))
       if (!existsSync(file)) {
@@ -135,5 +139,5 @@ export async function syncShortImages(base, meta, deps = {}) {
   }
   const keep = new Set(meta.shortImages.filter((e) => !isStale(e)).map(shortImageFile))
   for (const f of await readdir(base)) if (SHORT_FILE.test(f) && !keep.has(f)) await rm(path.join(base, f))
-  return { lines, failed }
+  return { lines, failed, refetched }
 }

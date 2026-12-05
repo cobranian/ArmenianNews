@@ -71,6 +71,33 @@ export function renderMarkdown(md) {
     .join('\n')
 }
 
+// La règle « Aucun lien, aucune URL dans le texte » (culture-prompts.mjs),
+// tenue par le CODE et plus seulement par la consigne (revue de sécurité du
+// 5 déc. 2026, F2/F10). Le modèle lit Wikipédia, Wikidata et l'agenda, que
+// tout le monde peut éditer : une consigne glissée là peut lui faire écrire un
+// lien, ou un « <!-- … --> » que GitHub CACHE dans la PR de relecture alors
+// que le site l'affiche — et y rend les liens [t](https://…) cliquables.
+// Rend la liste des problèmes d'un texte (titre, description ou corps) : vide
+// = rien à redire. Les adresses trouvées sont citées en entier.
+const RAW_HTML = /<(?:!--|[!/?]?[A-Za-z])/
+const MD_LINK = /\]\s*\(([^)\s]*)/g
+const REF_DEF = /^[ \t]{0,3}\[[^\]\n]+\]:[ \t]*(\S*)/gm
+const URL_RE = /(?:\b(?:https?|ftp):\/\/|\bwww\.)[^\s)\]>"'«»]*/gi
+// Un domaine nu (« evil.example/don ») : les réseaux en font un lien. TLD en
+// minuscules d'une liste fermée, sans les mots courants (de, it, es, me…).
+const DOMAIN_RE = /(?<![\p{L}\p{N}.@/:-])[\p{L}\p{N}-]+(?:\.[\p{L}\p{N}-]+)*\.(?:com|net|org|info|biz|io|am|ru|ch|xyz|app|site|online|shop|store|top|link|live|club|click|ly|example)(?![\p{L}\p{N}-])(?:\/[^\s)\]>"'«»]*)?/gu
+
+export function contentProblems(text) {
+  const s = String(text ?? '')
+  const out = []
+  if (RAW_HTML.test(s)) out.push('HTML ou commentaire « <… » (GitHub le cache, le site l’affiche)')
+  for (const m of s.matchAll(MD_LINK)) out.push(`lien Markdown vers « ${m[1] || '(vide)'} »`)
+  for (const m of s.matchAll(REF_DEF)) out.push(`définition de lien vers « ${m[1] || '(vide)'} »`)
+  for (const m of s.matchAll(URL_RE)) out.push(`adresse web « ${m[0]} »`)
+  for (const m of s.replace(URL_RE, ' ').matchAll(DOMAIN_RE)) out.push(`nom de domaine « ${m[0]} »`)
+  return [...new Set(out)]
+}
+
 // L'empreinte du corps français : chaque traduction la porte (`sourceHash`).
 // Si le français change après la traduction, l'empreinte ne correspond plus
 // et la traduction est déclarée périmée.

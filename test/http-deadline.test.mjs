@@ -6,7 +6,7 @@
 import { test, before, after } from 'node:test'
 import assert from 'node:assert/strict'
 import http from 'node:http'
-import { fetchText, fetchTextNode } from '../scripts/lib/http.mjs'
+import { fetchText, fetchTextNode, defaultDeadline, DEFAULT_DEADLINE_MS, MAX_BODY_BYTES } from '../scripts/lib/http.mjs'
 
 let server
 let port
@@ -18,6 +18,16 @@ before(async () => {
     if (req.url.startsWith('/moved')) {
       res.writeHead(301, { Location: 'http://example.test/news/12345/slug.html' })
       return res.end()
+    }
+    if (req.url.startsWith('/big')) {
+      // 4 Ko en morceaux, sans Content-Length : seul le compte des octets voit le dépassement.
+      res.writeHead(200, { 'Content-Type': 'text/plain' })
+      for (let i = 0; i < 8; i++) res.write('z'.repeat(512))
+      return res.end()
+    }
+    if (req.url.startsWith('/bom')) {
+      res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' })
+      return res.end(Buffer.from([0xef, 0xbb, 0xbf, 0xc3, 0xa9]))
     }
     res.writeHead(200, { 'Content-Type': 'text/plain' })
     if (req.url.startsWith('/trickle')) {
@@ -83,4 +93,28 @@ test('une redirection rend status et location, sans nouvel essai', async () => {
   const e2 = await fetchTextNode('x', '/moved-node', { request: local, retries: 2 }).catch((e) => e)
   assert.equal(e2.status, 301)
   assert.equal(e2.location, 'http://example.test/news/12345/slug.html')
+})
+
+// Revue de sécurité du 5 déc. 2026 (F6/F20) : sans `deadline`, une échéance
+// existe quand même — jamais plus courte que les essais que `timeout` autorise
+// déjà — et le corps est plafonné. Un hôte qui sert un corps sans fin ne fait
+// plus enfler la mémoire du runner.
+test('échéance par défaut : jamais absente, jamais plus courte que les essais', () => {
+  assert.equal(defaultDeadline(2, 20000), DEFAULT_DEADLINE_MS)
+  assert.ok(defaultDeadline(2, 45000) >= 3 * 45000, 'le sitemap du Courrier garde ses trois essais')
+  assert.ok(MAX_BODY_BYTES >= 10 * 1024 * 1024, 'une réponse _embed de 2,4 Mo passe largement')
+})
+
+test('fetchTextNode : un corps trop gros est coupé, sans nouvel essai', async () => {
+  await assert.rejects(fetchTextNode('x', '/big-node', { maxBytes: 1000, request: local }), /body over 1000/)
+  assert.equal(hits['/big-node'], 1)
+})
+
+test('fetchText : un corps trop gros est coupé, sans nouvel essai', async () => {
+  await assert.rejects(fetchText(`http://127.0.0.1:${port}/big-text`, { maxBytes: 1000, retries: 2 }), /body over 1000/)
+  assert.equal(hits['/big-text'], 1)
+})
+
+test('fetchText : un corps sous le plafond passe, BOM retiré comme avant', async () => {
+  assert.equal(await fetchText(`http://127.0.0.1:${port}/bom-text`, { maxBytes: 1000 }), 'é')
 })

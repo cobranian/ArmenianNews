@@ -18,7 +18,9 @@ async function fixture() {
   const dir = await mkdtemp(path.join(tmpdir(), 'culture-'))
   await writeArticle(dir, 'komitas', {
     m: meta('komitas', { agendaEvent: { title: 'Concert <Komitas>', url: 'https://e/1', date: '2026-10-25T20:00', location: 'Genève' } }),
-    t: texts({ date: '2026-10-19', title: 'Komitas <script>', frBody: 'Para **gras**.\n\n## Vie\n\n<b>brut</b>' }),
+    // Ni balise ni lien : validateArticle les refuse désormais (règle « aucun
+    // lien », 5 déc. 2026). L'échappement se prouve sur « & » et « " ».
+    t: texts({ date: '2026-10-19', title: 'Komitas & "Cie"', frBody: 'Para **gras**.\n\n## Vie\n\nA & B' }),
   })
   await writeArticle(dir, 'duduk', {
     m: meta('duduk', { candidates: [], imageChoice: null, image: null }),
@@ -32,11 +34,11 @@ test('page article : texte échappé, Markdown rendu, image créditée, sources,
   const { list } = await fixture()
   const html = cultureArticleHtml({ siteId: 'ch', lang: 'fr', article: list[0], list, bySlug: cultureLangsBySlug(list), cssHref: CSS, now: NOW })
   assert.ok(html.includes('<html lang="fr">'))
-  assert.ok(html.includes('Komitas &lt;script&gt;'))
+  assert.ok(html.includes('Komitas &amp; &quot;Cie&quot;'))
   assert.ok(!html.includes('<script>alert'))
   assert.ok(html.includes('<strong>gras</strong>'))
   assert.ok(html.includes('<h2>Vie</h2>'))
-  assert.ok(html.includes('&lt;b&gt;brut&lt;/b&gt;'))
+  assert.ok(html.includes('A &amp; B'))
   assert.ok(html.includes('src="/culture/komitas/image.webp"'))
   assert.ok(html.includes('CC BY-SA 4.0'))
   assert.ok(html.includes('href="https://fr.wikipedia.org/wiki/Komitas"'))
@@ -242,7 +244,7 @@ test('page article : barre de partage, cinq réseaux, URL de la page, titre éch
   assert.ok(html.includes(`https://www.linkedin.com/sharing/share-offsite/?url=${url}`))
   // Instagram : un bouton animé par public/share.js, masqué sans JavaScript.
   assert.match(html, /<li class="share__copy"><button type="button" class="share__btn" data-share-url="https:\/\/armenieinfo\.ch\/culture\/komitas\/"/)
-  assert.ok(html.includes('data-share-title="Komitas &lt;script&gt;"'))
+  assert.ok(html.includes('data-share-title="Komitas &amp; &quot;Cie&quot;"'))
   assert.ok(html.includes('<script src="/share.js" defer></script>'))
   assert.ok(html.includes('aria-label="Partager sur WhatsApp"'))
 })
