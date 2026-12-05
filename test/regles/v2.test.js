@@ -89,6 +89,26 @@ test('v2 création : ni s2, ni siege2, ni champ inconnu, ni ancien champ', async
   assert.ok(!(await poser(salle(code()), { ...salleV2('hote'), s1: { etat: noeud(), autre: 1 } }, 'hote')).ok, 's1/autre');
 });
 
+// Revue de sécurité du 5 déc. 2026 (F1) : à la création, un seul uid
+// remplissait les DEUX journaux (siege2 = lui-même) d'un seul envoi. Une
+// salle neuve a les mêmes exigences qu'une salle périmée remise à neuf :
+// ni siege2 (même le sien), ni s2, ni journal. creerSalle n'en écrit aucun.
+test('v2 création : ni siege2 à soi, ni journal dans l\'envoi de création', async () => {
+  const soi = salleV2('hote');
+  soi.siege2 = 'hote';
+  assert.ok(!(await poser(salle(code()), soi, 'hote')).ok, 'siege2 = le créateur');
+  const ami = salleV2('hote');
+  ami.siege2 = 'hote';
+  ami.s2 = { j: { 0: { a: 'c4', t: HEURE } } };
+  assert.ok(!(await poser(salle(code()), ami, 'hote')).ok, 'siege2 = le créateur, avec journal 2');
+  const journal = salleV2('hote');
+  journal.s1.j = { 0: { a: 'c4', t: HEURE } };
+  assert.ok(!(await poser(salle(code()), journal, 'hote')).ok, 's1/j à la création');
+  // Après la création, l'hôte ne prend toujours pas le siège 2.
+  const c = await creer();
+  assert.ok(!(await fusionner(salle(c), entree('hote'), 'hote')).ok, 'siège 2 pris par l\'hôte');
+});
+
 test('v2 création : pret à l\'heure du client refusé', async () => {
   assert.ok(!(await poser(salle(code()), salleV2('hote', { mien: noeud({ pret: Date.now() - 5000 }) }), 'hote')).ok);
 });
@@ -182,7 +202,8 @@ test('v2 etat : forme imposée', async () => {
   assert.ok(!(await fusionner(etat(c, 1), { prog: -1 }, 'hote')).ok, 'prog négatif');
   assert.ok(!(await fusionner(etat(c, 1), { prog: 'x' }, 'hote')).ok, 'prog texte');
   assert.ok(!(await fusionner(etat(c, 1), { statut: 'en cours !' }, 'hote')).ok, 'statut hors forme');
-  assert.ok(!(await fusionner(etat(c, 1), { liste: 'x'.repeat(25001) }, 'hote')).ok, 'liste trop longue');
+  assert.ok(!(await fusionner(etat(c, 1), { liste: 'x'.repeat(2001) }, 'hote')).ok, 'liste trop longue');
+  assert.ok((await fusionner(etat(c, 1), { liste: 'x'.repeat(2000) }, 'hote')).ok, 'liste de 2000');
   assert.ok((await fusionner(etat(c, 1), { liste: 'o12f3' }, 'hote')).ok, 'liste en cours de manche');
   assert.ok(!(await fusionner(etat(c, 1), { autre: 1 }, 'hote')).ok, 'champ inconnu');
   assert.ok(!(await poser(etat(c, 1), { manche: 1, prog: 0 }, 'hote')).ok, 'sans statut');
@@ -278,14 +299,36 @@ test('v2 journal : forme d\'une entrée', async () => {
   assert.ok(!(await poser(jn(c, 1, 0), { a: 7, t: HEURE }, 'hote')).ok, 'action pas texte');
   assert.ok(!(await poser(jn(c, 1, 0), { a: 'x'.repeat(401), t: HEURE }, 'hote')).ok, 'action trop longue');
   assert.ok(!(await poser(jn(c, 1, 0), { a: 'c4', t: HEURE, x: 1 }, 'hote')).ok, 'champ en trop');
-  for (const n of ['01', '-1', 'a', '100000', '1.5']) {
+  for (const n of ['01', '-1', 'a', '100000', '1.5', '3000', '9999', '99999']) {
     assert.ok(!(await poser(jn(c, 1, n), { a: 'c4', t: HEURE }, 'hote')).ok, 'numéro ' + n);
   }
   // Les règles ne savent pas calculer n − 1 ($n est un texte, « - » exige un
   // nombre) : le trou reste permis. C'est journal.js qui le désamorce — une
   // entrée écrite derrière un trou est plus ancienne que celles qui le
   // comblent, et lireJournal coupe à la première entrée antidatée.
-  assert.ok((await poser(jn(c, 1, 99999), { a: 'c4', t: HEURE }, 'hote')).ok, 'numéro 99999 (le trou ne gêne que son auteur)');
+  assert.ok((await poser(jn(c, 1, 2999), { a: 'c4', t: HEURE }, 'hote')).ok, 'numéro 2999 (le trou ne gêne que son auteur)');
+  for (const n of ['9', '10', '99', '100', '999', '1000', '1999', '2000']) {
+    assert.ok((await poser(jn(c, 2, n), { a: 'c4', t: HEURE }, 'ami')).ok, 'numéro ' + n);
+  }
+});
+
+// Revue de sécurité du 5 déc. 2026 (F1) : un journal pouvait compter 100 000
+// entrées de 400 caractères (~85 Mo par salle, créable à volonté). Bornes
+// tirées des clients (test/regles-bornes.test.mjs les confronte au code) :
+// 3 000 entrées par siège et par salle (0–2999), une entrée d'échecs fait au
+// plus 5 caractères (« e7e8q », « N9999 ») → 16 ; une du backgammon au plus
+// 183 (un tour de 4 pas en JSON) → 256.
+test('v2 journal : longueur d\'une entrée par jeu', async () => {
+  const c = await pleine();
+  assert.ok((await poser(jn(c, 1, 0), { a: 'x'.repeat(16), t: HEURE }, 'hote')).ok, 'échecs : 16');
+  assert.ok(!(await poser(jn(c, 1, 1), { a: 'x'.repeat(17), t: HEURE }, 'hote')).ok, 'échecs : 17');
+  const b = code();
+  assert.ok((await poser(salle(b, 'backgammon'), salleV2('hote', { jeu: 'backgammon' }), 'hote')).ok, 'création backgammon');
+  assert.ok((await fusionner(salle(b, 'backgammon'), entree('ami'), 'ami')).ok, 'entrée backgammon');
+  const jb = (s, n) => `${salle(b, 'backgammon')}/s${s}/j/${n}`;
+  assert.ok((await poser(jb(1, 0), { a: 'x'.repeat(256), t: HEURE }, 'hote')).ok, 'backgammon : 256');
+  assert.ok(!(await poser(jb(1, 1), { a: 'x'.repeat(257), t: HEURE }, 'hote')).ok, 'backgammon : 257');
+  assert.ok((await poser(jb(2, 0), { a: 'x'.repeat(183), t: HEURE }, 'ami')).ok, 'backgammon : 183, invité');
 });
 
 test('v2 journal : pas de journal dans une salle ancienne, ni avant d\'être assis', async () => {

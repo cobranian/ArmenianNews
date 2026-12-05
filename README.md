@@ -921,23 +921,36 @@ serait jamais téléchargé. Étapes faites dans la console du projet `armenie-i
    npx --yes firebase-tools@15.34.2 deploy --only database --project armenie-info
    ```
 
-Les règles portent un index `".indexOn": ["creeLe"]` sous `salles/$jeu`, dont
-la purge ci-dessous se sert ; tant qu'elles ne sont pas déployées, la purge
-lit les salles une par une (même résultat, plus d'appels).
+Les règles portent un index `".indexOn": ["creeLe"]` sous `salles/$jeu` ; la
+purge ci-dessous ne s'en sert plus depuis le 5 déc. 2026 (elle lit les salles
+une par une), il est gardé, sans effet.
+
+**Taille d'une salle** (revue de sécurité du 5 déc. 2026) : n'importe quel
+visiteur anonyme crée une salle, donc les règles la bornent au plus près de ce
+qu'écrivent les jeux — 3 000 entrées par journal et par siège (numéros 0–2999),
+16 caractères par action d'échecs, 256 par action de backgammon, et aucun
+`siege2` ni journal dans l'envoi de création. `test/regles-bornes.test.mjs`
+confronte ces bornes au code des jeux : **un sync de `../Games` qui change le
+format d'une action doit le faire passer**, sinon la base refuserait le coup
+en production. App Check et un plafond de salles par uid demanderaient une
+modification des clients (`../lokolok`, `../Games`) : pas encore faits.
 
 ### Le mode ami : effacement des salles (purge horaire)
 
 Les salles **s'effacent d'elles-mêmes** (décision de Nareg, 11 nov. 2026).
 L'étape « Effacer les salles de jeu de plus de 24 h » de `hourly.yml` lance
 `scripts/salles-purge.mjs` à chaque passage planifié : pour `echecs` et
-`backgammon`, elle lit `salles/<jeu>` trié par `creeLe` jusqu'à « maintenant
-− 24 h » (`endAt`, les vieilles et celles sans `creeLe`, **500 au plus** par
-jeu et par passage — le reste au suivant, `· purge/<jeu> : plafond … atteint`),
-et efface d'un `PATCH` à `null` celles de plus de 24 h et celles sans
-`creeLe`. Les jeunes salles ne sont **jamais téléchargées** : l'API REST ne
-choisit pas les champs, et une salle vivante peut peser des Mo. Une salle à
-`creeLe` texte ou objet échappe à la lecture ; les règles imposent un nombre
-(heure du serveur), seul un administrateur peut en écrire une. Une salle disparaît donc **normalement environ 25 h** après sa
+`backgammon`, elle lit la liste des codes de `salles/<jeu>` (`shallow=true` :
+des clés seulement), puis le seul `creeLe` de chaque salle (**2 000 au plus**
+par jeu et par passage, tirées au hasard — le reste au suivant,
+`· purge/<jeu> : … restantes au passage suivant`), et efface d'un `PATCH` à
+`null` celles de plus de 24 h et celles sans `creeLe` lisible. Le **contenu**
+d'une salle n'est **jamais téléchargé** : l'API REST ne choisit pas les
+champs, et n'importe quel visiteur remplit une salle — l'ancienne lecture
+triée par `creeLe` rendait les vieilles salles entières, et quelques salles
+gonflées auraient fait échouer chaque passage (revue du 5 déc. 2026). Un jeu
+en échec (`✗ purge/<jeu>`) n'empêche plus l'autre d'être purgé ; l'échec
+remonte quand même (`✗ purge`, code 1). Une salle disparaît donc **normalement environ 25 h** après sa
 création ; si la chaîne horaire saute un passage (main cassé, jeton du Worker
 expiré, rôle IAM retiré), au passage suivant. C'est ce que dit la politique
 de confidentialité — sans promesse ferme, à dessein.
