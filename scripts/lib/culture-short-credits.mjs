@@ -9,6 +9,45 @@ import { createHash } from 'node:crypto'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 
+// Le crédit d'une image Commons (Artist, LicenseShortName) est écrit par
+// N'IMPORTE QUI : il part pourtant tel quel dans les légendes Instagram et
+// Facebook, la description YouTube et l'écran du Short, sous le nom du site
+// (revue de sécurité du 5 déc. 2026, F9). Nettoyé UNE fois, là où il est lu
+// sur Commons (fetchCommonsCandidates), et encore à chaque sortie pour les
+// meta.json antérieurs : ni URL, ni domaine nu, ni @mention, ni #hashtag, ni
+// syntaxe Markdown/HTML, ni caractère invisible ou de direction ; 120
+// caractères au plus. Idempotent.
+export const CREDIT_MAX = 120
+const URL_LIKE = /(?:\b(?:https?|ftp):\/\/|\bwww\.)[^\s)\]>]*/giu
+// Un domaine nu (« evil.example/don ») : TLD en minuscules d'une liste
+// fermée, pour ne pas manger « A.Savin », « G.dallorto » ou « Mr.Rosewater ».
+const BARE_DOMAIN = /[\p{L}\p{N}-]+(?:\.[\p{L}\p{N}-]+)*\.(?:com|net|org|info|biz|io|am|ru|fr|ch|de|it|es|uk|us|co|me|ly|gl|xyz|app|site|online|shop|store|top|link|live|club|click|example)(?![\p{L}\p{N}-])(?:\/[^\s)\]>]*)?/gu
+const INVISIBLE = /[\p{Cc}\p{Cf}]/gu
+const MARKUP = /[[\]<>`*@#|~\\{}]/g
+export function cleanCredit(s) {
+  const t = String(s ?? '')
+    .normalize('NFC')
+    .replace(INVISIBLE, ' ')
+    .replace(URL_LIKE, ' ')
+    .replace(BARE_DOMAIN, ' ')
+    .replace(MARKUP, ' ')
+    // Ce que le retrait laisse vide : « [](https://…) » → « () ».
+    .replace(/\(\s*\)/g, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/^[\s,;:.\-–—]+|[\s,;:\-–—]+$/g, '')
+  const cp = [...t]
+  if (cp.length <= CREDIT_MAX) return t
+  return cp.slice(0, CREDIT_MAX - 1).join('').trimEnd() + '…'
+}
+
+// La marque d'une image de la vidéo relue sur Commons PENDANT la publication
+// (son `file` remplacé à la main dans la PR) : la case cochée n'a vu ni son
+// image, ni son auteur, ni sa licence, que n'importe qui peut changer sur
+// Commons entre-temps (F8, 5 déc. 2026). Comme SHORT_DRAFTED_MARK, elle
+// suspend la fusion (articles-publish.yml) ou le rendu (articles-merged.yml)
+// jusqu'au second geste du relecteur.
+export const SHORT_IMAGE_REFETCHED_MARK = 'image de la vidéo relue sur Commons à la publication'
+
 // Vrai si l'entrée doit être relue sur Commons : son `file` a été remplacé à
 // la main dans la PR (le commonsUrl ne finit plus par ce fichier), ou elle n'a
 // jamais été résolue.

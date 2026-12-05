@@ -46,9 +46,9 @@ import { buildTranslateMessages, parseArticleJson, plainName } from './lib/cultu
 import { downloadImage, translationOverlap } from './lib/culture-sources.mjs'
 import { OVERLAP_THRESHOLD } from './lib/culture-overlap.mjs'
 import { makeImages } from './lib/culture-image.mjs'
-import { syncShortImages } from './lib/culture-short-images.mjs'
+import { syncShortImages, SHORT_IMAGE_REFETCHED_MARK } from './lib/culture-short-images.mjs'
 import { shortHash, parseShortJson, shortNeedsTranslation, shortReference, shortReferenceOf, frShortAtPublish, needSpoken, SHORT_DRAFTED_MARK } from './lib/culture-short.mjs'
-import { shortLines } from './lib/culture-pr.mjs'
+import { shortLines, refetchedImageLines } from './lib/culture-pr.mjs'
 import { translateShort } from './lib/culture-short-translate.mjs'
 import { draftShort } from './lib/culture-checks.mjs'
 import { readVideos } from './lib/culture-load.mjs'
@@ -107,6 +107,14 @@ try {
   const shortSync = await syncShortImages(base, meta, { gatherIfMissing: false })
   await writeFile(metaPath, `${JSON.stringify(meta, null, 2)}\n`)
   if (shortSync.failed) lines.push(...shortSync.lines.filter((l) => l.includes('✗')).map((l) => l.replace('- ✗', '- ⚠️')))
+  // Relue sur Commons APRÈS la case cochée : image, auteur et licence n'ont
+  // été vus par personne (F8). Montrés en entier, et la marque suspend la
+  // fusion jusqu'au second geste ; au recochage, l'entrée est à jour et n'est
+  // plus relue, donc l'article part.
+  lines.push(...refetchedImageLines(shortSync.refetched, SHORT_IMAGE_REFETCHED_MARK))
+  // Écrit DÈS MAINTENANT : un passage qui mourrait plus loin ne laisserait
+  // sinon aucun résumé, donc aucune marque, et meta.json partirait quand même.
+  if (shortSync.refetched.length && values.summary) await writeFile(values.summary, `${lines.join('\n')}\n`)
 } catch (e) {
   lines.push(`- ⚠️ images de la vidéo : ${e.message}`)
 }

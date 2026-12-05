@@ -7,6 +7,7 @@
 // Wikimedia, et c'est la leçon de septembre 2026 — un UA qui se dit « Chrome »
 // sans en avoir l'empreinte TLS se fait refuser (voir CLAUDE.md).
 import { isFreeLicense } from './culture-license.mjs'
+import { cleanCredit } from './culture-short-credits.mjs'
 import { unescoSource } from './culture-unesco.mjs'
 import { refetchPeopleofar } from './culture-peopleofar.mjs'
 import { overlapRatio } from './culture-overlap.mjs'
@@ -318,8 +319,10 @@ export async function fetchCommonsCandidates({ files = [], search = '', limit = 
         width: i?.width,
         height: i?.height,
         mime: i?.mime,
-        author: stripHtml(m.Artist?.value),
-        license: stripHtml(m.LicenseShortName?.value),
+        // Nettoyés ici, une fois pour toutes (F9) : ce texte, que tout
+        // contributeur Commons écrit, part dans les légendes des réseaux.
+        author: cleanCredit(stripHtml(m.Artist?.value)),
+        license: cleanCredit(stripHtml(m.LicenseShortName?.value)),
         licenseUrl: m.LicenseUrl?.value ?? null,
         commonsUrl: i?.descriptionurl,
       }

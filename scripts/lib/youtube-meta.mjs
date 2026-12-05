@@ -12,6 +12,7 @@
 import { readFileSync } from 'node:fs'
 import { cultureUrl } from '../../sites.config.js'
 import { HASHTAG, YT_TITLE_MAX } from './culture-short.mjs'
+import { cleanCredit } from './culture-short-credits.mjs'
 
 // Les pistes : la même table que lit Remotion (video/src/shorts/music.json).
 const { TRACKS } = JSON.parse(readFileSync(new URL('../../video/src/shorts/music.json', import.meta.url), 'utf8'))
@@ -106,7 +107,8 @@ export function youtubeMeta({ slug, lang, short, credit, music }) {
   const track = musicLine(music)
   // `credit` : une photo, ou toutes celles du Short (une par fait),
   // dédoublonnées par page Commons.
-  const credits = [...new Map((Array.isArray(credit) ? credit : [credit]).map((c) => [c.commonsUrl, c])).values()]
+  // Auteur et licence nettoyés (cleanCredit) : texte Commons, éditable par tous.
+  const credits = [...new Map((Array.isArray(credit) ? credit : [credit]).map((c) => [c.commonsUrl, { ...c, author: cleanCredit(c.author), license: cleanCredit(c.license) }])).values()]
   // Une piste CC BY-SA (mazia, otar) oblige elle aussi la vidéo à la même
   // licence, quelle que soit la photo : la ligne suit alors son crédit. Une
   // seule photo garde la règle d'origine (texte des Shorts déjà publiés).
