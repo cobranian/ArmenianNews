@@ -103,7 +103,19 @@ test('fetchCommonsCandidates : ordre (image de tête d’abord), filtres licence
   assert.equal(c[0].commonsUrl, 'https://commons.wikimedia.org/wiki/File:Lead.jpg')
 })
 
+test('fetchCommonsCandidates : un fichier NOMMÉ (P18) passe dès 500 px, la recherche reste à 800', async () => {
+  const { impl } = router([
+    [(u) => u.searchParams.get('list') === 'search', { query: { search: [{ title: 'File:Cherche.jpg' }] } }],
+    [(u) => u.searchParams.get('prop') === 'imageinfo', { query: { pages: [
+      ii('File:Portrait.jpg', { width: 752 }), ii('File:Minuscule.jpg', { width: 400 }), ii('File:Cherche.jpg', { width: 752 }),
+    ] } }],
+  ])
+  const c = await fetchCommonsCandidates({ files: ['Portrait.jpg', 'Minuscule.jpg'], search: 'Tamanian' }, impl)
+  assert.deepEqual(c.map((x) => x.file), ['File:Portrait.jpg'])
+})
+
 test('stripHtml décode les entités courantes', () => {
+  assert.equal(stripHtml('Unknown author<span style="display: none;">Unknown author</span>'), 'Unknown author')
   assert.equal(stripHtml('<span>A&nbsp;&quot;B&quot; &#39;C&#39;</span>\n'), 'A "B" \'C\'')
 })
 

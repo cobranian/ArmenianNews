@@ -260,8 +260,12 @@ export async function fetchWikidataFacts(qid, fetchImpl = fetch) {
   return (await fetchEntity(qid, fetchImpl)).facts
 }
 
+// Un <span> masqué disparaît avec son texte : le modèle {{Unknown|author}} de
+// Commons répète « Unknown author » dans un span display:none, et le crédit
+// sortait « Unknown authorUnknown author » (Tamanian, 5 déc. 2026).
 export const stripHtml = (s) =>
   String(s ?? '')
+    .replace(/<span[^>]*display:\s*none[^>]*>[^<]*<\/span>/gi, '')
     .replace(/<[^>]*>/g, '')
     .replace(/&nbsp;/g, ' ')
     .replace(/&quot;/g, '"')
@@ -271,12 +275,20 @@ export const stripHtml = (s) =>
     .trim()
 
 const MIN_WIDTH = 800
+// Plancher abaissé pour les fichiers NOMMÉS (image Wikidata P18, image de tête
+// des Wikipédia) : pour une personne, c'est presque toujours SON portrait, et
+// les portraits anciens sont petits. Tamanian (3 déc. 2026) : sa photo de 1903
+// (752 px) était écartée par le plancher de 800 px, et l'article comme le Short
+// ont ouvert sur un plan gravé au sol au lieu de l'homme. La recherche plein
+// texte garde 800 px (elle ramène du bruit).
+const MIN_NAMED_WIDTH = 500
 const MIME = /^image\/(jpeg|png|webp)$/
 
 // `max` : le plafond de titres envoyés à Commons (50 au plus par requête).
 // `minWidth` : largeur minimale (800 par défaut ; un portrait, montré plus petit, se contente de moins).
 export async function fetchCommonsCandidates({ files = [], search = '', limit = 3, max = 15, minWidth = MIN_WIDTH } = {}, fetchImpl = fetch) {
   const titles = files.filter(Boolean).map((f) => (f.startsWith('File:') ? f : `File:${f}`))
+  const named = new Set(titles)
   if (search) {
     const j = await getJson(
       api('commons.wikimedia.org', { list: 'search', srnamespace: '6', srlimit: '10', srsearch: `${search} filetype:bitmap` }),
@@ -312,7 +324,7 @@ export async function fetchCommonsCandidates({ files = [], search = '', limit = 
         commonsUrl: i?.descriptionurl,
       }
     })
-    .filter((c) => c.thumbUrl && c.commonsUrl && c.author && isFreeLicense(c.license) && MIME.test(c.mime ?? '') && c.width >= minWidth)
+    .filter((c) => c.thumbUrl && c.commonsUrl && c.author && isFreeLicense(c.license) && MIME.test(c.mime ?? '') && c.width >= (named.has(c.file) ? Math.min(minWidth, MIN_NAMED_WIDTH) : minWidth))
     .sort((a, b) => (rank.get(a.file) ?? 99) - (rank.get(b.file) ?? 99))
     .slice(0, limit)
 }
