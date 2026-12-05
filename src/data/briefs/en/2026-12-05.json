@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "lang": "en",
+  "generatedAt": "2026-12-05T03:32:04.061Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian courts lifted a travel ban on Catholicos Karekin II, while the Vatican approved the removal of the Armenian Catholic Patriarch. Opposition forces rejected a new referendum proposal from Prime Minister Pashinyan, and Artsakh ensembles arrived in Bulgaria for an international festival despite obstacles.",
+  "topics": [
+    {
+      "title": "Court lifts travel ban on Catholicos Karekin II",
+      "text": "An Armenian court has lifted the travel ban imposed on Catholicos Karekin II and other bishops. The decision was reported by multiple Armenian news outlets.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/court-lifts-travel-ban-imposed-on-karekin-ii-other-bishops/",
+          "title": "Court Lifts Travel Ban Imposed on Karekin II, Other Bishops"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267459",
+          "title": "Court lifts ban on Catholicos Karekin II leaving Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Vatican approves removal of Armenian Catholic Patriarch",
+      "text": "Pope Leo XIV has approved the synod's decision to remove Armenian Catholic Patriarch Raphaël Bedros XXI Minassian from his post. The development was confirmed by both Asbarez and ArmRadio.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/pope-approves-synod-decision-to-remove-armenian-catholic-patriarch/",
+          "title": "Pope Approves Synod Decision to Remove Armenian Catholic Patriarch"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/04/pope-leo-xiv-approves-removal-of-armenian-catholic-patriarch-raphael-bedros-xxi-minassian/",
+          "title": "Pope Leo XIV approves removal of Armenian Catholic Patriarch Raphaël Bedros XXI Minassian"
+        }
+      ]
+    },
+    {
+      "title": "Opposition rejects Pashinyan's referendum offer",
+      "text": "Armenian opposition forces have rejected Prime Minister Nikol Pashinyan's new proposal for a referendum. The rejection signals continued political tension in the country.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/opposition-forces-reject-pashinyans-new-referendum-offer/",
+          "title": "Opposition Forces Reject Pashinyan’s New Referendum Offer"
+        }
+      ]
+    },
+    {
+      "title": "Artsakh ensembles arrive in Sofia for Eurofest",
+      "text": "Despite numerous obstacles, Artsakh's Armenian ensembles have arrived in Sofia, Bulgaria, to participate in the Eurofest international festival. The arrival was covered by Asbarez, Armenian Weekly, and News.am.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/despite-numerous-obstacles-artsakh-ensembles-arrives-in-sofia-to-participate-in-eurofest-international-festival/",
+          "title": "Despite Numerous Obstacles, Artsakh Ensembles Arrives in Sofia to Participate in Eurofest International Festival"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/04/artsakh-ensembles-arrive-in-sofia-for-eurofest-festival/",
+          "title": "Artsakh ensembles arrive in Sofia for Eurofest festival"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1079122",
+          "title": "Despite numerous obstacles, Karabakh’s Armenian ensembles already in Bulgaria to participate in Eastern European Fest international festival"
+        }
+      ]
+    },
+    {
+      "title": "Andrea Bocelli performs with Armenian State Symphony Orchestra",
+      "text": "Renowned tenor Andrea Bocelli performed with the Armenian State Symphony Orchestra at Abu Dhabi's Etihad Arena. The concert was highlighted by both Armenpress and News.am.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267377",
+          "title": "Andrea Bocelli performs with Armenian State Symphony Orchestra at Abu Dhabi’s Etihad Arena"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1079006",
+          "title": "Andrea Bocelli concert with Armenian State Symphony Orchestra held in Abu Dhabi"
+        }
+      ]
+    },
+    {
+      "title": "Armenia to assume Kimberley Process leadership roles",
+      "text": "Armenia is set to assume the vice-chairmanship of the Kimberley Process in 2027 and the chairmanship in 2028. The announcement was made by ArmRadio and reported by News.am.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/04/armenia-to-assume-kimberley-process-vice-chairmanship-in-2027-and-chairmanship-in-2028/",
+          "title": "Armenia to assume Kimberley Process vice-chairmanship in 2027 and chairmanship in 2028"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1079120",
+          "title": "Armenia to assume Kimberley Process vice-chairmanship in 2027, chairmanship in 2028"
+        }
+      ]
+    },
+    {
+      "title": "Fatal incident at Russian nuclear research center",
+      "text": "Five people were killed in a serious incident at Russia's main nuclear research center. The event was reported by ArmRadio, News.am, and Armenpress.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/04/five-dead-in-serious-incident-at-russian-nuclear-centre-officials-say/",
+          "title": "Five dead in serious incident at Russian nuclear centre, officials say"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1079128",
+          "title": "Kremlin spox comments on explosion at Russia nuclear facility"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267418",
+          "title": "Five people killed in incident at Russia’s main nuclear research center"
+        }
+      ]
+    }
+  ]
+}

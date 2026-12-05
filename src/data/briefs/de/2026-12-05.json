@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-05",
+  "lang": "de",
+  "generatedAt": "2026-12-05T03:32:04.061Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über politische, wirtschaftliche und gesellschaftliche Entwicklungen in Armenien und der Region.",
+  "topics": [
+    {
+      "title": "Armenien wird zweitgrösster Bierlieferant Russlands",
+      "text": "Laut armenews hat Armenien den zweiten Platz unter den Bierlieferanten für den russischen Markt erreicht. Dies zeigt eine wachsende Bedeutung armenischer Exporte in diesem Sektor.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/larmenie-est-devenue-le-deuxieme-fournisseur-de-biere-de-la-russie/",
+          "title": "L’Arménie est devenue le deuxième fournisseur de bière de la Russie"
+        }
+      ]
+    },
+    {
+      "title": "Premierminister Paschinjan: Importbeschränkungen Russlands gelöst",
+      "text": "Nikol Paschinjan erklärte, das politische Problem im Zusammenhang mit russischen Importbeschränkungen für armenische Waren sei beigelegt. Dies wurde von armenieinfotv gemeldet.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-affirme-que-le-probleme-politique-lie-aux-restrictions-russes-sur-les-importations-armeniennes-est-resolu/",
+          "title": "Le Premier ministre Pachinian affirme que le problème politique lié aux restrictions russes sur les importations arméniennes est résolu"
+        }
+      ]
+    },
+    {
+      "title": "Georgien erhebt Transitsteuer für russisches Flüssiggas nach Armenien",
+      "text": "Wie armenews berichtet, hat Georgien eine Transitgebühr für russisches Flüssiggas eingeführt, das nach Armenien geliefert wird. Dies könnte die Energieversorgung und Kosten beeinflussen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/la-georgie-instaure-une-taxe-de-transit-pour-le-gaz-liquefie-russe-a-destination-de-larmenie/",
+          "title": "La Géorgie instaure une taxe de transit pour le gaz liquéfié russe à destination de l’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Rückzug russischer Grenzschützer bis 2029 geplant",
+      "text": "Nach einem Treffen mit Putin präzisierte Paschinjan den Zeitplan für den Abzug russischer Grenzschützer bis 2029. Gleichzeitig spielte er Trumps Initiative gegenüber Aserbaidschan herunter. Quelle: armenieinfotv.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-detaille-le-retrait-des-gardes-frontieres-russes-en-2029-apres-sa-rencontre-avec-poutine-minimise-linitiative-de-trump-envers-lazerbaidjan/",
+          "title": "Pachinian détaille le retrait des gardes-frontières russes en 2029 après sa rencontre avec Poutine, minimise l’initiative de Trump envers l’Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Gericht hebt Ausreiseverbot für Katholikos auf",
+      "text": "Ein armenisches Gericht hob das verhängte Ausreiseverbot für den Katholikos der Armenischen Apostolischen Kirche auf. Dies meldet armenieinfotv.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-tribunal-leve-linterdiction-de-quitter-le-territoire-imposee-au-catholicos/",
+          "title": "Le tribunal lève l’interdiction de quitter le territoire imposée au catholicos"
+        }
+      ]
+    },
+    {
+      "title": "Armenien übernimmt Vizepräsidentschaft des Kimberley-Prozesses 2027",
+      "text": "Laut armenpress wird Armenien 2027 die Vizepräsidentschaft und 2028 die Präsidentschaft des Kimberley-Prozesses zur Regulierung des Diamantenhandels innehaben.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267439",
+          "title": "L’Arménie assumera la vice-présidence du Processus de Kimberley en 2027 et sa présidence en 2028"
+        }
+      ]
+    },
+    {
+      "title": "Neue Mammographieausrüstung für Klinik in Gumri",
+      "text": "Das Medizinische Zentrum in Gumri verfügt nun über ein modernes digitales Mammographiegerät. Dies verbessert die Früherkennung von Brustkrebs in der Region. Quelle: armenews.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-centre-medical-de-gumri-armenie-est-desormais-equipe-dun-mammographe-numerique-de-derniere-generation/",
+          "title": "Le Centre médical de Gumri (Arménie) est désormais équipé d’un mammographe numérique de dernière génération"
+        }
+      ]
+    }
+  ]
+}
