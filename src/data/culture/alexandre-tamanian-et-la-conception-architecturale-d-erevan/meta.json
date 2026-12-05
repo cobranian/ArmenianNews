@@ -54,6 +54,17 @@
   ],
   "candidates": [
     {
+      "file": "File:Alexander Tamanyan (1903).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Alexander_Tamanyan_%281903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 752,
+      "height": 1024,
+      "mime": "image/jpeg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanyan_(1903).jpg"
+    },
+    {
       "file": "File:Alexander Tamanian monument 04.jpg",
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Alexander_Tamanian_monument_04.jpg/1920px-Alexander_Tamanian_monument_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "width": 6000,
@@ -74,30 +85,20 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Yerevan_Alexander_Tamanian_02.jpg"
-    },
-    {
-      "file": "File:Alexander Tamanian monument 01.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Alexander_Tamanian_monument_01.jpg/1920px-Alexander_Tamanian_monument_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 5705,
-      "height": 3803,
-      "mime": "image/jpeg",
-      "author": "AKB7",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanian_monument_01.jpg"
     }
   ],
   "imageChoice": 0,
   "image": {
-    "file": "File:Alexander Tamanian monument 04.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Alexander_Tamanian_monument_04.jpg/1920px-Alexander_Tamanian_monument_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 1200,
-    "height": 800,
+    "file": "File:Alexander Tamanyan (1903).jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Alexander_Tamanyan_%281903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 752,
+    "height": 1024,
     "mime": "image/jpeg",
-    "author": "AKB7",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanian_monument_04.jpg"
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanyan_(1903).jpg",
+    "focusY": 0.28
   },
   "agendaEvent": null,
   "overlap": 0.003,
@@ -159,15 +160,15 @@
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:500_Armenian_dram_-_1999_(obverse).png"
     },
     {
-      "file": "File:Monument of Alexander Tamanyan (4).JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Monument_of_Alexander_Tamanyan_%284%29.JPG/1920px-Monument_of_Alexander_Tamanyan_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 2592,
-      "height": 1944,
+      "file": "File:Alexander Tamanian monument 04.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Alexander_Tamanian_monument_04.jpg/1920px-Alexander_Tamanian_monument_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 4000,
       "mime": "image/jpeg",
-      "author": "23artashes",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Monument_of_Alexander_Tamanyan_(4).JPG"
+      "author": "AKB7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Tamanian_monument_04.jpg"
     }
   ]
 }
