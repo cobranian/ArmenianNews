@@ -53,6 +53,10 @@ jobs:
       # snapshot on demand, use the manual `workflow_dispatch` run.
       - name: Scrape hourly snapshot
         if: github.event_name != 'push'
+        # Un hôte scrapé qui distille ses octets ne doit pas tenir le job pendant
+        # que le run suivant l'annule et se fige à son tour (revue de sécurité
+        # du 5 déc. 2026, F6). Durée mesurée : 6 à 12 min sur 33 runs (4-5 déc.).
+        timeout-minutes: 25
         env:
           # Always-on Cloudflare Worker proxy for armradio (optional; the
           # scraper falls back to direct/Google News if unset). See proxy/.

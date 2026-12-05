@@ -489,11 +489,29 @@ export const RADIO_CI_BLOCKED = new Set(['vov'])
 // le texte paraît deux fois dans le corps, que GitHub plafonne à 65 536
 // caractères : un en-tête géant ferait échouer `gh issue edit`. Remplacement un
 // pour un, jamais par une entité (`&lt;` quadruplerait la taille).
+//
+// Quatrième garde (revue de sécurité du 5 déc. 2026, F7) : le Markdown. Un
+// `[Corriger ici](https://…)`, une URL nue, un `@quelqu’un` ou un `#123`
+// devenaient un lien cliquable ou une mention, publiés sous l'identité du bot
+// dans l'issue épinglée et le commentaire qui notifie le propriétaire. Le
+// détail est donc rendu dans un span de code en ligne, backticks retirés :
+// GitHub n'y interprète ni lien, ni image, ni mention, ni autolien. Les gardes
+// sur `<` `>` restent : previousAlertKeys lit le corps BRUT, pas son rendu.
 export const RADIO_DETAIL_MAX = 200
-function inerte(detail) {
-  const s = String(detail).replace(/\p{Cc}+/gu, ' ').replace(/</g, '‹').replace(/>/g, '›')
+export function inerte(detail) {
+  const s = String(detail ?? '')
+    .replace(/\p{Cc}+/gu, ' ')
+    .replace(/</g, '‹')
+    .replace(/>/g, '›')
+    .replace(/`/g, 'ʼ')
+    // Sans effet dans le span, mais renderDashboard coupe la ligne d'action à
+    // « — [ » : un crochet du détail la couperait au milieu du span.
+    .replace(/\[/g, '［')
+    .replace(/\]/g, '］')
+    .trim()
   const c = [...s]
-  return c.length > RADIO_DETAIL_MAX ? `${c.slice(0, RADIO_DETAIL_MAX - 1).join('')}…` : s
+  const court = c.length > RADIO_DETAIL_MAX ? `${c.slice(0, RADIO_DETAIL_MAX - 1).join('')}…` : s
+  return `\`${court || '(sans détail)'}\``
 }
 
 export function checkRadios(results, blocked = RADIO_CI_BLOCKED) {

@@ -12,7 +12,7 @@ import {
   previousAlertKeys,
   notification,
 } from '../scripts/lib/publication-check.mjs'
-import { lireStations } from '../scripts/radio-check.mjs'
+import { lireStations, memeDomaine } from '../scripts/radio-check.mjs'
 
 const st = (id, vivant, offAir = false) => ({ id, url: 'https://x', offAir, vivant, detail: vivant ? '128 kbps' : 'HTTP 401' })
 
@@ -82,16 +82,47 @@ test('un détail géant est borné : le corps reste sous la limite de GitHub', (
   const geant = 'HTTP 401 — ' + '<'.repeat(40_000) + 'x'.repeat(40_000)
   const rows = checkRadios(Array.from({ length: 17 }, (_, i) => ({ ...muette(geant), id: `s${i}` })))
   for (const r of rows.filter((r) => r.level === 'faire')) {
-    const detail = r.text.slice(r.text.indexOf('MUETTE — ') + 'MUETTE — '.length)
+    const detail = r.text.slice(r.text.indexOf('MUETTE — ') + 'MUETTE — '.length).replace(/^`|`$/g, '')
     assert.ok([...detail].length <= RADIO_DETAIL_MAX)
     assert.ok(detail.endsWith('…'))
   }
   assert.ok(tableau(rows).length < 65_536)
 })
 
-test('un détail ordinaire passe tel quel', () => {
+test('un détail ordinaire passe tel quel, dans un span de code', () => {
   const d = 'HTTP 401 — The resource requested is currently unavailable'
-  assert.equal(checkRadios([muette(d)]).find((r) => r.key === 'radio-x-panne').text, `x : MUETTE — ${d}`)
+  assert.equal(checkRadios([muette(d)]).find((r) => r.key === 'radio-x-panne').text, `x : MUETTE — \`${d}\``)
+})
+
+// Revue de sécurité du 5 déc. 2026 (F7) : un serveur de flux ne pose ni lien,
+// ni image, ni mention dans l'issue publique. Tout le détail tient dans UN
+// span de code (aucun backtick à l'intérieur), où GitHub n'interprète rien.
+test('le détail ne devient ni lien, ni image, ni mention', () => {
+  const forge = 'HTTP 503 — [Corriger le flux ici](https://evil.example/login) ![x](https://evil.example/i.png) @someuser #1 `` ` ``'
+  const text = checkRadios([muette(forge)]).find((r) => r.key === 'radio-x-panne').text
+  const detail = text.slice(text.indexOf('MUETTE — ') + 'MUETTE — '.length)
+  assert.match(detail, /^`[^`]+`$/, 'un seul span de code, fermé à la fin')
+  const body = tableau(checkRadios([muette(forge)]))
+  // Ligne par ligne (un span ne passe pas d'un élément de liste à l'autre) :
+  // chaque ligne a ses backticks appariés, et hors des spans rien du texte
+  // forgé ne subsiste.
+  for (const ligne of body.split('\n')) {
+    assert.equal((ligne.match(/`/g) || []).length % 2, 0, ligne)
+    const horsCode = ligne.replace(/`[^`]*`/g, '')
+    for (const bout of ['evil.example', '@someuser', '](', '#1']) assert.ok(!horsCode.includes(bout), `${bout} dans ${ligne}`)
+  }
+})
+
+test('un détail vide reste un span de code lisible', () => {
+  assert.match(checkRadios([muette('')]).find((r) => r.key === 'radio-x-panne').text, /MUETTE — `\(sans détail\)`$/)
+})
+
+test('la sonde ne suit une redirection que dans le domaine de la régie', () => {
+  assert.equal(memeDomaine('eu.stream4cast.com', 'eu1.stream4cast.com'), true)
+  assert.equal(memeDomaine('s8.myradiostream.com', 's8.myradiostream.com'), true)
+  assert.equal(memeDomaine('evil.example', 'eu1.stream4cast.com'), false)
+  assert.equal(memeDomaine('10.0.0.1', 'eu1.stream4cast.com'), false)
+  assert.equal(memeDomaine('[::1]', 'eu1.stream4cast.com'), false)
 })
 
 test('les stations exemptées existent bien dans src/radio/stations.js', () => {

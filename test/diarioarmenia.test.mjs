@@ -4,7 +4,7 @@ import { readFileSync, mkdtempSync, existsSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { parseRest, isLayoutCategory, SECTIONS, AGENDA_SLUG } from '../scripts/sources/diarioarmenia.mjs'
-import { mirrorImages, pruneMirror } from '../scripts/lib/mirror-images.mjs'
+import { MIRROR_HOSTS, mirrorImages, pruneMirror } from '../scripts/lib/mirror-images.mjs'
 import { RUBRIC_MAP } from '../src/rubrics.js'
 import { SOURCE_NAMES } from '../src/newsLangs.js'
 
@@ -63,7 +63,7 @@ test('après mirrorImages, chaque image d’article commence par /da/', async ()
   }
   const encode = async (buf) => buf
   const log = { warn() {} }
-  await mirrorImages(arts, { dir, prefix: '/da/', encode, fetchImg, log })
+  await mirrorImages(arts, { dir, prefix: '/da/', encode, fetchImg, log, hosts: MIRROR_HOSTS.diarioarmenia })
   assert.ok(seen.length > 0)
   for (const a of arts) assert.match(a.image, /^\/da\/[0-9a-f]{16}\.webp$/)
   assert.equal(pruneMirror(arts, { dir, prefix: '/da/' }), 0)
