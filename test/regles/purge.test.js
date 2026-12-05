@@ -1,10 +1,11 @@
 // La purge horaire des salles (scripts/salles-purge.mjs) contre l'émulateur :
-// les vraies requêtes REST (orderBy creeLe + endAt + limitToFirst, PATCH à
-// null ; shallow et creeLe salle par salle dans le seul repli sans index),
-// avec les règles du dépôt — donc avec leur
-// `.indexOn`. « Bearer owner » tient lieu du jeton OAuth2 du compte de
-// service (administrateur de l'émulateur). Sauté sans émulateur, comme le
-// reste de ce dossier.
+// les vraies requêtes REST (liste shallow des codes, creeLe salle par salle,
+// PATCH à null), avec les règles du dépôt. Depuis la revue de sécurité du
+// 5 déc. 2026 (F3), plus de lecture triée par creeLe : elle rendait les
+// vieilles salles ENTIÈRES, et quelques salles gonflées par un visiteur
+// faisaient échouer chaque passage. « Bearer owner » tient lieu du jeton
+// OAuth2 du compte de service (administrateur de l'émulateur). Sauté sans
+// émulateur, comme le reste de ce dossier.
 
 const assert = require('node:assert');
 const path = require('node:path');
@@ -49,18 +50,18 @@ async function semer() {
 
 async function etat(jeu) { return (await lire(`salles/${jeu}`)).val || {}; }
 
-// Le creeLe texte (rangé après les nombres) échappe au lot trié : les règles
-// imposent un nombre, seul un administrateur peut en écrire un — accepté.
-test('purger : efface vieille et sans creeLe ; garde jeune, 23 h 59 et le primitif', async () => {
+// Relues une par une, les salles à creeLe texte sont effacées aussi : 3 par
+// jeu (vieille, sans creeLe, creeLe texte), 6 en tout.
+test('purger : efface vieille, sans creeLe et creeLe texte ; garde jeune, 23 h 59 et le primitif', async () => {
   const { purger } = await import(pathToFileURL(SCRIPT).href);
   const { maintenant, plan } = await semer();
   const journal = [];
   const n = await purger({ base: 'http://' + EMU, ns: NS, jeton: 'owner', maintenant, journal: (l) => journal.push(l) });
-  assert.strictEqual(n, 4, journal.join('\n'));
+  assert.strictEqual(n, 6, journal.join('\n'));
   for (const [jeu, p] of Object.entries(plan)) {
     const reste = await etat(jeu);
-    for (const k of ['vieille', 'sans']) assert.ok(!(p[k] in reste), `${jeu} : ${k} non effacée`);
-    for (const k of ['limite', 'jeune', 'primitif', 'texte']) assert.ok(p[k] in reste, `${jeu} : ${k} effacée à tort`);
+    for (const k of ['vieille', 'sans', 'texte']) assert.ok(!(p[k] in reste), `${jeu} : ${k} non effacée`);
+    for (const k of ['limite', 'jeune', 'primitif']) assert.ok(p[k] in reste, `${jeu} : ${k} effacée à tort`);
   }
   // Second passage : plus rien à effacer.
   assert.strictEqual(await purger({ base: 'http://' + EMU, ns: NS, jeton: 'owner', maintenant, journal: () => {} }), 0);
@@ -80,62 +81,51 @@ function espion() {
   return { urls, corps, f };
 }
 
-test('purger : les jeunes salles ne sont pas téléchargées quand l’index est là', async () => {
+// F3 : une vieille salle gonflée (journal plein) ne passe jamais dans une
+// réponse — seulement des clés (shallow) et des creeLe.
+test('purger : le contenu d’une salle n’est jamais téléchargé', async () => {
   const { purger } = await import(pathToFileURL(SCRIPT).href);
   const { maintenant, plan } = await semer();
+  const gonflee = { ...salleV2('echecs', maintenant - 25 * H), s1: { j: { 0: { a: 'MARQUEUR-CONTENU', t: 1 } } } };
+  const g = code();
+  const r = await poser(`salles/echecs/${g}`, gonflee, 'owner');
+  assert.ok(r.ok, 'préparation : ' + JSON.stringify(r.val));
   const { urls, corps, f } = espion();
   const n = await purger({ base: 'http://' + EMU, ns: NS, jeton: 'owner', maintenant, journal: () => {}, fetch: f });
-  assert.strictEqual(n, 4);
-  // Par jeu : un GET trié, un PATCH — ni shallow, ni lecture salle par salle.
-  assert.strictEqual(urls.length, 4, urls.join('\n'));
-  assert.ok(urls.every((u) => !/shallow|\/creeLe\.json/.test(u)), urls.join('\n'));
-  for (const p of Object.values(plan)) {
-    for (const c of corps) assert.ok(!c.includes(p.jeune) && !c.includes(p.limite), 'une jeune a été téléchargée');
+  assert.strictEqual(n, 7);
+  for (const u of urls.filter((x) => x.startsWith('GET '))) {
+    assert.ok(/[?&]shallow=true/.test(u) || /\/creeLe\.json/.test(u), 'lecture de contenu : ' + u);
+    assert.ok(!/orderBy/.test(u), 'lecture triée : ' + u);
   }
+  for (const c of corps) {
+    assert.ok(!c.includes('MARQUEUR-CONTENU'), 'le journal a été téléchargé');
+    // Le shallow d'une salle sans creeLe rend ses clés (joueurs: true…) ;
+    // une salle téléchargée rendrait aussi leur contenu (pseudo, siege).
+    assert.ok(!c.includes('"pseudo"') && !c.includes('"hote"'), 'une salle a été téléchargée');
+  }
+  assert.ok(!(g in await etat('echecs')), 'la salle gonflée est effacée');
+  assert.ok(plan.echecs.jeune in await etat('echecs'), 'la jeune est gardée');
   await vider();
 });
 
-test('purger : lot trié plafonné, la suite au passage suivant', async () => {
+test('purger : relecture plafonnée par passage, tirée au hasard', async () => {
   const { purger } = await import(pathToFileURL(SCRIPT).href);
-  const { maintenant } = await semer();
+  const { maintenant, plan } = await semer();
   const journal = [];
-  // Plafond de 2 : par jeu, le lot rend 2 des 3 premières (sans, primitif, vieille).
+  // Plafond de 2 : 6 codes par jeu à relire (le primitif compris), 2 seulement par passage.
   const n1 = await purger({ base: 'http://' + EMU, ns: NS, jeton: 'owner', maintenant, journal: (l) => journal.push(l), plafond: 2 });
-  assert.ok(journal.some((l) => /plafond de 2 salles atteint/.test(l)), journal.join('\n'));
-  assert.ok(n1 <= 4, `plafond dépassé : ${n1}`);
+  assert.ok(journal.some((l) => /restantes au passage suivant/.test(l)), journal.join('\n'));
+  assert.ok(n1 <= 4, `plafond dépassé : ${n1} effacées en un passage (2 lectures par jeu au plus)`);
+  // Les codes relus sont tirés au hasard : les jeunes, gardées, ne bloquent
+  // pas indéfiniment les mêmes places du plafond.
   let total = n1;
-  for (let i = 0; i < 5 && total < 4; i++) total += await purger({ base: 'http://' + EMU, ns: NS, jeton: 'owner', maintenant, journal: () => {}, plafond: 2 });
-  assert.strictEqual(total, 4, 'au fil des passages, les 4 périmées sont effacées');
-  await vider();
-});
-
-test('purger sans index : repli salle par salle, plafonné par passage', async () => {
-  const { purger } = await import(pathToFileURL(SCRIPT).href);
-  const sansIndex = reglesDuDepot();
-  delete sansIndex.rules.salles.$jeu['.indexOn'];
-  await poserRegles(sansIndex);
-  try {
-    const { maintenant, plan } = await semer();
-    const journal = [];
-    // Plafond de 2 : 5 salles-objets par jeu à relire, 2 seulement par passage.
-    // Relues une par une, les salles à creeLe texte sont effacées aussi (6).
-    const n1 = await purger({ base: 'http://' + EMU, ns: NS, jeton: 'owner', maintenant, journal: (l) => journal.push(l), plafond: 2 });
-    assert.ok(journal.some((l) => /index creeLe absent/.test(l)), journal.join('\n'));
-    assert.ok(journal.some((l) => /restantes au passage suivant/.test(l)), journal.join('\n'));
-    assert.ok(n1 <= 4, `plafond dépassé : ${n1} effacées en un passage (2 lectures par jeu au plus)`);
-    // Les codes relus sont tirés au hasard : les jeunes, gardées, ne bloquent
-    // pas indéfiniment les mêmes places du plafond.
-    let total = n1;
-    for (let i = 0; i < 60 && total < 6; i++) total += await purger({ base: 'http://' + EMU, ns: NS, jeton: 'owner', maintenant, journal: () => {}, plafond: 2 });
-    assert.strictEqual(total, 6, 'au fil des passages, les 6 périmées sont effacées');
-    for (const [jeu, p] of Object.entries(plan)) {
-      const reste = await etat(jeu);
-      for (const k of ['limite', 'jeune', 'primitif']) assert.ok(p[k] in reste, `${jeu} : ${k} effacée à tort`);
-    }
-  } finally {
-    await poserRegles(reglesDuDepot());
-    await vider();
+  for (let i = 0; i < 60 && total < 6; i++) total += await purger({ base: 'http://' + EMU, ns: NS, jeton: 'owner', maintenant, journal: () => {}, plafond: 2 });
+  assert.strictEqual(total, 6, 'au fil des passages, les 6 périmées sont effacées');
+  for (const [jeu, p] of Object.entries(plan)) {
+    const reste = await etat(jeu);
+    for (const k of ['limite', 'jeune', 'primitif']) assert.ok(p[k] in reste, `${jeu} : ${k} effacée à tort`);
   }
+  await vider();
 });
 
 test('le script en ligne de commande : « purge : N salle(s) effacée(s) », code 0', async () => {
@@ -145,7 +135,7 @@ test('le script en ligne de commande : « purge : N salle(s) effacée(s) », cod
     env: { ...process.env, SALLES_BASE_URL: 'http://' + EMU, SALLES_NS: NS, SALLES_JETON: 'owner', FIREBASE_SERVICE_ACCOUNT: '' },
   });
   assert.strictEqual(r.status, 0, r.stdout + r.stderr);
-  assert.match(r.stdout, /^purge : 4 salle\(s\) effacée\(s\)$/m);
+  assert.match(r.stdout, /^purge : 6 salle\(s\) effacée\(s\)$/m);
   await vider();
 });
 

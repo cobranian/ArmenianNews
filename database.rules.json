@@ -7,7 +7,7 @@
         ".indexOn": ["creeLe"],
         "$code": {
           ".read": "auth != null",
-          ".write": "auth != null && newData.child('v').val() === 2 && (!data.exists() || data.child('creeLe').val() < (now - 86400000) && newData.child('creeLe').val() === now && newData.child('siege1').val() === auth.uid && !newData.child('siege2').exists() && !newData.child('s2').exists() && !newData.child('s1').child('j').exists() && (!data.child('siege1').isString() || data.child('siege1').val() === auth.uid || !newData.child('joueurs').child(data.child('siege1').val()).exists()) && (!data.child('siege2').isString() || !newData.child('joueurs').child(data.child('siege2').val()).exists()))",
+          ".write": "auth != null && newData.child('v').val() === 2 && (!data.exists() || data.child('creeLe').val() < (now - 86400000)) && newData.child('creeLe').val() === now && newData.child('siege1').val() === auth.uid && !newData.child('siege2').exists() && !newData.child('s2').exists() && !newData.child('s1').child('j').exists() && (!data.child('siege1').isString() || data.child('siege1').val() === auth.uid || !newData.child('joueurs').child(data.child('siege1').val()).exists()) && (!data.child('siege2').isString() || !newData.child('joueurs').child(data.child('siege2').val()).exists())",
           ".validate": "$code.matches(/^[A-HJ-NP-Z2-9]{6}$/) && $jeu.matches(/^(echecs|backgammon)$/) && newData.child('v').val() === 2 && newData.hasChildren(['jeu', 'creeLe', 'siege1', 'joueurs'])",
           "v": {
             ".validate": "newData.val() === 2 && (data.val() === 2 || !data.parent().child('creeLe').exists() || data.parent().child('creeLe').val() < now - 86400000)"
@@ -82,7 +82,7 @@
                 ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100000"
               },
               "liste": {
-                ".validate": "newData.isString() && newData.val().length <= 25000"
+                ".validate": "newData.isString() && newData.val().length <= 2000"
               },
               "$autre": {
                 ".validate": false
@@ -91,9 +91,9 @@
             "j": {
               "$n": {
                 ".write": "auth != null && data.parent().parent().parent().child('v').val() === 2 && data.parent().parent().parent().child('creeLe').val() >= now - 86400000 && data.parent().parent().parent().child('siege1').val() === auth.uid && !data.exists() && newData.exists()",
-                ".validate": "$n.matches(/^(0|[1-9][0-9]{0,4})$/) && newData.hasChildren(['a', 't'])",
+                ".validate": "$n.matches(/^(0|[1-9][0-9]{0,2}|[12][0-9]{3})$/) && newData.hasChildren(['a', 't'])",
                 "a": {
-                  ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 400"
+                  ".validate": "newData.isString() && newData.val().length >= 1 && ($jeu === 'echecs' && newData.val().length <= 16 || $jeu === 'backgammon' && newData.val().length <= 256)"
                 },
                 "t": {
                   ".validate": "newData.val() === now"
@@ -128,7 +128,7 @@
                 ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100000"
               },
               "liste": {
-                ".validate": "newData.isString() && newData.val().length <= 25000"
+                ".validate": "newData.isString() && newData.val().length <= 2000"
               },
               "$autre": {
                 ".validate": false
@@ -137,9 +137,9 @@
             "j": {
               "$n": {
                 ".write": "auth != null && data.parent().parent().parent().child('v').val() === 2 && data.parent().parent().parent().child('creeLe').val() >= now - 86400000 && data.parent().parent().parent().child('siege2').val() === auth.uid && !data.exists() && newData.exists()",
-                ".validate": "$n.matches(/^(0|[1-9][0-9]{0,4})$/) && newData.hasChildren(['a', 't'])",
+                ".validate": "$n.matches(/^(0|[1-9][0-9]{0,2}|[12][0-9]{3})$/) && newData.hasChildren(['a', 't'])",
                 "a": {
-                  ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 400"
+                  ".validate": "newData.isString() && newData.val().length >= 1 && ($jeu === 'echecs' && newData.val().length <= 16 || $jeu === 'backgammon' && newData.val().length <= 256)"
                 },
                 "t": {
                   ".validate": "newData.val() === now"

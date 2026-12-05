@@ -105,50 +105,68 @@ test('secret illisible : message générique, rien de l’entrée au log, code 1
   }
 })
 
-// purger() contre une fausse base (fetch injecté) : même un serveur qui
-// rendrait à tort une jeune dans le lot trié (réponse mal formée, endAt mal
-// lu) ne la fait jamais effacer — sallesPerimees refiltre. Un lot sans
-// périmée ne coûte aucun PATCH, et le PATCH vise exactement salles/<jeu>.json.
-function fausseBase(lots) {
+// purger() contre une fausse base (fetch injecté), qui répond comme l'API REST :
+// shallow d'un jeu → { code: true } ; <code>/creeLe → le nombre ; shallow d'une
+// salle → ses clés. Revue de sécurité du 5 déc. 2026 (F3) : le CONTENU d'une
+// salle n'est jamais demandé — n'importe quel visiteur anonyme le remplit, et
+// l'ancienne lecture triée rendait les vieilles salles entières, si bien que
+// quelques salles gonflées faisaient échouer chaque passage. Un jeu en échec
+// n'empêche plus l'autre d'être purgé. Un lot sans périmée ne coûte aucun PATCH,
+// et le PATCH vise exactement salles/<jeu>.json.
+function fausseBase(lots, { enPanne = [] } = {}) {
   const appels = []
   const f = async (url, init = {}) => {
     const u = new URL(url)
     const methode = init.method ?? 'GET'
     appels.push({ methode, chemin: u.pathname, requete: u.searchParams, corps: init.body ? JSON.parse(init.body) : undefined })
-    const jeu = u.pathname.match(/^\/salles\/(\w+)\.json$/)?.[1]
-    const corps = methode === 'GET' ? (lots[jeu] ?? null) : {}
+    const [, jeu, code, champ] = u.pathname.match(/^\/salles\/(\w+?)(?:\/(\w+?))?(?:\/(\w+))?\.json$/) ?? []
+    if (enPanne.includes(jeu)) return new Response('panne', { status: 503 })
+    if (methode !== 'GET') return new Response('{}', { status: 200 })
+    const salles = lots[jeu] ?? {}
+    const shallow = u.searchParams.get('shallow') === 'true'
+    let corps
+    if (!code) corps = shallow ? Object.fromEntries(Object.keys(salles).map((k) => [k, true])) : salles
+    else if (champ) corps = salles[code]?.[champ] ?? null
+    else {
+      const s = salles[code] ?? null
+      corps = shallow && s && typeof s === 'object' ? Object.fromEntries(Object.keys(s).map((k) => [k, true])) : s
+    }
     return new Response(JSON.stringify(corps), { status: 200 })
   }
   return { appels, f }
 }
 
-test('purger : une jeune rendue à tort par la base n’est jamais dans le PATCH', async () => {
+// Aucune lecture ne rend le contenu d'une salle : seulement des listes de
+// clés (shallow) et des creeLe.
+function sansContenu(appels) {
+  for (const a of appels.filter((x) => x.methode === 'GET')) {
+    const ok = a.requete.get('shallow') === 'true' || /\/creeLe\.json$/.test(a.chemin)
+    assert.ok(ok, `contenu téléchargé : ${a.chemin}?${a.requete}`)
+    assert.equal(a.requete.get('orderBy'), null)
+  }
+}
+
+test('purger : vieilles et sans creeLe effacées, jeunes gardées, contenu jamais lu', async () => {
   const { purger } = await import('../scripts/salles-purge.mjs')
   const lots = {
     echecs: {
-      VIEIL1: { creeLe: MAINTENANT - 30 * H },
+      VIEIL1: { creeLe: MAINTENANT - 30 * H, s1: { j: { 0: { a: 'x'.repeat(16), t: 1 } } } },
       SANSCR: { jeu: 'echecs' },
-      JEUNE1: { creeLe: MAINTENANT - (23 * H + 59 * M) }, // 23 h 59 : hors de endAt, rendue à tort
+      JEUNE1: { creeLe: MAINTENANT - (23 * H + 59 * M) },
       JEUNE2: { creeLe: MAINTENANT - H },
+      PRIMIT: 'pas une salle',
     },
     backgammon: { VIEIL2: { creeLe: MAINTENANT - 25 * H } },
   }
   const { appels, f } = fausseBase(lots)
   const n = await purger({ base: 'https://exemple.test', jeton: 'x', maintenant: MAINTENANT, journal: () => {}, fetch: f })
   assert.equal(n, 3)
-  const gets = appels.filter((a) => a.methode === 'GET')
-  assert.equal(gets.length, 2, 'un GET trié par jeu, ni shallow ni lecture salle par salle')
-  for (const g of gets) {
-    assert.equal(g.requete.get('orderBy'), '"creeLe"')
-    assert.equal(g.requete.get('endAt'), String(MAINTENANT - PEREMPTION_MS))
-    assert.equal(g.requete.get('limitToFirst'), '500')
-    assert.equal(g.requete.get('startAt'), null)
-  }
+  sansContenu(appels)
   const patchs = appels.filter((a) => a.methode === 'PATCH')
   assert.deepEqual(patchs.map((p) => p.chemin), ['/salles/echecs.json', '/salles/backgammon.json'])
-  assert.deepEqual(patchs[0].corps, { VIEIL1: null, SANSCR: null })
+  assert.deepEqual(Object.keys(patchs[0].corps).sort(), ['SANSCR', 'VIEIL1'])
   assert.deepEqual(patchs[1].corps, { VIEIL2: null })
-  for (const p of patchs) assert.ok(!('JEUNE1' in p.corps) && !('JEUNE2' in p.corps))
+  for (const p of patchs) assert.ok(!('JEUNE1' in p.corps) && !('JEUNE2' in p.corps) && !('PRIMIT' in p.corps))
 })
 
 test('purger : rien à effacer, aucun PATCH', async () => {
@@ -160,10 +178,40 @@ test('purger : rien à effacer, aucun PATCH', async () => {
   }
 })
 
-test('purger : lot plein = plafond atteint, signalé au log', async () => {
+test('purger : plafond de relecture, signalé au log, la suite au passage suivant', async () => {
   const { purger } = await import('../scripts/salles-purge.mjs')
-  const { f } = fausseBase({ echecs: { A: { creeLe: 1 }, B: { creeLe: 2 } }, backgammon: {} })
+  const lots = { echecs: { A: { creeLe: 1 }, B: { creeLe: 2 }, C: { creeLe: 3 } }, backgammon: {} }
+  const { appels, f } = fausseBase(lots)
   const journal = []
   assert.equal(await purger({ base: 'https://exemple.test', jeton: 'x', maintenant: MAINTENANT, journal: (l) => journal.push(l), fetch: f, plafond: 2 }), 2)
-  assert.ok(journal.some((l) => /purge\/echecs : plafond de 2 salles atteint/.test(l)), journal.join('\n'))
+  assert.ok(journal.some((l) => /purge\/echecs : 3 salles à relire, 1 restantes au passage suivant/.test(l)), journal.join('\n'))
+  assert.equal(appels.filter((a) => /\/creeLe\.json$/.test(a.chemin)).length, 2)
 })
+
+test('purger : un jeu en panne n’empêche pas l’autre, et l’échec remonte', async () => {
+  const { purger } = await import('../scripts/salles-purge.mjs')
+  const lots = { echecs: { VIEIL1: { creeLe: 1 } }, backgammon: { VIEIL2: { creeLe: 1 } } }
+  const { appels, f } = fausseBase(lots, { enPanne: ['echecs'] })
+  const journal = []
+  await assert.rejects(
+    purger({ base: 'https://exemple.test', jeton: 'secret-x', maintenant: MAINTENANT, journal: (l) => journal.push(l), fetch: f }),
+    (e) => /^echecs : GET \/salles\/echecs\.json : HTTP 503/.test(e.message) && e.total === 1 && !e.message.includes('secret-x'),
+  )
+  const patchs = appels.filter((a) => a.methode === 'PATCH')
+  assert.deepEqual(patchs.map((p) => p.chemin), ['/salles/backgammon.json'])
+  assert.ok(journal.some((l) => /^✗ purge\/echecs : /.test(l)), journal.join('\n'))
+})
+
+test('purger : une lecture de creeLe en échec n’empêche pas d’effacer les périmées déjà vues', async () => {
+  const { purger } = await import('../scripts/salles-purge.mjs')
+  const lots = { echecs: { VIEIL1: { creeLe: 1 }, CASSE1: { creeLe: 2 } }, backgammon: {} }
+  const { appels, f: base } = fausseBase(lots)
+  const f = (url, init) => (/CASSE1\/creeLe/.test(url) ? Promise.resolve(new Response('non', { status: 500 })) : base(url, init))
+  await assert.rejects(
+    purger({ base: 'https://exemple.test', jeton: 'x', maintenant: MAINTENANT, journal: () => {}, fetch: f }),
+    (e) => /^echecs : GET \/salles\/echecs\/CASSE1\/creeLe\.json : HTTP 500/.test(e.message),
+  )
+  const patchs = appels.filter((a) => a.methode === 'PATCH')
+  assert.deepEqual(patchs.map((p) => p.corps), [{ VIEIL1: null }])
+})
+

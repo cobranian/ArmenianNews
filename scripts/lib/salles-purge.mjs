@@ -35,9 +35,9 @@ export function sallesPerimees(salles, maintenant) {
 
 // Une lecture `shallow=true` rend `true` pour chaque enfant — y compris un
 // enfant primitif, mesuré sur l'émulateur ; une autre valeur est écartée par
-// prudence. Ne sert qu'au repli sans index : chaque code (hors `dejaVus`) est
-// relu un par un (scripts/salles-purge.mjs relit alors l'enfant pour écarter
-// un primitif).
+// prudence. Chaque code (hors `dejaVus`) est ensuite relu un par un, creeLe
+// seul (scripts/salles-purge.mjs relit alors l'enfant pour écarter un
+// primitif) : le contenu d'une salle n'est jamais téléchargé.
 export function codesAVerifier(shallow, dejaVus) {
   if (!objet(shallow)) return []
   const vus = new Set(dejaVus)

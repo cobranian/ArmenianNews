@@ -20,7 +20,7 @@
 // dans une URL ni au log.
 import { pathToFileURL } from 'node:url'
 import { parseServiceAccount, jwtAssertion, TOKEN_URL } from './lib/gsc.mjs'
-import { JEUX, SCOPES, BASE_PROD, PEREMPTION_MS, sallesPerimees, codesAVerifier, urlSalles } from './lib/salles-purge.mjs'
+import { JEUX, SCOPES, BASE_PROD, sallesPerimees, codesAVerifier, urlSalles } from './lib/salles-purge.mjs'
 
 const DELAI = 30_000
 
@@ -40,9 +40,10 @@ async function jetonOAuth(sa) {
 }
 
 
-// Au plus PLAFOND salles par jeu et par passage — lues dans le lot trié, ou
-// relues une par une sans index ; le reste attend le passage suivant.
-export const PLAFOND = 500
+// Au plus PLAFOND salles relues par jeu et par passage, tirées au hasard ; le
+// reste attend le passage suivant. PARALLELE lectures de creeLe à la fois.
+export const PLAFOND = 2000
+const PARALLELE = 10
 
 function melanger(t) {
   for (let i = t.length - 1; i > 0; i--) {
@@ -52,18 +53,18 @@ function melanger(t) {
   return t
 }
 
-const sansIndex = (e) => e.statut === 400 && /index/i.test(e.texte ?? '')
-
 // cible : { base, ns? } ; rend le nombre de salles effacées.
 //
-// UNE lecture triée par creeLe par jeu : `endAt=<limite>` rend, dans l'ordre
-// total de la Realtime Database, null (creeLe absent) → booléens → nombres ≤
-// limite — les vieilles et celles sans creeLe —, plafonnée à PLAFOND. Les
-// jeunes ne sont JAMAIS téléchargées : l'API REST ne sait pas choisir les
-// champs, et une salle vivante peut peser des Mo. Une salle à creeLe texte ou
-// objet (rangée après les nombres) échappe à cette lecture : les règles
-// imposent un creeLe nombre (heure du serveur), seul un administrateur peut
-// en écrire une. La lecture shallow ne sert qu'au repli SANS index.
+// Le CONTENU d'une salle n'est JAMAIS téléchargé (revue de sécurité du
+// 5 déc. 2026, F3) : n'importe quel visiteur anonyme écrit dans une salle, et
+// l'API REST ne sait pas choisir les champs. L'ancienne lecture triée
+// (`orderBy="creeLe"&endAt=…&limitToFirst=500`) rendait les vieilles salles
+// ENTIÈRES en une réponse : quelques salles gonflées en tête du tri, et chaque
+// passage échouait (délai, taille), pour toujours — rien n'étant effacé, elles
+// restaient les plus vieilles. D'où : la liste des codes (shallow, des clés
+// seulement), puis creeLe seul pour chaque code (un nombre). Et un jeu en
+// échec n'empêche plus l'autre d'être purgé : l'erreur est rapportée à la
+// fin (code 1, « ✗ purge »), après que chaque jeu a eu sa chance.
 export async function purger({
   base = BASE_PROD, ns, jeton, maintenant = Date.now(), journal = console.log,
   fetch: f = globalThis.fetch, plafond = PLAFOND,
@@ -85,55 +86,66 @@ export async function purger({
     return texte ? JSON.parse(texte) : null
   }
   const cible = { base, ns }
-  const limite = maintenant - PEREMPTION_MS
   let total = 0
+  const echecs = []
   for (const jeu of JEUX) {
-    let codes
     try {
-      // 1. Le lot trié (index creeLe des règles). sallesPerimees refiltre :
-      // une jeune qu'un serveur rendrait à tort n'est jamais effacée.
-      const lot = await appel('GET', urlSalles(cible, jeu, { orderBy: '"creeLe"', endAt: String(limite), limitToFirst: String(plafond) }))
-      if (Object.keys(lot ?? {}).length >= plafond) {
-        journal(`· purge/${jeu} : plafond de ${plafond} salles atteint, la suite au passage suivant`)
-      }
-      codes = sallesPerimees(lot, maintenant)
-    } catch (e) {
-      // Règles sans `.indexOn` (pas encore déployées) : la base refuse le tri.
-      if (!sansIndex(e)) throw e
-      journal(`· purge/${jeu} : index creeLe absent des règles en ligne — lecture salle par salle`)
-      codes = await salleParSalle(appel, cible, jeu, maintenant, plafond, journal)
-    }
+      // 1. Les codes périmés, sans rien télécharger d'autre que creeLe. Une
+      // lecture en échec arrête la relecture du jeu (`echec`), mais les codes
+      // déjà reconnus périmés sont effacés d'abord : le passage n'est pas perdu.
+      const { codes, echec } = await salleParSalle(appel, cible, jeu, maintenant, plafond, journal)
 
-    // 2. Un PATCH à null par paquet de 200 codes.
-    for (let i = 0; i < codes.length; i += 200) {
-      const corps = Object.fromEntries(codes.slice(i, i + 200).map((c) => [c, null]))
-      await appel('PATCH', urlSalles(cible, jeu), corps)
+      // 2. Un PATCH à null par paquet de 200 codes.
+      for (let i = 0; i < codes.length; i += 200) {
+        const corps = Object.fromEntries(codes.slice(i, i + 200).map((c) => [c, null]))
+        await appel('PATCH', urlSalles(cible, jeu), corps)
+        total += Math.min(200, codes.length - i)
+      }
+      if (codes.length) journal(`· purge/${jeu} : ${codes.length} salle(s) effacée(s)`)
+      if (echec) throw echec
+    } catch (e) {
+      journal(`✗ purge/${jeu} : ${e.message}`)
+      echecs.push(`${jeu} : ${e.message}`)
     }
-    if (codes.length) journal(`· purge/${jeu} : ${codes.length} salle(s) effacée(s)`)
-    total += codes.length
+  }
+  if (echecs.length) {
+    const e = new Error(echecs.join(' ; '))
+    e.total = total
+    throw e
   }
   return total
 }
 
-// Repli sans index : la liste des codes (shallow), puis creeLe seul pour
-// chacun — tirés au hasard et plafonnés, pour que des jeunes relues à chaque
-// passage ne bloquent pas le reste.
+// La liste des codes (shallow : des clés, jamais le contenu), puis creeLe
+// seul pour chacun — tirés au hasard et plafonnés, pour que des jeunes
+// relues à chaque passage ne bloquent pas le reste. sallesPerimees tranche :
+// une jeune n'est jamais effacée.
 async function salleParSalle(appel, cible, jeu, maintenant, plafond, journal) {
   const shallow = await appel('GET', urlSalles(cible, jeu, { shallow: 'true' }))
   const aVerifier = melanger(codesAVerifier(shallow, []))
   if (aVerifier.length > plafond) {
     journal(`· purge/${jeu} : ${aVerifier.length} salles à relire, ${aVerifier.length - plafond} restantes au passage suivant`)
   }
+  const file = aVerifier.slice(0, plafond)
   const codes = []
-  for (const code of aVerifier.slice(0, plafond)) {
-    const creeLe = await appel('GET', urlSalles(cible, jeu, {}, `${code}/creeLe`))
-    // creeLe vide : salle sans horodatage, ou enfant primitif (que le
-    // shallow du parent rend aussi `true`, mesuré sur l'émulateur) —
-    // le shallow de l'enfant tranche : un objet rend {clé: true}.
-    const salle = creeLe === null ? await appel('GET', urlSalles(cible, jeu, { shallow: 'true' }, code)) : { creeLe }
-    codes.push(...sallesPerimees({ [code]: salle }, maintenant))
+  let echec = null
+  const ouvrier = async () => {
+    while (!echec && file.length) {
+      const code = file.shift()
+      try {
+        const creeLe = await appel('GET', urlSalles(cible, jeu, {}, `${code}/creeLe`))
+        // creeLe vide : salle sans horodatage, ou enfant primitif (que le
+        // shallow du parent rend aussi `true`, mesuré sur l'émulateur) —
+        // le shallow de l'enfant tranche : un objet rend {clé: true}.
+        const salle = creeLe === null ? await appel('GET', urlSalles(cible, jeu, { shallow: 'true' }, code)) : { creeLe }
+        codes.push(...sallesPerimees({ [code]: salle }, maintenant))
+      } catch (e) {
+        echec ??= e
+      }
+    }
   }
-  return codes
+  await Promise.all(Array.from({ length: Math.min(PARALLELE, file.length) }, ouvrier))
+  return { codes, echec }
 }
 
 // Le secret est une clé privée : un JSON.parse en échec citerait un morceau
