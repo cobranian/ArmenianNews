@@ -1613,6 +1613,8 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1267166": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1267166",
     "lang": "hy",
     "source": "armenpress",
@@ -1620,8 +1622,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/02/mg5MchtOmlHNsx92rIG63QsTZMagEtxmvlgNvpWi.webp",
     "rubric": "sports",
     "date": "2026-12-02T08:51:00.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
+    "checkedAt": "2026-12-05T09:30:33.301Z",
+    "hash": "4c1487fbf0a3",
+    "lastCallAt": "2026-12-05T09:30:33.301Z"
   },
   "https://armenpress.am/hy/article/1267168": {
     "url": "https://armenpress.am/hy/article/1267168",
@@ -5024,6 +5027,10 @@
     "lastCallAt": "2026-12-02T10:30:33.351Z"
   },
   "https://news.am/en/news/1078574": {
+    "attempts": 1,
+    "resumes": {
+      "en": "During the 21st session of UNESCO's Intergovernmental Committee in Xiamen, China, on Wednesday, Armenia's \"Tradition of Winemaking in Areni\" and the joint Armenia-Iran nomination \"Vardavar/Tirgān\" were inscribed on the Representative List of the Intangible Cultural Heritage of Humanity. The Ministry of Foreign Affairs stated the winemaking inscription safeguards and promotes Armenian wine culture, while the joint nomination recognizes shared heritage with Iran. These become Armenia's ninth and tenth inscriptions, joining previous entries like Khachkars (2010), Lavash (2014), Kochari (2017), and the joint Pilgrimage to St. Thaddeus (2020)."
+    },
     "url": "https://news.am/en/news/1078574",
     "lang": "en",
     "source": "newsam",
@@ -5031,8 +5038,9 @@
     "image": "https://news.am/storage/media/26/12/02/7QmmCWL0m3VmLaRS.webp",
     "rubric": "culture",
     "date": "2026-12-02T08:57:00.000Z",
-    "checkedAt": "2026-12-02T10:30:33.351Z",
-    "stub": true
+    "checkedAt": "2026-12-05T09:30:33.301Z",
+    "hash": "4d927c37b38e",
+    "lastCallAt": "2026-12-05T09:30:33.301Z"
   },
   "https://news.am/en/news/1078577": {
     "attempts": 1,
@@ -6041,6 +6049,10 @@
     "stub": true
   },
   "https://news.am/hy/news/1078575": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբերի 27-ին ժամը 19:00-ին «Ադանա» համալիրում կկայանա «Իմ քայլը» հիմնադրամի «Հաջողակից՝ սկսնակին» բարեգործական ընթրիքը, որտեղ ներկա կլինի հիմնադրամի գործադիր տնօրեն Աննա Հակոբյանը։ Ծրագրի մեջ ներառված է համերգ, որտեղ կմիասինեն Տաթև Ասատրյանը, Էրիկը, Արկադի Դումիկյանը, Սևակ Ամրոյանը, Սարո Թովմասյանը, Կարեն Բոքսյանը, Արամեն, The Beautified Project-ը և դուդուկահար Կամո Սեյրանյանը։ Ընթրիքի մասնակցության արժեքը 1 միլիոն դրամ է, իսկ ամբողջ եկամուտը կնպաստի ծրագրի շահառուների բիզնեսների ֆինանսավորմանը։ Տոմսերի համար՝ 044 444 113, 044 440 174։"
+    },
     "url": "https://news.am/hy/news/1078575",
     "lang": "hy",
     "source": "newsam",
@@ -6048,8 +6060,9 @@
     "image": "https://news.am/storage/media/26/12/02/9P94OYdW0tZfsNL0.webp",
     "rubric": "economie",
     "date": "2026-12-02T09:01:00.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
+    "checkedAt": "2026-12-05T09:30:33.301Z",
+    "hash": "dc945389b976",
+    "lastCallAt": "2026-12-05T09:30:33.301Z"
   },
   "https://news.am/hy/news/1078577": {
     "attempts": 1,
