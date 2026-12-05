@@ -1,51 +1,58 @@
 {
   "facts": [
     {
-      "eyebrow": "Cappadocia and Armenia",
-      "title": "Refusing the Idols",
-      "text": "At Eriza, Gregory refuses to sacrifice to Anahit and endures twelve tortures inflicted by King Tiridates III.",
+      "eyebrow": "Gregory the Illuminator",
+      "title": "Khor Virap",
+      "text": "Cast into a snake-infested pit, Gregory survived thirteen to fourteen years thanks to bread given by a widow.",
+      "spoken": "Cast into a snake-infested pit, Gregory survived thirteen to fourteen years.",
       "big": false
     },
     {
-      "eyebrow": "Khor Virap",
-      "title": "The Dark Dungeon",
-      "text": "Cast into a pit infested with scorpions and snakes, he miraculously survives thanks to a widow's bread.",
+      "eyebrow": "The Refusal of Anahit",
+      "title": "Twelve Tortures",
+      "text": "Before the pit, he refused pagan sacrifices and endured twelve tortures compared to the trials of the apostles.",
+      "spoken": "Refusing pagan sacrifices, Gregory endured twelve tortures.",
       "big": false
     },
     {
-      "eyebrow": "Royal Healing",
-      "title": "The King Delivered",
-      "text": "Guided by a vision of Princess Khosrovidukht, Oda Amatuni frees Gregory, who cures the sovereign.",
+      "eyebrow": "Healing the King",
+      "title": "A Heavenly Vision",
+      "text": "Struck with madness after the martyrdom of Saint Hripsime, King Tiridates III was healed by Gregory's prayer.",
+      "spoken": "Struck with madness, King Tiridates III was healed by the saint's prayers.",
       "big": false
     },
     {
-      "eyebrow": "First Christian Nation",
+      "eyebrow": "Royal Baptism",
       "title": "301",
-      "text": "Grateful, Tiridates III embraces the faith of Christ and makes Armenia the first Christian state in the world.",
+      "text": "Grateful, Tiridates III embraced the Christian faith, making Armenia the world's first Christian state in 301.",
+      "spoken": "In 301, Armenia preceded all empires and became Christian.",
       "big": true
     },
     {
-      "eyebrow": "Vagharshapat",
+      "eyebrow": "The Descent of the Only Begotten",
       "title": "303",
-      "text": "Following a vision of Christ striking the earth with a golden hammer, Gregory consecrates Etchmiadzin Cathedral.",
+      "text": "Guided by a vision of Christ striking the earth with a golden hammer, Gregory consecrated Etchmiadzin in 303.",
+      "spoken": "In 303, Gregory consecrated Etchmiadzin, born from a vision of Christ.",
       "big": true
     },
     {
-      "eyebrow": "Holy See of Etchmiadzin",
-      "title": "The Holy Right Hand",
-      "text": "The holy relic of the confessor's right arm is used for the blessing of the holy chrism every seven years.",
+      "eyebrow": "Contemplative Solitude",
+      "title": "Mount Sepuh",
+      "text": "Entrusting the Church to his son Aristakes, Gregory retired to the Mane cave until his death around 326 or 331.",
+      "spoken": "Gregory ended his life as a hermit in a cave on Mount Sepuh.",
       "big": false
     },
     {
-      "eyebrow": "Spiritual Beacon",
-      "title": "The Lusavorich",
-      "text": "Having become the first Catholicos of All Armenians, Saint Gregory remains the nation's immortal guide.",
+      "eyebrow": "Sacred Heritage",
+      "title": "The Holy Right Hand",
+      "text": "Symbol of the Catholicate, the relic of his right arm is still used to bless the holy chrism every seven years.",
+      "spoken": "His Holy Right Hand is used for the blessing of the holy chrism every seven years.",
       "big": false
     }
   ],
   "outroTitle": "Gregory the Illuminator",
-  "ytTitle": "Gregory the Illuminator, the Apostle Who Led Armenia to Baptism in 301",
-  "ytLead": "Cast into the pit of Khor Virap then freed to heal King Tiridates III, Saint Gregory is the founding father of the Armenian Church. In 301, his actions made Armenia the first nation to officially embrace Christianity.",
-  "sourceHash": "e378d8f75e8b03f6d58f1c8bf04316d5f1d6e8b531b199ab5cc13b9c55929111",
+  "ytTitle": "How Gregory the Illuminator Converted Armenia in 301",
+  "ytLead": "Cast into the pit of Khor Virap, Gregory the Illuminator survived before healing King Tiridates III and leading Armenia to its historic baptism in 301. As the first Catholicos of All Armenians, he then founded the holy mother cathedral of Etchmiadzin.",
+  "sourceHash": "fc6cb938644852ce7382ab39da9abeaf0c7eaf8415dbe389ae85aa2e80656d95",
   "model": "gemini-flash-latest"
 }

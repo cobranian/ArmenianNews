@@ -1,51 +1,58 @@
 {
   "facts": [
     {
-      "eyebrow": "Nor Nakhichevan · 1880",
-      "title": "Martiros Sergeevič Sar'jan",
-      "text": "Nato sulle rive del Don, si impone come il padre indiscusso della pittura armena moderna.",
+      "eyebrow": "Martiros Sar'jan · 1928",
+      "title": "15 marzo 1928",
+      "text": "Il 15 marzo 1928 la nave Phrygie prende fuoco: trentacinque dipinti di Sar'jan portati da Parigi vanno distrutti.",
+      "spoken": "Nel 1928 la nave Phrygie brucia con trentacinque dipinti di Sar'jan.",
+      "big": true
+    },
+    {
+      "eyebrow": "Terra ancestrale · 1901",
+      "title": "La rivelazione",
+      "text": "Il suo primo viaggio in Armenia nel 1901 segna una rivelazione e ispira il ciclo simbolista Fiabe e sogni.",
+      "spoken": "Nel 1901 il suo primo viaggio in Armenia ispira il ciclo Fiabe e sogni.",
       "big": false
     },
     {
-      "eyebrow": "Primo viaggio",
-      "title": "1901",
-      "text": "Il suo primo viaggio in Armenia gli rivela la bellezza luminosa della sua terra ancestrale.",
-      "big": true
-    },
-    {
-      "eyebrow": "Soccorso ai profughi",
-      "title": "1915",
-      "text": "A Echmiadzin, soccorre i superstiti del genocidio al fianco di Hovhannes Tumanyan.",
-      "big": true
+      "eyebrow": "Echmiadzin · 1915",
+      "title": "Al capezzale del popolo",
+      "text": "Di fronte al genocidio nel 1915, soccorre i profughi con Tumanyan prima di essere portato a Tiflis.",
+      "spoken": "Nel 1915 soccorre a Echmiadzin i profughi del genocidio.",
+      "big": false
     },
     {
       "eyebrow": "Erevan · 1921",
-      "title": "Costruttore di istituzioni",
-      "text": "Stabilitosi a Erevan, concepisce con Hakob Kodjoyan lo stemma dell'Armenia sovietica.",
+      "title": "Lo stemma",
+      "text": "Stabilitosi a Erevan nel 1921, disegna con Hakob Kodjoyan lo stemma dell'Armenia sovietica.",
+      "spoken": "A Erevan nel 1921 crea lo stemma della repubblica con Hakob Kodjoyan.",
       "big": false
     },
     {
-      "eyebrow": "Galleria Gérard · 1928",
-      "title": "Il dramma della Phrygie",
-      "text": "La nave che trasporta le sue tele prende fuoco, distruggendo gran parte delle opere parigine.",
-      "big": false
+      "eyebrow": "Purghe staliniane · 1937",
+      "title": "1937",
+      "text": "Nel 1937 il NKVD brucia undici ritratti di Sar'jan; solo quello di Yeghishe Charents viene salvato.",
+      "spoken": "Nel 1937 il NKVD brucia undici suoi ritratti, salvando solo Charents.",
+      "big": true
     },
     {
-      "eyebrow": "Elogio di Louis Aragon",
-      "title": "« Pittore della felicità »",
-      "text": "Nel 1960, Aragon elogia il pittore della felicità che rivela al mondo la luce dell'Armenia.",
+      "eyebrow": "Louis Aragon · 1960",
+      "title": "Il pittore della felicità",
+      "text": "Nel 1960 Louis Aragon lo celebra come il pittore della felicità che dona al mondo la luce dell'Armenia.",
+      "spoken": "Nel 1960 Louis Aragon lo celebra come il pittore della luce d'Armenia.",
       "big": false
     },
     {
       "eyebrow": "Pantheon Komitas · 1972",
-      "title": "20.000",
-      "text": "Sepolto accanto a Komitas, la sua effigie compare a Erevan sulla banconota da 20.000 dram.",
-      "big": true
+      "title": "Il riposo del maestro",
+      "text": "Morto il 5 maggio 1972 dopo aver creato quasi quattromila opere, riposa a Erevan nel Pantheon Komitas.",
+      "spoken": "Morto nel 1972 dopo quasi quattromila opere, riposa al Pantheon Komitas.",
+      "big": false
     }
   ],
-  "outroTitle": "Martiros Sergeevič Sar'jan",
-  "ytTitle": "Martiros Sergeevič Sar'jan, il maestro che dipinse l’anima e la luce dell’Armenia",
-  "ytLead": "Padre della pittura armena moderna, Martiros Sergeevič Sar'jan ha catturato la luce della sua terra ancestrale. Figura cardine a Erevan, la sua opera luminosa riposa nel Pantheon dei giganti.",
-  "sourceHash": "fcfbf8d46e91efa71431d4ed5a8b68638caf659eb6ab597f7f4cb0688ff27e74",
+  "outroTitle": "Martiros Sar'jan",
+  "ytTitle": "Martiros Sar'jan, il maestro che dipinse l'anima e la luce d'Armenia",
+  "ytLead": "Padre della pittura armena moderna, Martiros Sar'jan ha consacrato la vita a cantare la sua terra ancestrale. Di fronte ai drammi del suo tempo, ha guidato la rinascita di Erevan con quasi quattromila opere.",
+  "sourceHash": "de90c6497c57aeb14050d29a8c3de08704fce430512d8ffc013985b969975503",
   "model": "gemini-flash-latest"
 }

@@ -1,51 +1,58 @@
 {
   "facts": [
     {
-      "eyebrow": "Nor-Najicheván · 1880",
-      "title": "Martirós Sarián",
-      "text": "Nacido a orillas del Don, se consolidó como el padre indiscutible de la pintura armenia moderna.",
+      "eyebrow": "Martirós Sarián · 1928",
+      "title": "15 de marzo de 1928",
+      "text": "El 15 de marzo de 1928, el barco Phrygie ardió: treinta y cinco cuadros de Sarián traídos de París fueron destruidos.",
+      "spoken": "En 1928, el barco Phrygie arde y treinta y cinco cuadros de Sarián se queman.",
+      "big": true
+    },
+    {
+      "eyebrow": "Tierra ancestral · 1901",
+      "title": "La revelación",
+      "text": "Su primer viaje a Armenia en 1901 transformó su mirada y dio origen al ciclo simbolista Cuentos y sueños.",
+      "spoken": "En 1901, su primer viaje a Armenia inspira su ciclo Cuentos y sueños.",
       "big": false
     },
     {
-      "eyebrow": "Primer viaje",
-      "title": "1901",
-      "text": "Su primer viaje a Armenia le reveló la belleza luminosa de su tierra histórica.",
-      "big": true
-    },
-    {
-      "eyebrow": "Socorro a los refugiados",
-      "title": "1915",
-      "text": "En Echmiadzín, socorrió a los sobrevivientes del genocidio junto a Hovhannés Tumanián.",
-      "big": true
+      "eyebrow": "Echmiadzín · 1915",
+      "title": "Junto a su pueblo",
+      "text": "Ante el genocidio en 1915, socorrió a refugiados con Tumanián antes de ser evacuado a un hospital de Tiflis.",
+      "spoken": "Ante el genocidio en 1915, socorre a los refugiados en Echmiadzín.",
+      "big": false
     },
     {
       "eyebrow": "Ereván · 1921",
-      "title": "Constructor de instituciones",
-      "text": "Establecido en Ereván, diseñó con Hakob Kodyoyán el escudo de armas de la Armenia soviética.",
+      "title": "El escudo",
+      "text": "Establecido en Ereván en 1921, diseñó junto a Hakob Kodyoyán el escudo de armas de la Armenia soviética.",
+      "spoken": "Establecido en Ereván en 1921, diseña su escudo con Hakob Kodyoyán.",
       "big": false
     },
     {
-      "eyebrow": "Galería Gérard · 1928",
-      "title": "El drama del Phrygie",
-      "text": "El barco que transportaba sus pinturas se incendió y destruyó gran parte de su producción parisina.",
-      "big": false
+      "eyebrow": "Purgas estalinistas · 1937",
+      "title": "1937",
+      "text": "En 1937, el NKVD quemó once retratos pintados por Sarián; solo el de Yegishe Charents se salvó en secreto.",
+      "spoken": "En 1937, el NKVD quema once de sus retratos, salvo el de Charents.",
+      "big": true
     },
     {
-      "eyebrow": "Elogio de Louis Aragon",
-      "title": "«Pintor de la felicidad»",
-      "text": "En 1960, Aragon celebró al pintor de la felicidad cuyos lienzos revelan al mundo la luz de Armenia.",
+      "eyebrow": "Louis Aragon · 1960",
+      "title": "El pintor de la felicidad",
+      "text": "En 1960, Louis Aragon lo reconoció como el pintor de la felicidad que lleva al mundo la luz de Armenia.",
+      "spoken": "En 1960, Louis Aragon celebra en él al pintor de la luz de Armenia.",
       "big": false
     },
     {
       "eyebrow": "Panteón de Komitas · 1972",
-      "title": "20 000",
-      "text": "Sepultado junto a Komitas, su efigie está grabada en Ereván en el billete de 20 000 drams.",
-      "big": true
+      "title": "El reposo del maestro",
+      "text": "Fallecido el 5 de mayo de 1972 tras crear cerca de cuatro mil obras, fue sepultado en el Panteón de Komitas.",
+      "spoken": "Muerto en 1972 tras cerca de cuatro mil obras, descansa en el Panteón de Komitas.",
+      "big": false
     }
   ],
   "outroTitle": "Martirós Sarián",
   "ytTitle": "Martirós Sarián, el maestro que pintó el alma y la luz de Armenia",
-  "ytLead": "Padre de la pintura armenia moderna, Martirós Sarián plasmó la luz de su tierra ancestral. Constructor cultural en Ereván, su obra luminosa permanece en el panteón de los gigantes.",
-  "sourceHash": "fcfbf8d46e91efa71431d4ed5a8b68638caf659eb6ab597f7f4cb0688ff27e74",
+  "ytLead": "Padre de la pintura armenia moderna, Martirós Sarián dedicó su vida a enaltecer su tierra ancestral. Frente a las tragedias de su siglo, forjó el renacimiento cultural de Ereván a través de cerca de cuatro mil obras.",
+  "sourceHash": "de90c6497c57aeb14050d29a8c3de08704fce430512d8ffc013985b969975503",
   "model": "gemini-flash-latest"
 }

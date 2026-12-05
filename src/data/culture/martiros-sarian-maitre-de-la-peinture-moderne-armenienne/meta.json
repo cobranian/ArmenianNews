@@ -62,6 +62,17 @@
   ],
   "candidates": [
     {
+      "file": "File:Martiros Sarian.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Martiros_Sarian.jpg/1920px-Martiros_Sarian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2678,
+      "height": 3722,
+      "mime": "image/jpeg",
+      "author": "Sophie Sarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Martiros_Sarian.jpg"
+    },
+    {
       "file": "File:Martiros Saryan, Armenian Woman with a Saz, 1915.jpg",
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Martiros_Saryan%2C_Armenian_Woman_with_a_Saz%2C_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "width": 1024,
@@ -82,6 +93,35 @@
       "license": "Public domain",
       "licenseUrl": null,
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Martiros_Saryan,_Armenian_Woman,_Playing_Tar,_1915.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Martiros Sarian.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Martiros_Sarian.jpg/1920px-Martiros_Sarian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1668,
+    "mime": "image/jpeg",
+    "author": "Sophie Sarian",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Martiros_Sarian.jpg",
+    "focusY": 0.42
+  },
+  "agendaEvent": null,
+  "overlap": 0.039,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Martiros Saryan, Armenian Woman with a Saz, 1915.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Martiros_Saryan%2C_Armenian_Woman_with_a_Saz%2C_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 754,
+      "mime": "image/jpeg",
+      "author": "Martiros Saryan",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Martiros_Saryan,_Armenian_Woman_with_a_Saz,_1915.jpg"
     },
     {
       "file": "File:Saryan Khachaturian, 1944.jpg",
@@ -93,21 +133,50 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Saryan_Khachaturian,_1944.jpg"
+    },
+    {
+      "file": "File:1946-1949-Saryan-Haykanush Danielyan.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1946-1949-Saryan-Haykanush_Danielyan.jpg/1920px-1946-1949-Saryan-Haykanush_Danielyan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2400,
+      "height": 1792,
+      "mime": "image/jpeg",
+      "author": "Jakob Khalip",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:1946-1949-Saryan-Haykanush_Danielyan.jpg"
+    },
+    {
+      "file": "File:1945t., Ara Sargsyan, MartirosSaryan, H. Danielyan, S. Martirosyan, Avetiq Isahakyan Vagharsh Vaxarshyan.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/1945t.%2C_Ara_Sargsyan%2C_MartirosSaryan%2C_H._Danielyan%2C_S._Martirosyan%2C_Avetiq_Isahakyan_Vagharsh_Vaxarshyan.jpg/1920px-1945t.%2C_Ara_Sargsyan%2C_MartirosSaryan%2C_H._Danielyan%2C_S._Martirosyan%2C_Avetiq_Isahakyan_Vagharsh_Vaxarshyan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2632,
+      "height": 1936,
+      "mime": "image/jpeg",
+      "author": "Anna Gohar Sargsyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:1945t.,_Ara_Sargsyan,_MartirosSaryan,_H._Danielyan,_S._Martirosyan,_Avetiq_Isahakyan_Vagharsh_Vaxarshyan.jpg"
+    },
+    {
+      "file": "File:1973 CPA 4263.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/1973_CPA_4263.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 900,
+      "height": 1246,
+      "mime": "image/jpeg",
+      "author": "USSR Post",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:1973_CPA_4263.jpg"
+    },
+    {
+      "file": "File:1980 CPA 5063.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/1980_CPA_5063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1767,
+      "height": 896,
+      "mime": "image/jpeg",
+      "author": "USSR stamp",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:1980_CPA_5063.jpg"
     }
-  ],
-  "imageChoice": 0,
-  "image": {
-    "file": "File:Martiros Saryan, Armenian Woman with a Saz, 1915.jpg",
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Martiros_Saryan%2C_Armenian_Woman_with_a_Saz%2C_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "width": 1024,
-    "height": 754,
-    "mime": "image/jpeg",
-    "author": "Martiros Saryan",
-    "license": "Public domain",
-    "licenseUrl": null,
-    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Martiros_Saryan,_Armenian_Woman_with_a_Saz,_1915.jpg"
-  },
-  "agendaEvent": null,
-  "overlap": 0.039,
-  "model": "gemini-flash-latest"
+  ]
 }
