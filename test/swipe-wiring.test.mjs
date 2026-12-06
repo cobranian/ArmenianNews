@@ -48,3 +48,26 @@ test('la scène laisse le défilement vertical au navigateur, et lui seul', () =
   assert.ok(rule, '.lb__stage introuvable')
   assert.match(rule[0], /touch-action: pan-y/)
 })
+
+// Relecture du 7 déc. 2026.
+test('un bouton de souris relâché hors de la scène termine le geste', () => {
+  const move = lightbox.match(/const onPointerMove = [\s\S]*?\n {2}\}\n/)
+  assert.ok(move, 'onPointerMove introuvable')
+  assert.match(move[0], /e\.buttons/)
+})
+
+test("le clic avalé ne survit pas au geste (sinon il mange l'Entrée suivante)", () => {
+  const end = lightbox.match(/const onPointerEnd = [\s\S]*?\n {2}\}\n/)
+  assert.ok(end, 'onPointerEnd introuvable')
+  assert.match(end[0], /after\(\d+, \(\) => \{?\s*swallow\.current = false/)
+})
+
+test("un toucher pendant l'animation est avalé (pas de zoom qui clignote)", () => {
+  const down = lightbox.match(/const onPointerDown = [\s\S]*?\n {2}\}\n/)
+  assert.ok(down, 'onPointerDown introuvable')
+  assert.match(down[0], /busy\.current\) \{?\s*swallow\.current = true/)
+})
+
+test("l'image entrante ne montre jamais l'ancienne (un <img> neuf par item)", () => {
+  assert.match(lightbox, /<img className="lb__img" key=\{cur\}/)
+})

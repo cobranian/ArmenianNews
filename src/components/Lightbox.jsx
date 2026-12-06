@@ -119,14 +119,31 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
   }
 
   const onPointerDown = (e) => {
+    // Pendant une animation, le toucher est avalé : son clic ouvrirait le
+    // zoom que go() refermerait aussitôt.
+    if (busy.current) {
+      swallow.current = true
+      return
+    }
     swallow.current = false
-    if (n < 2 || busy.current || drag.current) return
+    if (n < 2) return
     if (e.pointerType === 'mouse' && e.button !== 0) return
+    // Un second doigt n'interrompt pas le premier ; un geste resté ouvert par
+    // le MÊME pointeur (bouton relâché hors de la scène) est remplacé.
+    if (drag.current && drag.current.id !== e.pointerId) return
     drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, axis: null, dx: 0 }
   }
   const onPointerMove = (e) => {
     const d = drag.current
     if (!d || e.pointerId !== d.id) return
+    // Bouton relâché hors de la scène (avant le verrou, donc sans capture) :
+    // le pointerup n'est jamais arrivé ici. Sans ce garde, l'image suivrait
+    // la souris survolant la scène, bouton levé.
+    if (e.pointerType === 'mouse' && !(e.buttons & 1)) {
+      drag.current = null
+      if (d.axis === 'x') finishSwipe(0)
+      return
+    }
     const dx = e.clientX - d.x
     if (!d.axis) {
       d.axis = axisLock(dx, e.clientY - d.y)
@@ -143,6 +160,12 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
     setStage(`translateX(${dx}px)`, String(dragOpacity(dx, stageWidth())), 0)
   }
   const onPointerEnd = (e) => {
+    // Le clic d'un geste suit son pointerup de près ; un glissement au doigt
+    // n'en produit souvent aucun. Le drapeau ne doit pas lui survivre : il
+    // avalerait la prochaine activation au clavier (Entrée sur un lien).
+    after(300, () => {
+      swallow.current = false
+    })
     const d = drag.current
     if (!d || e.pointerId !== d.id) return
     drag.current = null
@@ -286,7 +309,7 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
               // l'alt de l'<img> dans le nom accessible.
               aria-label={item.alt ? `${t('lb.zoom')}, ${item.alt}` : t('lb.zoom')}
             >
-              <img className="lb__img" src={item.img} alt={item.alt} draggable={false} />
+              <img className="lb__img" key={cur} src={item.img} alt={item.alt} draggable={false} />
             </button>
           ) : (
             <svg className="lb__motif" viewBox="0 0 100 100" aria-hidden="true">
