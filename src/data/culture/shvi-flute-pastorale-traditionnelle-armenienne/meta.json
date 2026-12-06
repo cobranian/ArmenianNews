@@ -1,0 +1,115 @@
+{
+  "slug": "shvi-flute-pastorale-traditionnelle-armenienne",
+  "qid": "Q1986655",
+  "rubrique": "musique",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Shevi",
+      "url": "https://fr.wikipedia.org/wiki/Shevi",
+      "revision": 166277723,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Shvi",
+      "url": "https://en.wikipedia.org/wiki/Shvi",
+      "revision": 1304535487,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Շվի",
+      "url": "https://hy.wikipedia.org/wiki/%D5%87%D5%BE%D5%AB",
+      "revision": 10211254,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Шви",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B2%D0%B8",
+      "revision": 133810261,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "es",
+      "title": "Shvi",
+      "url": "https://es.wikipedia.org/wiki/Shvi",
+      "revision": 154485389,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Blul-Yerevan1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Blul-Yerevan1.jpg/1920px-Blul-Yerevan1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 4043,
+      "mime": "image/jpeg",
+      "author": "Bertramz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Blul-Yerevan1.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Blul-Yerevan1.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Blul-Yerevan1.jpg/1920px-Blul-Yerevan1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1895,
+    "mime": "image/jpeg",
+    "author": "Bertramz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Blul-Yerevan1.jpg"
+  },
+  "agendaEvent": {
+    "title": "Concert de musique arménienne - Duo Oskia",
+    "url": "https://armenopole.com/concert-de-musique-armenienne-duo-oskia.html",
+    "date": "2026-12-04T20:30",
+    "location": "Île-de-France"
+  },
+  "overlap": 0.001,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Շվիի Երկու Տեսակները.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/%D5%87%D5%BE%D5%AB%D5%AB_%D4%B5%D6%80%D5%AF%D5%B8%D6%82_%D5%8F%D5%A5%D5%BD%D5%A1%D5%AF%D5%B6%D5%A5%D6%80%D5%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 500,
+      "height": 500,
+      "mime": "image/jpeg",
+      "author": "Միքայել Արսենյան",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D5%87%D5%BE%D5%AB%D5%AB_%D4%B5%D6%80%D5%AF%D5%B8%D6%82_%D5%8F%D5%A5%D5%BD%D5%A1%D5%AF%D5%B6%D5%A5%D6%80%D5%A8.jpg"
+    },
+    {
+      "file": "File:Շվիի մատների դրվածքը.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/%D5%87%D5%BE%D5%AB%D5%AB_%D5%B4%D5%A1%D5%BF%D5%B6%D5%A5%D6%80%D5%AB_%D5%A4%D6%80%D5%BE%D5%A1%D5%AE%D6%84%D5%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1077,
+      "height": 1650,
+      "mime": "image/jpeg",
+      "author": "Միքայել Արսենյան",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D5%87%D5%BE%D5%AB%D5%AB_%D5%B4%D5%A1%D5%BF%D5%B6%D5%A5%D6%80%D5%AB_%D5%A4%D6%80%D5%BE%D5%A1%D5%AE%D6%84%D5%A8.jpg"
+    },
+    {
+      "file": "File:Շվին բաժանված.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/%D5%87%D5%BE%D5%AB%D5%B6_%D5%A2%D5%A1%D5%AA%D5%A1%D5%B6%D5%BE%D5%A1%D5%AE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1000,
+      "height": 1800,
+      "mime": "image/jpeg",
+      "author": "Միքայել Արսենյան",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D5%87%D5%BE%D5%AB%D5%B6_%D5%A2%D5%A1%D5%AA%D5%A1%D5%B6%D5%BE%D5%A1%D5%AE.jpg"
+    }
+  ]
+}

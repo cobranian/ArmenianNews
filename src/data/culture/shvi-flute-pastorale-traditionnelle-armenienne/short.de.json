@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Armenische Musik",
+      "title": "Vor dem Duduk",
+      "text": "Vor dem Erlernen von Duduk oder Zurna beginnen die meisten armenischen Musiker zunächst mit der Shvi.",
+      "spoken": "Vor dem Duduk beginnen die meisten Musiker zuerst mit der Shvi.",
+      "big": false
+    },
+    {
+      "eyebrow": "Hirtenflöte",
+      "title": "«Shvvots»",
+      "text": "Ihr Name stammt von der armenischen Wurzel shvvots ab, was Pfeife bedeutet, teils heisst sie Tutak.",
+      "spoken": "Ihr Name leitet sich von shvvots ab, was Pfeife bedeutet.",
+      "big": false
+    },
+    {
+      "eyebrow": "Instrumentenbau",
+      "title": "30 Zentimeter",
+      "text": "Meist aus Aprikosenholz gefertigt, besitzt das etwa 30 Zentimeter lange Instrument acht Tonlöcher.",
+      "spoken": "Aus Aprikosenholz gefertigt, misst sie etwa 30 Zentimeter und hat acht Löcher.",
+      "big": true
+    },
+    {
+      "eyebrow": "Traditionelle Stimmung",
+      "title": "Rotglühendes Metall",
+      "text": "Zum Stimmen der Shvi erweitern die Instrumentenbauer die Löcher vorsichtig mit rotglühendem Metall.",
+      "spoken": "Die Instrumentenbauer erweitern die Löcher mit rotglühendem Metall.",
+      "big": false
+    },
+    {
+      "eyebrow": "Schutzring",
+      "title": "Messing oder Gold",
+      "text": "Ein Metallring schützt das Mundstück vor Rissen, die durch Feuchtigkeit im Holz entstehen könnten.",
+      "spoken": "Ein Ring aus Messing oder Gold schützt das Mundstück vor Feuchtigkeit.",
+      "big": false
+    },
+    {
+      "eyebrow": "Die Tav Shvi",
+      "title": "18 Zoll",
+      "text": "Mit bis zu 18 Zoll ist die Tav Shvi eine Quarte tiefer gestimmt und entfaltet ein intimeres Timbre.",
+      "spoken": "Mit bis zu 18 Zoll ist die Tav Shvi eine Quarte tiefer gestimmt.",
+      "big": true
+    },
+    {
+      "eyebrow": "Klassisches Repertoire",
+      "title": "Virtuoses Konzert",
+      "text": "Abseits der Hirtenweiden widmete Chatschatur Awetissjan dem Instrument ein renommiertes Konzert.",
+      "spoken": "Chatschatur Awetissjan komponierte für sie ein renommiertes Konzert.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Die Shvi",
+  "ytTitle": "Die Shvi: Die armenische Hirtenflöte vor dem Duduk",
+  "ytLead": "Die Shvi ist eine traditionelle armenische Hirtenflöte aus Aprikosenholz. Oft vor dem Duduk erlernt, bewegt sie sich gewandt von Hirtenweisen bis auf die Konzertbühnen.",
+  "sourceHash": "15b5f3008ddbbb845d6997f3b4bd09933717996cecda7c6c6bae09100d88c1e7",
+  "model": "gemini-flash-latest"
+}
