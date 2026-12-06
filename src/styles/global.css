@@ -3807,6 +3807,20 @@ html.js .reveal.is-visible {
   flex-direction: column;
   gap: 18px;
   outline: none;
+  /* Le geste horizontal est à la visionneuse (glissement, Lightbox.jsx), le
+     vertical au navigateur : la fiche défile toujours, résumé déplié. Le
+     pincement reste au navigateur aussi, comme avant le glissement. */
+  touch-action: pan-y pinch-zoom;
+}
+/* Pendant un glissement à la souris : ni sélection de la légende, ni image
+   ou lien tirés à la place du geste. */
+.lb__stage--drag {
+  user-select: none;
+  -webkit-user-select: none;
+}
+.lb__stage a,
+.lb__stage img {
+  -webkit-user-drag: none;
 }
 .lb__frame {
   position: relative;
