@@ -105,6 +105,19 @@ test('secret illisible : message générique, rien de l’entrée au log, code 1
   }
 })
 
+// Surface d'attaque du 6 déc. 2026 (F302) : le jeton OAuth2 du compte de
+// service (admin de toute la base) ne part que vers la production. Une autre
+// adresse sans SALLES_JETON est refusée AVANT tout échange de jeton.
+test('SALLES_BASE_URL hors production sans SALLES_JETON : refus, aucun jeton', () => {
+  const script = fileURLToPath(new URL('../scripts/salles-purge.mjs', import.meta.url))
+  const secret = JSON.stringify({ client_email: 'purge@exemple.iam.gserviceaccount.com', private_key: 'pas-une-vraie-cle' })
+  const env = { ...process.env, FIREBASE_SERVICE_ACCOUNT: secret, SALLES_BASE_URL: 'http://127.0.0.1:1' }
+  delete env.SALLES_JETON
+  const r = spawnSync(process.execPath, [script], { encoding: 'utf8', env })
+  assert.equal(r.status, 1, r.stdout + r.stderr)
+  assert.match(r.stdout + r.stderr, /hors production sans SALLES_JETON/)
+})
+
 // purger() contre une fausse base (fetch injecté), qui répond comme l'API REST :
 // shallow d'un jeu → { code: true } ; <code>/creeLe → le nombre ; shallow d'une
 // salle → ses clés. Revue de sécurité du 5 déc. 2026 (F3) : le CONTENU d'une
