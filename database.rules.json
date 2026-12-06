@@ -64,8 +64,8 @@
           "s1": {
             ".validate": "newData.parent().child('v').val() === 2",
             "etat": {
-              ".write": "auth != null && data.parent().parent().child('v').val() === 2 && data.parent().parent().child('creeLe').val() >= now - 86400000 && data.parent().parent().child('siege1').val() === auth.uid && newData.exists() && (!data.exists() || newData.child('manche').val() === data.child('manche').val() + 1 || newData.child('manche').val() === data.child('manche').val() && (!data.child('pret').exists() || newData.child('pret').val() === data.child('pret').val()) && (!data.child('fin').exists() || newData.child('fin').val() === data.child('fin').val() && newData.child('statut').val() === data.child('statut').val() && newData.child('prog').val() === data.child('prog').val() && newData.child('liste').val() === data.child('liste').val()))",
-              ".validate": "newData.hasChildren(['manche', 'statut', 'prog'])",
+              ".write": "root.child('options').child('etatSieges').val() === true && auth != null && data.parent().parent().child('v').val() === 2 && data.parent().parent().child('creeLe').val() >= now - 86400000 && data.parent().parent().child('siege1').val() === auth.uid && newData.exists() && (!data.exists() || newData.child('manche').val() === data.child('manche').val() + 1 || newData.child('manche').val() === data.child('manche').val() && (!data.child('pret').exists() || newData.child('pret').val() === data.child('pret').val()) && (!data.child('fin').exists() || newData.child('fin').val() === data.child('fin').val() && newData.child('statut').val() === data.child('statut').val() && newData.child('prog').val() === data.child('prog').val() && newData.child('liste').val() === data.child('liste').val()))",
+              ".validate": "root.child('options').child('etatSieges').val() === true && newData.hasChildren(['manche', 'statut', 'prog'])",
               "manche": {
                 ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 9999"
               },
@@ -110,8 +110,8 @@
           "s2": {
             ".validate": "newData.parent().child('v').val() === 2 && newData.parent().child('siege2').exists()",
             "etat": {
-              ".write": "auth != null && data.parent().parent().child('v').val() === 2 && data.parent().parent().child('creeLe').val() >= now - 86400000 && data.parent().parent().child('siege2').val() === auth.uid && newData.exists() && (!data.exists() || newData.child('manche').val() === data.child('manche').val() + 1 || newData.child('manche').val() === data.child('manche').val() && (!data.child('pret').exists() || newData.child('pret').val() === data.child('pret').val()) && (!data.child('fin').exists() || newData.child('fin').val() === data.child('fin').val() && newData.child('statut').val() === data.child('statut').val() && newData.child('prog').val() === data.child('prog').val() && newData.child('liste').val() === data.child('liste').val()))",
-              ".validate": "newData.hasChildren(['manche', 'statut', 'prog'])",
+              ".write": "root.child('options').child('etatSieges').val() === true && auth != null && data.parent().parent().child('v').val() === 2 && data.parent().parent().child('creeLe').val() >= now - 86400000 && data.parent().parent().child('siege2').val() === auth.uid && newData.exists() && (!data.exists() || newData.child('manche').val() === data.child('manche').val() + 1 || newData.child('manche').val() === data.child('manche').val() && (!data.child('pret').exists() || newData.child('pret').val() === data.child('pret').val()) && (!data.child('fin').exists() || newData.child('fin').val() === data.child('fin').val() && newData.child('statut').val() === data.child('statut').val() && newData.child('prog').val() === data.child('prog').val() && newData.child('liste').val() === data.child('liste').val()))",
+              ".validate": "root.child('options').child('etatSieges').val() === true && newData.hasChildren(['manche', 'statut', 'prog'])",
               "manche": {
                 ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 9999"
               },

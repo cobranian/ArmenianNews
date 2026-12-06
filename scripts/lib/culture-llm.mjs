@@ -10,9 +10,30 @@ export const LLM_TIMEOUT_MS = 180000
 // La clé suit le point d'accès : pointé sur OpenRouter (ARTICLES_BASE_URL), le
 // job prend OPENROUTER_API_KEY, le secret que la brève utilise déjà — sinon
 // l'en-tête partirait avec une clé Gemini et OpenRouter répondrait 401.
+//
+// Une clé de fournisseur ne part que vers l'HÔTE de ce fournisseur, comparé
+// au nom d'hôte analysé (jamais à une sous-chaîne de l'URL). Pointé ailleurs
+// (Claude, une passerelle…), aucune clé de fournisseur n'est prise : il faut
+// ARTICLES_API_KEY, sinon l'appel échoue sur « clé API absente » (et le repli
+// OpenRouter prend le relais) au lieu d'envoyer la clé Gemini à un tiers.
+const GEMINI_HOST = 'generativelanguage.googleapis.com'
+const OPENROUTER_HOST = 'openrouter.ai'
+function providerOf(baseUrl) {
+  let host
+  try {
+    host = new URL(baseUrl).hostname.toLowerCase()
+  } catch {
+    return null
+  }
+  if (host === GEMINI_HOST) return 'gemini'
+  if (host === OPENROUTER_HOST || host.endsWith(`.${OPENROUTER_HOST}`)) return 'openrouter'
+  return null
+}
+
 export function llmConfig(env = process.env) {
   const baseUrl = env.ARTICLES_BASE_URL || DEFAULT_BASE_URL
-  const providerKey = /openrouter\.ai/.test(baseUrl) ? env.OPENROUTER_API_KEY : env.GEMINI_API_KEY
+  const provider = providerOf(baseUrl)
+  const providerKey = provider === 'openrouter' ? env.OPENROUTER_API_KEY : provider === 'gemini' ? env.GEMINI_API_KEY : ''
   return {
     baseUrl,
     model: env.ARTICLES_MODEL || DEFAULT_MODEL,
@@ -23,7 +44,7 @@ export function llmConfig(env = process.env) {
 export async function chat({
   messages, baseUrl, model, apiKey, fetchImpl = fetch, timeoutMs = LLM_TIMEOUT_MS, temperature = 0.4,
 }) {
-  if (!apiKey) throw new Error('clé API absente (GEMINI_API_KEY ou ARTICLES_API_KEY)')
+  if (!apiKey) throw new Error('clé API absente (GEMINI_API_KEY ou OPENROUTER_API_KEY selon ARTICLES_BASE_URL, ARTICLES_API_KEY pour tout autre point d’accès)')
   const url = `${baseUrl.replace(/\/+$/, '')}/chat/completions`
   const res = await fetchImpl(url, {
     method: 'POST',

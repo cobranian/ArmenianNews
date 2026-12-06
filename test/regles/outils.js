@@ -79,8 +79,13 @@ async function poserRegles(regles, ns = NS) {
   const r = await rest('PUT', '.settings/rules', { qui: 'owner', corps: regles, ns });
   if (!r.ok) throw new Error('Règles refusées par l\'émulateur : ' + JSON.stringify(r.val));
 }
+// La base vidée, sauf l'option options/etatSieges, posée à true : les nœuds
+// s1/etat et s2/etat, qu'aucun jeu d'Arménie Info n'écrit, sont fermés par
+// défaut (database.rules.json) et ne s'ouvrent qu'avec elle. Ces tests,
+// recopiés de lokolok, éprouvent aussi ces nœuds. Le comportement par défaut,
+// option absente : options.test.js.
 async function vider(ns = NS) {
-  const r = await rest('PUT', '', { qui: 'owner', corps: null, ns });
+  const r = await rest('PUT', '', { qui: 'owner', corps: { options: { etatSieges: true } }, ns });
   if (!r.ok) throw new Error('Impossible de vider la base : ' + JSON.stringify(r.val));
 }
 

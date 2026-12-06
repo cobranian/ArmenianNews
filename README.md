@@ -935,6 +935,16 @@ format d'une action doit le faire passer**, sinon la base refuserait le coup
 en production. App Check et un plafond de salles par uid demanderaient une
 modification des clients (`../lokolok`, `../Games`) : pas encore faits.
 
+**Nœuds `s1/etat` et `s2/etat` fermés** : ce nœud par siège de `salle2.js`
+(`ecrireMien`, `surMien`, `surAmi`, `mien` à la création) sert aux jeux en
+temps réel de lokolok ; ni les échecs ni le backgammon ne l'écrivent ni ne le
+lisent. Les règles le refusent donc, sauf si `options/etatSieges` vaut `true`
+à la racine de la base (console Firebase, ou un compte admin : aucun client ne
+lit ni n'écrit `options`). À poser avant de publier un jeu qui s'en servirait.
+`npm run test:regles` pose l'option pour éprouver ces nœuds
+(`test/regles/outils.js`, `vider`) ; `test/regles/options.test.js` éprouve la
+base sans elle.
+
 ### Le mode ami : effacement des salles (purge horaire)
 
 Les salles **s'effacent d'elles-mêmes** (décision de Nareg, 11 nov. 2026).
