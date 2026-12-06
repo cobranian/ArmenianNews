@@ -1287,7 +1287,7 @@
     "lastCallAt": "2026-12-05T16:30:19.124Z"
   },
   "https://armenpress.am/hy/article/1267518": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1267518",
     "lang": "hy",
@@ -1296,9 +1296,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/05/xABqq8xsYhsm86rWcv8jQ6j340W23EnKyUsHgVuz.webp",
     "rubric": "armenie",
     "date": "2026-12-05T16:23:00.000Z",
-    "checkedAt": "2026-12-06T03:32:35.455Z",
+    "checkedAt": "2026-12-06T04:11:12.202Z",
     "hash": "228e747685e8",
-    "lastCallAt": "2026-12-06T03:32:35.455Z"
+    "lastCallAt": "2026-12-06T04:11:12.202Z"
   },
   "https://armenpress.am/hy/article/1267519": {
     "attempts": 1,
@@ -2086,7 +2086,7 @@
     "lastCallAt": "2026-12-06T01:31:27.744Z"
   },
   "https://hy.armradio.am/archives/774892": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/774892",
     "lang": "hy",
@@ -2095,9 +2095,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/c82dd529e94d2e2648e32342ce0cad3f-768x480.jpg",
     "rubric": "economie",
     "date": "2026-12-05T11:45:00.000Z",
-    "checkedAt": "2026-12-06T03:32:35.455Z",
+    "checkedAt": "2026-12-06T04:11:12.202Z",
     "hash": "03fd4aecbd45",
-    "lastCallAt": "2026-12-06T03:32:35.455Z"
+    "lastCallAt": "2026-12-06T04:11:12.202Z"
   },
   "https://hy.armradio.am/archives/774899": {
     "attempts": 1,
@@ -2116,7 +2116,7 @@
     "lastCallAt": "2026-12-05T10:30:38.333Z"
   },
   "https://hy.armradio.am/archives/774911": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/774911",
     "lang": "hy",
@@ -2125,9 +2125,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/17964509518669-768x512.jpeg",
     "rubric": "politique",
     "date": "2026-12-05T07:47:44.000Z",
-    "checkedAt": "2026-12-06T03:32:35.455Z",
+    "checkedAt": "2026-12-06T04:11:12.202Z",
     "hash": "3cb88cbac0f9",
-    "lastCallAt": "2026-12-06T03:32:35.455Z"
+    "lastCallAt": "2026-12-06T04:11:12.202Z"
   },
   "https://hy.armradio.am/archives/774914": {
     "attempts": 1,
@@ -2421,7 +2421,7 @@
     "lastCallAt": "2026-12-05T04:37:29.541Z"
   },
   "https://med.news.am/hy/news/43295": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43295",
     "lang": "hy",
@@ -2430,9 +2430,9 @@
     "image": "https://med.news.am/storage/media/26/12/04/e0fTSQKcZlpakrTm.webp",
     "rubric": "societe",
     "date": "2026-12-05T06:42:00.000Z",
-    "checkedAt": "2026-12-06T03:32:35.455Z",
+    "checkedAt": "2026-12-06T04:11:12.202Z",
     "hash": "2f25c90d8fbe",
-    "lastCallAt": "2026-12-06T03:32:35.455Z"
+    "lastCallAt": "2026-12-06T04:11:12.202Z"
   },
   "https://med.news.am/hy/news/43296": {
     "attempts": 1,
@@ -3507,8 +3507,10 @@
     "lastCallAt": "2026-12-06T01:31:27.744Z"
   },
   "https://news.am/hy/news/1079300": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "hy": "Դեկտեմբերի 5-ին արտաքին գործերի նախարար Արարատ Միրզոյանը մասնակցել է «Մրցունակության ամրապնդում հանուն կայուն տնտեսական զարգացման» 3-րդ գործարար աշխատաժողովին։ Նա կարևորել է տնտեսական դիվերսիֆիկացիայի և տարածաշրջանային հաղորդակցությունների ապաշխափակման կարևորությունը, նշելով, որ նոր տրանսպորտային ուղիները կնվազեցնեն ծախսերը և կընդլայնեն շուկաներ մուտք գործելու հնարավորությունները։ Միրզոյանը ներկայացրել է հայկական արտադրանքի արտահանման աշխարհագրության ընդլայնման օրինակներ՝ Թուրքմենստան, Թուրքիա, Լատվիա, Օման, Բուլղարիա և Ֆրանսիա։ Նա ընդգծել է, որ պահանջարկ կա ամբողջ աշխարհում, ոչ միայն ավանդական շուկաներում։"
+    },
     "url": "https://news.am/hy/news/1079300",
     "lang": "hy",
     "source": "newsam",
@@ -3516,9 +3518,9 @@
     "image": "https://news.am/storage/media/26/12/05/LaqfInFFx8MP1kLm.webp",
     "rubric": "economie",
     "date": "2026-12-05T13:55:13.000Z",
-    "checkedAt": "2026-12-06T03:32:35.455Z",
+    "checkedAt": "2026-12-06T04:11:12.202Z",
     "hash": "214fd7897db2",
-    "lastCallAt": "2026-12-06T03:32:35.455Z"
+    "lastCallAt": "2026-12-06T04:11:12.202Z"
   },
   "https://news.am/hy/news/1079302": {
     "url": "https://news.am/hy/news/1079302",
