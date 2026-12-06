@@ -26,6 +26,15 @@ test('llmConfig : pointé sur OpenRouter, la clé OpenRouter est prise, jamais l
   assert.equal(llmConfig({ OPENROUTER_API_KEY: 'o', GEMINI_API_KEY: 'g' }).apiKey, 'g')
 })
 
+test('llmConfig : un point d’accès tiers ne reçoit jamais une clé de fournisseur', () => {
+  const env = { GEMINI_API_KEY: 'g', OPENROUTER_API_KEY: 'o' }
+  assert.equal(llmConfig({ ...env, ARTICLES_BASE_URL: 'https://api.anthropic.com/v1/' }).apiKey, '')
+  assert.equal(llmConfig({ ...env, ARTICLES_BASE_URL: 'https://passerelle.example/openrouter.ai/v1' }).apiKey, '')
+  assert.equal(llmConfig({ ...env, ARTICLES_BASE_URL: 'https://openrouter.ai.example/api/v1' }).apiKey, '')
+  assert.equal(llmConfig({ ...env, ARTICLES_BASE_URL: 'https://api.anthropic.com/v1/', ARTICLES_API_KEY: 'a' }).apiKey, 'a')
+  assert.equal(llmConfig({ ...env, ARTICLES_BASE_URL: DEFAULT_BASE_URL }).apiKey, 'g')
+})
+
 test('chat : URL composée, en-têtes, modèle réellement servi', async () => {
   const seen = {}
   const r = await chat({
