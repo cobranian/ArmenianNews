@@ -728,6 +728,13 @@
         "culture:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T11:59:53.467Z",
         "culture:alexandre-tamanian-et-la-conception-architecturale-d-erevan": "2026-12-04T14:56:53.637Z",
         "culture:shvi-flute-pastorale-traditionnelle-armenienne": "2026-12-06T15:37:45.132Z"
+      },
+      "failed": {
+        "culture:shvi-flute-pastorale-traditionnelle-armenienne": {
+          "uncertain": true,
+          "last": "2026-12-06T15:38:13.408Z",
+          "error": "telegram : fetch failed"
+        }
       }
     },
     "telegram-es": {
