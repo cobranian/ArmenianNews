@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { createPortal } from 'react-dom'
+import { createPortal, flushSync } from 'react-dom'
 import { useI18n } from '../i18n.jsx'
 import { Motif } from './motifs.jsx'
 import { ShareBar } from './ShareBar.jsx'
@@ -62,34 +62,57 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
   )
 
   // --- Glisser d'une image à l'autre (spec 2026-12-06-glissement-visionneuse).
-  // La scène suit le doigt par son style inline, posé ici et jamais par React
-  // (pas un rendu par mouvement). Au repos ce style est VIDÉ : un transform,
-  // même nul, ferait de la scène le bloc conteneur du .lb__close fixe sur
-  // ordinateur. Les décisions (axe, seuil, opacité) sont dans src/swipe.js.
+  // Ce qui glisse suit le doigt par son style inline, posé ici et jamais par
+  // React (pas un rendu par mouvement). Glissent l'image et la légende, PAS
+  // la croix de fermeture : un transform sur l'un de ses ancêtres en ferait
+  // le bloc conteneur de la croix, fixe sur ordinateur — elle quitterait le
+  // coin de l'écran pendant le geste. Au repos ce style est VIDÉ. Les
+  // décisions (axe, seuil, opacité) sont dans src/swipe.js.
   const drag = useRef(null) // { id, x, y, t, axis, dx } du geste en cours
   const busy = useRef(false) // une animation joue : on n'en lance pas d'autre
   const swallow = useRef(false) // le clic qui suit un glissement est avalé
-  const timers = useRef([])
-  useEffect(() => () => timers.current.forEach(clearTimeout), [])
-  const after = (ms, fn) => timers.current.push(setTimeout(fn, ms))
+  const timers = useRef(new Set())
+  useEffect(() => {
+    const live = timers.current
+    return () => live.forEach(clearTimeout)
+  }, [])
+  const after = (ms, fn) => {
+    const id = setTimeout(() => {
+      timers.current.delete(id)
+      fn()
+    }, ms)
+    timers.current.add(id)
+  }
 
+  // Les flèches et ‹ › attendent la fin d'une animation de glissement : sinon
+  // la sortie en cours ajoute un pas, et l'image intermédiaire passe inaperçue.
+  const nav = useCallback(
+    (d) => {
+      if (!busy.current) go(d)
+    },
+    [go],
+  )
+
+  const MOVING = ':scope > .lb__frame, :scope > .lb__meta > :not(.lb__close)'
+  const moving = () => (stageRef.current ? [...stageRef.current.querySelectorAll(MOVING)] : [])
   const setStage = (transform, opacity, ms) => {
-    const s = stageRef.current?.style
-    if (!s) return
-    s.transition = ms ? `transform ${ms}ms var(--ease), opacity ${ms}ms var(--ease)` : 'none'
-    s.transform = transform
-    s.opacity = opacity
+    for (const { style: s } of moving()) {
+      s.transition = ms ? `transform ${ms}ms var(--ease), opacity ${ms}ms var(--ease)` : 'none'
+      s.transform = transform
+      s.opacity = opacity
+    }
   }
   const restStage = () => {
-    const s = stageRef.current?.style
-    if (!s) return
-    s.transition = ''
-    s.transform = ''
-    s.opacity = ''
+    for (const { style: s } of moving()) {
+      s.transition = ''
+      s.transform = ''
+      s.opacity = ''
+    }
   }
   const stageWidth = () => stageRef.current?.offsetWidth || window.innerWidth
 
   const finishSwipe = (step) => {
+    stageRef.current?.classList.remove('lb__stage--drag')
     if (reducedMotion()) {
       restStage()
       if (step) go(step)
@@ -107,7 +130,9 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
     const w = stageWidth()
     setStage(`translateX(${-step * w}px)`, '0', OUT_MS)
     after(OUT_MS, () => {
-      go(step)
+      // Rendu SYNCHRONE : la nouvelle image et sa légende sont dans le DOM
+      // avant que leur position d'entrée ne soit posée.
+      flushSync(() => go(step))
       setStage(`translateX(${step * w * 0.3}px)`, '0', 0)
       void stageRef.current?.offsetWidth // la position d'entrée est posée avant l'animation
       setStage('none', '1', IN_MS)
@@ -155,6 +180,9 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
       }
       swallow.current = true
       e.currentTarget.setPointerCapture?.(e.pointerId)
+      // À la souris, le geste ne sélectionne pas la légende.
+      e.currentTarget.classList.add('lb__stage--drag')
+      window.getSelection()?.removeAllRanges()
     }
     d.dx = dx
     setStage(`translateX(${dx}px)`, String(dragOpacity(dx, stageWidth())), 0)
@@ -201,10 +229,10 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
         onClose()
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault()
-        go(-1)
+        nav(-1)
       } else if (e.key === 'ArrowRight') {
         e.preventDefault()
-        go(1)
+        nav(1)
       } else if (e.key === 'Tab') {
         const f = stageRef.current?.parentElement?.querySelectorAll(
           'button, [href]',
@@ -223,7 +251,7 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
     }
     document.addEventListener('keydown', onKey)
     return () => document.removeEventListener('keydown', onKey)
-  }, [go, onClose])
+  }, [nav, onClose])
 
   // Un résumé n'est demandé qu'une fois par item (le ref, pas l'état : deux
   // ouvertures dans le même rendu ne doivent pas lancer deux chargements).
@@ -274,7 +302,7 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
         <button
           className="lb__nav lb__nav--prev"
           type="button"
-          onClick={() => go(-1)}
+          onClick={() => nav(-1)}
           aria-label={t('lb.prev')}
         >
           <span aria-hidden="true">‹</span>
@@ -367,7 +395,7 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
               publication à aller lire (voir Social.jsx). La légende reste seule
               — .lb__meta est un flex, elle occupe simplement toute la ligne. */}
           {item.href && (
-            <a className="lb__out" href={item.href} rel="noopener noreferrer">
+            <a className="lb__out" href={item.href} rel="noopener noreferrer" draggable={false}>
               {item.cta} <span aria-hidden="true">→</span>
             </a>
           )}
@@ -386,7 +414,7 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
         <button
           className="lb__nav lb__nav--next"
           type="button"
-          onClick={() => go(1)}
+          onClick={() => nav(1)}
           aria-label={t('lb.next')}
         >
           <span aria-hidden="true">›</span>

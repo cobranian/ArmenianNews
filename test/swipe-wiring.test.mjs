@@ -71,3 +71,32 @@ test("un toucher pendant l'animation est avalé (pas de zoom qui clignote)", () 
 test("l'image entrante ne montre jamais l'ancienne (un <img> neuf par item)", () => {
   assert.match(lightbox, /<img className="lb__img" key=\{cur\}/)
 })
+
+// Défauts mineurs de la relecture, corrigés le 7 déc. 2026.
+test("les flèches et ‹ › n'agissent pas pendant l'animation (pas d'image sautée)", () => {
+  assert.match(lightbox, /const nav = useCallback\(\s*\(d\) => \{\s*if \(!busy\.current\) go\(d\)/)
+  assert.match(lightbox, /e\.key === 'ArrowLeft'\) \{\s*e\.preventDefault\(\)\s*nav\(-1\)/)
+  assert.match(lightbox, /e\.key === 'ArrowRight'\) \{\s*e\.preventDefault\(\)\s*nav\(1\)/)
+  assert.match(lightbox, /onClick=\{\(\) => nav\(-1\)\}/)
+  assert.match(lightbox, /onClick=\{\(\) => nav\(1\)\}/)
+})
+
+test('la croix de fermeture ne suit pas le geste (elle reste fixe sur ordinateur)', () => {
+  assert.match(lightbox, /:not\(\.lb__close\)/)
+})
+
+test("l'image change AVANT l'entrée (flushSync), pas après", () => {
+  assert.match(lightbox, /import \{ createPortal, flushSync \} from 'react-dom'/)
+  assert.match(lightbox, /flushSync\(\(\) => go\(step\)\)/)
+})
+
+test('à la souris, le geste ne sélectionne pas de texte et ne tire pas de lien', () => {
+  assert.match(lightbox, /removeAllRanges\(\)/)
+  assert.match(lightbox, /<a className="lb__out"[^>]*draggable=\{false\}/)
+  assert.match(css, /\.lb__stage--drag \{[^}]*user-select: none/)
+})
+
+test('le pincement reste possible sur la visionneuse', () => {
+  const rule = css.match(/\n\.lb__stage \{[^}]*\}/)
+  assert.match(rule[0], /touch-action: pan-y pinch-zoom/)
+})
