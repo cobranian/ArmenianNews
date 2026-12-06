@@ -22,6 +22,18 @@ test('secret absent → null (pas sauté) ; secret incomplet → erreur', () => 
   assert.throws(() => parseServiceAccount('{"client_email":"x"}'), /incomplète/)
 })
 
+// F303 : le message part dans l'issue publique du tableau de bord. Un secret
+// mal formé (autre clé collée au mauvais endroit) n'y doit laisser aucun morceau.
+test('secret illisible → message générique, sans rien de l\'entrée', () => {
+  for (const brut of ['ghp_SECRETfragment123', '{"private_key":"MIIEvSECRET', 'null', '42']) {
+    assert.throws(() => parseServiceAccount(brut), (e) => {
+      assert.match(e.message, /illisible/)
+      assert.ok(!/SECRET|ghp_|MIIE/.test(e.message), e.message)
+      return true
+    })
+  }
+})
+
 test('assertion JWT RS256 vérifiable, bons scope et audience', () => {
   const { privateKey, publicKey } = generateKeyPairSync('rsa', { modulusLength: 2048 })
   const sa = { client_email: 'gsc@p.iam.gserviceaccount.com', private_key: privateKey.export({ type: 'pkcs8', format: 'pem' }) }
