@@ -11,7 +11,8 @@
 // default UA), so subrequests carry a real browser UA.
 //
 // One relay mode:
-//   GET /?ed=en&path=/wp-json/wp/v2/…          → one WordPress REST call (JSON)
+//   GET /?ed=en&path=/wp-json/wp/v2/…          → one WordPress REST call (JSON),
+//                                                 categories or posts only
 //   GET /?ed=hy&path=/archives/category/…/feed/ → one category RSS feed (XML)
 //
 // It is NOT an open proxy: `ed` selects between two fixed hosts (never the
@@ -31,6 +32,11 @@ const PREFIX_BY_ED = {
   en: '/wp-json/wp/v2/',
   hy: '/archives/',
 }
+
+// The only English routes the scraper asks for (scripts/sources/asbarez.mjs:
+// categoryMeta and scrapeEnglish). Every other WordPress route of asbarez.com
+// (users, search, comments, media…) stays out of reach of this public relay.
+const EN_ROUTES = new Set(['/wp-json/wp/v2/categories', '/wp-json/wp/v2/posts'])
 
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
@@ -67,6 +73,7 @@ function relayTarget(params) {
     return null
   }
   if (url.host !== host || !url.pathname.startsWith(prefix)) return null
+  if (ed === 'en' && !EN_ROUTES.has(url.pathname)) return null
   return { url: url.toString(), ed }
 }
 
@@ -88,7 +95,9 @@ export default {
           ? 'application/json; charset=utf-8'
           : 'application/rss+xml; charset=utf-8',
         'cache-control': 'public, max-age=300',
-        'access-control-allow-origin': '*',
+        // No access-control-allow-origin: the only caller is the scraper, in
+        // Node, which reads the answer without CORS. A browser page elsewhere
+        // cannot read it.
       },
     })
   },

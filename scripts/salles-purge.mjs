@@ -162,9 +162,20 @@ function compteDeService(brut) {
 }
 
 async function main() {
+  const base = process.env.SALLES_BASE_URL || BASE_PROD
   let jeton = process.env.SALLES_JETON
-  if (!jeton) jeton = await jetonOAuth(compteDeService(process.env.FIREBASE_SERVICE_ACCOUNT))
-  const n = await purger({ base: process.env.SALLES_BASE_URL || BASE_PROD, ns: process.env.SALLES_NS || undefined, jeton })
+  if (!jeton) {
+    const sa = compteDeService(process.env.FIREBASE_SERVICE_ACCOUNT)
+    // Le jeton OAuth2 de ce compte (« Realtime Database Admin » : il contourne
+    // les règles de toute la base) ne part que vers la base de production.
+    // SALLES_BASE_URL (l'émulateur) va avec SALLES_JETON : sans lui, on
+    // refuse plutôt que d'envoyer un vrai jeton à une autre adresse.
+    if (base.replace(/\/+$/, '') !== BASE_PROD) {
+      throw new Error('SALLES_BASE_URL hors production sans SALLES_JETON : le jeton du compte de service ne part que vers la base de production')
+    }
+    jeton = await jetonOAuth(sa)
+  }
+  const n = await purger({ base, ns: process.env.SALLES_NS || undefined, jeton })
   console.log(`purge : ${n} salle(s) effacée(s)`)
 }
 
