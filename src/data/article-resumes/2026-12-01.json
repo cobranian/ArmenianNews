@@ -1117,15 +1117,20 @@
     "stub": true
   },
   "https://armenpress.am/es/article/1267056": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El viceprimer ministro de Armenia, Mher Grigoryan, recibió al embajador de Kuwait, Mohammed Al-Oraifan. Durante el encuentro, destacaron la importancia de desarrollar las relaciones bilaterales y ampliar la cooperación en diversos sectores. Intercambiaron opiniones sobre el fortalecimiento de los vínculos comerciales, económicos y de inversión. Ambas partes reafirmaron su disposición a seguir trabajando juntas para aprovechar el potencial existente."
+    },
     "url": "https://armenpress.am/es/article/1267056",
     "lang": "es",
     "source": "armenpress",
     "title": "El viceprimer ministro de Armenia y el embajador de Kuwait debatieron las posibilidades de ampliar la cooperación",
     "image": "https://armenpress.am/storage/images/articles/2026/12/01/k6IKJcb3xDkD0ljaFLTkcA7MOgtdnAhYAPRWHz7D.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-01T08:39:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-06T02:32:42.029Z",
+    "hash": "a7002a2ea715",
+    "lastCallAt": "2026-12-06T02:32:42.029Z"
   },
   "https://armenpress.am/es/article/1267068": {
     "attempts": 1,
@@ -2674,6 +2679,10 @@
     "lastCallAt": "2026-12-01T07:30:56.647Z"
   },
   "https://armenpress.am/ru/article/1267044": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Министр образования, науки, культуры и спорта Жанна Андреасян и замминистра Альфред Кочарян посетили Национальную галерею и Музей истории Армении для проверки готовности новых помещений. В музеях завершается оформление сувенирных магазинов и кафе, соответствующих международным стандартам. Директор Фонда развития культуры Карен Аветисян и директор галереи Марина Акобян представили архитектурные решения и первые образцы сувенирной продукции. Новые пространства призваны повысить комфорт посетителей и развить музейную культуру."
+    },
     "url": "https://armenpress.am/ru/article/1267044",
     "lang": "ru",
     "source": "armenpress",
@@ -2681,8 +2690,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/01/1OYOiDEEGzJG1CVnt5RPmJAJPX6ZuCkyX8edhL0b.webp",
     "rubric": "culture",
     "date": "2026-12-01T07:44:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-06T02:32:42.029Z",
+    "hash": "e0a215e0ebfd",
+    "lastCallAt": "2026-12-06T02:32:42.029Z"
   },
   "https://armenpress.am/ru/article/1267045": {
     "attempts": 1,
@@ -3612,6 +3622,10 @@
     "lastCallAt": "2026-12-01T07:12:17.195Z"
   },
   "https://civilnet.am/en/news/1015739": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The International Finance Corporation (IFC) is lending $10 million to Armenia's Evocabank to finance micro, small, and medium-sized enterprises. Part of the loan is designated for projects that protect nature, marking IFC's first nature finance loan in the Europe region. IFC Regional Manager Andres Gomez stated that access to finance is a major constraint for about 25 percent of Armenian firms and that the loan aims to support businesses restoring land or protecting water. IFC has partnered with Evocabank since 2020, combining capital with advisory services and risk management expertise."
+    },
     "url": "https://civilnet.am/en/news/1015739",
     "lang": "en",
     "source": "civilnet",
@@ -3619,8 +3633,9 @@
     "image": "https://civilnet.am/storage/media/26/12/01/ZFFVLU1Ub0MTEfsr.webp",
     "rubric": "economie",
     "date": "2026-12-01T09:46:22.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-06T02:32:42.029Z",
+    "hash": "8dcd97e6909f",
+    "lastCallAt": "2026-12-06T02:32:42.029Z"
   },
   "https://civilnet.am/en/news/1015750": {
     "attempts": 1,
@@ -3671,6 +3686,8 @@
     "lastCallAt": "2026-12-01T07:12:17.195Z"
   },
   "https://civilnet.am/hy/news/1015739": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://civilnet.am/hy/news/1015739",
     "lang": "hy",
     "source": "civilnet",
@@ -3678,8 +3695,9 @@
     "image": "https://civilnet.am/storage/media/26/12/01/ZFFVLU1Ub0MTEfsr.webp",
     "rubric": "economie",
     "date": "2026-12-01T09:47:07.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-06T02:32:42.029Z",
+    "hash": "44a25e7e437e",
+    "lastCallAt": "2026-12-06T02:32:42.029Z"
   },
   "https://civilnet.am/hy/news/1015740": {
     "attempts": 1,
@@ -3779,6 +3797,10 @@
     "lastCallAt": "2026-12-02T03:31:21.089Z"
   },
   "https://civilnet.am/ru/news/1015739": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Международная финансовая корпорация (IFC) предоставила армянскому Эвокабанку кредит в 10 млн долларов для финансирования микро-, малых и средних предприятий. Это первый природоохранный кредит IFC в европейском регионе, часть средств пойдет на проекты по восстановлению земель, сохранению водных ресурсов и ответственному использованию природы. Региональный руководитель IFC Андрес Гомес заявил, что малый бизнес — основа экономики Армении, но ограниченный доступ к финансированию часто мешает его развитию. Около 25% армянских компаний считают доступ к кредитам серьезным препятствием, а сотрудничество IFC с банками направлено на решение этой проблемы."
+    },
     "url": "https://civilnet.am/ru/news/1015739",
     "lang": "ru",
     "source": "civilnet",
@@ -3786,8 +3808,9 @@
     "image": "https://civilnet.am/storage/media/26/12/01/ZFFVLU1Ub0MTEfsr.webp",
     "rubric": "economie",
     "date": "2026-12-01T09:47:43.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-06T02:32:42.029Z",
+    "hash": "eeb94ca53905",
+    "lastCallAt": "2026-12-06T02:32:42.029Z"
   },
   "https://courrier.am/de-plovdiv-la-mer-noire-sur-les-traces-du-patrimoine-armenien-de-bulgarie": {
     "attempts": 1,
@@ -4825,6 +4848,10 @@
     "stub": true
   },
   "https://news.am/en/news/1078280": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Embassy of Armenia in Japan announced that Tokyo residents and guests can experience Armenian cuisine at TASTE THE WORLD restaurants from December 2, 2026, to January 31, 2027. The menu features dishes such as lavash, basturma, bean and walnut pate, tomato omelet, cheese, fresh greens, yogurt soup, grape leaf dolma, baklava, and gata. Drinks offered include pomegranate juice, Armenian wine, and coffee."
+    },
     "url": "https://news.am/en/news/1078280",
     "lang": "en",
     "source": "newsam",
@@ -4832,8 +4859,9 @@
     "image": "https://news.am/storage/media/26/12/01/bxEGPSdBShHy4Tuf.webp",
     "rubric": "culture",
     "date": "2026-12-01T07:45:00.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-06T02:32:42.029Z",
+    "hash": "1722b3caf740",
+    "lastCallAt": "2026-12-06T02:32:42.029Z"
   },
   "https://news.am/en/news/1078284": {
     "url": "https://news.am/en/news/1078284",
