@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Música armenia",
+      "title": "Antes del duduk",
+      "text": "Antes de tocar el duduk o la zurna, la mayoría de los músicos armenios se inician en el shvi.",
+      "spoken": "Antes de tocar el duduk, la mayoría de los músicos se inician con el shvi.",
+      "big": false
+    },
+    {
+      "eyebrow": "Flauta pastoral",
+      "title": "«Shvvots»",
+      "text": "Su nombre proviene de la raíz armenia shvvots, silbido, aunque también se le llama toutak.",
+      "spoken": "Su nombre proviene de la raíz armenia shvvots, que significa silbido.",
+      "big": false
+    },
+    {
+      "eyebrow": "Fabricación instrumental",
+      "title": "30 centímetros",
+      "text": "Tallado en madera de albaricoquero, este tubo de unos 30 centímetros cuenta con ocho orificios.",
+      "spoken": "Tallado en albaricoquero, este tubo de unos 30 centímetros tiene ocho orificios.",
+      "big": true
+    },
+    {
+      "eyebrow": "Afinación tradicional",
+      "title": "Al rojo vivo",
+      "text": "Para afinar el shvi, los lutieres agrandan sus orificios con un metal calentado al rojo vivo.",
+      "spoken": "Los lutieres agrandan sus orificios al rojo vivo para lograr la afinación.",
+      "big": false
+    },
+    {
+      "eyebrow": "Anillo de protección",
+      "title": "Latón u oro",
+      "text": "Un anillo metálico protege la embocadura de las fisuras que la humedad podría provocar.",
+      "spoken": "Un anillo de latón u oro protege su embocadura contra la humedad.",
+      "big": false
+    },
+    {
+      "eyebrow": "El tav shvi",
+      "title": "18 pulgadas",
+      "text": "Con hasta 18 pulgadas, el tav shvi se afina una cuarta más baja para lograr un timbre más íntimo.",
+      "spoken": "Con hasta 18 pulgadas, el tav shvi está afinado una cuarta más baja.",
+      "big": true
+    },
+    {
+      "eyebrow": "Repertorio clásico",
+      "title": "Concierto virtuoso",
+      "text": "Más allá del campo, el compositor Khachatur Avetisyan le dedicó un célebre concierto.",
+      "spoken": "Khachatur Avetisyan compuso para él un célebre concierto.",
+      "big": false
+    }
+  ],
+  "outroTitle": "El shvi",
+  "ytTitle": "El shvi, la flauta armenia que se aprende antes del duduk",
+  "ytLead": "Flauta pastoral de albaricoquero, el shvi es uno de los instrumentos más antiguos de Armenia. Practicado antes del duduk, pasa con agilidad del campo a los escenarios.",
+  "sourceHash": "15b5f3008ddbbb845d6997f3b4bd09933717996cecda7c6c6bae09100d88c1e7",
+  "model": "gemini-flash-latest"
+}

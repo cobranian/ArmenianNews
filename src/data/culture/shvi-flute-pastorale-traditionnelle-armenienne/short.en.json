@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Armenian music",
+      "title": "Before the duduk",
+      "text": "Before learning the duduk or zurna, most Armenian players begin with the pastoral shvi.",
+      "spoken": "Before tackling the duduk, most players begin by learning the shvi.",
+      "big": false
+    },
+    {
+      "eyebrow": "Pastoral flute",
+      "title": "“Shvvots”",
+      "text": "Its name comes from the Armenian root shvvots, meaning whistle, though it is also called toutak.",
+      "spoken": "Its name derives from the Armenian root shvvots, meaning whistle.",
+      "big": false
+    },
+    {
+      "eyebrow": "Instrument making",
+      "title": "30 centimeters",
+      "text": "Carved mainly from apricot wood, this pipe of around 30 centimeters features eight holes.",
+      "spoken": "Carved from apricot wood, this 30 centimeters pipe features eight holes.",
+      "big": true
+    },
+    {
+      "eyebrow": "Traditional tuning",
+      "title": "Red-hot metal",
+      "text": "To tune the shvi, makers enlarge its holes using red-hot metal to raise the pitch.",
+      "spoken": "Makers enlarge its holes using red-hot metal to tune the instrument.",
+      "big": false
+    },
+    {
+      "eyebrow": "Protective ring",
+      "title": "Brass or gold",
+      "text": "A metal ring protects the mouthpiece from cracks that moisture might cause by swelling.",
+      "spoken": "A ring of brass or gold protects the mouthpiece from moisture.",
+      "big": false
+    },
+    {
+      "eyebrow": "The tav shvi",
+      "title": "18 inches",
+      "text": "Measuring up to 18 inches, the tav shvi is tuned a fourth lower for a more intimate timbre.",
+      "spoken": "Measuring up to 18 inches, the tav shvi is tuned a fourth lower.",
+      "big": true
+    },
+    {
+      "eyebrow": "Classical repertoire",
+      "title": "Virtuosic concerto",
+      "text": "Beyond pastoral airs, composer Khachatur Avetisyan wrote a renowned concerto for the flute.",
+      "spoken": "Khachatur Avetisyan composed a renowned concerto for the instrument.",
+      "big": false
+    }
+  ],
+  "outroTitle": "The shvi",
+  "ytTitle": "The shvi, the Armenian pastoral flute learned before the duduk",
+  "ytLead": "A pastoral flute carved from apricot wood, the shvi is one of Armenia's oldest instruments. Often learned before the duduk, it moves gracefully from rural melodies to classical concert stages.",
+  "sourceHash": "15b5f3008ddbbb845d6997f3b4bd09933717996cecda7c6c6bae09100d88c1e7",
+  "model": "gemini-flash-latest"
+}

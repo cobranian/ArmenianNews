@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Musica armena",
+      "title": "Prima del duduk",
+      "text": "Prima di accostarsi al duduk o alla zurna, la maggior parte dei musicisti armeni inizia dallo shvi.",
+      "spoken": "Prima del duduk, quasi tutti i musicisti iniziano con lo shvi.",
+      "big": false
+    },
+    {
+      "eyebrow": "Flauto pastorale",
+      "title": "« Shvvots »",
+      "text": "Il suo nome deriva dalla radice armena shvvots, che significa fischio, benché sia detto toutak.",
+      "spoken": "Il suo nome viene dalla radice armena shvvots, cioè fischio.",
+      "big": false
+    },
+    {
+      "eyebrow": "Fattura strumentale",
+      "title": "30 centimetri",
+      "text": "Ricavato dal legno d'albicocco, questo tubo di circa 30 centimetri conta otto fori.",
+      "spoken": "Fatto in legno d'albicocco, questo tubo di circa 30 centimetri ha otto fori.",
+      "big": true
+    },
+    {
+      "eyebrow": "Accordatura tradizionale",
+      "title": "Al calor rosso",
+      "text": "Per accordare lo shvi, gli artigiani allargano i fori con un metallo riscaldato al calor rosso.",
+      "spoken": "Gli artigiani allargano i fori al calor rosso per accordarlo.",
+      "big": false
+    },
+    {
+      "eyebrow": "Anello protettivo",
+      "title": "Ottone o oro",
+      "text": "Un anello metallico protegge l'imboccatura dalle fessurazioni provocate dall'umidità.",
+      "spoken": "Un anello di ottone o d'oro protegge l'imboccatura dall'umidità.",
+      "big": false
+    },
+    {
+      "eyebrow": "Il tav shvi",
+      "title": "18 pollici",
+      "text": "Lungo fino a 18 pollici, il tav shvi è accordato una quarta sotto per un timbro più intimo.",
+      "spoken": "Lungo fino a 18 pollici, il tav shvi è accordato una quarta sotto.",
+      "big": true
+    },
+    {
+      "eyebrow": "Repertorio classico",
+      "title": "Concerto virtuoso",
+      "text": "Oltre la vita pastorale, il compositore Khachatur Avetisyan gli ha dedicato un celebre concerto.",
+      "spoken": "Khachatur Avetisyan ha composto per lo strumento un celebre concerto.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Lo shvi",
+  "ytTitle": "Lo shvi, il flauto pastorale armeno che si impara prima del duduk",
+  "ytLead": "Flauto pastorale in legno d'albicocco, lo shvi è uno dei più antichi strumenti d'Armenia. Suonato prima del duduk, passa con agilità dalle melodie rurali alle sale da concerto.",
+  "sourceHash": "15b5f3008ddbbb845d6997f3b4bd09933717996cecda7c6c6bae09100d88c1e7",
+  "model": "gemini-flash-latest"
+}
