@@ -142,6 +142,34 @@ test('gatherShortImages : une page Wikipédia en échec n’empêche pas les aut
   assert.deepEqual(got.map((c) => c.file), ['File:En.jpg'])
 })
 
+// PR #261 (shvi, 6 déc. 2026) : la recherche Commons « Shvi Armenian » avait
+// rangé dans les candidates deux refuges géorgiens (un sentier
+// « …-4-shvi-kldeebis-tba », შავი = « noir »), et ils ouvraient la vidéo.
+// Une candidate n'entre dans le Short que si une page Wikipédia du sujet
+// montre ce fichier.
+test('gatherShortImages : une candidate absente des pages Wikipédia du sujet est écartée', async () => {
+  const impl = async () => ({
+    ok: true, status: 200,
+    json: async () => ({ query: { pages: [{ images: [{ title: 'Fichier:Shvi deux.jpg' }, { title: 'Fichier:Blul_Yerevan.jpg' }] }] } }),
+  })
+  let asked = []
+  const meta = {
+    sources: [{ kind: 'wikipedia', lang: 'fr', title: 'Shevi' }],
+    image: info('File:Article.jpg'),
+    candidates: [info('File:Article.jpg'), info('File:Refuge géorgien.jpg'), info('File:Blul Yerevan.jpg')],
+  }
+  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: async ({ files }) => ((asked = files), files.map((f) => info(f))) })
+  assert.deepEqual(got.map((c) => c.file), ['File:Blul Yerevan.jpg', 'File:Shvi deux.jpg'])
+  assert.ok(!asked.includes('File:Refuge géorgien.jpg'), 'la candidate hors sujet n’est même pas demandée à Commons')
+})
+
+test('gatherShortImages : aucune page lisible → aucune candidate, plutôt qu’une image hors sujet', async () => {
+  const impl = async () => ({ ok: false, status: 429, json: async () => ({}) })
+  const meta = { sources: [{ kind: 'wikipedia', lang: 'fr', title: 'X' }], candidates: [info('File:Refuge.jpg')] }
+  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: async ({ files }) => files.map((f) => info(f)) })
+  assert.deepEqual(got, [])
+})
+
 test('gatherShortImages : chaque langue a sa part des 50 titres, le français ne prend pas tout', async () => {
   const impl = async (url) => {
     const lang = new URL(url).host.split('.')[0]

@@ -7,10 +7,13 @@
 // côté de l'article — un nom que le site ne publie pas (il ne lit que image.*).
 // Quelles entrées sont montrées et créditées : culture-short-credits.mjs.
 //
-// Source : les images des articles Wikipédia du sujet (fr, en, hy, ru) et les
-// candidates du brouillon — dans le sujet par construction. JAMAIS la
+// Source : les images des articles Wikipédia du sujet (fr, en, hy, ru), et
+// celles des candidates du brouillon que ces pages montrent aussi. JAMAIS la
 // recherche Commons plein texte : elle a rendu le koshary égyptien pour
-// « Kochari ». Wikipédia référence aussi du bruit (icônes, drapeaux, et une
+// « Kochari » — et les candidates en viennent en partie (culture-draft.mjs
+// cherche « <titre> Armenian ») : pour le shvi, deux refuges géorgiens dont
+// la page citait un sentier « …-4-shvi-kldeebis-tba » (PR #261, 6 déc. 2026).
+// Une candidate qu'aucune page du sujet ne montre n'entre donc pas. Wikipédia référence aussi du bruit (icônes, drapeaux, et une
 // « Mona Lisa detail eyes.jpg » sur la page de Gorky) : d'où les filtres, et
 // la revue des images dans la PR avant publication.
 import { existsSync } from 'node:fs'
@@ -38,11 +41,12 @@ export const wikiImageTitles = (sources = []) =>
   sources.filter((s) => (s?.kind ?? 'wikipedia') === 'wikipedia' && PAGE_LANGS.includes(s.lang) && s.title).map(({ lang, title }) => ({ lang, title }))
 
 // Les fichiers image d'une page, dans l'ordre de la page. L'API rend le
-// préfixe dans la langue du wiki (« Fichier: », « Պատկեր: ») : ramené à File:.
+// préfixe dans la langue du wiki (« Fichier: », « Պատկեր: ») : ramené à File:,
+// et les « _ » en espaces, comme les titres de Commons.
 export async function fetchPageImageFiles({ lang, title }, fetchImpl = fetch) {
   const j = await getJson(api(`${lang}.wikipedia.org`, { redirects: '1', prop: 'images', imlimit: '100', titles: title }), fetchImpl)
   return (j?.query?.pages?.[0]?.images ?? [])
-    .map((i) => i.title.replace(/^[^:]+:/, 'File:'))
+    .map((i) => i.title.replace(/^[^:]+:/, 'File:').replace(/_/g, ' '))
     .filter((f) => BITMAP.test(f))
 }
 
@@ -81,12 +85,14 @@ export async function gatherShortImages(meta, { fetchCommonsCandidates = commons
       console.warn(`  ✗ images de ${page.lang}:${page.title} : ${e.message}`)
     }
   }
-  const files = new Set((meta.candidates ?? []).map((c) => c.file))
+  const onPages = new Set(pages.flat())
+  const candidates = (meta.candidates ?? []).filter((c) => onPages.has(c.file?.replace(/_/g, ' ')))
+  const files = new Set(candidates.map((c) => c.file))
   for (let i = 0; files.size < COMMONS_MAX && pages.some((p) => i < p.length); i++)
     for (const p of pages) if (i < p.length && files.size < COMMONS_MAX) files.add(p[i])
   await pause(wait)
   const infos = await fetchCommonsCandidates({ files: [...files], limit: COMMONS_MAX, max: COMMONS_MAX }, fetchImpl)
-  return pickShortImages({ articleImage: meta.image, candidates: meta.candidates, infos })
+  return pickShortImages({ articleImage: meta.image, candidates, infos })
 }
 
 // meta.shortImages ⇔ short-<empreinte>.jpg dans `base`. Sans liste, elle est
