@@ -1,6 +1,6 @@
 // Les images d'un Short Culture : une par fait. Image 1 = la photo de
 // l'article ; les 6 autres viennent des articles Wikipédia du sujet (et des
-// candidates du brouillon), jamais de la recherche Commons plein texte, qui
+// candidates du brouillon que ces pages montrent), jamais de la recherche Commons plein texte, qui
 // ramène des homonymes. Ce fichier garde le tri (licence, format, doublons)
 // et l'ordre.
 import { test } from 'node:test'
