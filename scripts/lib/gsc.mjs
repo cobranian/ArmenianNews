@@ -30,7 +30,16 @@ export function submitUrl(host) {
 // null si le secret est absent : le pas Google est alors sauté, sans erreur.
 export function parseServiceAccount(raw) {
   if (!raw?.trim()) return null
-  const sa = JSON.parse(raw)
+  // Le secret est une clé privée, et le message d'un JSON.parse en échec en
+  // cite un morceau — qui finirait dans l'issue PUBLIQUE du tableau de bord.
+  // Message générique : rien de l'entrée n'en sort.
+  let sa
+  try {
+    sa = JSON.parse(raw)
+  } catch {
+    throw new Error('clé de compte de service illisible (JSON invalide)')
+  }
+  if (!sa || typeof sa !== 'object') throw new Error('clé de compte de service illisible (JSON invalide)')
   if (!sa.client_email || !sa.private_key) throw new Error('clé de compte de service incomplète (client_email, private_key)')
   return sa
 }

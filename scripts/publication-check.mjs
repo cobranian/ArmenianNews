@@ -60,7 +60,7 @@ const now = new Date()
 // L'issue est PUBLIQUE : aucune valeur secrète n'y entre, même par le message
 // d'une erreur inattendue. Toute valeur d'au moins 6 caractères d'une
 // variable au nom de secret est masquée.
-const SECRET_NAME = /KEY|TOKEN|PASSWORD|SECRET|HANDLE|CHAT|PAGE_ID|USER_ID|AUTHOR/
+const SECRET_NAME = /KEY|TOKEN|PASSWORD|SECRET|ACCOUNT|HANDLE|CHAT|PAGE_ID|USER_ID|AUTHOR/
 const secretValues = Object.entries(env).filter(([k]) => SECRET_NAME.test(k)).map(([, v]) => v)
 const clean = (t) => redact(t, secretValues)
 
