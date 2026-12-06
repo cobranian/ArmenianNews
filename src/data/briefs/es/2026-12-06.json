@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-06",
+  "lang": "es",
+  "generatedAt": "2026-12-06T03:30:20.496Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa destaca la tensión diplomática en el Cáucaso Sur, avances en la cooperación tecnológica de Armenia y decisiones judiciales relevantes para la Iglesia Apostólica.",
+  "topics": [
+    {
+      "title": "Aliyev endurece sus exigencias tras su visita a Washington",
+      "text": "Según Diario Armenia, el presidente azerbaiyano Ilham Aliyev regresó \"envalentonado\" de su viaje a Estados Unidos y redobló sus demandas contra Armenia. La información proviene de una columna de opinión que analiza las consecuencias geopolíticas de ese encuentro.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/aliyev-regreso-envalentonado-de-washington-y-redoblo-sus-exigencias-contra-armenia/",
+          "title": "Aliyev regresó envalentonado de Washington y redobló sus exigencias contra Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Armenia y el Reino Unido exploran cooperación en alta tecnología e IA",
+      "text": "Medios armenios informan que ambos países analizan ampliar su colaboración en sectores de alta tecnología e inteligencia artificial. La iniciativa busca fortalecer los lazos bilaterales en áreas estratégicas para la economía del conocimiento.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-reino-unido-cooperacion-inteligencia-artificial/",
+          "title": "Armenia y el Reino Unido analizan ampliar su cooperación en alta tecnología e inteligencia artificial"
+        }
+      ]
+    },
+    {
+      "title": "Tribunal de Armavir levanta prohibición de salida a Karekin II y seis obispos",
+      "text": "Una resolución judicial en la región de Armavir revocó la medida que impedía al Catholicos Karekin II y a seis obispos abandonar el país. La decisión marca un giro en el proceso legal que afectaba a la jerarquía de la Iglesia Apostólica Armenia.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tribunal-levanta-prohibicion-salir-pais-karekin/",
+          "title": "Tribunal de Armavir levanta la prohibición de salir del país a Karekin II y a seis obispos"
+        }
+      ]
+    },
+    {
+      "title": "Fitch destaca potencial de apertura fronteriza y corredor TRIPP para Armenia",
+      "text": "La agencia calificadora Fitch señala que la eventual apertura de la frontera con Turquía y el avance del proyecto TRIPP podrían impulsar la inversión extranjera en Armenia. El análisis vincula la conectividad regional con la mejora del clima de negocios.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/fitch-apertura-frontera-turquia-inversiones-armenia/",
+          "title": "Fitch: la apertura de la frontera con Turquía y el proyecto TRIPP pueden impulsar la inversión en Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Prensa turca analiza reconfiguración del orden en el Cáucaso Sur",
+      "text": "Medios de Turquía examinan el traspaso fronterizo en Armenia y sus implicaciones para la nueva configuración geopolítica en el Cáucaso Meridional. El seguimiento refleja el interés turco en los cambios territoriales y diplomáticos de la zona.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/prensa-turca-frontera-armenia-turquia-iran/",
+          "title": "La prensa turca analiza el traspaso fronterizo en Armenia y la reconfiguración del orden en el Cáucaso Meridional"
+        }
+      ]
+    },
+    {
+      "title": "Reapertura del Teatro Armenio Petros Adamyan en Tiflis",
+      "text": "El histórico teatro armenio Petros Adamyan ha reabierto sus puertas en Tiflis, Georgia, recuperando un espacio cultural clave para la comunidad armenia local. La reinauguración busca revitalizar la vida artística en la diáspora.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/reapertura-teatro-armenio-petros-adamyan-tiflis/",
+          "title": "Reapertura del Teatro Armenio Petros Adamyan en Tiflis"
+        }
+      ]
+    },
+    {
+      "title": "Universidad Estatal de Ereván entra en el top 500 mundial de física",
+      "text": "La Universidad Estatal de Ereván ha sido incluida entre las 500 mejores instituciones del mundo en física según el ranking GRAS 2026. El logro resalta el desarrollo de la investigación científica en Armenia.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/universidad-estatal-de-erevan-fisica-ranking-gras/",
+          "title": "La Universidad Estatal de Ereván entra en el top 500 mundial de física del ranking GRAS 2026"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-06",
+  "lang": "de",
+  "generatedAt": "2026-12-06T03:30:20.496Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über innenpolitische Spannungen, wirtschaftliche Entwicklungen und diplomatische Aktivitäten.",
+  "topics": [
+    {
+      "title": "Russischer Botschafter beendet Mission in Jerewan",
+      "text": "Der russische Botschafter in Armenien, Sergei Kopirkin, hat seine diplomatische Mission beendet. Analysten warnen zugleich, dass Moskau vor einem geplanten Referendum Druck auf Jerewan ausübe.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36480/",
+          "title": "Selon l’analyste Khourchoudian, la Russie fait du chantage à l’Arménie avant le référendum"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/lambassadeur-russe-a-erevan-serguei-kopirkine-acheve-sa-mission-diplomatique-en-armenie/",
+          "title": "L’Ambassadeur russe à Erevan, Sergueï Kopirkine, achève sa mission diplomatique en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Wirtschaftswachstum und Investitionen",
+      "text": "Premierminister Nikol Paschinjan fordert eine neue Wachstumsformel für die armenische Wirtschaft. Die Ratingagentur Fitch prognostiziert ein stärkeres Wachstum als in vergleichbaren Ländern. Das Unternehmen Atenk hat seine Flotte um 30 elektrische Kühlfahrzeuge erweitert.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/lentreprise-de-salaisons-et-viandes-atenk-en-armenie-a-renouvele-sa-flotte-avec-30-camions-frigorifiques-electriques/",
+          "title": "L’entreprise de salaisons et viandes « Atenk » en Arménie a renouvelé sa flotte avec 30 camions frigorifiques électriques"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/nikol-pachinian-larmenie-a-besoin-dune-nouvelle-formule-pour-sa-croissance-economique/",
+          "title": "Nikol Pachinian : L’Arménie a besoin d’une nouvelle formule pour sa croissance économique"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/fitch-prevoit-une-croissance-economique-plus-forte-pour-larmenie-que-pour-les-pays-comparables/",
+          "title": "Fitch prévoit une croissance économique plus forte pour l’Arménie que pour les pays comparables"
+        }
+      ]
+    },
+    {
+      "title": "EU schiebt über 900 armenische Staatsbürger ab",
+      "text": "Im ersten Halbjahr 2026 haben EU-Länder mehr als 900 armenische Bürger abgeschoben. Die Zahl geht aus aktuellen Meldungen hervor.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/les-pays-de-lue-ont-expulse-plus-de-900-citoyens-armeniens-au-premier-semestre-2026/",
+          "title": "Les pays de l’UE ont expulsé plus de 900 citoyens arméniens au premier semestre 2026"
+        }
+      ]
+    },
+    {
+      "title": "Verfassungsdebatte und Oppositionsklagen",
+      "text": "Experten sehen im Verfassungsentwurf eine Wiederherstellung des Bezugs zur Unabhängigkeitserklärung. Gleichzeitig klagt Premierminister Paschinjan gegen oppositionelle Medien wegen Vorwürfen der Veruntreuung bei der COP17.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36394/",
+          "title": "Constitution : Vahram Atanessian voit dans le projet un rétablissement du lien avec la Déclaration d’indépendance"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-poursuit-des-medias-dopposition-pour-des-allegations-de-detournement-lors-de-la-cop17/",
+          "title": "Pachinian poursuit des médias d’opposition pour des allégations de détournement lors de la COP17"
+        }
+      ]
+    },
+    {
+      "title": "Armenien als Vizepräsident des Kimberley-Prozesses gewählt",
+      "text": "Armenien wurde zur Vizepräsidentschaft des Kimberley-Prozesses gewählt, der den Handel mit Rohdiamanten regelt.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/larmenie-elue-vice-presidente-du-processus-de-kimberley/",
+          "title": "L’Arménie élue vice-présidente du Processus de Kimberley"
+        }
+      ]
+    },
+    {
+      "title": "Kultur und Sport: Orchester in Jordanien, Boxer in der Türkei",
+      "text": "Das armenische Staatsorchester trat gemeinsam mit Andrea Bocelli in Jordanien auf. Armenische Boxer setzen ihre Siegesserie in der Türkei fort.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lorchestre-symphonique-detat-armenien-brille-aux-cotes-dandrea-bocelli-en-jordanie/",
+          "title": "L’Orchestre symphonique d’État arménien brille aux côtés d’Andrea Bocelli en Jordanie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-boxeurs-armeniens-poursuivent-leur-serie-de-victoires-en-turquie/",
+          "title": "Les boxeurs arméniens poursuivent leur série de victoires en Turquie"
+        }
+      ]
+    },
+    {
+      "title": "Zugverkehr Jerewan–Tiflis vorübergehend unterbrochen",
+      "text": "Wegen Bauarbeiten auf der Strecke Wanadsor–Alaverdi wird der Zugverkehr zwischen Jerewan und Tiflis im Dezember für mehrere Tage eingestellt.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-train-reliant-erevan-a-tbilissi-sera-a-larrete-pendant-plusieurs-jours-en-decembre-en-raison-des-travaux-sur-la-ligne-ferroviaire-sur-la-section-vanadzor-alaverdi/",
+          "title": "Le train reliant Erevan à Tbilissi sera à l’arrête pendant plusieurs jours en décembre en raison des travaux sur la ligne ferroviaire sur la section Vanadzor-Alaverdi"
+        }
+      ]
+    }
+  ]
+}

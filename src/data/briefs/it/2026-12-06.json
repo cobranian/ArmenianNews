@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-06",
+  "lang": "it",
+  "generatedAt": "2026-12-06T03:30:20.496Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna stampa odierna evidenzia tensioni geopolitiche, sviluppi economici e appuntamenti culturali che coinvolgono l'Armenia e la sua diaspora.",
+  "topics": [
+    {
+      "title": "Pressione russa sull'Armenia prima del referendum",
+      "text": "Secondo l'analista Khourchoudian, Mosca starebbe esercitando una forma di ricatto nei confronti di Erevan in vista della consultazione referendaria. Il premier georgiano ha nel frattempo difeso il dialogo con la Russia, mentre il Parlamento europeo chiede sanzioni.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36480/",
+          "title": "Selon l’analyste Khourchoudian, la Russie fait du chantage à l’Arménie avant le référendum"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36328/",
+          "title": "Le Premier ministre géorgien défend le dialogue avec Moscou, le Parlement européen réclame des sanctions"
+        }
+      ]
+    },
+    {
+      "title": "Fine missione dell'ambasciatore russo a Erevan",
+      "text": "Sergei Kopirkin ha concluso il suo incarico diplomatico in Armenia. Il avvicendamento avviene in un contesto di relazioni bilaterali tese, segnalate anche dalle accuse di ricatto politico.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/lambassadeur-russe-a-erevan-serguei-kopirkine-acheve-sa-mission-diplomatique-en-armenie/",
+          "title": "L’Ambassadeur russe à Erevan, Sergueï Kopirkine, achève sa mission diplomatique en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Crescita economica e investimenti nel settore logistico",
+      "text": "Fitch prevede per l'Armenia una crescita più robusta rispetto ai paesi comparabili. Il premier Pashinyan ha chiesto una nuova formula per lo sviluppo, mentre l'azienda Atenk ha rinnovato la flotta con trenta camion frigoriferi elettrici.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/lentreprise-de-salaisons-et-viandes-atenk-en-armenie-a-renouvele-sa-flotte-avec-30-camions-frigorifiques-electriques/",
+          "title": "L’entreprise de salaisons et viandes « Atenk » en Arménie a renouvelé sa flotte avec 30 camions frigorifiques électriques"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/nikol-pachinian-larmenie-a-besoin-dune-nouvelle-formule-pour-sa-croissance-economique/",
+          "title": "Nikol Pachinian : L’Arménie a besoin d’une nouvelle formule pour sa croissance économique"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/fitch-prevoit-une-croissance-economique-plus-forte-pour-larmenie-que-pour-les-pays-comparables/",
+          "title": "Fitch prévoit une croissance économique plus forte pour l’Arménie que pour les pays comparables"
+        }
+      ]
+    },
+    {
+      "title": "Armenia eletta vice-presidente del Processo di Kimberley",
+      "text": "Il paese ha ottenuto la vice-presidenza dell'organismo internazionale che regola il commercio dei diamanti. L'incarico rafforza il ruolo armeno nella governance globale delle risorse minerarie.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/larmenie-elue-vice-presidente-du-processus-de-kimberley/",
+          "title": "L’Arménie élue vice-présidente du Processus de Kimberley"
+        }
+      ]
+    },
+    {
+      "title": "Sospensione del treno Erevan-Tbilisi per lavori sulla linea",
+      "text": "Il collegamento ferroviario tra le due capitali sarà interrotto per diversi giorni a dicembre a causa di interventi sulla tratta Vanadzor-Alaverdi. I lavori mirano a migliorare la sicurezza e l'affidabilità dell'infrastruttura.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/le-train-reliant-erevan-a-tbilissi-sera-a-larrete-pendant-plusieurs-jours-en-decembre-en-raison-des-travaux-sur-la-ligne-ferroviaire-sur-la-section-vanadzor-alaverdi/",
+          "title": "Le train reliant Erevan à Tbilissi sera à l’arrête pendant plusieurs jours en décembre en raison des travaux sur la ligne ferroviaire sur la section Vanadzor-Alaverdi"
+        }
+      ]
+    },
+    {
+      "title": "Candidatura armena alla lista UNESCO per le Pietre del Drago di Tirinkatar",
+      "text": "L'Armenia ha presentato la candidatura del sito archeologico di Tirinkatar, noto per le sue pietre monumentali, all'iscrizione nella lista principale dell'UNESCO. La procedura è in fase di discussione.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/discussion-sur-la-candidature-des-pierres-du-dragon-de-tirinkatar-et-du-site-antique-presentee-par-larmenie-a-la-liste-principale-de-lunesco/",
+          "title": "Discussion sur la candidature des « Pierres du Dragon de Tirinkatar et du site antique » présentée par l’Arménie à la Liste principale de l’UNESCO"
+        }
+      ]
+    },
+    {
+      "title": "Solidarietà della diaspora per i rifugiati dell'Artsakh",
+      "text": "Ad Alfortville si sono svolte quattro giornate di solidarietà a favore degli sfollati dell'Artsakh. L'iniziativa conferma l'impegno delle comunità armene in Francia per il sostegno umanitario.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/alfortville-quatre-jours-de-solidarite-avec-les-refugies-de-lartsakh/",
+          "title": "Alfortville : quatre jours de solidarité avec les réfugiés de l’Artsakh"
+        }
+      ]
+    }
+  ]
+}

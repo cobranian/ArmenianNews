@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-06",
+  "lang": "fr",
+  "generatedAt": "2026-12-06T03:30:20.496Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La journée est marquée par des développements politiques internes, notamment autour de la Constitution et de la justice, ainsi que par des indicateurs économiques positifs et la fin de mission de l'ambassadeur russe.",
+  "topics": [
+    {
+      "title": "Projet constitutionnel et lien avec la Déclaration d'indépendance",
+      "text": "L'expert Vahram Atanessian estime que le projet de Constitution restaure le lien avec la Déclaration d'indépendance de 1990. Cette analyse intervient dans le contexte du débat public précédant le référendum.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36394/",
+          "title": "Constitution : Vahram Atanessian voit dans le projet un rétablissement du lien avec la Déclaration d’indépendance"
+        }
+      ]
+    },
+    {
+      "title": "Fin de mission de l'ambassadeur russe à Erevan",
+      "text": "Sergueï Kopirkine achève sa mission diplomatique en Arménie. Parallèlement, un analyste affirme que la Russie exercerait du chantage sur l'Arménie à l'approche du référendum constitutionnel.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36480/",
+          "title": "Selon l’analyste Khourchoudian, la Russie fait du chantage à l’Arménie avant le référendum"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/lambassadeur-russe-a-erevan-serguei-kopirkine-acheve-sa-mission-diplomatique-en-armenie/",
+          "title": "L’Ambassadeur russe à Erevan, Sergueï Kopirkine, achève sa mission diplomatique en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Croissance économique et investissements des entreprises",
+      "text": "L'agence Fitch prévoit une croissance économique plus forte pour l'Arménie que pour les pays comparables. Le Premier ministre Nikol Pachinian appelle à une nouvelle formule de croissance, tandis que l'entreprise Atenk modernise sa flotte avec 30 camions frigorifiques électriques.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/lentreprise-de-salaisons-et-viandes-atenk-en-armenie-a-renouvele-sa-flotte-avec-30-camions-frigorifiques-electriques/",
+          "title": "L’entreprise de salaisons et viandes « Atenk » en Arménie a renouvelé sa flotte avec 30 camions frigorifiques électriques"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/nikol-pachinian-larmenie-a-besoin-dune-nouvelle-formule-pour-sa-croissance-economique/",
+          "title": "Nikol Pachinian : L’Arménie a besoin d’une nouvelle formule pour sa croissance économique"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/fitch-prevoit-une-croissance-economique-plus-forte-pour-larmenie-que-pour-les-pays-comparables/",
+          "title": "Fitch prévoit une croissance économique plus forte pour l’Arménie que pour les pays comparables"
+        }
+      ]
+    },
+    {
+      "title": "Expulsions de citoyens arméniens depuis l'UE",
+      "text": "Plus de 900 citoyens arméniens ont été expulsés par les pays de l'Union européenne au cours du premier semestre 2026. Le chiffre est communiqué dans le cadre du suivi des politiques migratoires européennes.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/les-pays-de-lue-ont-expulse-plus-de-900-citoyens-armeniens-au-premier-semestre-2026/",
+          "title": "Les pays de l’UE ont expulsé plus de 900 citoyens arméniens au premier semestre 2026"
+        }
+      ]
+    },
+    {
+      "title": "Levée de l'interdiction de sortie du territoire pour le Catholicos",
+      "text": "La justice arménienne a levé l'interdiction de quitter le territoire qui visait le Catholicos et six hauts dignitaires de l'Église apostolique arménienne. Cette décision intervient dans un contexte de tensions entre le pouvoir et l'institution religieuse.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/linterdiction-de-quitter-le-territoire-visant-le-catholicos-et-six-hauts-dignitaires-de-leglise-a-ete-levee/",
+          "title": "L’interdiction de quitter le territoire visant le Catholicos et six hauts dignitaires de l’Église a été levée"
+        }
+      ]
+    },
+    {
+      "title": "Candidature arménienne à l'UNESCO et conférence à Venise",
+      "text": "L'Arménie présente la candidature des « Pierres du Dragon de Tirinkatar et du site antique » à la Liste principale de l'UNESCO. Par ailleurs, la troisième conférence des centres d'études arméniennes s'est tenue à Venise.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/discussion-sur-la-candidature-des-pierres-du-dragon-de-tirinkatar-et-du-site-antique-presentee-par-larmenie-a-la-liste-principale-de-lunesco/",
+          "title": "Discussion sur la candidature des « Pierres du Dragon de Tirinkatar et du site antique » présentée par l’Arménie à la Liste principale de l’UNESCO"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-troisieme-conference-des-centres-detudes-armeniennes-sest-tenue-a-venise/",
+          "title": "La troisième conférence des centres d’études arméniennes s’est tenue à Venise"
+        }
+      ]
+    },
+    {
+      "title": "Procès intenté par Pachinian contre des médias d'opposition",
+      "text": "Le Premier ministre Nikol Pachinian poursuit en justice des médias d'opposition pour des allégations de détournement de fonds lors de la COP17. Cette action judiciaire s'inscrit dans un climat politique tendu.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-poursuit-des-medias-dopposition-pour-des-allegations-de-detournement-lors-de-la-cop17/",
+          "title": "Pachinian poursuit des médias d’opposition pour des allégations de détournement lors de la COP17"
+        }
+      ]
+    }
+  ]
+}

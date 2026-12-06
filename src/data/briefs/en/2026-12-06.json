@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-06",
+  "lang": "en",
+  "generatedAt": "2026-12-06T03:30:20.496Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian outlets focus on peace talks with Azerbaijan, economic policy, and domestic politics, while international wires cover regional security and a major infrastructure project.",
+  "topics": [
+    {
+      "title": "Armenia–Azerbaijan peace talks advance in Ganja",
+      "text": "National Assembly Speaker Alen Simonyan met Azerbaijani presidential aide Hikmet Hajiyev in Ganja to discuss the peace agenda. Both sides shared details of the meeting, signaling continued diplomatic engagement.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267523",
+          "title": "Alen Simonyan shares details of meeting with Hikmet Hajiyev in Ganja"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267521",
+          "title": "Alen Simonyan and Hikmet Hajiyev discuss Armenia–Azerbaijan peace agenda in Ganja"
+        }
+      ]
+    },
+    {
+      "title": "Pashinyan presses government on business climate and shadow economy",
+      "text": "Prime Minister Nikol Pashinyan urged officials to address concerns raised by businesses and emphasized transparency and tax compliance. He linked Armenia's security to economic development and called for a new growth formula.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267516",
+          "title": "Pashinyan urges government to respond to concerns raised by businesses"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267491",
+          "title": "Pashinyan stresses business transparency and efforts to tackle shadow economy"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267489",
+          "title": "Pashinyan links Armenia’s security to economic development and tax payments"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267488",
+          "title": "Armenia needs a new formula for economic growth, Pashinyan says"
+        }
+      ]
+    },
+    {
+      "title": "Armenia elected vice-chair of Kimberley Process",
+      "text": "Armenia has been chosen as vice-chair of the Kimberley Process Certification Scheme for rough diamonds. The role underscores the country's participation in global trade governance.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267504",
+          "title": "Armenia elected vice-chair of the Kimberley Process"
+        }
+      ]
+    },
+    {
+      "title": "Kocharyan detention appeal ruling due 10 December",
+      "text": "A court will publish its ruling on the appeal against the extension of former president Robert Kocharyan's detention on 10 December. The case remains a focal point of domestic political attention.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267499",
+          "title": "Ruling on appeal against extension of Robert Kocharyan’s detention to be published on 10 December"
+        }
+      ]
+    },
+    {
+      "title": "Armenian firm plans $4.4 million data center investment",
+      "text": "An Armenian company announced plans to build a data center with a $4.4 million investment, highlighted in this week's business roundup. The project signals growth in the technology infrastructure sector.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015800",
+          "title": "Armenian company plans $4.4M data center: THIS WEEK IN BUSINESS"
+        }
+      ]
+    },
+    {
+      "title": "Fitch forecasts stronger economic growth for Armenia",
+      "text": "Rating agency Fitch projects Armenia's economic growth will outpace its peers in the coming period. The forecast aligns with government efforts to stimulate development.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267496",
+          "title": "Fitch forecasts stronger economic growth for Armenia than for peers"
+        }
+      ]
+    },
+    {
+      "title": "Regional security tensions persist",
+      "text": "Russia reiterated it will never accept Ukraine's NATO membership, while Türkiye's foreign minister said the region is tired of recurring wars. A tanker was also struck off the UAE coast, adding to maritime security concerns.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267515",
+          "title": "Russia will never accept Ukraine’s NATO membership, Lavrov says"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267510",
+          "title": "Tanker catches fire after being struck by unidentified projectile off UAE coast"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267509",
+          "title": "Türkiye’s foreign minister says region is tired of recurring wars and conflicts"
+        }
+      ]
+    }
+  ]
+}
