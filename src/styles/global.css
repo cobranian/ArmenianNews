@@ -3807,6 +3807,9 @@ html.js .reveal.is-visible {
   flex-direction: column;
   gap: 18px;
   outline: none;
+  /* Le geste horizontal est à la visionneuse (glissement, Lightbox.jsx), le
+     vertical au navigateur : la fiche défile toujours, résumé déplié. */
+  touch-action: pan-y;
 }
 .lb__frame {
   position: relative;

@@ -4,6 +4,12 @@ import { useI18n } from '../i18n.jsx'
 import { Motif } from './motifs.jsx'
 import { ShareBar } from './ShareBar.jsx'
 import { ZoomView } from './ZoomView.jsx'
+import { axisLock, swipeStep, dragOpacity } from '../swipe.js'
+
+// Glissement : la scène sort de son côté, puis la suivante entre de l'autre.
+const OUT_MS = 180
+const IN_MS = 220
+const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /* ------------------------------------------------------------------ *
  * Lightbox — the social cards enlarge in place instead of leaving the
@@ -54,6 +60,101 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
     },
     [n],
   )
+
+  // --- Glisser d'une image à l'autre (spec 2026-12-06-glissement-visionneuse).
+  // La scène suit le doigt par son style inline, posé ici et jamais par React
+  // (pas un rendu par mouvement). Au repos ce style est VIDÉ : un transform,
+  // même nul, ferait de la scène le bloc conteneur du .lb__close fixe sur
+  // ordinateur. Les décisions (axe, seuil, opacité) sont dans src/swipe.js.
+  const drag = useRef(null) // { id, x, y, t, axis, dx } du geste en cours
+  const busy = useRef(false) // une animation joue : on n'en lance pas d'autre
+  const swallow = useRef(false) // le clic qui suit un glissement est avalé
+  const timers = useRef([])
+  useEffect(() => () => timers.current.forEach(clearTimeout), [])
+  const after = (ms, fn) => timers.current.push(setTimeout(fn, ms))
+
+  const setStage = (transform, opacity, ms) => {
+    const s = stageRef.current?.style
+    if (!s) return
+    s.transition = ms ? `transform ${ms}ms var(--ease), opacity ${ms}ms var(--ease)` : 'none'
+    s.transform = transform
+    s.opacity = opacity
+  }
+  const restStage = () => {
+    const s = stageRef.current?.style
+    if (!s) return
+    s.transition = ''
+    s.transform = ''
+    s.opacity = ''
+  }
+  const stageWidth = () => stageRef.current?.offsetWidth || window.innerWidth
+
+  const finishSwipe = (step) => {
+    if (reducedMotion()) {
+      restStage()
+      if (step) go(step)
+      return
+    }
+    busy.current = true
+    if (!step) {
+      setStage('none', '1', OUT_MS)
+      after(OUT_MS, () => {
+        restStage()
+        busy.current = false
+      })
+      return
+    }
+    const w = stageWidth()
+    setStage(`translateX(${-step * w}px)`, '0', OUT_MS)
+    after(OUT_MS, () => {
+      go(step)
+      setStage(`translateX(${step * w * 0.3}px)`, '0', 0)
+      void stageRef.current?.offsetWidth // la position d'entrée est posée avant l'animation
+      setStage('none', '1', IN_MS)
+      after(IN_MS, () => {
+        restStage()
+        busy.current = false
+      })
+    })
+  }
+
+  const onPointerDown = (e) => {
+    swallow.current = false
+    if (n < 2 || busy.current || drag.current) return
+    if (e.pointerType === 'mouse' && e.button !== 0) return
+    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, axis: null, dx: 0 }
+  }
+  const onPointerMove = (e) => {
+    const d = drag.current
+    if (!d || e.pointerId !== d.id) return
+    const dx = e.clientX - d.x
+    if (!d.axis) {
+      d.axis = axisLock(dx, e.clientY - d.y)
+      if (!d.axis) return
+      // Vertical : le geste appartient au défilement de la fiche.
+      if (d.axis === 'y') {
+        drag.current = null
+        return
+      }
+      swallow.current = true
+      e.currentTarget.setPointerCapture?.(e.pointerId)
+    }
+    d.dx = dx
+    setStage(`translateX(${dx}px)`, String(dragOpacity(dx, stageWidth())), 0)
+  }
+  const onPointerEnd = (e) => {
+    const d = drag.current
+    if (!d || e.pointerId !== d.id) return
+    drag.current = null
+    if (d.axis !== 'x') return
+    finishSwipe(e.type === 'pointercancel' ? 0 : swipeStep(d.dx, e.timeStamp - d.t))
+  }
+  const onClickCapture = (e) => {
+    if (!swallow.current) return
+    swallow.current = false
+    e.preventDefault()
+    e.stopPropagation()
+  }
 
   // Remember what had focus, lock the page scroll, focus the dialog; put it
   // all back when the lightbox closes.
@@ -157,7 +258,16 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
         </button>
       )}
 
-      <div className="lb__stage" ref={stageRef} tabIndex={-1}>
+      <div
+        className="lb__stage"
+        ref={stageRef}
+        tabIndex={-1}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerEnd}
+        onPointerCancel={onPointerEnd}
+        onClickCapture={onClickCapture}
+      >
         <div
           className={`lb__frame${showPhoto ? '' : ' lb__frame--motif'}`}
           style={
@@ -176,7 +286,7 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
               // l'alt de l'<img> dans le nom accessible.
               aria-label={item.alt ? `${t('lb.zoom')}, ${item.alt}` : t('lb.zoom')}
             >
-              <img className="lb__img" src={item.img} alt={item.alt} />
+              <img className="lb__img" src={item.img} alt={item.alt} draggable={false} />
             </button>
           ) : (
             <svg className="lb__motif" viewBox="0 0 100 100" aria-hidden="true">
