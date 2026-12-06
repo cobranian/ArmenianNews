@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:23:46.064Z",
+  "generatedAt": "2026-12-06T12:23:46.145Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -7,7 +7,7 @@
         {
           "title": "Arménie-UE : le partenariat au cœur des échanges entre le président Khachaturian et les ambassadeurs européens",
           "url": "https://courrier.am/armenie-ue-le-partenariat-au-coeur-des-echanges-entre-le-president-khachaturian-et-les-ambassadeurs",
-          "date": "2026-12-04T05:34:00.000Z",
+          "date": "2026-12-06T09:21:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_1.png.avif?itok=VUUQCSAf",
           "rubric": "politique"
         },
@@ -110,16 +110,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/images_1.jpg.avif?itok=56yfMsuF"
         },
         {
-          "title": "Les premiers logements de la « Cité universitaire » prévus pour 2027",
-          "url": "https://courrier.am/les-premiers-logements-de-la-cite-universitaire-prevus-pour-2027",
-          "date": "2026-11-18T09:04:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/IMG_8962.jpeg.avif?itok=f4PMG66v"
-        },
-        {
           "title": "La population de l’Arménie dépasse les 3,1 millions d’habitants",
           "url": "https://courrier.am/la-population-de-larmenie-depasse-les-31-millions-dhabitants",
           "date": "2026-11-18T08:15:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/images.png.avif?itok=OCE5LcMh"
+        },
+        {
+          "title": "Les premiers logements de la « Cité universitaire » prévus pour 2027",
+          "url": "https://courrier.am/les-premiers-logements-de-la-cite-universitaire-prevus-pour-2027",
+          "date": "2026-11-18T09:04:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/IMG_8962.jpeg.avif?itok=f4PMG66v"
         },
         {
           "title": "L’Arménie envisage de repousser à 32 ans la limite d’âge du report du service militaire pour certains étudiants",
@@ -128,16 +128,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/p1085601.jpg.avif?itok=ivvnccVI"
         },
         {
-          "title": "HayMed sensibilise les agriculteurs aux risques des pesticides et aux alternatives biologiques",
-          "url": "https://courrier.am/haymed-sensibilise-les-agriculteurs-aux-risques-des-pesticides-et-aux-alternatives-biologiques",
-          "date": "2026-11-13T07:14:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/go.jpg.avif?itok=2Q7rK5Yq"
-        },
-        {
           "title": "« 100 idées pour l’Arménie » : 180 projets présentés pour la 10e édition du concours jeunesse",
           "url": "https://courrier.am/100-idees-pour-larmenie-180-projets-presentes-pour-la-10e-edition-du-concours-jeunesse",
           "date": "2026-11-17T09:20:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2659.jpg.avif?itok=XQnDqB1F"
+        },
+        {
+          "title": "HayMed sensibilise les agriculteurs aux risques des pesticides et aux alternatives biologiques",
+          "url": "https://courrier.am/haymed-sensibilise-les-agriculteurs-aux-risques-des-pesticides-et-aux-alternatives-biologiques",
+          "date": "2026-11-13T07:14:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/go.jpg.avif?itok=2Q7rK5Yq"
         }
       ]
     },
@@ -310,17 +310,17 @@
           "rubric": "culture"
         },
         {
-          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
-          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
-          "rubric": "monde"
-        },
-        {
           "title": "Cinq films français pour changer notre regard sur la biodiversité",
           "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
+          "rubric": "monde"
+        },
+        {
+          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
+          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
           "rubric": "monde"
         },
         {
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Փրկարարներն արգելափակումից դուրս են բերել 47 տրանսպորտային միջոց և օգնություն ցուցաբերել 63 քաղաքացու",
+            "url": "https://hy.armradio.am/archives/774993",
+            "date": "2026-12-06T11:50:33.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/933165294_1881705416179258_1723763292845864702_n-768x512.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Հրազդանում տեղի ունեցած միջադեպի արդյունքում երկու անձ ձերբակալվել է",
             "url": "https://hy.armradio.am/archives/774982",
             "date": "2026-12-06T10:43:08.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-12-05T08:19:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/932153965-122100014547571435-2354058900820319399-n-_x892-quality80-768x432.jpg",
             "category": "Հասարակություն"
-          },
-          {
-            "title": "Սիսիանի տրանսպորտում այսուհետ հնարավոր է վճարել նաև բանկային քարտերով և սմարթֆոններով",
-            "url": "https://hy.armradio.am/archives/774882",
-            "date": "2026-12-05T07:01:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/939708912_1878625033490405_7668955593088878006_n-768x512.jpg",
-            "category": "Կարևոր"
           }
         ]
       },
@@ -1375,6 +1375,20 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Իսրայելը հայտարարել է Գազայում ՀԱՄԱՍ-ի զինված թևի ղեկավարի սպանության մասին",
+            "url": "https://hy.armradio.am/archives/774997",
+            "date": "2026-12-06T11:49:11.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/80152133_1004-768x336.webp",
+            "category": "Միջազգային"
+          },
+          {
+            "title": "Հորմուզի նեղուցի մոտ 5 նավթատար է այրվել",
+            "url": "https://hy.armradio.am/archives/774992",
+            "date": "2026-12-06T11:42:33.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/80148555_1004-768x336.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "ԱՄՆ-ում մահապատժի է ենթարկվել Ֆորտ Հուդում իր զինակիցներին կրակած նախկին զինվորականը",
             "url": "https://hy.armradio.am/archives/774989",
             "date": "2026-12-06T11:06:55.000Z",
@@ -1428,20 +1442,6 @@
             "url": "https://hy.armradio.am/archives/774693",
             "date": "2026-12-04T08:05:08.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/photo_2026-12-04_11-08-13-768x512.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Սիրիայի ռազմածովային ուժերի հրամանատարը զոհվել է զորավարժության ժամանակ",
-            "url": "https://hy.armradio.am/archives/774674",
-            "date": "2026-12-04T06:17:14.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/photo_2026-12-04_10-16-02.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Չեղած զրույցը՝ միջուկային սպառնալիքների պատճառ․ մեծ սկանդալ Մոսկվայի եւ Փարիզի ու Լոնդոնի միջեւ",
-            "url": "https://hy.armradio.am/archives/774662",
-            "date": "2026-12-04T05:02:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/Prime_Minister_Andy_Burnham_meets_Emmanuel_Macron_55506125921-768x438.jpeg",
             "category": "Կարևոր"
           }
         ]
@@ -2130,6 +2130,13 @@
       "categoryKey": "actualites",
       "articles": [
         {
+          "title": "Ararat Mirzoyan : Les fleurs arméniennes sont vendues au Turkménistan, en Turquie et en Lettonie, les pêches à Oman et les tomates en France",
+          "url": "https://www.armenews.com/ararat-mirzoyan-les-fleurs-armeniennes-sont-vendues-au-turkmenistan-en-turquie-et-en-lettonie-les-peches-a-oman-et-les-tomates-en-france/",
+          "date": "2026-12-06T12:19:03.000Z",
+          "image": "https://www.armenews.com/wp-content/uploads/2026/12/349123.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Alen Simonyan de retour de Gandja (Azerbaïdjan) : « J’évalue la réunion de manière très positive »",
           "url": "https://www.armenews.com/alen-simonyan-de-retour-de-gandja-azerbaidjan-jevalue-la-reunion-de-maniere-tres-positive/",
           "date": "2026-12-06T10:53:37.000Z",
@@ -2191,13 +2198,6 @@
           "date": "2026-12-06T07:30:01.000Z",
           "image": "https://www.armenews.com/wp-content/uploads/2026/12/Capture-decran-2026-12-06-a-07.11.59.png",
           "rubric": "opinion"
-        },
-        {
-          "title": "Malgré de nombreux obstacles, les troupes artistiques de l’Artsakh arrivent à Sofia pour participer au festival international Eurofest",
-          "url": "https://www.armenews.com/malgre-de-nombreux-obstacles-les-troupes-artistiques-de-lartsakh-arrivent-a-sofia-pour-participer-au-festival-international-eurofest/",
-          "date": "2026-12-06T07:29:19.000Z",
-          "image": "https://www.armenews.com/wp-content/uploads/2026/12/Capture-decran-2026-12-06-a-08.21.57.png",
-          "rubric": "societe"
         }
       ]
     },
@@ -4191,6 +4191,18 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Վոլոդինը հայտարարել է, թե Հայաստանը կարող է վերսկսել աշխատանքը ՀԱՊԿ-ում, եթե մտածում է անվտանգության հարցերի մասին",
+            "url": "https://armenpress.am/hy/article/1267540",
+            "date": "2026-12-06T12:24:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/06/At4P9heKVGEGTOrbaNXQe4UXlKcYHYsfI4nb8c9A.webp"
+          },
+          {
+            "title": "Դանակահարությամբ սպանություն Հրազդանում․ կասկածյալը 17-ամյա պատանի է",
+            "url": "https://armenpress.am/hy/article/1267538",
+            "date": "2026-12-06T11:50:45.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/06/FjQBJlD45lK26RgnboAssVLarKb0T6JOBzigbP5t.webp"
+          },
+          {
             "title": "ՀԱՊԿ ԽՎ խորհրդի անդամների հետ Պուտինի հանդիպումը որևէ կապ չունի Փաշինյանի՝ ՌԴ այցի հետ․ Պեսկով",
             "url": "https://armenpress.am/hy/article/1267537",
             "date": "2026-12-06T10:52:39.000Z",
@@ -4237,18 +4249,6 @@
             "url": "https://armenpress.am/hy/article/1267530",
             "date": "2026-12-06T08:28:45.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/06/8cDuL0Zxm74KQmQPO8Mtyg9nA1UqqMCdcUJW2t6G.webp"
-          },
-          {
-            "title": "Հայաստանն ու Չինաստանը քննարկել են «Խաղաղության խաչմերուկ» ու «Գոտի և ճանապարհ» նախաձեռնությունների համադրման հնարավորությունները",
-            "url": "https://armenpress.am/hy/article/1267529",
-            "date": "2026-12-06T08:18:45.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/06/eEye0mDaGnHjzQGy1IQwsNl3wHr5rhUQLjbjjghO.webp"
-          },
-          {
-            "title": "Հայաստանի և Չինաստանի արտաքին քաղաքական գերատեսչությունների միջև կայացել են քաղաքական խորհրդակցություններ",
-            "url": "https://armenpress.am/hy/article/1267528",
-            "date": "2026-12-06T08:10:53.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/06/96YgWAnd8rwsZFuILRPtD3W8dl9Lw0LOMkQsAL5s.webp"
           }
         ]
       },
@@ -4668,6 +4668,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Встреча Путина с членами Совета ПА ОДКБ не связана с визитом Пашиняна в Россию. Песков",
+            "url": "https://armenpress.am/ru/article/1267537",
+            "date": "2026-12-06T11:35:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/06/2t2tUQYuSQEVJypu8JvoMx0JGCyxvrtu1Xum3ad3.webp"
+          },
+          {
             "title": "С 8 по 10 декабря температура воздуха будет постепенно понижаться; ожидаются осадки в виде снега и дождя со снегом",
             "url": "https://armenpress.am/ru/article/1267536",
             "date": "2026-12-06T11:18:00.000Z",
@@ -4720,12 +4726,6 @@
             "url": "https://armenpress.am/ru/article/1267528",
             "date": "2026-12-06T08:47:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/06/96YgWAnd8rwsZFuILRPtD3W8dl9Lw0LOMkQsAL5s.webp"
-          },
-          {
-            "title": "Заместитель министра иностранных дел и международной торговли Армении встретилась в Дохе с государственным министром иностранных дел Катара",
-            "url": "https://armenpress.am/ru/article/1267527",
-            "date": "2026-12-06T08:41:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/06/8CwRYDeIyDOwaMn7rpnsEvYC6ueXH4DfNj7jw5NL.webp"
           }
         ]
       },
@@ -6897,6 +6897,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Alen Simonyan y Hikmet Hajiyev se reúnen en Ganja y acuerdan próximo encuentro en Armenia",
+          "url": "https://soyarmenio.com/alen-simonyan-hikmet-hajiyev-reunion-ganja/",
+          "date": "2026-12-06T11:49:49.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/alen-simonyan-hikmet-hajiyev-768x576.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Reapertura del Teatro Armenio Petros Adamyan en Tiflis",
           "url": "https://soyarmenio.com/reapertura-teatro-armenio-petros-adamyan-tiflis/",
           "date": "2026-12-05T17:35:00.000Z",
@@ -6958,13 +6965,6 @@
           "date": "2026-12-04T18:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/10/armenia-dignidad-Azerbaiyan-768x512.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "El papa León XIV aprueba la destitución de Rafael Petros XXI Minasyan al frente de la Iglesia Católica Armenia",
-          "url": "https://soyarmenio.com/papa-leon-destitucion-rafael-petros-minasyan/",
-          "date": "2026-12-04T17:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Rafael-Petros-II-Minasyan-768x512.jpg",
-          "rubric": "politique"
         }
       ]
     },
@@ -6972,6 +6972,12 @@
       "categoryKey": "politica",
       "label": "Política",
       "articles": [
+        {
+          "title": "Alen Simonyan y Hikmet Hajiyev se reúnen en Ganja y acuerdan próximo encuentro en Armenia",
+          "url": "https://soyarmenio.com/alen-simonyan-hikmet-hajiyev-reunion-ganja/",
+          "date": "2026-12-06T11:49:49.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/alen-simonyan-hikmet-hajiyev-768x576.jpg"
+        },
         {
           "title": "La prensa turca analiza el traspaso fronterizo en Armenia y la reconfiguración del orden en el Cáucaso Meridional",
           "url": "https://soyarmenio.com/prensa-turca-frontera-armenia-turquia-iran/",
@@ -7025,12 +7031,6 @@
           "url": "https://soyarmenio.com/armenia-control-fronteras-iran-turquia-2029/",
           "date": "2026-12-03T17:10:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-turquia-frontera-768x432.jpg"
-        },
-        {
-          "title": "Pashinyan condiciona las decisiones sobre el ferrocarril armenio al grupo de trabajo con Rusia",
-          "url": "https://soyarmenio.com/pashinyan-ferrocarril-armenia-grupo-trabajo-rusia/",
-          "date": "2026-12-03T16:20:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/ferrocarril-armenia-rusia-767x511.jpg"
         }
       ]
     },
@@ -7043,6 +7043,12 @@
           "url": "https://soyarmenio.com/reapertura-teatro-armenio-petros-adamyan-tiflis/",
           "date": "2026-12-05T17:35:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/petros-adamyan-tiflis-768x576.jpg"
+        },
+        {
+          "title": "Agresiones y escupitajos contra clérigos armenios en Jerusalén: causas, contexto y disputas territoriales",
+          "url": "https://soyarmenio.com/escupitajos-clerigos-armenios-jerusalen-barrio-armenio/",
+          "date": "2026-12-05T14:30:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/08/judios-escupir-Jerusalen.jpg"
         },
         {
           "title": "Denuncian casi un mes sin noticias del odontólogo John Hakobyan tras ser detenido en el aeropuerto Domodedovo de Moscú",
@@ -7091,12 +7097,6 @@
           "url": "https://soyarmenio.com/martin-karadagian-argentina-titanes-en-el-ring/",
           "date": "2026-11-29T13:04:35.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/11/titanes-en-el-ring-768x512.jpg"
-        },
-        {
-          "title": "Fondo Panarmenio Hayastan lanza la campaña «Armenia entre nosotros» para financiar proyectos clave",
-          "url": "https://soyarmenio.com/fondo-panarmenio-hayastan-armenia-entre-nosotros/",
-          "date": "2026-11-28T14:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/fondo-panarmenio-hayastan-767x511.jpg"
         }
       ]
     },
@@ -7249,6 +7249,12 @@
           "image": "https://soyarmenio.com/wp-content/uploads/made-in-turkey-turquia.jpg"
         },
         {
+          "title": "Agresiones y escupitajos contra clérigos armenios en Jerusalén: causas, contexto y disputas territoriales",
+          "url": "https://soyarmenio.com/escupitajos-clerigos-armenios-jerusalen-barrio-armenio/",
+          "date": "2026-12-05T14:30:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/08/judios-escupir-Jerusalen.jpg"
+        },
+        {
           "title": "Irán celebra cumbre de la Organización de Cooperación Económica ante sanciones y bloqueo marítimo",
           "url": "https://soyarmenio.com/iran-celebra-cumbre-organizacion-cooperacion-economica/",
           "date": "2026-12-04T20:00:00.000Z",
@@ -7289,12 +7295,6 @@
           "url": "https://soyarmenio.com/democratas-critican-trump-restricciones-azerbaiyan/",
           "date": "2026-12-04T14:15:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/democratas-trump-azerbaiyan-767x510.jpg"
-        },
-        {
-          "title": "Turquía pide a Washington retomar el programa F-35 y reevalúa su estrategia militar y geopolítica",
-          "url": "https://soyarmenio.com/turquia-pide-eeuu-retomar-programa-f-35/",
-          "date": "2026-12-04T12:35:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/turquia-programa-F-35-768x432.jpg"
         }
       ]
     },
@@ -9905,6 +9905,12 @@
         "label": "Աշխարհ",
         "articles": [
           {
+            "title": "Իսրայելում ընդդիմությունը փորձում է նոր կառավարություն ձևավորել՝ առանց Նեթանյահուի",
+            "url": "https://civilnet.am/hy/news/1015819",
+            "date": "2026-12-06T12:03:26.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/06/eQ045SuUK6OwJrga.webp"
+          },
+          {
             "title": "Meta-ն Ավստրալիայում արգելափակել է դեռահասների ավելի քան 1,5 միլիոն օգտահաշիվ",
             "url": "https://civilnet.am/hy/news/1015818",
             "date": "2026-12-06T10:15:36.000Z",
@@ -9957,12 +9963,6 @@
             "url": "https://civilnet.am/hy/news/1015562",
             "date": "2026-11-22T14:36:21.000Z",
             "image": "https://civilnet.am/storage/media/26/11/22/F6Sp7avjbKSGbAIz.webp"
-          },
-          {
-            "title": "Հարավային Կորեայում կրթության նախարարը հրաժարական է տվել AI-ի միջոցով խաբեության սկանդալի ֆոնին",
-            "url": "https://civilnet.am/hy/news/1015558",
-            "date": "2026-11-22T12:47:27.000Z",
-            "image": "https://civilnet.am/storage/media/26/11/22/z0HAp8gkStsSctgB.webp"
           }
         ]
       },
@@ -10449,6 +10449,12 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "Strong Armenia Calls on U.S. to Clarify Former Ambassador Matthew Bryza’s Statements on “Western Azerbaijan”",
+            "url": "https://news.am/en/news/1079420",
+            "date": "2026-12-06T11:59:00.000Z",
+            "image": "https://news.am/storage/media/26/10/29/akUijD95HlgW6lp9.webp"
+          },
+          {
             "title": "Iran's Foreign Ministry comments on Aliyev's remarks about the country at the White House",
             "url": "https://news.am/en/news/1079235",
             "date": "2026-12-05T06:58:27.000Z",
@@ -10501,12 +10507,6 @@
             "url": "https://news.am/en/news/1079040",
             "date": "2026-12-04T08:05:00.000Z",
             "image": "https://news.am/storage/media/26/12/04/qiHHWN1JLMLYviD6.webp"
-          },
-          {
-            "title": "Armenia ex-President Robert Kocharyan announces need to include materials of principle importance in case materials",
-            "url": "https://news.am/en/news/1079024",
-            "date": "2026-12-04T07:50:00.000Z",
-            "image": "https://i.ytimg.com/vi/YKX3cz39zTA/hqdefault.jpg"
           }
         ]
       },
@@ -11111,6 +11111,30 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Ազիզի. Իրանն աշխարհին ուժի նոր հայեցակարգ է ցուցադրել ԱՄՆ-ի հետ դիմակայությունում",
+            "url": "https://news.am/hy/news/1079404",
+            "date": "2026-12-06T12:23:00.000Z",
+            "image": "https://news.am/storage/media/26/08/05/ASiO2uXKNtVAXDkD.webp"
+          },
+          {
+            "title": "Սպիտակ տան նոր մամուլի քարտուղարը կասկածի տակ է դրել 1991 թվականի սահմաններով բոլոր տարածքներն Ուկրաինային վերադարձնելու իրատեսականությունը",
+            "url": "https://news.am/hy/news/1079402",
+            "date": "2026-12-06T12:08:00.000Z",
+            "image": "https://news.am/storage/media/26/12/06/duivvwbSnKqQxWG7.webp"
+          },
+          {
+            "title": "«Ուժեղ Հայաստանը» կոչ է արել ԱՄՆ դեսպանությանը պարզաբանել «Արևմտյան Ադրբեջանի» մասին նախկին դեսպան Մեթյու Բրայզայի հայտարարությունները",
+            "url": "https://news.am/hy/news/1079420",
+            "date": "2026-12-06T11:59:26.000Z",
+            "image": "https://news.am/storage/media/26/10/29/akUijD95HlgW6lp9.webp"
+          },
+          {
+            "title": "Արաղչի․ Իրանը չի փոխել միջուկային դոկտրինը և հավատարիմ է մնում Միջուկային զենքի չտարածման մասին պայմանագրին",
+            "url": "https://news.am/hy/news/1079399",
+            "date": "2026-12-06T11:37:00.000Z",
+            "image": "https://news.am/storage/media/26/09/28/E3FBHKOexrC9wRSD.webp"
+          },
+          {
             "title": "ՌԴ Պետդումայի նախագահը Հայաստանին կոչ է արել միանալ ՀԱՊԿ շրջանակներում աշխատանքին",
             "url": "https://news.am/hy/news/1079416",
             "date": "2026-12-06T11:19:57.000Z",
@@ -11145,30 +11169,6 @@
             "url": "https://news.am/hy/news/1079395",
             "date": "2026-12-06T09:47:41.000Z",
             "image": "https://news.am/storage/media/26/09/08/PpdIvGtZ37ggs9lr.webp"
-          },
-          {
-            "title": "Զելենսկին հաստատել է, որ ԱՄՆ-ում կայանալիք G20-ի գագաթնաժողովին մասնակցելու հրավեր չի ստացել",
-            "url": "https://news.am/hy/news/1079380",
-            "date": "2026-12-06T09:05:00.000Z",
-            "image": "https://news.am/storage/media/26/10/20/A30iq0HoKxfLUtFq.webp"
-          },
-          {
-            "title": "Իսրայելում վեց անձ է ձերբակալվել Իրանի օգտին լրտեսության կասկածանքով․ նրանց թվում զինծառայող կա",
-            "url": "https://news.am/hy/news/1079369",
-            "date": "2026-12-06T08:04:00.000Z",
-            "image": "https://news.am/storage/media/26/08/06/9PO8lQNmBCV3EnRi.webp"
-          },
-          {
-            "title": "Ադրբեջանի ԱԳՆ-ն «անընդունելի» է համարել Իրանի արձագանքը Ալիևի հայտարարություններին",
-            "url": "https://news.am/hy/news/1079382",
-            "date": "2026-12-06T08:01:58.000Z",
-            "image": "https://news.am/storage/media/26/12/02/ODrvrJCYLfqYlxEt.webp"
-          },
-          {
-            "title": "ԿՀՎ ղեկավար. Թրամփը Իրանի նկատմամբ «ռազմավարական համբերության» գիծ է որդեգրել",
-            "url": "https://news.am/hy/news/1079368",
-            "date": "2026-12-06T07:48:00.000Z",
-            "image": "https://news.am/storage/media/26/11/05/YwX4yf7jgWt5MkJb.webp"
           }
         ]
       },
@@ -11375,6 +11375,12 @@
         "label": "NEWS.am Style",
         "articles": [
           {
+            "title": "Եթե Հայաստանը դառնար Պանեմ․ ինչպիսի՞ն կլիներ երկիրը «Քաղցած խաղերի» տիեզերքում",
+            "url": "https://style.news.am/arm/news/117478/",
+            "date": "2026-12-06T12:28:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117478.jpg"
+          },
+          {
             "title": "Հայկական ոճը. մորթե առավելապաշտություն և 2000-ականների գեղագիտության վերադարձը",
             "url": "https://style.news.am/arm/news/117480/",
             "date": "2026-12-06T10:35:00.000Z",
@@ -11427,12 +11433,6 @@
             "url": "https://style.news.am/arm/news/117472/",
             "date": "2026-12-05T11:13:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117472.jpg"
-          },
-          {
-            "title": "«Ամերիկյան թագավորական տոհմը»․ Մայքլ Ֆասբենդերը Netflix-ի նոր սերիալում կմարմնավորի Քենեդիների ընտանիքի ղեկավարին",
-            "url": "https://style.news.am/arm/news/117471/",
-            "date": "2026-12-05T10:09:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117471.jpg"
           }
         ]
       },
@@ -11573,6 +11573,24 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Ավստրալիայում տարեսկզբից գրանցվել է շնաձկան հինգերորդ մահաբեր հարձակումը",
+            "url": "https://news.am/hy/news/1079400",
+            "date": "2026-12-06T11:52:00.000Z",
+            "image": "https://news.am/storage/media/26/06/13/EgI9DjID2jotPnjg.webp"
+          },
+          {
+            "title": "Եղանակային անբարենպաստ պայմանների հետևանքով հանրապետության տարբեր հատվածներում արձանագրվել են հոսանքազրկումներ",
+            "url": "https://news.am/hy/news/1079419",
+            "date": "2026-12-06T11:40:16.000Z",
+            "image": "https://news.am/storage/media/26/12/06/okY0uzcuUTdhI9cJ.webp"
+          },
+          {
+            "title": "Փրկարարներն արգելափակումից դուրս են բերել 47 տրանսպորտային միջոց և օգնություն ցուցաբերել 63 քաղաքացու",
+            "url": "https://news.am/hy/news/1079418",
+            "date": "2026-12-06T11:37:46.000Z",
+            "image": "https://news.am/storage/media/26/12/06/RYgjvwRf4aXdSpO3.webp"
+          },
+          {
             "title": "Կոտայքի մարզում Եգիպտոսի քաղաքացիներ են վթարի ենթարկվել",
             "url": "https://news.am/hy/news/1079407",
             "date": "2026-12-06T10:58:08.000Z",
@@ -11613,24 +11631,6 @@
             "url": "https://news.am/hy/news/1079346",
             "date": "2026-12-05T19:26:19.000Z",
             "image": "https://news.am/storage/media/26/12/05/8nqTdxwqDncSQqYz.webp"
-          },
-          {
-            "title": "«Ինչպես սերիալում». Բրազիլիայում հայտնի երգչի ինքնաթիռը բախվել է նախկին կնոջ ինքնաթիռին",
-            "url": "https://news.am/hy/news/1079332",
-            "date": "2026-12-05T19:24:00.000Z",
-            "image": "https://news.am/storage/media/26/12/05/v6zFWkqyopvL1J9p.webp"
-          },
-          {
-            "title": "Թրամփին իր Նոբելյան մեդալը հանձնած Մաչադոյի ավտոշարասյան վրա քարեր և շշեր են նետել",
-            "url": "https://news.am/hy/news/1079313",
-            "date": "2026-12-05T16:51:00.000Z",
-            "image": "https://news.am/storage/media/26/07/09/CGfOUkRmUzmDxwRO.webp"
-          },
-          {
-            "title": "Հրդեհ Չեխիայի ծերանոցում․ առնվազն երկու մարդ է զոհվել",
-            "url": "https://news.am/hy/news/1079295",
-            "date": "2026-12-05T14:56:00.000Z",
-            "image": "https://news.am/storage/media/26/12/05/qPNlenO1tCLVM7uk.webp"
           }
         ]
       },
@@ -11773,6 +11773,30 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Азизи: Иран продемонстрировал миру новую концепцию силы в противостоянии с США",
+            "url": "https://news.am/ru/news/1079404",
+            "date": "2026-12-06T12:23:00.000Z",
+            "image": "https://news.am/storage/media/26/08/05/ASiO2uXKNtVAXDkD.webp"
+          },
+          {
+            "title": "Новый пресс-секретарь Белого дома усомнился в реалистичности возвращения Украине всех территорий в границах 1991 года",
+            "url": "https://news.am/ru/news/1079402",
+            "date": "2026-12-06T12:08:00.000Z",
+            "image": "https://news.am/storage/media/26/12/06/duivvwbSnKqQxWG7.webp"
+          },
+          {
+            "title": "«Сильная Армения» призвала посольство США разъяснить заявления экс-посла Мэттью Брайзы о «Западном Азербайджане»",
+            "url": "https://news.am/ru/news/1079420",
+            "date": "2026-12-06T11:59:26.000Z",
+            "image": "https://news.am/storage/media/26/10/29/akUijD95HlgW6lp9.webp"
+          },
+          {
+            "title": "Арагчи: Иран не менял ядерную доктрину и остается приверженным ДНЯО",
+            "url": "https://news.am/ru/news/1079399",
+            "date": "2026-12-06T11:37:00.000Z",
+            "image": "https://news.am/storage/media/26/09/28/E3FBHKOexrC9wRSD.webp"
+          },
+          {
             "title": "Председатель Госдумы РФ призвал Армению присоединиться к работе в рамках ОДКБ",
             "url": "https://news.am/ru/news/1079416",
             "date": "2026-12-06T11:19:57.000Z",
@@ -11807,30 +11831,6 @@
             "url": "https://news.am/ru/news/1079395",
             "date": "2026-12-06T09:47:41.000Z",
             "image": "https://news.am/storage/media/26/09/08/PpdIvGtZ37ggs9lr.webp"
-          },
-          {
-            "title": "Зеленский подтвердил, что не получил приглашения на саммит G20 в США",
-            "url": "https://news.am/ru/news/1079380",
-            "date": "2026-12-06T09:05:00.000Z",
-            "image": "https://news.am/storage/media/26/10/20/A30iq0HoKxfLUtFq.webp"
-          },
-          {
-            "title": "В Израиле задержали шестерых подозреваемых в шпионаже в пользу Ирана: среди них военнослужащий",
-            "url": "https://news.am/ru/news/1079369",
-            "date": "2026-12-06T08:04:00.000Z",
-            "image": "https://news.am/storage/media/26/08/06/9PO8lQNmBCV3EnRi.webp"
-          },
-          {
-            "title": "В МИД Азербайджана посчитали «неприемлемой» реакцию Ирана на заявления Алиева об их собственной стране",
-            "url": "https://news.am/ru/news/1079382",
-            "date": "2026-12-06T08:01:58.000Z",
-            "image": "https://news.am/storage/media/26/12/02/ODrvrJCYLfqYlxEt.webp"
-          },
-          {
-            "title": "Глава ЦРУ: Трамп придерживается линии «стратегического терпения» в отношении Ирана",
-            "url": "https://news.am/ru/news/1079368",
-            "date": "2026-12-06T07:48:00.000Z",
-            "image": "https://news.am/storage/media/26/11/05/YwX4yf7jgWt5MkJb.webp"
           }
         ]
       },
@@ -12037,6 +12037,12 @@
         "label": "NEWS.am Style",
         "articles": [
           {
+            "title": "Если бы Армения стала Панемом: как выглядела бы страна во вселенной «Голодных игр»?",
+            "url": "https://style.news.am/rus/news/117478/",
+            "date": "2026-12-06T12:28:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117478.jpg"
+          },
+          {
             "title": "Армянский стиль в лицах: меховой максимализм и возвращение эстетики нулевых",
             "url": "https://style.news.am/rus/news/117480/",
             "date": "2026-12-06T10:35:00.000Z",
@@ -12089,12 +12095,6 @@
             "url": "https://style.news.am/rus/news/117471/",
             "date": "2026-12-05T10:09:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117471.jpg"
-          },
-          {
-            "title": "«Любовь затмила разум»: звезда фильма «Хищник 2» отправится в тюрьму за помощь бойфренду-мошеннику, похитившему $20 млн",
-            "url": "https://style.news.am/rus/news/117470/",
-            "date": "2026-12-05T09:27:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117470.jpg"
           }
         ]
       },
@@ -12235,6 +12235,24 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "В Австралии произошло пятое с начала года смертельное нападение акулы",
+            "url": "https://news.am/ru/news/1079400",
+            "date": "2026-12-06T11:52:00.000Z",
+            "image": "https://news.am/storage/media/26/06/13/EgI9DjID2jotPnjg.webp"
+          },
+          {
+            "title": "Из-за неблагоприятных погодных условий в различных районах Армении зафиксированы отключения электроэнергии",
+            "url": "https://news.am/ru/news/1079419",
+            "date": "2026-12-06T11:40:16.000Z",
+            "image": "https://news.am/storage/media/26/12/06/okY0uzcuUTdhI9cJ.webp"
+          },
+          {
+            "title": "Спасатели вызволили 47 транспортных средств и оказали помощь 63 гражданам",
+            "url": "https://news.am/ru/news/1079418",
+            "date": "2026-12-06T11:37:46.000Z",
+            "image": "https://news.am/storage/media/26/12/06/RYgjvwRf4aXdSpO3.webp"
+          },
+          {
             "title": "В Котайкской области попали в ДТП граждане Египта",
             "url": "https://news.am/ru/news/1079407",
             "date": "2026-12-06T10:58:08.000Z",
@@ -12275,24 +12293,6 @@
             "url": "https://news.am/ru/news/1079346",
             "date": "2026-12-05T19:26:19.000Z",
             "image": "https://news.am/storage/media/26/12/05/8nqTdxwqDncSQqYz.webp"
-          },
-          {
-            "title": "«Как в сериале»: В Бразилии самолет известного певца столкнулся с джетом экс-супруги",
-            "url": "https://news.am/ru/news/1079332",
-            "date": "2026-12-05T19:24:00.000Z",
-            "image": "https://news.am/storage/media/26/12/05/v6zFWkqyopvL1J9p.webp"
-          },
-          {
-            "title": "Кортеж Мачадо, отдавшей Трампу свою Нобелевскую медаль, забросали камнями и бутылками",
-            "url": "https://news.am/ru/news/1079313",
-            "date": "2026-12-05T16:51:00.000Z",
-            "image": "https://news.am/storage/media/26/07/09/CGfOUkRmUzmDxwRO.webp"
-          },
-          {
-            "title": "Пожар в доме для престарелых в Чехии: погибли не менее двух человек",
-            "url": "https://news.am/ru/news/1079295",
-            "date": "2026-12-05T14:56:00.000Z",
-            "image": "https://news.am/storage/media/26/12/05/qPNlenO1tCLVM7uk.webp"
           }
         ]
       },
