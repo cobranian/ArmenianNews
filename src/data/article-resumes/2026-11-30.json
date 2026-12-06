@@ -1,6 +1,6 @@
 {
   "https://armenianweekly.com/2026/11/30/across-a-divided-cyprus-thinking-of-artsakh/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/11/30/across-a-divided-cyprus-thinking-of-artsakh/",
     "lang": "en",
@@ -9,7 +9,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/11/cyprus-divided-feature-768x512.jpg",
     "rubric": "opinion",
     "date": "2026-11-30T16:30:23.000Z",
-    "checkedAt": "2026-12-01T03:32:33.843Z"
+    "checkedAt": "2026-12-06T13:51:29.375Z"
   },
   "https://armenianweekly.com/2026/11/30/armenian-authors-honored-in-2026-indie-author-project-contest/": {
     "url": "https://armenianweekly.com/2026/11/30/armenian-authors-honored-in-2026-indie-author-project-contest/",
@@ -23,7 +23,7 @@
     "stub": true
   },
   "https://armenianweekly.com/2026/11/30/game-setrakian-match/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/11/30/game-setrakian-match/",
     "lang": "en",
@@ -32,7 +32,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/11/game-setrakian-match-feature-768x512.jpg",
     "rubric": "sports",
     "date": "2026-11-30T16:33:04.000Z",
-    "checkedAt": "2026-12-01T03:32:33.843Z"
+    "checkedAt": "2026-12-06T13:51:29.375Z"
   },
   "https://armenianweekly.com/2026/11/30/hairig/": {
     "attempts": 1,
@@ -2670,22 +2670,28 @@
     "lang": "en",
     "source": "asbarez",
     "title": "Beyond the Preamble: The Human Rights Risks in Armenia’s Draft Constitution",
-    "image": "https://media.asbarez.com/wp-content/uploads/2026/11/30110219/everyhumanhasrights-300x199.jpg",
-    "rubric": "politique",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/11/30110219/everyhumanhasrights.jpg",
+    "rubric": "opinion",
     "date": "2026-11-30T19:02:58.000Z",
-    "checkedAt": "2026-12-01T01:30:11.712Z"
+    "checkedAt": "2026-12-06T13:51:29.375Z",
+    "hash": "a6085e9d2e45",
+    "lastCallAt": "2026-12-06T13:51:29.375Z"
   },
   "https://asbarez.com/hamazkayin-elects-new-regional-executive-2/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "en": "The Hamazkayin Armenian Cultural and Educational Association Western U.S. held its 27th Regional Convention on November 22 at the Aris Stambolian Center in Glendale. Dikran Babakian represented the Central Executive, while ARF representatives Raffi Sarkissian and Raffi Kouyoumjian attended as guests. Delegates from six chapters and eight specialized chapters reviewed the outgoing Executive's report and commended the acquisition of the center. The assembly elected the new Regional Executive Board for the 2026–2028 term."
+    },
     "url": "https://asbarez.com/hamazkayin-elects-new-regional-executive-2/",
     "lang": "en",
     "source": "asbarez",
     "title": "Hamazkayin Elects New Regional Executive",
-    "image": "https://media.asbarez.com/wp-content/uploads/2026/11/30122242/hamazkayin-27-regional-meeting-picture-300x129.jpg",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/11/30122242/hamazkayin-27-regional-meeting-picture.jpg",
     "rubric": "diaspora",
     "date": "2026-11-30T20:23:46.000Z",
-    "checkedAt": "2026-12-01T00:29:50.196Z"
+    "checkedAt": "2026-12-06T13:51:29.375Z",
+    "hash": "aa6c7809a066",
+    "lastCallAt": "2026-12-06T13:51:29.375Z"
   },
   "https://asbarez.com/pashinians-civil-contract-party-failed-to-prevail-in-local-elections-this-weekend/": {
     "attempts": 1,
@@ -2946,7 +2952,7 @@
     "lastCallAt": "2026-11-30T14:30:12.388Z"
   },
   "https://civilnet.am/hy/news/1015732": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://civilnet.am/hy/news/1015732",
     "lang": "hy",
@@ -2955,9 +2961,9 @@
     "image": "https://civilnet.am/storage/media/26/11/30/H4Pm5rsFyvdmipMM.webp",
     "rubric": "monde",
     "date": "2026-11-30T14:34:21.000Z",
-    "checkedAt": "2026-11-30T15:30:14.233Z",
+    "checkedAt": "2026-12-06T13:51:29.375Z",
     "hash": "5b286f004b78",
-    "lastCallAt": "2026-11-30T15:30:14.233Z"
+    "lastCallAt": "2026-12-06T13:51:29.375Z"
   },
   "https://civilnet.am/hy/news/1015733": {
     "attempts": 1,
@@ -3390,7 +3396,9 @@
   },
   "https://hy.armradio.am/archives/773794": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "hy": "Երևանում Նոյեմբերի 30-ից դեկտեմբերի 4-ը ֆրանկոֆոն թատերական հանդիպումներ են մեկնարկել, որոնց գլխավոր հյուրն է ֆրանսահայ դերասան, ռեժիսոր և դրամատուրգ Սիմոն Աբգարյանը։ Նրա վեց պիեսներից չորսն թարգմանված են հայերեն և հրատարակված առանձին գրքով։ Նախագծի ղեկավար Լուսինե Աբգարյանը նշեց, որ ութ տարիների ընթացքում նախաձեռնությունը դառնացել է պահանջված հարթակ ուսանողների և թատրոնների համար, որոնք հետաքրքրվում են նոր թարգմանություններով։ Ֆրանկոֆոնիայի միջազգային կազմակերպությունը հինգերորդ տարին անընդմեջ աջակցում է նախագծին, և ներկայացուցիչ Պոլ Ֆորը նշեց, որ Հայաստանում ձևավորվել է հետաքրքիր մշակութային միջավայր։ Սիմոն Աբգարյանը բացահայտեց, որ աշխատում է հայկական թեմայով նոր թատերգության վրա, պատմական զուգահեռներ տանելով Տրոյայի և Արցախի ճակատագրերի միջև։ Ծրագիրը կեզրափակվի դեկտեմբերի 4-ին Գայանե Անդրեասյանի բեմադրած «Հեղինեն անկումից հետո» ներկայացմամբ։"
+    },
     "url": "https://hy.armradio.am/archives/773794",
     "lang": "hy",
     "source": "armradio",
@@ -3398,7 +3406,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/11/%D0%9F%D0%BE%D0%B6%D0%B8%D0%BB%D0%BE%D0%B9-%D0%BC%D1%83%D0%B6%D1%87%D0%B8%D0%BD%D0%B0-%D0%BE%D0%B1%D1%8A%D1%8F%D1%81%D0%BD%D1%8F%D0%B5%D1%82-%D0%BD%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B2%D1%8C%D1%8E-768x512.jpg",
     "rubric": "culture",
     "date": "2026-11-30T17:10:00.000Z",
-    "checkedAt": "2026-12-01T02:30:34.291Z"
+    "checkedAt": "2026-12-06T13:51:29.375Z",
+    "hash": "bde2038793f8",
+    "lastCallAt": "2026-12-06T13:51:29.375Z"
   },
   "https://hy.armradio.am/archives/773806": {
     "attempts": 1,
@@ -6543,7 +6553,7 @@
     "lastCallAt": "2026-11-30T15:30:14.233Z"
   },
   "https://soyarmenio.com/empresario-armenio-straife-lobby/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://soyarmenio.com/empresario-armenio-straife-lobby/",
     "lang": "es",
@@ -6552,9 +6562,9 @@
     "image": "https://soyarmenio.com/wp-content/uploads/2026/11/Empresario-armenio-straife-767x511.jpg",
     "rubric": "diaspora",
     "date": "2026-11-30T14:20:00.000Z",
-    "checkedAt": "2026-11-30T14:30:12.388Z",
+    "checkedAt": "2026-12-06T13:51:29.375Z",
     "hash": "064259f0589e",
-    "lastCallAt": "2026-11-30T14:30:12.388Z"
+    "lastCallAt": "2026-12-06T13:51:29.375Z"
   },
   "https://soyarmenio.com/liberan-50000-alevines-rios-armenia-biodiversidad/": {
     "attempts": 1,
@@ -8088,7 +8098,7 @@
     "lastCallAt": "2026-11-30T05:30:10.285Z"
   },
   "https://www.thecaliforniacourier.com/pashinyans-proposed-constitution-exceeds-aliyevs-expectations-by-harut-sassounian/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/pashinyans-proposed-constitution-exceeds-aliyevs-expectations-by-harut-sassounian/",
     "lang": "en",
@@ -8097,8 +8107,8 @@
     "image": "/cc/277fbdb71e3cf58b.webp",
     "rubric": "politique",
     "date": "2026-11-30T18:42:57.000Z",
-    "checkedAt": "2026-12-06T02:32:42.029Z",
+    "checkedAt": "2026-12-06T13:51:29.375Z",
     "hash": "566a482f0617",
-    "lastCallAt": "2026-12-06T02:32:42.029Z"
+    "lastCallAt": "2026-12-06T13:51:29.375Z"
   }
 }
