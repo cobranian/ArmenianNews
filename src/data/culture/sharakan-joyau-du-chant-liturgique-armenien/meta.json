@@ -38,78 +38,6 @@
   ],
   "candidates": [
     {
-      "file": "File:Armenian Presidential Elections 2008 Protest Day 11 - French Embassy Demonstration 150pm army trucks leave.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Armenian_Presidential_Elections_2008_Protest_Day_11_-_French_Embassy_Demonstration_150pm_army_trucks_leave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 1428,
-      "height": 1071,
-      "mime": "image/jpeg",
-      "author": "Serouj",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenian_Presidential_Elections_2008_Protest_Day_11_-_French_Embassy_Demonstration_150pm_army_trucks_leave.jpg"
-    },
-    {
-      "file": "File:Armenian Presidential Elections 2008 Protest Day 11 - French Embassy Demonstration 150pm army trucks gone2.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Armenian_Presidential_Elections_2008_Protest_Day_11_-_French_Embassy_Demonstration_150pm_army_trucks_gone2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 1428,
-      "height": 1071,
-      "mime": "image/jpeg",
-      "author": "Serouj",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenian_Presidential_Elections_2008_Protest_Day_11_-_French_Embassy_Demonstration_150pm_army_trucks_gone2.jpg"
-    },
-    {
-      "file": "File:Tableau de Charles Aznavour par Jean-Loup Othenin-Girard.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Tableau_de_Charles_Aznavour_par_Jean-Loup_Othenin-Girard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 960,
-      "height": 804,
-      "mime": "image/jpeg",
-      "author": "Jean-Loup Othenin-Girard",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Tableau_de_Charles_Aznavour_par_Jean-Loup_Othenin-Girard.jpg"
-    }
-  ],
-  "imageChoice": 0,
-  "image": {
-    "file": "File:Armenian Presidential Elections 2008 Protest Day 11 - French Embassy Demonstration 150pm army trucks leave.jpg",
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Armenian_Presidential_Elections_2008_Protest_Day_11_-_French_Embassy_Demonstration_150pm_army_trucks_leave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "width": 1200,
-    "height": 900,
-    "mime": "image/jpeg",
-    "author": "Serouj",
-    "license": "Public domain",
-    "licenseUrl": null,
-    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenian_Presidential_Elections_2008_Protest_Day_11_-_French_Embassy_Demonstration_150pm_army_trucks_leave.jpg"
-  },
-  "agendaEvent": null,
-  "overlap": 0.003,
-  "model": "gemini-flash-latest",
-  "shortImages": [
-    {
-      "file": "File:Armenian Presidential Elections 2008 Protest Day 11 - French Embassy Demonstration 150pm army trucks gone2.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Armenian_Presidential_Elections_2008_Protest_Day_11_-_French_Embassy_Demonstration_150pm_army_trucks_gone2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 1428,
-      "height": 1071,
-      "mime": "image/jpeg",
-      "author": "Serouj",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenian_Presidential_Elections_2008_Protest_Day_11_-_French_Embassy_Demonstration_150pm_army_trucks_gone2.jpg"
-    },
-    {
-      "file": "File:Tableau de Charles Aznavour par Jean-Loup Othenin-Girard.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Tableau_de_Charles_Aznavour_par_Jean-Loup_Othenin-Girard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 960,
-      "height": 804,
-      "mime": "image/jpeg",
-      "author": "Jean-Loup Othenin-Girard",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Tableau_de_Charles_Aznavour_par_Jean-Loup_Othenin-Girard.jpg"
-    },
-    {
       "file": "File:Manuscript of Sharaknots with use of musical notation.jpg",
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Manuscript_of_Sharaknots_with_use_of_musical_notation.jpg/1920px-Manuscript_of_Sharaknots_with_use_of_musical_notation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "width": 2775,
@@ -119,6 +47,111 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Manuscript_of_Sharaknots_with_use_of_musical_notation.jpg"
+    },
+    {
+      "file": "File:Armenia, sharaknots (inni della chiesa armena) attr. a arak'el de geghama, 1576-1632 ca. (lad) 01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Armenia%2C_sharaknots_%28inni_della_chiesa_armena%29_attr._a_arak%27el_de_geghama%2C_1576-1632_ca._%28lad%29_01.jpg/1920px-Armenia%2C_sharaknots_%28inni_della_chiesa_armena%29_attr._a_arak%27el_de_geghama%2C_1576-1632_ca._%28lad%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3477,
+      "height": 3981,
+      "mime": "image/jpeg",
+      "author": "Francesco Bini",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenia,_sharaknots_(inni_della_chiesa_armena)_attr._a_arak%27el_de_geghama,_1576-1632_ca._(lad)_01.jpg"
+    },
+    {
+      "file": "File:Armenia, sharaknots (inni della chiesa armena) attr. a arak'el de geghama, 1576-1632 ca. (lad) 02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Armenia%2C_sharaknots_%28inni_della_chiesa_armena%29_attr._a_arak%27el_de_geghama%2C_1576-1632_ca._%28lad%29_02.jpg/1920px-Armenia%2C_sharaknots_%28inni_della_chiesa_armena%29_attr._a_arak%27el_de_geghama%2C_1576-1632_ca._%28lad%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3942,
+      "height": 3714,
+      "mime": "image/jpeg",
+      "author": "Francesco Bini",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenia,_sharaknots_(inni_della_chiesa_armena)_attr._a_arak%27el_de_geghama,_1576-1632_ca._(lad)_02.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Manuscript of Sharaknots with use of musical notation.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Manuscript_of_Sharaknots_with_use_of_musical_notation.jpg/1920px-Manuscript_of_Sharaknots_with_use_of_musical_notation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 800,
+    "mime": "image/jpeg",
+    "author": "BedrosMaldjian",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Manuscript_of_Sharaknots_with_use_of_musical_notation.jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0.003,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Mesrop Mashtots 1882 painting.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mesrop_Mashtots_1882_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 836,
+      "height": 1024,
+      "mime": "image/jpeg",
+      "author": "Stepanos Nersisyan (1815-84)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mesrop_Mashtots_1882_painting.jpg"
+    },
+    {
+      "file": "File:Armenia, sharaknots (inni della chiesa armena) attr. a arak'el de geghama, 1576-1632 ca. (lad) 01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Armenia%2C_sharaknots_%28inni_della_chiesa_armena%29_attr._a_arak%27el_de_geghama%2C_1576-1632_ca._%28lad%29_01.jpg/1920px-Armenia%2C_sharaknots_%28inni_della_chiesa_armena%29_attr._a_arak%27el_de_geghama%2C_1576-1632_ca._%28lad%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3477,
+      "height": 3981,
+      "mime": "image/jpeg",
+      "author": "Francesco Bini",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenia,_sharaknots_(inni_della_chiesa_armena)_attr._a_arak%27el_de_geghama,_1576-1632_ca._(lad)_01.jpg"
+    },
+    {
+      "file": "File:Hymnal, Nativity, Walters Manuscript W.547, fol. 12r.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Hymnal%2C_Nativity%2C_Walters_Manuscript_W.547%2C_fol._12r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1179,
+      "height": 1800,
+      "mime": "image/jpeg",
+      "author": "Walters Art Museum Illuminated Manuscripts",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Hymnal,_Nativity,_Walters_Manuscript_W.547,_fol._12r.jpg"
+    },
+    {
+      "file": "File:Hymnal, Temple, Walters Manuscript W.547, fol. 26r.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hymnal%2C_Temple%2C_Walters_Manuscript_W.547%2C_fol._26r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1147,
+      "height": 1800,
+      "mime": "image/jpeg",
+      "author": "Walters Art Museum Illuminated Manuscripts",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Hymnal,_Temple,_Walters_Manuscript_W.547,_fol._26r.jpg"
+    },
+    {
+      "file": "File:Statue of Komitas Vardapet in Etchmiadzin 33.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Statue_of_Komitas_Vardapet_in_Etchmiadzin_33.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1536,
+      "height": 2048,
+      "mime": "image/jpeg",
+      "author": "Albero",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Komitas_Vardapet_in_Etchmiadzin_33.JPG"
+    },
+    {
+      "file": "File:Etchmiadzin Cathedral interior.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Etchmiadzin_Cathedral_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1836,
+      "height": 3264,
+      "mime": "image/jpeg",
+      "author": "Yerevantsi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Etchmiadzin_Cathedral_interior.jpg"
     }
   ]
 }
