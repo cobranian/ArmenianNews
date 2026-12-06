@@ -1,6 +1,6 @@
 {
   "https://armenianweekly.com/2026/12/06/what-if-armenian-churches-managed-performance-every-week-2/": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/06/what-if-armenian-churches-managed-performance-every-week-2/",
     "lang": "en",
@@ -9,7 +9,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2025/07/khachar-1-768x512.jpg",
     "rubric": "culture",
     "date": "2026-12-06T14:02:13.000Z",
-    "checkedAt": "2026-12-06T15:32:58.729Z"
+    "checkedAt": "2026-12-06T15:52:42.212Z"
   },
   "https://armenieinfo.tv/a-paris-lexposition-regards-croises-celebre-dix-ans-dengagement-de-muscari-pour-la-culture-armenienne/": {
     "attempts": 1,
@@ -999,7 +999,7 @@
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
   "https://hy.armradio.am/archives/774964": {
-    "attempts": 11,
+    "attempts": 12,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/774964",
     "lang": "hy",
@@ -1008,7 +1008,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2023/04/suren-papikyan-768x546.png",
     "rubric": "societe",
     "date": "2026-12-06T05:53:46.000Z",
-    "checkedAt": "2026-12-06T15:32:58.729Z"
+    "checkedAt": "2026-12-06T15:52:42.212Z"
   },
   "https://hy.armradio.am/archives/774967": {
     "attempts": 1,
@@ -2250,8 +2250,10 @@
     "lastCallAt": "2026-12-06T15:32:58.729Z"
   },
   "https://news.am/hy/news/1079434": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Գերմանիայի զինված ուժերի հրամանատար Քարսթեն Բրոյերը, ով 2027 թվականի հուլիսիին կգլխավորի ՆԱՏՕ-ի ռազմական կոմիտեն, ARD հեռուստաալիքին տված հարցազրույցում կոչ արել է արագացնել որոշումների ընդունումը և սպառազինությունների գնումները՝ Ռուսաստանի աճող սպառնալիքի համար։ Բրոյերը նախազգուշացրել է, որ Եվրոպան ապրում է վերջին 42 տարվա ընթացքում ամենավտանգավոր ժամանակաշրջանը, հղվելով սեպտեմբերին Լեհաստանում ռուսական թևավոր հրթիռների ընկնելու դեպքին։ Գերմանիան նախատեսում է պաշտպանության ոլորտում ներդնել ավելի քան 500 միլիարդ եվրո և 2035 թվականի համար բանակի թվաքանակը մեծացնել 260 հազար զինծառայողի։"
+    },
     "url": "https://news.am/hy/news/1079434",
     "lang": "hy",
     "source": "newsam",
@@ -2259,9 +2261,9 @@
     "image": "https://news.am/storage/media/26/12/06/gecj1NSKQJFQ0Dfq.webp",
     "rubric": "politique",
     "date": "2026-12-06T15:11:00.000Z",
-    "checkedAt": "2026-12-06T15:32:58.729Z",
+    "checkedAt": "2026-12-06T15:52:42.212Z",
     "hash": "73d3398614f5",
-    "lastCallAt": "2026-12-06T15:32:58.729Z"
+    "lastCallAt": "2026-12-06T15:52:42.212Z"
   },
   "https://news.am/hy/news/1079437": {
     "attempts": 1,
@@ -3613,6 +3615,24 @@
     "checkedAt": "2026-12-06T12:30:12.126Z",
     "hash": "3b697a5d8c1a",
     "lastCallAt": "2026-12-06T12:30:12.126Z"
+  },
+  "https://www.armenews.com/berta-guven-une-passion-pour-le-theatre-armenien/": {
+    "attempts": 2,
+    "resumes": {
+      "fr": "La pièce \"Si c’était cela la fin ?\" de Rober Haddeciyan, traduite de l’arménien et mise en scène par Berta Guven, sera jouée le 22 janvier 2027 au Théâtre Francis Gag à Nice. Berta Guven, née à Istanbul et arrivée à Nice en 1979, a fondé sa troupe AZAT en 2020 et a déjà présenté l’œuvre en arménien à Istanbul en octobre 2024. Cette version française inédite, jouée en seule en scène avec accompagnement piano, vise un public large, arménien et français. La production, autofinancée par l’association AZAT, envisage une tournée à Paris, Lyon et Valence.",
+      "de": "Das Stück \"Si c’était cela la fin ?\" von Rober Haddeciyan, übersetzt aus dem Armenischen und inszeniert von Berta Guven, wird am 22. Januar 2027 im Théâtre Francis Gag in Nizza aufgeführt. Berta Guven, in Istanbul geboren und 1979 nach Nizza gekommen, gründete 2020 ihre Truppe AZAT und zeigte das Werk bereits im Oktober 2024 auf Armenisch in Istanbul. Die französische Erstaufführung als Solo-Stück mit Klavierbegleitung richtet sich an ein breites Publikum. Die eigenfinanzierte Produktion plant Gastspiele in Paris, Lyon und Valence."
+    },
+    "url": "https://www.armenews.com/berta-guven-une-passion-pour-le-theatre-armenien/",
+    "lang": "fr",
+    "source": "armenews",
+    "title": "Berta Guven : une passion pour le théâtre arménien",
+    "image": "https://www.armenews.com/wp-content/uploads/2026/12/11000F.jpeg",
+    "rubric": "culture",
+    "date": "2026-12-06T15:44:10.000Z",
+    "checkedAt": "2026-12-06T15:52:42.212Z",
+    "hash": "ae3c116f1668",
+    "lastCallAt": "2026-12-06T15:52:42.212Z",
+    "geminiAt": "2026-12-06T15:52:42.212Z"
   },
   "https://www.armenews.com/communique-de-lugab-la-bienveillance-en-action/": {
     "attempts": 2,

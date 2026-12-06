@@ -4680,7 +4680,7 @@
     "lastCallAt": "2026-11-29T04:29:34.974Z"
   },
   "https://www.oragark.com/feminno-2026-brings-female-innovation-to-armenias-regions/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.oragark.com/feminno-2026-brings-female-innovation-to-armenias-regions/",
     "lang": "en",
@@ -4689,13 +4689,15 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/11/5-FEMINNO-2026-Regions-of-Armenia-image-768x512.jpg",
     "rubric": "diaspora",
     "date": "2026-11-29T04:03:31.000Z",
-    "checkedAt": "2026-11-29T04:29:34.974Z",
+    "checkedAt": "2026-12-06T15:52:42.212Z",
     "hash": "92143c2ba665",
-    "lastCallAt": "2026-11-29T04:29:34.974Z"
+    "lastCallAt": "2026-12-06T15:52:42.212Z"
   },
   "https://www.oragark.com/the-artsakh-weekly-report-10/": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "en": "French Minister Nicolas Forissier stated that freeing Armenian hostages in Baku is a precondition for lasting peace, welcoming the January 14 release of four prisoners. The Investigative Committee of Armenia indicted Azerbaijani soldier Nasimi Musayev for illegally entering Shaki village in Syunik on October 1, taking children hostage, and shooting Ani Avetisyan, who lost three fingers defending them. A Glendale rally organized by the Armenian Youth Federation marked the sixth anniversary of the November 9, 2020 ceasefire. Reports indicate 120,000 Armenians remain displaced after the 2023 ethnic cleansing, facing housing shortages and pressure to naturalize, which may jeopardize their right of return."
+    },
     "url": "https://www.oragark.com/the-artsakh-weekly-report-10/",
     "lang": "en",
     "source": "oragark",
@@ -4703,8 +4705,8 @@
     "image": "https://www.oragark.com/wp-content/uploads/2023/12/artsakh-mamik-papik-768x486.jpg",
     "rubric": "politique",
     "date": "2026-11-29T04:02:22.000Z",
-    "checkedAt": "2026-11-29T04:29:34.974Z",
+    "checkedAt": "2026-12-06T15:52:42.212Z",
     "hash": "a739b4e54e0b",
-    "lastCallAt": "2026-11-29T04:29:34.974Z"
+    "lastCallAt": "2026-12-06T15:52:42.212Z"
   }
 }
