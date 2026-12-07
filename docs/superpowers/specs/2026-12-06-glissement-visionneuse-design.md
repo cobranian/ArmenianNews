@@ -37,6 +37,22 @@ visionneuse vidéo (`VideoPlayer.jsx`) glisse déjà, verticalement (façon Shor
 - Le zoom plein écran (`ZoomView`) n'est pas concerné : il garde son geste.
 - `n === 1` : pas de glissement.
 
+## Ajout du 7 déc. 2026 : glisser vers le haut ferme
+
+- Geste vertical **vers le haut** (doigt ou stylet, pas la souris : un geste
+  vertical à la souris sélectionne du texte) : image + légende suivent le doigt,
+  le calque `.lb` pâlit ; au lâcher, > 80 px ou coup rapide (> 0,4 px/ms et
+  > 30 px) → la scène monte, le calque s'efface, `onClose()`. Sinon retour.
+  Vers le bas : rien. Marche aussi avec une seule image.
+- Un geste né dans le **résumé déplié** (`.lb__sum`, seul élément qui défile)
+  lui reste : il défile, ne ferme pas.
+- `touch-action` de la scène passe de `pan-y pinch-zoom` à `pinch-zoom` : avec
+  `pan-y`, le navigateur prend le vertical et envoie `pointercancel`, le geste
+  n'arriverait jamais. `.lb__sum` garde `pan-y` (conteneur de défilement le
+  plus proche, son `touch-action` l'emporte).
+- Hors portée : `VideoPlayer.jsx`, où le vertical passe déjà d'une vidéo à
+  l'autre (façon Shorts).
+
 ## Laissé au constructeur
 
 Valeurs exactes de durée/courbe, structure du code (hook ou module pur testable).

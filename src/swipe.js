@@ -25,6 +25,19 @@ export function swipeStep(dx, ms) {
   return dx < 0 ? 1 : -1
 }
 
+// Glisser vers le HAUT ferme la visionneuse (demande du 7 déc. 2026).
+// Plus exigeant que le changement d'image : fermer perd la place du lecteur.
+export const CLOSE_PX = 80 // au-delà, le geste ferme…
+export const CLOSE_FLICK_PX = 30 // … ou, s'il est rapide, dès ce déplacement
+
+// true = fermer. Seul un doigt qui MONTE ferme ; vers le bas, rien.
+export function closeStep(dy, ms) {
+  if (dy >= 0) return false
+  const ay = -dy
+  const fast = ms > 0 && ay / ms > SWIPE_VELOCITY
+  return ay > CLOSE_PX || (fast && ay > CLOSE_FLICK_PX)
+}
+
 export function dragOpacity(dx, width) {
   return 1 - 0.5 * Math.min(Math.abs(dx) / width, 1)
 }
