@@ -43,12 +43,6 @@ test('le mouvement réduit est respecté', () => {
   assert.match(lightbox, /prefers-reduced-motion: reduce/)
 })
 
-test('la scène laisse le défilement vertical au navigateur, et lui seul', () => {
-  const rule = css.match(/\n\.lb__stage \{[^}]*\}/)
-  assert.ok(rule, '.lb__stage introuvable')
-  assert.match(rule[0], /touch-action: pan-y/)
-})
-
 // Relecture du 7 déc. 2026.
 test('un bouton de souris relâché hors de la scène termine le geste', () => {
   const move = lightbox.match(/const onPointerMove = [\s\S]*?\n {2}\}\n/)
@@ -98,5 +92,18 @@ test('à la souris, le geste ne sélectionne pas de texte et ne tire pas de lien
 
 test('le pincement reste possible sur la visionneuse', () => {
   const rule = css.match(/\n\.lb__stage \{[^}]*\}/)
-  assert.match(rule[0], /touch-action: pan-y pinch-zoom/)
+  assert.match(rule[0], /touch-action: pinch-zoom/)
+})
+
+// Glisser vers le haut ferme (7 déc. 2026). Avec `pan-y` sur la scène, le
+// navigateur prendrait le geste vertical et enverrait pointercancel : la
+// fermeture ne partirait jamais, sans erreur. Le résumé, lui, doit défiler.
+test('le vertical est à la visionneuse, sauf dans le résumé qui défile', () => {
+  const stage = css.match(/\n\.lb__stage \{[^}]*\}/)[0]
+  assert.doesNotMatch(stage.replace(/\/\*[\s\S]*?\*\//g, ''), /pan-y/)
+  assert.match(css, /\n\.lb__sum \{\s*touch-action: pan-y pinch-zoom;/)
+  assert.match(lightbox, /closest\?\.\('\.lb__sum'\)/)
+  assert.match(lightbox, /closeStep\(d\.dy, e\.timeStamp - d\.t\)/)
+  // La croix ne bouge pas : c'est le calque entier qui pâlit.
+  assert.match(lightbox, /setVeil\('0', OUT_MS\)/)
 })

@@ -5,7 +5,33 @@
 // petit frôlement ne fait rien.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { SWIPE_LOCK_PX, SWIPE_PX, SWIPE_VELOCITY, axisLock, swipeStep, dragOpacity } from '../src/swipe.js'
+import {
+  SWIPE_LOCK_PX,
+  SWIPE_PX,
+  SWIPE_VELOCITY,
+  CLOSE_PX,
+  CLOSE_FLICK_PX,
+  axisLock,
+  swipeStep,
+  closeStep,
+  dragOpacity,
+} from '../src/swipe.js'
+
+test('closeStep : seul un doigt qui monte ferme, au-delà de 80 px ou d’un coup rapide', () => {
+  assert.equal(CLOSE_PX, 80)
+  assert.equal(CLOSE_FLICK_PX, 30)
+  assert.equal(closeStep(-100, 1000), true)
+  assert.equal(closeStep(-60, 1000), false)
+  // Vers le bas : jamais, même loin ou vite.
+  assert.equal(closeStep(200, 1000), false)
+  assert.equal(closeStep(60, 50), false)
+  // Coup rapide : 40 px en 50 ms = 0,8 px/ms.
+  assert.equal(closeStep(-40, 50), true)
+  // Rapide mais trop court : un toucher qui dérape ne ferme pas.
+  assert.equal(closeStep(-20, 10), false)
+  // Durée nulle : la vitesse est ignorée.
+  assert.equal(closeStep(-40, 0), false)
+})
 
 test('les seuils de la spec', () => {
   assert.equal(SWIPE_LOCK_PX, 10)

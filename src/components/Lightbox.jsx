@@ -4,7 +4,7 @@ import { useI18n } from '../i18n.jsx'
 import { Motif } from './motifs.jsx'
 import { ShareBar } from './ShareBar.jsx'
 import { ZoomView } from './ZoomView.jsx'
-import { axisLock, swipeStep, dragOpacity } from '../swipe.js'
+import { axisLock, swipeStep, closeStep, dragOpacity } from '../swipe.js'
 
 // Glissement : la scène sort de son côté, puis la suivante entre de l'autre.
 const OUT_MS = 180
@@ -102,10 +102,23 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
       s.opacity = opacity
     }
   }
+  // Le calque entier (.lb) pâlit pendant un glissement vers le haut : la croix,
+  // qui ne bouge pas, s'efface avec lui, et la page réapparaît dessous.
+  const setVeil = (opacity, ms) => {
+    const s = stageRef.current?.parentElement?.style
+    if (!s) return
+    s.transition = ms ? `opacity ${ms}ms var(--ease)` : 'none'
+    s.opacity = opacity
+  }
   const restStage = () => {
     for (const { style: s } of moving()) {
       s.transition = ''
       s.transform = ''
+      s.opacity = ''
+    }
+    const s = stageRef.current?.parentElement?.style
+    if (s) {
+      s.transition = ''
       s.opacity = ''
     }
   }
@@ -143,6 +156,31 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
     })
   }
 
+  // Glisser vers le haut ferme : la scène monte et le calque s'efface, ou
+  // tout revient en place si le geste n'a pas suffi.
+  const finishLift = (close) => {
+    stageRef.current?.classList.remove('lb__stage--drag')
+    if (reducedMotion()) {
+      restStage()
+      if (close) onClose()
+      return
+    }
+    busy.current = true
+    if (!close) {
+      setStage('none', '', OUT_MS)
+      setVeil('1', OUT_MS)
+      after(OUT_MS, () => {
+        restStage()
+        busy.current = false
+      })
+      return
+    }
+    const h = stageRef.current?.offsetHeight || window.innerHeight
+    setStage(`translateY(${-h * 0.4}px)`, '', OUT_MS)
+    setVeil('0', OUT_MS)
+    after(OUT_MS, onClose)
+  }
+
   const onPointerDown = (e) => {
     // Pendant une animation, le toucher est avalé : son clic ouvrirait le
     // zoom que go() refermerait aussitôt.
@@ -151,12 +189,22 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
       return
     }
     swallow.current = false
-    if (n < 2) return
     if (e.pointerType === 'mouse' && e.button !== 0) return
     // Un second doigt n'interrompt pas le premier ; un geste resté ouvert par
     // le MÊME pointeur (bouton relâché hors de la scène) est remplacé.
     if (drag.current && drag.current.id !== e.pointerId) return
-    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, axis: null, dx: 0 }
+    drag.current = {
+      id: e.pointerId,
+      x: e.clientX,
+      y: e.clientY,
+      t: e.timeStamp,
+      axis: null,
+      dx: 0,
+      dy: 0,
+      // Le résumé déplié défile : un geste vertical qui y naît lui appartient.
+      // À la souris, un geste vertical sélectionne du texte : il ne ferme pas.
+      lift: e.pointerType !== 'mouse' && !e.target.closest?.('.lb__sum'),
+    }
   }
   const onPointerMove = (e) => {
     const d = drag.current
@@ -170,11 +218,13 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
       return
     }
     const dx = e.clientX - d.x
+    const dy = e.clientY - d.y
     if (!d.axis) {
-      d.axis = axisLock(dx, e.clientY - d.y)
+      d.axis = axisLock(dx, dy)
       if (!d.axis) return
-      // Vertical : le geste appartient au défilement de la fiche.
-      if (d.axis === 'y') {
+      // Horizontal sans autre image, ou vertical né dans le résumé (ou à la
+      // souris) : le geste n'est pas à la visionneuse.
+      if ((d.axis === 'x' && n < 2) || (d.axis === 'y' && !d.lift)) {
         drag.current = null
         return
       }
@@ -183,6 +233,14 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
       // À la souris, le geste ne sélectionne pas la légende.
       e.currentTarget.classList.add('lb__stage--drag')
       window.getSelection()?.removeAllRanges()
+    }
+    if (d.axis === 'y') {
+      // Seul le haut ferme : vers le bas, la scène reste à sa place.
+      d.dy = dy
+      const up = Math.min(dy, 0)
+      setStage(`translateY(${up}px)`, '', 0)
+      setVeil(String(dragOpacity(up, stageRef.current?.offsetHeight || window.innerHeight)), 0)
+      return
     }
     d.dx = dx
     setStage(`translateX(${dx}px)`, String(dragOpacity(dx, stageWidth())), 0)
@@ -197,6 +255,10 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
     const d = drag.current
     if (!d || e.pointerId !== d.id) return
     drag.current = null
+    if (d.axis === 'y') {
+      finishLift(e.type !== 'pointercancel' && closeStep(d.dy, e.timeStamp - d.t))
+      return
+    }
     if (d.axis !== 'x') return
     finishSwipe(e.type === 'pointercancel' ? 0 : swipeStep(d.dx, e.timeStamp - d.t))
   }

@@ -3807,9 +3807,15 @@ html.js .reveal.is-visible {
   flex-direction: column;
   gap: 18px;
   outline: none;
-  /* Le geste horizontal est à la visionneuse (glissement, Lightbox.jsx), le
-     vertical au navigateur : la fiche défile toujours, résumé déplié. Le
-     pincement reste au navigateur aussi, comme avant le glissement. */
+  /* Les deux axes sont à la visionneuse (Lightbox.jsx) : l'horizontal change
+     d'image, le haut la ferme. Avec `pan-y`, le navigateur prendrait le geste
+     vertical pour lui et annulerait le pointeur (pointercancel) — le glisser
+     vers le haut ne fermerait jamais. Le pincement reste au navigateur. */
+  touch-action: pinch-zoom;
+}
+/* Le résumé déplié défile, lui : son propre `touch-action` l'emporte, car il
+   est le conteneur de défilement le plus proche du doigt. */
+.lb__sum {
   touch-action: pan-y pinch-zoom;
 }
 /* Pendant un glissement à la souris : ni sélection de la légende, ni image
