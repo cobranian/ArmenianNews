@@ -88,11 +88,6 @@
         "reel:serguei-paradjanov": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:serguei-paradjanov": {
-          "attempts": 0,
-          "last": "2026-11-17T22:32:18.614Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:ani": {
           "attempts": 3,
           "last": "2026-11-09T21:51:55.098Z",
@@ -228,11 +223,6 @@
         "reel:serguei-paradjanov": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:serguei-paradjanov": {
-          "attempts": 0,
-          "last": "2026-11-17T22:32:18.614Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:ani": {
           "attempts": 3,
           "last": "2026-11-09T21:51:55.098Z",
@@ -1009,11 +999,6 @@
         "reel:serguei-paradjanov": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:serguei-paradjanov": {
-          "attempts": 0,
-          "last": "2026-11-17T22:32:18.614Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:ani": {
           "attempts": 3,
           "last": "2026-11-09T21:51:55.098Z",
@@ -1147,11 +1132,6 @@
         "reel:serguei-paradjanov": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:serguei-paradjanov": {
-          "attempts": 0,
-          "last": "2026-11-17T22:32:18.614Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:ani": {
           "attempts": 3,
           "last": "2026-11-09T21:51:55.098Z",
@@ -1277,11 +1257,6 @@
         "reel:serguei-paradjanov": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:serguei-paradjanov": {
-          "attempts": 0,
-          "last": "2026-11-17T22:32:18.614Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:ani": {
           "attempts": 3,
           "last": "2026-11-09T21:51:55.098Z",
@@ -1383,11 +1358,6 @@
         "reel:serguei-paradjanov": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:serguei-paradjanov": {
-          "attempts": 3,
-          "last": "2026-11-09T19:33:20.958Z",
-          "error": "instagram-reel/media : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:ani": {
           "attempts": 3,
           "last": "2026-11-09T21:51:55.098Z",
@@ -1527,11 +1497,6 @@
         "reel:serguei-paradjanov": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:serguei-paradjanov": {
-          "attempts": 0,
-          "last": "2026-11-17T22:32:18.614Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:ani": {
           "attempts": 3,
           "last": "2026-11-09T21:51:55.098Z",
@@ -1642,11 +1607,6 @@
         "reel:ani": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:ani": {
-          "attempts": 1,
-          "last": "2026-11-15T00:35:13.456Z",
-          "error": "instagram-reel/upload : HTTP 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-        },
         "reel:matenadaran-et-les-manuscrits-enlumines": {
           "attempts": 3,
           "last": "2026-11-09T23:32:59.113Z",
@@ -2004,11 +1964,6 @@
         "reel:serguei-paradjanov": "2026-12-07T20:35:33.206Z"
       },
       "failed": {
-        "reel:serguei-paradjanov": {
-          "attempts": 0,
-          "last": "2026-11-17T22:32:18.614Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:ani": {
           "attempts": 3,
           "last": "2026-11-09T21:51:55.098Z",
