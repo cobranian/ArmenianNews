@@ -229,7 +229,7 @@
     "lastCallAt": "2026-12-06T09:30:38.420Z"
   },
   "https://armenpress.am/fr/article/1267545": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/fr/article/1267545",
     "lang": "fr",
@@ -238,7 +238,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/06/0qOe9mXzU6N4pnFjszsqQoJDBcFhRIHb8A8nUIKh.webp",
     "rubric": "armenie",
     "date": "2026-12-06T17:56:00.000Z",
-    "checkedAt": "2026-12-07T05:30:58.290Z"
+    "checkedAt": "2026-12-07T12:30:40.552Z"
   },
   "https://armenpress.am/hy/article/1267524": {
     "attempts": 2,
@@ -1280,6 +1280,17 @@
     "date": "2026-12-06T17:10:23.000Z",
     "checkedAt": "2026-12-07T05:30:58.290Z"
   },
+  "https://med.news.am/en/news/43301": {
+    "url": "https://med.news.am/en/news/43301",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Health Day: 15 minutes of meditation reduces pain by nearly 30%",
+    "image": "https://med.news.am/static/news/b/2017/09/15684.jpg",
+    "rubric": "societe",
+    "date": "2026-12-06T08:37:00.000Z",
+    "checkedAt": "2026-12-07T12:30:40.552Z",
+    "stub": true
+  },
   "https://med.news.am/en/news/43302": {
     "url": "https://med.news.am/en/news/43302",
     "lang": "en",
@@ -1300,6 +1311,61 @@
     "rubric": "societe",
     "date": "2026-12-06T06:26:00.000Z",
     "checkedAt": "2026-12-07T11:31:10.906Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43305": {
+    "url": "https://med.news.am/en/news/43305",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Ancient wheat variety shows activity against breast cancer cells",
+    "image": "https://med.news.am/storage/media/26/12/05/vXtA868iHZ7XMreg.webp",
+    "rubric": "societe",
+    "date": "2026-12-06T10:43:00.000Z",
+    "checkedAt": "2026-12-07T12:30:40.552Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43306": {
+    "url": "https://med.news.am/en/news/43306",
+    "lang": "en",
+    "source": "newsam",
+    "title": "The Lancet Infectious Diseases: Armed conflicts accelerate the spread of antibiotic-resistant bacteria",
+    "image": "https://med.news.am/static/news/b/2018/06/18441.jpg",
+    "rubric": "societe",
+    "date": "2026-12-06T12:39:00.000Z",
+    "checkedAt": "2026-12-07T12:30:40.552Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43307": {
+    "url": "https://med.news.am/en/news/43307",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Scientists discover why older people have a harder time fighting lung infections",
+    "image": "https://med.news.am/static/news/b/2026/09/41839.jpg",
+    "rubric": "societe",
+    "date": "2026-12-06T14:52:00.000Z",
+    "checkedAt": "2026-12-07T12:30:40.552Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43308": {
+    "url": "https://med.news.am/en/news/43308",
+    "lang": "en",
+    "source": "newsam",
+    "title": "New treatment extended survival in patients with metastatic breast cancer",
+    "image": "https://med.news.am/static/news/b/2023/12/34774.jpg",
+    "rubric": "societe",
+    "date": "2026-12-06T16:38:00.000Z",
+    "checkedAt": "2026-12-07T12:30:40.552Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43309": {
+    "url": "https://med.news.am/en/news/43309",
+    "lang": "en",
+    "source": "newsam",
+    "title": "American man discovers rare eye cancer during routine eye exam, retains full vision after treatment",
+    "image": "https://med.news.am/storage/media/26/12/05/XTzJlpBqGGqL5f2d.webp",
+    "rubric": "societe",
+    "date": "2026-12-06T18:41:00.000Z",
+    "checkedAt": "2026-12-07T12:30:40.552Z",
     "stub": true
   },
   "https://med.news.am/hy/news/43301": {
