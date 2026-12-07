@@ -1,6 +1,6 @@
 {
   "https://armenianweekly.com/2026/12/06/what-if-armenian-churches-managed-performance-every-week-2/": {
-    "attempts": 10,
+    "attempts": 11,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/06/what-if-armenian-churches-managed-performance-every-week-2/",
     "lang": "en",
@@ -9,7 +9,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2025/07/khachar-1-768x512.jpg",
     "rubric": "culture",
     "date": "2026-12-06T14:02:13.000Z",
-    "checkedAt": "2026-12-07T04:30:31.210Z"
+    "checkedAt": "2026-12-07T05:30:58.290Z"
   },
   "https://armenieinfo.tv/aliyev-lie-la-paix-durable-au-retour-de-centaines-de-milliers-dazerbaidjanais-occidentaux-en-armenie/": {
     "attempts": 2,
@@ -227,6 +227,18 @@
     "checkedAt": "2026-12-06T09:30:38.420Z",
     "hash": "e172d6f712cc",
     "lastCallAt": "2026-12-06T09:30:38.420Z"
+  },
+  "https://armenpress.am/fr/article/1267545": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/fr/article/1267545",
+    "lang": "fr",
+    "source": "armenpress",
+    "title": "Le Premier ministre s’est rendu en Jordanie pour une visite de travail",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/06/0qOe9mXzU6N4pnFjszsqQoJDBcFhRIHb8A8nUIKh.webp",
+    "rubric": "armenie",
+    "date": "2026-12-06T17:56:00.000Z",
+    "checkedAt": "2026-12-07T05:30:58.290Z"
   },
   "https://armenpress.am/hy/article/1267524": {
     "attempts": 2,
@@ -1257,7 +1269,7 @@
     "lastCallAt": "2026-12-06T15:32:58.729Z"
   },
   "https://hy.armradio.am/archives/775028": {
-    "attempts": 7,
+    "attempts": 8,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/775028",
     "lang": "hy",
@@ -1266,7 +1278,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/08/777396764_3166996100167184_14926224869160769_n-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-06T17:10:23.000Z",
-    "checkedAt": "2026-12-07T04:30:31.210Z"
+    "checkedAt": "2026-12-07T05:30:58.290Z"
   },
   "https://med.news.am/hy/news/43301": {
     "attempts": 1,
@@ -1523,6 +1535,18 @@
     "hash": "bf78c5c09ab8",
     "lastCallAt": "2026-12-06T19:31:50.903Z"
   },
+  "https://news.am/en/news/1079349": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/en/news/1079349",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Armenia defense minister arrives in China on working visit",
+    "image": "https://news.am/storage/media/26/12/06/X3FoOZeDTf9T9XeY.webp",
+    "rubric": "politique",
+    "date": "2026-12-06T05:00:00.000Z",
+    "checkedAt": "2026-12-07T05:30:58.290Z"
+  },
   "https://news.am/en/news/1079420": {
     "attempts": 1,
     "resumes": {
@@ -1538,6 +1562,34 @@
     "checkedAt": "2026-12-06T12:30:12.126Z",
     "hash": "f261492a16b7",
     "lastCallAt": "2026-12-06T12:30:12.126Z"
+  },
+  "https://news.am/en/news/1079462": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/en/news/1079462",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Armenia PM leaves for Jordan on working visit",
+    "image": "https://news.am/storage/media/26/12/06/PBlwQhnAHISrusfh.webp",
+    "rubric": "politique",
+    "date": "2026-12-06T16:48:00.000Z",
+    "checkedAt": "2026-12-07T05:30:58.290Z"
+  },
+  "https://news.am/en/news/1079478": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Prime Minister Nikol Pashinyan arrived in Jordan on Sunday evening for a working visit. He was welcomed at Amman International Airport by Jordan's Minister of State for Foreign Affairs, Nancy Namrouqa. On Monday, Pashinyan is scheduled to attend the international High-Level Conference on Humanity in War."
+    },
+    "url": "https://news.am/en/news/1079478",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Armenia’s Pashinyan welcomed at Amman international airport by Jordan minister of state for foreign affairs",
+    "image": "https://news.am/storage/media/26/12/06/LP1gGpCVQA8GNTtl.webp",
+    "rubric": "politique",
+    "date": "2026-12-06T19:52:00.000Z",
+    "checkedAt": "2026-12-07T05:30:58.290Z",
+    "hash": "e34289562f7c",
+    "lastCallAt": "2026-12-07T05:30:58.290Z"
   },
   "https://news.am/hy/news/1079349": {
     "attempts": 3,
