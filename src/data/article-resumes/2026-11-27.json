@@ -1200,7 +1200,7 @@
     "lastCallAt": "2026-11-28T23:29:28.030Z"
   },
   "https://civilnet.am/hy/news/1015682": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://civilnet.am/hy/news/1015682",
     "lang": "hy",
@@ -1209,9 +1209,9 @@
     "image": "https://civilnet.am/storage/media/26/11/27/ePgbHVH9dHhOkiFn.webp",
     "rubric": "politique",
     "date": "2026-11-27T11:45:29.000Z",
-    "checkedAt": "2026-11-28T22:58:42.577Z",
+    "checkedAt": "2026-12-07T02:31:04.440Z",
     "hash": "aeb948812283",
-    "lastCallAt": "2026-11-28T22:58:42.577Z"
+    "lastCallAt": "2026-12-07T02:31:04.440Z"
   },
   "https://civilnet.am/hy/news/1015684": {
     "attempts": 1,
@@ -1430,7 +1430,9 @@
   },
   "https://en.armradio.am/2026/11/27/man-city-owners-should-be-forced-to-sell-say-clubs/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "en": "Senior figures at three Premier League clubs have told BBC Sport that Manchester City's owners should be forced to sell the club as punishment for financial rule breaches. The Independent Football Regulator (IFR) chair David Kogan stated he has the \"stomach\" to take action, noting the regulator has the power to remove directors or force a sale. City were found guilty of breaching Premier League financial regulations between 2009 and 2018 and failing to cooperate with the investigation, though they deny wrongdoing and have appealed."
+    },
     "url": "https://en.armradio.am/2026/11/27/man-city-owners-should-be-forced-to-sell-say-clubs/",
     "lang": "en",
     "source": "armradio",
@@ -1438,7 +1440,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/11/e37d1e90-e9e0-11f1-9361-cd8ed0157587.jpg-768x432.webp",
     "rubric": "sports",
     "date": "2026-11-27T11:01:52.000Z",
-    "checkedAt": "2026-11-28T22:58:42.577Z"
+    "checkedAt": "2026-12-07T02:31:04.440Z",
+    "hash": "e448d9e9e0c6",
+    "lastCallAt": "2026-12-07T02:31:04.440Z"
   },
   "https://en.armradio.am/2026/11/27/pashinyan-putin-to-discuss-security-and-russian-military-base-in-armenia-kremlin-says/": {
     "attempts": 1,
@@ -1570,7 +1574,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2020/10/hff-768x448.jpeg",
     "rubric": "sports",
     "date": "2026-11-27T13:53:06.000Z",
-    "checkedAt": "2026-11-28T22:58:42.577Z"
+    "checkedAt": "2026-12-07T02:31:04.440Z",
+    "hash": "c2d741ae0c6a",
+    "lastCallAt": "2026-12-07T02:31:04.440Z"
   },
   "https://hy.armradio.am/archives/773344": {
     "attempts": 1,
@@ -2351,15 +2357,19 @@
   },
   "https://ru.armradio.am/2026/11/27/%d0%bb%d0%b5%d0%b2%d0%be%d0%bd-%d0%b0%d1%80%d0%be%d0%bd%d1%8f%d0%bd-%d0%b4%d0%b5%d0%bb%d0%b8%d1%82-%d0%bf%d0%b5%d1%80%d0%b2%d0%be%d0%b5-%d0%bc%d0%b5%d1%81%d1%82%d0%be-%d0%bd%d0%b0-london-chess-classic/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "ru": "Армянский гроссмейстер Левон Аронян, выступающий за США, после двух туров с 1,5 очка делит первое место на турнире XTX Markets London Chess Classic 2026. С ним в лидерах английский шахматист Гавейн Маророа Джонс, узбекистанец Нодирбек Абдусатторов и американец Энди Вудворд. В первом туре Аронян сыграл вничью с Люком Макшейном, а 26 ноября черными фигурами победил Шреяса Ройала. 27 ноября в третьем туре его соперником станет Майкл Адамс."
+    },
     "url": "https://ru.armradio.am/2026/11/27/%d0%bb%d0%b5%d0%b2%d0%be%d0%bd-%d0%b0%d1%80%d0%be%d0%bd%d1%8f%d0%bd-%d0%b4%d0%b5%d0%bb%d0%b8%d1%82-%d0%bf%d0%b5%d1%80%d0%b2%d0%be%d0%b5-%d0%bc%d0%b5%d1%81%d1%82%d0%be-%d0%bd%d0%b0-london-chess-classic/",
     "lang": "ru",
     "source": "armradio",
     "title": "Левон Аронян делит первое место на London Chess Classic",
-    "image": "https://ru.armradio.am/wp-content/uploads/2026/11/siv74iubu2w5z7oms2eazg895ik7ku54-300x200.webp",
+    "image": "https://ru.armradio.am/wp-content/uploads/2026/11/siv74iubu2w5z7oms2eazg895ik7ku54.webp",
     "rubric": "sports",
     "date": "2026-11-27T15:03:20.000Z",
-    "checkedAt": "2026-11-28T21:29:36.383Z"
+    "checkedAt": "2026-12-07T02:31:04.440Z",
+    "hash": "72f9fb89cabe",
+    "lastCallAt": "2026-12-07T02:31:04.440Z"
   },
   "https://ru.armradio.am/2026/11/27/%d0%bf%d0%b5%d1%82%d0%b8%d1%86%d0%b8%d1%8f-%d0%b2-%d0%bf%d0%b0%d1%80%d0%bb%d0%b0%d0%bc%d0%b5%d0%bd%d1%82%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b4%d1%8b-%d1%82%d1%80%d0%b5%d0%b1%d0%be%d0%b2%d0%b0%d0%bd/": {
     "attempts": 1,
@@ -2411,7 +2421,9 @@
   },
   "https://ru.armradio.am/2026/11/27/%d1%81%d0%b8%d0%bc%d0%be%d0%bd-%d0%b0%d0%b1%d0%ba%d0%b0%d1%80%d1%8f%d0%bd-%d0%b2%d0%be%d0%b7%d0%b3%d0%bb%d0%b0%d0%b2%d0%b8%d1%82-%d0%b7%d0%bd%d0%b0%d0%bc%d0%b5%d0%bd%d0%b8%d1%82%d1%8b%d0%b9-%d1%84/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "ru": "Французский актер и режиссер армянского происхождения Симон Абкарян в сентябре 2027 года возглавит «Театр дю Солей» в Париже. Об этом заявила основательница театра Ариана Мнушкина, которая покинет пост после более чем 60 лет работы. Абкарян начнет работать с труппой весной 2027 года, намерен продолжить традиции доступного для всех театра. 64-летний артист, дебютировавший в коллективе в 1985 году, является обладателем четырех премий «Мольер»."
+    },
     "url": "https://ru.armradio.am/2026/11/27/%d1%81%d0%b8%d0%bc%d0%be%d0%bd-%d0%b0%d0%b1%d0%ba%d0%b0%d1%80%d1%8f%d0%bd-%d0%b2%d0%be%d0%b7%d0%b3%d0%bb%d0%b0%d0%b2%d0%b8%d1%82-%d0%b7%d0%bd%d0%b0%d0%bc%d0%b5%d0%bd%d0%b8%d1%82%d1%8b%d0%b9-%d1%84/",
     "lang": "ru",
     "source": "armradio",
@@ -2419,7 +2431,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/11/fa3asow4maflhg7isjlp8rvqn4c2naol-768x512.webp",
     "rubric": "culture",
     "date": "2026-11-27T10:38:49.000Z",
-    "checkedAt": "2026-11-28T23:29:28.030Z"
+    "checkedAt": "2026-12-07T02:31:04.440Z",
+    "hash": "18fe926a26ca",
+    "lastCallAt": "2026-12-07T02:31:04.440Z"
   },
   "https://ru.armradio.am/2026/11/27/%d1%81%d0%b8%d0%bd%d0%be%d0%bf%d1%82%d0%b8%d0%ba%d0%b8-%d1%80%d0%b0%d1%81%d1%81%d0%ba%d0%b0%d0%b7%d0%b0%d0%bb%d0%b8-%d0%be-%d0%bf%d0%be%d0%b3%d0%be%d0%b4%d0%b5-%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd-3/": {
     "attempts": 1,
@@ -2840,6 +2854,10 @@
     "lastCallAt": "2026-11-28T20:30:47.186Z"
   },
   "https://www.thecaliforniacourier.com/simonyan-faces-backlash-from-armenians-leaving-karabakh/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's Security Council Secretary Alen Simonyan clashed with Karabakh Armenians protesting outside the government building. Demonstrators accused him of betraying Karabakh and chanted \"Artsakh is Armenia.\" Simonyan responded ironically, asking what they were doing there. A dispute erupted over passports listing Azerbaijan as the place of birth for displaced Karabakh Armenians. Simonyan argued place of birth must reflect the actual territory at the time of birth per international rules, not emotion. He rejected demands to change passport data and questioned the purpose behind the protests."
+    },
     "url": "https://www.thecaliforniacourier.com/simonyan-faces-backlash-from-armenians-leaving-karabakh/",
     "lang": "en",
     "source": "californiacourier",
@@ -2847,7 +2865,8 @@
     "image": "/cc/d59d211395944580.webp",
     "rubric": "politique",
     "date": "2026-11-27T20:11:44.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-07T02:31:04.440Z",
+    "hash": "5efda72f43f1",
+    "lastCallAt": "2026-12-07T02:31:04.440Z"
   }
 }
