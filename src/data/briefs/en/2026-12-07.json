@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-07",
+  "lang": "en",
+  "generatedAt": "2026-12-07T04:29:41.002Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian media highlight Prime Minister Pashinyan's diplomatic trip to Jordan and ongoing discussions with Iran over transport corridors, while diaspora outlets cover cultural preservation and community initiatives.",
+  "topics": [
+    {
+      "title": "Pashinyan attends international conference in Jordan",
+      "text": "Prime Minister Nikol Pashinyan has arrived in Jordan to participate in an international conference. The visit underscores Armenia's continued diplomatic outreach in the Middle East.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267548",
+          "title": "Pashinyan arrives in Jordan to attend international conference"
+        }
+      ]
+    },
+    {
+      "title": "Armenia and Iran discuss transport corridor guarantees",
+      "text": "Armenian officials state that Iran's concerns regarding the TRIPP transport corridor have been addressed, with Tehran now discussing further guarantees. The talks signal progress in regional connectivity negotiations.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015828",
+          "title": "Armenia says Iran’s TRIPP concerns have been addressed, Tehran discusses further guarantees"
+        }
+      ]
+    },
+    {
+      "title": "Debate over Armenia's foreign policy direction",
+      "text": "Commentary pieces question who benefits from the government's current foreign policy approach. Meanwhile, a diaspora organization calls on the U.S. to clarify statements by a former ambassador regarding the concept of \"Western Azerbaijan.\"",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/results-speak-for-themselves-who-benefits-from-pashinyans-foreign-policy/",
+          "title": "The Results Speak for Themselves: Who Benefits from Pashinyan’s Foreign Policy?"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1079420",
+          "title": "Strong Armenia Calls on U.S. to Clarify Former Ambassador Matthew Bryza’s Statements on “Western Azerbaijan”"
+        }
+      ]
+    },
+    {
+      "title": "Homenetmen's historic \"Marzig\" newspaper digitized",
+      "text": "The National Library of Armenia has made the complete archive of Homenetmen's \"Marzig\" newspaper available online. The digitization project preserves a key publication of the Armenian diaspora's athletic and scouting organization.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/homenetmen-marzig-digitized-national-library-of-armenia/",
+          "title": "Homenetmen’s “Marzig” Newspaper Now Digitized and Available on the National Library of Armenia Website"
+        }
+      ]
+    },
+    {
+      "title": "Armenia learns Euro 2028 qualifying opponents",
+      "text": "The draw for the Euro 2028 qualifying round has been completed, determining Armenia's opponents in the tournament. The national team will now prepare for the upcoming competitive fixtures.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170721/",
+          "title": "Euro 2028: Results of the qualifying round draw"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170720/",
+          "title": "Euro 2028: Armenia's opponents in the qualifying round"
+        }
+      ]
+    },
+    {
+      "title": "New postage stamp honors TUMO Center",
+      "text": "Armenia has issued a new postage stamp dedicated to the TUMO Center for Creative Technologies. The stamp highlights the institution's role in technology education and innovation.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267531",
+          "title": "One new postage stamp dedicated to the theme “TUMO Center for Creative Technologies”"
+        }
+      ]
+    },
+    {
+      "title": "Artsakh weekly situation report published",
+      "text": "A weekly report provides updates on the situation regarding Artsakh. The publication continues to document developments following the 2023 exodus of the Armenian population.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/the-artsakh-weekly-report-12/",
+          "title": "The Artsakh Weekly Report"
+        }
+      ]
+    }
+  ]
+}

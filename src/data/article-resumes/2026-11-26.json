@@ -1400,7 +1400,9 @@
   },
   "https://ru.armradio.am/2026/11/26/%d0%b4%d0%b2%d0%b0-%d0%bf%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%b0%d0%b2%d0%b8%d1%82%d0%b5%d0%bb%d1%8f-%d1%81%d0%b1%d0%be%d1%80%d0%bd%d0%be%d0%b9-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bf%d0%be/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "ru": "Два боксера сборной Армении, Рудольф Гарбоян (50 кг) и Давид Чалоян (супертяжеловес), выступят в финале Кубка мира по боксу в Ташкенте. Турнир пройдет с 27 ноября по 3 декабря с участием лидеров сезона по каждой весовой категории. Соревнование является заключительным этапом Кубка мира 2026 года, а заработанные очки важны для классификации к ОИ 2027 и 2028 годов. Армянская команда готовится к старту под руководством тренера Карена Казаряна."
+    },
     "url": "https://ru.armradio.am/2026/11/26/%d0%b4%d0%b2%d0%b0-%d0%bf%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%b0%d0%b2%d0%b8%d1%82%d0%b5%d0%bb%d1%8f-%d1%81%d0%b1%d0%be%d1%80%d0%bd%d0%be%d0%b9-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bf%d0%be/",
     "lang": "ru",
     "source": "armradio",
@@ -1408,7 +1410,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/11/D1GK84bVvgK3fChO-768x448.webp",
     "rubric": "sports",
     "date": "2026-11-26T07:00:00.000Z",
-    "checkedAt": "2026-11-29T05:29:28.529Z"
+    "checkedAt": "2026-12-07T04:30:31.210Z",
+    "hash": "fa2466e305e6",
+    "lastCallAt": "2026-12-07T04:30:31.210Z"
   },
   "https://ru.armradio.am/2026/11/26/%d0%b4%d0%be%d1%80%d0%be%d0%b3%d0%b8-%d0%bd%d0%b0-%d1%82%d0%b5%d1%80%d1%80%d0%b8%d1%82%d0%be%d1%80%d0%b8%d0%b8-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b2-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd-7/": {
     "attempts": 1,
@@ -1868,7 +1872,7 @@
     "lastCallAt": "2026-12-07T03:45:05.715Z"
   },
   "https://www.thecaliforniacourier.com/pachinian-ne-devrait-pas-simplement-demissionner-et-rentrer-chez-lui-il-doit-etre-condamne-a-la-reclusion-a-perpetuite/": {
-    "attempts": 56,
+    "attempts": 57,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/pachinian-ne-devrait-pas-simplement-demissionner-et-rentrer-chez-lui-il-doit-etre-condamne-a-la-reclusion-a-perpetuite/",
     "lang": "fr",
@@ -1877,6 +1881,6 @@
     "image": "/cc/d54cb49e1b15ed78.webp",
     "rubric": "opinion",
     "date": "2026-11-26T10:59:37.000Z",
-    "checkedAt": "2026-12-07T03:45:05.715Z"
+    "checkedAt": "2026-12-07T04:30:31.210Z"
   }
 }
