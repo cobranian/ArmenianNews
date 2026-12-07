@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-07",
+  "lang": "es",
+  "generatedAt": "2026-12-07T03:29:34.837Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa destaca los avances diplomáticos entre Armenia y Azerbaiyán, la situación económica interna y la proyección internacional del país.",
+  "topics": [
+    {
+      "title": "Reunión de alto nivel entre Armenia y Azerbaiyán en Ganja",
+      "text": "El presidente de la Asamblea Nacional de Armenia, Alen Simonyan, y el asesor del presidente de Azerbaiyán, Hikmet Hajiyev, se reunieron en Ganja y acordaron celebrar un próximo encuentro en territorio armenio. Este contacto directo entre altos funcionarios marca una continuidad en el proceso de normalización bilateral.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/alen-simonyan-hikmet-hajiyev-reunion-ganja/",
+          "title": "Alen Simonyan y Hikmet Hajiyev se reúnen en Ganja y acuerdan próximo encuentro en Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Armenia lidera el costo de vida entre socios de la UEE para 2026",
+      "text": "Según proyecciones, Armenia registrará el costo de vida más alto frente a sus vecinos y socios de la Unión Económica Euroasiática en 2026. El dato surge en un contexto de análisis sobre la competitividad de la economía nacional.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-costo-de-vida-2026-numbeo/",
+          "title": "Armenia encabeza el costo de vida frente a vecinos y socios de la UEE en 2026"
+        }
+      ]
+    },
+    {
+      "title": "Pashinyan vincula la crisis del coñac a fallas internas y pide más competitividad",
+      "text": "El primer ministro Nikol Pashinyan atribuyó los problemas que enfrenta la industria del coñac armenio a deficiencias internas y llamó a elevar la competitividad del sector. La declaración se produce mientras el país busca diversificar sus alianzas económicas.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-problemas-conac-armenio-causas-internas/",
+          "title": "Pashinyan atribuye a fallas internas los problemas del coñac armenio y llama a elevar la competitividad"
+        }
+      ]
+    },
+    {
+      "title": "Armenia y China exploran sinergias entre 'Encrucijada de la Paz' y la 'Franja y la Ruta'",
+      "text": "Autoridades de Armenia y China analizaron en Ereván la articulación de la iniciativa armenia 'Encrucijada de la Paz' con la Iniciativa de la Franja y la Ruta. La reunión refleja el interés de Ereván por profundizar su integración en corredores logísticos globales.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-china-encrucijada-de-la-paz-la-franja-y-la-ruta/",
+          "title": "Armenia y China analizan articular “Encrucijada de la Paz” con “La Franja y la Ruta” en Ereván"
+        }
+      ]
+    },
+    {
+      "title": "Georgia destaca su asociación estratégica con Armenia, Azerbaiyán y Turquía",
+      "text": "Desde Doha, Georgia subrayó su asociación estratégica con Armenia, Azerbaiyán y Turquía, así como el impulso al Corredor Medio. La declaración resalta el rol de Tbilisi como nexo logístico regional en el Cáucaso Sur.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/georgia-asociacion-estrategica-armenia-azerbaiyan-turquia/",
+          "title": "Georgia destaca su asociación estratégica con Armenia, Azerbaiyán y Turquía y el impulso al Corredor Medio en Doha"
+        }
+      ]
+    }
+  ]
+}

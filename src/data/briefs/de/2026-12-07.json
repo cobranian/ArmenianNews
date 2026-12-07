@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-07",
+  "lang": "de",
+  "generatedAt": "2026-12-07T03:29:34.837Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über Fortschritte im Friedensprozess mit Aserbaidschan, innenpolitische Spannungen um die Verfassung und den EU-Beitritt sowie wirtschaftliche und gesellschaftliche Themen.",
+  "topics": [
+    {
+      "title": "Friedensgespräche zwischen Armenien und Aserbaidschan",
+      "text": "Armenische und aserbaidschanische Verantwortliche haben Friedensgespräche geführt und Gandscha besucht. Alen Simonyan bewertete das Treffen als sehr positiv. Gleichzeitig knüpft Aserbaidschans Präsident Aliyev einen dauerhaften Frieden an die Rückkehr hunderttausender aserbaidschanischer Westarmenier.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/des-responsables-armeniens-et-azerbaidjanais-tiennent-des-pourparlers-de-paix-et-visitent-gandja/",
+          "title": "Des responsables arméniens et azerbaïdjanais tiennent des pourparlers de paix et visitent Gandja"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/alen-simonyan-de-retour-de-gandja-azerbaidjan-jevalue-la-reunion-de-maniere-tres-positive/",
+          "title": "Alen Simonyan de retour de Gandja (Azerbaïdjan) : « J’évalue la réunion de manière très positive »"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/alen-simonyan-et-hikmet-hajiyev-se-sont-rencontres-a-ganja/",
+          "title": "Alen Simonyan et Hikmet Hajiyev se sont rencontrés à Ganja."
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/aliyev-lie-la-paix-durable-au-retour-de-centaines-de-milliers-dazerbaidjanais-occidentaux-en-armenie/",
+          "title": "Aliyev lie la ‘paix durable’ au retour de centaines de milliers d’Azerbaïdjanais ‘occidentaux’ en Arménie"
+        },
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/matthew-bryza-demande-que-la-question-du-droit-au-retour-des-azerbaidjanais-de-louest-soit-abordee-en-armenie/",
+          "title": "Matthew Bryza demande que la question du droit au retour des Azerbaïdjanais de l’Ouest soit abordée en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Verfassungsreform und EU-Beitrittsprozess",
+      "text": "Premierminister Paschinjan betont, dass die neue Verfassung in der Vision des «Wahren Armenien» verankert bleiben muss. Die Regierung zeigt sich offen für Vorschläge, zieht aber rote Linien. Paschinjan schliesst eine Aufhebung des EU-Beitrittsgesetzes aus.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36488/",
+          "title": "Constitution : le pouvoir ouvert aux propositions mais fixe des lignes rouges, dit Nazéli Baghdassarian"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-affirme-que-la-nouvelle-constitution-doit-rester-ancree-dans-la-vision-de-la-vraie-armenie/",
+          "title": "Pachinian affirme que la nouvelle Constitution doit rester ancrée dans la vision de la « Vraie Arménie »"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/je-ne-considere-pas-possible-lannulation-de-cette-loi-pachinian-sur-le-processus-dadhesion-a-lue/",
+          "title": "Je ne considère pas possible l’annulation de cette loi : Pachinian sur le processus d’adhésion à l’UE"
+        }
+      ]
+    },
+    {
+      "title": "Ethikbehörde klagt Paschinjan an",
+      "text": "Armeniens Ethikbeauftragter hat ein Verfahren gegen Premierminister Paschinjan eingeleitet. Ihm wird ein verbaler Angriff gegen einen Journalisten vorgeworfen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-chien-de-garde-de-lethique-en-armenie-engage-des-poursuites-contre-pachinian-pour-attaque-verbale-contre-un-journaliste/",
+          "title": "Le chien de garde de l’éthique en Arménie engage des poursuites contre Pachinian pour attaque verbale contre un journaliste"
+        }
+      ]
+    },
+    {
+      "title": "Lebenshaltungskosten in Armenien am höchsten in der Region",
+      "text": "Laut Daten von Numbeo weist Armenien höhere Lebenshaltungskosten auf als seine Nachbarländer. Dies belastet die Bevölkerung zusätzlich.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/larmenie-affiche-un-cout-de-la-vie-superieur-a-celui-de-ses-voisins-dans-la-region-selon-numbeo/",
+          "title": "L’Arménie affiche un coût de la vie supérieur à celui de ses voisins dans la région selon Numbeo"
+        }
+      ]
+    },
+    {
+      "title": "Suspension des Betriebszertifikats von Armenian Airlines",
+      "text": "Die zivile Luftfahrtbehörde hat das Betriebszertifikat von Armenian Airlines ausgesetzt. Die Hintergründe werden in den Meldungen nicht näher ausgeführt.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/suspension-du-certificat-dexploitation-d-armenian-airlines/",
+          "title": "Suspension du certificat d’exploitation d’ Armenian Airlines"
+        }
+      ]
+    },
+    {
+      "title": "Krise der armenisch-katholischen Kirche",
+      "text": "Ein Dokument des Vatikans offenbart eine Governance-Krise innerhalb der armenisch-katholischen Kirche. Details zu den Ursachen werden in der Meldung nicht genannt.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/crise-de-gouvernance-de-leglise-armenienne-catholique-ce-que-revele-le-document-du-vatican/",
+          "title": "Crise de gouvernance de l’Église arménienne catholique : ce que révèle le document du Vatican"
+        }
+      ]
+    },
+    {
+      "title": "Fussball-Nationalmannschaft: Qualifikationsgruppen für die EM 2028",
+      "text": "Armenien trifft in der Qualifikation für die Europameisterschaft 2028 auf Frankreich oder Spanien, Irland und Nordmazedonien. Die genauen Gegner stehen noch nicht fest.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/les-adversaires-de-larmenie-aux-qualifications-de-leuro-2028-de-football-sont-la-france-ou-lespagne-lirlande-et-la-macedoine-du-nord/",
+          "title": "Les adversaires de l’Arménie aux qualifications de l’Euro 2028 de football sont la France ou l’Espagne, l’Irlande et la Macédoine du Nord"
+        }
+      ]
+    }
+  ]
+}
