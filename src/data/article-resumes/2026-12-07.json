@@ -755,8 +755,12 @@
     "lastCallAt": "2026-12-07T13:30:55.626Z"
   },
   "https://armenpress.am/en/article/1267640": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "The Central Bank of Armenia announced exchange rates for 7 December. The USD rate fell by 0.21 drams to 359.63 drams, while the EUR rose by 2.4 drams to 390.81 drams. The Russian Ruble decreased by 0.0117 drams to 4.3279 drams, and the GBP increased by 2.18 drams to 467.45 drams. Gold prices dropped by 481 drams to 43,077 drams.",
+      "de": "Die Zentralbank Armeniens gab am 7. Dezember die Wechselkurse bekannt. Der USD-Kurs sank um 0,21 Dram auf 359,63 Dram, während der EUR um 2,4 Dram auf 390,81 Dram stieg. Der russische Rubel fiel um 0,0117 Dram auf 4,3279 Dram, und der GBP stieg um 2,18 Dram auf 467,45 Dram. Der Goldpreis sank um 481 Dram auf 43.077 Dram.",
+      "it": "La Banca Centrale dell'Armenia ha annunciato i tassi di cambio per il 7 dicembre. Il tasso USD è sceso di 0,21 dram a 359,63 dram, mentre l'EUR è salito di 2,4 dram a 390,81 dram. Il rublo russo è diminuito di 0,0117 dram a 4,3279 dram e la GBP è aumentata di 2,18 dram a 467,45 dram. Il prezzo dell'oro è calato di 481 dram a 43.077 dram."
+    },
     "url": "https://armenpress.am/en/article/1267640",
     "lang": "en",
     "source": "armenpress",
@@ -764,9 +768,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/11/12/fhWfSPsNo9vVXCdHTnzBpYl4BFpLc1FDsjnOrwib.webp",
     "rubric": "economie",
     "date": "2026-12-07T13:03:00.000Z",
-    "checkedAt": "2026-12-07T13:30:55.626Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
     "hash": "0114353d92f9",
-    "lastCallAt": "2026-12-07T13:30:55.626Z",
+    "lastCallAt": "2026-12-07T13:57:41.840Z",
     "geminiAt": "2026-12-07T13:30:55.626Z"
   },
   "https://armenpress.am/en/article/1267641": {
@@ -786,6 +790,42 @@
     "checkedAt": "2026-12-07T13:30:55.626Z",
     "hash": "02a8aabe2770",
     "lastCallAt": "2026-12-07T13:30:55.626Z"
+  },
+  "https://armenpress.am/en/article/1267643": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's Investigative Committee charged a man identified as A.S. with passport forgery and money laundering involving Bitcoin worth over $878 million. Investigators allege he and his brother, also A.S., joined a foreign police force using forged documents and obstructed cocaine seizures. The suspect allegedly converted drug trafficking proceeds into Bitcoin deposits. The case has been sent to the prosecutor for trial approval.",
+      "de": "Armeniens Ermittlungskomitee hat einen Mann mit den Initialen A.S. wegen Passfälschung und Geldwäsche von Bitcoin im Wert von über 878 Millionen Dollar angeklagt. Ermittler werfen ihm und seinem Bruder vor, mit gefälschten Dokumenten einer ausländischen Polizei beigetreten zu sein und Kokainbeschlagnahmungen behindert zu haben. Der Verdächtige soll Drogenerlöse in Bitcoin umgewandelt haben. Der Fall wurde zur Prozesszulassung an die Staatsanwaltschaft übergeben.",
+      "it": "Il Comitato investigativo armeno ha accusato un uomo identificato come A.S. di falsificazione di passaporto e riciclaggio di Bitcoin per oltre 878 milioni di dollari. Secondo gli investigatori, lui e suo fratello, anch'egli A.S., si unirono a una polizia estera con documenti falsi ostacolando sequestri di cocaina. Il sospetto avrebbe convertito proventi del narcotraffico in depositi Bitcoin. Il caso è stato trasmesso al procuratore per l'approvazione del processo."
+    },
+    "url": "https://armenpress.am/en/article/1267643",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Armenia charges man with money laundering involving $878 million in Bitcoin",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/C1JgUBDZN6vfTsEwROnTfLQ7lN9rbJSdTZqwDeb1.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:26:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "b0b4f0d6b429",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
+  },
+  "https://armenpress.am/en/article/1267648": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Parliament Speaker Ruben Rubinyan met with a Czech delegation led by Radek Vondráček, Chair of the Chamber of Deputies' Foreign Affairs Committee. They discussed the bilateral relations agenda and Armenia-EU cooperation. Both sides stressed the importance of mutual visits to intensify dialogue and strengthen parliamentary ties. They also explored opportunities for further developing relations.",
+      "de": "Armeniens Parlamentspräsident Ruben Rubinyan traf eine tschechische Delegation unter Leitung von Radek Vondráček, Vorsitzender des Auswärtigen Ausschusses der Abgeordnetenkammer. Sie besprachen die bilaterale Agenda und die Armenien-EU-Zusammenarbeit. Beide Seiten betonten die Bedeutung gegenseitiger Besuche zur Intensivierung des Dialogs und Stärkung parlamentarischer Beziehungen. Zudem erörterten sie Möglichkeiten zur weiteren Vertiefung der Beziehungen.",
+      "it": "Il presidente del Parlamento armeno Ruben Rubinyan ha incontrato una delegazione ceca guidata da Radek Vondráček, presidente della Commissione Affari Esteri della Camera dei Deputati. Hanno discusso l'agenda delle relazioni bilaterali e la cooperazione Armenia-UE. Entrambe le parti hanno sottolineato l'importanza delle visite reciproche per intensificare il dialogo e rafforzare i legami parlamentari. Hanno anche esplorato opportunità per sviluppare ulteriormente le relazioni."
+    },
+    "url": "https://armenpress.am/en/article/1267648",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Armenian Speaker, Czech Chamber of Deputies foreign affairs committee chair hold talks",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/UAnLBh2roDjBGbHx28zvPT8FiBNIIMLWZREBXuUX.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:44:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "1bb2eddcde20",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
   },
   "https://armenpress.am/es/article/1267548": {
     "attempts": 1,
@@ -909,6 +949,22 @@
     "checkedAt": "2026-12-07T11:31:10.906Z",
     "hash": "0d49d61a3b70",
     "lastCallAt": "2026-12-07T11:31:10.906Z"
+  },
+  "https://armenpress.am/es/article/1267619": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El portavoz del Ministerio de Asuntos Exteriores de Irán, Esmail Baghaei, declaró que su país sigue de cerca los acontecimientos en torno al proyecto TRIPP. Baghaei indicó que mantienen contacto con representantes del Gobierno de Armenia y que un diplomático armenio de alto rango visitó Teherán la semana pasada. Irán acoge con satisfacción el fortalecimiento de vínculos, pero no permitirá condiciones que amenacen su seguridad fronteriza. Aunque existe confianza mutua con Armenia, Baghaei afirmó que no confían en terceros. El proyecto TRIPP fue anunciado el 23 de noviembre por el primer ministro armenio Nikol Pashinyan y el presidente estadounidense Donald Trump."
+    },
+    "url": "https://armenpress.am/es/article/1267619",
+    "lang": "es",
+    "source": "armenpress",
+    "title": "Esmail Baghaei: “Seguimos de cerca los acontecimientos en torno al proyecto TRIPP”",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/a4FdN4KBCICRrrMtMTNzcEZDLnY8jUrSdjMSya8w.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:16:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "d3f28a28c250",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
   },
   "https://armenpress.am/es/article/1267622": {
     "url": "https://armenpress.am/es/article/1267622",
@@ -2111,6 +2167,83 @@
     "hash": "0192a45d1e88",
     "lastCallAt": "2026-12-07T13:30:55.626Z"
   },
+  "https://armenpress.am/hy/article/1267646": {
+    "url": "https://armenpress.am/hy/article/1267646",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Ապօրինի պահվող վայրի կենդանիների փրկությունն ու խնամքը՝ համատեղ ուշադրության կենտրոնում. ԲԸՏՄ-ն ու FPWC-ն հուշագիր են ստորագրել",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/wD0hbf088HhYCHywJGqGQadQRWjpZ4P62B32Cq1S.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:27:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1267647": {
+    "url": "https://armenpress.am/hy/article/1267647",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "«Մասիս» ՋՕԸ նախկին տնօրենից հօգուտ պետության կբռնագանձվի 612 միլիոն դրամ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/iZ26XWe6YCBhiNTsBs08vKnE1y87YFBlggS9Mbvo.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:34:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1267648": {
+    "url": "https://armenpress.am/hy/article/1267648",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ՀՀ ԱԺ նախագահն ու Չեխիայի խորհրդարանի Պատգամավորների պալատի արտաքին հարաբերությունների հանձնաժողովի նախագահը քննարկել են մի շարք հարցեր",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/UAnLBh2roDjBGbHx28zvPT8FiBNIIMLWZREBXuUX.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:39:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1267649": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Իրանի արտաքին գործերի նախարարության պաշտոնական ներկայացուցիչ Էսմայիլ Բաղային հայտարարել է, որ Իսրայելի ղեկավարության փոփոխությունը Թեհրանի համար որևէ նշանակություն չունի։ Ըստ նրա՝ Իսրայելի ղեկին կանգնածները շարունակել են ցեղասպանության, օկուպացիայի, սպանությունների և հարևան երկրների վրա հարձակումների քաղաքականությունը։ Միաժամանակ, Իսրայելի զինված ուժերի գլխավոր շտաբի նախկին պետ Գադի Այզենկոտը դեկտեմբերի 6-ին տեղեկացրել է երկրի նախագահին փոքրամասնության կառավարություն ձևավորելու մասին՝ ձգտելով պաշտոնանկ անել Բենիամին Նեթանյահուին։ Իրանի հարցում Այզենկոտը կիսում է Նեթանյահուի այն մոտեցումը, որ միջուկային զենք ունեցող Իրանը գոյութենական սպառնալիք է Իսրայելի համար։"
+    },
+    "url": "https://armenpress.am/hy/article/1267649",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Իսրայելում ղեկավարության փոփոխությունը Թեհրանի համար որևէ նշանակություն չունի. Իրանի ԱԳՆ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/nfZwDlRjr1aBrjLCjHFChymv1C7L2evYQrjxoDVJ.webp",
+    "rubric": "monde",
+    "date": "2026-12-07T13:47:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "5e4a7752a32c",
+    "lastCallAt": "2026-12-07T13:57:41.840Z",
+    "geminiAt": "2026-12-07T13:57:41.840Z"
+  },
+  "https://armenpress.am/hy/article/1267650": {
+    "url": "https://armenpress.am/hy/article/1267650",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Հասմիկ Պողոսյանից հօգուտ պետության կբռնագանձվի շուրջ 25 միլիոն դրամ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/c49E9d59aTRrWZeV9iD3VugaUuMMYwjRpVJ7GJvG.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:45:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1267651": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ակբա բանկը Պուշկին 25 հասցեում գործարկել է Acba Select պրեմիում մասնաճյուղը, որը նախատեսված է Select փաթեթի հաճախորդների համար։ Նոր ձևաչափը միացնում է բարձր որակի սպասարկում, անհատական մոտեցում և հատուկ միջավայր։ Փաթեթը ներառում է խնայողությունների, վարկավորման և պրեմիում քարտերի առավելագույն պայմաններ, ինչպես նաև անհատական խորհրդատուի ծառայություն։ Acba digital հարթակում հաճախորդների համար առանձնացված ինտերֆեյս է հասանելի, որը ապահովում է ուղիղ կապ խորհրդատուի հետ։ Բանկի ղեկավարները նշեցին, որ Acba Select-ը ռազմավարական առաջնահերթությունն է, իսկ փաթեթը շարունակաբար կբազմապատկվի նոր ծառայություններով։"
+    },
+    "url": "https://armenpress.am/hy/article/1267651",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Գործարկվել է Acba Select պրեմիում մասնաճյուղը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/aDtDvUhLgu4wrQM6t7pBIBe6PH2w44CFPYYSV8tW.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:49:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "5adff3730efa",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
+  },
   "https://armenpress.am/ru/article/1267548": {
     "attempts": 1,
     "resumes": {
@@ -2659,6 +2792,17 @@
     "hash": "e892ba0bb0f5",
     "lastCallAt": "2026-12-07T13:30:55.626Z"
   },
+  "https://armenpress.am/ru/article/1267638": {
+    "url": "https://armenpress.am/ru/article/1267638",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Вице-спикер НС Арам Вардеванян принял делегацию Палаты депутатов парламента Чехии",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/JsjBNgU6qkeE7ywUlTUftCpz0ngtMx1W7gjZWeCz.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:26:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
   "https://armenpress.am/ru/article/1267639": {
     "url": "https://armenpress.am/ru/article/1267639",
     "lang": "ru",
@@ -2680,6 +2824,44 @@
     "date": "2026-12-07T13:03:00.000Z",
     "checkedAt": "2026-12-07T13:30:55.626Z",
     "stub": true
+  },
+  "https://armenpress.am/ru/article/1267641": {
+    "url": "https://armenpress.am/ru/article/1267641",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Замглавы МИД Армении провела встречу с министром образования и высшего образования Катара",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/bUKe8723Jkuha1ndyx3UGGDYrbrxFpmBLORSM5Vp.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:28:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1267648": {
+    "url": "https://armenpress.am/ru/article/1267648",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Спикер НС Армении и парламентарии Чехии обсудили повестку двусторонних отношений",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/UAnLBh2roDjBGbHx28zvPT8FiBNIIMLWZREBXuUX.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:43:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1267650": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Антикоррупционный суд Армении 7 октября 2025 года удовлетворил иск генеральной прокуратуры к бывшему министру культуры Асмик Погосян. Взыскание около 25 млн драмов связано с ущербом от ненадлежащего исполнения договоров 2007 и 2008 годов с компанией «Гугарк» на реставрацию монастыря Кобайраванк. Кассационный суд 27 ноября 2024 года отменил апелляционное решение и вернул дело на новое рассмотрение. Судебный акт вступил в законную силу."
+    },
+    "url": "https://armenpress.am/ru/article/1267650",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "С экс-министра культуры Асмик Погосян в пользу государства будет взыскано около 25 млн драмов",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/07/c49E9d59aTRrWZeV9iD3VugaUuMMYwjRpVJ7GJvG.webp",
+    "rubric": "armenie",
+    "date": "2026-12-07T13:49:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "8cbf06b3f1cd",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
   },
   "https://civilnet.am/en/news/1015828": {
     "attempts": 1,
@@ -2796,6 +2978,22 @@
     "hash": "b9ba30937913",
     "lastCallAt": "2026-12-07T12:30:40.552Z"
   },
+  "https://civilnet.am/hy/news/1015840": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Անվտանգության խորհրդի քարտուղար Ալեն Սիմոնյանը դեկտեմբերի 5-ին Գյանջայում Ադրբեջանի նախագահի օգնական Հիքմեթ Հաջիևին է փոխանցել հայ գերիներին ուղղված 1254 նամակները։ Նամակները տրամադրել էր Արցախի նախկին պետնախարար Արտակ Բեգլարյանը նոյեմբերի 27-ին։ Սիմոնյանն ասել է, որ ադրբեջանական կողմը համաձայնվել է դրանք փոխանցել, հույս հայտնելով, որ շուտով կհասնեն հասցեատերերին։ Նա նշել է, որ Բաքու չի գնացել, բայց գերիների հարցը հիմնական է և մշտապես քննարկվում է։"
+    },
+    "url": "https://civilnet.am/hy/news/1015840",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "Ալեն Սիմոնյանն ադրբեջանական կողմին է փոխանցել հայ գերիներին ուղղված 1254 նամակները",
+    "image": "https://civilnet.am/storage/media/26/12/07/r3RaMkXFGuSYcDVL.webp",
+    "rubric": "societe",
+    "date": "2026-12-07T13:44:02.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "60453a13be0c",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
+  },
   "https://civilnet.am/ru/news/1015832": {
     "attempts": 1,
     "resumes": {
@@ -2813,8 +3011,12 @@
     "lastCallAt": "2026-12-07T09:30:38.772Z"
   },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le 7 décembre 1988, un séisme de magnitude 6,9 a frappé Gyumri (alors Léninakan), faisant plus de 15 000 morts dans la ville. Trente-huit ans plus tard, l'ONG Shirak Center recensait encore 2 720 « domiks », des abris provisoires en conteneurs métalliques devenus permanents après l'effondrement de l'URSS. La reconstruction, soutenue par 113 pays et des artistes comme Charles Aznavour, reste inachevée. Les relogements sont rares et les familles dépendent encore largement des dons de la diaspora.",
+      "de": "Am 7. Dezember 1988 erschütterte ein Erdbeben der Stärke 6,9 Gyumri (damals Leninakan) und forderte in der Stadt über 15.000 Todesopfer. 38 Jahre später zählte die NGO Shirak Center noch 2.720 „Domiks“, provisorische Containerunterkünfte, die nach dem Zerfall der UdSSR zu Dauerwohnungen wurden. Der Wiederaufbau, unterstützt von 113 Ländern und Künstlern wie Charles Aznavour, ist unvollendet. Umsiedlungen sind selten, Familien hängen weiter von Diaspora-Spenden ab.",
+      "it": "Il 7 dicembre 1988 un sisma di magnitudo 6,9 colpì Gyumri (allora Leninakan), causando oltre 15.000 morti in città. A 38 anni di distanza, l'ONG Shirak Center censiva ancora 2.720 \"domik\", rifugi provvisori in container metallici diventati permanenti dopo il crollo dell'URSS. La ricostruzione, sostenuta da 113 paesi e artisti come Charles Aznavour, resta incompiuta. I ricollocamenti sono rari e le famiglie dipendono ancora largamente dai doni della diaspora."
+    },
     "url": "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction",
     "lang": "fr",
     "source": "courrier",
@@ -2822,9 +3024,9 @@
     "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_1.png.avif?itok=zrW0tldt",
     "rubric": "societe",
     "date": null,
-    "checkedAt": "2026-12-07T13:30:55.626Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
     "hash": "ab90b4fca4d6",
-    "lastCallAt": "2026-12-07T13:30:55.626Z"
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
   },
   "https://courrier.am/armenie-azerbaidjan-ignazio-cassis-espere-une-consolidation-prochaine-de-la-paix": {
     "attempts": 1,
@@ -3556,6 +3758,34 @@
     "checkedAt": "2026-12-07T13:30:55.626Z",
     "stub": true
   },
+  "https://hy.armradio.am/archives/775215": {
+    "url": "https://hy.armradio.am/archives/775215",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Վճռորոշ պայքար Իսրայելի իշխանության համար․ Այզենկոտը պատրաստվում է հեռացնելու Նեթանյահուին, բայց հաղթանակը դեռ երաշխավորված չէ",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/reuters_6b00856e-1795196270-768x512.webp",
+    "rubric": "monde",
+    "date": "2026-12-07T13:40:09.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://hy.armradio.am/archives/775226": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Fitch Ratings միջազգային գործակալությունը հաստատել է Հայաստանի երկարաժամկետ վարկանիշը «BB» մակարդակում՝ դրական հեռանկարով: Գործակալության կանխատեսմամբ՝ երկրի տնտեսությունը 2026 թվականին կաճի 5,4, իսկ 2027 թվականին՝ 5,5 տոկոսով՝ գերազանցելով BB խմբի երկրների միջին ցուցանիշը: Տնտեսական աճի խթանների թվում Fitch-ն առանձնացրել է ներքին պահանջարկը, Ամուլսարի հանքավայրի շահագործումը, Firebird-ի և TRIPP-ի ծրագրերը, ինչպես նաև Թուրքիայի հետ ցամաքային սահմանի հնարավոր բացումը:"
+    },
+    "url": "https://hy.armradio.am/archives/775226",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Fitch-ը վերահաստատել է Հայաստանի վարկանիշը․ գործակալությունը տնտեսական աճի առաջանցիկ տեմպեր է կանխատեսում",
+    "image": "https://hy.armradio.am/wp-content/uploads/2025/01/Fitch_ratings-768x480.jpg",
+    "rubric": "economie",
+    "date": "2026-12-07T13:35:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "b533c24fb196",
+    "lastCallAt": "2026-12-07T13:57:41.840Z",
+    "geminiAt": "2026-12-07T13:57:41.840Z"
+  },
   "https://med.news.am/en/news/43310": {
     "url": "https://med.news.am/en/news/43310",
     "lang": "en",
@@ -4023,6 +4253,22 @@
     "date": "2026-12-07T12:37:03.000Z",
     "checkedAt": "2026-12-07T13:30:55.626Z",
     "stub": true
+  },
+  "https://news.am/en/news/1079618": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Iranian Foreign Minister Abbas Araghchi stated in an interview with Tucker Carlson that Tehran believes Israel's Mossad, possibly with US CIA assistance, orchestrated protests in Iran last winter. Araghchi described it as a carefully planned operation to create internal problems, though he does not expect a recurrence. He claimed the protests began peacefully and authorities initiated dialogue, but armed \"terrorist elements\" later infiltrated demonstrators and fired on security forces and civilians. Araghchi asserted this was a scenario to increase casualties, draw in then-President Donald Trump, and provoke an attack on Iran."
+    },
+    "url": "https://news.am/en/news/1079618",
+    "lang": "en",
+    "source": "newsam",
+    "title": "FM: Tehran believes Israel, with possible US assistance, was behind protests in Iran last winter",
+    "image": "https://news.am/storage/media/26/09/28/E3FBHKOexrC9wRSD.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T13:37:27.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "d9f20f39a211",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
   },
   "https://news.am/en/news/1079620": {
     "url": "https://news.am/en/news/1079620",
@@ -5067,6 +5313,17 @@
     "checkedAt": "2026-12-07T13:30:55.626Z",
     "stub": true
   },
+  "https://news.am/hy/news/1079629": {
+    "url": "https://news.am/hy/news/1079629",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփի խորհրդականը բացատրել է, թե ինչու ԱՄՆ-ն Զելենսկուն չի հրավիրել G20-ի գագաթնաժողովին",
+    "image": "https://news.am/storage/media/26/10/19/Cr4zcNkn01fCvRRl.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T13:43:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1079630": {
     "url": "https://news.am/hy/news/1079630",
     "lang": "hy",
@@ -5115,6 +5372,55 @@
     "checkedAt": "2026-12-07T13:30:55.626Z",
     "hash": "8ef2efb47b7a",
     "lastCallAt": "2026-12-07T13:30:55.626Z"
+  },
+  "https://news.am/hy/news/1079643": {
+    "url": "https://news.am/hy/news/1079643",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հունվարի 1-ից ուժի մեջ է մտնում նոր կարգավորում․ ՊԵԿ իրազեկումը՝ գարեջրի կամ դեղերի իրացմամբ զբաղվողներին (վիդեո)",
+    "image": "https://news.am/storage/media/26/12/07/MT8vC2ywMCfSSonI.webp",
+    "rubric": "economie",
+    "date": "2026-12-07T13:26:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1079645": {
+    "url": "https://news.am/hy/news/1079645",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Մշակույթի նախկին նախարար Հասմիկ Պողոսյանից կբռնագանձվի շուրջ 25 մլն դրամ. վճիռը մտել է օրինական ուժի մեջ",
+    "image": "https://news.am/storage/media/26/12/07/o4wbwCR5vKr0zyef.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T13:33:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1079647": {
+    "url": "https://news.am/hy/news/1079647",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ռուբեն Ռուբինյանն Չեխիայի Պատգամավորների պալատի արտաքին հարաբերությունների հանձնաժողովի նախագահի հետ մի շարք հարցեր է քննարկել",
+    "image": "https://news.am/storage/media/26/12/07/jycdHtdtPVbo7zga.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T13:41:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1079651": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբերի 7-ին Երևանի ընդհանուր իրավասության քրեական դատարանի դատավոր Մուշեղ Արամյանը Փարաքարի համայնքապետ Վալոդյա Գրիգորյանի սպանության գործով մեղադրյալ Նարեկ Օհանյանի կալանքը փոխարինեց տնային կալանքով՝ 2 միլիոն դրամ գրավի և բացակայելու արգելքի հետ։ Մյուս մեղադրյալ Գևորգ Հարությունյանի կալանքը երկարաձգվեց երկու ամսով։ Իսկ ՀՀ երկրորդ նախագահ Ռոբերտ Քոչարյանը և «Բարգավաճ Հայաստան» կուսակցության նախագահ Գագիկ Ծառուկյանը շարունակում են մնալ կալանքի տակ տնտեսական և պաշտոնական հանցագործությունների մեղադրանքներով։"
+    },
+    "url": "https://news.am/hy/news/1079651",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սպանության գործով մեղադրյալը՝ տանը, ընդդիմության առաջնորդները՝ կալանավայրում. ի՞նչ չափանիշով է առաջնորդվում դատարանը",
+    "image": "https://news.am/storage/media/26/12/07/fcWe7iZF4FBj95Vy.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T13:48:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "e0385b2fca72",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
   },
   "https://news.am/ru/news/1079432": {
     "attempts": 1,
@@ -6032,6 +6338,55 @@
     "checkedAt": "2026-12-07T13:30:55.626Z",
     "stub": true
   },
+  "https://news.am/ru/news/1079627": {
+    "url": "https://news.am/ru/news/1079627",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Чешские парламентарии посетили мемориальный комплекс «Цицернакаберд» в Ереване",
+    "image": "https://news.am/storage/media/26/12/07/VY6FgB0DGMghKXMd.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T12:59:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1079629": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Советник президента США Алекс Брусевиц объяснил отсутствие приглашения для Владимира Зеленского на саммит G20 в Майами тем, что Украина не является членом объединения, в отличие от России — одной из стран-основателей. Чиновник призвал украинского лидера сосредоточиться на прекращении войны вместо критики Дональда Трампа в соцсетях. Ранее Зеленский выразил недовольство исключением и подтвердил готовность встретиться с Владимиром Путиным на саммите. Украина участвовала в G20 в 2022 году как гость, но в 2026 году приглашения не получила, тогда как 14–15 стран примут участие в качестве наблюдателей."
+    },
+    "url": "https://news.am/ru/news/1079629",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Советник Трампа объяснил решение США не приглашать Зеленского на G20",
+    "image": "https://news.am/storage/media/26/10/19/Cr4zcNkn01fCvRRl.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T13:43:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "441854763323",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
+  },
+  "https://news.am/ru/news/1079630": {
+    "url": "https://news.am/ru/news/1079630",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Итоги выборов в Ноемберяне оспорят в суде",
+    "image": "https://news.am/storage/media/26/12/07/UfnDGeSCbfy7nKK2.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T13:10:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1079631": {
+    "url": "https://news.am/ru/news/1079631",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Пастинфо»: За 6 лет СК не нашел доказательств, подтверждающих заявление Пашиняна, ни одно дело не направлено в суд",
+    "image": "https://news.am/storage/media/26/12/07/Li4lghpuAXJhnSA4.webp",
+    "rubric": "politique",
+    "date": "2026-12-07T13:12:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "stub": true
+  },
   "https://ru.armradio.am/2026/12/07/%d0%b0%d0%b9%d0%b7%d0%b5%d0%bd%d0%ba%d0%be%d1%82-%d1%81%d0%be%d0%be%d0%b1%d1%89%d0%b8%d0%bb-%d0%be-%d1%84%d0%be%d1%80%d0%bc%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b8-%d0%b2-%d0%b8%d0%b7%d1%80/": {
     "attempts": 1,
     "resumes": {
@@ -6574,6 +6929,23 @@
     "checkedAt": "2026-12-07T12:30:40.552Z",
     "stub": true
   },
+  "https://sport.news.am/arm/news/170746/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Հայտնի է դարձել ֆուտբոլի Հայաստանի ազգային հավաքականի խաղացանկը Եվրո-2028-ի որակավորման փուլում։ Թիմը հանդես է գալիս Եղիշե Մելիքյանի գլխավորությամբ։ Որակավորման փուլի առաջին տուրի հանդիպումը կկայանա 2027թ. սեպտեմբերի 23-ին։ Այդ խաղում Հայաստանի ազգային հավաքականը կընդունի Իռլանդիայի հավաքականին։"
+    },
+    "url": "https://sport.news.am/arm/news/170746/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Եվրո-2028. Հայաստանի հավաքականի խաղացանկը",
+    "image": "https://sport.news.am/static/news/b/2026/12/170746.jpg",
+    "rubric": "sports",
+    "date": "2026-12-07T13:36:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "97ce0ce97820",
+    "lastCallAt": "2026-12-07T13:57:41.840Z",
+    "geminiAt": "2026-12-07T13:57:41.840Z"
+  },
   "https://sport.news.am/eng/news/170718/": {
     "attempts": 1,
     "resumes": {
@@ -6717,6 +7089,22 @@
     "checkedAt": "2026-12-07T10:34:03.702Z",
     "hash": "78b939fb71f1",
     "lastCallAt": "2026-12-07T10:34:03.702Z"
+  },
+  "https://sport.news.am/eng/news/170746/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Armenian national football team's Euro 2028 qualifying schedule was announced on December 7. Under coach Yeghishe Melikyan, Armenia will host Ireland in their first qualifying match on September 23, 2027. The fixture marks the start of Armenia's campaign for the European Championship."
+    },
+    "url": "https://sport.news.am/eng/news/170746/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Euro 2028: Armenia national team schedule",
+    "image": "https://sport.news.am/static/news/b/2026/12/170746.jpg",
+    "rubric": "sports",
+    "date": "2026-12-07T13:36:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "8e847b0b5873",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
   },
   "https://sport.news.am/rus/news/170718/": {
     "attempts": 1,
@@ -6874,6 +7262,22 @@
     "hash": "1107b5cf990c",
     "lastCallAt": "2026-12-07T13:30:55.626Z",
     "geminiAt": "2026-12-07T13:30:55.626Z"
+  },
+  "https://sport.news.am/rus/news/170746/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Стало известно расписание матчей сборной Армении в отборочном раунде Евро-2028. В первом туре команда Егише Меликяна 23 сентября 2027 года примет сборную Ирландии. Информация опубликована 7 декабря на NEWS.am SPORT."
+    },
+    "url": "https://sport.news.am/rus/news/170746/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Евро-2028: Расписание матчей сборной Армении",
+    "image": "https://sport.news.am/static/news/b/2026/12/170746.jpg",
+    "rubric": "sports",
+    "date": "2026-12-07T13:36:00.000Z",
+    "checkedAt": "2026-12-07T13:57:41.840Z",
+    "hash": "7931554b1268",
+    "lastCallAt": "2026-12-07T13:57:41.840Z"
   },
   "https://style.news.am/arm/news/117484/": {
     "attempts": 2,
