@@ -3741,15 +3741,18 @@
     "checkedAt": "2026-12-07T21:30:25.365Z"
   },
   "https://asbarez.am/archives/513855": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/513855",
     "lang": "hy",
     "source": "asbarez",
     "title": "Սպիտակի Երկրաշարժէն 38 Տարի Ետք՝ Քաղուած Դասեր Եւ Հայաստանի Մէջ Աղէտներուն Դիմակայունութեան Համակարգի Ամրապնդում. ՆԳՆ",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/07134208/Untitled-5.jpg",
     "rubric": "armenie",
-    "date": "2026-12-07T21:29:33.000Z",
-    "checkedAt": "2026-12-07T22:32:07.969Z",
-    "stub": true
+    "date": "2026-12-07T23:25:32.000Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
+    "hash": "1d70df6b3fcf",
+    "lastCallAt": "2026-12-07T23:30:32.228Z"
   },
   "https://asbarez.am/archives/513866": {
     "url": "https://asbarez.am/archives/513866",
@@ -3773,6 +3776,55 @@
     "rubric": "armenie",
     "date": "2026-12-07T22:18:35.000Z",
     "checkedAt": "2026-12-07T22:32:07.969Z"
+  },
+  "https://asbarez.am/archives/513886": {
+    "url": "https://asbarez.am/archives/513886",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "«Ատրպէյճանն Ամէն Կերպ Ձգտում Է Արցախը Լիովին Կտրել Հայկական Իրականութիւնից»․ Վահրամ Բալայեան",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/07143740/1208Vahram.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-07T22:40:34.000Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/513890": {
+    "url": "https://asbarez.am/archives/513890",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Իրան Կը Վստահի Հայաստանին, Սակայն Ոչ՝ Երրորդ Կողմերուն",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/07144150/1208Iran.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-07T22:42:32.000Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/513897": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբեր 2-ին Մոսկվայում վարչապետ Նիկոլ Փաշինեանն ու նախագահ Վլադիմիր Փութինը քննարկեցին հիդրո էներգետիկա, էլեկտրական էներգետիկա եւ երկաթուղային կապերի կոնկրետ նախագծեր։ Քրեմլինի խոսնակ Դիմիտրի Պեսկովը հայտարարեց, որ Ռուսիան պատրաստ է սպասել մինչև 2027 թ., երբ Հայաստանը ընտրություն կկատարի ԵԱՏՄ-ի եւ ԵՄ-ի միջև։ Փաշինեանը հանդիպման հաջորդ օրը նշեց, որ Փութինին առաջարկել է միասին Սահմանադրության ընդունման հանրաքվեի հետ անցկացնել ԵԱՏՄ/ԵՄ հարցով հանրաքվե։"
+    },
+    "url": "https://asbarez.am/archives/513897",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Մոսկուա Պատրաստ Է Սպասել, Մինչեւ Հայաստանը 2027ին Ընտրութիւն Կատարէ ԵԱՏՄի եւ ԵՄի Միջեւ. Փեսքով",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/07144850/1208Peskov.jpg",
+    "rubric": "politique",
+    "date": "2026-12-07T22:51:46.000Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
+    "hash": "63336144f301",
+    "lastCallAt": "2026-12-07T23:30:32.228Z"
+  },
+  "https://asbarez.am/archives/513900": {
+    "url": "https://asbarez.am/archives/513900",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Կաթողիկոսին Գործով Ինքնաբացարկ Յայտնած Դատաւորին Լիազօրութիւնները Դադրեցուեցան",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/07145337/1209HAGOP.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-07T22:54:10.000Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
+    "stub": true
   },
   "https://asbarez.com/american-team-sports-whos-watching-whos-playing-whats-next/": {
     "attempts": 1,
@@ -3800,6 +3852,22 @@
     "date": "2026-12-07T18:01:43.000Z",
     "checkedAt": "2026-12-07T18:31:06.913Z",
     "stub": true
+  },
+  "https://asbarez.com/hamazkayin-elects-new-central-executive-board/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Hamazkayin Armenian Educational and Cultural Society elected a new Central Executive Board at its 10th General Assembly held December 3-5 in Yerevan. Over 70 participants from 20 regions attended, including representatives from the ARF Bureau and affiliate organizations. Delegates discussed youth engagement, educational initiatives, the Pakin literary journal, and preparations for the organization's centennial. The new board consists of 13 members from Lebanon, Syria, Armenia, Australia, the United States, Canada, and France."
+    },
+    "url": "https://asbarez.com/hamazkayin-elects-new-central-executive-board/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Hamazkayin Elects New Central Executive Board",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/07142753/Hamazg.jpg",
+    "rubric": "culture",
+    "date": "2026-12-07T22:29:29.000Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
+    "hash": "44e2b3b6def8",
+    "lastCallAt": "2026-12-07T23:30:32.228Z"
   },
   "https://asbarez.com/hayastan-all-armenian-fund-continues-its-fundraising-campaign/": {
     "attempts": 1,
@@ -3833,6 +3901,17 @@
     "hash": "7c36e1a79ad6",
     "lastCallAt": "2026-12-07T18:31:06.913Z"
   },
+  "https://asbarez.com/judge-who-recused-himself-from-karekin-ii-case-is-fired/": {
+    "url": "https://asbarez.com/judge-who-recused-himself-from-karekin-ii-case-is-fired/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Judge Who Recused Himself from Karekin II Case is Fired",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/07144359/judgehakopmanukyan.jpg",
+    "rubric": "politique",
+    "date": "2026-12-07T22:44:38.000Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
+    "stub": true
+  },
   "https://asbarez.com/khachkar-studios-reports-187-attendance-growth-as-young-women-reach-21-and-goal-2-is-surpassed/": {
     "attempts": 1,
     "resumes": {
@@ -3848,6 +3927,20 @@
     "checkedAt": "2026-12-07T20:30:47.776Z",
     "hash": "47a392638511",
     "lastCallAt": "2026-12-07T20:30:47.776Z"
+  },
+  "https://asbarez.com/national-security-chief-says-1254-letters-addressed-to-armenian-prisoners-handed-to-baku/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.com/national-security-chief-says-1254-letters-addressed-to-armenian-prisoners-handed-to-baku/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "National Security Chief Says 1,254 Letters Addressed to Armenian Prisoners Handed to Baku",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/07151740/SimonyaninAzerbaijan-768x495.jpg",
+    "rubric": "politique",
+    "date": "2026-12-07T23:18:57.000Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
+    "hash": "4ef73d6e41d4",
+    "lastCallAt": "2026-12-07T23:30:32.228Z"
   },
   "https://asbarez.com/the-armenian-evangelical-church-celebrates-180th-anniversary-at-its-birthplace-in-pera-istanbul/": {
     "attempts": 1,
@@ -8496,7 +8589,7 @@
     "lastCallAt": "2026-12-07T20:30:47.776Z"
   },
   "https://news.am/ru/news/1079704": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/ru/news/1079704",
     "lang": "ru",
@@ -8505,9 +8598,9 @@
     "image": "https://news.am/storage/media/26/10/16/mlZKOJLOV8p494fO.webp",
     "rubric": "politique",
     "date": "2026-12-07T20:51:55.000Z",
-    "checkedAt": "2026-12-07T22:32:07.969Z",
+    "checkedAt": "2026-12-07T23:30:32.228Z",
     "hash": "d4ac11e7a313",
-    "lastCallAt": "2026-12-07T22:32:07.969Z"
+    "lastCallAt": "2026-12-07T23:30:32.228Z"
   },
   "https://ru.armradio.am/2026/12/07/%d0%b0%d0%b9%d0%b7%d0%b5%d0%bd%d0%ba%d0%be%d1%82-%d1%81%d0%be%d0%be%d0%b1%d1%89%d0%b8%d0%bb-%d0%be-%d1%84%d0%be%d1%80%d0%bc%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b8-%d0%b2-%d0%b8%d0%b7%d1%80/": {
     "attempts": 1,
