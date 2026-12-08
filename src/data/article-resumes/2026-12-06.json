@@ -1347,6 +1347,10 @@
     "stub": true
   },
   "https://med.news.am/en/news/43308": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A phase 2 clinical trial published in The Lancet Oncology reported a median survival of 36.2 months for 30 women with HER2-positive breast cancer and leptomeningeal disease. Patients received radiation therapy followed by trastuzumab and pertuzumab delivered directly into cerebrospinal fluid via an Ommaya reservoir. Historical median survival for this condition is approximately 4.4 months. Nearly 80% of participants lived at least one year; five had no detectable disease and five showed reduced tumor involvement. The treatment was well tolerated with no discontinuations or treatment-related deaths. Co-author Priya Kumthekar hopes results will influence national guidelines. Participant Caitlin Ryndak, 39, reported no detectable cancer signs after treatment."
+    },
     "url": "https://med.news.am/en/news/43308",
     "lang": "en",
     "source": "newsam",
@@ -1354,10 +1358,15 @@
     "image": "https://med.news.am/static/news/b/2023/12/34774.jpg",
     "rubric": "societe",
     "date": "2026-12-06T16:38:00.000Z",
-    "checkedAt": "2026-12-07T12:30:40.552Z",
-    "stub": true
+    "checkedAt": "2026-12-08T05:19:32.702Z",
+    "hash": "fa4482177d90",
+    "lastCallAt": "2026-12-08T05:19:32.702Z"
   },
   "https://med.news.am/en/news/43309": {
+    "attempts": 1,
+    "resumes": {
+      "en": "American attorney John Callahan was diagnosed with uveal melanoma during a routine eye exam at a shopping mall in July 2024. Ocular oncologist Chris Bowen confirmed the rare malignant tumor, which affects 2,500 to 3,000 people annually in the U.S. Callahan underwent brachytherapy with a radioactive plaque for five days, which destroyed the cancer but damaged healthy tissue. Despite doctors expecting significant vision loss, his sight fully recovered within two weeks and remains normal two years later. Genetic testing indicated a less than 10% recurrence risk, and Callahan now advocates for routine eye exams and patient awareness."
+    },
     "url": "https://med.news.am/en/news/43309",
     "lang": "en",
     "source": "newsam",
@@ -1365,8 +1374,9 @@
     "image": "https://med.news.am/storage/media/26/12/05/XTzJlpBqGGqL5f2d.webp",
     "rubric": "societe",
     "date": "2026-12-06T18:41:00.000Z",
-    "checkedAt": "2026-12-07T12:30:40.552Z",
-    "stub": true
+    "checkedAt": "2026-12-08T05:19:32.702Z",
+    "hash": "d5ba6040bda4",
+    "lastCallAt": "2026-12-08T05:19:32.702Z"
   },
   "https://med.news.am/hy/news/43301": {
     "attempts": 1,
