@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-08",
+  "lang": "de",
+  "generatedAt": "2026-12-08T03:30:14.289Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten über die Reise von Ministerpräsident Pashinyan nach Jordanien, die Übergabe von Briefen an in Aserbaidschan inhaftierte Armenier, die Diskussion um das TRIPP-Projekt und die Beziehungen zum Iran sowie über die wirtschaftliche Abhängigkeit von russischen Gaslieferungen.",
+  "topics": [
+    {
+      "title": "Pashinyan reist nach Jordanien für humanitäres Gipfeltreffen",
+      "text": "Der armenische Ministerpräsident Nikol Pashinyan ist in Jordanien eingetroffen, um an einem weltweiten Gipfel zum humanitären Völkerrecht teilzunehmen. Während des Besuchs traf er sich kurz mit dem italienischen Präsidenten.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-nikol-pachinian-arrive-en-jordanie-pour-un-sommet-mondial-sur-le-droit-humanitaire/",
+          "title": "Le Premier ministre arménien Nikol Pachinian arrive en Jordanie pour un sommet mondial sur le droit humanitaire"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267664",
+          "title": "Le Premier ministre s’est rendu sur le site du baptême de Jésus-Christ, situé sur les rives du Jourdain"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267629",
+          "title": "Le Premier ministre Nikol Pashinyan s’est brièvement entretenu avec le Président italien"
+        }
+      ]
+    },
+    {
+      "title": "Briefe an in Aserbaidschan inhaftierte Armenier übergeben",
+      "text": "Der Sekretär des armenischen Sicherheitsrats hat der aserbaidschanischen Seite 1254 Briefe für die in Baku festgehaltenen Armenier übergeben. Zuvor wurden auch direkt Briefe an die Gefangenen ausgehändigt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-secretaire-du-conseil-de-securite-armenien-remet-des-lettres-aux-armeniens-detenus-a-bakou/",
+          "title": "Le secrétaire du Conseil de sécurité arménien remet des lettres aux Arméniens détenus à Bakou"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267658",
+          "title": "Le Secrétaire du Conseil de sécurité a remis à la partie azerbaïdjanaise 1 254 lettres adressées aux prisonniers arméniens détenus en Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "TRIPP-Projekt: Armenien und Iran diskutieren Sicherheitsgarantien",
+      "text": "Armenien erklärt, auf die Bedenken des Iran zum Transportkorridor TRIPP eingegangen zu sein. Teheran fordert jedoch zusätzliche Garantien, während ein armenischer Beamter die Bedenken als ausgeräumt bezeichnet.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015828",
+          "title": "TRIPP : l’Arménie affirme avoir répondu aux préoccupations de l’Iran, Téhéran évoque des garanties supplémentaires"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267600",
+          "title": "Vahan Kostanyan affirme que les préoccupations de l’Iran concernant le projet TRIPP ont été dissipées"
+        }
+      ]
+    },
+    {
+      "title": "Wirtschaftliche Risiken bei möglichem Gaslieferstopp aus Russland",
+      "text": "Die Ratingagentur Fitch warnt, dass eine Unterbrechung der russischen Gaslieferungen die wirtschaftliche Entwicklung und die Staatsfinanzen Armeniens erheblich belasten würde.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/une-interruption-des-livraisons-de-gaz-en-provenance-de-russie-pourrait-avoir-un-impact-negatif-significatif-sur-la-croissance-economique-et-les-finances-publiques-de-larmenie-selon-lagence-de-not/",
+          "title": "Une interruption des livraisons de gaz en provenance de Russie pourrait avoir un impact négatif significatif sur la croissance économique et les finances publiques de l’Arménie selon l’agence de notation Fitch"
+        }
+      ]
+    },
+    {
+      "title": "Aserbaidschan besetzt Teil eines Naturschutzgebiets in Armenien",
+      "text": "Laut Berichten kontrolliert Aserbaidschan 37 Prozent eines Naturschutzgebiets in der Nähe der Kurstadt Dschermuk in Armenien.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lazerbaidjan-occupe-37-dune-reserve-naturelle-pres-de-la-station-de-jermuk-en-armenie/",
+          "title": "L’Azerbaïdjan occupe 37 % d’une réserve naturelle près de la station de Jermuk en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Debatte über Atomkraftwerk und russisches Militär in Armenien",
+      "text": "Eine Expertin rät davon ab, das armenische Atomkraftwerk russischer Kontrolle zu unterstellen. Parallel wird diskutiert, ob die russische Armee das Land verlassen wird.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36484/",
+          "title": "Selon l’experte Elen Hokhikian, l’Arménie ne doit pas confier sa centrale nucléaire à la Russie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/explication-larmee-russe-va-t-elle-quitter-larmenie/",
+          "title": "Explication | L’armée russe va-t-elle quitter l’Arménie ?"
+        }
+      ]
+    },
+    {
+      "title": "38 Jahre nach dem Erdbeben von Spitak: Gyumri baut weiter auf",
+      "text": "Fast vier Jahrzehnte nach der Katastrophe schreitet der Wiederaufbau in Gyumri nur langsam voran. Der Jahrestag des schweren Bebens wurde erneut begangen.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction",
+          "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-07/",
+          "title": "Ce jour dans l’histoire — Séisme dévastateur dans la région de Spitak"
+        }
+      ]
+    }
+  ]
+}

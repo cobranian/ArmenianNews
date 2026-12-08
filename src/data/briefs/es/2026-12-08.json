@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-08",
+  "lang": "es",
+  "generatedAt": "2026-12-08T03:30:14.289Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa destaca la actividad diplomática armenia en foros internacionales, los avances en cooperación energética con Irán y Rusia, y la conmemoración del terremoto de Spitak.",
+  "topics": [
+    {
+      "title": "Actividad diplomática armenia en Jordania y foros internacionales",
+      "text": "El canciller Ararat Mirzoyan participará en la conferencia internacional \"Encrucijada de Paz\". En Jordania, el primer ministro Nikol Pashinyan mantuvo una breve conversación con el presidente de Italia y pidió la liberación de prisioneros y el esclarecimiento de desapariciones. Además, Robert Abisoghomonyan abordó con una representante de la ONU el fortalecimiento de la paz regional.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267661",
+          "title": "Ararat Mirzoyan participará en la conferencia internacional Encrucijada de Paz"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-jordania-prisioneros-guerra-armenia/",
+          "title": "Nikol Pashinyan pide liberar prisioneros y esclarecer desapariciones en Jordania"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267629",
+          "title": "Nikol Pashinyan mantuvo una breve conversación con el presidente de Italia en Jordania"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267662",
+          "title": "Robert Abisoghomonyan abordó con una representante de la ONU cuestiones relacionadas con el fortalecimiento de la paz en la región"
+        }
+      ]
+    },
+    {
+      "title": "Cooperación estratégica y energética con Irán",
+      "text": "Armenia e Irán prevén firmar un acuerdo de asociación estratégica en 2027. Las autoridades armenias afirmaron que las preocupaciones de Irán sobre el proyecto de corredor TRIPP fueron disipadas, mientras Teherán señaló que sigue de cerca los acontecimientos en torno a esa iniciativa.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-iran-asociacion-estrategica-2027/",
+          "title": "Armenia e Irán prevén firmar un acuerdo de asociación estratégica en 2027"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267619",
+          "title": "Esmail Baghaei: “Seguimos de cerca los acontecimientos en torno al proyecto TRIPP”"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267600",
+          "title": "Vahan Kostanyan afirmó que las preocupaciones de Irán sobre el proyecto TRIPP fueron disipadas"
+        }
+      ]
+    },
+    {
+      "title": "Proyectos solares y entrada en vigor de convenio laboral",
+      "text": "OHM Energy y SUMEC Energy firmaron memorandos para proyectos solares por 44,16 MW en Armenia. Paralelamente, entró en vigor en el país el Convenio 190 de la OIT contra la violencia y el acoso laboral.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/ohm-energy-sumec-energy-proyectos-solares-armenia/",
+          "title": "OHM Energy y SUMEC Energy firman memorandos solares por 44,16 MW en Armenia"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/convenio-190-oit-violencia-acoso-laboral-armenia/",
+          "title": "Entra en vigor en Armenia el Convenio 190 de la OIT contra la violencia y el acoso laboral"
+        }
+      ]
+    },
+    {
+      "title": "Cooperación ferroviaria con Rusia",
+      "text": "La tercera reunión del grupo de trabajo ferroviario armenio-ruso se celebrará en Ereván el 8 de diciembre.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tercera-reunion-grupo-trabajo-ferroviario-armenio-ruso/",
+          "title": "Tercera reunión del grupo de trabajo ferroviario armenio-ruso se celebrará en Ereván el 8 de diciembre"
+        }
+      ]
+    },
+    {
+      "title": "Conmemoración del terremoto de Spitak y análisis sísmico actual",
+      "text": "Se cumplen 38 años del terremoto de Spitak en el norte de Armenia. Una sismóloga analizó el riesgo sísmico actual de Ereván, la vulnerabilidad de los edificios altos y las lecciones aprendidas de la tragedia de 1988.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/38-anos-terremoto-spitak-armenia/",
+          "title": "Se cumplen 38 años del terremoto de Spitak en el norte de Armenia"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/sismologa-analiza-riesgo-sismico-erevan/",
+          "title": "Sismóloga analiza el riesgo sísmico de Ereván, los edificios altos y las lecciones de Spitak"
+        }
+      ]
+    },
+    {
+      "title": "Entrega de cartas a prisioneros armenios en Azerbaiyán",
+      "text": "El secretario del Consejo de Seguridad de Armenia entregó a la parte azerbaiyana 1.254 cartas dirigidas a los prisioneros armenios detenidos en Azerbaiyán.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267658",
+          "title": "El secretario del Consejo de Seguridad entregó a la parte azerbaiyana 1.254 cartas dirigidas a los prisioneros armenios detenidos en Azerbaiyán"
+        }
+      ]
+    },
+    {
+      "title": "Subcampeonato europeo de ajedrez rápido",
+      "text": "El ajedrecista armenio Shant Sargsyan obtuvo el subcampeonato en el Campeonato Europeo de Ajedrez Rápido.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267564",
+          "title": "Shant Sargsyan, subcampeón del Campeonato Europeo de Ajedrez Rápido"
+        }
+      ]
+    }
+  ]
+}

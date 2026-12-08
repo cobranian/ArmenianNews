@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-08",
+  "lang": "fr",
+  "generatedAt": "2026-12-08T03:30:14.289Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "L'actualité arménienne du jour est marquée par des développements diplomatiques majeurs, des enjeux sécuritaires et des sujets sociétaux, alors que le pays navigue entre relations régionales et engagements internationaux.",
+  "topics": [
+    {
+      "title": "Premier ministre arménien en Jordanie",
+      "text": "Nikol Pachinian se rend en Jordanie pour participer à un sommet mondial consacré au droit humanitaire, renforçant ainsi la présence diplomatique arménienne sur la scène internationale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-nikol-pachinian-arrive-en-jordanie-pour-un-sommet-mondial-sur-le-droit-humanitaire/",
+          "title": "Le Premier ministre arménien Nikol Pachinian arrive en Jordanie pour un sommet mondial sur le droit humanitaire"
+        }
+      ]
+    },
+    {
+      "title": "Occupation azerbaïdjanaise d'une réserve naturelle",
+      "text": "L'Azerbaïdjan occupe 37 % d'une réserve naturelle située près de la station thermale de Jermuk, en Arménie, soulignant les tensions persistantes sur le contrôle du territoire.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lazerbaidjan-occupe-37-dune-reserve-naturelle-pres-de-la-station-de-jermuk-en-armenie/",
+          "title": "L’Azerbaïdjan occupe 37 % d’une réserve naturelle près de la station de Jermuk en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Affaire des prisonniers arméniens à Bakou",
+      "text": "Le Secrétaire du Conseil de sécurité arménien a remis 1 254 lettres aux Arméniens détenus à Bakou, dans le cadre d'une démarche visant à obtenir leur libération ou un meilleur traitement.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-secretaire-du-conseil-de-securite-armenien-remet-des-lettres-aux-armeniens-detenus-a-bakou/",
+          "title": "Le secrétaire du Conseil de sécurité arménien remet des lettres aux Arméniens détenus à Bakou"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267658",
+          "title": "Le Secrétaire du Conseil de sécurité a remis à la partie azerbaïdjanaise 1 254 lettres adressées aux prisonniers arméniens détenus en Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Renforcement de la paix avec l'ONU",
+      "text": "Robert Abisoghomonyan a échangé avec un représentant de l'ONU sur les questions de consolidation de la paix dans la région, alors que le gouvernement arménien multiplie les initiatives diplomatiques.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267662",
+          "title": "Robert Abisoghomonyan a examiné avec un représentant de l’ONU les questions relatives au renforcement de la paix dans la région"
+        }
+      ]
+    },
+    {
+      "title": "Conférence internationale sur la paix",
+      "text": "Ararat Mirzoyan participera à la conférence « Carrefour de la paix », marquant l'engagement de l'Arménie dans les dialogues multilatéraux pour la stabilité du Caucase.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267661",
+          "title": "Ararat Mirzoyan participera à la conférence internationale « Carrefour de la paix »"
+        }
+      ]
+    },
+    {
+      "title": "Séisme de Spitak",
+      "text": "Aujourd'hui marque l'anniversaire du séisme dévastateur dans la région de Spitak, 38 ans après les événements, Gyumri poursuit toujours sa lente reconstruction.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction",
+          "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-07/",
+          "title": "Ce jour dans l’histoire — Séisme dévastateur dans la région de Spitak"
+        }
+      ]
+    },
+    {
+      "title": "Impacts économiques des coupures de gaz",
+      "text": "Selon l'agence de notation Fitch, une interruption des livraisons de gaz en provenance de Russie pourrait avoir un impact négatif significatif sur la croissance économique et les finances publiques de l'Arménie.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenews",
+          "url": "https://www.armenews.com/une-interruption-des-livraisons-de-gaz-en-provenance-de-russie-pourrait-avoir-un-impact-negatif-significatif-sur-la-croissance-economique-et-les-finances-publiques-de-larmenie-selon-lagence-de-not/",
+          "title": "Une interruption des livraisons de gaz en provenance de Russie pourrait avoir un impact négatif significatif sur la croissance économique et les finances publiques de l’Arménie selon l’agence de notation Fitch"
+        }
+      ]
+    }
+  ]
+}
