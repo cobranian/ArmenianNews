@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-09",
+  "lang": "fr",
+  "generatedAt": "2026-12-09T03:30:32.823Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La journée est marquée par les déclarations du Premier ministre Nikol Pachinian sur la sécurité, l'énergie et les relations régionales, ainsi que par des développements judiciaires et diplomatiques impliquant l'Arménie, l'Azerbaïdjan, l'Iran et les États-Unis.",
+  "topics": [
+    {
+      "title": "Pachinian redéfinit la sécurité et l'énergie de l'Arménie",
+      "text": "Le Premier ministre Nikol Pachinian affirme que la composante militaire doit devenir secondaire dans la sécurité nationale et annonce que l'Arménie devra importer de l'électricité pour combler ses besoins. Il ajoute que les réseaux électriques arménien et azerbaïdjanais peuvent être interconnectés très rapidement.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015849",
+          "title": "L’Arménie devra importer de l’électricité pour répondre à ses besoins de production, selon Pachinian"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015848",
+          "title": "La composante militaire doit devenir un facteur secondaire dans la sécurité de l’Arménie, selon Pachinian"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015847",
+          "title": "Les réseaux électriques de l’Arménie et de l’Azerbaïdjan peuvent être interconnectés très rapidement, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Le « Carrefour de la paix » présenté comme levier de développement",
+      "text": "Nikol Pachinian présente le projet « Carrefour de la paix » comme un facteur principal du désenclavement de l'Arménie, de son développement économique et du renforcement de sa sécurité. Le ministre des Affaires étrangères Ararat Mirzoyan indique par ailleurs que la Turquie se prépare activement à l'ouverture de la frontière.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267734",
+          "title": "Premier ministre։ « Le Carrefour de la paix » est l’un des principaux facteurs du désenclavement de l’Arménie, de son développement économique et du renforcement de sa sécurité"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267737",
+          "title": "Ararat Mirzoyan։ la Turquie se prépare activement à l’ouverture de la frontière avec l’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Tensions diplomatiques entre l'Iran et l'Azerbaïdjan",
+      "text": "Un député iranien qualifie l'Azerbaïdjan de « demi-pays » suite aux commentaires du président Ilham Aliyev sur l'Iran lors de sa rencontre avec Donald Trump. Dans le même temps, Erevan assure avoir dissipé les inquiétudes de Téhéran concernant les projets régionaux.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/tripp-erevan-assure-avoir-dissipe-les-inquietudes-de-teheran",
+          "title": "TRIPP : Erevan assure avoir dissipé les inquiétudes de Téhéran"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-depute-iranien-qualifie-lazerbaidjan-de-demi-pays-apres-les-commentaires-daliyev-sur-liran-lors-dune-rencontre-avec-trump/",
+          "title": "Un député iranien qualifie l’Azerbaïdjan de ‘demi-pays’ après les commentaires d’Aliyev sur l’Iran lors d’une rencontre avec Trump"
+        }
+      ]
+    },
+    {
+      "title": "Position russe sur l'orientation européenne de l'Arménie",
+      "text": "Moscou déclare être prêt à attendre le choix européen de l'Arménie, alors que la participation à l'OTSC est suspendue et que la question de l'adhésion à l'UE doit être tranchée par référendum.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/moscou-se-dit-pret-attendre-le-choix-europeen-de-larmenie",
+          "title": "Moscou se dit prêt à attendre le choix européen de l’Arménie"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/la-participation-lotsc-est-suspendue-la-question-de-ladhesion-lue-sera-tranchee-par-le-peuple-lors",
+          "title": "\" La participation à l’OTSC est suspendue ; la question de l'adhésion à l'UE sera tranchée par le peuple lors d'un référendum \""
+        }
+      ]
+    },
+    {
+      "title": "Affaires judiciaires impliquant d'anciens responsables",
+      "text": "L'ancien ministre de l'Intérieur du Haut-Karabagh, Karen Sargsyan, est arrêté pour détournement de fonds et blanchiment d'argent. Par ailleurs, la Cour anti-corruption ordonne la saisie de 69 400 dollars à l'ancien ministre arménien de la Culture.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lancien-ministre-de-linterieur-du-haut-karabagh-karen-sargsyan-arrete-pour-detournement-de-fonds-et-blanchiment-dargent/",
+          "title": "L’ancien ministre de l’Intérieur du Haut-Karabagh Karen Sargsyan arrêté pour détournement de fonds et blanchiment d’argent"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-cour-anti-corruption-ordonne-la-saisie-de-69-400-a-lancien-ministre-armenien-de-la-culture/",
+          "title": "La Cour anti-corruption ordonne la saisie de 69 400 $ à l’ancien ministre arménien de la Culture"
+        }
+      ]
+    },
+    {
+      "title": "Débat américain sur la levée des restrictions d'aide à l'Azerbaïdjan",
+      "text": "Un groupe de démocrates s'oppose à la décision de Donald Trump de lever les restrictions d'aide à l'Azerbaïdjan, tandis qu'un ancien responsable du Conseil de sécurité nationale plaide pour un soutien du Congrès à la stratégie caucasienne du président américain.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36432/",
+          "title": "Washington : un ex-responsable du NSC plaide pour un soutien du Congrès à la stratégie caucasienne de Trump"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-groupe-de-democrates-soppose-a-la-decision-de-trump-de-lever-les-restrictions-daide-a-lazerbaidjan/",
+          "title": "Un groupe de démocrates s’oppose à la décision de Trump de lever les restrictions d’aide à l’Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Situation des prisonniers arméniens à Bakou et commémoration du séisme de 1988",
+      "text": "Une juriste dénonce des procès sans garanties et un manque d'informations concernant les prisonniers arméniens détenus à Bakou. En Arménie, la commémoration des 38 ans du séisme de Spitak se poursuit avec des témoignages sur la lente reconstruction de Gyumri.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction",
+          "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/anna-9-ans-au-moment-du-seisme-ce-jour-la-jai-perdu-mon-enfance",
+          "title": "Anna, 9 ans au moment du séisme: «Ce jour-là, j’ai perdu mon enfance»"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36465/",
+          "title": "Prisonniers arméniens à Bakou : une juriste dénonce des procès sans garanties et le manque d’informations"
+        }
+      ]
+    }
+  ]
+}

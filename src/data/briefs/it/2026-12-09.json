@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-09",
+  "lang": "it",
+  "generatedAt": "2026-12-09T03:30:32.823Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna stampa odierna evidenzia le tensioni geopolitiche nel Caucaso meridionale, i sviluppi interni armeni e le questioni legate alla sicurezza regionale e alla ricostruzione post-sisma.",
+  "topics": [
+    {
+      "title": "Posizione russa sull'integrazione europea dell'Armenia",
+      "text": "Mosca ha dichiarato di essere pronta ad attendere la scelta europea dell'Armenia, mentre Erevan ha confermato che la partecipazione all'OTSC è sospesa e che la questione dell'adesione all'UE sarà decisa tramite referendum popolare. Il Primo Ministro Pachinian ha incontrato il Re Abdallah II di Giordania.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/moscou-se-dit-pret-attendre-le-choix-europeen-de-larmenie",
+          "title": "Moscou se dit prêt à attendre le choix européen de l’Arménie"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/la-participation-lotsc-est-suspendue-la-question-de-ladhesion-lue-sera-tranchee-par-le-peuple-lors",
+          "title": "\" La participation à l’OTSC est suspendue ; la question de l'adhésion à l'UE sera tranchée par le peuple lors d'un référendum \""
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-nikol-pachinian-rencontre-le-roi-abdallah-ii-de-jordanie/",
+          "title": "Le Premier ministre Nikol Pachinian rencontre le roi Abdallah II de Jordanie"
+        }
+      ]
+    },
+    {
+      "title": "Relazioni Armenia-Iran e sicurezza regionale",
+      "text": "Erevan ha assicurato di aver dissipato le preoccupazioni di Teheran, mentre un deputato iraniano ha definito l'Azerbaigian 'mezzo paese' dopo i commenti di Aliyev sull'Iran durante un incontro con Trump. Si discute anche del formato 3+3 considerato superato a favore di garanzie americane per la pace.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/tripp-erevan-assure-avoir-dissipe-les-inquietudes-de-teheran",
+          "title": "TRIPP : Erevan assure avoir dissipé les inquiétudes de Téhéran"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36450/",
+          "title": "Selon Vahram Atanesyan, le format 3+3 est dépassé et cède la place aux garanties américaines pour la paix"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-depute-iranien-qualifie-lazerbaidjan-de-demi-pays-apres-les-commentaires-daliyev-sur-liran-lors-dune-rencontre-avec-trump/",
+          "title": "Un député iranien qualifie l’Azerbaïdjan de ‘demi-pays’ après les commentaires d’Aliyev sur l’Iran lors d’une rencontre avec Trump"
+        }
+      ]
+    },
+    {
+      "title": "Questione dei prigionieri armeni a Baku",
+      "text": "Una giurista ha denunciato processi senza garanzie e mancanza di informazioni sui prigionieri armeni detenuti a Baku. La portavoce del Primo Ministro ha respinto il discorso sull' 'Azerbaigian occidentale' di fronte all'asimmetria sul ritorno in Artsakh.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36465/",
+          "title": "Prisonniers arméniens à Bakou : une juriste dénonce des procès sans garanties et le manque d’informations"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-porte-parole-du-premier-ministre-armenien-rejette-le-discours-sur-le-azerbaidjan-occidental-face-a-lasymetrie-concernant-le-retour-au-haut-karabagh/",
+          "title": "La porte-parole du Premier ministre arménien rejette le discours sur le « Azerbaïdjan occidental » face à l’asymétrie concernant le retour au Haut-Karabagh"
+        }
+      ]
+    },
+    {
+      "title": "Sviluppi energetici e infrastrutturali",
+      "text": "Secondo Pachinian, l'Armenia dovrà importare elettricità per soddisfare i propri bisogni produttivi, mentre le reti elettriche di Armenia e Azerbaigian potrebbero essere interconnesse molto rapidamente. Il 'Carrefour della pace' è indicato come fattore chiave per lo sviluppo economico e la sicurezza.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267734",
+          "title": "Premier ministre։ « Le Carrefour de la paix » est l’un des principaux facteurs du désenclavement de l’Arménie, de son développement économique et du renforcement de sa sécurité"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015849",
+          "title": "L’Arménie devra importer de l’électricité pour répondre à ses besoins de production, selon Pachinian"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015847",
+          "title": "Les réseaux électriques de l’Arménie et de l’Azerbaïdjan peuvent être interconnectés très rapidement, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Questioni giudiziarie e anti-corruzione",
+      "text": "L'ex ministro dell'Interno dell'Artsakh Karen Sargsyan è stato arrestato per appropriazione indebita e riciclaggio di denaro. La Corte anti-corruzione ha ordinato il sequestro di 69.400 dollari all'ex ministro armeno della Cultura. Il certificato di sfruttamento di Armenian Airlines è stato sospeso.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-comite-de-laviation-civile-darmenie-suspend-le-certificat-dexploitation-darmenian-airlines/",
+          "title": "Le Comité de l’Aviation Civile d’Arménie Suspend le Certificat d’Exploitation d’Armenian Airlines"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lancien-ministre-de-linterieur-du-haut-karabagh-karen-sargsyan-arrete-pour-detournement-de-fonds-et-blanchiment-dargent/",
+          "title": "L’ancien ministre de l’Intérieur du Haut-Karabagh Karen Sargsyan arrêté pour détournement de fonds et blanchiment d’argent"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-cour-anti-corruption-ordonne-la-saisie-de-69-400-a-lancien-ministre-armenien-de-la-culture/",
+          "title": "La Cour anti-corruption ordonne la saisie de 69 400 $ à l’ancien ministre arménien de la Culture"
+        }
+      ]
+    },
+    {
+      "title": "Ricostruzione post-sisma a Gyumri",
+      "text": "A 38 anni dal terremoto, Gyumri continua la sua lenta ricostruzione. La testimonianza di Anna, che aveva 9 anni al momento del sisma, racconta la perdita dell'infanzia. Si sottolinea la necessità di convergere le energie per affrontare le sfide ambientali.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction",
+          "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
+          "title": "Faire converger les énergies pour relever les défis environnementaux"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/anna-9-ans-au-moment-du-seisme-ce-jour-la-jai-perdu-mon-enfance",
+          "title": "Anna, 9 ans au moment du séisme: «Ce jour-là, j’ai perdu mon enfance»"
+        }
+      ]
+    },
+    {
+      "title": "Iniziative diplomatiche e culturali",
+      "text": "Una delegazione greca ha visitato il Memoriale del Genocidio Armeno a Erevan. La Turchia si prepara attivamente all'apertura della frontiera con l'Armenia. L'Armenia sostiene gli sforzi per rendere l'agenda globale dell'acqua più inclusiva e concreta.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/une-delegation-grecque-visite-le-memorial-du-genocide-armenien-a-erevan/",
+          "title": "Une délégation grecque visite le Mémorial du Génocide arménien à Erevan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267772",
+          "title": "Vahagn Khatchatourian։ l’Arménie soutient les efforts visant à rendre l’agenda mondial de l’eau plus inclusif et plus concret"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267737",
+          "title": "Ararat Mirzoyan։ la Turquie se prépare activement à l’ouverture de la frontière avec l’Arménie"
+        }
+      ]
+    }
+  ]
+}

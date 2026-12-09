@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-09",
+  "lang": "de",
+  "generatedAt": "2026-12-09T03:30:32.823Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Die heutige Berichterstattung thematisiert vor allem die außenpolitische Neuausrichtung Armeniens, innenpolitische Ermittlungen sowie die anhaltenden Folgen des Erdbebens von 1988.",
+  "topics": [
+    {
+      "title": "Außenpolitische Neuausrichtung und Beziehungen zu den USA",
+      "text": "Ein ehemaliger NSC-Mitarbeiter fordert im US-Kongress Unterstützung für die Kaukasus-Strategie der Trump-Administration. Gleichzeitig wird das Format 3+3 als überholt bezeichnet, während amerikanische Sicherheitsgarantien an Bedeutung gewinnen. Eine Delegation demokratischer Abgeordneter widerspricht der Aufhebung von Hilfsbeschränkungen für Aserbaidschan.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36432/",
+          "title": "Washington : un ex-responsable du NSC plaide pour un soutien du Congrès à la stratégie caucasienne de Trump"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36450/",
+          "title": "Selon Vahram Atanesyan, le format 3+3 est dépassé et cède la place aux garanties américaines pour la paix"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-groupe-de-democrates-soppose-a-la-decision-de-trump-de-lever-les-restrictions-daide-a-lazerbaidjan/",
+          "title": "Un groupe de démocrates s’oppose à la décision de Trump de lever les restrictions d’aide à l’Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "EU-Beitrittsperspektive und Verhältnis zu Russland",
+      "text": "Moskau signalisiert Bereitschaft, die europäische Orientierung Armeniens abzuwarten. Die Teilnahme an der OVKS ruht, und über einen möglichen EU-Beitritt soll per Volksabstimmung entschieden werden. Premierminister Paschinjan betont, die militärische Komponente müsse in der Sicherheitsarchitektur sekundär werden.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/moscou-se-dit-pret-attendre-le-choix-europeen-de-larmenie",
+          "title": "Moscou se dit prêt à attendre le choix européen de l’Arménie"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/la-participation-lotsc-est-suspendue-la-question-de-ladhesion-lue-sera-tranchee-par-le-peuple-lors",
+          "title": "\" La participation à l’OTSC est suspendue ; la question de l'adhésion à l'UE sera tranchée par le peuple lors d'un référendum \""
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015848",
+          "title": "La composante militaire doit devenir un facteur secondaire dans la sécurité de l’Arménie, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Regionale Beziehungen zu Iran und Türkei",
+      "text": "Erevan versichert, die Bedenken Teherans ausgeräumt zu haben. Ein iranischer Abgeordneter bezeichnet Aserbaidschan nach Äußerungen Alijevs als „Halbstaat“. Der armenische Außenminister erklärt, die Türkei bereite die Grenzöffnung aktiv vor.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/tripp-erevan-assure-avoir-dissipe-les-inquietudes-de-teheran",
+          "title": "TRIPP : Erevan assure avoir dissipé les inquiétudes de Téhéran"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-depute-iranien-qualifie-lazerbaidjan-de-demi-pays-apres-les-commentaires-daliyev-sur-liran-lors-dune-rencontre-avec-trump/",
+          "title": "Un député iranien qualifie l’Azerbaïdjan de ‘demi-pays’ après les commentaires d’Aliyev sur l’Iran lors d’une rencontre avec Trump"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267737",
+          "title": "Ararat Mirzoyan։ la Turquie se prépare activement à l’ouverture de la frontière avec l’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Korruptionsermittlungen gegen ehemalige Amtsträger",
+      "text": "Der frühere Innenminister von Bergkarabach, Karen Sargsjan, wurde wegen Veruntreuung und Geldwäsche festgenommen. Das Antikorruptionsgericht ordnete die Beschlagnahmung von 69 400 Dollar beim früheren Kulturminister an.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lancien-ministre-de-linterieur-du-haut-karabagh-karen-sargsyan-arrete-pour-detournement-de-fonds-et-blanchiment-dargent/",
+          "title": "L’ancien ministre de l’Intérieur du Haut-Karabagh Karen Sargsyan arrêté pour détournement de fonds et blanchiment d’argent"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-cour-anti-corruption-ordonne-la-saisie-de-69-400-a-lancien-ministre-armenien-de-la-culture/",
+          "title": "La Cour anti-corruption ordonne la saisie de 69 400 $ à l’ancien ministre arménien de la Culture"
+        }
+      ]
+    },
+    {
+      "title": "Lage armenischer Gefangener in Baku",
+      "text": "Eine Juristin kritisiert Verfahren ohne Garantien und Informationsmangel bei armenischen Häftlingen in Aserbaidschan. Die Regierungssprecherin weist den Diskurs um „West-Aserbaidschan“ zurück, solange eine Rückkehr nach Bergkarabach blockiert bleibt.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36465/",
+          "title": "Prisonniers arméniens à Bakou : une juriste dénonce des procès sans garanties et le manque d’informations"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-porte-parole-du-premier-ministre-armenien-rejette-le-discours-sur-le-azerbaidjan-occidental-face-a-lasymetrie-concernant-le-retour-au-haut-karabagh/",
+          "title": "La porte-parole du Premier ministre arménien rejette le discours sur le « Azerbaïdjan occidental » face à l’asymétrie concernant le retour au Haut-Karabagh"
+        }
+      ]
+    },
+    {
+      "title": "Energiesektor und Infrastrukturprojekte",
+      "text": "Premierminister Paschinjan kündigt an, dass Armenien Strom importieren müsse, um den Bedarf zu decken. Die Stromnetze Armeniens und Aserbaidschans könnten rasch miteinander verbunden werden. Das Projekt „Friedenskreuzung“ soll Wirtschaft und Sicherheit stärken.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015849",
+          "title": "L’Arménie devra importer de l’électricité pour répondre à ses besoins de production, selon Pachinian"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015847",
+          "title": "Les réseaux électriques de l’Arménie et de l’Azerbaïdjan peuvent être interconnectés très rapidement, selon Pachinian"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267734",
+          "title": "Premier ministre։ « Le Carrefour de la paix » est l’un des principaux facteurs du désenclavement de l’Arménie, de son développement économique et du renforcement de sa sécurité"
+        }
+      ]
+    },
+    {
+      "title": "38 Jahre nach dem Erdbeben: Gyumris langsamer Wiederaufbau",
+      "text": "Fast vier Jahrzehnte nach dem Beben von 1988 schreitet der Wiederaufbau in Gyumri nur schleppend voran. Zeitzeugen berichten von prägenden Verlusten, während Initiativen zur Bündelung von Kräften für Umweltfragen werben.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction",
+          "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
+          "title": "Faire converger les énergies pour relever les défis environnementaux"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/anna-9-ans-au-moment-du-seisme-ce-jour-la-jai-perdu-mon-enfance",
+          "title": "Anna, 9 ans au moment du séisme: «Ce jour-là, j’ai perdu mon enfance»"
+        }
+      ]
+    }
+  ]
+}
