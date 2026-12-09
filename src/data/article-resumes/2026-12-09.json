@@ -174,6 +174,19 @@
     "hash": "ecd0512e2ba0",
     "lastCallAt": "2026-12-09T14:30:41.840Z"
   },
+  "https://armenieinfo.tv/la-paix-durable-nait-des-connexions-authentiques-selon-lilit-makunts/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenieinfo.tv/la-paix-durable-nait-des-connexions-authentiques-selon-lilit-makunts/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "La paix durable naît des connexions authentiques, selon Lilit Makunts",
+    "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796734927-8598.jpg",
+    "rubric": "opinion",
+    "date": "2026-12-09T20:30:00.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "hash": "0a3ab093d635"
+  },
   "https://armenieinfo.tv/leconomie-armenienne-necessite-un-changement-de-mentalite-pour-croitre-selon-pachinian/": {
     "attempts": 1,
     "resumes": {
@@ -3977,6 +3990,30 @@
     "date": "2026-12-09T00:18:31.000Z",
     "checkedAt": "2026-12-09T02:30:03.221Z"
   },
+  "https://asbarez.am/archives/514114": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/514114",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Ոչ Եւս Է Յօդուածագիր Եւ Բանաստեղծ Շահանդուխտը",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09124957/1209shahantoukhd-2.jpg",
+    "rubric": "societe",
+    "date": "2026-12-09T20:50:30.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z"
+  },
+  "https://asbarez.am/archives/514119": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/514119",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Շանթ Սարգսեան` Արագ Ճատրակի Եւրոպայի Փոխախոյեան",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09125310/1209shant-sarksyan.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-09T20:53:27.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z"
+  },
   "https://asbarez.com/ara-dinkjian-brings-istanbuls-armenian-musical-legacy-to-life-at-constantinople-ars-centennial-celebration/": {
     "attempts": 2,
     "resumes": {
@@ -7499,7 +7536,7 @@
     "image": "https://news.am/storage/media/26/12/09/uXfwDmUBn8V0DjrU.webp",
     "rubric": "economie",
     "date": "2026-12-09T19:37:00.000Z",
-    "checkedAt": "2026-12-09T20:30:40.906Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
     "hash": "c76c4fc90853",
     "lastCallAt": "2026-12-09T20:30:40.906Z"
   },
@@ -7628,6 +7665,17 @@
     "lastCallAt": "2026-12-09T19:30:51.800Z",
     "geminiAt": "2026-12-09T19:30:51.800Z"
   },
+  "https://news.am/hy/news/1080277": {
+    "url": "https://news.am/hy/news/1080277",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Նեթանյահուն՝ Իրանի մասին. «Կամ մենք կտապալենք այս վարչակարգը, կամ այն կտապալի մեզ»",
+    "image": "https://news.am/storage/media/26/10/23/KwuRIUu0XFHqSF5o.webp",
+    "rubric": "politique",
+    "date": "2026-12-09T20:38:00.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1080278": {
     "url": "https://news.am/hy/news/1080278",
     "lang": "hy",
@@ -7638,6 +7686,30 @@
     "date": "2026-12-09T20:07:31.000Z",
     "checkedAt": "2026-12-09T20:30:40.906Z",
     "stub": true
+  },
+  "https://news.am/hy/news/1080279": {
+    "url": "https://news.am/hy/news/1080279",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իրանի ժողովուրդը կշահեր վարչակարգի փոփոխությունից. Ռուբիո",
+    "image": "https://news.am/storage/media/26/11/09/dem5koeAiyoOOAhl.webp",
+    "rubric": "politique",
+    "date": "2026-12-09T20:38:23.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1080281": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1080281",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ-ն և եվրոպական երկրները քննարկել են Եվրոպայի հետպատերազմյան անվտանգության ճարտարապետությունը․ Քուշներ",
+    "image": "https://news.am/storage/media/26/12/01/Y4Y0ntQpyHj0kjEK.webp",
+    "rubric": "politique",
+    "date": "2026-12-09T21:20:58.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "hash": "c0fa620a46af"
   },
   "https://news.am/ru/news/1079821": {
     "attempts": 1,
@@ -9226,6 +9298,17 @@
     "hash": "e8034d817d3a",
     "lastCallAt": "2026-12-09T19:30:51.800Z"
   },
+  "https://news.am/ru/news/1080277": {
+    "url": "https://news.am/ru/news/1080277",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Нетаньяху об Иране: «Либо мы свергнем этот режим, либо он свергнет нас»",
+    "image": "https://news.am/storage/media/26/10/23/KwuRIUu0XFHqSF5o.webp",
+    "rubric": "politique",
+    "date": "2026-12-09T20:38:00.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1080278": {
     "url": "https://news.am/ru/news/1080278",
     "lang": "ru",
@@ -9236,6 +9319,30 @@
     "date": "2026-12-09T20:07:31.000Z",
     "checkedAt": "2026-12-09T20:30:40.906Z",
     "stub": true
+  },
+  "https://news.am/ru/news/1080279": {
+    "url": "https://news.am/ru/news/1080279",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Рубио: Иранский народ выиграл бы от смены режима",
+    "image": "https://news.am/storage/media/26/11/09/dem5koeAiyoOOAhl.webp",
+    "rubric": "politique",
+    "date": "2026-12-09T20:38:23.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1080281": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1080281",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Кушнер: США и европейские страны обсудили послевоенную архитектуру безопасности в Европе",
+    "image": "https://news.am/storage/media/26/12/01/Y4Y0ntQpyHj0kjEK.webp",
+    "rubric": "politique",
+    "date": "2026-12-09T21:20:58.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "hash": "a073b5e2769f"
   },
   "https://ru.armradio.am/2026/12/09/%d0%b2%d0%b0%d0%b3%d0%b5-%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d0%b8%d1%81%d1%8f%d0%bd-%d1%80%d0%b5%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d1%8d%d0%ba%d0%be%d0%bd%d0%be%d0%bc%d0%b8%d1%87%d0%b5%d1%81%d0%ba/": {
     "attempts": 1,
@@ -9575,6 +9682,19 @@
     "checkedAt": "2026-12-09T19:30:51.800Z",
     "hash": "c17ef2e7f0ea",
     "lastCallAt": "2026-12-09T19:30:51.800Z"
+  },
+  "https://soyarmenio.com/bajan-natalidad-y-mortalidad-en-armenia-2026/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://soyarmenio.com/bajan-natalidad-y-mortalidad-en-armenia-2026/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Bajan natalidad y mortalidad en Armenia entre enero y octubre de 2026",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/natalidad-mortalidad-armenia-767x511.jpg",
+    "rubric": "economie",
+    "date": "2026-12-09T21:02:00.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "hash": "7c9e6116a187"
   },
   "https://soyarmenio.com/dialogo-armenia-azerbaiyan-gas-lachin/": {
     "url": "https://soyarmenio.com/dialogo-armenia-azerbaiyan-gas-lachin/",
@@ -10067,6 +10187,19 @@
     "hash": "88072ba2745a",
     "lastCallAt": "2026-12-09T20:30:40.906Z"
   },
+  "https://sport.news.am/arm/news/170805/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/170805/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՉԼ․ Դորտմունդում ջերմ են ընդունել Մխիթարյանին (տեսանյութ)",
+    "image": "https://sport.news.am/static/news/b/2026/12/170805.jpg",
+    "rubric": "sports",
+    "date": "2026-12-09T21:13:00.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "hash": "c51a713d2a6f"
+  },
   "https://sport.news.am/eng/news/170777/": {
     "attempts": 1,
     "resumes": {
@@ -10227,6 +10360,19 @@
     "checkedAt": "2026-12-09T19:30:51.800Z",
     "hash": "bd75139bc0b6",
     "lastCallAt": "2026-12-09T19:30:51.800Z"
+  },
+  "https://sport.news.am/eng/news/170805/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/eng/news/170805/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Champions League: Mkhitaryan receives a warm welcome in Dortmund (video)",
+    "image": "https://sport.news.am/static/news/b/2026/12/170805.jpg",
+    "rubric": "sports",
+    "date": "2026-12-09T21:13:00.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "hash": "ba59627e935e"
   },
   "https://sport.news.am/rus/news/170777/": {
     "attempts": 2,
@@ -10432,6 +10578,19 @@
     "checkedAt": "2026-12-09T19:30:51.800Z",
     "hash": "c1481b951ee2",
     "lastCallAt": "2026-12-09T19:30:51.800Z"
+  },
+  "https://sport.news.am/rus/news/170805/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/rus/news/170805/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "ЛЧ: В Дортмунде тепло встретили Мхитаряна (видео)",
+    "image": "https://sport.news.am/static/news/b/2026/12/170805.jpg",
+    "rubric": "sports",
+    "date": "2026-12-09T21:13:00.000Z",
+    "checkedAt": "2026-12-09T21:31:09.018Z",
+    "hash": "6ae5df76b8e6"
   },
   "https://style.news.am/arm/news/117511/": {
     "url": "https://style.news.am/arm/news/117511/",
