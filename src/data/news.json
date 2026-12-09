@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:23:38.926Z",
+  "generatedAt": "2026-12-09T20:23:37.830Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -3159,6 +3159,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "L’économie arménienne nécessite un changement de mentalité pour croître, selon Pachinian",
+          "url": "https://armenieinfo.tv/leconomie-armenienne-necessite-un-changement-de-mentalite-pour-croitre-selon-pachinian/",
+          "date": "2026-12-09T19:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796562128-4593.jpg",
+          "rubric": "economie"
+        },
+        {
           "title": "La communauté arménienne en Moldavie renforce les liens bilatéraux",
           "url": "https://armenieinfo.tv/la-communaute-armenienne-en-moldavie-renforce-les-liens-bilateraux/",
           "date": "2026-12-09T18:30:00.000Z",
@@ -3220,13 +3227,6 @@
           "date": "2026-12-08T18:29:28.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visual-course-memoire-marseille-3.jpg",
           "rubric": "sports"
-        },
-        {
-          "title": "L’ancien ministre de l’Intérieur du Haut-Karabagh Karen Sargsyan arrêté pour détournement de fonds et blanchiment d’argent",
-          "url": "https://armenieinfo.tv/lancien-ministre-de-linterieur-du-haut-karabagh-karen-sargsyan-arrete-pour-detournement-de-fonds-et-blanchiment-dargent/",
-          "date": "2026-12-08T16:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796358747-3991.jpg",
-          "rubric": "politique"
         }
       ]
     }
@@ -7237,6 +7237,12 @@
       "label": "Mundo",
       "articles": [
         {
+          "title": "TEDH exige veredictos y registros médicos de detenidos armenios a Azerbaiyán",
+          "url": "https://soyarmenio.com/tedh-sentencias-armenios-detenidos-azerbaiyan/",
+          "date": "2026-12-09T20:02:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2025/10/tedh.jpg"
+        },
+        {
           "title": "Condenan al opositor Ali Karimli a 17 años por presunto golpe en Azerbaiyán",
           "url": "https://soyarmenio.com/ali-karimli-presunto-golpe-azerbaiyan/",
           "date": "2026-12-09T16:15:00.000Z",
@@ -7289,12 +7295,6 @@
           "url": "https://soyarmenio.com/turquia-centro-trafico-organos/",
           "date": "2026-12-07T19:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2025/06/trasplantes-de-organo.jpg"
-        },
-        {
-          "title": "Irán y Azerbaiyán chocan en diplomacia tras la cita en la Casa Blanca y el insulto de “país pequeño”",
-          "url": "https://soyarmenio.com/tensiones-iran-azerbaiyan-casa-blanca-pais-pequeno-2026/",
-          "date": "2026-12-07T17:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/iran-ong-azerbaiyan-767x430.jpg"
         }
       ]
     },
@@ -10449,6 +10449,12 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "Armenia premier: Statements about “Western Azerbaijan” are unacceptable, aimed at undermining the peace process",
+            "url": "https://news.am/en/news/1080198",
+            "date": "2026-12-09T14:15:00.000Z",
+            "image": "https://news.am/storage/media/26/12/09/yKr3TpayYKYjGUl7.webp"
+          },
+          {
             "title": "Iran Supreme Leader senior adviser: Future of West Asia will be determined by its own nations, not Western intelligence services",
             "url": "https://news.am/en/news/1080167",
             "date": "2026-12-09T13:31:44.000Z",
@@ -10501,12 +10507,6 @@
             "url": "https://news.am/en/news/1080094",
             "date": "2026-12-09T10:07:54.000Z",
             "image": "https://news.am/storage/media/26/12/09/hvKPRfa1Atq3lCYz.webp"
-          },
-          {
-            "title": "Senate introduces bill to extend US government funding until March 19, 2027",
-            "url": "https://news.am/en/news/1080058",
-            "date": "2026-12-09T09:26:00.000Z",
-            "image": "https://news.am/storage/media/26/09/24/2zWX9oPey30DIm3M.webp"
           }
         ]
       },
@@ -11111,6 +11111,24 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "ԱՄՆ Կոնգրեսը հրաժարվել է Իսրայելի հետ ռազմական համագործակցությունը խորացնելու ծրագրերից",
+            "url": "https://news.am/hy/news/1080274",
+            "date": "2026-12-09T20:23:00.000Z",
+            "image": "https://news.am/storage/media/26/08/23/fDCfwoiJTagSY773.webp"
+          },
+          {
+            "title": "Ավստրիայի խորհրդարանը հավանություն է տվել զինվորական ծառայության ժամկետի երկարաձգմանը",
+            "url": "https://news.am/hy/news/1080272",
+            "date": "2026-12-09T20:08:00.000Z",
+            "image": "https://news.am/storage/media/26/12/09/KGqoJhp0LBXpIRU6.webp"
+          },
+          {
+            "title": "Ռուբիոն պարզաբանել է, թե ինչու Թրամփը Պուտինին ընկեր անվանել, իսկ Ուիթքոֆը՝ հումանիստ",
+            "url": "https://news.am/hy/news/1080278",
+            "date": "2026-12-09T20:07:31.000Z",
+            "image": "https://news.am/storage/media/26/11/19/sOcDk4pCW0THCjyS.webp"
+          },
+          {
             "title": "«Ինչո՞ւ պետք է ֆինանսավորենք մեկ այլ երկրի բանակը». Ռուբիոն սատարել է Թրամփի սպառնալիքին",
             "url": "https://news.am/hy/news/1080275",
             "date": "2026-12-09T19:25:25.000Z",
@@ -11151,24 +11169,6 @@
             "url": "https://news.am/hy/news/1080251",
             "date": "2026-12-09T18:36:00.000Z",
             "image": "https://news.am/storage/media/26/12/09/4OFrteZxom4xM9l0.webp"
-          },
-          {
-            "title": "Փաշինյանը պատասխանեց Ալիևին և միաժամանակ մեղադրանքներ հնչեցրեց ընդդիմության հասցեին. «Օրվա ամփոփում»՝ ռուսերեն",
-            "url": "https://news.am/hy/news/1080268",
-            "date": "2026-12-09T18:33:11.000Z",
-            "image": "https://img.youtube.com/vi/SiMhwQZF9qQ/maxresdefault.jpg"
-          },
-          {
-            "title": "ՀԴԲ տնօրեն Քեշ Փաթելը գաղտնի այցելել է Մոսկվա և հանդիպել ԱԴԾ ղեկավարի հետ. Axios",
-            "url": "https://news.am/hy/news/1080267",
-            "date": "2026-12-09T18:18:55.000Z",
-            "image": "https://news.am/storage/media/26/07/21/5alBrlEEWXlbpeWb.webp"
-          },
-          {
-            "title": "Եվրոպայի խորհրդի Նախարարների կոմիտեն ընդունել է Հայաստան–Եվրոպայի խորհուրդ 2027-2030թթ. գործողությունների ծրագիրը",
-            "url": "https://news.am/hy/news/1080264",
-            "date": "2026-12-09T18:07:20.000Z",
-            "image": "https://news.am/storage/media/26/12/09/fbXX40jg52GFjbSq.webp"
           }
         ]
       },
@@ -11176,6 +11176,12 @@
         "categoryKey": "business",
         "label": "Բիզնես",
         "articles": [
+          {
+            "title": "Մահացել է բենզասղոց արտադրող ընկերությունը տասնամյակներ շարունակ ղեկավարած գերմանացի միլիարդատեր Հանս-Պետեր Շտիլը",
+            "url": "https://news.am/hy/news/1080259",
+            "date": "2026-12-09T19:37:00.000Z",
+            "image": "https://news.am/storage/media/26/12/09/uXfwDmUBn8V0DjrU.webp"
+          },
           {
             "title": "ԱՄՆ Կոնգրեսը կուսումնասիրի Թբիլիսիում Trump Tower-ի նախագիծը՝ ազգային անվտանգության հնարավոր սպառնալիքները պարզելու համար",
             "url": "https://news.am/hy/news/1080187",
@@ -11229,12 +11235,6 @@
             "url": "https://news.am/hy/news/1079099",
             "date": "2026-12-04T11:39:55.000Z",
             "image": "https://news.am/storage/media/26/12/04/kDPlcH3rKOcgQB8s.webp"
-          },
-          {
-            "title": "Ucom-ի գլխավոր տնօրենը գործարար համայնքի ներկայացուցիչների հետ քննարկել է առաջնորդության և կառավարման հարցերը",
-            "url": "https://news.am/hy/news/1079071",
-            "date": "2026-12-04T09:43:27.000Z",
-            "image": "https://news.am/storage/media/26/12/04/lVTxlAio514It1vZ.webp"
           }
         ]
       },
@@ -11242,6 +11242,18 @@
         "categoryKey": "sport",
         "label": "NEWS.am Sport",
         "articles": [
+          {
+            "title": "ՉԼ․ «Ռեալը» 2 գոլ խփեց «Արսենալին» առաջին 4 րոպեում (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170803/",
+            "date": "2026-12-09T20:14:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170803.jpg"
+          },
+          {
+            "title": "ՉԼ․ «Բորուսիայի» եւ «Ինտերի» մեկնարկային կազմերը",
+            "url": "https://sport.news.am/arm/news/170802/",
+            "date": "2026-12-09T19:27:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170802.jpg"
+          },
           {
             "title": "Մեսին՝ «Հարի Փոթեր» սերիալի գովազդում (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/170801/",
@@ -11289,18 +11301,6 @@
             "url": "https://sport.news.am/arm/news/170793/",
             "date": "2026-12-09T14:08:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170793.jpg"
-          },
-          {
-            "title": "Google-ում ամենափնտրված մարզիկների տասնյակը",
-            "url": "https://sport.news.am/arm/news/170792/",
-            "date": "2026-12-09T13:11:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170792.jpg"
-          },
-          {
-            "title": "Էրիկսենը 34 տարեկանում ավարտեց կարիերան",
-            "url": "https://sport.news.am/arm/news/170791/",
-            "date": "2026-12-09T12:42:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170791.jpg"
           }
         ]
       },
@@ -11507,6 +11507,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Միջին տարիքում մարմնի քաշի ընդամենը 5%-ի կորուստը կարող է 12 տարի անց բարելավել սրտի առողջությունը. UCL",
+            "url": "https://med.news.am/hy/news/43335",
+            "date": "2026-12-09T18:43:00.000Z",
+            "image": "https://med.news.am/static/news/b/2021/12/30350.jpg"
+          },
+          {
             "title": "Օրական ընդամենը մի քանի րոպե ինտենսիվ ֆիզիկական ակտիվությունը 50%-ով նվազեցնում է դեմենցիայի վտանգը. BJSM",
             "url": "https://med.news.am/hy/news/43334",
             "date": "2026-12-09T16:16:00.000Z",
@@ -11559,12 +11565,6 @@
             "url": "https://med.news.am/hy/news/43325",
             "date": "2026-12-08T16:41:00.000Z",
             "image": "https://med.news.am/static/news/b/2026/01/40449.jpg"
-          },
-          {
-            "title": "ԱՄՆ-ում շոգն ու անտառային հրդեհները միասին ամեն տարի հազարավոր լրացուցիչ մահերի պատճառ են դառնում. AIM",
-            "url": "https://med.news.am/hy/news/43324",
-            "date": "2026-12-08T14:36:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/09/41929.jpg"
           }
         ]
       },
@@ -11773,6 +11773,24 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Конгресс США отказался от планов углубить военное сотрудничество с Израилем",
+            "url": "https://news.am/ru/news/1080274",
+            "date": "2026-12-09T20:23:00.000Z",
+            "image": "https://news.am/storage/media/26/08/23/fDCfwoiJTagSY773.webp"
+          },
+          {
+            "title": "Парламент Австрии одобрил увеличение срока военной службы",
+            "url": "https://news.am/ru/news/1080272",
+            "date": "2026-12-09T20:08:00.000Z",
+            "image": "https://news.am/storage/media/26/12/09/KGqoJhp0LBXpIRU6.webp"
+          },
+          {
+            "title": "Рубио объяснил, почему Трамп назвал Путина другом, а Уиткофф — гуманистом",
+            "url": "https://news.am/ru/news/1080278",
+            "date": "2026-12-09T20:07:31.000Z",
+            "image": "https://news.am/storage/media/26/11/19/sOcDk4pCW0THCjyS.webp"
+          },
+          {
             "title": "«Почему мы должны финансировать чью-то еще армию?»: Рубио поддержал угрозу Трампа",
             "url": "https://news.am/ru/news/1080275",
             "date": "2026-12-09T19:25:25.000Z",
@@ -11813,24 +11831,6 @@
             "url": "https://news.am/ru/news/1080251",
             "date": "2026-12-09T18:36:00.000Z",
             "image": "https://news.am/storage/media/26/12/09/4OFrteZxom4xM9l0.webp"
-          },
-          {
-            "title": "Пашинян ответил Алиеву и одновременно обвинил армянскую оппозицию: «Итоги дня» – видеоновости на русском",
-            "url": "https://news.am/ru/news/1080268",
-            "date": "2026-12-09T18:32:43.000Z",
-            "image": "https://img.youtube.com/vi/SiMhwQZF9qQ/maxresdefault.jpg"
-          },
-          {
-            "title": "Axios: Директор ФБР Кэш Патель тайно посетил Москву и встретился с главой ФСБ",
-            "url": "https://news.am/ru/news/1080267",
-            "date": "2026-12-09T18:18:55.000Z",
-            "image": "https://news.am/storage/media/26/07/21/5alBrlEEWXlbpeWb.webp"
-          },
-          {
-            "title": "Комитет министров Совета Европы принял План действий для Армении на 2027–2030 годы",
-            "url": "https://news.am/ru/news/1080264",
-            "date": "2026-12-09T18:07:20.000Z",
-            "image": "https://news.am/storage/media/26/12/09/fbXX40jg52GFjbSq.webp"
           }
         ]
       },
@@ -11838,6 +11838,12 @@
         "categoryKey": "business",
         "label": "Бизнес",
         "articles": [
+          {
+            "title": "Умер немецкий миллиардер Ханс-Петер Штиль, десятилетиями возглавлявший компанию по производству бензопил",
+            "url": "https://news.am/ru/news/1080259",
+            "date": "2026-12-09T19:37:00.000Z",
+            "image": "https://news.am/storage/media/26/12/09/uXfwDmUBn8V0DjrU.webp"
+          },
           {
             "title": "Конгресс США изучит проект Trump Tower в Тбилиси на предмет возможных угроз национальной безопасности",
             "url": "https://news.am/ru/news/1080187",
@@ -11891,12 +11897,6 @@
             "url": "https://news.am/ru/news/1079030",
             "date": "2026-12-04T07:34:00.000Z",
             "image": "https://news.am/storage/media/26/12/04/lX10oxZdyyDV3HJt.webp"
-          },
-          {
-            "title": "Более 14 тыс. предметов игровой истории: GameStop продает архив знаменитого Game Informer одним лотом",
-            "url": "https://news.am/ru/news/1078831",
-            "date": "2026-12-04T02:53:00.000Z",
-            "image": "https://news.am/storage/media/26/12/03/JQw5mUTHJXTjRn5D.webp"
           }
         ]
       },
