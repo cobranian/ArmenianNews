@@ -353,5 +353,54 @@
     "checkedAt": "2026-12-02T06:31:08.159Z",
     "hash": "54de7d45d2dc",
     "lastCallAt": "2026-12-02T06:31:08.159Z"
+  },
+  "https://news.am/hy/news/1079821": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Daily Mail-ի փոխանցմամբ՝ 23 երկրում ավելի քան 200 հազար մարդու շրջանում անցկացված Global Flourishing Study միջազգային հետազոտության համաձայն՝ բնակիչների բարեկեցության մակարդակով առաջատար են Ինդոնեզիան և Իսրայելը: Ամենաբարձր ցուցանիշներ ունեցող երկրների հնգյակում են նաև Ֆիլիպինները, Մեքսիկան և Լեհաստանը: Ցանկի վերջում են հայտնվել Ճապոնիան, Թուրքիան, Միացյալ Թագավորությունը, ինչպես նաև Հնդկաստանը, Ավստրալիան և Իսպանիան: Բարեկեցությունը գնահատվել է վեց ուղղությամբ, իսկ Բեյլորի համալսարանի Բայրոն Ջոնսոնի նշմամբ՝ դիտարկումների փուլերում փոփոխություններն էական չեն եղել:"
+    },
+    "url": "https://news.am/hy/news/1079821",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հայտնի են դարձել այն երկրները, որտեղ մարդիկ իրենց ամենաերջանիկն են զգում",
+    "image": "https://news.am/storage/media/26/12/08/WUSBHUJW1WsteoKV.webp",
+    "rubric": "societe",
+    "date": "2026-12-09T02:51:00.000Z",
+    "checkedAt": "2026-12-09T02:54:10.262Z",
+    "hash": "9c521e241053",
+    "lastCallAt": "2026-12-09T02:54:10.262Z",
+    "geminiAt": "2026-12-09T02:54:10.262Z"
+  },
+  "https://news.am/ru/news/1079821": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Международное исследование Global Flourishing Study, охватившее более 200 тысяч человек в 23 странах, показало, что Индонезия и Израиль возглавляют рейтинг благополучия. В топ-5 также вошли Филиппины, Мексика и Польша, а замыкают список Япония, Турция и Великобритания. Учёные оценивали шесть направлений, включая здоровье, социальные связи и финансовую стабильность. Ключевыми факторами счастья названы свобода выбора, надежда, благодарность и отсутствие одиночества."
+    },
+    "url": "https://news.am/ru/news/1079821",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Названы страны, где люди чувствуют себя наиболее счастливыми",
+    "image": "https://news.am/storage/media/26/12/08/WUSBHUJW1WsteoKV.webp",
+    "rubric": "societe",
+    "date": "2026-12-09T02:51:00.000Z",
+    "checkedAt": "2026-12-09T02:54:10.262Z",
+    "hash": "603756fb2a41",
+    "lastCallAt": "2026-12-09T02:54:10.262Z"
+  },
+  "https://www.diarioarmenia.org.ar/unidad-e-integracion-un-texto-de-abraham-aharonian-que-vuelve-al-debate-sobre-la-diaspora/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El artículo \"Unidad e Integración\" de Abraham Aharonian, escrito en la década de 1970, fue republicado por Diario Armenia en 2017 y sus temas se debatieron nuevamente en 2026. Aharonian participó ese año en la Conferencia de Movilización de la Diáspora en París y en \"Diáspora en movimiento\" en Buenos Aires. El texto aborda la unidad, diversidad, juventud, participación e instituciones comunitarias. Aharonian argumenta que la comunidad armenia de Argentina requiere unidad e integración urgentes, priorizando la acción sobre el debate teórico y llamando a superar divisiones internas para cumplir con las responsabilidades históricas hacia las generaciones futuras."
+    },
+    "url": "https://www.diarioarmenia.org.ar/unidad-e-integracion-un-texto-de-abraham-aharonian-que-vuelve-al-debate-sobre-la-diaspora/",
+    "lang": "es",
+    "source": "diarioarmenia",
+    "title": "Unidad e Integración: un texto de Abraham Aharonian que vuelve al debate sobre la Diáspora",
+    "image": "/da/355695a4588c37ce.webp",
+    "rubric": "opinion",
+    "date": "2026-12-09T02:13:38.000Z",
+    "checkedAt": "2026-12-09T02:54:10.262Z",
+    "hash": "58a46bb0fa11",
+    "lastCallAt": "2026-12-09T02:54:10.262Z"
   }
 }
