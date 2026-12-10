@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-10",
+  "lang": "es",
+  "generatedAt": "2026-12-10T03:30:07.243Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada destaca la insistencia del Tribunal Europeo de Derechos Humanos a Azerbaiyán sobre los prisioneros armenios, los avances en la relación Armenia-UE y la retirada kazaja de una medida contra el tratado euroasiático, junto a temas internos como el presupuesto, la energía y la demografía.",
+  "topics": [
+    {
+      "title": "El TEDH vuelve a exigir a Azerbaiyán datos sobre prisioneros armenios",
+      "text": "El Tribunal Europeo de Derechos Humanos rechazó nuevamente la solicitud de Azerbaiyán y le ordenó entregar las sentencias y los informes médicos de los detenidos armenios. La decisión fue informada por fuentes armenias y replicada en medios internacionales.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/el-tribunal-europeo-de-derechos-humanos-volvio-a-rechazar-la-solicitud-de-azerbaiyan-y-le-exigio-que-entregue-las-sentencias-y-los-informes-medicos-de-los-prisioneros-armenios/",
+          "title": "El Tribunal Europeo de Derechos Humanos volvió a rechazar la solicitud de Azerbaiyán y le exigió que entregue las sentencias y los informes médicos de los prisioneros armenios"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tedh-sentencias-armenios-detenidos-azerbaiyan/",
+          "title": "TEDH exige veredictos y registros médicos de detenidos armenios a Azerbaiyán"
+        }
+      ]
+    },
+    {
+      "title": "Kazajstán retira su proyecto de suspensión del tratado de la UEE con Armenia",
+      "text": "El gobierno kazajo dio marcha atrás al borrador que planteaba suspender la aplicación del Tratado de la Unión Económica Euroasiática respecto a Armenia. La medida había generado preocupación en Ereván y fue confirmada por dos agencias.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/kazajistan-suspender-tratado-uee-armenia/",
+          "title": "Kazajstán retira borrador sobre suspender tratado de la UEE con Armenia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267791",
+          "title": "Kazajistán retiró el proyecto para suspender la aplicación del Tratado de la Unión Económica Euroasíatica con respecto a Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Armenia y la UE celebran el noveno aniversario del acuerdo CEPA",
+      "text": "Se conmemoraron nueve años de la entrada en vigor del Acuerdo de Asociación Integral y Ampliado (CEPA) entre Armenia y la Unión Europea. Funcionarios armenios y europeos destacaron la compatibilidad de la profundización de lazos con la paz regional.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/noveno-aniversario-cepa-armenia-union-europea/",
+          "title": "Celebran el noveno aniversario del acuerdo CEPA entre Armenia y la UE"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267864",
+          "title": "Vasilis Maragos: “Las crecientes relaciones entre Armenia y la Unión Europea son compatibles con la paz en la región”"
+        }
+      ]
+    },
+    {
+      "title": "Debate presupuestario y prioridades de gasto en la Asamblea Nacional",
+      "text": "Los líderes de las bancadas opositoras criticaron las prioridades de gasto del proyecto de presupuesto presentado por el Gobierno. Las discusiones se centran en la asignación de recursos para 2025.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267877",
+          "title": "Los líderes de las bancadas opositoras de la Asamblea Nacional criticaron las prioridades de gasto del presupuesto"
+        }
+      ]
+    },
+    {
+      "title": "Proyecto de puertas electrónicas en pasos fronterizos y referendos simultáneos",
+      "text": "El Gobierno prevé instalar puertas electrónicas automatizadas en los cruces fronterizos. Además, el primer ministro anunció la intención de celebrar el mismo día los referendos sobre la nueva Constitución y la adhesión a la Unión Europea.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-puertas-electronicas-automatizadas-fronteras/",
+          "title": "Armenia prevé instalar puertas electrónicas automatizadas en pasos fronterizos"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267900",
+          "title": "El primer ministro tiene previsto celebrar el mismo día los referendos sobre la Constitución y la adhesión a la Unión Europea"
+        }
+      ]
+    },
+    {
+      "title": "Cooperación económica con Suecia e Irán y proyecto de reciclaje de baterías",
+      "text": "Armenia busca ampliar su cooperación comercial con Suecia e Irán, según sendas reuniones ministeriales. En paralelo, la empresa Mel Metal inició una línea de reciclaje de baterías de litio en Artashat.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/reciclaje-baterias-litio-artashat-armenia/",
+          "title": "Mel Metal de Armenia inicia línea de reciclaje de baterías de litio en Artashat"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267852",
+          "title": "Kostanyan y Melander analizaron la cooperación comercial y económica entre Armenia y Suecia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267808",
+          "title": "Armenia y Suecia buscan ampliar su cooperación económica"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267805",
+          "title": "Mirzoyan y Khatibzadeh analizaron la cooperación comercial y económica entre Armenia e Irán"
+        }
+      ]
+    },
+    {
+      "title": "Bajan natalidad y mortalidad en Armenia entre enero y octubre de 2026",
+      "text": "Los indicadores demográficos muestran un descenso tanto de la natalidad como de la mortalidad en los primeros diez meses de 2026, según datos oficiales difundidos por el servicio estadístico.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/bajan-natalidad-y-mortalidad-en-armenia-2026/",
+          "title": "Bajan natalidad y mortalidad en Armenia entre enero y octubre de 2026"
+        }
+      ]
+    }
+  ]
+}

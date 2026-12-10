@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-10",
+  "lang": "de",
+  "generatedAt": "2026-12-10T03:30:07.243Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über aussenpolitische Signale, wirtschaftliche Vorhaben und innenpolitische Debatten.",
+  "topics": [
+    {
+      "title": "Mögliche Öffnung der armenisch-türkischen Grenze",
+      "text": "Premierminister Paschinjan zeigte sich überzeugt, dass die Grenze zur Türkei bald geöffnet wird. Auch Ankara bereitet laut Berichten die Wiedereröffnung vor.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/je-suis-plus-convaincu-que-jamais-que-la-frontiere-armeno-turque-souvrira-pachinian/",
+          "title": "Je suis plus convaincu que jamais que la frontière arméno-turque s’ouvrira : Pachinian"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/frontiere-armeno-turque-ankara-accelere-les-preparatifs-en-vue-de-sa-reouverture",
+          "title": "Frontière arméno-turque : Ankara accélère les préparatifs en vue de sa réouverture"
+        }
+      ]
+    },
+    {
+      "title": "Regionale Vernetzung und TRIPP-Projekt im Fokus",
+      "text": "Auf einem internationalen Forum hob Paschinjan die Bedeutung regionaler Konnektivität, die Umsetzung des TRIPP-Projekts und offene Grenzen hervor. Der schwedische EU-Sondergesandte Maragos sieht die Vertiefung der Armenien-EU-Beziehungen im Einklang mit dem regionalen Frieden.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-met-en-avant-la-connectivite-regionale-la-mise-en-oeuvre-du-projet-tripp-et-louverture-des-frontieres-lors-dun-forum-international/",
+          "title": "Pachinian met en avant la connectivité régionale, la mise en œuvre du projet TRIPP et l’ouverture des frontières lors d’un forum international"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267863",
+          "title": "Vassilis Maragos: le renforcement des relations entre l’Arménie et l’UE est en harmonie avec la paix dans la région"
+        }
+      ]
+    },
+    {
+      "title": "Kreditabkommen mit deutscher KfW auf parlamentarischer Tagesordnung",
+      "text": "Das armenische Parlament hat einen Gesetzentwurf über ein Darlehensabkommen mit der deutschen Förderbank KfW auf die Agenda gesetzt.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-parlement-ajoute-a-son-ordre-du-jour-un-projet-de-loi-sur-un-accord-de-pret-avec-la-banque-allemande-kfw/",
+          "title": "Le Parlement ajoute à son ordre du jour un projet de loi sur un accord de prêt avec la banque allemande KfW"
+        }
+      ]
+    },
+    {
+      "title": "Handels- und Wirtschaftskooperation mit Schweden geprüft",
+      "text": "Armenische und schwedische Vertreter erörterten Fragen der bilateralen Handels- und Wirtschaftszusammenarbeit.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267852",
+          "title": "Kostanyan et Melander ont examiné des questions relatives à la coopération commerciale et économique entre l’Arménie et la Suède"
+        }
+      ]
+    },
+    {
+      "title": "USA, Türkei und Aserbaidschan besprechen Südkaukasus-Frieden",
+      "text": "US-Aussenminister Rubio und sein türkischer Amtskollege Fidan sprachen über Bemühungen für Frieden im Südkaukasus. Gleichzeitig investiert Aserbaidschan nach dem Treffen Trump-Alijew 20 Milliarden Dollar in den USA.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267832",
+          "title": "Rubio et Fidan ont évoqué les efforts visant à instaurer la paix dans le Caucase du Sud"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36457/",
+          "title": "Ilgar Mamedov: après la rencontre Trump-Aliyev, 20 milliards d’investissements azerbaïdjanais aux États-Unis"
+        }
+      ]
+    },
+    {
+      "title": "Neuausrichtung der Beziehungen zur Diaspora gefordert",
+      "text": "Diplomat Dschirayr Libaridjan hält eine Neubewertung der Armenien-Diaspora-Beziehungen für nötig. In Moldau stärkt die armenische Gemeinschaft derweil die bilateralen Verbindungen.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36470/",
+          "title": "Le diplomate Jirayr Libaridian juge que les relations Arménie-diaspora doivent être repensées"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-communaute-armenienne-en-moldavie-renforce-les-liens-bilateraux/",
+          "title": "La communauté arménienne en Moldavie renforce les liens bilatéraux"
+        }
+      ]
+    },
+    {
+      "title": "Innenpolitische Debatten zu Opposition und Justiz",
+      "text": "Kommentatoren werfen der Opposition vor, Forderungen Alijews zu folgen statt dem Volkswillen. Zudem werden neue Spielregeln für die Justiz thematisiert.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36409/",
+          "title": "Tribune : l’opposition préfère la « exigence aliyévienne » à la volonté du peuple, selon l’auteur"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/qui-restera-juge-nouvelles-regles-du-jeu/",
+          "title": "Qui restera juge : nouvelles règles du jeu"
+        }
+      ]
+    }
+  ]
+}

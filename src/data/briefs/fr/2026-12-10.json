@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-10",
+  "lang": "fr",
+  "generatedAt": "2026-12-10T03:30:07.243Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "L'actualité est marquée par les déclarations du Premier ministre Pachinian sur l'ouverture des frontières et la connectivité régionale, ainsi que par les suites diplomatiques de la rencontre Trump-Aliyev. Plusieurs tribunes interrogent par ailleurs les relations entre l'Arménie et sa diaspora.",
+  "topics": [
+    {
+      "title": "Ouverture de la frontière arméno-turque et connectivité régionale",
+      "text": "Le Premier ministre Nikol Pachinian affirme être convaincu de l'ouverture prochaine de la frontière avec la Turquie et met en avant le projet TRIPP lors d'un forum international. Le média Courrier indique qu'Ankara accélère de son côté les préparatifs en vue de cette réouverture.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-met-en-avant-la-connectivite-regionale-la-mise-en-oeuvre-du-projet-tripp-et-louverture-des-frontieres-lors-dun-forum-international/",
+          "title": "Pachinian met en avant la connectivité régionale, la mise en œuvre du projet TRIPP et l’ouverture des frontières lors d’un forum international"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/je-suis-plus-convaincu-que-jamais-que-la-frontiere-armeno-turque-souvrira-pachinian/",
+          "title": "Je suis plus convaincu que jamais que la frontière arméno-turque s’ouvrira : Pachinian"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/frontiere-armeno-turque-ankara-accelere-les-preparatifs-en-vue-de-sa-reouverture",
+          "title": "Frontière arméno-turque : Ankara accélère les préparatifs en vue de sa réouverture"
+        }
+      ]
+    },
+    {
+      "title": "Menaces sur le processus de paix après la rencontre Trump-Aliyev",
+      "text": "Le Premier ministre arménien voit dans les déclarations sur l'« Azerbaïdjan occidental » une volonté de compromettre la paix. Le secrétaire d'État américain Marco Rubio et le ministre turc Hakan Fidan ont évoqué les efforts de paix dans le Caucase du Sud, tandis qu'une tribune dénonce le soutien de Trump à Aliyev.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267882",
+          "title": "Le Premier ministre voit dans les déclarations sur l’« Azerbaïdjan occidental » une volonté de compromettre la paix"
+        },
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/aliyev-echappe-aux-consequences-dun-meurtre-en-masse-en-flattant-trump-a-la-maison-blanche/",
+          "title": "Aliyev échappe aux conséquences d’un meurtre en masse en flattant Trump à la Maison-Blanche"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267832",
+          "title": "Rubio et Fidan ont évoqué les efforts visant à instaurer la paix dans le Caucase du Sud"
+        }
+      ]
+    },
+    {
+      "title": "Relations Arménie-diaspora : appel à une refonte",
+      "text": "Le diplomate Jirayr Libaridian juge nécessaire de repenser les relations entre l'Arménie et la diaspora. Une tribune affirme que l'Arménie « n'a plus le temps de rêver » et appelle la diaspora à ne pas suivre l'opposition, alors que la communauté arménienne de Moldavie renforce ses liens bilatéraux.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-communaute-armenienne-en-moldavie-renforce-les-liens-bilateraux/",
+          "title": "La communauté arménienne en Moldavie renforce les liens bilatéraux"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36470/",
+          "title": "Le diplomate Jirayr Libaridian juge que les relations Arménie-diaspora doivent être repensées"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36423/",
+          "title": "Tribune : l’Arménie « n’a plus le temps de rêver », la diaspora appelée à ne pas suivre l’opposition"
+        }
+      ]
+    },
+    {
+      "title": "Coopération économique avec la Suède et prêt de la KfW",
+      "text": "Le Parlement arménien inscrit à son ordre du jour un projet de loi sur un accord de prêt avec la banque allemande KfW. Parallèlement, des responsables arméniens et suédois ont examiné les questions relatives à la coopération commerciale et économique bilatérale.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-parlement-ajoute-a-son-ordre-du-jour-un-projet-de-loi-sur-un-accord-de-pret-avec-la-banque-allemande-kfw/",
+          "title": "Le Parlement ajoute à son ordre du jour un projet de loi sur un accord de prêt avec la banque allemande KfW"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267852",
+          "title": "Kostanyan et Melander ont examiné des questions relatives à la coopération commerciale et économique entre l’Arménie et la Suède"
+        }
+      ]
+    },
+    {
+      "title": "Renforcement des relations Arménie-UE",
+      "text": "L'envoyé spécial de l'UE, Vassilis Maragos, estime que le renforcement des relations entre l'Arménie et l'Union européenne est en harmonie avec la paix dans la région. Le vice-ministre arménien des Affaires étrangères a participé à une table ronde à Stockholm sur l'Europe de l'Est.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267863",
+          "title": "Vassilis Maragos: le renforcement des relations entre l’Arménie et l’UE est en harmonie avec la paix dans la région"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267847",
+          "title": "Le vice-ministre arménien des Affaires étrangères et du Commerce international a participé à une table ronde organisée au Centre d’études sur l’Europe de l’Est de Stockholm"
+        }
+      ]
+    },
+    {
+      "title": "Investissements azerbaïdjanais aux États-Unis",
+      "text": "Selon Ilgar Mamedov, la rencontre entre Donald Trump et Ilham Aliyev a débouché sur l'annonce de 20 milliards de dollars d'investissements azerbaïdjanais aux États-Unis.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36457/",
+          "title": "Ilgar Mamedov: après la rencontre Trump-Aliyev, 20 milliards d’investissements azerbaïdjanais aux États-Unis"
+        }
+      ]
+    },
+    {
+      "title": "Enfants arméniens unis par la danse traditionnelle",
+      "text": "Des enfants arméniens se sont rassemblés autour de la danse traditionnelle Tamzara, illustrant la transmission du patrimoine culturel.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/des-enfants-armeniens-unis-autour-de-la-danse-traditionnelle-tamzara/",
+          "title": "Des enfants arméniens unis autour de la danse traditionnelle Tamzara"
+        }
+      ]
+    }
+  ]
+}

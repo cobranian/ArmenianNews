@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-10",
+  "lang": "en",
+  "generatedAt": "2026-12-10T03:30:07.243Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian media on December 26 focus on Prime Minister Pashinyan's latest statements on peace talks, domestic politics, and economic data, alongside a European Court of Human Rights ruling on Armenian captives in Azerbaijan and diaspora legislative initiatives in the United States.",
+  "topics": [
+    {
+      "title": "Pashinyan addresses peace process, referendums, and domestic opposition",
+      "text": "Prime Minister Nikol Pashinyan called statements about \"Western Azerbaijan\" unacceptable and aimed at undermining peace, renewed his offer to step down once peace is institutionalized, and said the government will hold two referendums simultaneously. He also warned against individuals using his or his family's name to become oligarchs and linked the dismissal of Karen Grigoryan to efforts to end breaches of military discipline.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267917",
+          "title": "Pashinyan warns those seeking to become oligarchs by using his or his family’s name"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267916",
+          "title": "Pashinyan renews offer to step down once peace is institutionalised and irreversible"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267907",
+          "title": "Pashinyan says Armenians must choose between peace and the opposition"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015880",
+          "title": "How far can Czech-Armenian relations go?"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267906",
+          "title": "Pashinyan does not confirm report of peace agreement signing in Miami"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267905",
+          "title": "Pashinyan links Karen Grigoryan’s dismissal to efforts to end breaches of military discipline"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080198",
+          "title": "Armenia premier: Statements about “Western Azerbaijan” are unacceptable, aimed at undermining the peace process"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/09/pashinyan-describes-western-azerbaijan-narrative-as-unacceptable/",
+          "title": "Pashinyan describes “Western Azerbaijan” narrative as unacceptable"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080181",
+          "title": "Armenia’s Pashinyan: We will hold 2 referendums together"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080174",
+          "title": "PM: There is court decision that opposition Strong Armenia party must refute information about 300,000 Azerbaijanis"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080128",
+          "title": "Armenia finance minister: State budget should reflect country's development priorities"
+        }
+      ]
+    },
+    {
+      "title": "ECHR orders Azerbaijan to hand over verdicts and medical records of Armenian captives",
+      "text": "The European Court of Human Rights again rejected Azerbaijan's request and ordered Baku to provide the verdicts and medical records of Armenian captives. The ruling was reported by multiple Armenian outlets and noted in the U.S. Armenian press.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/echr-again-rejects-azerbaijans-request-orders-baku-to-hand-over-verdicts-and-medical-records-of-armenian-captives/",
+          "title": "ECHR Again Rejects Azerbaijan’s Request, Orders Baku to Hand Over Verdicts and Medical Records of Armenian Captives"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/09/echr-requires-baku-to-provide-verdicts-and-medical-documents-of-armenian-captives/",
+          "title": "ECHR requires Baku to provide verdicts and medical documents of Armenian captives"
+        }
+      ]
+    },
+    {
+      "title": "U.S. Senate moves on Section 907 investigation and Glendale post office renaming",
+      "text": "The incoming Senate Armed Services chairman called for a congressional investigation into the Trump administration's retreat on Section 907, a move echoed by Senator Reed. Separately, the Senate unanimously approved a bill to rename a Glendale post office building for a former Armenian-American Navy Secretary.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/incoming-senate-armed-services-chairman-calls-for-congressional-investigation-of-trumps-retreat-on-section-907/",
+          "title": "Incoming Senate Armed Services Chairman Calls for Congressional Investigation of Trump’s Retreat on Section 907"
+        },
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/senate-unanimously-approves-bill-to-rename-glendale-post-office-building-for-armenian-american-former-navy-secretary/",
+          "title": "Senate Unanimously Approves Bill to Rename Glendale Post Office Building for Armenian-American Former Navy Secretary"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/09/sen-reed-calls-for-congressional-investigation-of-trumps-section-907-reversal/",
+          "title": "Sen. Reed calls for congressional investigation of Trump’s Section 907 reversal"
+        }
+      ]
+    },
+    {
+      "title": "Armenia's net foreign investment inflows triple in first half of 2026",
+      "text": "The Central Bank reported that net foreign investment inflows nearly tripled to $2.2 billion in the first half of 2026. The finance minister also presented 2027 budget projections targeting revenues at 26.5% of GDP and expenditures at 29.9%, while noting public debt has increased 5-6 times since 2008.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080161",
+          "title": "US dollar exchange rate relatively stable, euro rises slightly in Armenia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267886",
+          "title": "Central Bank of Armenia: exchange rates and prices of precious metals - 09-12-26"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080144",
+          "title": "Armenia official announces preliminary cost of restoring main railway sections within “Crossroads of Peace” project"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080146",
+          "title": "ArmSwissBank and the European Investment Bank strengthen cooperation for the greening of Armenia’s financial sector"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267866",
+          "title": "Armenia's net foreign investment inflows triple to nearly $2.2 billion in first half of 2026"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267839",
+          "title": "Government has no influence over prices, finance minister says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080079",
+          "title": "Armenia finance minister: Government public debt increased by 5-6 times in 2008-2027"
+        }
+      ]
+    },
+    {
+      "title": "Armenian-Swedish cooperation discussed; Firebird AI project highlighted",
+      "text": "Armenian and Swedish officials held talks on expanding trade and economic cooperation, a topic covered by both Armenpress and ArmRadio. Armenia's high-tech minister described the Firebird AI infrastructure project as one of the most positive developments in the country's tech sector.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/09/firebird-ai-infrastructure-project-one-of-the-most-positive-developments-in-armenias-tech-sector-minister/",
+          "title": "Firebird AI infrastructure project one of the most positive developments in Armenia’s tech sector – Minister"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/09/armenian-swedish-officials-discuss-expanding-trade-and-economic-cooperation/",
+          "title": "Armenian, Swedish officials discuss expanding trade and economic cooperation"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267852",
+          "title": "Armenian, Swedish officials discuss expanding trade and economic cooperation"
+        }
+      ]
+    },
+    {
+      "title": "Civil society demands end to listing Azerbaijan as birthplace in Artsakh-born citizens' passports",
+      "text": "Civil society groups are demanding that Armenia stop listing \"Azerbaijan\" as the birthplace in passports issued to citizens born in Artsakh. The issue was raised by Oragark's society desk.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/civil-society-groups-demand-armenia-stop-listing-azerbaijan-as-birthplace-in-passports-of-artsakh-born-citizens/",
+          "title": "Civil Society Groups Demand Armenia Stop Listing “Azerbaijan” as Birthplace in Passports of Artsakh-Born Citizens"
+        }
+      ]
+    },
+    {
+      "title": "Armenian cultural figures recognized internationally; diaspora community events continue",
+      "text": "Filmmaker Bared Maronian's documentaries on Artsakh and the Yazidi genocide won top festival awards. Musician Ara Dinkjian performed at the Constantinople ARS Centennial Celebration, while the National Center of Chamber Music marked its 15th anniversary. In California, Assemblymember Harabedian introduced a bill to create a commission on MENA American affairs, and the ARF Western U.S.A. Central Committee visited the ARS Western U.S.A. Regional Executive Board.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/bared-maronians-documentaries-on-artsakh-and-the-yazidi-genocide-win-top-festival-awards/",
+          "title": "Bared Maronian’s Documentaries on Artsakh and the Yazidi Genocide Win Top Festival Awards"
+        },
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/assemblymember-harabedian-introduces-ab-37-to-create-california-commission-on-mena-american-affairs/",
+          "title": "Assemblymember Harabedian Introduces AB 37 to Create California Commission on MENA American Affairs"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170805/",
+          "title": "Champions League: Mkhitaryan receives a warm welcome in Dortmund (video)"
+        },
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/ara-dinkjian-brings-istanbuls-armenian-musical-legacy-to-life-at-constantinople-ars-centennial-celebration/",
+          "title": "Ara Dinkjian Brings Istanbul’s Armenian Musical Legacy to Life at Constantinople ARS Centennial Celebration"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/09/ayf-camp-haiastan-welcomes-new-board-members/",
+          "title": "AYF Camp Haiastan welcomes new board members"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267873",
+          "title": "National Center of Chamber Music celebrates 15th anniversary"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/09/iala-naasr-and-the-zohrab-center-to-host-perla-kantarjian/",
+          "title": "IALA, NAASR and the Zohrab Center to host Perla Kantarjian"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1267845",
+          "title": "“Armenia Between East and West” lecture held at embassy in Moscow"
+        }
+      ]
+    }
+  ]
+}
