@@ -125,7 +125,6 @@ const gap = (slug, langs, numbers) => langs.map((l) => [`${slug}/short.${l}.json
 const ALL = ['fr', 'en', 'hy', 'ru', 'de', 'it', 'es']
 const KNOWN_NUMBER_GAPS = {
   ...Object.fromEntries(gap('alphabet-armenien', ALL, '36')),
-  ...Object.fromEntries(gap('komitas', ALL, '3000, 1914')),
   ...Object.fromEntries(gap('lavash', ['fr', 'ru', 'it', 'es'], '6')),
   ...Object.fromEntries(gap('monastere-de-tatev', ['fr', 'en', 'de'], '10000')),
   'monastere-de-tatev/short.hy.json': '10000, 9, 14',

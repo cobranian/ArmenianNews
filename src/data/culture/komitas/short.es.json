@@ -1,50 +1,57 @@
 {
   "facts": [
     {
-      "eyebrow": "Armenia · 1869–1935",
+      "eyebrow": "Komitas · 1869–1935",
       "title": "Komitas",
-      "text": "Sacerdote y compositor, con sus recopilaciones de cantos salvó la herencia cultural de la Armenia occidental.",
+      "text": "Era sacerdote. Se convirtió en la memoria musical de todo un pueblo: el armenio.",
+      "spoken": "Era sacerdote. Se convirtió en la memoria musical de todo un pueblo.",
       "big": false
     },
     {
-      "eyebrow": "Kütahya · 1869",
-      "title": "Soghomon Soghomonian",
-      "text": "Huérfano, no habla armenio cuando, en 1881, su voz conmueve al catolicós en Echmiadzín.",
+      "eyebrow": "Echmiadzín · 1881",
+      "title": "El huérfano de Kütahya",
+      "text": "Huérfano, el pequeño Soghomon aún no hablaba armenio cuando en 1881 conmovió con su voz al catolicós de Echmiadzín.",
+      "spoken": "En 1881, el huérfano Soghomon entra en el seminario de Echmiadzín gracias a su voz.",
       "big": false
     },
     {
-      "eyebrow": "En los campos",
-      "title": "Más de 3000",
-      "text": "Melodías recogidas de los campesinos. Más de la mitad se han perdido; solo unas 1200 subsisten.",
+      "eyebrow": "Berlín · 1896–1899",
+      "title": "Sacerdote y músico",
+      "text": "Ordenado en 1894 con el nombre de Komitas, se marcha a estudiar composición y musicología a Berlín.",
+      "spoken": "Ordenado en 1894 como Komitas, se marcha a Berlín a estudiar música.",
+      "big": false
+    },
+    {
+      "eyebrow": "En las aldeas",
+      "title": "Tres mil canciones",
+      "text": "Recorre el campo y transcribe más de tres mil canciones populares. Solo sobreviven unas 1 200.",
+      "spoken": "Transcribe más de tres mil canciones; hoy solo sobreviven unas 1 200.",
+      "big": false
+    },
+    {
+      "eyebrow": "Constantinopla · 1910",
+      "title": "El coro Gusan",
+      "text": "Instalado en Constantinopla en 1910, funda el coro Gusan y con sus conciertos lleva esas canciones hasta Europa.",
+      "spoken": "En 1910, desde Constantinopla, lleva esas canciones hasta Europa.",
+      "big": false
+    },
+    {
+      "eyebrow": "24 de abril de 1915",
+      "title": "1915",
+      "text": "Detenido con los intelectuales armenios el primer día del genocidio, es deportado. Liberado, nunca se recuperará.",
+      "spoken": "El 24 de abril de 1915 es detenido y deportado. Liberado, nunca se recuperará.",
       "big": true
     },
     {
-      "eyebrow": "París · 1914",
-      "title": "Elogiado por Debussy",
-      "text": "En el congreso de la Sociedad Internacional de Música, su trabajo merece los elogios de Claude Debussy.",
-      "big": false
-    },
-    {
-      "eyebrow": "Constantinopla",
-      "title": "24 de abril de 1915",
-      "text": "Cae en la redada de intelectuales armenios que inaugura el genocidio, y es deportado a Anatolia.",
-      "big": false
-    },
-    {
-      "eyebrow": "1916–1935",
-      "title": "El exilio en el silencio",
-      "text": "Traumatizado, se sume en el mutismo. Muere en una institución de Villejuif el 22 de octubre de 1935.",
-      "big": false
-    },
-    {
-      "eyebrow": "Hoy",
-      "title": "Memoria del Mundo",
-      "text": "La colección de sus obras está inscrita en la UNESCO; su rostro figura en el billete de 10 000 drams desde 2018.",
+      "eyebrow": "Villejuif · 1935",
+      "title": "¿Qué canción te conmueve?",
+      "text": "Muere en 1935, pero salvó las canciones de Armenia occidental. ¿Qué canción de Komitas te conmueve más?",
+      "spoken": "Muere en 1935, pero sus canciones siguen vivas. ¿Cuál te conmueve más?",
       "big": false
     }
   ],
   "outroTitle": "Komitas",
-  "ytTitle": "Komitas, el sacerdote que recopiló más de 3000 melodías armenias",
-  "ytLead": "Sacerdote, compositor y etnomusicólogo, Komitas (1869-1935) recopiló más de tres mil melodías populares armenias, antes de ser quebrado por el genocidio armenio.",
-  "sourceHash": "0075481193bd501f4835f0304938b7a08c805ceffdafadd9a6914c1efd4cb8cb"
+  "ytTitle": "Komitas, el sacerdote que se convirtió en la memoria musical de un pueblo",
+  "ytLead": "De huérfano a sacerdote, Komitas (1869-1935) recorrió las aldeas armenias transcribiendo más de tres mil canciones, antes de ser quebrado por el genocidio de 1915. ¿Qué canción de Komitas te conmueve más?",
+  "sourceHash": "5fcff5e30b3832d90d014ac6a2b485e47e80a61aeb3cd1080a8b10f7b45b4357"
 }

@@ -1,50 +1,57 @@
 {
   "facts": [
     {
-      "eyebrow": "Armenien · 1869–1935",
+      "eyebrow": "Komitas · 1869–1935",
       "title": "Komitas",
-      "text": "Priester und Komponist, rettete er mit seinen Liedsammlungen das kulturelle Erbe Westarmeniens.",
+      "text": "Er war Priester. Er wurde zum musikalischen Gedächtnis eines ganzen Volkes: der Armenier.",
+      "spoken": "Er war Priester. Er wurde zum musikalischen Gedächtnis eines ganzen Volkes.",
       "big": false
     },
     {
-      "eyebrow": "Kütahya · 1869",
-      "title": "Soghomon Soghomonian",
-      "text": "Als Waise spricht er kein Armenisch, als seine Stimme 1881 den Katholikos in Etschmiadsin rührt.",
+      "eyebrow": "Etschmiadsin · 1881",
+      "title": "Das Waisenkind aus Kütahya",
+      "text": "Der verwaiste Soghomon sprach noch kein Armenisch, als seine Stimme 1881 den Katholikos in Etschmiadsin rührte.",
+      "spoken": "1881 kam der Waisenjunge Soghomon dank seiner Stimme ins Seminar von Etschmiadsin.",
       "big": false
     },
     {
-      "eyebrow": "Auf dem Land",
-      "title": "Über 3000",
-      "text": "Melodien, bei Bauern gesammelt. Mehr als die Hälfte ist verloren; nur etwa 1200 sind erhalten.",
+      "eyebrow": "Berlin · 1896–1899",
+      "title": "Priester und Musiker",
+      "text": "1894 unter dem Namen Komitas geweiht, studierte er anschliessend Komposition und Musikwissenschaft in Berlin.",
+      "spoken": "1894 als Komitas geweiht, ging er nach Berlin, um Musik zu studieren.",
+      "big": false
+    },
+    {
+      "eyebrow": "In den Dörfern",
+      "title": "Dreitausend Lieder",
+      "text": "Er bereiste die Dörfer und schrieb über dreitausend Volkslieder auf. Nur rund 1200 davon sind erhalten.",
+      "spoken": "Er schrieb über dreitausend Volkslieder auf; nur rund 1200 sind heute erhalten.",
+      "big": false
+    },
+    {
+      "eyebrow": "Konstantinopel · 1910",
+      "title": "Der Chor Gusan",
+      "text": "1910 liess er sich in Konstantinopel nieder, gründete den Chor Gusan und brachte diese Lieder in Konzerten nach Europa.",
+      "spoken": "1910 brachte er diese Lieder von Konstantinopel aus bis nach Europa.",
+      "big": false
+    },
+    {
+      "eyebrow": "24. April 1915",
+      "title": "1915",
+      "text": "Am ersten Tag des Völkermords mit armenischen Intellektuellen verhaftet, wurde er deportiert. Er erholte sich nie.",
+      "spoken": "Am 24. April 1915 wurde er verhaftet und deportiert. Er erholte sich nie mehr davon.",
       "big": true
     },
     {
-      "eyebrow": "Paris · 1914",
-      "title": "Von Debussy gelobt",
-      "text": "Beim Kongress der Internationalen Musikgesellschaft bringt ihm seine Arbeit das Lob von Claude Debussy ein.",
-      "big": false
-    },
-    {
-      "eyebrow": "Konstantinopel",
-      "title": "24. April 1915",
-      "text": "Er wird bei der Razzia gegen armenische Intellektuelle verhaftet, die den Völkermord einleitet, dann deportiert.",
-      "big": true
-    },
-    {
-      "eyebrow": "1916–1935",
-      "title": "Exil im Schweigen",
-      "text": "Traumatisiert verfällt er in völliges Schweigen. Er stirbt am 22. Oktober 1935 in einer Anstalt in Villejuif.",
-      "big": false
-    },
-    {
-      "eyebrow": "Heute",
-      "title": "Weltdokumentenerbe",
-      "text": "Die Sammlung seiner Werke ist UNESCO-Weltdokumentenerbe; sein Porträt ziert seit 2018 die 10'000-Dram-Banknote.",
+      "eyebrow": "Villejuif · 1935",
+      "title": "Welches Lied berührt Sie?",
+      "text": "Er starb 1935, doch er rettete die Lieder Westarmeniens. Welches Lied von Komitas berührt Sie am meisten?",
+      "spoken": "Er starb 1935, doch seine Lieder leben weiter. Welches berührt Sie am meisten?",
       "big": false
     }
   ],
   "outroTitle": "Komitas",
-  "ytTitle": "Komitas, der Priester, der über 3000 armenische Melodien sammelte",
-  "ytLead": "Als Priester, Komponist und Ethnomusikologe sammelte Komitas (1869-1935) mehr als dreitausend armenische Volksmelodien, bevor er am Völkermord an den Armeniern zerbrach.",
-  "sourceHash": "0075481193bd501f4835f0304938b7a08c805ceffdafadd9a6914c1efd4cb8cb"
+  "ytTitle": "Komitas, der Priester, der zum musikalischen Gedächtnis eines Volkes wurde",
+  "ytLead": "Vom Waisenkind zum Priester: Komitas (1869-1935) bereiste armenische Dörfer und schrieb über dreitausend Lieder auf, bevor ihn der Völkermord von 1915 zerbrach. Welches Lied von Komitas berührt Sie am meisten?",
+  "sourceHash": "5fcff5e30b3832d90d014ac6a2b485e47e80a61aeb3cd1080a8b10f7b45b4357"
 }

@@ -1,50 +1,57 @@
 {
   "facts": [
     {
-      "eyebrow": "Armenia · 1869–1935",
+      "eyebrow": "Komitas · 1869–1935",
       "title": "Komitas",
-      "text": "Priest and composer, he preserved Western Armenia's cultural heritage by collecting its songs.",
+      "text": "He was a priest. He became the musical memory of an entire people: the Armenians.",
+      "spoken": "He was a priest. He became the musical memory of an entire people.",
       "big": false
     },
     {
-      "eyebrow": "Kütahya · 1869",
-      "title": "Soghomon Soghomonian",
-      "text": "An orphan who spoke no Armenian, in 1881 he moved the Catholicos at Etchmiadzin with his voice.",
+      "eyebrow": "Etchmiadzin · 1881",
+      "title": "The orphan from Kütahya",
+      "text": "An orphan who did not yet speak Armenian, young Soghomon moved the Catholicos of Etchmiadzin with his voice in 1881.",
+      "spoken": "In 1881, the orphan Soghomon entered the Etchmiadzin seminary thanks to his voice.",
       "big": false
     },
     {
-      "eyebrow": "In the countryside",
-      "title": "Over 3,000",
-      "text": "Melodies collected from peasants. Over half have since been lost; only around 1,200 survive.",
+      "eyebrow": "Berlin · 1896–1899",
+      "title": "Priest and musician",
+      "text": "Ordained in 1894 under the name Komitas, he went on to study composition and musicology in Berlin.",
+      "spoken": "Ordained in 1894 as Komitas, he went to Berlin to study music.",
+      "big": false
+    },
+    {
+      "eyebrow": "In the villages",
+      "title": "Three thousand songs",
+      "text": "He travelled the countryside and wrote down more than three thousand folk songs. Only about 1,200 survive.",
+      "spoken": "He wrote down over three thousand folk songs; only about 1,200 survive today.",
+      "big": false
+    },
+    {
+      "eyebrow": "Constantinople · 1910",
+      "title": "The Gusan choir",
+      "text": "Settling in Constantinople in 1910, he founded the Gusan choir, and his concerts carried these songs to Europe.",
+      "spoken": "From Constantinople, in 1910, he carried these songs all the way to Europe.",
+      "big": false
+    },
+    {
+      "eyebrow": "April 24, 1915",
+      "title": "1915",
+      "text": "Seized with Armenian intellectuals on the first day of the genocide, he was deported. Released, he never recovered.",
+      "spoken": "On April 24, 1915, he was arrested and deported. Released, he never recovered.",
       "big": true
     },
     {
-      "eyebrow": "Paris · 1914",
-      "title": "Praised by Debussy",
-      "text": "At the Congress of the International Music Society, his work earned praise from Claude Debussy.",
-      "big": false
-    },
-    {
-      "eyebrow": "Constantinople",
-      "title": "April 24, 1915",
-      "text": "He is caught in the roundup of Armenian intellectuals that began the genocide, then deported to Anatolia.",
-      "big": true
-    },
-    {
-      "eyebrow": "1916–1935",
-      "title": "Exile into silence",
-      "text": "Deeply scarred, he falls silent. He dies in a psychiatric institution in Villejuif on October 22, 1935.",
-      "big": false
-    },
-    {
-      "eyebrow": "Today",
-      "title": "Memory of the World",
-      "text": "His collected works are on a UNESCO register; his portrait has adorned the 10,000-dram note since 2018.",
+      "eyebrow": "Villejuif · 1935",
+      "title": "Which song moves you?",
+      "text": "He died in 1935, but he saved the songs of Western Armenia. Which Komitas song moves you the most?",
+      "spoken": "He died in 1935, but his songs live on. Which one moves you the most?",
       "big": false
     }
   ],
   "outroTitle": "Komitas",
-  "ytTitle": "Komitas, the priest who collected more than 3,000 Armenian melodies",
-  "ytLead": "Priest, composer and ethnomusicologist, Komitas (1869-1935) collected more than three thousand Armenian folk melodies before being broken by the Armenian Genocide.",
-  "sourceHash": "0075481193bd501f4835f0304938b7a08c805ceffdafadd9a6914c1efd4cb8cb"
+  "ytTitle": "Komitas, the priest who became the musical memory of a whole people",
+  "ytLead": "An orphan turned priest, Komitas (1869-1935) travelled Armenian villages to write down more than three thousand songs, before being broken by the 1915 genocide. Which Komitas song moves you the most?",
+  "sourceHash": "5fcff5e30b3832d90d014ac6a2b485e47e80a61aeb3cd1080a8b10f7b45b4357"
 }
