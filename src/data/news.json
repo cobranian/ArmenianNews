@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:23:42.402Z",
+  "generatedAt": "2026-12-10T00:23:42.748Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -246,16 +246,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/marie.jpg.avif?itok=uhgx7YDF"
         },
         {
-          "title": "Le film biographique « Monte », consacré à Monte Melkonyan, présenté à Erevan",
-          "url": "https://courrier.am/le-film-biographique-monte-consacre-monte-melkonyan-presente-erevan",
-          "date": "2026-11-26T05:48:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/l-LC2ISkTM6O.jpg.avif?itok=9mmyzCFS"
-        },
-        {
           "title": "À Venise, les centres d’études arméniennes veulent renforcer leur coopération internationale",
           "url": "https://courrier.am/venise-les-centres-detudes-armeniennes-veulent-renforcer-leur-cooperation-internationale",
           "date": "2026-11-27T06:30:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/The%20third%20conference-60.jpg.avif?itok=bWSBh_M4"
+        },
+        {
+          "title": "Le film biographique « Monte », consacré à Monte Melkonyan, présenté à Erevan",
+          "url": "https://courrier.am/le-film-biographique-monte-consacre-monte-melkonyan-presente-erevan",
+          "date": "2026-11-26T05:48:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/l-LC2ISkTM6O.jpg.avif?itok=9mmyzCFS"
         },
         {
           "title": "Narine Poladian : “Je ne veux pas voir les khatchkars uniquement dans les livres d’histoire”",
@@ -433,16 +433,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
-          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
-          "date": "2026-11-12T07:03:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
-        },
-        {
           "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
           "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
           "date": "2026-11-12T06:46:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
+        },
+        {
+          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
+          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
+          "date": "2026-11-12T07:03:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -6102,16 +6102,34 @@
         "label": "Հայաստան",
         "articles": [
           {
+            "title": "Հայաստան-Եւրոմիութիւն Յարաբերութիւնները Որեւէ Դրացի Երկրի Դէմ Չեն. Մարակոս",
+            "url": "https://asbarez.am/archives/514179",
+            "date": "2026-12-09T23:51:13.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09155043/1210Tesban.png"
+          },
+          {
+            "title": "Եւրոպական Խորհուրդի Նախարարներու Կոմիտէն Ընդունեց Հայաստան–Եւրոպական Խորհուրդ 2027-2030ի Գործողութիւններու Ծրագիրը",
+            "url": "https://asbarez.am/archives/514175",
+            "date": "2026-12-09T23:47:55.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09154705/1210EU.jpg"
+          },
+          {
+            "title": "ՄԻԵԴն Ատրպէյճանէն Կը Պահանէ Հայ Գերիներուն Դատավճիռներն Ու Բժշկական Փաստաթուղթերը",
+            "url": "https://asbarez.am/archives/514169",
+            "date": "2026-12-09T23:41:04.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09153933/1210TAD.jpg"
+          },
+          {
+            "title": "«Դուք Պէտք Է Ստորագրէք Արտահերթ Ընտրութիւնների Պայմանաւորուածութեան Տակ». Փաշինեան՝ Ընդդիմադիրներուն",
+            "url": "https://asbarez.am/archives/514163",
+            "date": "2026-12-09T23:28:26.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09153055/1210Sahmanatroution.png"
+          },
+          {
             "title": "Արտաւազդ Փելեշեանի Կարճ Ֆիլմերէն Չորսը Պիտի Ցուցադրուին Լոս Անճելըսի Մէջ",
             "url": "https://asbarez.am/archives/514158",
             "date": "2026-12-09T23:16:50.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09151546/1209Pelechian.jpg"
-          },
-          {
-            "title": "Ուաշինկթըն Եւ Թեհրան Կ՛ուղղուին Դէպի Գլխաւոր Կէտերու Շուրջ Համաձայնութեան․ Պերլին",
-            "url": "https://asbarez.am/archives/514149",
-            "date": "2026-12-09T23:06:39.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09150604/1209iran-1.jpg"
           },
           {
             "title": "Թրամփ Քոնկրեսին Յղած է Ատրպէյճանի Վերաբերող 907րդ Յօդուածին Մասին Իր Որոշումը",
@@ -6142,24 +6160,6 @@
             "url": "https://asbarez.am/archives/514084",
             "date": "2026-12-08T23:52:00.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/08155043/1209Artzakh.png"
-          },
-          {
-            "title": "«Մեր Միջեւ՝ Հայաստանը». «Հայաստան» Համահայկական Հիմնադրամը Շարունակում Է Դրամահաւաք-Արշաւը",
-            "url": "https://asbarez.am/archives/514060",
-            "date": "2026-12-08T23:04:25.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/08150327/1208AF1-1.png"
-          },
-          {
-            "title": "Իրան-Ատրպէյճան Բանավէճը Կը Սրի",
-            "url": "https://asbarez.am/archives/514048",
-            "date": "2026-12-08T22:51:15.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/08145036/1208Azr-Iran.jpg"
-          },
-          {
-            "title": "Ըստ Միրզոյեանի՝ Թուրքիա Աշխոյժ Կերպով Կը Պատրաստուի Հայաստանի Հետ Սահմանի Բացման",
-            "url": "https://asbarez.am/archives/514034",
-            "date": "2026-12-08T22:29:28.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/08142832/1209Ararad.jpg"
           }
         ]
       },
@@ -6167,6 +6167,34 @@
         "categoryKey": "klkhavor-loorer",
         "label": "Գլխաւոր Լուրեր",
         "articles": [
+          {
+            "title": "Հայաստան-Եւրոմիութիւն Յարաբերութիւնները Որեւէ Դրացի Երկրի Դէմ Չեն. Մարակոս",
+            "url": "https://asbarez.am/archives/514179",
+            "date": "2026-12-09T23:51:13.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09155043/1210Tesban.png",
+            "rubric": "armenie"
+          },
+          {
+            "title": "Եւրոպական Խորհուրդի Նախարարներու Կոմիտէն Ընդունեց Հայաստան–Եւրոպական Խորհուրդ 2027-2030ի Գործողութիւններու Ծրագիրը",
+            "url": "https://asbarez.am/archives/514175",
+            "date": "2026-12-09T23:47:55.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09154705/1210EU.jpg",
+            "rubric": "politique"
+          },
+          {
+            "title": "ՄԻԵԴն Ատրպէյճանէն Կը Պահանէ Հայ Գերիներուն Դատավճիռներն Ու Բժշկական Փաստաթուղթերը",
+            "url": "https://asbarez.am/archives/514169",
+            "date": "2026-12-09T23:41:04.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09153933/1210TAD.jpg",
+            "rubric": "societe"
+          },
+          {
+            "title": "«Դուք Պէտք Է Ստորագրէք Արտահերթ Ընտրութիւնների Պայմանաւորուածութեան Տակ». Փաշինեան՝ Ընդդիմադիրներուն",
+            "url": "https://asbarez.am/archives/514163",
+            "date": "2026-12-09T23:28:26.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09153055/1210Sahmanatroution.png",
+            "rubric": "politique"
+          },
           {
             "title": "Արտաւազդ Փելեշեանի Կարճ Ֆիլմերէն Չորսը Պիտի Ցուցադրուին Լոս Անճելըսի Մէջ",
             "url": "https://asbarez.am/archives/514158",
@@ -6180,13 +6208,6 @@
             "date": "2026-12-09T23:10:28.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09150929/1209Melkonian.jpg",
             "rubric": "diaspora"
-          },
-          {
-            "title": "Ուաշինկթըն Եւ Թեհրան Կ՛ուղղուին Դէպի Գլխաւոր Կէտերու Շուրջ Համաձայնութեան․ Պերլին",
-            "url": "https://asbarez.am/archives/514149",
-            "date": "2026-12-09T23:06:39.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09150604/1209iran-1.jpg",
-            "rubric": "politique"
           },
           {
             "title": "Ուաշինկթըն Եւ Թեհրան Կ՛ուղղուին Դէպի Գլխաւոր Կէտերու Շուրջ Համաձայնութեան․ Պերլին",
@@ -6214,27 +6235,6 @@
             "url": "https://asbarez.am/archives/514119",
             "date": "2026-12-09T20:53:27.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09125310/1209shant-sarksyan.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Ոչ Եւս Է Յօդուածագիր Եւ Բանաստեղծ Շահանդուխտը",
-            "url": "https://asbarez.am/archives/514114",
-            "date": "2026-12-09T20:50:30.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09124957/1209shahantoukhd-2.jpg",
-            "rubric": "societe"
-          },
-          {
-            "title": "Ղազախստան Յետս Կոչեց Հայաստանի ԵԱՏՄի Անդամակցութիւնը Կասեցնելու Որոշման Նախագիծը",
-            "url": "https://asbarez.am/archives/514003",
-            "date": "2026-12-09T00:18:31.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/08132856/1209Ghazak.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Յայտարարութիւն՝ Արցախցիներուն Անձնագիրներուն Մէջ Իբրեւ Ծննդավայր «Ատրպէյճան» Արձանագրութեան Վերաբերող",
-            "url": "https://asbarez.am/archives/514067",
-            "date": "2026-12-08T23:56:53.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/08151121/1209Pass.jpg",
             "rubric": "politique"
           }
         ]
