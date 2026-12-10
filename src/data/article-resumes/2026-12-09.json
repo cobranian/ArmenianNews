@@ -3010,15 +3010,18 @@
     "lastCallAt": "2026-12-10T03:32:55.878Z"
   },
   "https://armenpress.am/hy/article/1267903": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1267903",
     "lang": "hy",
     "source": "armenpress",
     "title": "Վարչապետը Նոր տարվան ընդառաջ գնաճի սրման նշաններ է տեսնում",
     "image": "https://armenpress.am/storage/images/articles/2026/09/15/3ldQtlqR8rywBpbYShFMilpEqk0dAM3KKlMGCRQ7.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-09T14:53:00.000Z",
-    "checkedAt": "2026-12-09T15:30:44.734Z",
-    "stub": true
+    "checkedAt": "2026-12-10T05:30:09.940Z",
+    "hash": "4ab44c08b221",
+    "lastCallAt": "2026-12-10T05:30:09.940Z"
   },
   "https://armenpress.am/hy/article/1267904": {
     "attempts": 1,
@@ -3772,6 +3775,10 @@
     "lastCallAt": "2026-12-09T12:20:54.605Z"
   },
   "https://armenpress.am/ru/article/1267875": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В Японии 9 декабря из-за программной ошибки в системе компании Amadeus было отменено более 100 рейсов, задело около 15 000 пассажиров. Сбой затронул системы посадки и выдачи багажа пяти авиакомпаний, включая Japan Airlines, в более чем 50 аэропортах. Amadeus заявила, что причина — изменение конфигурации инфраструктуры, а не кибератака, и системы полностью восстановлены. Проблемы также зафиксированы в аэропортах Каира и Гонконга у Egypt Air и Cathay Pacific."
+    },
     "url": "https://armenpress.am/ru/article/1267875",
     "lang": "ru",
     "source": "armenpress",
@@ -3779,8 +3786,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/09/CuFUnFA8uigxJ2ziG83mDuoZxXDyNra73gycGhyW.webp",
     "rubric": "monde",
     "date": "2026-12-09T12:25:00.000Z",
-    "checkedAt": "2026-12-09T13:30:58.562Z",
-    "stub": true
+    "checkedAt": "2026-12-10T05:30:09.940Z",
+    "hash": "6a0532c52036",
+    "lastCallAt": "2026-12-10T05:30:09.940Z"
   },
   "https://armenpress.am/ru/article/1267876": {
     "attempts": 1,
@@ -4141,6 +4149,8 @@
     "checkedAt": "2026-12-09T21:31:09.018Z"
   },
   "https://asbarez.am/archives/514127": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514127",
     "lang": "hy",
     "source": "asbarez",
@@ -4148,8 +4158,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09132221/1209WAG1.jpg",
     "rubric": "culture",
     "date": "2026-12-09T21:36:24.000Z",
-    "checkedAt": "2026-12-09T23:30:29.390Z",
-    "stub": true
+    "checkedAt": "2026-12-10T05:30:09.940Z"
   },
   "https://asbarez.am/archives/514139": {
     "attempts": 1,
@@ -4211,6 +4220,8 @@
     "checkedAt": "2026-12-09T23:30:29.390Z"
   },
   "https://asbarez.am/archives/514163": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514163",
     "lang": "hy",
     "source": "asbarez",
@@ -4218,8 +4229,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09153055/1210Sahmanatroution.png",
     "rubric": "armenie",
     "date": "2026-12-09T23:28:26.000Z",
-    "checkedAt": "2026-12-10T00:30:18.712Z",
-    "stub": true
+    "checkedAt": "2026-12-10T05:30:09.940Z"
   },
   "https://asbarez.am/archives/514169": {
     "attempts": 1,
@@ -5922,6 +5932,38 @@
     "hash": "37df5883348c",
     "lastCallAt": "2026-12-10T03:32:55.878Z"
   },
+  "https://news.am/en/news/1080218": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Iranian Deputy Foreign Minister Saeed Khatibzadeh told Armenian News-NEWS.am the US cannot justify its actions against Iran. He accused the US of killing Iranian leaders and commanders along with family members during Ramadan using missiles launched from Persian Gulf countries. Khatibzadeh stated the US failed to achieve its goals or weaken Iran's defenses. He warned that if the US attacks again, it will be a nightmare for the aggressors, the war will not be limited to a few days, and Iran will not show restraint."
+    },
+    "url": "https://news.am/en/news/1080218",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Deputy FM: If the US attacks Iran again, it will be a nightmare for them",
+    "image": "https://news.am/storage/media/26/12/09/oh4XLfuGSRG4ioWM.webp",
+    "rubric": "politique",
+    "date": "2026-12-09T14:52:00.000Z",
+    "checkedAt": "2026-12-10T05:30:09.940Z",
+    "hash": "b8c1681dfed2",
+    "lastCallAt": "2026-12-10T05:30:09.940Z"
+  },
+  "https://news.am/en/news/1080222": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Iranian Deputy Foreign Minister Saeed Khatibzadeh stated that geopolitical issues must be resolved within the framework of international law and universally recognized borders. He responded to Baku's rhetoric regarding the so-called \"Western Azerbaijan\" community in an interview with NEWS.am. Khatibzadeh emphasized Iran's support for normalization between Azerbaijan and Armenia based on mutual respect and international norms. He also noted the \"3+3\" format and bilateral Iranian efforts can play constructive roles in regional stability."
+    },
+    "url": "https://news.am/en/news/1080222",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Iran reminds of universally recognized international borders in response to “Western Azerbaijan” rhetoric",
+    "image": "https://news.am/storage/media/26/12/09/0XJsIiF5aYO0rW4I.webp",
+    "rubric": "politique",
+    "date": "2026-12-09T15:03:00.000Z",
+    "checkedAt": "2026-12-10T05:30:09.940Z",
+    "hash": "07add7e6cfc8",
+    "lastCallAt": "2026-12-10T05:30:09.940Z"
+  },
   "https://news.am/hy/news/1079821": {
     "attempts": 2,
     "resumes": {
@@ -6995,6 +7037,10 @@
     "stub": true
   },
   "https://news.am/hy/news/1080160": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Համայնքային ոստիկանության Մալաթիայի բաժնը 1949 թ. ծնված Ռազմիկ Գասպարյանը որոնում է որպես անհետ կորած։ Ոստիկանությունը խնդրում է Գասպարյանի գտնվելու վայրի մասին տեղեկություն ունեցողներին դիմել Մալաթիայի կամ մոտակա բաժին, կամ զանգահարել 112։"
+    },
     "url": "https://news.am/hy/news/1080160",
     "lang": "hy",
     "source": "newsam",
@@ -7002,8 +7048,9 @@
     "image": "https://news.am/storage/media/26/12/09/uXeTomhqKa0EsMEi.webp",
     "rubric": "societe",
     "date": "2026-12-09T12:20:00.000Z",
-    "checkedAt": "2026-12-09T13:30:58.562Z",
-    "stub": true
+    "checkedAt": "2026-12-10T05:30:09.940Z",
+    "hash": "3d27fed1a399",
+    "lastCallAt": "2026-12-10T05:30:09.940Z"
   },
   "https://news.am/hy/news/1080161": {
     "url": "https://news.am/hy/news/1080161",
@@ -9812,6 +9859,10 @@
     "stub": true
   },
   "https://ru.armradio.am/2026/12/09/%d0%bf%d0%b0%d0%bf%d0%be%d1%8f%d0%bd-%d0%bf%d1%80%d0%b8%d1%82%d0%be%d0%ba-%d1%87%d0%b8%d1%81%d1%82%d1%8b%d1%85-%d0%b8%d0%bd%d0%be%d1%81%d1%82%d1%80%d0%b0%d0%bd%d0%bd%d1%8b%d1%85-%d0%b8%d0%bd%d0%b2/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Министр экономики Армении Геворг Папоян заявил, что приток чистых иностранных инвестиций в страну за первые шесть месяцев 2026 года составил $2,186 млрд. По его данным, за аналогичный период 2025 года эта сумма составляла около $707 млн. Таким образом, показатель утроился по сравнению с прошлым годом. Об этом министр сообщил в видеоролике на своей странице в Facebook."
+    },
     "url": "https://ru.armradio.am/2026/12/09/%d0%bf%d0%b0%d0%bf%d0%be%d1%8f%d0%bd-%d0%bf%d1%80%d0%b8%d1%82%d0%be%d0%ba-%d1%87%d0%b8%d1%81%d1%82%d1%8b%d1%85-%d0%b8%d0%bd%d0%be%d1%81%d1%82%d1%80%d0%b0%d0%bd%d0%bd%d1%8b%d1%85-%d0%b8%d0%bd%d0%b2/",
     "lang": "ru",
     "source": "armradio",
@@ -9819,8 +9870,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/images-2026-12-09T163623.173.jpg",
     "rubric": "economie",
     "date": "2026-12-09T12:25:00.000Z",
-    "checkedAt": "2026-12-09T13:30:58.562Z",
-    "stub": true
+    "checkedAt": "2026-12-10T05:30:09.940Z",
+    "hash": "66a7967a8432",
+    "lastCallAt": "2026-12-10T05:30:09.940Z"
   },
   "https://ru.armradio.am/2026/12/09/%d0%bf%d0%b0%d1%80%d0%bb%d0%b0%d0%bc%d0%b5%d0%bd%d1%82-%d1%88%d0%b2%d0%b5%d0%b9%d1%86%d0%b0%d1%80%d0%b8%d0%b8-%d0%b2%d1%8b%d0%b1%d1%80%d0%b0%d0%bb-%d0%b3%d0%bb%d0%b0%d0%b2%d1%83-%d0%bc%d0%b8%d0%b4/": {
     "url": "https://ru.armradio.am/2026/12/09/%d0%bf%d0%b0%d1%80%d0%bb%d0%b0%d0%bc%d0%b5%d0%bd%d1%82-%d1%88%d0%b2%d0%b5%d0%b9%d1%86%d0%b0%d1%80%d0%b8%d0%b8-%d0%b2%d1%8b%d0%b1%d1%80%d0%b0%d0%bb-%d0%b3%d0%bb%d0%b0%d0%b2%d1%83-%d0%bc%d0%b8%d0%b4/",
@@ -10000,6 +10052,10 @@
     "lastCallAt": "2026-12-10T00:30:18.712Z"
   },
   "https://soyarmenio.com/dialogo-armenia-azerbaiyan-gas-lachin/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El ministro de Economía de Armenia, Gevorg Papoyan, informó el 9 de diciembre de 2026 que mantuvo conversaciones con Azerbaiyán sobre el gasoducto de Lachín y eventuales compras de gas. Papoyan señaló que importar gas azerbaiyano se evalúa dentro de la diversificación energética y que el ducto podría operar en sentido inverso. También mencionó las ofertas de Irán y la vía de Georgia como alternativas. En el plano comercial, indicó que tras la reunión del 2 de diciembre entre Nikol Pashinyan y Vladimir Putin no hay avances concretos para levantar trabas a exportaciones armenias hacia Rusia, aunque existen acuerdos políticos iniciales."
+    },
     "url": "https://soyarmenio.com/dialogo-armenia-azerbaiyan-gas-lachin/",
     "lang": "es",
     "source": "soyarmenio",
@@ -10007,8 +10063,9 @@
     "image": "https://soyarmenio.com/wp-content/uploads/2025/01/gasoducto.jpg",
     "rubric": "politique",
     "date": "2026-12-09T12:29:45.000Z",
-    "checkedAt": "2026-12-09T13:30:58.562Z",
-    "stub": true
+    "checkedAt": "2026-12-10T05:30:09.940Z",
+    "hash": "d31e2162999b",
+    "lastCallAt": "2026-12-10T05:30:09.940Z"
   },
   "https://soyarmenio.com/iran-declara-no-laborable-9-diciembre/": {
     "attempts": 1,
