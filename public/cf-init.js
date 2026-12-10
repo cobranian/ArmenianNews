@@ -27,7 +27,20 @@ function sansMesure() {
   }
 }
 
-if (CONFIG_CF && !sansMesure()) {
+// Navigateur piloté (Puppeteer, Selenium, headless) : `navigator.webdriver`
+// vaut `true`. Pas de beacon, donc pas de visite comptée — voir ga-init.js.
+function navigateurPilote() {
+  try {
+    return navigator.webdriver === true
+  } catch {
+    return false
+  }
+}
+
+// sansMesure() d'abord, sans court-circuit : il enregistre `?mesure=…`.
+var EXCLU_PAR_CHOIX_CF = sansMesure()
+
+if (CONFIG_CF && !EXCLU_PAR_CHOIX_CF && !navigateurPilote()) {
   var beacon = document.createElement('script')
   beacon.defer = true
   beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js'

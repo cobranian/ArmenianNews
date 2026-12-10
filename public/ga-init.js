@@ -111,9 +111,32 @@ function sansMesure() {
   }
 }
 
-if (GA_ID && sansMesure()) {
+// LES NAVIGATEURS PILOTÉS. `navigator.webdriver` vaut `true` dans tout
+// navigateur automatisé (Puppeteer, Playwright, Selenium, Chrome headless) :
+// c'est le drapeau standard du W3C, jamais posé chez un lecteur. Ces robots
+// exécutent le JavaScript, donc GA4 les comptait comme des visites — la vague
+// « Chine, direct, 0 s d'engagement » de fin 2026. Les mieux camouflés
+// effacent le drapeau et passent quand même : ce filtre en retire une part,
+// le filtre de rapports « Pays ≠ Chine » de GA4 reste le filet.
+// Effet voulu au passage : le prérendu et les contrôles Puppeteer
+// (prerender, hydration-check, softnav-check) ne mesurent plus rien non plus.
+// Même règle dans cf-init.js.
+function navigateurPilote() {
+  try {
+    return navigator.webdriver === true
+  } catch {
+    return false
+  }
+}
+
+// sansMesure() est appelé EN PREMIER et sans court-circuit : c'est lui qui
+// enregistre `?mesure=non|oui`, même dans un navigateur piloté.
+var EXCLU_PAR_CHOIX = sansMesure()
+var EXCLU_ROBOT = navigateurPilote()
+
+if (GA_ID && (EXCLU_PAR_CHOIX || EXCLU_ROBOT)) {
   window['ga-disable-' + GA_ID] = true
-  console.info('[ga-init] mesure désactivée pour ce navigateur (?mesure=oui pour la rétablir)')
+  if (EXCLU_PAR_CHOIX) console.info('[ga-init] mesure désactivée pour ce navigateur (?mesure=oui pour la rétablir)')
 } else if (GA_ID) {
   gtag('config', GA_ID)
 } else {
