@@ -3630,7 +3630,7 @@
     "lastCallAt": "2026-12-10T18:31:49.706Z"
   },
   "https://asbarez.am/archives/514199": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/514199",
     "lang": "hy",
@@ -3639,9 +3639,11 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10115703/1210Massis1.jpg",
     "rubric": "culture",
     "date": "2026-12-10T20:06:48.000Z",
-    "checkedAt": "2026-12-10T20:31:43.607Z"
+    "checkedAt": "2026-12-10T21:30:52.219Z"
   },
   "https://asbarez.am/archives/514203": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514203",
     "lang": "hy",
     "source": "asbarez",
@@ -3649,8 +3651,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10114728/1210Paul-Ignatius.jpg",
     "rubric": "armenie",
     "date": "2026-12-10T19:47:12.000Z",
-    "checkedAt": "2026-12-10T20:31:43.607Z",
-    "stub": true
+    "checkedAt": "2026-12-10T21:30:52.219Z"
   },
   "https://asbarez.am/archives/514218": {
     "url": "https://asbarez.am/archives/514218",
@@ -3664,7 +3665,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/514225": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/514225",
     "lang": "hy",
@@ -3673,7 +3674,31 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10122308/1212AH.jpg",
     "rubric": "societe",
     "date": "2026-12-10T20:24:47.000Z",
-    "checkedAt": "2026-12-10T20:31:43.607Z"
+    "checkedAt": "2026-12-10T21:30:52.219Z"
+  },
+  "https://asbarez.com/anc-international-publishes-two-policy-papers-on-armenias-draft-constitution-and-tripp-agreements/": {
+    "url": "https://asbarez.com/anc-international-publishes-two-policy-papers-on-armenias-draft-constitution-and-tripp-agreements/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "ANC-International Publishes Two Policy Papers on Armenia’s Draft Constitution and TRIPP Agreements",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10124156/20261210-ConstitutionBrief-cover1.png",
+    "rubric": "politique",
+    "date": "2026-12-10T20:43:45.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "stub": true
+  },
+  "https://asbarez.com/armenian-prisoners-receive-letters-from-relatives-ex-artsakh-foreign-minister-says-from-jail-cell/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://asbarez.com/armenian-prisoners-receive-letters-from-relatives-ex-artsakh-foreign-minister-says-from-jail-cell/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Armenian Prisoners Receive Letters from Relatives, Ex Artsakh Foreign Minister Says from Jail Cell",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/05/14150045/DavidBabayanincourt.jpg",
+    "rubric": "societe",
+    "date": "2026-12-10T20:45:50.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "hash": "6912ca40c721"
   },
   "https://asbarez.com/ghosts-of-the-genocide-published-by-armenian-series-at-fresno-state/": {
     "url": "https://asbarez.com/ghosts-of-the-genocide-published-by-armenian-series-at-fresno-state/",
@@ -3701,6 +3726,19 @@
     "checkedAt": "2026-12-10T19:30:58.731Z",
     "hash": "5b3aca72ce26",
     "geminiAt": "2026-12-10T19:30:58.731Z"
+  },
+  "https://asbarez.com/pashinyan-walks-back-snap-election-threats/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://asbarez.com/pashinyan-walks-back-snap-election-threats/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Pashinyan Walks Back Snap Election Threats",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/06/08125953/0609End1.jpg",
+    "rubric": "politique",
+    "date": "2026-12-10T20:47:18.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "hash": "002c1cad3ac7"
   },
   "https://asbarez.com/unesco-grants-enhanced-protection-status-to-tatev-monastery-complex-in-armenia/": {
     "url": "https://asbarez.com/unesco-grants-enhanced-protection-status-to-tatev-monastery-complex-in-armenia/",
@@ -5898,6 +5936,17 @@
     "hash": "68ef1cdb2c57",
     "lastCallAt": "2026-12-10T15:31:19.760Z"
   },
+  "https://news.am/en/news/1080582": {
+    "url": "https://news.am/en/news/1080582",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Gadi Eisenkot becomes Israel’s 15th prime minister",
+    "image": "https://news.am/storage/media/26/12/11/InCjWAZTaoUelH8Q.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T20:32:08.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1080283": {
     "attempts": 1,
     "resumes": {
@@ -7929,6 +7978,19 @@
     "hash": "45f0fdb93db1",
     "geminiAt": "2026-12-10T20:31:43.607Z"
   },
+  "https://news.am/hy/news/1080578": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1080578",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Կանադան իր պատմության մեջ առաջին անգամ արտաքին հետախուզության սեփական ծառայությունը կստեղծի",
+    "image": "https://news.am/storage/media/26/05/26/mcf6hRilCmrCFzUp.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T20:53:00.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "hash": "c8f192a7d5fc"
+  },
   "https://news.am/hy/news/1080579": {
     "url": "https://news.am/hy/news/1080579",
     "lang": "hy",
@@ -7966,6 +8028,28 @@
     "checkedAt": "2026-12-10T20:31:43.607Z",
     "hash": "55342843f103",
     "geminiAt": "2026-12-10T20:31:43.607Z"
+  },
+  "https://news.am/hy/news/1080582": {
+    "url": "https://news.am/hy/news/1080582",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գադի Այզենկոտը դարձավ Իսրայելի 15-րդ վարչապետը",
+    "image": "https://news.am/storage/media/26/12/11/InCjWAZTaoUelH8Q.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T20:32:08.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1080583": {
+    "url": "https://news.am/hy/news/1080583",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Արաղչին Իրանի սահմանների անկայունությունը «կարմիր գիծ» է անվանել",
+    "image": "https://news.am/storage/media/26/12/08/GMxN8YjgVcQwusXN.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T20:47:17.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "stub": true
   },
   "https://news.am/ru/news/1080292": {
     "attempts": 1,
@@ -9772,6 +9856,19 @@
     "hash": "b73c766173e9",
     "geminiAt": "2026-12-10T20:31:43.607Z"
   },
+  "https://news.am/ru/news/1080578": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1080578",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Канада впервые в истории создаст собственную службу внешней разведки",
+    "image": "https://news.am/storage/media/26/05/26/mcf6hRilCmrCFzUp.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T20:53:00.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "hash": "93158869e9ca"
+  },
   "https://news.am/ru/news/1080579": {
     "url": "https://news.am/ru/news/1080579",
     "lang": "ru",
@@ -9809,6 +9906,28 @@
     "checkedAt": "2026-12-10T20:31:43.607Z",
     "hash": "951cfca6ea79",
     "geminiAt": "2026-12-10T20:31:43.607Z"
+  },
+  "https://news.am/ru/news/1080582": {
+    "url": "https://news.am/ru/news/1080582",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Гади Айзенкот стал 15-м премьер-министром Израиля",
+    "image": "https://news.am/storage/media/26/12/11/InCjWAZTaoUelH8Q.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T20:32:08.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1080583": {
+    "url": "https://news.am/ru/news/1080583",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Арагчи назвал нестабильность на границах Ирана «красной линией»",
+    "image": "https://news.am/storage/media/26/12/08/GMxN8YjgVcQwusXN.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T20:47:17.000Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "stub": true
   },
   "https://ru.armradio.am/2026/12/10/%d0%b0%d1%80%d0%b0%d1%80%d0%b0%d1%82-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b8-%d0%ba%d0%b5%d1%81%d1%82%d1%83%d1%82%d0%b8%d1%81-%d0%b1%d1%83%d0%b4%d1%80%d0%b8%d1%81-%d0%be%d0%b1%d1%81%d1%83/": {
     "url": "https://ru.armradio.am/2026/12/10/%d0%b0%d1%80%d0%b0%d1%80%d0%b0%d1%82-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b8-%d0%ba%d0%b5%d1%81%d1%82%d1%83%d1%82%d0%b8%d1%81-%d0%b1%d1%83%d0%b4%d1%80%d0%b8%d1%81-%d0%be%d0%b1%d1%81%d1%83/",
@@ -10777,7 +10896,7 @@
     "image": "https://sport.news.am/static/news/b/2026/12/170827.jpg",
     "rubric": "sports",
     "date": "2026-12-10T19:39:00.000Z",
-    "checkedAt": "2026-12-10T20:31:43.607Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
     "hash": "10d5c6d5f51e"
   },
   "https://sport.news.am/rus/news/170800/": {
@@ -11010,7 +11129,7 @@
     "image": "https://sport.news.am/static/news/b/2026/12/170827.jpg",
     "rubric": "sports",
     "date": "2026-12-10T19:39:00.000Z",
-    "checkedAt": "2026-12-10T20:31:43.607Z",
+    "checkedAt": "2026-12-10T21:30:52.219Z",
     "hash": "b35d99bc7efc"
   },
   "https://style.news.am/arm/news/117536/": {
