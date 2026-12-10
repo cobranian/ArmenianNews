@@ -2685,15 +2685,18 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1267873": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1267873",
     "lang": "hy",
     "source": "armenpress",
     "title": "Արտասահմանյան հյուրախաղեր, նոր ծրագրեր․ Կամերային երաժշտության ազգային կենտրոնը տոնում է գործունեության 15-ամյակը",
     "image": "https://armenpress.am/storage/images/articles/2026/12/09/rjCIG2ZSXmPPHEUgOMpiQGri7S4zeQI5LpZQvoXM.webp",
-    "rubric": "armenie",
+    "rubric": "culture",
     "date": "2026-12-09T12:14:00.000Z",
-    "checkedAt": "2026-12-09T12:20:54.605Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "690d5afd7717",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://armenpress.am/hy/article/1267874": {
     "attempts": 1,
@@ -5028,6 +5031,10 @@
     "stub": true
   },
   "https://hy.armradio.am/archives/775677": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ Ներկայացուցիչների պալատում հանրապետականները առաջարկել են երկարաձգել հետախուզական տվյալների փոխանակման ծրագիրը Ուկրաինայի հետ մինչև 2028 թվականի դեկտեմբերի 31-ը։ 2027 ֆինանսական տարվա Ազգային պաշտպանության մասին օրենքի (NDAA) համաձայնեցված տեքստը հրապարակեց հանձնաժողովի նախագահ Մայք Ռոջերսը դեկտեմբերի 9-ին։ Փաստաթղթը նախատեսում է Կոնգրեսի վերահսկողության լրացուցիչ մեխանիզմներ, պարտավորելով հետախուզական գերատեսչությունները 48 ժամվա ընթացքում ծանուցել կոմիտեներին դադարեցման կամ սահմանափակման որոշումների մասին։ Պենտագոնի ղեկավարը պետք է 90 օրվա ընթացքում, ապա յուրաքանչյուր 90 օրը մեկ զեկուցի ԱՄՆ-ի և Ռուսաստանի ներկայացուցիչների շփումների մասին։"
+    },
     "url": "https://hy.armradio.am/archives/775677",
     "lang": "hy",
     "source": "armradio",
@@ -5035,8 +5042,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3900-768x366.png",
     "rubric": "monde",
     "date": "2026-12-09T12:10:00.000Z",
-    "checkedAt": "2026-12-09T12:29:47.024Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "877ea7e450e8",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://hy.armradio.am/archives/775681": {
     "attempts": 1,
@@ -5901,6 +5909,10 @@
     "lastCallAt": "2026-12-09T14:30:41.840Z"
   },
   "https://news.am/en/news/1080193": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Iranian Deputy Foreign Minister Saeed Khatibzadeh stated Iran trusts Armenian partners 100 percent regarding the TRIPP project but does not trust the American side at all. He said the US pursues hegemonic ambitions and could use any project to establish dominance in the region. Khatibzadeh emphasized that Iran will closely monitor the situation to ensure the project remains purely economic. He noted excellent bilateral relations with Armenia and agreed that no third party should influence them."
+    },
     "url": "https://news.am/en/news/1080193",
     "lang": "en",
     "source": "newsam",
@@ -5908,8 +5920,9 @@
     "image": "https://news.am/storage/media/26/12/09/3xLvn3uKzxnTQrkn.webp",
     "rubric": "politique",
     "date": "2026-12-09T14:01:00.000Z",
-    "checkedAt": "2026-12-10T06:40:21.026Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "f961e377286e",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://news.am/en/news/1080197": {
     "attempts": 1,
@@ -5976,6 +5989,10 @@
     "lastCallAt": "2026-12-10T05:30:09.940Z"
   },
   "https://news.am/en/news/1080227": {
+    "attempts": 1,
+    "resumes": {
+      "en": "UK Secret Intelligence Service chief Blaise Metreweli stated at the 24th Doha Forum in Qatar that Russia failed to influence elections in Moldova, Armenia, and Serbia. She added that Moscow's large-scale covert interference also did not undermine Montenegro's EU integration path."
+    },
     "url": "https://news.am/en/news/1080227",
     "lang": "en",
     "source": "newsam",
@@ -5983,10 +6000,15 @@
     "image": "https://news.am/storage/media/26/12/09/haabOTw3jKkpzPRw.webp",
     "rubric": "politique",
     "date": "2026-12-09T15:25:00.000Z",
-    "checkedAt": "2026-12-10T06:40:21.026Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "2bb3c1e916cb",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://news.am/en/news/1080233": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian MFA spokesperson Maria Zakharova responded at a Wednesday press briefing to UK MI6 chief Blaise Metreweli's claim that Russia failed to sway elections in Moldova, Armenia, and Serbia. Zakharova called the statement a typical attempt to shift blame onto Russia. She stated Russia does not interfere in internal affairs, stage elections, or dictate foreign policy to other states. Zakharova emphasized Russia communicates with countries as equals based on mutual respect."
+    },
     "url": "https://news.am/en/news/1080233",
     "lang": "en",
     "source": "newsam",
@@ -5994,10 +6016,15 @@
     "image": "https://news.am/storage/media/26/06/10/hm65NC5voPsuBOSt.webp",
     "rubric": "politique",
     "date": "2026-12-09T15:35:00.000Z",
-    "checkedAt": "2026-12-10T06:40:21.026Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "9b71471485dd",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://news.am/en/news/1080264": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Council of Europe Committee of Ministers adopted the Armenia-CoE Action Plan 2027-2030, the Armenian Ministry of Foreign Affairs and International Trade reported. The plan builds on the 2023-2026 results and aims to deepen cooperation and democratic reforms aligned with European standards. Priority areas include legislative reforms with the Venice Commission, human rights protection, integration of Nagorno-Karabakh refugees, anti-corruption, decentralization, electoral processes, media freedom, and combating foreign interference and disinformation. New domains cover artificial intelligence management, personal data protection, and human rights in business, with an increased budget reflecting expanded cooperation."
+    },
     "url": "https://news.am/en/news/1080264",
     "lang": "en",
     "source": "newsam",
@@ -6005,8 +6032,9 @@
     "image": "https://news.am/storage/media/26/12/09/fbXX40jg52GFjbSq.webp",
     "rubric": "politique",
     "date": "2026-12-09T18:07:00.000Z",
-    "checkedAt": "2026-12-10T07:06:28.688Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "6bcc11bea913",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://news.am/hy/news/1079821": {
     "attempts": 2,
@@ -8868,6 +8896,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1080160": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Полиция Малатии разыскивает без вести пропавшего Размика Гаспаряна, 1949 года рождения. Об этом сообщили в пресс-службе МВД Армении. Свидетелей просят обратиться в отдел Малатии, ближайший отдел Общинной полиции или позвонить по номеру 112."
+    },
     "url": "https://news.am/ru/news/1080160",
     "lang": "ru",
     "source": "newsam",
@@ -8875,8 +8907,9 @@
     "image": "https://news.am/storage/media/26/12/09/uXeTomhqKa0EsMEi.webp",
     "rubric": "societe",
     "date": "2026-12-09T12:20:00.000Z",
-    "checkedAt": "2026-12-09T13:30:58.562Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "b7b7aad094b5",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://news.am/ru/news/1080165": {
     "url": "https://news.am/ru/news/1080165",
@@ -9732,6 +9765,10 @@
     "lastCallAt": "2026-12-09T09:30:39.128Z"
   },
   "https://ru.armradio.am/2026/12/09/%d0%b2%d0%b0%d1%81%d0%b8%d0%bb%d0%b8%d1%81-%d0%bc%d0%b0%d1%80%d0%b0%d0%b3%d0%be%d1%81-%d1%83%d0%ba%d1%80%d0%b5%d0%bf%d0%bb%d1%8f%d1%8e%d1%89%d0%b8%d0%b5%d1%81%d1%8f-%d0%be%d1%82%d0%bd%d0%be%d1%88/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Посол ЕС в Армении Василис Марагос заявил на конференции «Перекресток мира» в Ереване, что укрепляющиеся отношения Армении и ЕС способствуют миру на Южном Кавказе. Он напомнил, что на первом саммите Армения–ЕС в этом году был подписан документ о партнерстве в сфере коммуникаций и инфраструктуры. Марагос подчеркнул важность проекта «Перекресток мира» для диверсификации логистики, развития туризма и человеческих контактов. По его словам, Армения может стать региональным цифровым центром, что укрепит транспортные связи и торговлю."
+    },
     "url": "https://ru.armradio.am/2026/12/09/%d0%b2%d0%b0%d1%81%d0%b8%d0%bb%d0%b8%d1%81-%d0%bc%d0%b0%d1%80%d0%b0%d0%b3%d0%be%d1%81-%d1%83%d0%ba%d1%80%d0%b5%d0%bf%d0%bb%d1%8f%d1%8e%d1%89%d0%b8%d0%b5%d1%81%d1%8f-%d0%be%d1%82%d0%bd%d0%be%d1%88/",
     "lang": "ru",
     "source": "armradio",
@@ -9739,8 +9776,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/images-2026-12-09T153516.042.jpg",
     "rubric": "politique",
     "date": "2026-12-09T11:35:44.000Z",
-    "checkedAt": "2026-12-09T12:20:54.605Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "c7b8cd3ed84a",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://ru.armradio.am/2026/12/09/%d0%b2-telegram-%d1%81%d0%bd%d0%be%d0%b2%d0%b0-%d0%bf%d0%be%d1%8f%d0%b2%d0%b8%d0%bb%d1%81%d1%8f-%d1%84%d0%b5%d0%b9%d0%ba%d0%be%d0%b2%d1%8b%d0%b9-%d0%b0%d0%ba%d0%ba%d0%b0%d1%83%d0%bd%d1%82-%d0%be%d1%82/": {
     "attempts": 1,
@@ -9919,6 +9957,10 @@
     "lastCallAt": "2026-12-10T05:30:09.940Z"
   },
   "https://ru.armradio.am/2026/12/09/%d0%bf%d0%b0%d1%80%d0%bb%d0%b0%d0%bc%d0%b5%d0%bd%d1%82-%d1%88%d0%b2%d0%b5%d0%b9%d1%86%d0%b0%d1%80%d0%b8%d0%b8-%d0%b2%d1%8b%d0%b1%d1%80%d0%b0%d0%bb-%d0%b3%d0%bb%d0%b0%d0%b2%d1%83-%d0%bc%d0%b8%d0%b4/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Глава МИД Швейцарии Игнацио Кассис избран президентом конфедерации на 2027 год. Федеральное собрание поддержало его 155 голосами из 201 при голосовании в среду. 28 бюллетеней оказались пустыми, семь — недействительными. Результат ниже среднего за XXI век (173 голоса) и на один голос меньше, чем при его первом избрании в 2021 году."
+    },
     "url": "https://ru.armradio.am/2026/12/09/%d0%bf%d0%b0%d1%80%d0%bb%d0%b0%d0%bc%d0%b5%d0%bd%d1%82-%d1%88%d0%b2%d0%b5%d0%b9%d1%86%d0%b0%d1%80%d0%b8%d0%b8-%d0%b2%d1%8b%d0%b1%d1%80%d0%b0%d0%bb-%d0%b3%d0%bb%d0%b0%d0%b2%d1%83-%d0%bc%d0%b8%d0%b4/",
     "lang": "ru",
     "source": "armradio",
@@ -9926,8 +9968,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/20220321_zia_n306_017-pic_32ratio_900x600-900x600-73218-768x512.jpg",
     "rubric": "monde",
     "date": "2026-12-09T11:58:00.000Z",
-    "checkedAt": "2026-12-09T12:20:54.605Z",
-    "stub": true
+    "checkedAt": "2026-12-10T07:30:35.859Z",
+    "hash": "5999b2fde72d",
+    "lastCallAt": "2026-12-10T07:30:35.859Z"
   },
   "https://ru.armradio.am/2026/12/09/%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%b7%d0%b0%d1%8f%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%be-%d1%82%d0%b0%d0%ba-%d0%bd%d0%b0%d0%b7%d1%8b%d0%b2%d0%b0%d0%b5%d0%bc%d0%be%d0%bc-%d0%b7/": {
     "attempts": 1,
