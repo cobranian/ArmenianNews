@@ -3630,7 +3630,7 @@
     "lastCallAt": "2026-12-10T18:31:49.706Z"
   },
   "https://asbarez.am/archives/514199": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/514199",
     "lang": "hy",
@@ -3639,7 +3639,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10115703/1210Massis1.jpg",
     "rubric": "culture",
     "date": "2026-12-10T20:06:48.000Z",
-    "checkedAt": "2026-12-10T21:30:52.219Z"
+    "checkedAt": "2026-12-10T22:30:58.430Z"
   },
   "https://asbarez.am/archives/514203": {
     "attempts": 1,
@@ -3665,7 +3665,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/514225": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/514225",
     "lang": "hy",
@@ -3674,7 +3674,76 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10122308/1212AH.jpg",
     "rubric": "societe",
     "date": "2026-12-10T20:24:47.000Z",
-    "checkedAt": "2026-12-10T21:30:52.219Z"
+    "checkedAt": "2026-12-10T22:30:58.430Z"
+  },
+  "https://asbarez.am/archives/514231": {
+    "url": "https://asbarez.am/archives/514231",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "«Այն Ճանապարհը, Որն Ընտրել Է Հայաստանի Գործող Իշխանութիւնը, Անհամատեղելի Է Արցախ Ունենալու Հետ». Շահրամանեան",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10132619/1211Samuel.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-10T21:26:50.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514235": {
+    "url": "https://asbarez.am/archives/514235",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Պաքուի Մէջ Պահուող Հայերը Ստացած Են Իրենց Ուղղուած Նամակները. Կ’արձագանգէ Դաւիթ Բաբայեան",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10132914/1211Tavit.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-10T21:31:29.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514247": {
+    "url": "https://asbarez.am/archives/514247",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Փաշինեան Առաջնահերթ Կը Նկատէ ԵԱՏՄի Մէջ Առեւտրական Խոչընդոտներու Վերացումը",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10135433/1211nigol.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-10T21:54:53.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514252": {
+    "url": "https://asbarez.am/archives/514252",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Վարչապետը Նոր Գործարք Կ՛առաջարկէ, Ընդդիմութիւնը Դարձեալ Կը Մերժէ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10135749/1211Sahmanatroutioun-1.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-10T21:58:46.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514260": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/514260",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "«Անհամաչափ Խաղաղութիւն. Հայաստան Կը Ստանձնէ Պարտաւորութիւններ, Ատրպէյճանը՝ Ոչ Մէկ Երաշխիք. Հայ Դատի Կեդրոնական Խորհուրդ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10142244/1211TAD.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-10T22:23:53.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z"
+  },
+  "https://asbarez.com/american-ownership-in-english-football-investment-and-opportunity-or-a-threat-to-the-game/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://asbarez.com/american-ownership-in-english-football-investment-and-opportunity-or-a-threat-to-the-game/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "American Ownership in English Football: Investment and Opportunity, or a Threat to the Game?",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10133157/premier-league-american-investors.png",
+    "rubric": "opinion",
+    "date": "2026-12-10T21:37:21.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "hash": "a67247ebf355"
   },
   "https://asbarez.com/anc-international-publishes-two-policy-papers-on-armenias-draft-constitution-and-tripp-agreements/": {
     "url": "https://asbarez.com/anc-international-publishes-two-policy-papers-on-armenias-draft-constitution-and-tripp-agreements/",
@@ -3697,7 +3766,7 @@
     "image": "https://media.asbarez.com/wp-content/uploads/2026/05/14150045/DavidBabayanincourt.jpg",
     "rubric": "societe",
     "date": "2026-12-10T20:45:50.000Z",
-    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
     "hash": "6912ca40c721"
   },
   "https://asbarez.com/ghosts-of-the-genocide-published-by-armenian-series-at-fresno-state/": {
@@ -3737,8 +3806,21 @@
     "image": "https://media.asbarez.com/wp-content/uploads/2026/06/08125953/0609End1.jpg",
     "rubric": "politique",
     "date": "2026-12-10T20:47:18.000Z",
-    "checkedAt": "2026-12-10T21:30:52.219Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
     "hash": "002c1cad3ac7"
+  },
+  "https://asbarez.com/twenty-years-after-hrant-dinks-assassination-scholars-and-journalists-gather-in-los-angeles-to-examine-his-legacy/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://asbarez.com/twenty-years-after-hrant-dinks-assassination-scholars-and-journalists-gather-in-los-angeles-to-examine-his-legacy/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Twenty Years After Hrant Dink’s Assassination, Scholars and Journalists Gather in Los Angeles to Examine His Legacy",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10141346/Hrant-Dink-Funeral.jpg",
+    "rubric": "diaspora",
+    "date": "2026-12-10T22:15:41.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "hash": "945a5b5150d6"
   },
   "https://asbarez.com/unesco-grants-enhanced-protection-status-to-tatev-monastery-complex-in-armenia/": {
     "url": "https://asbarez.com/unesco-grants-enhanced-protection-status-to-tatev-monastery-complex-in-armenia/",
@@ -8051,6 +8133,19 @@
     "checkedAt": "2026-12-10T21:30:52.219Z",
     "stub": true
   },
+  "https://news.am/hy/news/1080585": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1080585",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Եվրամիության առաջնորդները շնորհավորել են Այզենկոտին Իսրայելի վարչապետ ընտրվելու կապակցությամբ",
+    "image": "https://news.am/storage/media/26/11/04/zbv33QjrEi70lnXc.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T21:33:46.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "hash": "4d03b3cef0e1"
+  },
   "https://news.am/ru/news/1080292": {
     "attempts": 1,
     "resumes": {
@@ -9929,6 +10024,19 @@
     "checkedAt": "2026-12-10T21:30:52.219Z",
     "stub": true
   },
+  "https://news.am/ru/news/1080585": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1080585",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Лидеры Евросоюза поздравили Айзенкота с избранием премьером Израиля",
+    "image": "https://news.am/storage/media/26/11/04/zbv33QjrEi70lnXc.webp",
+    "rubric": "politique",
+    "date": "2026-12-10T21:33:46.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "hash": "ca41f2b6c15c"
+  },
   "https://ru.armradio.am/2026/12/10/%d0%b0%d1%80%d0%b0%d1%80%d0%b0%d1%82-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b8-%d0%ba%d0%b5%d1%81%d1%82%d1%83%d1%82%d0%b8%d1%81-%d0%b1%d1%83%d0%b4%d1%80%d0%b8%d1%81-%d0%be%d0%b1%d1%81%d1%83/": {
     "url": "https://ru.armradio.am/2026/12/10/%d0%b0%d1%80%d0%b0%d1%80%d0%b0%d1%82-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b8-%d0%ba%d0%b5%d1%81%d1%82%d1%83%d1%82%d0%b8%d1%81-%d0%b1%d1%83%d0%b4%d1%80%d0%b8%d1%81-%d0%be%d0%b1%d1%81%d1%83/",
     "lang": "ru",
@@ -10720,6 +10828,30 @@
     "checkedAt": "2026-12-10T20:31:43.607Z",
     "stub": true
   },
+  "https://sport.news.am/arm/news/170832/": {
+    "url": "https://sport.news.am/arm/news/170832/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԵԼ․ «Միլանի» եւ «Յուվենտուսի» հաղթանակները, օրվա բոլոր արդյունքները (տեսանյութ)",
+    "image": "https://sport.news.am/static/news/b/2026/12/170832.jpg",
+    "rubric": "sports",
+    "date": "2026-12-10T22:00:00.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "stub": true
+  },
+  "https://sport.news.am/arm/news/170833/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/170833/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Կոնֆերենցիաների լիգա․ Օրվա բոլոր արդյունքները",
+    "image": "https://sport.news.am/static/news/b/2026/12/170833.jpg",
+    "rubric": "sports",
+    "date": "2026-12-10T22:06:00.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "hash": "de0d2e374c8b"
+  },
   "https://sport.news.am/eng/news/170800/": {
     "attempts": 1,
     "resumes": {
@@ -10898,6 +11030,19 @@
     "date": "2026-12-10T19:39:00.000Z",
     "checkedAt": "2026-12-10T21:30:52.219Z",
     "hash": "10d5c6d5f51e"
+  },
+  "https://sport.news.am/eng/news/170832/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/eng/news/170832/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Europa League: Victories for Milan and Juventus, results of the day (video)",
+    "image": "https://sport.news.am/static/news/b/2026/12/170832.jpg",
+    "rubric": "sports",
+    "date": "2026-12-10T22:00:00.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "hash": "705b35209e1c"
   },
   "https://sport.news.am/rus/news/170800/": {
     "attempts": 1,
@@ -11131,6 +11276,30 @@
     "date": "2026-12-10T19:39:00.000Z",
     "checkedAt": "2026-12-10T21:30:52.219Z",
     "hash": "b35d99bc7efc"
+  },
+  "https://sport.news.am/rus/news/170832/": {
+    "url": "https://sport.news.am/rus/news/170832/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "ЛЕ: Победы «Милана» и «Ювентуса», все результаты дня (видео)",
+    "image": "https://sport.news.am/static/news/b/2026/12/170832.jpg",
+    "rubric": "sports",
+    "date": "2026-12-10T22:00:00.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "stub": true
+  },
+  "https://sport.news.am/rus/news/170833/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://sport.news.am/rus/news/170833/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Лига конференций: Все результаты дня",
+    "image": "https://sport.news.am/static/news/b/2026/12/170833.jpg",
+    "rubric": "sports",
+    "date": "2026-12-10T22:06:00.000Z",
+    "checkedAt": "2026-12-10T22:30:58.430Z",
+    "hash": "76d9da06f968"
   },
   "https://style.news.am/arm/news/117536/": {
     "attempts": 1,
