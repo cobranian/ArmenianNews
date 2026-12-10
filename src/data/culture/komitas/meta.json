@@ -41,6 +41,17 @@
   ],
   "candidates": [
     {
+      "file": "File:Komitas.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Komitas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 549,
+      "height": 716,
+      "mime": "image/jpeg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Komitas.jpg"
+    },
+    {
       "file": "File:The Soviet Union 1969 CPA 3799 stamp (Komitas and Rural Scene).jpg",
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/The_Soviet_Union_1969_CPA_3799_stamp_%28Komitas_and_Rural_Scene%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "width": 1709,
@@ -61,6 +72,78 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Komitas_sculpture_in_Komitas_park,_Yerevan_(1).jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Komitas.jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Komitas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 549,
+    "height": 716,
+    "mime": "image/jpeg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Komitas.jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0.002,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Կոմիտաս (Սողոմոն Գևորգի Սողոմոնյան) - Komitas (Soghomon Soghomonyan), 1909.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%D4%BF%D5%B8%D5%B4%D5%AB%D5%BF%D5%A1%D5%BD_%28%D5%8D%D5%B8%D5%B2%D5%B8%D5%B4%D5%B8%D5%B6_%D4%B3%D6%87%D5%B8%D6%80%D5%A3%D5%AB_%D5%8D%D5%B8%D5%B2%D5%B8%D5%B4%D5%B8%D5%B6%D5%B5%D5%A1%D5%B6%29_-_Komitas_%28Soghomon_Soghomonyan%29%2C_1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 576,
+      "height": 900,
+      "mime": "image/jpeg",
+      "author": "I. Melikyan",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D4%BF%D5%B8%D5%B4%D5%AB%D5%BF%D5%A1%D5%BD_(%D5%8D%D5%B8%D5%B2%D5%B8%D5%B4%D5%B8%D5%B6_%D4%B3%D6%87%D5%B8%D6%80%D5%A3%D5%AB_%D5%8D%D5%B8%D5%B2%D5%B8%D5%B4%D5%B8%D5%B6%D5%B5%D5%A1%D5%B6)_-_Komitas_(Soghomon_Soghomonyan),_1909.jpg"
+    },
+    {
+      "file": "File:Komitas01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Komitas01.jpg/1920px-Komitas01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2362,
+      "height": 3720,
+      "mime": "image/jpeg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Komitas01.jpg"
+    },
+    {
+      "file": "File:Komitas and students (1904).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Komitas_and_students_%281904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1265,
+      "height": 924,
+      "mime": "image/jpeg",
+      "author": "Unknown photographer",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Komitas_and_students_(1904).jpg"
+    },
+    {
+      "file": "File:Կոմիտասը Ստամբուլի իր բնակարանում - Komitas in his Pangaltı Apartment in Istanbul (1913-1914).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%D4%BF%D5%B8%D5%B4%D5%AB%D5%BF%D5%A1%D5%BD%D5%A8_%D5%8D%D5%BF%D5%A1%D5%B4%D5%A2%D5%B8%D6%82%D5%AC%D5%AB_%D5%AB%D6%80_%D5%A2%D5%B6%D5%A1%D5%AF%D5%A1%D6%80%D5%A1%D5%B6%D5%B8%D6%82%D5%B4_-_Komitas_in_his_Pangalt%C4%B1_Apartment_in_Istanbul_%281913-1914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1278,
+      "height": 1600,
+      "mime": "image/jpeg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D4%BF%D5%B8%D5%B4%D5%AB%D5%BF%D5%A1%D5%BD%D5%A8_%D5%8D%D5%BF%D5%A1%D5%B4%D5%A2%D5%B8%D6%82%D5%AC%D5%AB_%D5%AB%D6%80_%D5%A2%D5%B6%D5%A1%D5%AF%D5%A1%D6%80%D5%A1%D5%B6%D5%B8%D6%82%D5%B4_-_Komitas_in_his_Pangalt%C4%B1_Apartment_in_Istanbul_(1913-1914).jpg"
+    },
+    {
+      "file": "File:Komitas 1902.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Komitas_1902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 389,
+      "height": 458,
+      "mime": "image/jpeg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Komitas_1902.jpg"
     },
     {
       "file": "File:Statue of Komitas Vardapet (fragment).jpg",
@@ -73,20 +156,5 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Komitas_Vardapet_(fragment).jpg"
     }
-  ],
-  "imageChoice": 0,
-  "image": {
-    "file": "File:The Soviet Union 1969 CPA 3799 stamp (Komitas and Rural Scene).jpg",
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/The_Soviet_Union_1969_CPA_3799_stamp_%28Komitas_and_Rural_Scene%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "width": 1200,
-    "height": 868,
-    "mime": "image/jpeg",
-    "author": "USSR Post",
-    "license": "Public domain",
-    "licenseUrl": null,
-    "commonsUrl": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3799_stamp_(Komitas_and_Rural_Scene).jpg"
-  },
-  "agendaEvent": null,
-  "overlap": 0.002,
-  "model": "gemini-flash-latest"
+  ]
 }
