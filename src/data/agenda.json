@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:25:07.886Z",
+  "generatedAt": "2026-12-11T01:23:41.468Z",
   "switzerland": [
     {
       "title": "Gor Sujyan - One Man Band",
@@ -1137,7 +1137,8 @@
         "de",
         "it",
         "en",
-        "es"
+        "es",
+        "ru"
       ]
     },
     {
@@ -1253,7 +1254,14 @@
       "rawDate": "DÉC 13 13:00",
       "image": "https://armenopole.com/images/events/la-cuisine-des-armeniens-a-nice.jpg?v=156656",
       "country": "france",
-      "resumeLangs": []
+      "resumeLangs": [
+        "fr",
+        "de",
+        "it",
+        "en",
+        "es",
+        "ru"
+      ]
     },
     {
       "title": "Kermesse 2026 - Tradizionale Pranzo Armeno",
@@ -3038,6 +3046,7 @@
         "it",
         "en",
         "es",
+        "hy",
         "ru"
       ]
     },
