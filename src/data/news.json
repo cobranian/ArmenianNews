@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:23:36.050Z",
+  "generatedAt": "2026-12-11T14:23:35.214Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -86,16 +86,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Elsa.jpg.avif?itok=5cue4Rqx"
         },
         {
-          "title": "Faire converger les énergies pour relever les défis environnementaux",
-          "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
-          "date": "2026-12-08T15:58:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_3.png.avif?itok=_3B5MO9H"
-        },
-        {
           "title": "Anna, 9 ans au moment du séisme: «Ce jour-là, j’ai perdu mon enfance»",
           "url": "https://courrier.am/anna-9-ans-au-moment-du-seisme-ce-jour-la-jai-perdu-mon-enfance",
           "date": "2026-12-08T15:58:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261204_073204467.RAW-01.COVER_.jpg.avif?itok=_4X8tx-j"
+        },
+        {
+          "title": "Faire converger les énergies pour relever les défis environnementaux",
+          "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
+          "date": "2026-12-08T15:58:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_3.png.avif?itok=_3B5MO9H"
         },
         {
           "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction",
@@ -144,6 +144,12 @@
     {
       "sectionKey": "economie",
       "articles": [
+        {
+          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
+          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
+          "date": null,
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
         {
           "title": "Le dram arménien atteint un niveau historique face à l’euro",
           "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
@@ -197,12 +203,6 @@
           "url": "https://courrier.am/l-armenie-va-contracter-un-emprunt-de-80-millions-d-euros-aupres-du-fonds-de-l-opep",
           "date": "2026-09-04T04:42:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/imported/df587b09cae8d8ac.jpeg.avif?itok=lH5aNZGx"
-        },
-        {
-          "title": "L’UE approuve la libéralisation des échanges commerciaux avec l’Arménie",
-          "url": "https://courrier.am/l-ue-approuve-la-liberalisation-des-echanges-commerciaux-avec-l-armenie",
-          "date": "2026-09-02T11:55:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/imported/drapeau-europeen.jpg.avif?itok=h9KCjeNA"
         }
       ]
     },
@@ -433,16 +433,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
-          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
-          "date": "2026-11-12T06:46:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
-        },
-        {
           "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
           "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
           "date": "2026-11-12T07:03:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
+        },
+        {
+          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
+          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
+          "date": "2026-11-12T06:46:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -1075,6 +1075,20 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Երկու գործարք՝ երկու մերժում․ հաջորդ կանգառը կարող է լինել 2031-ը",
+            "url": "https://hy.armradio.am/archives/776207",
+            "date": "2026-12-11T14:19:01.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/10/MHM0166980-768x502.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "Քայլ դեպի Եվրոպա․ արդարադատությունից մինչև մարդու իրավունքներ ու ազատ ընտրություններ",
+            "url": "https://hy.armradio.am/archives/776214",
+            "date": "2026-12-11T14:06:10.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/01/Armenia-EU-flags.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "TRIPP նախագծի իրականացումը շոշափելի գործնական օգուտ կբերի տարածաշրջանի՝ առանց բացառության բոլոր պետություններին․ վարչապետ",
             "url": "https://hy.armradio.am/archives/776181",
             "date": "2026-12-11T12:29:34.000Z",
@@ -1129,20 +1143,6 @@
             "date": "2026-12-10T11:34:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/Gemini_Generated_Image_32adza32adza32ad-768x432.jpeg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Արարատ Միրզոյանը կմեկնի Լիտվա",
-            "url": "https://hy.armradio.am/archives/775907",
-            "date": "2026-12-10T10:33:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/936488132_1806890968109347_3361957588270143248_n-768x512.jpg",
-            "category": "Քաղաքական"
-          },
-          {
-            "title": "Նիկոլ Փաշինյանը երկօրյա աշխատանքային այցով մեկնել է ՌԴ",
-            "url": "https://hy.armradio.am/archives/775905",
-            "date": "2026-12-10T10:14:30.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/09/nikol-pashinyan-1536x1024-1-768x512.jpg",
-            "category": "Քաղաքական"
           }
         ]
       },
@@ -1225,6 +1225,13 @@
         "categoryKey": "economics",
         "articles": [
           {
+            "title": "Անմշակ հողեր, կլիմայական ռիսկեր և ներդրումներ․ հրապարակվել է ՀԲ նոր զեկույցը",
+            "url": "https://hy.armradio.am/archives/776205",
+            "date": "2026-12-11T14:02:05.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2021/04/gyuxatntesutyun-768x493.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Ավելի բարձր շեմ ու խիստ վերահսկողություն. նոր կանոններ միկրոբիզնեսի համար",
             "url": "https://hy.armradio.am/archives/775970",
             "date": "2026-12-10T13:31:56.000Z",
@@ -1286,13 +1293,6 @@
             "date": "2026-12-05T14:07:14.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-3988.png",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Մոդուլայի՞ն, թե՞ ավանդական. ի՞նչ հզորության ատոմակայան է պետք Հայաստանին",
-            "url": "https://hy.armradio.am/archives/774892",
-            "date": "2026-12-05T11:45:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/c82dd529e94d2e2648e32342ce0cad3f-768x480.jpg",
-            "category": "Ռեպորտաժներ"
           }
         ]
       },
@@ -1375,6 +1375,27 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Գումարը դրամապանակո՞ւմ, թե՞ հեռախոսում․ եվրոն կարող է նաև թվային համարժեք ունենալ",
+            "url": "https://hy.armradio.am/archives/776209",
+            "date": "2026-12-11T14:15:40.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/euro-digital.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "Աշխարհի միակ երկիրը, որտեղ աղջիկներին պաշտոնապես արգելված է սովորել",
+            "url": "https://hy.armradio.am/archives/776211",
+            "date": "2026-12-11T14:11:07.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/afghan-girls-generic-Reuters1615313270-0-640x480-1.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "Կիևի կենտրոնում մեքենայի պայթյունը որակվել է որպես ահաբեկչություն․ կա չորս զոհ",
+            "url": "https://hy.armradio.am/archives/776192",
+            "date": "2026-12-11T13:25:45.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/terakt-AP-768x434.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "ԱՄՆ-ում 11-ամյա աղջիկը հանգիստ անցել է պումայի կողքով՝ մտքերով տարված",
             "url": "https://hy.armradio.am/archives/776133",
             "date": "2026-12-11T08:18:22.000Z",
@@ -1422,33 +1443,19 @@
             "date": "2026-12-10T05:59:19.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/e99bf8d0-f3fb-11f1-a443-271e54337b63.jpg-768x432.webp",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Ուկրաինան, ԱՄՆ-ն և Եվրոպան քննարկել են Ռուսաստանի հետ խաղաղ բանակցությունների առաջմղման հարցը",
-            "url": "https://hy.armradio.am/archives/775789",
-            "date": "2026-12-10T05:24:32.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/afp_6b19f1141651-1796862228-768x512.webp",
-            "category": "Միջազգային"
-          },
-          {
-            "title": "Nvidia-ի ղեկավար Ջենսեն Հուանգի աշխատավարձը կարող է կրճատվել մինչև տարեկան 1 դոլար",
-            "url": "https://hy.armradio.am/archives/775784",
-            "date": "2026-12-10T05:03:57.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/c86ce910-f439-11f1-a177-cdd300155b36.png-768x432.webp",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Վաշինգտոնը տեսանելի ապագայում անփոփոխ կթողնի Իրանի նկատմամբ որդեգրած կուրսը․ Ռուբիո",
-            "url": "https://hy.armradio.am/archives/775768",
-            "date": "2026-12-09T18:46:36.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/1764748209029870_1aYOU5uz-768x512.jpg",
-            "category": "Կարևոր"
           }
         ]
       },
       {
         "categoryKey": "culture",
         "articles": [
+          {
+            "title": "72 տարեկանում կյանքից հեռացել է ՀՀ վաստակավոր նկարիչ, քանդակագործ Ալբերտ Վարդանյանը",
+            "url": "https://hy.armradio.am/archives/776195",
+            "date": "2026-12-11T13:35:06.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/fdyhfhfgh-1796993187359-770x_-768x515.jpg",
+            "category": "Մշակույթ"
+          },
           {
             "title": "Մահացել է Դոն Մաքլինը՝ «American Pie» երգի հեղինակը",
             "url": "https://hy.armradio.am/archives/776129",
@@ -1510,13 +1517,6 @@
             "url": "https://hy.armradio.am/archives/774816",
             "date": "2026-12-04T16:44:54.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-3986-768x431.png",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Հայաստանի պետական սիմֆոնիկ նվագախմբի ու Անդրեա Բոչելլիի համատեղ համերգն Աբու Դաբիում կայացել է լեփ-լեցուն դահլիճում",
-            "url": "https://hy.armradio.am/archives/774521",
-            "date": "2026-12-03T11:56:16.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/1-768x512.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -1602,6 +1602,20 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Роберт Кочарян должен публично извиниться перед Аленом Симоняном и выплатить около 1 миллиона драмов по решению суда",
+            "url": "https://ru.armradio.am/2026/12/11/%d1%80%d0%be%d0%b1%d0%b5%d1%80%d1%82-%d0%ba%d0%be%d1%87%d0%b0%d1%80%d1%8f%d0%bd-%d0%b4%d0%be%d0%bb%d0%b6%d0%b5%d0%bd-%d0%bf%d1%83%d0%b1%d0%bb%d0%b8%d1%87%d0%bd%d0%be-%d0%b8%d0%b7%d0%b2%d0%b8%d0%bd/",
+            "date": "2026-12-11T13:42:00.000Z",
+            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/robert-qocharyan.jpg",
+            "category": "Главная"
+          },
+          {
+            "title": "Премьер-министр Армении вместе с главами правительств стран-участниц СНГ посетил кинопарк “Москино”",
+            "url": "https://ru.armradio.am/2026/12/11/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b2%d0%bc%d0%b5%d1%81%d1%82%d0%b5-%d1%81-%d0%b3%d0%bb%d0%b0%d0%b2/",
+            "date": "2026-12-11T13:21:00.000Z",
+            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/yCHvmopUMnVM3wk2aHQ4j4Jz3x4F9DUwkuNVf08X-768x512.jpg",
+            "category": "Главная"
+          },
+          {
             "title": "Послы Франции в Армении, Грузии и Азербайджане встретились в Тбилиси",
             "url": "https://ru.armradio.am/2026/12/11/%d0%bf%d0%be%d1%81%d0%bb%d1%8b-%d1%84%d1%80%d0%b0%d0%bd%d1%86%d0%b8%d0%b8-%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d0%b8-%d0%b8-%d0%b0%d0%b7%d0%b5%d1%80%d0%b1/",
             "date": "2026-12-11T12:55:33.000Z",
@@ -1655,20 +1669,6 @@
             "url": "https://ru.armradio.am/2026/12/11/%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%b5%d0%b0%d1%8d%d1%81-%d0%b4%d0%be%d0%bb%d0%b6%d0%b5%d0%bd-%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%b0%d1%82%d1%8c%d1%81%d1%8f-%d0%bf%d1%80%d0%be%d1%81%d1%82/",
             "date": "2026-12-11T05:59:00.000Z",
             "image": "https://ru.armradio.am/wp-content/uploads/2026/12/72314-768x512.webp",
-            "category": "Главная"
-          },
-          {
-            "title": "Арарат Мирзоян и Кестутис Будрис обсудили перспективы углубления стратегического партнерства между Арменией и Литвой",
-            "url": "https://ru.armradio.am/2026/12/10/%d0%b0%d1%80%d0%b0%d1%80%d0%b0%d1%82-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b8-%d0%ba%d0%b5%d1%81%d1%82%d1%83%d1%82%d0%b8%d1%81-%d0%b1%d1%83%d0%b4%d1%80%d0%b8%d1%81-%d0%be%d0%b1%d1%81%d1%83/",
-            "date": "2026-12-10T14:48:00.000Z",
-            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/aUyRuQzlKCnBU3uC-768x545.webp",
-            "category": "Главная"
-          },
-          {
-            "title": "Состоялся очередной раунд политических консультаций между внешнеполитическими ведомствами Армении и Иордании",
-            "url": "https://ru.armradio.am/2026/12/10/%d1%81%d0%be%d1%81%d1%82%d0%be%d1%8f%d0%bb%d1%81%d1%8f-%d0%be%d1%87%d0%b5%d1%80%d0%b5%d0%b4%d0%bd%d0%be%d0%b9-%d1%80%d0%b0%d1%83%d0%bd%d0%b4-%d0%bf%d0%be%d0%bb%d0%b8%d1%82%d0%b8%d1%87%d0%b5%d1%81/",
-            "date": "2026-12-10T14:26:00.000Z",
-            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/pztahChsARLdQAVr-768x512.webp",
             "category": "Главная"
           }
         ]
@@ -1752,6 +1752,13 @@
         "categoryKey": "economics",
         "articles": [
           {
+            "title": "Подсовет по развитию МСП дал отрицательное заключение по проекту новой системы сбора и переработки отходов",
+            "url": "https://ru.armradio.am/2026/12/11/%d0%bf%d0%be%d0%b4%d1%81%d0%be%d0%b2%d0%b5%d1%82-%d0%bf%d0%be-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8e-%d0%bc%d1%81%d0%bf-%d0%b4%d0%b0%d0%bb-%d0%be%d1%82%d1%80%d0%b8%d1%86%d0%b0%d1%82%d0%b5/",
+            "date": "2026-12-11T14:01:43.000Z",
+            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/0g1uvT5aEsy9gcFy-768x600.webp",
+            "category": "Главная"
+          },
+          {
             "title": "Дилижан вошел в число 100 лучших историй устойчивого туризма в мире",
             "url": "https://ru.armradio.am/2026/12/11/%d0%b4%d0%b8%d0%bb%d0%b8%d0%b6%d0%b0%d0%bd-%d0%b2%d0%be%d1%88%d0%b5%d0%bb-%d0%b2-%d1%87%d0%b8%d1%81%d0%bb%d0%be-100-%d0%bb%d1%83%d1%87%d1%88%d0%b8%d1%85-%d0%b8%d1%81%d1%82%d0%be%d1%80%d0%b8%d0%b9/",
             "date": "2026-12-11T09:43:00.000Z",
@@ -1812,13 +1819,6 @@
             "url": "https://ru.armradio.am/2026/12/08/%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%b8%d0%b5-%d0%b6%d0%b5%d0%bb%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5-%d0%b4%d0%be%d1%80%d0%be%d0%b3%d0%b8-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%b8/",
             "date": "2026-12-08T09:35:00.000Z",
             "image": "https://ru.armradio.am/wp-content/uploads/2026/12/KMO_207746_00050_1_t249_095415-768x533.webp",
-            "category": "Главная"
-          },
-          {
-            "title": "Геворг Папоян: в ноябре мы установили два рекорда в туристическом секторе",
-            "url": "https://ru.armradio.am/2026/12/07/%d0%b3%d0%b5%d0%b2%d0%be%d1%80%d0%b3-%d0%bf%d0%b0%d0%bf%d0%be%d1%8f%d0%bd-%d0%b2-%d0%bd%d0%be%d1%8f%d0%b1%d1%80%d0%b5-%d0%bc%d1%8b-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%b8%d0%bb%d0%b8-%d0%b4/",
-            "date": "2026-12-07T11:15:00.000Z",
-            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/927508421_2084633742329419_5098722041995091122_n-768x634.jpg",
             "category": "Главная"
           }
         ]
@@ -3714,6 +3714,30 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "State Protection Service holds second round of voluntary assessments for pay supplements in 2026",
+            "url": "https://armenpress.am/en/article/1268132",
+            "date": "2026-12-11T14:02:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/BrCEgLqpeIdP7weSvXjWXwDbIJZTXZKqDUx4G7Fr.webp"
+          },
+          {
+            "title": "Armenian parliament passes package of bills tightening rules on transporting children by car",
+            "url": "https://armenpress.am/en/article/1268129",
+            "date": "2026-12-11T13:58:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/04/L7PTjJ7KgHaTdCi2sOZMiW8p99jQS2aOvQGL4QvY.webp"
+          },
+          {
+            "title": "World Bank forecasts 5.6% economic growth for Armenia in 2026",
+            "url": "https://armenpress.am/en/article/1268127",
+            "date": "2026-12-11T13:51:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/awTFYtSEIJKWUMBPYu9TLaTFaUu7UiBrwOjjQLsr.webp"
+          },
+          {
+            "title": "Former Nagorno-Karabakh interior minister repays AMD 208.125 million, the full value of allegedly embezzled property",
+            "url": "https://armenpress.am/en/article/1268126",
+            "date": "2026-12-11T13:35:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/Rhr0Ks8s3V2TiUHqYJUNAKuvPSyvmQxrGRxEMK3I.webp"
+          },
+          {
             "title": "Parliament adopts bill closing genuine-remorse loophole in domestic violence legislation",
             "url": "https://armenpress.am/en/article/1268119",
             "date": "2026-12-11T12:53:00.000Z",
@@ -3748,36 +3772,18 @@
             "url": "https://armenpress.am/en/article/1268095",
             "date": "2026-12-11T11:09:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/qgcTtW08GKUbfTQ5Ids8E2klokzulsqcmAn2o9Ey.webp"
-          },
-          {
-            "title": "FM lauds Lithuania’s support for Armenia’s EU path",
-            "url": "https://armenpress.am/en/article/1268090",
-            "date": "2026-12-11T10:41:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/vJpjELFgQFwlToREhWXIDDtRR37EwbiqNHDjMdbO.webp"
-          },
-          {
-            "title": "Justice Ministry says feedback process on draft new Constitution is still ongoing",
-            "url": "https://armenpress.am/en/article/1268085",
-            "date": "2026-12-11T10:26:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/TndWtDVm5SGTgdPkR9DPPUM0JgAMtvH6Gx77dFCH.webp"
-          },
-          {
-            "title": "Lithuania reaffirms support for Armenia’s European path",
-            "url": "https://armenpress.am/en/article/1268086",
-            "date": "2026-12-11T10:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/W2TKzFbsjIwkI0tIdXo1wgUHFmMX4sSs2nbKQcIP.webp"
-          },
-          {
-            "title": "MPs debate bill on mandatory registration of mobile phone IMEI codes",
-            "url": "https://armenpress.am/en/article/1268080",
-            "date": "2026-12-11T09:39:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/3Xmf4tKnhmd2zXSMqS4RM3z7CzelKREfEB1JzfNZ.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "World Bank forecasts 5.6% economic growth for Armenia in 2026",
+            "url": "https://armenpress.am/en/article/1268127",
+            "date": "2026-12-11T13:51:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/awTFYtSEIJKWUMBPYu9TLaTFaUu7UiBrwOjjQLsr.webp"
+          },
           {
             "title": "Central Bank of Armenia: exchange rates and prices of precious metals - 11-12-26",
             "url": "https://armenpress.am/en/article/1268124",
@@ -3831,12 +3837,6 @@
             "url": "https://armenpress.am/en/article/1268008",
             "date": "2026-12-10T13:10:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/08/hnsPB37Pf9Q7PGoH5zMAIKIa3qC6bLzLXUdSJFID.webp"
-          },
-          {
-            "title": "Asian Stocks up - 10-12-26",
-            "url": "https://armenpress.am/en/article/1268007",
-            "date": "2026-12-10T13:08:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/25/s9Bx5J4WtaxLYuEpwLEs6DS6S1d6c8wcS4lCqETK.webp"
           }
         ]
       },
@@ -4191,6 +4191,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "ԱԺ-ն առաջին ընթերցմամբ ընդունել է Արամ Վարդևանյանի հեղինակած նախագիծը",
+            "url": "https://armenpress.am/hy/article/1268135",
+            "date": "2026-12-11T14:20:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/WhENqX7m7g9sf3aRfLTaIG5If0CajqPaZznbptMK.webp"
+          },
+          {
+            "title": "Ինքնավար էներգաարտադրողների և միկրոէներգաարտադրողների արտադրող կայանների միացման գործընթացը շարունակվում է․ ՀԾԿՀ",
+            "url": "https://armenpress.am/hy/article/1268133",
+            "date": "2026-12-11T14:13:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/WPsvp8R2XplhhXpQ3hWkV2qlKMQP2o1GpCV1ky2k.webp"
+          },
+          {
+            "title": "ՀՀ ՊՊԾ-ում անցկացվում է հավելավճար հաշվարկելու նպատակով իրականացվող կամավոր ատեստավորման 2026 թվականի երկրորդ գործընթացը",
+            "url": "https://armenpress.am/hy/article/1268132",
+            "date": "2026-12-11T13:55:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/BrCEgLqpeIdP7weSvXjWXwDbIJZTXZKqDUx4G7Fr.webp"
+          },
+          {
             "title": "ԱԺ-ն ամբողջությամբ ընդունեց երեխաների փոխադրման կանոնների խստացման մասին նախագիծը",
             "url": "https://armenpress.am/hy/article/1268129",
             "date": "2026-12-11T13:20:00.000Z",
@@ -4200,7 +4218,7 @@
             "title": "Համաշխարհային բանկը Հայաստանում 2026 թվականի համար կանխատեսում է 5.6 տոկոս տնտեսական աճ",
             "url": "https://armenpress.am/hy/article/1268127",
             "date": "2026-12-11T13:10:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/gYDF4JdEGzbE7qDi6S7CUbCqQWBkKEQm2mP7gydi.webp"
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/awTFYtSEIJKWUMBPYu9TLaTFaUu7UiBrwOjjQLsr.webp"
           },
           {
             "title": "ԼՂ ներքին գործերի նախկին նախարարն ամբողջությամբ վերականգնել է հափշտակված գույքի արժեքը` 208 միլիոն 125 հազար դրամը",
@@ -4231,24 +4249,6 @@
             "url": "https://armenpress.am/hy/article/1268108",
             "date": "2026-12-11T11:50:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/dMvZ5SiiKHXs3gnJskCq2C21SdEOzuXo2GN8JCiB.webp"
-          },
-          {
-            "title": "ՀՀ ՄԻՊ ներկայացուցիչն ընդունել է Ռուս-հայկական համալսարանի ուսանողներին",
-            "url": "https://armenpress.am/hy/article/1268107",
-            "date": "2026-12-11T11:45:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/encDA5BBeGZcDcXlEATex4RGt3J4pdo0x5Kbs8sy.webp"
-          },
-          {
-            "title": "Հայաստանի և ԱՊՀ երկրների առևտրաշրջանառությունը 10 ամսում կազմել է շուրջ 5 միլիարդ դոլար",
-            "url": "https://armenpress.am/hy/article/1268105",
-            "date": "2026-12-11T11:43:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/r2yXbBaEsFE5uRLSnsAKcja5lidLFrZhIavDhhkQ.webp"
-          },
-          {
-            "title": "Դատախազությունը միջնորդել է վերանայել Դավիթ Համբարձումյանի նկատմամբ համաներում կիրառելու մասին «Արմավիր» ՔԿՀ պետի որոշումը",
-            "url": "https://armenpress.am/hy/article/1268103",
-            "date": "2026-12-11T11:39:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/PIssiPdWLZ20pWH6EEygQjmFGfgZqkRB7UctTtmh.webp"
           }
         ]
       },
@@ -4256,10 +4256,16 @@
         "categoryKey": "economy",
         "articles": [
           {
+            "title": "Ինքնավար էներգաարտադրողների և միկրոէներգաարտադրողների արտադրող կայանների միացման գործընթացը շարունակվում է․ ՀԾԿՀ",
+            "url": "https://armenpress.am/hy/article/1268133",
+            "date": "2026-12-11T14:13:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/WPsvp8R2XplhhXpQ3hWkV2qlKMQP2o1GpCV1ky2k.webp"
+          },
+          {
             "title": "Համաշխարհային բանկը Հայաստանում 2026 թվականի համար կանխատեսում է 5.6 տոկոս տնտեսական աճ",
             "url": "https://armenpress.am/hy/article/1268127",
             "date": "2026-12-11T13:10:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/gYDF4JdEGzbE7qDi6S7CUbCqQWBkKEQm2mP7gydi.webp"
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/awTFYtSEIJKWUMBPYu9TLaTFaUu7UiBrwOjjQLsr.webp"
           },
           {
             "title": "ՀՀ ԿԲ. թանկարժեք մետաղների գներ և փոխարժեքներ - 11/12/26",
@@ -4308,18 +4314,24 @@
             "url": "https://armenpress.am/hy/article/1268036",
             "date": "2026-12-11T05:36:28.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/09/Xj6vHxXxsCRzE9O1DhIta9M8JOHsQfgR0qkgopoP.webp"
-          },
-          {
-            "title": "ՀՀ ԿԲ. թանկարժեք մետաղների գներ և փոխարժեքներ-10/12/26",
-            "url": "https://armenpress.am/hy/article/1268008",
-            "date": "2026-12-10T13:10:45.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/08/hnsPB37Pf9Q7PGoH5zMAIKIa3qC6bLzLXUdSJFID.webp"
           }
         ]
       },
       {
         "categoryKey": "world",
         "articles": [
+          {
+            "title": "Մոլդովայի վարչապետը շնորհավորել է Գադի Այզենկոտին Իսրայելի վարչապետի պաշտոնում նշանակվելու կապակցությամբ. Moldpres",
+            "url": "https://armenpress.am/hy/article/1268131",
+            "date": "2026-12-11T13:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/efT51GhAyczFBcMxBRFP8Gs5h8ejVsbk2iCYg9D4.webp"
+          },
+          {
+            "title": "Anthropic-ը բարձրացրել է արհեստական ​​բանականության օգտագործման ռիսկերի գնահատականը",
+            "url": "https://armenpress.am/hy/article/1268130",
+            "date": "2026-12-11T13:30:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/Ttiy0F8MbRuPtolNzOydiOw2eeK2vkd9J1UAjO7z.webp"
+          },
           {
             "title": "ԵՄ խորհուրդը հավանություն է տվել Ուկրաինային գրեթե 3 միլիարդ եվրո հերթական տրանշի հատկացմանը",
             "url": "https://armenpress.am/hy/article/1268128",
@@ -4367,18 +4379,6 @@
             "url": "https://armenpress.am/hy/article/1268109",
             "date": "2026-12-11T12:04:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/sRUxK6j5tLM9O6dFK7ezPwU6mPImSEKaz1dg0uZ5.webp"
-          },
-          {
-            "title": "Ծովային շրջափակման հետևանքով Իրանը զրկվել է ավելի քան 35 մլրդ դոլարից. CENTCOM",
-            "url": "https://armenpress.am/hy/article/1268106",
-            "date": "2026-12-11T11:44:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/zeObrDFRsZmUKpDQbe91h8m3Qthnp4c1eoEfCnp4.webp"
-          },
-          {
-            "title": "Նեթանյահուն կողմնակիցներին կոչ է արել դուրս գալ Թել Ավիվում կայանալիք բողոքի ակցիային",
-            "url": "https://armenpress.am/hy/article/1268101",
-            "date": "2026-12-11T11:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/4dlA9xcYtu1GSTZADnSheS1YXJxodABvxsY5TbZQ.webp"
           }
         ]
       },
@@ -4451,6 +4451,12 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "ՀՖՖ-ն պատասխանել է Դենիս Ջորկաեֆի թեկնածության իրավաչության վերաբերյալ «Շիրակ»-ի հարցմանը",
+            "url": "https://armenpress.am/hy/article/1268134",
+            "date": "2026-12-11T14:16:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/W89Innnh3UgSCDcWNSgD3wfuJ36KmYMvSF63mwrD.webp"
+          },
+          {
             "title": "Ձեր փորձն ու գիտելիքները կարող են ծառայել հայկական ակումբներին և Հայաստանում ֆուտբոլի զարգացմանը․ Դեսին-Շարպիոյի քաղաքապետի ուղերձը՝ Դենիս Ջորկաեֆին",
             "url": "https://armenpress.am/hy/article/1268099",
             "date": "2026-12-11T11:14:00.000Z",
@@ -4503,12 +4509,6 @@
             "url": "https://armenpress.am/hy/article/1267908",
             "date": "2026-12-09T15:23:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/09/F0dtrpVOgfDj0pPxWoklwXyBxrbUSNC7HHzXUpuZ.webp"
-          },
-          {
-            "title": "Դենիս Ջորկաեֆը Տավուշում քննարկել է մարզային ֆուտբոլի զարգացման հեռանկարներն ու ակումբների խնդիրները",
-            "url": "https://armenpress.am/hy/article/1267843",
-            "date": "2026-12-09T08:58:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/09/k95qARnqevRr1CFq8xCu6R0AjAVqh2zwPuG5NUgR.webp"
           }
         ]
       },
@@ -4668,6 +4668,18 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Парламент полностью принял законопроект об ужесточении правил перевозки детей",
+            "url": "https://armenpress.am/ru/article/1268129",
+            "date": "2026-12-11T13:35:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/04/L7PTjJ7KgHaTdCi2sOZMiW8p99jQS2aOvQGL4QvY.webp"
+          },
+          {
+            "title": "Всемирный банк прогнозирует в Армении экономический рост на уровне 5,6% на 2026 год",
+            "url": "https://armenpress.am/ru/article/1268127",
+            "date": "2026-12-11T13:25:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/awTFYtSEIJKWUMBPYu9TLaTFaUu7UiBrwOjjQLsr.webp"
+          },
+          {
             "title": "Реализация проекта TRIPP принесет ощутимую практическую выгоду всем без исключения государствам региона: Никол Пашинян",
             "url": "https://armenpress.am/ru/article/1268110",
             "date": "2026-12-11T12:18:00.000Z",
@@ -4714,24 +4726,18 @@
             "url": "https://armenpress.am/ru/article/1268054",
             "date": "2026-12-11T07:07:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/ySofLD15WVyhV0AvJCvHsxpa3HH3NFC6VSbQmktF.webp"
-          },
-          {
-            "title": "Россия при необходимости готова помогать Армении и Азербайджану в нормализации их отношений: Михаил Галузин",
-            "url": "https://armenpress.am/ru/article/1268051",
-            "date": "2026-12-11T06:59:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/syc4AsEsPgosmst8E8OM8ulfO66Ra0UJAFWucMP0.webp"
-          },
-          {
-            "title": "Вопрос проведения следующей встречи глав внешнеполитических ведомств стран формата “3+3” находится в активной разработке: Михаил Галузин",
-            "url": "https://armenpress.am/ru/article/1268047",
-            "date": "2026-12-11T06:47:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2025/04/03/Z3yiAV0ONlCj1A5AgLhqUApGgaSyKIq5rqraSHre.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Всемирный банк прогнозирует в Армении экономический рост на уровне 5,6% на 2026 год",
+            "url": "https://armenpress.am/ru/article/1268127",
+            "date": "2026-12-11T13:25:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/11/awTFYtSEIJKWUMBPYu9TLaTFaUu7UiBrwOjjQLsr.webp"
+          },
           {
             "title": "Центробанк Армении: Цены на драгоценные металлы и курсы валют - 11-12-26",
             "url": "https://armenpress.am/ru/article/1268124",
@@ -4785,12 +4791,6 @@
             "url": "https://armenpress.am/ru/article/1268008",
             "date": "2026-12-10T13:10:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/08/hnsPB37Pf9Q7PGoH5zMAIKIa3qC6bLzLXUdSJFID.webp"
-          },
-          {
-            "title": "Азиатские индексы выросли - 10-12-26",
-            "url": "https://armenpress.am/ru/article/1268007",
-            "date": "2026-12-10T13:08:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/11/25/s9Bx5J4WtaxLYuEpwLEs6DS6S1d6c8wcS4lCqETK.webp"
           }
         ]
       },
@@ -6897,6 +6897,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Turquía aprueba restaurar monasterio armenio Surp Asdvadzadzin",
+          "url": "https://soyarmenio.com/turquia-restaurar-monasterio-armenio-surp-asdvadzadzin/",
+          "date": "2026-12-11T13:45:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/turquia-surp-asdvadzadzin-768x432.jpg",
+          "rubric": "monde"
+        },
+        {
           "title": "Jefes de gobierno de la UEE firman cinco acuerdos en Moscú",
           "url": "https://soyarmenio.com/jefes-gobierno-uee-firman-documentos-armenia-2026/",
           "date": "2026-12-11T12:50:00.000Z",
@@ -6958,13 +6965,6 @@
           "date": "2026-12-10T13:10:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/09/pashinyan-acuerdo-paz-767x515.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "Empresarios de Irán demandan al millonario Gagik Tsarukyan por más de US$22 millones",
-          "url": "https://soyarmenio.com/empresarios-de-iran-demandan-gagik-tsarukyan/",
-          "date": "2026-12-10T12:45:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/09/armenia-gagik-tsarukyan-768x960.jpg",
-          "rubric": "economie"
         }
       ]
     },
@@ -7039,6 +7039,12 @@
       "label": "Diáspora",
       "articles": [
         {
+          "title": "Turquía aprueba restaurar monasterio armenio Surp Asdvadzadzin",
+          "url": "https://soyarmenio.com/turquia-restaurar-monasterio-armenio-surp-asdvadzadzin/",
+          "date": "2026-12-11T13:45:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/turquia-surp-asdvadzadzin-768x432.jpg"
+        },
+        {
           "title": "Reapertura del Teatro Armenio Petros Adamyan en Tiflis",
           "url": "https://soyarmenio.com/reapertura-teatro-armenio-petros-adamyan-tiflis/",
           "date": "2026-12-05T17:35:00.000Z",
@@ -7091,12 +7097,6 @@
           "url": "https://soyarmenio.com/empresario-armenio-straife-lobby/",
           "date": "2026-11-30T14:20:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/11/Empresario-armenio-straife-767x511.jpg"
-        },
-        {
-          "title": "¿Cómo creó Martín Karadagian a los superhéroes de Argentina?. Por Vartan Estukyan",
-          "url": "https://soyarmenio.com/martin-karadagian-argentina-titanes-en-el-ring/",
-          "date": "2026-11-29T13:04:35.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/11/titanes-en-el-ring-768x512.jpg"
         }
       ]
     },
@@ -7237,6 +7237,12 @@
       "label": "Mundo",
       "articles": [
         {
+          "title": "UE acuerda marco jurídico para el euro digital hacia 2029",
+          "url": "https://soyarmenio.com/ue-acuerdo-marco-juridico-euro-digital/",
+          "date": "2026-12-11T14:10:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/ue-euro-digital-768x526.jpg"
+        },
+        {
           "title": "Rusia convoca al embajador de Azerbaiyán por conferencia en Bakú",
           "url": "https://soyarmenio.com/rusia-convoca-embajador-azerbaiyan-genocidio-circasiano/",
           "date": "2026-12-11T13:20:00.000Z",
@@ -7289,12 +7295,6 @@
           "url": "https://soyarmenio.com/ong-azerbaiyanas-idioma-azerbaiyano-iran/",
           "date": "2026-12-09T14:10:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/idioma-azerbaiyano-iran-768x512.jpg"
-        },
-        {
-          "title": "Doce multimillonarios superan la riqueza de la mitad de la humanidad",
-          "url": "https://soyarmenio.com/12-multimillonarios-mas-ricos-mitad-humanidad-forbes/",
-          "date": "2026-12-08T12:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/03/multimillonarios-2026-ranking.jpg"
         }
       ]
     },
@@ -9564,6 +9564,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Անչափահասի մարմնավաճառության ծառայությունից օգտվելու համար կսահմանվի մինչև 10 տարվա ազատազրկում",
+            "url": "https://civilnet.am/hy/news/1015918",
+            "date": "2026-12-11T13:32:13.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/11/hQ8aEI0R82AYuuoS.webp"
+          },
+          {
             "title": "Դատարանը Քոչարյանին պարտավորեցրել է ներողություն խնդրել Ալեն Սիմոնյանից և վճարել 1,5 մլն դրամ",
             "url": "https://civilnet.am/hy/news/1015912",
             "date": "2026-12-11T11:39:39.000Z",
@@ -9616,12 +9622,6 @@
             "url": "https://civilnet.am/hy/news/1015892",
             "date": "2026-12-10T08:46:23.000Z",
             "image": "https://civilnet.am/storage/media/26/12/10/ylGWNWuHMzt0V0A0.webp"
-          },
-          {
-            "title": "Հայաստանում դեղերի գրանցման կարգը կպարզեցվի․ որոշ դեղեր կգրանցվեն առավելագույնը 10 օրում",
-            "url": "https://civilnet.am/hy/news/1015890",
-            "date": "2026-12-10T08:00:01.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/10/XUQY8u1UZrdoaufG.webp"
           }
         ]
       },
@@ -9762,6 +9762,12 @@
         "label": "Իրավունք",
         "articles": [
           {
+            "title": "Անչափահասի մարմնավաճառության ծառայությունից օգտվելու համար կսահմանվի մինչև 10 տարվա ազատազրկում",
+            "url": "https://civilnet.am/hy/news/1015918",
+            "date": "2026-12-11T13:32:13.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/11/hQ8aEI0R82AYuuoS.webp"
+          },
+          {
             "title": "Ալեն Սիմոնյանի՝ Ադրբեջան տարած նամակները հասել են հայ գերիներին",
             "url": "https://civilnet.am/hy/news/1015894",
             "date": "2026-12-10T10:56:37.000Z",
@@ -9814,12 +9820,6 @@
             "url": "https://civilnet.am/hy/news/1015677",
             "date": "2026-11-27T10:20:42.000Z",
             "image": "https://civilnet.am/storage/media/26/11/27/y4SUrELydqcbum4Z.webp"
-          },
-          {
-            "title": "Վիրավորանքի համար՝ առնվազն 1 միլիոն դրամ․ լրագրողական կազմակերպություններն ահազանգում են",
-            "url": "https://civilnet.am/hy/news/1015659",
-            "date": "2026-11-26T14:05:00.000Z",
-            "image": "https://civilnet.am/storage/media/26/11/26/ca3N4MXCMF3ftgxa.webp"
           }
         ]
       },
@@ -10448,6 +10448,12 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "New York Times: US suggests Cuba leaders leave for Turkey, sources say",
+            "url": "https://news.am/en/news/1080734",
+            "date": "2026-12-11T13:11:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/M0d3a9hlmQc0qUAg.webp"
+          },
+          {
             "title": "Armenia premier has short interviews with Russia TV channels, in Moscow (VIDEO)",
             "url": "https://news.am/en/news/1080721",
             "date": "2026-12-11T11:55:00.000Z",
@@ -10500,12 +10506,6 @@
             "url": "https://news.am/en/news/1080650",
             "date": "2026-12-11T08:05:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/xauKuW4u117zHcV0.webp"
-          },
-          {
-            "title": "Russia MFA clarifies Armenia's current status in CSTO",
-            "url": "https://news.am/en/news/1080647",
-            "date": "2026-12-11T07:55:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/1yQ9WG1SVbBCluWl.webp"
           }
         ]
       },
@@ -11242,6 +11242,24 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Պրեմիեր լիգա․ Ամսվա լավագույն ֆուտբոլիստն ու մարզիչը (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170845/",
+            "date": "2026-12-11T14:21:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170845.jpg"
+          },
+          {
+            "title": "4 ակումբ հավակնում է ՀՖՖ անդամության",
+            "url": "https://sport.news.am/arm/news/170844/",
+            "date": "2026-12-11T13:48:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170844.jpg"
+          },
+          {
+            "title": "ՀՖՖ ընտրական կոմիտեի պատասխանը «Շիրակ» ՖԱ-ի դիմում-հարցմանը Դենիս Ջորկաեֆի թեկնածության վերաբերյալ",
+            "url": "https://sport.news.am/arm/news/170843/",
+            "date": "2026-12-11T13:30:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170843.jpg"
+          },
+          {
             "title": "The Best FIFA Football Awards-ի արարողությունը չեղարկվել է",
             "url": "https://sport.news.am/arm/news/170842/",
             "date": "2026-12-11T12:40:00.000Z",
@@ -11282,24 +11300,6 @@
             "url": "https://sport.news.am/arm/news/170836/",
             "date": "2026-12-11T08:50:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170836.jpg"
-          },
-          {
-            "title": "Բունդեսլիգա․ Մեկնարկում է 13-րդ տուրը",
-            "url": "https://sport.news.am/arm/news/170831/",
-            "date": "2026-12-11T08:09:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170831.jpg"
-          },
-          {
-            "title": "Կոնֆերենցիաների լիգա․ Օրվա լավագույն գոլերը (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/170835/",
-            "date": "2026-12-11T07:36:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170835.jpg"
-          },
-          {
-            "title": "Օլիվեյրա․ Չեմպիոնական գոտու համար պետք է կռվի Ծառուկյանը",
-            "url": "https://sport.news.am/arm/news/170825/",
-            "date": "2026-12-11T07:04:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170825.jpg"
           }
         ]
       },
@@ -11307,6 +11307,30 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Հունվարի 1-ից ԵԱՏՄ-ում կսկսի գործել էլեկտրաէներգիայի ընդհանուր շուկան",
+            "url": "https://news.am/hy/news/1080761",
+            "date": "2026-12-11T14:10:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/fRZHEczxeWPd4mVJ.webp"
+          },
+          {
+            "title": "Ֆրանսիայի ԱԳ նախարարը Պեկինում քննարկել է Չինաստանի հետ ԵՄ առևտրային դեֆիցիտը, վերահսկելի արհեստական բանականությունը և Ուկրաինայի հակամարտությունը",
+            "url": "https://news.am/hy/news/1080746",
+            "date": "2026-12-11T13:40:00.000Z",
+            "image": "https://news.am/storage/media/26/08/18/6hmdqzNqZVdHXJeb.webp"
+          },
+          {
+            "title": "Համաշխարհային բանկը Հայաստանում 2026 թվականի համար կանխատեսում է 5.6 տոկոս տնտեսական աճ",
+            "url": "https://news.am/hy/news/1080767",
+            "date": "2026-12-11T13:38:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/U6YdOTczXq33JBxn.webp"
+          },
+          {
+            "title": "ՓՄՁ զարգացման ենթախորհուրդը բացասական եզրակացություն է տվել թափոնների հավաքման և վերամշակման նոր համակարգի նախագծին",
+            "url": "https://news.am/hy/news/1080760",
+            "date": "2026-12-11T13:28:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/0g1uvT5aEsy9gcFy.webp"
+          },
           {
             "title": "ԱրմՍվիսԲանկը՝ հայկական արտադրության զարգացման կողքին",
             "url": "https://news.am/hy/news/1080754",
@@ -11342,30 +11366,6 @@
             "url": "https://news.am/hy/news/1080695",
             "date": "2026-12-11T11:20:18.000Z",
             "image": "https://news.am/storage/media/26/12/11/DiQTMiAedvdQIBXT.webp"
-          },
-          {
-            "title": "Հայաստանի ֆոնդային բորսայի (AMX) «IPO Ակադեմիան» կամ՝ ինչո՞ւ է պետք հայաստանյան բիզնեսն ուշադրություն դարձնի կապիտալի շուկային",
-            "url": "https://news.am/hy/news/1080692",
-            "date": "2026-12-11T11:02:16.000Z",
-            "image": "https://news.am/storage/media/26/12/11/NkhgnglUfBZpTX37.webp"
-          },
-          {
-            "title": "Ռեկորդային տաքացման հետևանքով բրնձի գները հասել են վերջին գրեթե երկու տարվա ամենաբարձր մակարդակին",
-            "url": "https://news.am/hy/news/1080670",
-            "date": "2026-12-11T10:04:00.000Z",
-            "image": "https://images.unsplash.com/photo-1686820740687-426a7b9b2043?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxfHwlRDElODAlRDAlQjglRDElODF8ZW58MHx8fHwxNzk2OTgxNDI5fDA&ixlib=rb-4.1.0&q=80&w=1080"
-          },
-          {
-            "title": "Bloomberg-ը 2027 թվականին չորս երկրում պարտքային ճգնաժամ է կանխատեսում",
-            "url": "https://news.am/hy/news/1080661",
-            "date": "2026-12-11T09:19:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/EQtEAY6XudYVQXyz.webp"
-          },
-          {
-            "title": "Հայաստանում ցանկանում են ներդնել բջջային հեռախոսների միջազգային նույնականացուցիչների՝ IMEI կոդերի գրանցման միասնական պետական համակարգ",
-            "url": "https://news.am/hy/news/1080663",
-            "date": "2026-12-11T09:18:52.000Z",
-            "image": "https://news.am/storage/media/26/12/11/zQEdmgAsIxPh9iLU.webp"
           }
         ]
       },
@@ -11373,6 +11373,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "«Կոնցերտ թավջութակի և կիթառի համար» ներկայացման պրեմիերան",
+            "url": "https://style.news.am/arm/news/117576/",
+            "date": "2026-12-11T14:00:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117576.jpg"
+          },
           {
             "title": "Գոթեր, հոկեյիստներ և GTA 6. Pornhub-ը անվանել է 2026 թվականի սեռական միտումները",
             "url": "https://style.news.am/arm/news/117567/",
@@ -11426,12 +11432,6 @@
             "url": "https://style.news.am/arm/news/117561/",
             "date": "2026-12-11T08:23:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117561.jpg"
-          },
-          {
-            "title": "Մարգո Ռոբին, Ջեյքոբ Էլորդին և բասկետբոլի լեգենդը. 2027–ի Met Gala-ն հայտարարել է աստղային համանախագահների և դրես–կոդի մասին",
-            "url": "https://style.news.am/arm/news/117560/",
-            "date": "2026-12-11T07:50:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117560.jpg"
           }
         ]
       },
@@ -11772,10 +11772,22 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Трамп: Новый премьер-министр Израиля сможет улучшить восприятие Израиля в мире",
+            "url": "https://news.am/ru/news/1080777",
+            "date": "2026-12-11T14:27:34.000Z",
+            "image": "https://news.am/storage/media/26/12/01/ym5aYqQuzACqxryo.webp"
+          },
+          {
             "title": "США предложили руководству Кубы изгнание в Турцию",
             "url": "https://news.am/ru/news/1080734",
             "date": "2026-12-11T13:11:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/M0d3a9hlmQc0qUAg.webp"
+          },
+          {
+            "title": "Члены Республиканской партии Армении и посол России обсудили перспективы армяно-российских отношений",
+            "url": "https://news.am/ru/news/1080742",
+            "date": "2026-12-11T13:04:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/hjdvmuF7TZUO9RkC.webp"
           },
           {
             "title": "Пашинян посетил «Москино» вместе с главами правительств стран СНГ",
@@ -11818,18 +11830,6 @@
             "url": "https://news.am/ru/news/1080721",
             "date": "2026-12-11T11:55:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/6Sar9sIgm6N7bd6j.webp"
-          },
-          {
-            "title": "Рубинян вышел из себя и пригрозил оппозиции: «Я вам всем по очереди рты закрою»",
-            "url": "https://news.am/ru/news/1080708",
-            "date": "2026-12-11T11:46:32.000Z",
-            "image": "https://i.ytimg.com/vi/a-k2E4cZaF4/hqdefault.jpg"
-          },
-          {
-            "title": "Нетаньяху призвал сторонников выйти на протест в Тель-Авиве",
-            "url": "https://news.am/ru/news/1080697",
-            "date": "2026-12-11T11:41:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/621yzunbHo0JE9C0.webp"
           }
         ]
       },
@@ -11904,6 +11904,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Ответ Избирательного комитета ФФА на запрос-обращение ФК «Ширак»",
+            "url": "https://sport.news.am/rus/news/170843/",
+            "date": "2026-12-11T13:30:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170843.jpg"
+          },
+          {
             "title": "ФИФА отменила церемонию The Best в Дубае",
             "url": "https://sport.news.am/rus/news/170842/",
             "date": "2026-12-11T12:40:00.000Z",
@@ -11956,12 +11962,6 @@
             "url": "https://sport.news.am/rus/news/170834/",
             "date": "2026-12-11T06:47:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170834.jpg"
-          },
-          {
-            "title": "Испанская Ла Лига: Стартует 16-й тур",
-            "url": "https://sport.news.am/rus/news/170830/",
-            "date": "2026-12-11T06:07:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170830.jpg"
           }
         ]
       },
@@ -11969,6 +11969,30 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "С 1 января в ЕАЭС начнёт функционировать общий рынок электроэнергии",
+            "url": "https://news.am/ru/news/1080761",
+            "date": "2026-12-11T14:10:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/fRZHEczxeWPd4mVJ.webp"
+          },
+          {
+            "title": "Глава французского МИДа обсудил в Пекине торговый дефицит ЕС в отношениях с Китаем, подконтрольный ИИ и конфликт в Украине",
+            "url": "https://news.am/ru/news/1080746",
+            "date": "2026-12-11T13:40:00.000Z",
+            "image": "https://news.am/storage/media/26/08/18/6hmdqzNqZVdHXJeb.webp"
+          },
+          {
+            "title": "Всемирный банк прогнозирует рост экономики Армении на 5,6% для 2026 года",
+            "url": "https://news.am/ru/news/1080767",
+            "date": "2026-12-11T13:38:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/U6YdOTczXq33JBxn.webp"
+          },
+          {
+            "title": "Подсовет по развитию МСП дал отрицательное заключение проекту новой системы сбора и переработки отходов",
+            "url": "https://news.am/ru/news/1080760",
+            "date": "2026-12-11T13:28:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/0g1uvT5aEsy9gcFy.webp"
+          },
           {
             "title": "Совет Евросоюза одобрил выделение Украине почти €3 млрд",
             "url": "https://news.am/ru/news/1080728",
@@ -12004,30 +12028,6 @@
             "url": "https://news.am/ru/news/1080670",
             "date": "2026-12-11T10:04:00.000Z",
             "image": "https://images.unsplash.com/photo-1686820740687-426a7b9b2043?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxfHwlRDElODAlRDAlQjglRDElODF8ZW58MHx8fHwxNzk2OTgxNDI5fDA&ixlib=rb-4.1.0&q=80&w=1080"
-          },
-          {
-            "title": "Bloomberg спрогнозировал долговой кризис в 2027 году четырем странам",
-            "url": "https://news.am/ru/news/1080661",
-            "date": "2026-12-11T09:19:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/EQtEAY6XudYVQXyz.webp"
-          },
-          {
-            "title": "В Армении хотят внедрить единую государственную систему регистрации международных идентификаторов мобильных телефонов - IMEI-кодов",
-            "url": "https://news.am/ru/news/1080663",
-            "date": "2026-12-11T09:18:52.000Z",
-            "image": "https://news.am/storage/media/26/12/11/zQEdmgAsIxPh9iLU.webp"
-          },
-          {
-            "title": "Давид Казинян: Оппозиционер Пашинян звонил мне - я совершил преступление",
-            "url": "https://news.am/ru/news/1080659",
-            "date": "2026-12-11T08:52:01.000Z",
-            "image": "https://i.ytimg.com/vi/U59PlCbaFhM/hqdefault.jpg"
-          },
-          {
-            "title": "Галузин: экономические связи в ЕАЭС стали залогом стабильности Армении",
-            "url": "https://news.am/ru/news/1080652",
-            "date": "2026-12-11T08:10:46.000Z",
-            "image": "https://news.am/storage/media/26/12/11/6zJojbb4ilTTkmjb.webp"
           }
         ]
       },
@@ -12306,6 +12306,12 @@
             "image": "https://news.am/storage/media/26/12/11/nvkucuuwoSTn7dOy.webp"
           },
           {
+            "title": "Комиссия по телевидению и радио Армении оштрафовала «Еркир Медиа» на 300 000 драмов: в фильме были сцены курения",
+            "url": "https://news.am/ru/news/1080733",
+            "date": "2026-12-11T12:28:00.000Z",
+            "image": "https://news.am/storage/media/26/12/11/LW5IMBiNXEqRyUCA.webp"
+          },
+          {
             "title": "Мэр из Кузбасса пообещал выселять местных жителей, если они не родят по 5 детей к 2035 году",
             "url": "https://news.am/ru/news/1080694",
             "date": "2026-12-11T11:26:00.000Z",
@@ -12352,12 +12358,6 @@
             "url": "https://news.am/ru/news/1080169",
             "date": "2026-12-09T13:07:43.000Z",
             "image": "https://news.am/storage/media/26/12/09/2djmagdn4xuunL51.webp"
-          },
-          {
-            "title": "Полиция разыскивает без вести пропавшего Размика Гаспаряна",
-            "url": "https://news.am/ru/news/1080160",
-            "date": "2026-12-09T12:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/09/uXeTomhqKa0EsMEi.webp"
           }
         ]
       },
