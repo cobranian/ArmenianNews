@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-11",
+  "lang": "it",
+  "generatedAt": "2026-12-11T03:31:12.979Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La giornata è segnata dalla visita di lavoro del Primo Ministro Pashinyan in Russia e dai parallelismi sviluppi nei rapporti con l'Unione Europea, inclusa l'ipotesi di un referendum sull'adesione. In ambito culturale, l'UNESCO riconosce nuovi siti e tradizioni armene, mentre emergono questioni sociali su istruzione e sicurezza stradale.",
+  "topics": [
+    {
+      "title": "Visita di Pashinyan in Russia e colloqui con Putin",
+      "text": "Il Primo Ministro è arrivato a Mosca per una visita di lavoro, come confermato da Armenpress. Secondo l'analista Stepanian, i temi centrali dell'incontro con Putin riguarderebbero i collegamenti ferroviari, la cooperazione nucleare e le relazioni bilaterali. La deputata Minassian ha difeso la linea diplomatica di Erevan seguita alla visita.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268018",
+          "title": "Le Premier ministre est arrivé en Russie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36544/",
+          "title": "La députée Minassian (Contrat civil) défend la ligne diplomatique d’Erévan après la visite de Pachinian à Moscou"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1267981",
+          "title": "Le Premier ministre est parti en Fédération de Russie pour une visite de travail"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36549/",
+          "title": "Rencontre Pachinian-Poutine : le politologue Stépanian cible rail, nucléaire et relations bilatérales"
+        }
+      ]
+    },
+    {
+      "title": "Prospettive di adesione dell'Armenia all'Unione Europea",
+      "text": "Pashinyan ha evocato la possibilità di un referendum sull'adesione all'UE, secondo Le Courrier. Parallelamente, i ministri degli Esteri armeno e lituano hanno esaminato il programma di partenariato approfondito, mentre la ministra dell'Istruzione Andreasyan e il commissario europeo Maragos hanno discusso lo sviluppo della cooperazione.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268013",
+          "title": "Zhanna Andreasyan et Vassilis Maragos ont examiné le développement de la coopération entre l’Arménie et l’Union européenne"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268021",
+          "title": "Les chefs des diplomaties arménienne et lituanienne ont examiné le programme du partenariat approfondi entre l’Arménie et l’Union européenne"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/pashinyan-evoque-un-possible-referendum-sur-ladhesion-de-larmenie-lue",
+          "title": "Pashinyan évoque un possible référendum sur l’adhésion de l’Arménie à l’UE"
+        }
+      ]
+    },
+    {
+      "title": "Nuovi riconoscimenti UNESCO per il patrimonio armeno",
+      "text": "L'UNESCO ha concesso una protezione rafforzata ai monasteri di Tatev e Tatevi Anapat. Inoltre, due nuove tradizioni armene sono state iscritte al patrimonio culturale immateriale dell'umanità. Il paese sta anche preparando la candidatura delle 'Pietre del Drago' e del santuario di Tirinkatar alla lista del patrimonio mondiale.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/lunesco-accorde-une-protection-renforcee-aux-monasteres-de-tatev-et-de-tatevi-anapat",
+          "title": "L’UNESCO accorde une protection renforcée aux monastères de Tatev et de Tatevi Anapat"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/lunesco-inscrit-deux-nouvelles-traditions-armeniennes-au-patrimoine-culturel-immateriel-de-lhumanite",
+          "title": "L’UNESCO inscrit deux nouvelles traditions arméniennes au patrimoine culturel immatériel de l’humanité"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/larmenie-prepare-la-candidature-des-pierres-du-dragon-et-du-sanctuaire-de-tirinkatar-au-patrimoine",
+          "title": "L’Arménie prépare la candidature des « Pierres du Dragon » et du sanctuaire de Tirinkatar au patrimoine mondial de l’UNESCO"
+        }
+      ]
+    },
+    {
+      "title": "Priorità educative e riforme sociali per il 2031",
+      "text": "Scuole, asili nido e università sono al centro delle priorità educative armene per il 2031. Il governo sta anche valutando l'introduzione di un servizio alternativo per i laureati delle migliori università straniere. È emersa un'irregolarità nell'acquisto di autobus scolastici prima della conclusione della gara d'appalto.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-ecoles-creches-et-universites-au-coeur-des-priorites-educatives-pour-2031",
+          "title": "Arménie : écoles, crèches et universités au cœur des priorités éducatives pour 2031"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/evenements-dedies-au-cinema-armenien-a-londres/",
+          "title": "Événements dédiés au cinéma arménien à Londres"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armee-larmenie-envisage-un-dispositif-de-service-alternatif-pour-les-diplomes-de-grandes-universites",
+          "title": "Armée : l’Arménie envisage un dispositif de service alternatif pour les diplômés de grandes universités étrangères"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015876",
+          "title": "Le ministère de l’Éducation a réceptionné des bus scolaires avant de désigner le lauréat de l’appel d’offres, révèle Azatutyun"
+        }
+      ]
+    },
+    {
+      "title": "Sicurezza stradale: l'Armenia prima nella regione per mortalità",
+      "text": "Un rapporto di Civilnet evidenzia che l'Armenia guida la regione per tasso di mortalità stradale, analizzando problemi e possibili soluzioni. La questione rappresenta una sfida significativa per la salute pubblica e le infrastrutture del paese.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015785",
+          "title": "L’Arménie en tête de la région pour la mortalité routière : problèmes et solutions"
+        }
+      ]
+    },
+    {
+      "title": "Avanzamento del progetto 'Crocevia della pace'",
+      "text": "Mnatsakan Safaryan ha presentato i progressi del progetto 'Crocevia della pace', iniziativa volta a migliorare la connettività regionale. Nel contesto delle relazioni con la Turchia, Ankara si starebbe preparando all'apertura della frontiera con l'Armenia.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mnatsakan-safaryan-presente-les-avancees-du-projet-carrefour-de-la-paix/",
+          "title": "Mnatsakan Safaryan présente les avancées du projet « Carrefour de la paix »"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-turquie-se-prepare-a-louverture-de-la-frontiere-avec-larmenie/",
+          "title": "La Turquie se prépare à l’ouverture de la frontière avec l’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Elezioni della Federcalcio: caso Djorkaeff e accuse al FC Shirak",
+      "text": "In vista delle elezioni della Federazione calcistica armena (FFA), il casellario giudiziario pulito di Denis Djorkaeff metterebbe in difficoltà il FC Shirak e la stessa FFA di fronte alle accuse precedentemente mosse. La vicenda solleva questioni sulla governance sportiva nazionale.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/election-de-la-ffa-le-casier-judiciaire-vierge-de-denis-djorkaeff-met-le-fc-shirak-et-le-faf-face-a-leurs-accusations-infondees/",
+          "title": "Élection de la FFA : le casier judiciaire vierge de Denis Djorkaeff met le FC Shirak et le FAF face à leurs accusations infondées"
+        }
+      ]
+    }
+  ]
+}

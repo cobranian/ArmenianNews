@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "lang": "es",
+  "generatedAt": "2026-12-11T03:31:12.979Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La agenda política y económica de Armenia marca la jornada con la visita oficial del primer ministro a Rusia, el avance legislativo del presupuesto 2027 y la perspectiva de consultas constitucionales y sobre adhesión a la UE para 2027.",
+  "topics": [
+    {
+      "title": "Visita de Estado de Pashinyan a Rusia",
+      "text": "El primer ministro Nikol Pashinyan llegó a Moscú para una visita de Estado de dos días en la que participará en reuniones intergubernamentales de la Unión Económica Euroasiática y la CEI. No hay un programa confirmado de reuniones oficiales en el marco de la cumbre del G20.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268018",
+          "title": "El primer ministro llegó a Rusia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267984",
+          "title": "Pashinyan: “No hay un programa confirmado de reuniones oficiales en el marco de la cumbre del G20”"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267981",
+          "title": "Nikol Pashinyan viajó a Rusia en una visita de Estado de dos días"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267973",
+          "title": "Pashinyan viajará a Moscú para participar en las reuniones intergubernamentales de la Unión Económica Euroasiática y la Comunidad de Estados Independientes"
+        }
+      ]
+    },
+    {
+      "title": "Aprobación del Presupuesto Estatal 2027",
+      "text": "La Asamblea Nacional aprobó el Presupuesto Estatal para el año 2027, consolidando la planificación fiscal del gobierno para el próximo ejercicio.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267950",
+          "title": "La Asamblea Nacional aprueba el Presupuesto Estatal para 2027"
+        }
+      ]
+    },
+    {
+      "title": "Posibles referéndums constitucionales y sobre la UE en 2027",
+      "text": "Armenia podría celebrar en 2027 un referéndum para una nueva Constitución y otro sobre la adhesión a la Unión Europea, según declaraciones del primer ministro que vinculan ambos procesos a su agenda política.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-referendum-constitucion-adhesion-ue-2027/",
+          "title": "Armenia podría tener un referéndum de Constitución y otro sobre la adhesión a la UE en 2027"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1267971",
+          "title": "Pashinyan: “La oposición busca destituirme; mi objetivo es aprobar una nueva Constitución y firmar el acuerdo de paz”"
+        }
+      ]
+    },
+    {
+      "title": "Profundización de la asociación Armenia-UE",
+      "text": "Los cancilleres de Armenia y Lituania analizaron la agenda para profundizar la asociación entre Armenia y la Unión Europea, mientras funcionarios de ambos lados revisaron el desarrollo de la cooperación bilateral.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268021",
+          "title": "Los cancilleres de Armenia y Lituania analizaron la agenda de profundización de la asociación entre Armenia y la Unión Europea"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268013",
+          "title": "Zhanna Andreasyan y Vasilis Maragos analizaron el desarrollo de la cooperación entre Armenia y la Unión Europea"
+        }
+      ]
+    },
+    {
+      "title": "Confiscación de activos al hermano del expresidente Sargsyan",
+      "text": "El Tribunal Anticorrupción ordenó confiscar más de 4,61 millones de dólares al hermano del expresidente Serzh Sargsyan, en una nueva medida judicial contra el entorno del antiguo mandatario.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/confiscar-hermano-expresidente-serzh-sargsyan/",
+          "title": "Tribunal Anticorrupción ordena confiscar más de US$4,61 millones al hermano del expresidente Serzh Sargsyan"
+        }
+      ]
+    },
+    {
+      "title": "Crecimiento de los ahorros bancarios en Armenia",
+      "text": "Los ahorros bancarios en Armenia alcanzaron los 10.920 millones de dólares y se encaminan hacia los 12.000 millones, reflejando la expansión del sistema financiero local.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/ahorros-bancarios-armenia-2026/",
+          "title": "Ahorros bancarios en Armenia: US$10.920 millones y rumbo a US$12.000 millones"
+        }
+      ]
+    },
+    {
+      "title": "Armenia designada Región Mundial de la Gastronomía 2031",
+      "text": "Armenia fue aprobada como Región Mundial de la Gastronomía para 2031 y sede internacional, un reconocimiento que proyecta su patrimonio culinario a nivel global.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-region-mundial-gastronomia-2031/",
+          "title": "Aprueban a Armenia como Región Mundial de la Gastronomía 2031 y sede internacional"
+        }
+      ]
+    }
+  ]
+}
