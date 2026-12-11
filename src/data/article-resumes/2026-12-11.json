@@ -107,6 +107,24 @@
     "hash": "324c2194dee0",
     "lastCallAt": "2026-12-11T12:31:26.846Z"
   },
+  "https://armenieinfo.tv/le-premier-ministre-armenien-propose-un-accord-a-lopposition-pour-quitter-ses-fonctions/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le Premier ministre arménien Nikol Pachinian a proposé un accord à l'opposition lors d'une séance à l'Assemblée nationale : il quittera ses fonctions une fois la paix institutionnalisée et irréversible, ce qui nécessite une nouvelle constitution. Il a souligné que l'Arménie n'a connu aucun mort ni blessé dans des échanges de tirs avec l'Azerbaïdjan depuis deux ans et huit mois, une première historique. Pachinian a affirmé ne pas avoir de problème à partir, mais refuse de laisser son travail inachevé, avertissant que l'opposition portera la responsabilité en cas de refus.",
+      "de": "Der armenische Ministerpräsident Nikol Paschinjan hat der Opposition bei einer Fragestunde in der Nationalversammlung einen Rücktrittsdeal angeboten. Er wolle sein Amt niederlegen, sobald der Frieden institutionalisiert und irreversibel sei, wofür eine neue Verfassung Voraussetzung sei. Seit zwei Jahren und acht Monaten gab es keine Toten oder Verletzten durch Schusswechsel mit Aserbaidschan, was er als historische Periode bezeichnete. Paschinjan betonte, er habe kein Problem mit einem Rücktritt, werde aber seine begonnene Arbeit nicht unvollendet lassen.",
+      "it": "Il Primo Ministro armeno Nikol Pashinyan ha proposto un accordo all'opposizione durante una sessione di domande e risposte all'Assemblea nazionale: si dimetterà una volta che la pace sarà istituzionalizzata e irreversibile, condizione che richiede una nuova Costituzione. Ha evidenziato che da due anni e otto mesi non ci sono morti o feriti negli scontri a fuoco con l'Azerbaigian, un periodo senza precedenti per l'Armenia. Pashinyan ha dichiarato di non avere problemi a lasciare l'incarico, ma non intende abbandonare il lavoro iniziato."
+    },
+    "url": "https://armenieinfo.tv/le-premier-ministre-armenien-propose-un-accord-a-lopposition-pour-quitter-ses-fonctions/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Le Premier ministre arménien propose un accord à l’opposition pour quitter ses fonctions",
+    "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796976125-2085.jpg",
+    "rubric": "politique",
+    "date": "2026-12-11T16:30:00.000Z",
+    "checkedAt": "2026-12-11T16:42:53.300Z",
+    "hash": "e7b43572c94c",
+    "lastCallAt": "2026-12-11T16:42:53.300Z"
+  },
   "https://armenieinfo.tv/mer-oughin-36567/": {
     "attempts": 1,
     "resumes": {
@@ -828,8 +846,10 @@
     "lastCallAt": "2026-12-11T14:30:39.997Z"
   },
   "https://armenpress.am/en/article/1268127": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "en": "The World Bank presented its Country Economic Developments report in Yerevan on 11 December. Armenia's economy grew 5.9% in the first nine months of 2026, driven by private consumption and investment. The Bank forecasts annual growth of 5.6% for 2026 and 5.1% by 2028. The report highlights agriculture's potential, noting slow productivity growth due to small farms and irrigation constraints. Public agricultural spending rose sixfold from 2019 to 2023 but shifted toward direct producer support. Reforms include a modern advisory system, land registration improvements, and a reformed insurance system by 2027. Foreign direct investment increased in early 2026 but remains low compared to Georgia. The Bank may provide approximately US$32 million for agricultural programs starting late 2027."
+    },
     "url": "https://armenpress.am/en/article/1268127",
     "lang": "en",
     "source": "armenpress",
@@ -837,9 +857,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/11/awTFYtSEIJKWUMBPYu9TLaTFaUu7UiBrwOjjQLsr.webp",
     "rubric": "armenie",
     "date": "2026-12-11T13:51:00.000Z",
-    "checkedAt": "2026-12-11T16:32:16.671Z",
+    "checkedAt": "2026-12-11T16:42:53.300Z",
     "hash": "32366c87e670",
-    "lastCallAt": "2026-12-11T16:32:16.671Z"
+    "lastCallAt": "2026-12-11T16:42:53.300Z"
   },
   "https://armenpress.am/en/article/1268129": {
     "attempts": 1,
@@ -1111,6 +1131,22 @@
     "hash": "bcaaef3474df",
     "lastCallAt": "2026-12-11T12:31:26.846Z",
     "geminiAt": "2026-12-11T12:31:26.846Z"
+  },
+  "https://armenpress.am/es/article/1268146": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Por disposición del presidente Javier Milei, el canciller Pablo Quirno condecoró al embajador de Armenia en Argentina, Hovhannes Virabyan, con la Orden del Libertador San Martín en el grado de Gran Cruz. La ceremonia oficial se realizó en el Palacio San Martín. Asistieron el secretario de Relaciones Exteriores, Juan Manuel Navarro; el secretario de Culto, Agustín Ezequiel Caulo; altos funcionarios del Ministerio de Relaciones Exteriores, exembajadores argentinos en Armenia y personal de la Embajada de Armenia. Esta orden es la máxima condecoración estatal argentina para ciudadanos extranjeros."
+    },
+    "url": "https://armenpress.am/es/article/1268146",
+    "lang": "es",
+    "source": "armenpress",
+    "title": "El embajador de Armenia en Argentina, Hovhannes Virabyan, fue condecorado con la Orden del Libertador San Martín",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/11/sm2wnP7NwqcvjS63ybaWeSMdUVRg39MlQzhHRTNX.webp",
+    "rubric": "armenie",
+    "date": "2026-12-11T16:33:00.000Z",
+    "checkedAt": "2026-12-11T16:42:53.300Z",
+    "hash": "2424945cbdc7",
+    "lastCallAt": "2026-12-11T16:42:53.300Z"
   },
   "https://armenpress.am/fr/article/1268056": {
     "attempts": 1,
@@ -2427,6 +2463,22 @@
     "checkedAt": "2026-12-11T16:32:16.671Z",
     "stub": true
   },
+  "https://armenpress.am/hy/article/1268146": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Արգենտինայի նախագահ Խավիեր Միլեյի կարգադրությամբ արտաքին գործերի նախարար Պաբլո Կիրնոն Սան Մարտին պալատում պարգևատրել է Հայաստանի դեսպան Հովհաննես Վիրաբյանին «Ազատարար Սան Մարտինի» շքանշանով Մեծ խաչի աստիճանով։ Արարողությանը ներկա են եղել արտաքին հարաբերությունների քարտուղար Խուան Մանուել Նավառոն, պաշտամունքի քարտուղար Ագուստին Էսեկիել Կաուլոն, նախարարության բարձրաստիճան պաշտոնյաներ և դեսպանության անձնակազմը։ «Ազատարար Սան Մարտինի» շքանշանը է Արգենտինայի բարձրագույն պետական պարգևը օտարերկրյա քաղաքացիներին։"
+    },
+    "url": "https://armenpress.am/hy/article/1268146",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Արգենտինայում ՀՀ դեսպան Հովհաննես Վիրաբյանը պարգևատրվել է «Ազատարար Սան Մարտինի» շքանշանով",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/11/sm2wnP7NwqcvjS63ybaWeSMdUVRg39MlQzhHRTNX.webp",
+    "rubric": "armenie",
+    "date": "2026-12-11T16:29:00.000Z",
+    "checkedAt": "2026-12-11T16:42:53.300Z",
+    "hash": "62862a31c9dd",
+    "lastCallAt": "2026-12-11T16:42:53.300Z"
+  },
   "https://armenpress.am/ru/article/1268033": {
     "attempts": 1,
     "resumes": {
@@ -3248,6 +3300,22 @@
     "date": "2026-12-11T15:30:27.000Z",
     "checkedAt": "2026-12-11T16:32:16.671Z",
     "stub": true
+  },
+  "https://civilnet.am/hy/news/1015923": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ադրբեջանը վերջին օրերին տարածել է մի քանի ուղղությամբ հստակեցնող հայտարարություններ։ Առաջին հղված են Թեհրանին, ապա՝ Մոսկվային և Բրյուսելին։ Եվրամիությունը բարձրաձայնել է Ադրբեջանի մարդու իրավունքների հարցերը, իսկ Մոսկվան՝ բողոքել Երևանում անցկացված գիտաժողովի ուղերձներից։"
+    },
+    "url": "https://civilnet.am/hy/news/1015923",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "Բաքուն դժգոհ է ԵՄ-ից, Մոսկվայից և Թեհրանից",
+    "image": "https://civilnet.am/storage/media/26/12/11/U3VRM8dyX0xjKayb.webp",
+    "rubric": "politique",
+    "date": "2026-12-11T16:36:22.000Z",
+    "checkedAt": "2026-12-11T16:42:53.300Z",
+    "hash": "d7196461ac49",
+    "lastCallAt": "2026-12-11T16:42:53.300Z"
   },
   "https://civilnet.am/ru/news/1015920": {
     "attempts": 1,
@@ -6117,6 +6185,17 @@
     "hash": "d1b37dfd6430",
     "lastCallAt": "2026-12-11T14:30:39.997Z"
   },
+  "https://news.am/hy/news/1080764": {
+    "url": "https://news.am/hy/news/1080764",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսրայելը և Եվրամիությունը վերսկսել են երկխոսությունը կես տարվա դիվանագիտական դադարից հետո",
+    "image": "https://news.am/storage/media/26/05/07/L5Nuj9CEZFIAVv5y.webp",
+    "rubric": "politique",
+    "date": "2026-12-11T16:34:00.000Z",
+    "checkedAt": "2026-12-11T16:42:53.300Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1080766": {
     "url": "https://news.am/hy/news/1080766",
     "lang": "hy",
@@ -7220,6 +7299,22 @@
     "hash": "fc153acebd82",
     "lastCallAt": "2026-12-11T14:30:39.997Z"
   },
+  "https://news.am/ru/news/1080764": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Израиль и Евросоюз возобновили прямой диалог на высшем уровне после почти полугодовой паузы. Новый глава МИД Израиля Яир Лапид провел телефонный разговор с верховным представителем ЕС Кайей Каллас в день присяги премьер-министра Гади Айзенкота. Лапид подчеркнул важность партнерства и договорился о личной встрече, а Каллас назвала Израиль «живой демократией и давним партнером ЕС». Контакты были заморожены с июня после того, как предшественник Лапида Гидеон Саар фактически внес Каллас в черный список из-за сравнения политики Израиля с апартеидом."
+    },
+    "url": "https://news.am/ru/news/1080764",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Израиль и Евросоюз возобновили диалог после полугодовой дипломатической паузы",
+    "image": "https://news.am/storage/media/26/05/07/L5Nuj9CEZFIAVv5y.webp",
+    "rubric": "politique",
+    "date": "2026-12-11T16:34:00.000Z",
+    "checkedAt": "2026-12-11T16:42:53.300Z",
+    "hash": "b90f02ffe73a",
+    "lastCallAt": "2026-12-11T16:42:53.300Z"
+  },
   "https://news.am/ru/news/1080766": {
     "url": "https://news.am/ru/news/1080766",
     "lang": "ru",
@@ -7317,6 +7412,17 @@
     "rubric": "politique",
     "date": "2026-12-11T16:02:37.000Z",
     "checkedAt": "2026-12-11T16:32:16.671Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1080791": {
+    "url": "https://news.am/ru/news/1080791",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Ещё раз подтверждаю: Давид Амбарцумян через несколько месяцев будет на свободе — адвокат",
+    "image": "https://news.am/storage/media/26/12/11/DtW6K6AAjyvY6Jtd.webp",
+    "rubric": "politique",
+    "date": "2026-12-11T16:15:10.000Z",
+    "checkedAt": "2026-12-11T16:42:53.300Z",
     "stub": true
   },
   "https://ru.armradio.am/2026/12/11/%d0%b2-%d0%b8%d0%b7%d1%80%d0%b0%d0%b8%d0%bb%d0%b5-%d1%81%d1%84%d0%be%d1%80%d0%bc%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%be-%d0%bd%d0%be%d0%b2%d0%be%d0%b5-%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d1%82%d0%b5/": {
