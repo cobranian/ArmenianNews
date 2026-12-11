@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:23:40.788Z",
+  "generatedAt": "2026-12-11T22:23:44.054Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
-          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
-          "date": "2026-12-11T13:50:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
-        },
-        {
           "title": "Le dram arménien atteint un niveau historique face à l’euro",
           "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
           "date": "2026-12-11T05:39:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
+        },
+        {
+          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
+          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
+          "date": "2026-12-11T13:50:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -317,17 +317,17 @@
           "rubric": "culture"
         },
         {
-          "title": "Cinq films français pour changer notre regard sur la biodiversité",
-          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
-          "rubric": "monde"
-        },
-        {
           "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
           "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
+          "rubric": "monde"
+        },
+        {
+          "title": "Cinq films français pour changer notre regard sur la biodiversité",
+          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
           "rubric": "monde"
         },
         {
@@ -5639,7 +5639,7 @@
             "rubric": "diaspora"
           },
           {
-            "title": "Investing in Armenia’s Future: AUA Builds on 35 Years of Diaspora Support",
+            "title": "AUA Builds on 35 Years of Diaspora Support",
             "url": "https://asbarez.com/investing-in-armenias-future-aua-builds-on-35-years-of-diaspora-support/",
             "date": "2026-12-11T17:52:19.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11094747/AUA35.jpg",
@@ -6102,10 +6102,40 @@
         "label": "Հայաստան",
         "articles": [
           {
+            "title": "Եւրոմիութիւնը Պիտի Շարունակէ Աջակցիլ Հայաստանի Եւ Ատրպէյճանի Միջեւ Խաղաղութեան Հաստատման",
+            "url": "https://asbarez.am/archives/514349",
+            "date": "2026-12-11T22:21:59.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11142124/1212Grono.png"
+          },
+          {
+            "title": "Ոչ Եւս Է Ազգային Յիշողութեան Լուռ Վկան՝ Բիւրակն Չերազը",
+            "url": "https://asbarez.am/archives/514336",
+            "date": "2026-12-11T22:03:28.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11140300/1211Pyuragn-Cheraz.jpg"
+          },
+          {
+            "title": "Հրանդ Տինքի Սպանութեան Քսանամեակին Նուիրուած Ձեռնարկ UCLA-ի Մէջ",
+            "url": "https://asbarez.am/archives/514332",
+            "date": "2026-12-11T22:00:43.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11140022/1211Dink1.jpg"
+          },
+          {
+            "title": "Հայկական Եռագոյնը՝ Գրենադա Հիլզի 43րդ Շքերթում",
+            "url": "https://asbarez.am/archives/514328",
+            "date": "2026-12-11T21:57:24.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11135703/1209Proud-Armenians1.jpeg"
+          },
+          {
+            "title": "ՀՅԴ Արեւմտեան Ամերիկայի Կեդրոնական Կոմիտէն Այցելեց ՀՕՄի Արեւմտեան Ամերիկայի Շրջանային Վարչութեան",
+            "url": "https://asbarez.am/archives/514302",
+            "date": "2026-12-11T21:39:50.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11133928/1211ARF-CC-Visits-ARS.jpg"
+          },
+          {
             "title": "Ծերակուտականներ Հետաքննութիւն Կը Պահանջեն Պաքուի Դէմ Պատժամիջոցները Վերցնելու Թրամփի Որոշումին Գծով",
             "url": "https://asbarez.am/archives/514288",
             "date": "2026-12-11T21:16:30.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11132046/1211anc1-1.png"
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11133149/1211anc1-1-1.png"
           },
           {
             "title": "Տաթեւ Եւ Տաթեւի Անապատ Վանական Համալիրներուն Տրուեցաւ ԵՈՒՆԵՍՔՕի Ուժեղացուած Պաշտպանութեան Կարգավիճակ",
@@ -6130,36 +6160,6 @@
             "url": "https://asbarez.am/archives/514247",
             "date": "2026-12-10T21:54:53.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10135433/1211nigol.jpg"
-          },
-          {
-            "title": "«Այն Ճանապարհը, Որն Ընտրել Է Հայաստանի Գործող Իշխանութիւնը, Անհամատեղելի Է Արցախ Ունենալու Հետ». Շահրամանեան",
-            "url": "https://asbarez.am/archives/514231",
-            "date": "2026-12-10T21:26:50.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10132619/1211Samuel.jpg"
-          },
-          {
-            "title": "Պաքուի Մէջ Պահուող Հայերը Ստացած Են Իրենց Ուղղուած Նամակները. Կ’արձագանգէ Դաւիթ Բաբայեան",
-            "url": "https://asbarez.am/archives/514235",
-            "date": "2026-12-10T20:35:00.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10132914/1211Tavit.jpg"
-          },
-          {
-            "title": "Ծերակոյտը Միաձայնութեամբ Հաստատեց Կլենտէյլի Նամակատունը Ամերիկահայ Ծովակալ Փօլ Իկնէյշըսի Անունով Կոչելու Բանաձեւը",
-            "url": "https://asbarez.am/archives/514203",
-            "date": "2026-12-10T19:47:12.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10114728/1210Paul-Ignatius.jpg"
-          },
-          {
-            "title": "Հայաստան-Եւրոմիութիւն Յարաբերութիւնները Որեւէ Դրացի Երկրի Դէմ Չեն. Մարակոս",
-            "url": "https://asbarez.am/archives/514179",
-            "date": "2026-12-09T23:51:13.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09155043/1210Tesban.png"
-          },
-          {
-            "title": "Եւրոպական Խորհուրդի Նախարարներու Կոմիտէն Ընդունեց Հայաստան–Եւրոպական Խորհուրդ 2027-2030ի Գործողութիւններու Ծրագիրը",
-            "url": "https://asbarez.am/archives/514175",
-            "date": "2026-12-09T23:47:55.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/09154705/1210EU.jpg"
           }
         ]
       },
@@ -6168,10 +6168,59 @@
         "label": "Գլխաւոր Լուրեր",
         "articles": [
           {
+            "title": "Եւրոմիութիւնը Պիտի Շարունակէ Աջակցիլ Հայաստանի Եւ Ատրպէյճանի Միջեւ Խաղաղութեան Հաստատման",
+            "url": "https://asbarez.am/archives/514349",
+            "date": "2026-12-11T22:21:59.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11142124/1212Grono.png",
+            "rubric": "politique"
+          },
+          {
+            "title": "Լոս Անճելըսի Ընտրեալ Քաղաքապետ Ռաման Աննա Յովասափեանը Ղեկավար Պաշտօնի Նշանակեց",
+            "url": "https://asbarez.am/archives/514339",
+            "date": "2026-12-11T22:09:45.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11140930/1211Anna-Hovasapian.jpg",
+            "rubric": "politique"
+          },
+          {
+            "title": "Ոչ Եւս Է Ազգային Յիշողութեան Լուռ Վկան՝ Բիւրակն Չերազը",
+            "url": "https://asbarez.am/archives/514336",
+            "date": "2026-12-11T22:03:28.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11140300/1211Pyuragn-Cheraz.jpg",
+            "rubric": "societe"
+          },
+          {
+            "title": "Հրանդ Տինքի Սպանութեան Քսանամեակին Նուիրուած Ձեռնարկ UCLA-ի Մէջ",
+            "url": "https://asbarez.am/archives/514332",
+            "date": "2026-12-11T22:00:43.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11140022/1211Dink1.jpg",
+            "rubric": "economie"
+          },
+          {
+            "title": "Հայկական Եռագոյնը՝ Գրենադա Հիլզի 43րդ Շքերթում",
+            "url": "https://asbarez.am/archives/514328",
+            "date": "2026-12-11T21:57:24.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11135703/1209Proud-Armenians1.jpeg",
+            "rubric": "armenie"
+          },
+          {
+            "title": "Ազգային Առաջնորդարանի Տիկնանց Օժանդակ Մարմինի Ամանորի Եւ Ս. Ծննդեան Ճաշկերոյթը",
+            "url": "https://asbarez.am/archives/514306",
+            "date": "2026-12-11T21:45:52.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11134216/1211Lady1.jpg",
+            "rubric": "societe"
+          },
+          {
+            "title": "ՀՅԴ Արեւմտեան Ամերիկայի Կեդրոնական Կոմիտէն Այցելեց ՀՕՄի Արեւմտեան Ամերիկայի Շրջանային Վարչութեան",
+            "url": "https://asbarez.am/archives/514302",
+            "date": "2026-12-11T21:39:50.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11133928/1211ARF-CC-Visits-ARS.jpg",
+            "rubric": "politique"
+          },
+          {
             "title": "Ծերակուտականներ Հետաքննութիւն Կը Պահանջեն Պաքուի Դէմ Պատժամիջոցները Վերցնելու Թրամփի Որոշումին Գծով",
             "url": "https://asbarez.am/archives/514288",
             "date": "2026-12-11T21:16:30.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11132046/1211anc1-1.png",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11133149/1211anc1-1-1.png",
             "rubric": "politique"
           },
           {
@@ -6187,55 +6236,6 @@
             "date": "2026-12-10T22:28:27.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10145759/1211Datev1-1.jpg",
             "rubric": "politique"
-          },
-          {
-            "title": "«Անհամաչափ Խաղաղութիւն. Հայաստան Կը Ստանձնէ Պարտաւորութիւններ, Ատրպէյճանը՝ Ոչ Մէկ Երաշխիք. Հայ Դատի Կեդրոնական Խորհուրդ",
-            "url": "https://asbarez.am/archives/514260",
-            "date": "2026-12-10T22:23:53.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10151338/20261210-ConstitutionBrief-cover-1-1.png",
-            "rubric": "politique"
-          },
-          {
-            "title": "Վարչապետը Նոր Գործարք Կ՛առաջարկէ, Ընդդիմութիւնը Դարձեալ Կը Մերժէ",
-            "url": "https://asbarez.am/archives/514252",
-            "date": "2026-12-10T21:58:46.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10135749/1211Sahmanatroutioun-1.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Փաշինեան Առաջնահերթ Կը Նկատէ ԵԱՏՄի Մէջ Առեւտրական Խոչընդոտներու Վերացումը",
-            "url": "https://asbarez.am/archives/514247",
-            "date": "2026-12-10T21:54:53.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10135433/1211nigol.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "«Այն Ճանապարհը, Որն Ընտրել Է Հայաստանի Գործող Իշխանութիւնը, Անհամատեղելի Է Արցախ Ունենալու Հետ». Շահրամանեան",
-            "url": "https://asbarez.am/archives/514231",
-            "date": "2026-12-10T21:26:50.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10132619/1211Samuel.jpg",
-            "rubric": "opinion"
-          },
-          {
-            "title": "Պաքուի Մէջ Պահուող Հայերը Ստացած Են Իրենց Ուղղուած Նամակները. Կ’արձագանգէ Դաւիթ Բաբայեան",
-            "url": "https://asbarez.am/archives/514235",
-            "date": "2026-12-10T20:35:00.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10132914/1211Tavit.jpg",
-            "rubric": "societe"
-          },
-          {
-            "title": "Բարձր Խոլեստերին․ Ինչ Պէտք Է Իմանալ Եւ Ինչպէս Վերահսկել Այն",
-            "url": "https://asbarez.am/archives/514225",
-            "date": "2026-12-10T20:24:47.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10122308/1212AH.jpg",
-            "rubric": "societe"
-          },
-          {
-            "title": "Բարիք",
-            "url": "https://asbarez.am/archives/514218",
-            "date": "2026-12-10T20:13:36.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/10121208/1212par2.jpeg",
-            "rubric": "societe"
           }
         ]
       },
@@ -6243,6 +6243,18 @@
         "categoryKey": "kaghoutigyanken",
         "label": "Գաղութի Կեանքէն",
         "articles": [
+          {
+            "title": "Լոս Անճելըսի Ընտրեալ Քաղաքապետ Ռաման Աննա Յովասափեանը Ղեկավար Պաշտօնի Նշանակեց",
+            "url": "https://asbarez.am/archives/514339",
+            "date": "2026-12-11T22:09:45.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11140930/1211Anna-Hovasapian.jpg"
+          },
+          {
+            "title": "Ազգային Առաջնորդարանի Տիկնանց Օժանդակ Մարմինի Ամանորի Եւ Ս. Ծննդեան Ճաշկերոյթը",
+            "url": "https://asbarez.am/archives/514306",
+            "date": "2026-12-11T21:45:52.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11134216/1211Lady1.jpg"
+          },
           {
             "title": "«Մասիս Քեպապ»ը Կը Տօնէ Իր 8րդ Մասնաճիւղին Բացումը Հոլիվուտ-Պըրպենք Օդակայանին Մէջ",
             "url": "https://asbarez.am/archives/514199",
@@ -6290,18 +6302,6 @@
             "url": "https://asbarez.am/archives/514022",
             "date": "2026-12-08T22:13:09.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/08141228/0000RJW-1.jpg"
-          },
-          {
-            "title": "Տեսակցութիւն Մը…",
-            "url": "https://asbarez.am/archives/514019",
-            "date": "2026-12-08T22:08:42.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/09/23144419/0000Kevork-Bedigian.jpg"
-          },
-          {
-            "title": "Քրեսենթա Հովիտի Հայ Կեդրոնը Կը Գնահատէ Դպրոցական Անցումներու Պատասխանատուները",
-            "url": "https://asbarez.am/archives/513914",
-            "date": "2026-12-07T23:50:57.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/07154823/1207CV1.jpeg"
           }
         ]
       },
