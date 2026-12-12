@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-12",
+  "lang": "de",
+  "generatedAt": "2026-12-12T03:35:46.603Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über innenpolitische Spannungen, den Friedensprozess mit Aserbaidschan sowie wirtschaftliche und gesellschaftliche Entwicklungen.",
+  "topics": [
+    {
+      "title": "Friedensprozess mit Aserbaidschan stockt",
+      "text": "Ministerpräsident Paschinjan schliesst ein Friedensabkommen beim anstehenden Treffen in Miami aus. Er wirft Baku vor, mit dem Begriff \"Westliches Aserbaidschan\" den Friedensprozess zu untergraben. Der Europäische Gerichtshof für Menschenrechte hält indessen vorläufige Massnahmen für in Aserbaidschan inhaftierte Armenier aufrecht und fordert Urteile sowie medizinische Berichte.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-affirme-que-lutilisation-par-bakou-de-lazerbaidjan-occidental-sape-le-processus-de-paix/",
+          "title": "Pachinian affirme que l’utilisation par Bakou de ‘l’Azerbaïdjan occidental’ sape le processus de paix"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015896",
+          "title": "De retour d’Azerbaïdjan, Alen Simonyan dénonce le discours irrédentiste de Bakou"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/aucun-accord-de-paix-armenie-azerbaidjan-prevu-a-miami-selon-pachinian/",
+          "title": "Aucun accord de paix Arménie-Azerbaïdjan prévu à Miami, selon Pachinian"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-cedh-maintient-les-mesures-provisoires-pour-les-armeniens-detenus-en-azerbaidjan-exige-des-verdicts-et-dossiers-medicaux/",
+          "title": "La CEDH Maintient les Mesures Provisoires pour les Arméniens Détenus en Azerbaïdjan, Exige des Verdicts et Dossiers Médicaux"
+        }
+      ]
+    },
+    {
+      "title": "Paschinjan bietet Opposition Rücktritt an",
+      "text": "Der Ministerpräsident schlägt der Opposition einen Deal vor: Er würde sein Amt niederlegen, wenn die Opposition im Gegenzug auf bestimmte Forderungen verzichtet. Gleichzeitig warnt er vor der Entstehung neuer Oligarchen im Land. Beobachter sehen darin einen Versuch, den innenpolitischen Druck zu verringern.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-propose-un-accord-a-lopposition-pour-quitter-ses-fonctions/",
+          "title": "Le Premier ministre arménien propose un accord à l’opposition pour quitter ses fonctions"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-pachinian-refuse-lemergence-de-nouveaux-oligarques/",
+          "title": "Le Premier ministre arménien Pachinian refuse l’émergence de nouveaux oligarques"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36580/",
+          "title": "Selon Gor Abrahamian, Pachinian place Moscou et l’opposition face à un choix avec ses référendums"
+        }
+      ]
+    },
+    {
+      "title": "Kotscharjan zu Entschuldigung und Zahlung verurteilt",
+      "text": "Ein Gericht hat den ehemaligen Präsidenten Robert Kotscharjan verurteilt, sich bei Parlamentspräsident Alen Simonian zu entschuldigen und 1,5 Millionen Dram Schadenersatz zu zahlen. Das Urteil fällt in eine Phase erhöhter politischer Spannungen zwischen Regierung und Opposition.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015912",
+          "title": "Robert Kotcharian condamné à présenter ses excuses à Alen Simonian et à lui verser 1,5 million de drams"
+        }
+      ]
+    },
+    {
+      "title": "Wirtschaftliche Massnahmen und Währungsentwicklung",
+      "text": "Die Grenze für das Kleinunternehmerregime wird auf 50 Millionen Dram angehoben. Gleichzeitig hat der armenische Dram einen historischen Höchststand gegenüber dem Euro erreicht. Die Regierung plant zudem Vereinfachungen bei der Registrierung von Medikamenten, was zu Preissenkungen führen könnte.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
+          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "title": "Le dram arménien atteint un niveau historique face à l’euro"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015902",
+          "title": "L’Arménie simplifie l’enregistrement des médicaments : vers une baisse des prix?"
+        }
+      ]
+    },
+    {
+      "title": "Bau des TRIPP-Projekts beginnt 2027",
+      "text": "Ministerpräsident Paschinjan kündigte den Baubeginn des Infrastrukturprojekts TRIPP für das Jahr 2027 an. Das Vorhaben soll die Verkehrsanbindung und wirtschaftliche Entwicklung des Landes fördern.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/debut-de-la-construction-du-projet-tripp-prevu-pour-2027-selon-pachinian/",
+          "title": "Début de la construction du projet TRIPP prévu pour 2027, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Zusammenarbeit mit Frankreich und Litauen",
+      "text": "Armenien und Frankreich vereinbarten die Einrichtung eines \"Cybercampus\" in Armenien. Aussenminister Mirsojan hob hervor, dass Litauen zu den entschiedensten Befürwortern einer Annäherung Armeniens an die EU gehört.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268090",
+          "title": "Ararat Mirzoyan: la Lituanie a toujours été l’un des plus fervents partisans du rapprochement de l’Arménie avec l’UE"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268056",
+          "title": "Un « Cybercampus » sera créé en Arménie en coopération avec la France"
+        }
+      ]
+    },
+    {
+      "title": "Junior Eurovision Song Contest in Jerewan",
+      "text": "Der Junior Eurovision Song Contest wird in Jerewan ausgetragen. Die Veranstaltung unterstreicht die kulturelle Präsenz Armeniens auf internationaler Bühne.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-11/",
+          "title": "Culture arménienne — Eurovision Junior organisé à Erevan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-12",
+  "lang": "es",
+  "generatedAt": "2026-12-12T03:35:46.603Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada destaca la condecoración al embajador armenio en Argentina, los avances en la protección del patrimonio cultural y los desarrollos diplomáticos en torno a Armenia, Turquía y la Unión Económica Euroasiática.",
+  "topics": [
+    {
+      "title": "Argentina distingue al embajador armenio Hovhannes Virabyan",
+      "text": "El gobierno argentino condecoró al embajador de Armenia en Buenos Aires, Hovhannes Virabyan, con la Orden del Libertador San Martín. La distinción reconoce su labor diplomática y el fortalecimiento de los lazos bilaterales.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/argentina-condecoro-al-embajador-de-armenia-hovhannes-virabyan-con-la-orden-del-libertador-san-martin/",
+          "title": "Argentina condecoró al embajador de Armenia Hovhannes Virabyan con la Orden del Libertador San Martín"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268146",
+          "title": "El embajador de Armenia en Argentina, Hovhannes Virabyan, fue condecorado con la Orden del Libertador San Martín"
+        }
+      ]
+    },
+    {
+      "title": "La UNESCO refuerza la protección de los monasterios de Tatev y Tatevi Anapat",
+      "text": "La organización otorgó protección reforzada a los complejos monásticos de Tatev y Tatevi Anapat, situados en Armenia. La medida busca salvaguardar su valor histórico y arquitectónico frente a riesgos potenciales.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/unesco-proteccion-reforzada-monasterios-tatev-tatevi/",
+          "title": "UNESCO otorga protección reforzada a Tatev y Tatevi Anapat"
+        }
+      ]
+    },
+    {
+      "title": "Turquía aprueba la restauración del monasterio armenio Surp Asdvadzadzin",
+      "text": "Las autoridades turcas autorizaron la restauración del monasterio armenio Surp Asdvadzadzin. La decisión se produce en medio de presiones para la reapertura de pasos fronterizos y el ferrocarril con Armenia.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/presion-turquia-puestos-fronterizos-ferrocarril-armenia/",
+          "title": "Presión en Turquía por reabrir puestos fronterizos y el ferrocarril con Armenia"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/turquia-restaurar-monasterio-armenio-surp-asdvadzadzin/",
+          "title": "Turquía aprueba restaurar monasterio armenio Surp Asdvadzadzin"
+        }
+      ]
+    },
+    {
+      "title": "Líderes de la UEE firman acuerdos y debaten la igualdad en la integración",
+      "text": "Los jefes de gobierno de la Unión Económica Euroasiática suscribieron cinco acuerdos en Moscú. El primer ministro armenio, Nikol Pashinyan, reclamó igualdad de condiciones y destacó el inicio del corredor de transporte TRIPP.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/jefes-gobierno-uee-firman-documentos-armenia-2026/",
+          "title": "Jefes de gobierno de la UEE firman cinco acuerdos en Moscú"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/nikol-pashinyan-uee-igualdad-oportunidades/",
+          "title": "Pashinyan pide igualdad en la UEE y destaca inicio del TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268110",
+          "title": "Pashinyan: “La implementación de TRIPP traerá beneficios concretos a todos los países de la CEI”"
+        }
+      ]
+    },
+    {
+      "title": "Lituania reafirma su apoyo al acercamiento de Armenia a la Unión Europea",
+      "text": "El canciller lituano, Kęstutis Budrys, manifestó el interés de su país en respaldar el camino europeo de Armenia. Su homólogo armenio, Ararat Mirzoyan, calificó a Lituania como uno de los principales impulsores de ese acercamiento.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268090",
+          "title": "Ararat Mirzoyan: “Lituania siempre fue uno de los principales impulsores del acercamiento de Armenia a la Unión Europea”"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268086",
+          "title": "Kęstutis Budrys: “Lituania está interesada en apoyar el camino europeo de Armenia”"
+        }
+      ]
+    },
+    {
+      "title": "Rusia ofrece mediar en la normalización entre Armenia y Azerbaiyán",
+      "text": "El viceministro ruso, Mijaíl Galuzin, aseguró que Moscú está dispuesto a apoyar la normalización de relaciones entre Ereván y Bakú si las partes lo solicitan. También confirmó que las negociaciones entre Pashinyan y Putin transcurrieron en un clima constructivo.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268054",
+          "title": "Vicecanciller ruso asegura que las negociaciones entre Pashinyan y Putin se desarrollaron en un clima constructivo"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268051",
+          "title": "Galuzin: “Rusia está dispuesta a apoyar a Armenia y Azerbaiyán en la normalización de sus relaciones si es necesario”"
+        }
+      ]
+    },
+    {
+      "title": "El proyecto de nueva Constitución armenia recibe escasa respuesta en la consulta oficial",
+      "text": "El Ministerio de Justicia envió el borrador a más de 40 organismos, pero solo alrededor del 5 % remitió observaciones. La baja participación marca el proceso de reforma constitucional en curso.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268085",
+          "title": "El Ministerio de Justicia informa que el proyecto de nueva Constitución se envió a más de 40 organismos, pero solo respondió alrededor del 5% de sus destinatarios"
+        }
+      ]
+    }
+  ]
+}

@@ -18,7 +18,7 @@
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
   "https://asbarez.am/archives/514332": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/514332",
     "lang": "hy",
@@ -27,7 +27,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11141416/Hrant-Dink-Funeral.jpg",
     "rubric": "armenie",
     "date": "2026-12-12T01:34:04.000Z",
-    "checkedAt": "2026-12-12T02:31:53.984Z"
+    "checkedAt": "2026-12-12T03:37:36.575Z"
   },
   "https://asbarez.am/archives/514370": {
     "attempts": 1,
@@ -580,5 +580,38 @@
     "hash": "5f2246d1cb4b",
     "lastCallAt": "2026-12-12T02:31:53.984Z",
     "geminiAt": "2026-12-12T02:31:53.984Z"
+  },
+  "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/": {
+    "attempts": 3,
+    "resumes": {
+      "hy": "Մամուլի ազգային ակումբի ղեկավար Նարինէ Մկրտչեանն անդրադարձել է ԱՄՆ նախկին դիւանագետ Մեթիւ Բրայզայի գործունեությանը, ով 2011-2012 թթ․ եղել է Ադրբեջանում ԱՄՆ դեսպանը։ 2010 թվականին Սենատում նրա նշանակման դեմ առարկություններ էին եղել շահերի բախման, կնոջ՝ Զեյնո Բարանի հետազոտությունների և ադրբեջանցի պաշտոնյաների հետ կապերի պատճառով։ Դիվանագիտական պաշտոնից հեռանալուց հետո՝ 2012 թվականի մայիսին, Բրայզան դարձել է թուրքական Turcas Petrol ընկերության տնօրենների խորհրդի անդամ, ինչպես նաև հետագայում ներգրավվել ադրբեջանական Aznar և Azmeco ընկերություններում։"
+    },
+    "url": "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan.jpg",
+    "rubric": "diaspora",
+    "date": "2026-12-12T03:00:00.000Z",
+    "checkedAt": "2026-12-12T03:37:36.575Z",
+    "hash": "b0817581000b",
+    "lastCallAt": "2026-12-12T03:37:36.575Z",
+    "geminiAt": "2026-12-12T03:37:36.575Z"
+  },
+  "https://www.oragark.com/hy/us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "ԱՄՆ երրորդ շրջանի վերաքննիչ դատարանը 2025 թվականի ապրիլի 1-ին ուժի մտնեց ներգաղթի մարմինների որոշումը, որով թուրքական «գորշ գայլեր» կազմակերպությունը (Ülkü Ocakları) դասակարգվել է երրորդ կարգի ահաբեկչական կազմակերպություն։ Դատական կոլեգիան հաստատեց, որ Թուրքիայի քաղաքացի Աշքըն Օզթուրքը կազմակերպությունում ղեկավարական պաշտոն է զբաղել և նյութական աջակցություն է ցուցաբերել՝ վճռելով, որ դա զրկում է նրան ապաստանից և արտաքսումից պաշտպանությունից։ Դատավորների համաձայն՝ ապացույցները կապում են «գորշ գայլերին» 600-ից ավել քաղաքական սպանությունների և 1981 թվականի Հռոմի պապ Յովհաննէս Պողոս II-ի դէմ մահափորձի նախապատրաստմանը։ «Գորշ գայլերը» բացահայտ գործում են Թուրքիայում և սերտ կապեր ունեն Ազգայնական շարժում կուսակցության (ՄՀԿ) հետ, որի նախագահն է Դեւլեթ Բահչելի։"
+    },
+    "url": "https://www.oragark.com/hy/us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "ԱՄՆ-ում հաստատել են թուրքական «գորշ գայլերի» պատկանելութիւնն ահաբեկչական կազմակերպութիւններին",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/05-us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations-768x540.jpg",
+    "rubric": "economie",
+    "date": "2026-12-12T03:00:00.000Z",
+    "checkedAt": "2026-12-12T03:37:36.575Z",
+    "hash": "fc93c7571285",
+    "lastCallAt": "2026-12-12T03:37:36.575Z"
   }
 }

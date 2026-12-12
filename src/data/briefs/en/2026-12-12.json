@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-12",
+  "lang": "en",
+  "generatedAt": "2026-12-12T03:35:46.603Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian media highlight Moscow's pressure on Yerevan over the TRIPP project and a referendum, while domestic headlines focus on parliamentary bills, economic forecasts, and a court ruling against a former president. International coverage includes leadership changes in Israel and EAEU energy integration.",
+  "topics": [
+    {
+      "title": "Russia presses Armenia on TRIPP project and referendum details",
+      "text": "Moscow is urging Yerevan to provide specifics on a planned referendum and the TRIPP initiative, according to Asbarez. A senior Russian diplomat also criticized the TRIPP project, and Armenia's prime minister held brief interviews with Russian TV channels while in Moscow.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/moscow-presses-yerevan-for-details-on-referendum-and-questions-tripp-project/",
+          "title": "Moscow Presses Yerevan for ‘Details’ on Referendum and Questions TRIPP Project"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015921",
+          "title": "Senior Russian diplomat criticizes TRIPP"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080721",
+          "title": "Armenia premier has short interviews with Russia TV channels, in Moscow (VIDEO)"
+        }
+      ]
+    },
+    {
+      "title": "Armenian parliament advances multiple legislative packages",
+      "text": "Lawmakers passed bills on mandatory mobile phone IMEI registration, detention credit rules, stricter child transport regulations, and a measure closing a loophole in domestic violence legislation. The justice ministry also reported limited feedback on a new draft constitution sent to over 40 agencies.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268137",
+          "title": "Armenian parliament passes bill on mandatory mobile phone IMEI registration at first reading"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268135",
+          "title": "Armenian parliament passes Vardevanyan’s bill on detention credit at first reading"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268129",
+          "title": "Armenian parliament passes package of bills tightening rules on transporting children by car"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268119",
+          "title": "Parliament adopts bill closing genuine-remorse loophole in domestic violence legislation"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080686",
+          "title": "Armenia justice ministry: New draft constitution sent to more than 40 agencies, 5% respond so far"
+        }
+      ]
+    },
+    {
+      "title": "Economic growth forecast and EAEU electricity market launch",
+      "text": "The World Bank projects 5.6% GDP growth for Armenia in 2026. Meanwhile, the Eurasian Economic Union is set to launch a single electricity market on January 1, with Russian officials citing EAEU ties as a guarantee of Armenia's stability.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080761",
+          "title": "Single electricity market to operate in Eurasian Economic Union starting from January 1"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268127",
+          "title": "World Bank forecasts 5.6% economic growth for Armenia in 2026"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268122",
+          "title": "EAEU countries move toward common electricity market launch"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080652",
+          "title": "Economic ties within EAEU have become guarantee of Armenia's stability, Russia deputy FM says"
+        }
+      ]
+    },
+    {
+      "title": "Former president Kocharyan ordered to pay damages for remarks",
+      "text": "A court ordered former President Robert Kocharyan to pay 1 million drams for comments made against Security Council chief Alen Simonyan. In a separate case, a former Nagorno-Karabakh interior minister repaid over 208 million drams for allegedly embezzled property.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268126",
+          "title": "Former Nagorno-Karabakh interior minister repays AMD 208.125 million, the full value of allegedly embezzled property"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080690",
+          "title": "Armenia former President Robert Kocharyan ordered by court to pay 1 million drams for remarks made against Security Council chief Alen Simonyan"
+        }
+      ]
+    },
+    {
+      "title": "Israel sees leadership change as Netanyahu ousted",
+      "text": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and chaired his first cabinet meeting. U.S. President Trump congratulated Eisenkot, while Trump also remarked that Israel's new premier will be better with the outside world.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/11/israeli-pm-gadi-eisenkot-chairs-first-cabinet-meeting-after-ousting-netanyahu/",
+          "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/11/buyer-of-princess-dianas-5-8m-revenge-dress-revealed/",
+          "title": "Buyer of Princess Diana’s $5.8m ‘revenge dress’ revealed"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268034",
+          "title": "Trump congratulates Israel's new PM Eisenkot"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268033",
+          "title": "Israel's Eisenkot ousts Netanyahu"
+        }
+      ]
+    },
+    {
+      "title": "CIS prime ministers gather in Moscow for joint events",
+      "text": "Prime Minister Pashinyan participated in a joint video and photo session with fellow CIS heads of government in Moscow. He also visited the Moskino Film Park alongside them, and stated that peace between Armenia and Azerbaijan opens a new chapter in South Caucasus history.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268117",
+          "title": "Pashinyan visits Moskino Film Park with fellow CIS prime ministers"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080698",
+          "title": "Armenia’s Pashinyan participates in CIS premiers’ joint video-photo shoot in Moscow (VIDEO)"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080680",
+          "title": "PM Pashinyan: Peace between Armenia, Azerbaijan opens new chapter in South Caucasus history"
+        }
+      ]
+    },
+    {
+      "title": "Report highlights tripling of Armenians unable to afford basic needs",
+      "text": "A newspaper report indicates the number of people in Armenia without the means to buy food and clothing has tripled. The finding underscores growing social vulnerability amid other economic developments.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1080589",
+          "title": "Newspaper: Number of people without means to buy food, clothing triples in Armenia"
+        }
+      ]
+    }
+  ]
+}

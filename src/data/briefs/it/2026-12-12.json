@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-12",
+  "lang": "it",
+  "generatedAt": "2026-12-12T03:35:46.603Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La giornata è segnata da tensioni politiche interne, sviluppi nel dialogo con l'Azerbaigian e misure economiche rilevanti.",
+  "topics": [
+    {
+      "title": "Pashinyan propone dimissioni in cambio di accordo con l'opposizione",
+      "text": "Il Primo Ministro armeno ha offerto un accordo all'opposizione per lasciare il proprio incarico. La mossa arriva in un contesto di forti pressioni politiche interne.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-propose-un-accord-a-lopposition-pour-quitter-ses-fonctions/",
+          "title": "Le Premier ministre arménien propose un accord à l’opposition pour quitter ses fonctions"
+        }
+      ]
+    },
+    {
+      "title": "Processo di pace con l'Azerbaigian: accuse e assenza di accordi imminenti",
+      "text": "Pashinyan afferma che l'uso del termine 'Azerbaigian occidentale' da parte di Baku mina il processo di pace. Nessun accordo di pace è previsto per l'incontro a Miami, mentre la CEDH mantiene le misure provvisorie per i detenuti armeni richiedendo verdetti e cartelle cliniche.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-affirme-que-lutilisation-par-bakou-de-lazerbaidjan-occidental-sape-le-processus-de-paix/",
+          "title": "Pachinian affirme que l’utilisation par Bakou de ‘l’Azerbaïdjan occidental’ sape le processus de paix"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015896",
+          "title": "De retour d’Azerbaïdjan, Alen Simonyan dénonce le discours irrédentiste de Bakou"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/aucun-accord-de-paix-armenie-azerbaidjan-prevu-a-miami-selon-pachinian/",
+          "title": "Aucun accord de paix Arménie-Azerbaïdjan prévu à Miami, selon Pachinian"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-cedh-maintient-les-mesures-provisoires-pour-les-armeniens-detenus-en-azerbaidjan-exige-des-verdicts-et-dossiers-medicaux/",
+          "title": "La CEDH Maintient les Mesures Provisoires pour les Arméniens Détenus en Azerbaïdjan, Exige des Verdicts et Dossiers Médicaux"
+        }
+      ]
+    },
+    {
+      "title": "Condanna per diffamazione contro l'ex presidente Kocharyan",
+      "text": "Robert Kocharyan è stato condannato a scusarsi con Alen Simonyan e a versare 1,5 milioni di dram. La sentenza riguarda una causa per diffamazione contro l'attuale presidente dell'Assemblea nazionale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015912",
+          "title": "Robert Kotcharian condamné à présenter ses excuses à Alen Simonian et à lui verser 1,5 million de drams"
+        }
+      ]
+    },
+    {
+      "title": "Soglia del regime microimprese alzata a 50 milioni di dram",
+      "text": "Il limite per beneficiare del regime fiscale delle microimprese è stato innalzato a 50 milioni di dram armeni. La misura mira a sostenere le piccole attività economiche.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
+          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams"
+        }
+      ]
+    },
+    {
+      "title": "Avvio costruzione progetto TRIPP previsto per il 2027",
+      "text": "Il Primo Ministro ha annunciato l'inizio dei lavori per il progetto TRIPP, con completamento stimato per il 2027. L'iniziativa rientra nei piani di sviluppo infrastrutturale del governo.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/debut-de-la-construction-du-projet-tripp-prevu-pour-2027-selon-pachinian/",
+          "title": "Début de la construction du projet TRIPP prévu pour 2027, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Creazione di un Cybercampus in cooperazione con la Francia",
+      "text": "Sarà istituito in Armenia un 'Cybercampus' grazie alla collaborazione con la Francia. Il progetto punta a rafforzare le competenze e l'infrastruttura nel settore della sicurezza informatica.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268056",
+          "title": "Un « Cybercampus » sera créé en Arménie en coopération avec la France"
+        }
+      ]
+    },
+    {
+      "title": "L'Università Statale di Erevan eccelle nella classifica di fisica di Shanghai",
+      "text": "L'ateneo armeno si è distinto nel prestigioso ranking accademico globale per la disciplina della fisica. Il risultato conferma la qualità della ricerca scientifica nazionale.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/luniversite-detat-derevan-se-distingue-dans-le-classement-de-physique-de-shanghai/",
+          "title": "L’Université d’État d’Erevan se distingue dans le classement de physique de Shanghai"
+        }
+      ]
+    }
+  ]
+}
