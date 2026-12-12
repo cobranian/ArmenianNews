@@ -17,6 +17,18 @@
     "hash": "3add823b7895",
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
+  "https://asbarez.am/archives/514332": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/514332",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Հրանդ Տինքի Սպանութեան Քսանամեակին Նուիրուած Ձեռնարկ UCLA-ի Մէջ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11141416/Hrant-Dink-Funeral.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-12T01:34:04.000Z",
+    "checkedAt": "2026-12-12T02:31:53.984Z"
+  },
   "https://asbarez.am/archives/514370": {
     "attempts": 1,
     "resumes": {},
@@ -551,5 +563,22 @@
     "checkedAt": "2026-12-02T06:31:08.159Z",
     "hash": "54de7d45d2dc",
     "lastCallAt": "2026-12-02T06:31:08.159Z"
+  },
+  "https://www.oragark.com/hy/hrant-dinks-last-interview-on-the-20th-anniversary-of-his-assassination/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "«Օրակարգ»-ի հրապարակած հարցազրույցում, որը կայացել էր 2006 թվականի նոյեմբերի 5-ին Լոս Անջելըսում, «Ակօս»-ի խմբագիր Հրանդ Տինքը ներկայացրել է ԱՄՆ-ում ունեցած իր հանդիպումներն ու Թեհրան մեկնելու ծրագրերը: Նա մանրամասնել է 1996 թվականի ապրիլին Պոլսում «Ակօս» երկլեզու շաբաթաթերթի հիմնադրումը, որի նպատակն էր Թուրքիայում հայերի իրավունքների պաշտպանությունը և համայնքային կապերի ամրապնդումը: Տինքը նշել է նաև, որ 15 հոգուց բաղկացած թերթն ունի շաբաթական 6000 տպաքանակ, որից ավելի քան 1500-ը հասնում է Սփիւռք, իսկ մոտ 1000-ը՝ թուրք ընթերցողներին:"
+    },
+    "url": "https://www.oragark.com/hy/hrant-dinks-last-interview-on-the-20th-anniversary-of-his-assassination/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Հրանդ Տինքի վերջին հարցազրոյցը. իր սպանութեան 20րդ տարելիցի առթիւ",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/Volume-16-768x554.png",
+    "rubric": "diaspora",
+    "date": "2026-12-12T01:50:13.000Z",
+    "checkedAt": "2026-12-12T02:31:53.984Z",
+    "hash": "5f2246d1cb4b",
+    "lastCallAt": "2026-12-12T02:31:53.984Z",
+    "geminiAt": "2026-12-12T02:31:53.984Z"
   }
 }
