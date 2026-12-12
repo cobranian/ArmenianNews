@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:23:36.150Z",
+  "generatedAt": "2026-12-12T18:23:37.645Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -234,16 +234,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/938003774_1121047257634793_807233878652298481_n.jpg.avif?itok=V7oHIIxO"
         },
         {
-          "title": "L’Arménie prépare la candidature des « Pierres du Dragon » et du sanctuaire de Tirinkatar au patrimoine mondial de l’UNESCO",
-          "url": "https://courrier.am/larmenie-prepare-la-candidature-des-pierres-du-dragon-et-du-sanctuaire-de-tirinkatar-au-patrimoine",
-          "date": "2026-12-10T12:07:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/4G3A1251.JPG.avif?itok=ufZUd82w"
-        },
-        {
           "title": "Des trésors de la librairie H. Samuelian au Matenadaran : le destin retrouvé de manuscrits arméniens",
           "url": "https://courrier.am/des-tresors-de-la-librairie-h-samuelian-au-matenadaran-le-destin-retrouve-de-manuscrits-armeniens",
           "date": "2026-12-04T10:49:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1.png.avif?itok=zJpc-YI7"
+        },
+        {
+          "title": "L’Arménie prépare la candidature des « Pierres du Dragon » et du sanctuaire de Tirinkatar au patrimoine mondial de l’UNESCO",
+          "url": "https://courrier.am/larmenie-prepare-la-candidature-des-pierres-du-dragon-et-du-sanctuaire-de-tirinkatar-au-patrimoine",
+          "date": "2026-12-10T12:07:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/4G3A1251.JPG.avif?itok=ufZUd82w"
         },
         {
           "title": "Un nouveau souffle pour les grandes institutions culturelles de la capitale",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Հանրապետության հրապարակում վառվեցին գլխավոր տոնածառի լույսերը",
+            "url": "https://hy.armradio.am/archives/776413",
+            "date": "2026-12-12T17:35:25.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6553.jpeg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Ձնամաքրման աշխատանքները շարունակվում են՝ հատուկ ուշադրություն դարձնելով մայթերին. Ավինյան",
             "url": "https://hy.armradio.am/archives/776403",
             "date": "2026-12-12T14:37:42.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-12-11T17:37:56.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/06/kyh_2_12-12-2025-768x513.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Ինքնավար էներգաարտադրողների և միկրոէներգաարտադրողների արտադրող կայանների միացման գործընթացը շարունակվում է",
-            "url": "https://hy.armradio.am/archives/776269",
-            "date": "2026-12-11T14:13:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6532.jpeg",
-            "category": "Հասարակություն"
           }
         ]
       },
@@ -3159,6 +3159,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "L’avocat et activiste d’opposition azerbaïdjanais Namizad Safarov condamné à sept ans de prison",
+          "url": "https://armenieinfo.tv/lavocat-et-activiste-dopposition-azerbaidjanais-namizad-safarov-condamne-a-sept-ans-de-prison/",
+          "date": "2026-12-12T17:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/11/visuel-54049-maj.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "FFA : Denis Djorkaeff plébiscité par 69 % des participants à un sondage",
           "url": "https://armenieinfo.tv/ffa-denis-djorkaeff-plebiscite-par-69-des-participants-a-un-sondage/",
           "date": "2026-12-12T16:42:48.000Z",
@@ -3219,13 +3226,6 @@
           "url": "https://armenieinfo.tv/le-premier-ministre-armenien-propose-un-accord-a-lopposition-pour-quitter-ses-fonctions/",
           "date": "2026-12-11T16:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796976125-2085.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Le Premier ministre arménien Pachinian refuse l’émergence de nouveaux oligarques",
-          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-pachinian-refuse-lemergence-de-nouveaux-oligarques/",
-          "date": "2026-12-11T11:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796877120-1528.jpg",
           "rubric": "politique"
         }
       ]
@@ -6839,13 +6839,6 @@
             "rubric": "societe"
           },
           {
-            "title": "Բրայզան ասում է այն, ինչ ձեզնից թաքցնում է Նիկոլ Փաշինեանն իր թիմով․ Մարիաննա Ղահրամանեան",
-            "url": "https://www.oragark.com/hy/bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan.jpg",
-            "rubric": "politique"
-          },
-          {
             "title": "Ղազախստանը յետ է կանչել ԵԱՏՄ պայմանագիրը Հայաստանի նկատմամբ կասեցման նախագիծը",
             "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
             "date": "2026-12-12T03:00:00.000Z",
@@ -6872,6 +6865,13 @@
             "date": "2026-12-12T03:00:00.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/12/05-us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations-768x540.jpg",
             "rubric": "economie"
+          },
+          {
+            "title": "Բրայզան ասում է այն, ինչ ձեզնից թաքցնում է Նիկոլ Փաշինեանն իր թիմով․ Մարիաննա Ղահրամանեան",
+            "url": "https://www.oragark.com/hy/bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan.jpg",
+            "rubric": "politique"
           },
           {
             "title": "Հրանդ Տինքի վերջին հարցազրոյցը. իր սպանութեան 20րդ տարելիցի առթիւ",
@@ -10585,6 +10585,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Ronaldo’s 989th goal, Al-Nassr’s victory (video)",
+            "url": "https://sport.news.am/eng/news/170861/",
+            "date": "2026-12-12T17:57:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170861.jpg"
+          },
+          {
             "title": "Rodrygo trains with Real Madrid 9 months after knee injury",
             "url": "https://sport.news.am/eng/news/170848/",
             "date": "2026-12-11T19:06:00.000Z",
@@ -10637,12 +10643,6 @@
             "url": "https://sport.news.am/eng/news/170830/",
             "date": "2026-12-11T06:07:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170830.jpg"
-          },
-          {
-            "title": "Champions League favorites named",
-            "url": "https://sport.news.am/eng/news/170829/",
-            "date": "2026-12-11T05:35:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170829.jpg"
           }
         ]
       },
@@ -11115,6 +11115,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Politico. Եվրոպան մտադիր է օգտագործել Ֆլորիդայում G20-ի գագաթնաժողովը, որպեսզի Թրամփին համոզի շարունակել աջակցել Ուկրաինային",
+            "url": "https://news.am/hy/news/1080938",
+            "date": "2026-12-12T18:06:00.000Z",
+            "image": "https://news.am/storage/media/26/05/13/7RnKXw6AaRCf5Ow6.webp"
+          },
+          {
             "title": "Հռոմում Մելոնիի կառավարության դեմ բողոքի ցույցերը վերաճել են ոստիկանության հետ բախումների",
             "url": "https://news.am/hy/news/1080948",
             "date": "2026-12-12T17:11:44.000Z",
@@ -11167,12 +11173,6 @@
             "url": "https://news.am/hy/news/1080923",
             "date": "2026-12-12T14:41:00.000Z",
             "image": "https://news.am/storage/media/26/12/12/G7WJ1PfMV9VGQRYb.webp"
-          },
-          {
-            "title": "ԱՄՆ Գերագույն դատարանը կասեցրել է հարյուր հազարավոր վենեսուելացիներին արտաքսումից պաշտպանող որոշումը",
-            "url": "https://news.am/hy/news/1080910",
-            "date": "2026-12-12T14:11:00.000Z",
-            "image": "https://news.am/storage/media/26/06/30/KcUvzpR6rMStkkUg.webp"
           }
         ]
       },
@@ -11247,6 +11247,24 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Դենիս Ջորկաեֆը հանդիպել է «Վեդիի» նախագահ, ՔՊ-ական պատգամավոր Գարիկ Սարգսյանի հետ (ֆոտո)",
+            "url": "https://sport.news.am/arm/news/170864/",
+            "date": "2026-12-12T18:31:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170864.jpg"
+          },
+          {
+            "title": "ՊՍԺ-ն պարտության մատնեց «Փարիզին» (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170862/",
+            "date": "2026-12-12T18:15:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170862.jpg"
+          },
+          {
+            "title": "Ռոնալդուի 989-րդ գոլը, «Ալ Նասրի» հաղթանակը (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170861/",
+            "date": "2026-12-12T17:57:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170861.jpg"
+          },
+          {
             "title": "«Բրենթֆորդն» ու «Նյուքասլը» հաղթեցին, «Լիվերպուլը» միավորներ կորցրեց (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/170860/",
             "date": "2026-12-12T17:01:00.000Z",
@@ -11287,24 +11305,6 @@
             "url": "https://sport.news.am/arm/news/170854/",
             "date": "2026-12-12T05:07:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170854.jpg"
-          },
-          {
-            "title": "Աշխարհի չեմպիոն Ուգո Լյորիսն ավարտեց կարիերան",
-            "url": "https://sport.news.am/arm/news/170853/",
-            "date": "2026-12-11T20:18:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170853.jpg"
-          },
-          {
-            "title": "Ռոդրիգոն 9 ամիս անց վերսկսել է մարզումները «Ռեալի» ընդհանուր խմբում",
-            "url": "https://sport.news.am/arm/news/170848/",
-            "date": "2026-12-11T19:06:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170848.jpg"
-          },
-          {
-            "title": "Ստյոպա Մկրտչյան․ Հավաքականը սկսել է ավելի ագրեսիվ ֆուտբոլ խաղալ",
-            "url": "https://sport.news.am/arm/news/170850/",
-            "date": "2026-12-11T18:45:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170850.jpg"
           }
         ]
       },
@@ -11511,6 +11511,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Պերուում մահերի թիվը դենգե տենդից ավելի քան եռակի ավելացել է",
+            "url": "https://med.news.am/hy/news/43356",
+            "date": "2026-12-12T17:48:00.000Z",
+            "image": "https://med.news.am/static/news/b/2023/10/34594.jpg"
+          },
+          {
             "title": "PLOS Medicine․ Սննդում առկա աղտոտիչները կարող են 12 տոկոսով բարձրացնել սրտանոթային հիվանդությունների ռիսկը",
             "url": "https://med.news.am/hy/news/43355",
             "date": "2026-12-12T15:26:00.000Z",
@@ -11563,12 +11569,6 @@
             "url": "https://med.news.am/hy/news/43347",
             "date": "2026-12-11T08:41:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/10/ilpzHUc0fRcRxaG2.webp"
-          },
-          {
-            "title": "JAND. Երշիկներն ու նրբերշիկներն ամենից շատ են արագացնում կենսաբանական ծերացումը",
-            "url": "https://med.news.am/hy/news/43346",
-            "date": "2026-12-11T06:29:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/10/Cnk2ertWzBDOxHfp.webp"
           }
         ]
       },
@@ -11777,6 +11777,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Politico: Европа намерена использовать саммит G20 во Флориде, чтобы убедить Трампа продолжить поддержку Украины",
+            "url": "https://news.am/ru/news/1080938",
+            "date": "2026-12-12T18:06:00.000Z",
+            "image": "https://news.am/storage/media/26/05/13/7RnKXw6AaRCf5Ow6.webp"
+          },
+          {
             "title": "В Риме протесты против правительства Мелони переросли в столкновения с полицией",
             "url": "https://news.am/ru/news/1080948",
             "date": "2026-12-12T17:11:44.000Z",
@@ -11829,12 +11835,6 @@
             "url": "https://news.am/ru/news/1080923",
             "date": "2026-12-12T14:41:00.000Z",
             "image": "https://news.am/storage/media/26/12/12/G7WJ1PfMV9VGQRYb.webp"
-          },
-          {
-            "title": "Верховный суд США приостановил решение о защите от депортации сотен тысяч венесуэльцев",
-            "url": "https://news.am/ru/news/1080910",
-            "date": "2026-12-12T14:11:00.000Z",
-            "image": "https://news.am/storage/media/26/06/30/KcUvzpR6rMStkkUg.webp"
           }
         ]
       },
@@ -11909,6 +11909,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "ПСЖ обыграл «Париж» (видео)",
+            "url": "https://sport.news.am/rus/news/170862/",
+            "date": "2026-12-12T18:15:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170862.jpg"
+          },
+          {
+            "title": "989-й гол Роналду, победа «Аль-Насра» (видео)",
+            "url": "https://sport.news.am/rus/news/170861/",
+            "date": "2026-12-12T17:57:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170861.jpg"
+          },
+          {
             "title": "Победы «Брентфорда» и «Ньюкасла», «Ливерпуль» потерял очки (видео)",
             "url": "https://sport.news.am/rus/news/170860/",
             "date": "2026-12-12T17:01:00.000Z",
@@ -11955,18 +11967,6 @@
             "url": "https://sport.news.am/rus/news/170849/",
             "date": "2026-12-11T17:32:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170849.jpg"
-          },
-          {
-            "title": "ФИФА утвердила список армянских арбитров на 2027-й год",
-            "url": "https://sport.news.am/rus/news/170847/",
-            "date": "2026-12-11T16:24:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170847.jpg"
-          },
-          {
-            "title": "Ответ Избирательного комитета ФФА на запрос-обращение ФК «Ширак»",
-            "url": "https://sport.news.am/rus/news/170843/",
-            "date": "2026-12-11T13:30:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170843.jpg"
           }
         ]
       },
@@ -12173,6 +12173,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Число смертей от лихорадки денге в Перу выросло более чем втрое",
+            "url": "https://med.news.am/ru/news/43356",
+            "date": "2026-12-12T17:48:00.000Z",
+            "image": "https://med.news.am/static/news/b/2023/10/34594.jpg"
+          },
+          {
             "title": "PLOS Medicine: Загрязнители в пище могут повышать риск сердечно-сосудистых заболеваний на 12%",
             "url": "https://med.news.am/ru/news/43355",
             "date": "2026-12-12T15:26:00.000Z",
@@ -12225,12 +12231,6 @@
             "url": "https://med.news.am/ru/news/43347",
             "date": "2026-12-11T08:41:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/10/ilpzHUc0fRcRxaG2.webp"
-          },
-          {
-            "title": "JAND: колбасы и сосиски сильнее всего ускоряют биологическое старение",
-            "url": "https://med.news.am/ru/news/43346",
-            "date": "2026-12-11T06:29:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/10/Cnk2ertWzBDOxHfp.webp"
           }
         ]
       },
