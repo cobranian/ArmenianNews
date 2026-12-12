@@ -578,7 +578,7 @@
     "lastCallAt": "2026-12-12T13:32:15.057Z"
   },
   "https://armenpress.am/en/article/1268191": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/en/article/1268191",
     "lang": "en",
@@ -587,7 +587,25 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/12/7VgbR6fet7nCBkiFaHgkYXjKc7zzRx6Yd0RSqcRQ.webp",
     "rubric": "armenie",
     "date": "2026-12-12T13:11:00.000Z",
-    "checkedAt": "2026-12-12T13:32:15.057Z"
+    "checkedAt": "2026-12-12T14:32:13.417Z"
+  },
+  "https://armenpress.am/en/article/1268192": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Prime Minister Nikol Pashinyan attended a one-day workshop titled \"One Government, One Team\" in Yerevan with officials from the Prime Minister's Office and all ministries. The event was organized by the My Step Foundation in cooperation with the Prime Minister's Office and led by Dr. Mary Papazian. Discussions focused on strengthening trust among government agencies and fostering open professional dialogue. Participants worked in groups on domestic violence victim support, electric vehicle battery recycling, and a unified citizen feedback system.",
+      "de": "Der armenische Premierminister Nikol Pashinyan nahm an einem eintägigen Workshop mit dem Titel \"One Government, One Team\" in Jerewan teil, an dem Beamte des Premierministerbüros und aller Ministerien teilnahmen. Die Veranstaltung wurde von der My Step Foundation in Zusammenarbeit mit dem Premierministerbüro organisiert und von Dr. Mary Papazian geleitet. Die Diskussionen konzentrierten sich auf die Stärkung des Vertrauens zwischen Regierungsbehörden und die Förderung eines offenen professionellen Dialogs. Die Teilnehmer arbeiteten in Gruppen an Unterstützung für Opfer häuslicher Gewalt, Recycling von Elektrofahrzeugbatterien und einem einheitlichen Bürgerfeedback-System.",
+      "it": "Il Primo Ministro armeno Nikol Pashinyan ha partecipato a un workshop di un giorno intitolato \"One Government, One Team\" a Erevan con funzionari dell'Ufficio del Primo Ministro e di tutti i ministeri. L'evento è stato organizzato dalla My Step Foundation in collaborazione con l'Ufficio del Primo Ministro e guidato dalla Dr. Mary Papazian. Le discussioni si sono concentrate sul rafforzamento della fiducia tra le agenzie governative e sulla promozione del dialogo professionale aperto. I partecipanti hanno lavorato in gruppi su supporto alle vittime di violenza domestica, riciclaggio batterie veicoli elettrici e sistema unificato di feedback dei cittadini."
+    },
+    "url": "https://armenpress.am/en/article/1268192",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "PM, officials attend “One Government, One Team” workshop in Yerevan",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/12/mEtcjZ52ZjSEqbwUBdVDvxd15Va3kerpOFSdPv2W.webp",
+    "rubric": "armenie",
+    "date": "2026-12-12T13:40:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "8b0f7729d07e",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
   },
   "https://armenpress.am/hy/article/1268154": {
     "attempts": 1,
@@ -1155,6 +1173,33 @@
     "hash": "00c0a64448c4",
     "lastCallAt": "2026-12-12T13:32:15.057Z"
   },
+  "https://armenpress.am/hy/article/1268192": {
+    "url": "https://armenpress.am/hy/article/1268192",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "«Մեկ կառավարություն, մեկ թիմ»․Երևանում անցկացվել է մասնագիտական վերապատրաստման մեկօրյա աշխատաժողով",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/12/mEtcjZ52ZjSEqbwUBdVDvxd15Va3kerpOFSdPv2W.webp",
+    "rubric": "armenie",
+    "date": "2026-12-12T13:32:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1268193": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Երևանի քաղաքապետ Տիգրան Ավինյանը գոհություն է հայտնել ԵԱՍՄ հիմնարկի ձնամաքրման աշխատանքների նկատմամբ՝ նշելով, որ հիմնական ճանապարհները բաց են եղել, իսկ երկրորդականներում և բակերում խնդիրներ կան։ Տնօրեն Ռոմանոս Սաֆարյանը տեղեկացրել է, որ տեխնիկան գիշերային հերթափոխով է աշխատում բոլոր վարչական շրջաններում, իսկ առավոտյան 08:00-ից սկսվում է մայթերի մաքրմանը։ Ավինյանը կարևորել է մասնավորի ներգրավվածությունը և նշել, որ քաղաքապետարանը ունի անհրաժեշտ տեխնիկան։"
+    },
+    "url": "https://armenpress.am/hy/article/1268193",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Տիգրան Ավինյանը գոհ է Երևանում ձնամաքրման աշխատանքներից",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/12/cNqpMs9LSm587tscd4khbcg1P06HIxQlkKowRHoF.webp",
+    "rubric": "armenie",
+    "date": "2026-12-12T13:59:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "2ced2d038014",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
+  },
   "https://armenpress.am/ru/article/1268155": {
     "attempts": 1,
     "resumes": {
@@ -1539,6 +1584,55 @@
     "checkedAt": "2026-12-12T13:32:15.057Z",
     "hash": "e982b43dedb2",
     "lastCallAt": "2026-12-12T13:32:15.057Z"
+  },
+  "https://armenpress.am/ru/article/1268189": {
+    "url": "https://armenpress.am/ru/article/1268189",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Ованнес Вирабян провел прощальную встречу с представителями армянской общины в Аргентине",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/12/kbQm8tOh4yIBUBTcubFaw2isEplvEWPmDaoIFHEl.webp",
+    "rubric": "armenie",
+    "date": "2026-12-12T13:28:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1268190": {
+    "url": "https://armenpress.am/ru/article/1268190",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Заре Синанян находится в США с рабочим визитом",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/12/5Jr7bObWnQ264gdZd1EDzVOB1bbEcZ1QWLKQy4ze.webp",
+    "rubric": "armenie",
+    "date": "2026-12-12T13:37:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1268191": {
+    "url": "https://armenpress.am/ru/article/1268191",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Србуи Галян в Кении примет участие в 21-м ежегодном заседании Форума по управлению интернетом",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/12/7VgbR6fet7nCBkiFaHgkYXjKc7zzRx6Yd0RSqcRQ.webp",
+    "rubric": "armenie",
+    "date": "2026-12-12T13:38:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1268192": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Премьер-министр Никол Пашинян участвовал в семинаре «Одно правительство, одна команда», организованном фондом «Мой шаг» и администрацией премьера. Мероприятие прошло в Ереване с участием представителей администрации и всех министерств. Вела семинар Мери Папазян, основатель Arshag Consulting и председатель исполкома ASOF. Участники работали в группах по трем направлениям: защита пострадавших от домашнего насилия, утилизация аккумуляторов электромобилей и единая система обратной связи по госуслугам."
+    },
+    "url": "https://armenpress.am/ru/article/1268192",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "«Одно правительство, одна команда»: в Ереване прошел однодневный семинар по повышению квалификации",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/12/mEtcjZ52ZjSEqbwUBdVDvxd15Va3kerpOFSdPv2W.webp",
+    "rubric": "armenie",
+    "date": "2026-12-12T13:54:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "3b0bcf11beda",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
   },
   "https://asbarez.am/archives/514332": {
     "attempts": 3,
@@ -2365,6 +2459,17 @@
     "checkedAt": "2026-12-12T13:32:15.057Z",
     "stub": true
   },
+  "https://hy.armradio.am/archives/776386": {
+    "url": "https://hy.armradio.am/archives/776386",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "«Մեկ կառավարություն, մեկ թիմ»․ Երևանում անցկացվել է մասնագիտական վերապատրաստման մեկօրյա աշխատաժողով",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/72361_b-768x512.jpg",
+    "rubric": "societe",
+    "date": "2026-12-12T13:36:17.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
   "https://med.news.am/hy/news/43350": {
     "attempts": 2,
     "resumes": {
@@ -2424,6 +2529,17 @@
     "checkedAt": "2026-12-12T13:32:15.057Z",
     "stub": true
   },
+  "https://med.news.am/hy/news/43354": {
+    "url": "https://med.news.am/hy/news/43354",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Մալարիան կարող է վերադառնալ կես տարի անց. գիտնականները կրկնավարակումներն ուսումնասիրելու մոդել են ստեղծել",
+    "image": "https://med.news.am/static/news/b/2026/03/40715.jpg",
+    "rubric": "societe",
+    "date": "2026-12-12T13:39:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
   "https://med.news.am/ru/news/43350": {
     "attempts": 1,
     "resumes": {
@@ -2481,6 +2597,17 @@
     "rubric": "societe",
     "date": "2026-12-12T11:43:00.000Z",
     "checkedAt": "2026-12-12T12:32:23.326Z",
+    "stub": true
+  },
+  "https://med.news.am/ru/news/43354": {
+    "url": "https://med.news.am/ru/news/43354",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Малярия может вернуться через полгода: ученые создали модель для изучения повторных заражений",
+    "image": "https://med.news.am/static/news/b/2026/03/40715.jpg",
+    "rubric": "societe",
+    "date": "2026-12-12T13:39:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
     "stub": true
   },
   "https://news.am/hy/news/1080820": {
@@ -3264,6 +3391,22 @@
     "date": "2026-12-12T12:18:38.000Z",
     "checkedAt": "2026-12-12T12:32:23.326Z"
   },
+  "https://news.am/hy/news/1080910": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ Գերագույն դատարանը ուրբաթ ժամանակավորապես կասեցրել է ստորադաս դատարանի այն վճիռը, որը կարող էր վերականգնել Վենեսուելայի հարյուր հազարավոր քաղաքացիների համար ժամանակավոր պաշտպանված կարգավիճակը (TPS)։ Դատավոր Էլենա Կագանը որոշումը ստորագրել է Դոնալդ Թրամփի վարչակազմի բողոքարկման հետագա։ Վարչակազմը ձգտում է չեղարկել վենեսուելացի միգրանտների TPS-ն, իսկ Գերագույն դատարանը վերջնական որոշում դեռ չի կայացրել, բողոքի պատասխանը պետք է ներկայացվի մինչև դեկտեմբերի 18-ը։"
+    },
+    "url": "https://news.am/hy/news/1080910",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ Գերագույն դատարանը կասեցրել է հարյուր հազարավոր վենեսուելացիներին արտաքսումից պաշտպանող որոշումը",
+    "image": "https://news.am/storage/media/26/06/30/KcUvzpR6rMStkkUg.webp",
+    "rubric": "politique",
+    "date": "2026-12-12T14:11:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "c9aace0af7e4",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
+  },
   "https://news.am/hy/news/1080913": {
     "url": "https://news.am/hy/news/1080913",
     "lang": "hy",
@@ -3274,6 +3417,33 @@
     "date": "2026-12-12T13:00:01.000Z",
     "checkedAt": "2026-12-12T13:32:15.057Z",
     "stub": true
+  },
+  "https://news.am/hy/news/1080917": {
+    "url": "https://news.am/hy/news/1080917",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սերբիայի պաշտպանական գործարանում տեղի ունեցած պայթյունները լսվել են 140 կմ հեռավորության վրա",
+    "image": "https://news.am/storage/media/26/12/12/d9pWuhbtfZ4gIPSh.webp",
+    "rubric": "societe",
+    "date": "2026-12-12T13:38:47.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1080918": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իրանի ԻՀՊԿ-ն հայտարարել է, որ ավելի քան 2 միլիոն բառել նավթ տեղափոխող գերլցանավը՝ թույլատրված երթուղուց շեղվելուց հետո, ուրբաթ լույս գիշերը Հորմուզի նեղուցի հարավային հատվածում բախվել է ծովային ականի և բռնկվել։ Միջադեպի արդյունքում նավի վրա ուժգին պայթյուն է բռնկվել, հրդեհ է բռնկվել, իսկ մեքենայական բաժանմունքը լրջորեն վնասվել է։ ԻՀՊԿ ռազմածովային ուժերը շարունակում են լիակատար վերահսկողություն իրականացնել նեղուցում և նախազգուշացել են, որ կանոնների ցանկացած խախտման դեպքում կձեռնարկեն լուրջ միջոցներ։ Իրանի զինվորականները մեղադրում են ամերիկյան կողմին, որ կոչ է անում նավթատարների անձնակազմերին չհայտնել նման միջադեպեր՝ բնական իրավիճակի տպավորություն ստեղծելու համար։"
+    },
+    "url": "https://news.am/hy/news/1080918",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իրանի ԻՀՊԿ-ն հայտնել է Հորմուզի նեղուցում 2 մլն բարել նավթ տեղափոխող գերլցանավում պայթյունի և հրդեհի մասին",
+    "image": "https://news.am/storage/media/26/12/12/tyggWgdQcQCTWCT8.webp",
+    "rubric": "societe",
+    "date": "2026-12-12T13:43:06.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "253403080094",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
   },
   "https://news.am/ru/news/1080825": {
     "attempts": 1,
@@ -3930,6 +4100,22 @@
     "date": "2026-12-12T12:18:38.000Z",
     "checkedAt": "2026-12-12T12:32:23.326Z"
   },
+  "https://news.am/ru/news/1080910": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Верховный суд США в пятницу временно приостановил решение апелляционного суда девятого округа, восстанавливавшего защиту от депортации для сотен тысяч венесуэльцев. Распоряжение подписала судья Елена Каган по апелляции администрации Дональда Трампа, добивающейся отмены временного защищенного статуса (TPS). Апелляционный суд в Калифорнии ранее признал отмену TPS незаконной, что грозило освобождением около 2 тыс. мигрантов из центров содержания. Окончательное решение Верховного суда ожидается, ответ по делу должен быть представлен к 18 декабря."
+    },
+    "url": "https://news.am/ru/news/1080910",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Верховный суд США приостановил решение о защите от депортации сотен тысяч венесуэльцев",
+    "image": "https://news.am/storage/media/26/06/30/KcUvzpR6rMStkkUg.webp",
+    "rubric": "politique",
+    "date": "2026-12-12T14:11:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "80d270893e5e",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
+  },
   "https://news.am/ru/news/1080913": {
     "url": "https://news.am/ru/news/1080913",
     "lang": "ru",
@@ -3940,6 +4126,44 @@
     "date": "2026-12-12T13:00:01.000Z",
     "checkedAt": "2026-12-12T13:32:15.057Z",
     "stub": true
+  },
+  "https://news.am/ru/news/1080917": {
+    "url": "https://news.am/ru/news/1080917",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Взрывы на оборонном заводе в Сербии были слышны за 140 км: в Румынии дрожали окна",
+    "image": "https://news.am/storage/media/26/12/12/d9pWuhbtfZ4gIPSh.webp",
+    "rubric": "societe",
+    "date": "2026-12-12T13:38:47.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1080918": {
+    "url": "https://news.am/ru/news/1080918",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "КСИР Ирана заявил о взрыве и пожаре на супертанкере с 2 млн. баррелей нефти в Ормузском проливе",
+    "image": "https://news.am/storage/media/26/12/12/tyggWgdQcQCTWCT8.webp",
+    "rubric": "societe",
+    "date": "2026-12-12T13:43:06.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1080921": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Число погибших при серии взрывов на заводе Prva Iskra в сербском Бариче достигло 11 человек, еще 1642 обратились за медпомощью, сообщил начальник Сектора по ЧС МВД Сербии Лука Чаушич на заседании парламентского комитета. Спасатели извлекли из-под завалов 21 человека, поиск продолжается, но доступ к некоторым участкам ограничен из-за опасности. Пожар начался в 3:14, первые расчеты прибыли через 10–12 минут, после чего последовали взрывы; погиб один пожарный, пятеро ранены. Зафиксирована утечка газа у жилых домов у блока A, обследование зоны первого ударного импульса пока невозможно."
+    },
+    "url": "https://news.am/ru/news/1080921",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Число погибших при серии взрывов на заводе в Сербии достигло 11",
+    "image": "https://news.am/storage/media/26/12/12/7H6SJryiLBK8SR4t.jfif",
+    "rubric": "societe",
+    "date": "2026-12-12T14:22:54.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "cd3a44d7bee7",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
   },
   "https://soyarmenio.com/agbu-120-aniversario-erevan/": {
     "attempts": 1,
@@ -3972,6 +4196,38 @@
     "checkedAt": "2026-12-12T13:32:15.057Z",
     "hash": "11b68f36a494",
     "lastCallAt": "2026-12-12T13:32:15.057Z"
+  },
+  "https://soyarmenio.com/banco-asiatico-desarrollo-crecimiento-armenia-2027/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El Banco Asiático de Desarrollo (BAD) proyectó un crecimiento del PIB real del 5,5% para Armenia en 2026 y 2027, según su informe de Perspectivas del Desarrollo Asiático difundido en Ereván. El organismo subió 0,5 puntos su pronóstico de 2026 respecto a septiembre, pero mantuvo el de 2027. El BAD estima inflación del 4,6% en 2026 y 3,8% en 2027, impulsada por precios de combustibles y alimentos importados. Para la región, prevé 7,2% en Georgia, 2,7% en Turquía, 1,6% en Azerbaiyán, 9,5% en Kirguistán y 4,6% en Kazajistán para 2026."
+    },
+    "url": "https://soyarmenio.com/banco-asiatico-desarrollo-crecimiento-armenia-2027/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Banco Asiático de Desarrollo prevé 5,5% de crecimiento para Armenia en 2027",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/ADB-767x480.jpg",
+    "rubric": "economie",
+    "date": "2026-12-12T14:00:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "1cc09800dfcf",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
+  },
+  "https://soyarmenio.com/erdogan-trump-corredor-caucaso-tripp/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El presidente turco Recep Tayyip Erdogan se reunirá con Donald Trump durante la cumbre del G20 en Florida. Buscará respaldo político y financiero para el corredor comercial TRIPP a través de Armenia, que conectaría Turquía con Azerbaiyán. También negociará el traspaso de los sistemas rusos S-400 a un tercer país para reincorporarse al programa de cazas F-35. Erdogan intentará además que la UE ajuste las reglas de 'Hecho en Europa' para proteger las exportaciones automotrices turcas."
+    },
+    "url": "https://soyarmenio.com/erdogan-trump-corredor-caucaso-tripp/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Erdogan tratará con Trump el corredor del Cáucaso Meridional TRIPP y los S-400",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/08/erdogan-trump-768x512.jpg",
+    "rubric": "monde",
+    "date": "2026-12-12T13:35:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "ceb2e856c263",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
   },
   "https://soyarmenio.com/reunion-cancilleres-formato-3-mas-3-caucaso/": {
     "attempts": 1,
@@ -4260,6 +4516,22 @@
     "lastCallAt": "2026-12-12T13:32:15.057Z",
     "geminiAt": "2026-12-12T13:32:15.057Z"
   },
+  "https://style.news.am/arm/news/117587/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հունական Olea Legacy ընկերությունը ներկայացրել է AION հավաքածու, որի յուրաքանչյուր 700 մլ շիշը արժե 25 հազար եվրո (մոտ 27–29 հազար դոլար)։ Ընդհանուր առմամբ թողարկվել է 20 շիշ, որոնք արտադրվել են Կրետե կղզում աճող 2500-ամյա «Մինոս» ձիթենի ծառի բերքից։ Բերքը հավաքվել է 2026 թվականի նոյեմբերի 29-ին Մակրիլիա գյուղի հարևանությամբ, ընդհանուր 242,5 կգ ձիթապտուղից ստացվել է 43 կգ յուղ։"
+    },
+    "url": "https://style.news.am/arm/news/117587/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "27 հազար դոլար արժողությամբ ձիթապտղի յուղ․ Հունաստանում թողարկել են ընդամենը 20 շիշ՝ 2500-ամյա ծառի բերքից",
+    "image": "https://style.news.am/static/news/b/2026/12/117587.jpg",
+    "rubric": "culture",
+    "date": "2026-12-12T14:29:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "1d7d7f5880bd",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
+  },
   "https://style.news.am/arm/news/117590/": {
     "attempts": 1,
     "resumes": {
@@ -4275,6 +4547,17 @@
     "checkedAt": "2026-12-12T09:01:24.370Z",
     "hash": "e1daf146aff9",
     "lastCallAt": "2026-12-12T09:01:24.370Z"
+  },
+  "https://style.news.am/arm/news/117596/": {
+    "url": "https://style.news.am/arm/news/117596/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ձմեռային հեքիաթը վերադառնում է․ Winter Park-ը տոնական շքերթով ազդարարել է կախարդանքի մեկնարկը",
+    "image": "https://style.news.am/static/news/b/2026/12/117596.jpg",
+    "rubric": "culture",
+    "date": "2026-12-12T13:41:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "stub": true
   },
   "https://style.news.am/eng/news/117578/": {
     "attempts": 1,
@@ -4414,6 +4697,22 @@
     "checkedAt": "2026-12-12T13:32:15.057Z",
     "hash": "03bb537142d5",
     "lastCallAt": "2026-12-12T13:32:15.057Z"
+  },
+  "https://style.news.am/eng/news/117587/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Greek company Olea Legacy launched its AION olive oil collection, pricing each 700 ml bottle at €25,000 (approximately $27,000–$29,000). Only 20 bottles were produced from olives harvested on November 29, 2026, from a single tree named Minos on the island of Crete. The tree, estimated to be around 2,500 years old, grows near the village of Makrilia in the Ierapetra area. A total of 242.5 kg of olives were collected and processed the same day."
+    },
+    "url": "https://style.news.am/eng/news/117587/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "$27,000 Olive Oil: Greece Produces Just 20 Bottles from a 2,500-Year-Old Tree",
+    "image": "https://style.news.am/static/news/b/2026/12/117587.jpg",
+    "rubric": "culture",
+    "date": "2026-12-12T14:29:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "b15dcac1d73c",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
   },
   "https://style.news.am/eng/news/117590/": {
     "attempts": 1,
@@ -4587,6 +4886,22 @@
     "checkedAt": "2026-12-12T13:32:15.057Z",
     "hash": "88a98be0daf8",
     "lastCallAt": "2026-12-12T13:32:15.057Z"
+  },
+  "https://style.news.am/rus/news/117587/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Греческая компания Olea Legacy выпустила коллекцию оливкового масла AION из урожая 2500-летнего дерева. Всего выпустили 20 бутылок объемом 700 мл по цене €25 тыс. (около $27 тыс.) каждая. Масло позиционируется как продукт ультрароскоши."
+    },
+    "url": "https://style.news.am/rus/news/117587/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Оливковое масло за $27 тысяч: в Греции выпустили всего 20 бутылок с урожая 2500-летнего дерева",
+    "image": "https://style.news.am/static/news/b/2026/12/117587.jpg",
+    "rubric": "culture",
+    "date": "2026-12-12T14:29:00.000Z",
+    "checkedAt": "2026-12-12T14:32:13.417Z",
+    "hash": "f49e03982efb",
+    "lastCallAt": "2026-12-12T14:32:13.417Z"
   },
   "https://style.news.am/rus/news/117590/": {
     "attempts": 1,
