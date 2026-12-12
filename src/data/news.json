@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:23:34.050Z",
+  "generatedAt": "2026-12-12T20:23:38.524Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -3159,6 +3159,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "La prochaine phase de croissance économique de l’Arménie nécessite des infrastructures et des investissements",
+          "url": "https://armenieinfo.tv/la-prochaine-phase-de-croissance-economique-de-larmenie-necessite-des-infrastructures-et-des-investissements/",
+          "date": "2026-12-12T19:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796468567-3425.jpg",
+          "rubric": "economie"
+        },
+        {
           "title": "Le leader de l’opposition azerbaïdjanaise Ali Karimli affirme qu’il « pourrait ne pas survivre » à une peine de 17 ans",
           "url": "https://armenieinfo.tv/le-leader-de-lopposition-azerbaidjanaise-ali-karimli-affirme-quil-pourrait-ne-pas-survivre-a-une-peine-de-17-ans/",
           "date": "2026-12-12T18:30:00.000Z",
@@ -3219,13 +3226,6 @@
           "url": "https://armenieinfo.tv/pachinian-affirme-que-lutilisation-par-bakou-de-lazerbaidjan-occidental-sape-le-processus-de-paix/",
           "date": "2026-12-11T18:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796956535-3633.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Le Premier ministre arménien souhaite rencontrer les familles des détenus en Azerbaïdjan",
-          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-souhaite-rencontrer-les-familles-des-detenus-en-azerbaidjan/",
-          "date": "2026-12-11T17:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796994130-8988.jpg",
           "rubric": "politique"
         }
       ]
@@ -6839,6 +6839,13 @@
             "rubric": "societe"
           },
           {
+            "title": "Ղազախստանը յետ է կանչել ԵԱՏՄ պայմանագիրը Հայաստանի նկատմամբ կասեցման նախագիծը",
+            "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia-768x403.png",
+            "rubric": "politique"
+          },
+          {
             "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
             "url": "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/",
             "date": "2026-12-12T03:00:00.000Z",
@@ -6864,13 +6871,6 @@
             "url": "https://www.oragark.com/hy/bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan/",
             "date": "2026-12-12T03:00:00.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Ղազախստանը յետ է կանչել ԵԱՏՄ պայմանագիրը Հայաստանի նկատմամբ կասեցման նախագիծը",
-            "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia-768x403.png",
             "rubric": "politique"
           },
           {
@@ -10585,6 +10585,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Barcelona gave the bottom-placed team no chance: 6–0 (video)",
+            "url": "https://sport.news.am/eng/news/170865/",
+            "date": "2026-12-12T19:25:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170865.jpg"
+          },
+          {
             "title": "Ronaldo’s 989th goal, Al-Nassr’s victory (video)",
             "url": "https://sport.news.am/eng/news/170861/",
             "date": "2026-12-12T17:57:00.000Z",
@@ -10637,12 +10643,6 @@
             "url": "https://sport.news.am/eng/news/170825/",
             "date": "2026-12-11T07:04:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170825.jpg"
-          },
-          {
-            "title": "La Liga: Matchweek 16 to kick off",
-            "url": "https://sport.news.am/eng/news/170830/",
-            "date": "2026-12-11T06:07:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170830.jpg"
           }
         ]
       },
@@ -11115,6 +11115,30 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Այզենկոտը ՄԱԿ-ում Իսրայելի նախկին դեսպան Ռոն Պրոսորին նշանակել է ԱՄՆ-ում դեսպան",
+            "url": "https://news.am/hy/news/1080955",
+            "date": "2026-12-12T20:23:00.000Z",
+            "image": "https://news.am/storage/media/26/12/12/w0FAAjY8Y2dT4JjX.webp"
+          },
+          {
+            "title": "Իրաքը հերքում է, որ մտադիր էր Թուրքիայից գնել ռուսական С-400 զենիթահրթիռային համալիրներ",
+            "url": "https://news.am/hy/news/1080954",
+            "date": "2026-12-12T20:08:00.000Z",
+            "image": "https://news.am/storage/media/26/11/26/ilTESnXlsnjWhys3.webp"
+          },
+          {
+            "title": "«Մահ արաբներին». Այզենկոտի կառավարության դեմ բողոքող հարյուրավոր ցուցարարներ փակել են Թել Ավիվի մայրուղին",
+            "url": "https://news.am/hy/news/1080960",
+            "date": "2026-12-12T19:49:35.000Z",
+            "image": "https://news.am/storage/media/26/12/12/QsO7y94YMyvmyMgH.webp"
+          },
+          {
+            "title": "FT. Թրամփը Զելենսկուն մեղադրել է խաղաղության ջանքերը ձախողելու մեջ և խորհուրդ տվել մեկնել Մոսկվա՝ Պուտինի մոտ",
+            "url": "https://news.am/hy/news/1080951",
+            "date": "2026-12-12T19:37:00.000Z",
+            "image": "https://news.am/storage/media/26/07/25/27aAhfICoY2jF7fN.webp"
+          },
+          {
             "title": "Զելենսկին G20-ի գագաթնաժողովին չհրավիրվելը Թրամփի կողմից վիրավորանք է անվանել",
             "url": "https://news.am/hy/news/1080950",
             "date": "2026-12-12T19:22:00.000Z",
@@ -11149,30 +11173,6 @@
             "url": "https://news.am/hy/news/1080946",
             "date": "2026-12-12T16:50:26.000Z",
             "image": "https://news.am/storage/media/26/12/12/ZwDt4wAdQKqgsAY2.webp"
-          },
-          {
-            "title": "«Հեզբոլլահի» կողմնակիցները 12-րդ օրն անընդմեջ բողոքում են Լիբանանի իշխանությունների դեմ",
-            "url": "https://news.am/hy/news/1080926",
-            "date": "2026-12-12T16:34:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/X2HJv7fc7WOShLLG.webp"
-          },
-          {
-            "title": "Եվրոպան հավակնություններ չունի Ռուսաստանի որևէ տարածքի նկատմամբ․ Լեհաստանի ԱԳ նախարար",
-            "url": "https://news.am/hy/news/1080912",
-            "date": "2026-12-12T16:29:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/wjD5a6efrEdi5myT.webp"
-          },
-          {
-            "title": "Զարեհ Սինանյանը ցանկալի չէ մեր համայնքում. ՀՅԴ Արևմտյան Ամերիկայի Կենտրոնական կոմիտե",
-            "url": "https://news.am/hy/news/1080942",
-            "date": "2026-12-12T16:17:41.000Z",
-            "image": "https://news.am/storage/media/26/09/24/txNFFfbY2CZfzRMo.webp"
-          },
-          {
-            "title": "WSJ․ Վենսը զգուշացրել է ԱՄՆ-ում «հեղափոխության» վտանգի մասին",
-            "url": "https://news.am/hy/news/1080922",
-            "date": "2026-12-12T16:04:00.000Z",
-            "image": "https://news.am/storage/media/26/11/12/yyUTwSj03YSYxZVs.webp"
           }
         ]
       },
@@ -11247,6 +11247,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Նարեկ Հովհաննիսյանի առաջին գոլը «Լեխիա Գդանսկում» (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170867/",
+            "date": "2026-12-12T20:26:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170867.jpg"
+          },
+          {
+            "title": "«Մանչեսթեր Սիթի» - «Չելսի»՝ 3:3 (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170866/",
+            "date": "2026-12-12T19:36:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170866.jpg"
+          },
+          {
             "title": "«Բարսելոնան» ոչ մի շանս չտվեց հետնապահին՝ 6:0 (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/170865/",
             "date": "2026-12-12T19:25:00.000Z",
@@ -11293,18 +11305,6 @@
             "url": "https://sport.news.am/arm/news/170857/",
             "date": "2026-12-12T12:57:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170857.jpg"
-          },
-          {
-            "title": "«Սարդարապատը» պարտության մատնեց «Շիրակին» (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/170856/",
-            "date": "2026-12-12T12:26:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170856.jpg"
-          },
-          {
-            "title": "«Բոստոն Սելթիքսը» նվաճեց NBA Cup-ը (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/170855/",
-            "date": "2026-12-12T08:00:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170855.jpg"
           }
         ]
       },
@@ -11312,6 +11312,12 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Ադրբեջանական SOCAR-ը և ամերիկյան Apollo-ն ստորագրել են 8 մլրդ դոլարի համաձայնագիր Սումգայիթում նավթավերամշակման գործարանի ֆինանսավորման վերաբերյալ",
+            "url": "https://news.am/hy/news/1080961",
+            "date": "2026-12-12T20:12:51.000Z",
+            "image": "https://news.am/storage/media/26/12/13/s6uHOOmECOiUw4mM.webp"
+          },
           {
             "title": "Թրամփի միգրացիոն քաղաքականությունը պատմության մեջ առաջին անգամ կարող է հանգեցնել ԱՄՆ բնակչության կրճատման",
             "url": "https://news.am/hy/news/1080930",
@@ -11365,12 +11371,6 @@
             "url": "https://news.am/hy/news/1080841",
             "date": "2026-12-12T05:47:00.000Z",
             "image": "https://news.am/storage/media/26/07/08/OaoRSABh0pYlj7Y9.webp"
-          },
-          {
-            "title": "«Ռուսական երկաթուղիների» արտոնությունների պատճառով Վրաստանը կարող է կորցնել դեպի Հայաստան տարանցման եկամուտները. TCRC",
-            "url": "https://news.am/hy/news/1080845",
-            "date": "2026-12-12T05:43:05.000Z",
-            "image": "https://news.am/storage/media/26/12/12/Y8gRckqHuGrtCtKH.webp"
           }
         ]
       },
@@ -11777,6 +11777,30 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Айзенкот назначил бывшего посла Израиля в ООН Рона Просора послом в США",
+            "url": "https://news.am/ru/news/1080955",
+            "date": "2026-12-12T20:23:00.000Z",
+            "image": "https://news.am/storage/media/26/12/12/w0FAAjY8Y2dT4JjX.webp"
+          },
+          {
+            "title": "Ирак отрицает, что собирался купить у Турции российские ЗРК С-400",
+            "url": "https://news.am/ru/news/1080954",
+            "date": "2026-12-12T20:08:00.000Z",
+            "image": "https://news.am/storage/media/26/11/26/ilTESnXlsnjWhys3.webp"
+          },
+          {
+            "title": "«Смерть арабам»: сотни протестующих против правительства Айзенкота перекрыли шоссе в Тель-Авиве",
+            "url": "https://news.am/ru/news/1080960",
+            "date": "2026-12-12T19:49:35.000Z",
+            "image": "https://news.am/storage/media/26/12/12/QsO7y94YMyvmyMgH.webp"
+          },
+          {
+            "title": "FT: Трамп обвинил Зеленского в срыве мирных усилий и посоветовал ему ехать в Москву к Путину",
+            "url": "https://news.am/ru/news/1080951",
+            "date": "2026-12-12T19:37:00.000Z",
+            "image": "https://news.am/storage/media/26/07/25/27aAhfICoY2jF7fN.webp"
+          },
+          {
             "title": "Зеленский назвал отсутствие приглашения на G20 оскорблением со стороны Трампа",
             "url": "https://news.am/ru/news/1080950",
             "date": "2026-12-12T19:22:00.000Z",
@@ -11811,30 +11835,6 @@
             "url": "https://news.am/ru/news/1080946",
             "date": "2026-12-12T16:50:26.000Z",
             "image": "https://news.am/storage/media/26/12/12/ZwDt4wAdQKqgsAY2.webp"
-          },
-          {
-            "title": "Сторонники «Хезболлы» 12-й день подряд протестуют против властей Ливана",
-            "url": "https://news.am/ru/news/1080926",
-            "date": "2026-12-12T16:34:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/X2HJv7fc7WOShLLG.webp"
-          },
-          {
-            "title": "Глава МИД Польши: Европа не претендует ни на какую часть России",
-            "url": "https://news.am/ru/news/1080912",
-            "date": "2026-12-12T16:29:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/wjD5a6efrEdi5myT.webp"
-          },
-          {
-            "title": "Центральный комитет АРФД Западного региона США: Зарэ Синанян — нежелательное лицо в нашей общине",
-            "url": "https://news.am/ru/news/1080942",
-            "date": "2026-12-12T16:17:41.000Z",
-            "image": "https://news.am/storage/media/26/09/24/txNFFfbY2CZfzRMo.webp"
-          },
-          {
-            "title": "WSJ: Вэнс предупредил о риске «революции» в США",
-            "url": "https://news.am/ru/news/1080922",
-            "date": "2026-12-12T16:04:00.000Z",
-            "image": "https://news.am/storage/media/26/11/12/yyUTwSj03YSYxZVs.webp"
           }
         ]
       },
@@ -11909,6 +11909,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Манчестер Сити» и «Челси» сыграли вничью (видео)",
+            "url": "https://sport.news.am/rus/news/170866/",
+            "date": "2026-12-12T19:36:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170866.jpg"
+          },
+          {
             "title": "«Барселона» отправила 6 голов в ворота аутсайдера (видео)",
             "url": "https://sport.news.am/rus/news/170865/",
             "date": "2026-12-12T19:25:00.000Z",
@@ -11961,12 +11967,6 @@
             "url": "https://sport.news.am/rus/news/170848/",
             "date": "2026-12-11T19:06:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170848.jpg"
-          },
-          {
-            "title": "Степа Мкртчян: Сборная начала играть в более агрессивный футбол",
-            "url": "https://sport.news.am/rus/news/170850/",
-            "date": "2026-12-11T18:45:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170850.jpg"
           }
         ]
       },
@@ -11974,6 +11974,12 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "Азербайджанский SOCAR и американский Apollo подписали соглашение о финансировании НПЗ в Сумгаите на $8 млрд.",
+            "url": "https://news.am/ru/news/1080961",
+            "date": "2026-12-12T20:12:51.000Z",
+            "image": "https://news.am/storage/media/26/12/13/s6uHOOmECOiUw4mM.webp"
+          },
           {
             "title": "Миграционная политика Трампа может привести к сокращению населения США впервые в истории",
             "url": "https://news.am/ru/news/1080930",
@@ -12027,12 +12033,6 @@
             "url": "https://news.am/ru/news/1080841",
             "date": "2026-12-12T05:47:00.000Z",
             "image": "https://news.am/storage/media/26/07/08/OaoRSABh0pYlj7Y9.webp"
-          },
-          {
-            "title": "TCRC: Железнодорожные льготы РЖД угрожают доходам Грузии от транзита в Армению",
-            "url": "https://news.am/ru/news/1080845",
-            "date": "2026-12-12T05:43:05.000Z",
-            "image": "https://news.am/storage/media/26/12/12/Y8gRckqHuGrtCtKH.webp"
           }
         ]
       },
