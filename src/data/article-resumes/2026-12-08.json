@@ -5416,6 +5416,10 @@
     "stub": true
   },
   "https://med.news.am/en/news/43325": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Authorities in Telangana, India, quarantined many people after two deaths suspected to be linked to Nipah virus on December 8. A contaminated palm toddy drink, possibly tainted by fruit bat secretions, is the suspected source. Health Minister Jagat Prakash Nadda dispatched a federal outbreak response team and a mobile lab near Hyderabad. Jagtial district banned palm sap collection and toddy sales pending investigation."
+    },
     "url": "https://med.news.am/en/news/43325",
     "lang": "en",
     "source": "newsam",
@@ -5423,10 +5427,15 @@
     "image": "https://med.news.am/static/news/b/2026/01/40449.jpg",
     "rubric": "societe",
     "date": "2026-12-08T16:41:00.000Z",
-    "checkedAt": "2026-12-09T13:30:58.562Z",
-    "stub": true
+    "checkedAt": "2026-12-12T06:32:57.974Z",
+    "hash": "81ef40c2a66b",
+    "lastCallAt": "2026-12-12T06:32:57.974Z"
   },
   "https://med.news.am/en/news/43326": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A study published in Nature Communications examined how whole peas and pea flour affect gut bacteria and blood sugar hormones in 12 healthy adults. Researchers collected blood and duodenal samples over three hours after meals made from two pea varieties, one with a natural mutation increasing slowly digested amylose. Food structure had a greater impact on microbial composition than genetic differences, with whole peas linked to higher bacterial diversity and more carbohydrate-breaking microbes within 30–60 minutes. Certain bacterial species and genes were associated with the hormones GIP and GLP-1, which regulate blood glucose, though the small, short-term study cannot confirm long-term benefits or causation."
+    },
     "url": "https://med.news.am/en/news/43326",
     "lang": "en",
     "source": "newsam",
@@ -5434,8 +5443,9 @@
     "image": "https://med.news.am/storage/media/26/12/08/WUgoSgeQkxMVu7a4.webp",
     "rubric": "societe",
     "date": "2026-12-08T18:34:00.000Z",
-    "checkedAt": "2026-12-09T13:30:58.562Z",
-    "stub": true
+    "checkedAt": "2026-12-12T06:32:57.974Z",
+    "hash": "47693efa4268",
+    "lastCallAt": "2026-12-12T06:32:57.974Z"
   },
   "https://med.news.am/hy/news/43319": {
     "attempts": 1,

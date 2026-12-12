@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:23:35.339Z",
+  "generatedAt": "2026-12-12T06:23:38.718Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -80,6 +80,12 @@
       "sectionKey": "societe",
       "articles": [
         {
+          "title": "La patinoire du Lac des Cygnes ouvre aujourd'hui à Erevan",
+          "url": "https://courrier.am/la-patinoire-du-lac-des-cygnes-ouvre-aujourdhui-erevan",
+          "date": null,
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_6.png.avif?itok=a0mnS5CA"
+        },
+        {
           "title": "« Ce jour-là, j’ai compris que ma mission était d’aider les autres »",
           "url": "https://courrier.am/ce-jour-la-jai-compris-que-ma-mission-etait-daider-les-autres",
           "date": "2026-12-11T08:55:00.000Z",
@@ -132,12 +138,6 @@
           "url": "https://courrier.am/paris-la-fondation-keron-mobilise-2-millions-de-dollars-pour-lavenir-de-la-medecine-en-armenie",
           "date": "2026-11-26T06:09:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/2.png.avif?itok=ipVLwy_J"
-        },
-        {
-          "title": "La validité des documents des personnes déplacées d’Artsakh prolongée jusqu’à fin 2027",
-          "url": "https://courrier.am/la-validite-des-documents-des-personnes-deplacees-dartsakh-prolongee-jusqua-fin-2027",
-          "date": "2026-11-25T07:13:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/images_0.jpg.avif?itok=fZ3jix-K"
         }
       ]
     },
@@ -350,6 +350,12 @@
       "sectionKey": "opinions",
       "articles": [
         {
+          "title": "Arménie : quels leviers pour financer la prochaine étape de la croissance ?",
+          "url": "https://courrier.am/armenie-quels-leviers-pour-financer-la-prochaine-etape-de-la-croissance",
+          "date": null,
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_5.png.avif?itok=TT1HCUlW"
+        },
+        {
           "title": "Barbara Pompili : « L’Arménie, à travers la COP17, nous aide à mettre en cohérence l’économie et l’environnement »",
           "url": "https://courrier.am/barbara-pompili-larmenie-travers-la-cop17-nous-aide-mettre-en-coherence-leconomie-et-lenvironnement",
           "date": "2026-11-17T08:59:00.000Z",
@@ -402,18 +408,18 @@
           "url": "https://courrier.am/mme-grono-les-valeurs-de-leurope-ne-peuvent-sarreter-la-ou-commence-la-souffrance-des-armeniens",
           "date": "2026-09-17T06:44:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-09/52464.jpg.avif?itok=L5HYBcUy"
-        },
-        {
-          "title": "« La Suisse restera un partenaire fiable pour l’Arménie, pour la paix, la démocratie et l’amélioration des conditions de vie »",
-          "url": "https://courrier.am/-la-suisse-restera-un-partenaire-fiable-pour-l-armenie-pour-la-paix-la-democratie-et-l-amelioration-des-conditions-de-vie-",
-          "date": "2026-09-11T10:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/imported/c_ufar.jpg.avif?itok=4Zu0SjNv"
         }
       ]
     },
     {
       "sectionKey": "region",
       "articles": [
+        {
+          "title": "À la COP31, l’Arménie a appelé à renforcer la coopération pour la préservation des écosystèmes de montagne",
+          "url": "https://courrier.am/la-cop31-larmenie-appele-renforcer-la-cooperation-pour-la-preservation-des-ecosystemes-de-montagne",
+          "date": null,
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/images_0.jpg.avif?itok=mEdtvGL9"
+        },
         {
           "title": "\" La participation à l’OTSC est suspendue ; la question de l'adhésion à l'UE sera tranchée par le peuple lors d'un référendum \"",
           "url": "https://courrier.am/la-participation-lotsc-est-suspendue-la-question-de-ladhesion-lue-sera-tranchee-par-le-peuple-lors",
@@ -467,12 +473,6 @@
           "url": "https://courrier.am/la-georgie-veut-poursuivre-la-delimitation-de-ses-frontieres-avec-larmenie-et-lazerbaidjan",
           "date": "2026-10-05T06:24:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Screenshot_1_1.png.avif?itok=RXV5iYyD"
-        },
-        {
-          "title": "En Turquie, l’Azerbaïdjan reste le premier « pays ami », la Russie et la France divisent",
-          "url": "https://courrier.am/en-turquie-lazerbaidjan-reste-le-premier-pays-ami-la-russie-et-la-france-divisent",
-          "date": "2026-09-16T13:39:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-09/image_1638346972_H7GZ9E3MlW571DpnmlhPI0bdB3GvHuzv8yB00N5A.jpeg.avif?itok=KatQ859h"
         }
       ]
     },
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
+            "url": "https://hy.armradio.am/archives/776300",
+            "date": "2026-12-12T05:59:39.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6534-768x512.jpeg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Ընտրենք երեխաների ապագան. ՅՈՒՆԻՍԵՖ-ը նշում է հիմնադրման 80-ամյակը",
             "url": "https://hy.armradio.am/archives/776284",
             "date": "2026-12-11T17:51:53.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/776148",
             "date": "2026-12-11T09:02:20.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/DJI_20260430133853_0039_D-768x461.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Մետրոպոլիտենը վաղը՝ դեկտեմբերի 12-ին, կաշխատի մինչեւ գիշերը ժամը 1։00- ը",
-            "url": "https://hy.armradio.am/archives/776138",
-            "date": "2026-12-11T08:41:06.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2022/12/metro-768x549.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -3714,6 +3714,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Gohar Hovhannisyan appointed acting director of Public Relations and Information Center",
+            "url": "https://armenpress.am/en/article/1268154",
+            "date": "2026-12-12T06:16:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/12/uzyCPPw10dscWmRd8ggHQVLG5cLUY5uuVjzKoRtc.webp"
+          },
+          {
             "title": "Chinese Guangcai porcelain exhibition opens at History Museum of Armenia",
             "url": "https://armenpress.am/en/article/1268145",
             "date": "2026-12-11T17:12:00.000Z",
@@ -3766,12 +3772,6 @@
             "url": "https://armenpress.am/en/article/1268126",
             "date": "2026-12-11T13:35:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/Rhr0Ks8s3V2TiUHqYJUNAKuvPSyvmQxrGRxEMK3I.webp"
-          },
-          {
-            "title": "Parliament adopts bill closing genuine-remorse loophole in domestic violence legislation",
-            "url": "https://armenpress.am/en/article/1268119",
-            "date": "2026-12-11T12:53:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/10/Ol8i6Ixo1NiNzCO61uFaTNjxXtR5hO9aortOWGic.webp"
           }
         ]
       },
@@ -4191,6 +4191,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Գոհար Հովհաննիսյանը նշանակվել է Հանրային կապերի և տեղեկատվության կենտրոնի տնօրենի պաշտոնակատար",
+            "url": "https://armenpress.am/hy/article/1268154",
+            "date": "2026-12-12T06:04:10.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/12/uzyCPPw10dscWmRd8ggHQVLG5cLUY5uuVjzKoRtc.webp"
+          },
+          {
             "title": "Երևանում հանդիսավոր պայմաններում նշվեց Հայկական բարեգործական ընդհանուր միության 120-ամյա հոբելյանը",
             "url": "https://armenpress.am/hy/article/1268153",
             "date": "2026-12-11T18:50:00.000Z",
@@ -4243,12 +4249,6 @@
             "url": "https://armenpress.am/hy/article/1268142",
             "date": "2026-12-11T16:17:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/7vQjZisrcFCbaXQWzKmM6DgxRJAmBoacddhDmY9X.webp"
-          },
-          {
-            "title": "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
-            "url": "https://armenpress.am/hy/article/1268143",
-            "date": "2026-12-11T16:00:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/1QeyEgMQ0ria4AKb4Fdf9RuGLULkCp6pJQhHY9Fd.webp"
           }
         ]
       },
@@ -5618,42 +5618,7 @@
         "label": "Top Stories",
         "articles": [
           {
-            "title": "Moscow Presses Yerevan for ‘Details’ on Referendum and Questions TRIPP Project",
-            "url": "https://asbarez.com/moscow-presses-yerevan-for-details-on-referendum-and-questions-tripp-project/",
-            "date": "2026-12-11T20:33:00.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/07/28143709/EEUSummitAstana.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Nithya Raman Taps Anna Hovasapian for Senior Leadership Role",
-            "url": "https://asbarez.com/nithya-raman-taps-anna-hovasapian-for-senior-leadership-role/",
-            "date": "2026-12-11T19:44:02.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11114119/Anna-Hovasapianfeataure.png",
-            "rubric": "diaspora"
-          },
-          {
-            "title": "ARF Western U.S. Central Committee Visits ARS Regional Executive Board",
-            "url": "https://asbarez.com/arf-western-u-s-central-committee-visits-ars-regional-executive-board/",
-            "date": "2026-12-11T18:45:59.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11104455/7-ARF-CC-Visits-ARS-Regional-Executive-Board-image-1170x658-1.jpg",
-            "rubric": "diaspora"
-          },
-          {
-            "title": "AUA Builds on 35 Years of Diaspora Support",
-            "url": "https://asbarez.com/investing-in-armenias-future-aua-builds-on-35-years-of-diaspora-support/",
-            "date": "2026-12-11T17:52:19.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11094747/AUA35.jpg",
-            "rubric": "diaspora"
-          },
-          {
-            "title": "TUMO Partners with Anthropic to Bring its AI Classmate to Math and Reading Lessons",
-            "url": "https://asbarez.com/tumo-partners-with-anthropic-to-bring-its-ai-classmate-to-math-and-reading-lessons/",
-            "date": "2026-12-11T17:43:28.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11094218/tumo-students.jpg",
-            "rubric": "societe"
-          },
-          {
-            "title": "20 Years After Hrant Dink’s Assassination, Scholars and Journalists Will Gather in L.A. to Examine His Legacy",
+            "title": "Twenty Years After Hrant Dink’s Assassination, Scholars and Journalists Gather in Los Angeles to Examine His Legacy",
             "url": "https://asbarez.com/twenty-years-after-hrant-dinks-assassination-scholars-and-journalists-gather-in-los-angeles-to-examine-his-legacy/",
             "date": "2026-12-10T22:15:41.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10141346/Hrant-Dink-Funeral.jpg",
@@ -5686,6 +5651,41 @@
             "date": "2026-12-10T20:43:45.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10124156/20261210-ConstitutionBrief-cover1.png",
             "rubric": "politique"
+          },
+          {
+            "title": "Incoming Senate Armed Services Chairman Calls for Congressional Investigation of Trump’s Retreat on Section 907",
+            "url": "https://asbarez.com/incoming-senate-armed-services-chairman-calls-for-congressional-investigation-of-trumps-retreat-on-section-907/",
+            "date": "2026-12-10T18:55:01.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10105025/120526_Reed_ANCAteam_print.png",
+            "rubric": "politique"
+          },
+          {
+            "title": "‘Ghosts of the Genocide’ Published by Armenian Series at Fresno State",
+            "url": "https://asbarez.com/ghosts-of-the-genocide-published-by-armenian-series-at-fresno-state/",
+            "date": "2026-12-10T18:32:52.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10114731/Ghosts-of-the-Genocide-1.jpg",
+            "rubric": "culture"
+          },
+          {
+            "title": "UNESCO Grants Enhanced Protection Status to Tatev Monastery Complex in Armenia",
+            "url": "https://asbarez.com/unesco-grants-enhanced-protection-status-to-tatev-monastery-complex-in-armenia/",
+            "date": "2026-12-10T18:10:36.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/07/30114220/Great-Hermitage-of-Tatev.jpg",
+            "rubric": "armenie"
+          },
+          {
+            "title": "Massis Kabob Marks Opening of 8th Location at Hollywood-Burbank Airport",
+            "url": "https://asbarez.com/massis-kabob-marks-opening-of-8th-location-at-hollywood-burbank-airport/",
+            "date": "2026-12-09T22:39:22.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/09143308/Massis-Kabob-Openning-at-Burbank-Airport-19.jpg",
+            "rubric": "economie"
+          },
+          {
+            "title": "Senate Unanimously Approves Bill to Rename Glendale Post Office Building for Armenian-American Former Navy Secretary",
+            "url": "https://asbarez.com/senate-unanimously-approves-bill-to-rename-glendale-post-office-building-for-armenian-american-former-navy-secretary/",
+            "date": "2026-12-09T22:31:19.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2024/06/03165340/Paul-Ignatius-feature.jpg",
+            "rubric": "politique"
           }
         ]
       },
@@ -5693,12 +5693,6 @@
         "categoryKey": "community",
         "label": "Community",
         "articles": [
-          {
-            "title": "Nithya Raman Taps Anna Hovasapian for Senior Leadership Role",
-            "url": "https://asbarez.com/nithya-raman-taps-anna-hovasapian-for-senior-leadership-role/",
-            "date": "2026-12-11T19:44:02.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11114119/Anna-Hovasapianfeataure.png"
-          },
           {
             "title": "Massis Kabob Marks Opening of 8th Location at Hollywood-Burbank Airport",
             "url": "https://asbarez.com/massis-kabob-marks-opening-of-8th-location-at-hollywood-burbank-airport/",
@@ -5752,6 +5746,12 @@
             "url": "https://asbarez.com/a-once-in-a-lifetime-experience-tri-regional-conference-in-boston/",
             "date": "2026-11-24T20:33:37.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/11/24135100/boston-ayf-juniours20261-edited.jpeg"
+          },
+          {
+            "title": "Mr. and Mrs. Varant and Hoori Melkonian Commit $2.5 Million to Establish Melkonian Sports Complex",
+            "url": "https://asbarez.com/mr-and-mrs-varant-and-hoori-melkonian-commit-2-5-million-to-establish-melkonian-sports-complex/",
+            "date": "2026-11-23T18:18:42.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/11/23101431/MSC-2.png"
           }
         ]
       },
@@ -6818,18 +6818,18 @@
         "label": "Վերջին Լուրեր",
         "articles": [
           {
-            "title": "Բրայզան ասում է այն, ինչ ձեզնից թաքցնում է Նիկոլ Փաշինեանն իր թիմով․ Մարիաննա Ղահրամանեան",
-            "url": "https://www.oragark.com/hy/bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan.jpg",
-            "rubric": "politique"
+            "title": "Ոչ եւս է ազգային յիշողութեան լուռ վկան՝ Բիւրակն Չերազը",
+            "url": "https://www.oragark.com/hy/the-silent-witness-of-national-memory/",
+            "date": "2026-12-12T05:56:52.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/Pyuragn-Cheraz-768x1024.jpg",
+            "rubric": "societe"
           },
           {
-            "title": "Ղազախստանը յետ է կանչել ԵԱՏՄ պայմանագիրը Հայաստանի նկատմամբ կասեցման նախագիծը",
-            "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia-768x403.png",
-            "rubric": "politique"
+            "title": "Մանկական զուարճանքի երեկոյ Բըրբանքի Բէշիր Մարտիրոսեան երիտասարդական կենտրոնում",
+            "url": "https://www.oragark.com/hy/childrens-fun-night-at-the-burbank-youth-center/",
+            "date": "2026-12-12T05:39:27.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/01-childrens-fun-night-at-the-burbank-youth-center-768x994.jpg",
+            "rubric": "societe"
           },
           {
             "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
@@ -6853,6 +6853,20 @@
             "rubric": "economie"
           },
           {
+            "title": "Բրայզան ասում է այն, ինչ ձեզնից թաքցնում է Նիկոլ Փաշինեանն իր թիմով․ Մարիաննա Ղահրամանեան",
+            "url": "https://www.oragark.com/hy/bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan.jpg",
+            "rubric": "politique"
+          },
+          {
+            "title": "Ղազախստանը յետ է կանչել ԵԱՏՄ պայմանագիրը Հայաստանի նկատմամբ կասեցման նախագիծը",
+            "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia-768x403.png",
+            "rubric": "politique"
+          },
+          {
             "title": "Հրանդ Տինքի վերջին հարցազրոյցը. իր սպանութեան 20րդ տարելիցի առթիւ",
             "url": "https://www.oragark.com/hy/hrant-dinks-last-interview-on-the-20th-anniversary-of-his-assassination/",
             "date": "2026-12-12T01:50:13.000Z",
@@ -6872,20 +6886,6 @@
             "date": "2026-12-11T06:20:54.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-incoming-senate-armed-services-chairman-calls-for-congressional-investigation-of-trumps-retreat-on-section-907-hy-768x403.jpg",
             "rubric": "politique"
-          },
-          {
-            "title": "Անհամաչափ խաղաղութիւն. Հայաստանը ստանձնում է պարտաւորութիւններ, Ադրբեջանը՝ ոչ մի երաշխիք. Հայ դատի կենտրոնական խորհրդի վերլուծութիւնը",
-            "url": "https://www.oragark.com/hy/asymmetric-peace-armenia-takes-on-obligations-azerbaijan-gives-no-guarantees-armenian-cause-central-council-analysis/",
-            "date": "2026-12-11T06:19:55.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/04-asymmetric-peace-armenia-takes-on-obligations-azerbaijan-gives-no-guarantees-armenian-cause-central-council-analysis.png",
-            "rubric": "societe"
-          },
-          {
-            "title": "ՀՅԴ Արեւմտեան Ամերիկայի Կեդրոնական կոմիտէն այցելեց ՀՕՄ-ի Արեւմտեան Ամերիկայի Շրջանային Վարչութեան",
-            "url": "https://www.oragark.com/hy/arf-western-usa-central-committee-visits-ars-western-usa-regional-executive-board-hy/",
-            "date": "2026-12-11T06:16:46.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-arf-western-usa-central-committee-visits-ars-western-usa-regional-executive-board-hy-768x432.jpg",
-            "rubric": "diaspora"
           }
         ]
       }
@@ -11115,6 +11115,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Ճապոնիան առաջիկա հինգ տարում ռեկորդային 411 մլրդ դոլար կհատկացնի պաշտպանությանը",
+            "url": "https://news.am/hy/news/1080840",
+            "date": "2026-12-12T05:32:00.000Z",
+            "image": "https://news.am/storage/media/26/09/18/cmtpg2yZ21erFWYe.webp"
+          },
+          {
             "title": "Թրամփը ստորագրել է ԱԲ-ի միջոցով կիբերպաշտպանության և համակարգերի կոտրման տվյալների փոխանակման վերաբերյալ հուշագիր",
             "url": "https://news.am/hy/news/1080838",
             "date": "2026-12-12T05:02:00.000Z",
@@ -11167,12 +11173,6 @@
             "url": "https://news.am/hy/news/1080823",
             "date": "2026-12-12T03:54:00.000Z",
             "image": "https://news.am/storage/media/26/12/12/kORRZCuXgbk6uPAV.webp"
-          },
-          {
-            "title": "«Ժողովուրդ». Աղքատ մարդու 5 տարվա եկամուտը՝ պատգամավորի երկու պարգևավճար",
-            "url": "https://news.am/hy/news/1080821",
-            "date": "2026-12-12T03:47:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/KaaLZSfr3Z6MbPNd.webp"
           }
         ]
       },
@@ -11313,6 +11313,18 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Էրդողանը Թրամփի հետ կքննարկի Հարավային Կովկասով անցնող տրանսպորտային միջանցքը․ Bloomberg",
+            "url": "https://news.am/hy/news/1080841",
+            "date": "2026-12-12T05:47:00.000Z",
+            "image": "https://news.am/storage/media/26/07/08/OaoRSABh0pYlj7Y9.webp"
+          },
+          {
+            "title": "«Ռուսական երկաթուղիների» արտոնությունների պատճառով Վրաստանը կարող է կորցնել դեպի Հայաստան տարանցման եկամուտները. TCRC",
+            "url": "https://news.am/hy/news/1080845",
+            "date": "2026-12-12T05:43:05.000Z",
+            "image": "https://news.am/storage/media/26/12/12/Y8gRckqHuGrtCtKH.webp"
+          },
+          {
             "title": "«Փաստ». Մոսկվայի հետաձգված վերջնագիրը. ԵԱՏՄ-ում «հայկական հարցը» չի փակվել",
             "url": "https://news.am/hy/news/1080820",
             "date": "2026-12-12T03:40:00.000Z",
@@ -11359,18 +11371,6 @@
             "url": "https://news.am/hy/news/1080746",
             "date": "2026-12-11T13:40:00.000Z",
             "image": "https://news.am/storage/media/26/08/18/6hmdqzNqZVdHXJeb.webp"
-          },
-          {
-            "title": "Համաշխարհային բանկը Հայաստանում 2026 թվականի համար կանխատեսում է 5.6 տոկոս տնտեսական աճ",
-            "url": "https://news.am/hy/news/1080767",
-            "date": "2026-12-11T13:38:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/U6YdOTczXq33JBxn.webp"
-          },
-          {
-            "title": "ՓՄՁ զարգացման ենթախորհուրդը բացասական եզրակացություն է տվել թափոնների հավաքման և վերամշակման նոր համակարգի նախագծին",
-            "url": "https://news.am/hy/news/1080760",
-            "date": "2026-12-11T13:28:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/0g1uvT5aEsy9gcFy.webp"
           }
         ]
       },
@@ -11577,6 +11577,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Փրկարարներն արգելափակումից դուրս են բերել 457 տրանսպորտային միջոց և օգնություն ցուցաբերել 666 քաղաքացու",
+            "url": "https://news.am/hy/news/1080852",
+            "date": "2026-12-12T06:25:41.000Z",
+            "image": "https://news.am/storage/media/26/12/12/QOgCq9MxkPWXSUFK.webp"
+          },
+          {
             "title": "Սերբիայի գործարաններից մեկում հզոր պայթյուն է տեղի ունեցել․ տներ են վնասվել",
             "url": "https://news.am/hy/news/1080835",
             "date": "2026-12-12T04:52:00.000Z",
@@ -11629,12 +11635,6 @@
             "url": "https://news.am/hy/news/1080675",
             "date": "2026-12-11T09:47:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/Kg4EbfLwSOXeSI0E.webp"
-          },
-          {
-            "title": "Զովունիում թալшնել են շինանյութի խանութը․ վնասը՝ 6 մլն դրամ. խմբի անդամներից 3-ը բռնվել են այլ գողությnւն անելուց հետո",
-            "url": "https://news.am/hy/news/1080671",
-            "date": "2026-12-11T09:22:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/k2jCvhRVaw2jl0ME.webp"
           }
         ]
       },
@@ -11777,6 +11777,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "The Atlantic: Трамп рассматривает военную операцию на Кубе для смены руководства",
+            "url": "https://news.am/ru/news/1080842",
+            "date": "2026-12-12T06:03:00.000Z",
+            "image": "https://news.am/storage/media/26/12/07/aDrWfoWUBGNjLVs1.webp"
+          },
+          {
+            "title": "Япония выделит рекордные $411 млрд на оборону в ближайшие пять лет",
+            "url": "https://news.am/ru/news/1080840",
+            "date": "2026-12-12T05:32:00.000Z",
+            "image": "https://news.am/storage/media/26/09/18/cmtpg2yZ21erFWYe.webp"
+          },
+          {
             "title": "Трамп подписал меморандум о киберзащите с помощью ИИ и обмене данными о взломах",
             "url": "https://news.am/ru/news/1080838",
             "date": "2026-12-12T05:02:00.000Z",
@@ -11823,18 +11835,6 @@
             "url": "https://news.am/ru/news/1080755",
             "date": "2026-12-11T19:54:00.000Z",
             "image": "https://news.am/storage/media/26/11/29/AeG3Qora40rhfoxC.webp"
-          },
-          {
-            "title": "Медведев провёл встречу с депутатами Европарламента",
-            "url": "https://news.am/ru/news/1080812",
-            "date": "2026-12-11T19:30:41.000Z",
-            "image": "https://news.am/storage/media/26/06/01/w3bLdSsrgvclO7ZI.webp"
-          },
-          {
-            "title": "Журналист: Трамп проводит телефонный разговор с Зеленским",
-            "url": "https://news.am/ru/news/1080810",
-            "date": "2026-12-11T19:12:21.000Z",
-            "image": "https://news.am/storage/media/26/12/09/ljuX9s49Q432F3nj.webp"
           }
         ]
       },
@@ -11975,6 +11975,18 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Bloomberg: Эрдоган обсудит с Трампом транспортный коридор через Южный Кавказ",
+            "url": "https://news.am/ru/news/1080841",
+            "date": "2026-12-12T05:47:00.000Z",
+            "image": "https://news.am/storage/media/26/07/08/OaoRSABh0pYlj7Y9.webp"
+          },
+          {
+            "title": "TCRC: Железнодорожные льготы РЖД угрожают доходам Грузии от транзита в Армению",
+            "url": "https://news.am/ru/news/1080845",
+            "date": "2026-12-12T05:43:05.000Z",
+            "image": "https://news.am/storage/media/26/12/12/Y8gRckqHuGrtCtKH.webp"
+          },
+          {
             "title": "Какой будет цена на золото в 2027 году? Прогноз",
             "url": "https://news.am/ru/news/1080753",
             "date": "2026-12-11T20:24:00.000Z",
@@ -12021,18 +12033,6 @@
             "url": "https://news.am/ru/news/1080760",
             "date": "2026-12-11T13:28:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/0g1uvT5aEsy9gcFy.webp"
-          },
-          {
-            "title": "Совет Евросоюза одобрил выделение Украине почти €3 млрд",
-            "url": "https://news.am/ru/news/1080728",
-            "date": "2026-12-11T12:58:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/DUa9g4rgvvfD63iR.webp"
-          },
-          {
-            "title": "Граждане России могут оформить ипотеку в ВТБ (Армения) до 200 млн драмов РА",
-            "url": "https://news.am/ru/news/1080722",
-            "date": "2026-12-11T12:12:57.000Z",
-            "image": "https://news.am/storage/media/26/12/11/GSRpn08SW3BfUh5M.webp"
           }
         ]
       },
@@ -12040,6 +12040,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "Умер в обнимку с любимой игрушкой: последние минуты жизни обезьянки Панч, покорившей сердца миллионов",
+            "url": "https://style.news.am/rus/news/117590/",
+            "date": "2026-12-12T06:32:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117590.jpg"
+          },
           {
             "title": "ВАШ РОМАНТИЧЕСКИЙ ГОРОСКОП НА 12 ДЕКАБРЯ",
             "url": "https://style.news.am/rus/news/117573/",
@@ -12093,12 +12099,6 @@
             "url": "https://style.news.am/rus/news/117565/",
             "date": "2026-12-11T10:39:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117565.jpg"
-          },
-          {
-            "title": "Шэрон Стоун целуется с актером на 33 года младше: 68-летняя звезда снялась в откровенной сцене нового фильма",
-            "url": "https://style.news.am/rus/news/117564/",
-            "date": "2026-12-11T10:21:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117564.jpg"
           }
         ]
       },
@@ -12239,6 +12239,12 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "Спасатели вызволили 457 застрявших транспортных средств и оказали помощь 666 гражданам",
+            "url": "https://news.am/ru/news/1080852",
+            "date": "2026-12-12T06:25:41.000Z",
+            "image": "https://news.am/storage/media/26/12/12/QOgCq9MxkPWXSUFK.webp"
+          },
+          {
             "title": "Мощный взрыв прогремел на заводе в Сербии: повреждены дома",
             "url": "https://news.am/ru/news/1080835",
             "date": "2026-12-12T04:52:00.000Z",
@@ -12291,12 +12297,6 @@
             "url": "https://news.am/ru/news/1080675",
             "date": "2026-12-11T09:47:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/Kg4EbfLwSOXeSI0E.webp"
-          },
-          {
-            "title": "В Зовуни ограбили магазин стройматериалов: ущерб составил 6 млн драмов",
-            "url": "https://news.am/ru/news/1080671",
-            "date": "2026-12-11T09:22:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/k2jCvhRVaw2jl0ME.webp"
           }
         ]
       },
@@ -12304,6 +12304,12 @@
         "categoryKey": "society",
         "label": "Общество",
         "articles": [
+          {
+            "title": "В Польше запретят ночную продажу алкоголя по всей стране",
+            "url": "https://news.am/ru/news/1080843",
+            "date": "2026-12-12T06:18:00.000Z",
+            "image": "https://news.am/storage/media/26/12/12/6xLlnYZswxQbYsrR.webp"
+          },
           {
             "title": "В Индии главврач больницы продал малыша, чьи родители не оплатили лечение",
             "url": "https://news.am/ru/news/1080718",
@@ -12357,12 +12363,6 @@
             "url": "https://news.am/ru/news/1080166",
             "date": "2026-12-09T13:10:00.000Z",
             "image": "https://news.am/storage/media/26/12/09/Q9t1BPPLnxXFNllA.webp"
-          },
-          {
-            "title": "Не прошло и 40 лет: Пашинян требует ликвидировать появившиеся в Гюмри после Спитакского землетрясения времянки",
-            "url": "https://news.am/ru/news/1080169",
-            "date": "2026-12-09T13:07:43.000Z",
-            "image": "https://news.am/storage/media/26/12/09/2djmagdn4xuunL51.webp"
           }
         ]
       },
