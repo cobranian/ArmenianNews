@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:23:39.940Z",
+  "generatedAt": "2026-12-13T14:23:38.771Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Ամենաբարձր մասնակցությունը Նոր Հաճընում է, ամենացածրը՝ Աբովյանում. ՏԻՄ ընտրությունների տվյալները՝ ժամը 17:00-ի դրությամբ",
+            "url": "https://hy.armradio.am/archives/776480",
+            "date": "2026-12-13T14:19:36.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QPK66Rv7MwUHtDOT-768x432.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "16։00-ի դրությամբ՝ 13 հաղորդում ենթադրյալ ընտրախախտումների մասին",
             "url": "https://hy.armradio.am/archives/776470",
             "date": "2026-12-13T12:34:15.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/776413",
             "date": "2026-12-12T17:35:25.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6553.jpeg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Ձնամաքրման աշխատանքները շարունակվում են՝ հատուկ ուշադրություն դարձնելով մայթերին. Ավինյան",
-            "url": "https://hy.armradio.am/archives/776403",
-            "date": "2026-12-12T14:37:42.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/snow-768x518.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Առաջիկա տարիներին Պաղեստին պետություն չի ստեղծվի, բայց հարաբերությունները զգուշորեն կբարելավվեն. Իսրայելի արտգործնախարար",
+            "url": "https://hy.armradio.am/archives/776474",
+            "date": "2026-12-13T14:05:31.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/1797166948059887_2Gw2ok11-768x488.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Բարիչի գործարանի պայթյունից հետո Սերբիայում եռօրյա սուգ է հայտարարվել",
             "url": "https://hy.armradio.am/archives/776460",
             "date": "2026-12-13T11:25:00.000Z",
@@ -1435,13 +1442,6 @@
             "url": "https://hy.armradio.am/archives/776293",
             "date": "2026-12-11T19:05:26.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/09/AP26249445127234-768x512.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Պուտին-Թրամփ հեռախոսազրույցը կայացել է ռուսական կողմի նախաձեռնությամբ․ Ուշակով",
-            "url": "https://hy.armradio.am/archives/776291",
-            "date": "2026-12-11T18:20:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2025/03/putin-trump-768x518.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -4668,6 +4668,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "По состоянию на 16:00 часов поступило 13 сообщений о предполагаемых нарушениях во время выборов в органы местного самоуправления",
+            "url": "https://armenpress.am/ru/article/1268204",
+            "date": "2026-12-13T13:26:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/13/0wZI7LdeLgy95M2JTqdnKWPCo5wipg9UjlyyG30j.webp"
+          },
+          {
             "title": "По состоянию на 12:00 поступило 6 сообщений о предполагаемых нарушениях во время выборов в органы местного самоуправления",
             "url": "https://armenpress.am/ru/article/1268203",
             "date": "2026-12-13T13:24:00.000Z",
@@ -4720,12 +4726,6 @@
             "url": "https://armenpress.am/ru/article/1268190",
             "date": "2026-12-12T13:37:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/12/5Jr7bObWnQ264gdZd1EDzVOB1bbEcZ1QWLKQy4ze.webp"
-          },
-          {
-            "title": "Ованнес Вирабян провел прощальную встречу с представителями армянской общины в Аргентине",
-            "url": "https://armenpress.am/ru/article/1268189",
-            "date": "2026-12-12T13:28:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/12/kbQm8tOh4yIBUBTcubFaw2isEplvEWPmDaoIFHEl.webp"
           }
         ]
       },
@@ -6839,20 +6839,6 @@
             "rubric": "societe"
           },
           {
-            "title": "Ալիեւը կը խուսափի զանգուածային սպանութիւններու պատասխանատուութենէն՝ Սպիտակ տան մէջ շողոքորթելով Թրամփը.",
-            "url": "https://www.oragark.com/hy/aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian-768x390.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "ԱՄՆ-ում հաստատել են թուրքական «գորշ գայլերի» պատկանելութիւնն ահաբեկչական կազմակերպութիւններին",
-            "url": "https://www.oragark.com/hy/us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/05-us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations-768x540.jpg",
-            "rubric": "economie"
-          },
-          {
             "title": "Բրայզան ասում է այն, ինչ ձեզնից թաքցնում է Նիկոլ Փաշինեանն իր թիմով․ Մարիաննա Ղահրամանեան",
             "url": "https://www.oragark.com/hy/bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan/",
             "date": "2026-12-12T03:00:00.000Z",
@@ -6872,6 +6858,20 @@
             "date": "2026-12-12T03:00:00.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan.jpg",
             "rubric": "diaspora"
+          },
+          {
+            "title": "Ալիեւը կը խուսափի զանգուածային սպանութիւններու պատասխանատուութենէն՝ Սպիտակ տան մէջ շողոքորթելով Թրամփը.",
+            "url": "https://www.oragark.com/hy/aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian-768x390.jpg",
+            "rubric": "politique"
+          },
+          {
+            "title": "ԱՄՆ-ում հաստատել են թուրքական «գորշ գայլերի» պատկանելութիւնն ահաբեկչական կազմակերպութիւններին",
+            "url": "https://www.oragark.com/hy/us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/05-us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations-768x540.jpg",
+            "rubric": "economie"
           },
           {
             "title": "Հրանդ Տինքի վերջին հարցազրոյցը. իր սպանութեան 20րդ տարելիցի առթիւ",
@@ -10585,6 +10585,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Lazio beat Roma (video)",
+            "url": "https://sport.news.am/eng/news/170873/",
+            "date": "2026-12-13T13:30:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170873.jpg"
+          },
+          {
             "title": "Narek Hovhannisyan's first goal for Lechia Gdansk (video)",
             "url": "https://sport.news.am/eng/news/170867/",
             "date": "2026-12-12T20:26:00.000Z",
@@ -10637,12 +10643,6 @@
             "url": "https://sport.news.am/eng/news/170837/",
             "date": "2026-12-11T09:18:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170837.jpg"
-          },
-          {
-            "title": "Bundesliga: Matchweek 13 to kick off",
-            "url": "https://sport.news.am/eng/news/170831/",
-            "date": "2026-12-11T08:09:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170831.jpg"
           }
         ]
       },
@@ -11115,6 +11115,24 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Իրանի արտգործնախարարը 15 տարվա ընթացքում առաջին անգամ այցելել է Լիբիա",
+            "url": "https://news.am/hy/news/1081044",
+            "date": "2026-12-13T14:10:00.000Z",
+            "image": "https://news.am/storage/media/26/09/28/E3FBHKOexrC9wRSD.webp"
+          },
+          {
+            "title": "Հունաստանի իշխող կուսակցությունում կոչ են արել արտահերթ ընտրություններ անցկացնել Predator լրտեսական ծրագրի շուրջ սկանդալի պատճառով",
+            "url": "https://news.am/hy/news/1081041",
+            "date": "2026-12-13T13:39:00.000Z",
+            "image": "https://news.am/storage/media/26/09/06/2qAnD6D7g7FWzlBi.webp"
+          },
+          {
+            "title": "C14․ Իսրայելի նոր կառավարությունը հրաժարվել է Իրանին լայնածավալ հարված հասցնելու ծրագրից",
+            "url": "https://news.am/hy/news/1081064",
+            "date": "2026-12-13T13:33:21.000Z",
+            "image": "https://news.am/storage/media/26/12/11/InCjWAZTaoUelH8Q.webp"
+          },
+          {
             "title": "«Թրամփի եվրոպացի շշնջացողը». Լեհաստանի նախագահը հայտարարել է, որ ԱՄՆ ռազմաբազայի հարցով որոշումը շուտով կկայացվի",
             "url": "https://news.am/hy/news/1081039",
             "date": "2026-12-13T13:24:00.000Z",
@@ -11155,24 +11173,6 @@
             "url": "https://news.am/hy/news/1081045",
             "date": "2026-12-13T12:18:05.000Z",
             "image": "https://news.am/storage/media/26/12/13/6mzMOjDMNLUChRf3.webp"
-          },
-          {
-            "title": "Էստոնիայի վարչապետը պարզաբանել է Ռուսաստանի հետ սահմանի փակման պատճառը",
-            "url": "https://news.am/hy/news/1081031",
-            "date": "2026-12-13T12:08:00.000Z",
-            "image": "https://news.am/storage/media/26/12/13/aFOyVtYAyxbcpCQ3.webp"
-          },
-          {
-            "title": "Politico․ Թրամփը G20-ի առաջնորդներին հրավիրել է իր հանգստավայր, բայց հյուրերի մի մասն այլ հյուրանոցներ է ընտրել",
-            "url": "https://news.am/hy/news/1081030",
-            "date": "2026-12-13T11:52:00.000Z",
-            "image": "https://news.am/storage/media/26/12/09/QLyxdNU5ldwIn3kg.webp"
-          },
-          {
-            "title": "Ամենաակտիվը Մասիսն է. ՏԻՄ ընտրությունների մասնակցության արդյունքները` ժամը 14։00-ի դրությամբ",
-            "url": "https://news.am/hy/news/1081037",
-            "date": "2026-12-13T11:14:40.000Z",
-            "image": "https://news.am/storage/media/26/12/13/vH7rmgn88JZlWLkB.webp"
           }
         ]
       },
@@ -11247,6 +11247,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Փյունիկը» խնդիրներ չունեցավ՝ 4:1 (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170874/",
+            "date": "2026-12-13T13:54:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170874.jpg"
+          },
+          {
             "title": "«Լացիոն» պարտության մատնեց «Ռոմային» (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/170873/",
             "date": "2026-12-13T13:30:00.000Z",
@@ -11299,12 +11305,6 @@
             "url": "https://sport.news.am/arm/news/170865/",
             "date": "2026-12-12T19:25:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170865.jpg"
-          },
-          {
-            "title": "Դենիս Ջորկաեֆը հանդիպել է «Վեդիի» նախագահ, ՔՊ-ական պատգամավոր Գարիկ Սարգսյանի հետ (ֆոտո)",
-            "url": "https://sport.news.am/arm/news/170864/",
-            "date": "2026-12-12T18:31:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170864.jpg"
           }
         ]
       },
@@ -11312,6 +11312,18 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Իրանի արտգործնախարարը 15 տարվա ընթացքում առաջին անգամ այցելել է Լիբիա",
+            "url": "https://news.am/hy/news/1081044",
+            "date": "2026-12-13T14:10:00.000Z",
+            "image": "https://news.am/storage/media/26/09/28/E3FBHKOexrC9wRSD.webp"
+          },
+          {
+            "title": "Forbes․ Էրիկ Թրամփը կրիպտոարժույթների շուկայի կտրուկ անկման հետևանքով գրեթե 1 մլրդ դոլար է կորցրել",
+            "url": "https://news.am/hy/news/1081043",
+            "date": "2026-12-13T13:54:00.000Z",
+            "image": "https://news.am/storage/media/26/05/06/HR1qpYGZJFVpBfHJ.webp"
+          },
           {
             "title": "FT․ «Լսել Թրամփին, ժպտալ ու հեռանալ»․ ի՞նչ են ակնկալում G20-ի գագաթնաժողովից",
             "url": "https://news.am/hy/news/1081034",
@@ -11359,18 +11371,6 @@
             "url": "https://news.am/hy/news/1080919",
             "date": "2026-12-12T15:33:00.000Z",
             "image": "https://news.am/storage/media/26/12/12/cXjFYI4GT0osKqzH.webp"
-          },
-          {
-            "title": "Բելգիայի վարչապետ դե Վևերը հրաժարական է տվել բյուջեի շուրջ բանակցությունների ձախողումից հետո",
-            "url": "https://news.am/hy/news/1080923",
-            "date": "2026-12-12T14:41:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/G7WJ1PfMV9VGQRYb.webp"
-          },
-          {
-            "title": "Բելգիայի վարչապետը կոալիցիային մինչև հունվարի 1-ը ժամանակ է տվել բյուջեի շուրջ համաձայնության գալու և կառավարության հրաժարականից խուսափելու համար",
-            "url": "https://news.am/hy/news/1080898",
-            "date": "2026-12-12T12:09:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/A1W8L2Tie1NFYD2S.webp"
           }
         ]
       },
@@ -11777,6 +11777,30 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Путин заявил о готовности российской армии отразить нападение Европы",
+            "url": "https://news.am/ru/news/1081072",
+            "date": "2026-12-13T14:26:28.000Z",
+            "image": "https://news.am/storage/media/26/11/18/wMSweIcDAc6IkSIF.webp"
+          },
+          {
+            "title": "Глава МИД Ирана впервые за 15 лет посетил Ливию",
+            "url": "https://news.am/ru/news/1081044",
+            "date": "2026-12-13T14:10:00.000Z",
+            "image": "https://news.am/storage/media/26/09/28/E3FBHKOexrC9wRSD.webp"
+          },
+          {
+            "title": "В правящей партии Греции призвали провести досрочные выборы на фоне скандалов вокруг шпионского ПО Predator",
+            "url": "https://news.am/ru/news/1081041",
+            "date": "2026-12-13T13:39:00.000Z",
+            "image": "https://news.am/storage/media/26/09/06/2qAnD6D7g7FWzlBi.webp"
+          },
+          {
+            "title": "С14: Новое правительство Израиля отказалось от плана масштабного удара по Ирану",
+            "url": "https://news.am/ru/news/1081064",
+            "date": "2026-12-13T13:33:21.000Z",
+            "image": "https://news.am/storage/media/26/12/11/InCjWAZTaoUelH8Q.webp"
+          },
+          {
             "title": "«Европейский шептун Трампа»: президент Польши заявил о скором решении по военной базе США",
             "url": "https://news.am/ru/news/1081039",
             "date": "2026-12-13T13:24:00.000Z",
@@ -11811,30 +11835,6 @@
             "url": "https://news.am/ru/news/1081045",
             "date": "2026-12-13T12:18:05.000Z",
             "image": "https://news.am/storage/media/26/12/13/6mzMOjDMNLUChRf3.webp"
-          },
-          {
-            "title": "Премьер Эстонии объяснил причину закрытия границы с Россией",
-            "url": "https://news.am/ru/news/1081031",
-            "date": "2026-12-13T12:08:00.000Z",
-            "image": "https://news.am/storage/media/26/12/13/aFOyVtYAyxbcpCQ3.webp"
-          },
-          {
-            "title": "Politico: Трамп пригласил лидеров G20 на свой курорт, но часть гостей выбрала другие отели",
-            "url": "https://news.am/ru/news/1081030",
-            "date": "2026-12-13T11:52:00.000Z",
-            "image": "https://news.am/storage/media/26/12/09/QLyxdNU5ldwIn3kg.webp"
-          },
-          {
-            "title": "Самая высокая явка — в Масисе: данные о явке на местных выборах по состоянию на 14:00",
-            "url": "https://news.am/ru/news/1081037",
-            "date": "2026-12-13T11:14:40.000Z",
-            "image": "https://news.am/storage/media/26/12/13/vH7rmgn88JZlWLkB.webp"
-          },
-          {
-            "title": "Норайр Акопян: Автомобили наших сторонников увозят в полицию под предлогом отсутствия аптечки",
-            "url": "https://news.am/ru/news/1081036",
-            "date": "2026-12-13T11:13:09.000Z",
-            "image": "https://news.am/storage/media/26/12/13/oaCWUXyatoh9y5em.webp"
           }
         ]
       },
@@ -11909,6 +11909,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Уверенная победа «Пюника» (видео)",
+            "url": "https://sport.news.am/rus/news/170874/",
+            "date": "2026-12-13T13:54:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170874.jpg"
+          },
+          {
+            "title": "«Лацио» оказался сильнее «Ромы» (видео)",
+            "url": "https://sport.news.am/rus/news/170873/",
+            "date": "2026-12-13T13:30:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170873.jpg"
+          },
+          {
             "title": "Анонс матчей дня",
             "url": "https://sport.news.am/rus/news/170869/",
             "date": "2026-12-13T05:10:00.000Z",
@@ -11955,18 +11967,6 @@
             "url": "https://sport.news.am/rus/news/170859/",
             "date": "2026-12-12T16:28:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170859.jpg"
-          },
-          {
-            "title": "«Урарту» одержал волевую победу над БКМА (видео)",
-            "url": "https://sport.news.am/rus/news/170857/",
-            "date": "2026-12-12T12:57:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170857.jpg"
-          },
-          {
-            "title": "Анонс матчей дня",
-            "url": "https://sport.news.am/rus/news/170854/",
-            "date": "2026-12-12T05:07:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170854.jpg"
           }
         ]
       },
@@ -11974,6 +11974,18 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "Глава МИД Ирана впервые за 15 лет посетил Ливию",
+            "url": "https://news.am/ru/news/1081044",
+            "date": "2026-12-13T14:10:00.000Z",
+            "image": "https://news.am/storage/media/26/09/28/E3FBHKOexrC9wRSD.webp"
+          },
+          {
+            "title": "Forbes: Эрик Трамп потерял почти $1 млрд на обвале криптовалют",
+            "url": "https://news.am/ru/news/1081043",
+            "date": "2026-12-13T13:54:00.000Z",
+            "image": "https://news.am/storage/media/26/05/06/HR1qpYGZJFVpBfHJ.webp"
+          },
           {
             "title": "FT: «Выслушать Трампа, улыбнуться и уехать» — чего ждут от саммита G20",
             "url": "https://news.am/ru/news/1081034",
@@ -12021,18 +12033,6 @@
             "url": "https://news.am/ru/news/1080919",
             "date": "2026-12-12T15:33:00.000Z",
             "image": "https://news.am/storage/media/26/12/12/cXjFYI4GT0osKqzH.webp"
-          },
-          {
-            "title": "Премьер Бельгии де Вевер подал в отставку после провала бюджетных переговоров",
-            "url": "https://news.am/ru/news/1080923",
-            "date": "2026-12-12T14:41:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/G7WJ1PfMV9VGQRYb.webp"
-          },
-          {
-            "title": "Премьер Бельгии дал коалиции срок по бюджету до 1 января, чтобы избежать отставки правительства",
-            "url": "https://news.am/ru/news/1080898",
-            "date": "2026-12-12T12:09:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/A1W8L2Tie1NFYD2S.webp"
           }
         ]
       },
