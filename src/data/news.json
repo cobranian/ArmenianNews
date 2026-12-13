@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:23:43.260Z",
+  "generatedAt": "2026-12-13T04:23:38.207Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Այսօր Հայաստանի չորս համայնքում ՏԻՄ ընտրություններ են",
+            "url": "https://hy.armradio.am/archives/776417",
+            "date": "2026-12-13T04:00:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/Blue-White-Presidential-Election-Day-Facebook-Post-e1788176931707-768x489.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Հանրապետության հրապարակում վառվեցին գլխավոր տոնածառի լույսերը",
             "url": "https://hy.armradio.am/archives/776413",
             "date": "2026-12-12T17:35:25.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/776284",
             "date": "2026-12-11T17:51:53.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/932421188_1142390628404559_8600066277326179346_n-768x512.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "ՏԻՄ ընտրությունների նախընտրական քարոզչությունն ավարտվում է դեկտեմբերի 11-ին. ԿԸՀ",
-            "url": "https://hy.armradio.am/archives/776281",
-            "date": "2026-12-11T17:37:56.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/06/kyh_2_12-12-2025-768x513.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -5618,42 +5618,7 @@
         "label": "Top Stories",
         "articles": [
           {
-            "title": "Moscow Presses Yerevan for ‘Details’ on Referendum and Questions TRIPP Project",
-            "url": "https://asbarez.com/moscow-presses-yerevan-for-details-on-referendum-and-questions-tripp-project/",
-            "date": "2026-12-11T20:33:00.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/07/28143709/EEUSummitAstana.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Nithya Raman Taps Anna Hovasapian for Senior Leadership Role",
-            "url": "https://asbarez.com/nithya-raman-taps-anna-hovasapian-for-senior-leadership-role/",
-            "date": "2026-12-11T19:44:02.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11114119/Anna-Hovasapianfeataure.png",
-            "rubric": "diaspora"
-          },
-          {
-            "title": "ARF Western U.S. Central Committee Visits ARS Regional Executive Board",
-            "url": "https://asbarez.com/arf-western-u-s-central-committee-visits-ars-regional-executive-board/",
-            "date": "2026-12-11T18:45:59.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11104455/7-ARF-CC-Visits-ARS-Regional-Executive-Board-image-1170x658-1.jpg",
-            "rubric": "diaspora"
-          },
-          {
-            "title": "AUA Builds on 35 Years of Diaspora Support",
-            "url": "https://asbarez.com/investing-in-armenias-future-aua-builds-on-35-years-of-diaspora-support/",
-            "date": "2026-12-11T17:52:19.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11094747/AUA35.jpg",
-            "rubric": "diaspora"
-          },
-          {
-            "title": "TUMO Partners with Anthropic to Bring its AI Classmate to Math and Reading Lessons",
-            "url": "https://asbarez.com/tumo-partners-with-anthropic-to-bring-its-ai-classmate-to-math-and-reading-lessons/",
-            "date": "2026-12-11T17:43:28.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11094218/tumo-students.jpg",
-            "rubric": "societe"
-          },
-          {
-            "title": "20 Years After Hrant Dink’s Assassination, Scholars and Journalists Will Gather in L.A. to Examine His Legacy",
+            "title": "Twenty Years After Hrant Dink’s Assassination, Scholars and Journalists Gather in Los Angeles to Examine His Legacy",
             "url": "https://asbarez.com/twenty-years-after-hrant-dinks-assassination-scholars-and-journalists-gather-in-los-angeles-to-examine-his-legacy/",
             "date": "2026-12-10T22:15:41.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10141346/Hrant-Dink-Funeral.jpg",
@@ -5686,6 +5651,41 @@
             "date": "2026-12-10T20:43:45.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10124156/20261210-ConstitutionBrief-cover1.png",
             "rubric": "politique"
+          },
+          {
+            "title": "Incoming Senate Armed Services Chairman Calls for Congressional Investigation of Trump’s Retreat on Section 907",
+            "url": "https://asbarez.com/incoming-senate-armed-services-chairman-calls-for-congressional-investigation-of-trumps-retreat-on-section-907/",
+            "date": "2026-12-10T18:55:01.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10105025/120526_Reed_ANCAteam_print.png",
+            "rubric": "politique"
+          },
+          {
+            "title": "‘Ghosts of the Genocide’ Published by Armenian Series at Fresno State",
+            "url": "https://asbarez.com/ghosts-of-the-genocide-published-by-armenian-series-at-fresno-state/",
+            "date": "2026-12-10T18:32:52.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10114731/Ghosts-of-the-Genocide-1.jpg",
+            "rubric": "culture"
+          },
+          {
+            "title": "UNESCO Grants Enhanced Protection Status to Tatev Monastery Complex in Armenia",
+            "url": "https://asbarez.com/unesco-grants-enhanced-protection-status-to-tatev-monastery-complex-in-armenia/",
+            "date": "2026-12-10T18:10:36.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/07/30114220/Great-Hermitage-of-Tatev.jpg",
+            "rubric": "armenie"
+          },
+          {
+            "title": "Massis Kabob Marks Opening of 8th Location at Hollywood-Burbank Airport",
+            "url": "https://asbarez.com/massis-kabob-marks-opening-of-8th-location-at-hollywood-burbank-airport/",
+            "date": "2026-12-09T22:39:22.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/09143308/Massis-Kabob-Openning-at-Burbank-Airport-19.jpg",
+            "rubric": "economie"
+          },
+          {
+            "title": "Senate Unanimously Approves Bill to Rename Glendale Post Office Building for Armenian-American Former Navy Secretary",
+            "url": "https://asbarez.com/senate-unanimously-approves-bill-to-rename-glendale-post-office-building-for-armenian-american-former-navy-secretary/",
+            "date": "2026-12-09T22:31:19.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2024/06/03165340/Paul-Ignatius-feature.jpg",
+            "rubric": "politique"
           }
         ]
       },
@@ -5693,12 +5693,6 @@
         "categoryKey": "community",
         "label": "Community",
         "articles": [
-          {
-            "title": "Nithya Raman Taps Anna Hovasapian for Senior Leadership Role",
-            "url": "https://asbarez.com/nithya-raman-taps-anna-hovasapian-for-senior-leadership-role/",
-            "date": "2026-12-11T19:44:02.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11114119/Anna-Hovasapianfeataure.png"
-          },
           {
             "title": "Massis Kabob Marks Opening of 8th Location at Hollywood-Burbank Airport",
             "url": "https://asbarez.com/massis-kabob-marks-opening-of-8th-location-at-hollywood-burbank-airport/",
@@ -5752,6 +5746,12 @@
             "url": "https://asbarez.com/a-once-in-a-lifetime-experience-tri-regional-conference-in-boston/",
             "date": "2026-11-24T20:33:37.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/11/24135100/boston-ayf-juniours20261-edited.jpeg"
+          },
+          {
+            "title": "Mr. and Mrs. Varant and Hoori Melkonian Commit $2.5 Million to Establish Melkonian Sports Complex",
+            "url": "https://asbarez.com/mr-and-mrs-varant-and-hoori-melkonian-commit-2-5-million-to-establish-melkonian-sports-complex/",
+            "date": "2026-11-23T18:18:42.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/11/23101431/MSC-2.png"
           }
         ]
       },
@@ -6839,20 +6839,6 @@
             "rubric": "societe"
           },
           {
-            "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
-            "url": "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan.jpg",
-            "rubric": "diaspora"
-          },
-          {
-            "title": "Ալիեւը կը խուսափի զանգուածային սպանութիւններու պատասխանատուութենէն՝ Սպիտակ տան մէջ շողոքորթելով Թրամփը.",
-            "url": "https://www.oragark.com/hy/aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian-768x390.jpg",
-            "rubric": "politique"
-          },
-          {
             "title": "ԱՄՆ-ում հաստատել են թուրքական «գորշ գայլերի» պատկանելութիւնն ահաբեկչական կազմակերպութիւններին",
             "url": "https://www.oragark.com/hy/us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations/",
             "date": "2026-12-12T03:00:00.000Z",
@@ -6871,6 +6857,20 @@
             "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
             "date": "2026-12-12T03:00:00.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia-768x403.png",
+            "rubric": "politique"
+          },
+          {
+            "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
+            "url": "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan.jpg",
+            "rubric": "diaspora"
+          },
+          {
+            "title": "Ալիեւը կը խուսափի զանգուածային սպանութիւններու պատասխանատուութենէն՝ Սպիտակ տան մէջ շողոքորթելով Թրամփը.",
+            "url": "https://www.oragark.com/hy/aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian-768x390.jpg",
             "rubric": "politique"
           },
           {
@@ -11115,6 +11115,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Փաշինյանը մեկնում է ԱՄՆ՝ մասնակցելու G20–ի գագաթնաժողովին",
+            "url": "https://news.am/hy/news/1080972",
+            "date": "2026-12-13T04:30:12.000Z",
+            "image": "https://news.am/storage/media/26/12/09/ceZfW4g7pqi5d3oW.webp"
+          },
+          {
+            "title": "Այսօր ՏԻՄ ընտրություններ են 4 համայնքներում",
+            "url": "https://news.am/hy/news/1080971",
+            "date": "2026-12-13T04:20:16.000Z",
+            "image": "https://news.am/storage/media/26/12/13/zfPZWgtwPT3uwIBQ.webp"
+          },
+          {
             "title": "Թրամփը ստորագրել է ԱՄՆ կառավարության ֆինանսավորման օրենքը՝ մինչև մարտ կանխելով նրա աշխատանքի դադարեցումը",
             "url": "https://news.am/hy/news/1080957",
             "date": "2026-12-12T20:53:00.000Z",
@@ -11161,18 +11173,6 @@
             "url": "https://news.am/hy/news/1080950",
             "date": "2026-12-12T19:22:00.000Z",
             "image": "https://news.am/storage/media/26/10/20/A30iq0HoKxfLUtFq.webp"
-          },
-          {
-            "title": "Գերմանիայում զանգվածային բողոքի ցույցեր են անցկացվել «Այլընտրանք Գերմանիայի համար» ծայրահեղ աջ կուսակցության դեմ",
-            "url": "https://news.am/hy/news/1080947",
-            "date": "2026-12-12T18:51:00.000Z",
-            "image": "https://news.am/storage/media/26/12/12/raeRnixFLuBVp74e.webp"
-          },
-          {
-            "title": "Իրանի գերագույն առաջնորդը հրաժարվել է ընդունել շիա բարձրագույն աստվածաբանի կարգավիճակը",
-            "url": "https://news.am/hy/news/1080941",
-            "date": "2026-12-12T18:36:00.000Z",
-            "image": "https://news.am/storage/media/26/10/31/sAIMbGuL6qbFFjjW.webp"
           }
         ]
       },
