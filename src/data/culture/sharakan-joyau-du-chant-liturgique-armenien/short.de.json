@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Der Sharakan",
+      "title": "Verlorene Notation",
+      "text": "Bereits ab dem 8. Jahrhundert notierte man die Hymnen mit Chas, deren Lesart im 17. Jahrhundert verlorenging.",
+      "spoken": "Ab dem 8. Jahrhundert hielt man diese Hymnen mit unentzifferbaren Zeichen fest.",
+      "big": false
+    },
+    {
+      "eyebrow": "5. Jahrhundert · Ursprünge",
+      "title": "Mesrop Maschtoz",
+      "text": "Nach der Erschaffung des armenischen Alphabets komponierte der heilige Mesrop Maschtoz 129 kanonische Hymnen.",
+      "spoken": "Nach Schaffung des Alphabets komponierte der heilige Mesrop Maschtoz 129 Hymnen.",
+      "big": false
+    },
+    {
+      "eyebrow": "Modalsystem",
+      "title": "Acht Modi",
+      "text": "Im 8. Jahrhundert ordnete Stephanos von Sjunik die Hymnen nach dem armenischen Oktoechos aus acht Modi.",
+      "spoken": "Im 8. Jahrhundert ordnete man die Gesänge nach einem System aus acht Modi.",
+      "big": false
+    },
+    {
+      "eyebrow": "12. Jahrhundert · Blüte",
+      "title": "Nerses Schnorhali",
+      "text": "Katholikos Nerses Schnorhali schuf neue Melodien und fast ein Drittel der armenischen Kirchengesänge.",
+      "spoken": "Im 12. Jahrhundert verfasste Nerses Schnorhali fast ein Drittel der Gesänge.",
+      "big": false
+    },
+    {
+      "eyebrow": "Das Scharaknots",
+      "title": "1116",
+      "text": "Das offizielle Buch des armenischen Offiziums, das Scharaknots, umfasst rund 1116 Hymnen.",
+      "spoken": "Das Scharaknots, offizielles Buch des Offiziums, umfasst rund 1116 Hymnen.",
+      "big": true
+    },
+    {
+      "eyebrow": "Notation",
+      "title": "Komitas Vardapet",
+      "text": "Komitas versuchte, die alten Chas zu entziffern und die Melodien in westliche Notation zu übertragen.",
+      "spoken": "Komitas versuchte vor dem Völkermord, die alten Neumen zu entziffern.",
+      "big": false
+    },
+    {
+      "eyebrow": "Lebendige Tradition",
+      "title": "Ewiges Gebet",
+      "text": "Auf Klassisch-Armenisch verfasst, belebt der Sharakan die Liturgie in Etschmiadsin bis heute.",
+      "spoken": "Auf Klassisch-Armenisch gesungen, erklingt der Sharakan noch in Etschmiadsin.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Der Sharakan",
+  "ytTitle": "Der Sharakan: Das heilige Gesangserbe der armenischen Kirche",
+  "ytLead": "Der im 5. Jahrhundert entstandene Sharakan ist der heilige Gesang der armenischen Liturgie. Einst mit geheimnisvollen Chas-Neumen notiert, erklingt dieses Repertoire bis heute.",
+  "sourceHash": "bbbfa041972463345875f4b705bbe96c54dbea6d97f7838a2418a3fd99b3fb21",
+  "model": "gemini-flash-latest"
+}

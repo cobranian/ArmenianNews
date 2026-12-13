@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Lo sharakan",
+      "title": "Notazione perduta",
+      "text": "Fin dall'VIII secolo gli inni sacri erano notati con i khaz, la cui chiave andò perduta nel XVII secolo.",
+      "spoken": "Dall'VIII secolo questi inni erano notati con segni divenuti indecifrabili.",
+      "big": false
+    },
+    {
+      "eyebrow": "V secolo · Le origini",
+      "title": "Mesrop Mashtots",
+      "text": "Dopo aver creato l'alfabeto armeno, san Mesrop Mashtots compose 129 inni canonici.",
+      "spoken": "Dopo aver creato l'alfabeto, san Mesrop Mashtots compose 129 inni.",
+      "big": false
+    },
+    {
+      "eyebrow": "Sistema modale",
+      "title": "Otto modi",
+      "text": "Nell'VIII secolo Stefano di Siunia organizzò gli inni secondo l'Octoechos armeno, un sistema di otto modi.",
+      "spoken": "Nell'VIII secolo gli inni furono organizzati in un sistema di otto modi musicali.",
+      "big": false
+    },
+    {
+      "eyebrow": "XII secolo · Rinnovamento",
+      "title": "Nerses Chnorhali",
+      "text": "Il catholicos Nerses compose melodie nuove e quasi un terzo dei canti liturgici armeni.",
+      "spoken": "Nel XII secolo Nerses Chnorhali compose quasi un terzo dei canti liturgici.",
+      "big": false
+    },
+    {
+      "eyebrow": "Lo Sharaknots",
+      "title": "1.116",
+      "text": "Il libro ufficiale degli uffici liturgici armeni, lo Sharaknots, raccoglie circa 1.116 inni.",
+      "spoken": "Lo Sharaknots, raccolta ufficiale degli uffici, raccoglie circa 1.116 inni.",
+      "big": true
+    },
+    {
+      "eyebrow": "Notazione musicale",
+      "title": "Komitas Vardapet",
+      "text": "Komitas intraprese la decifrazione degli antichi khaz e la trascrizione delle melodie.",
+      "spoken": "Komitas cercò di decifrare gli antichi neumi prima del genocidio armeno.",
+      "big": false
+    },
+    {
+      "eyebrow": "Tradizione vivente",
+      "title": "Preghiera eterna",
+      "text": "Scritto in armeno classico, lo sharakan continua a far vibrare la liturgia a Echmiadzin.",
+      "spoken": "Tramandato in armeno classico, lo sharakan risuona sempre a Echmiadzin.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Lo sharakan",
+  "ytTitle": "Lo sharakan, tesoro millenario del canto liturgico armeno",
+  "ytLead": "Nato nel V secolo con Mesrop Mashtots, lo sharakan è l'inno sacro della Chiesa armena. Notato in origine con misteriosi neumi, questo repertorio risuona ancora oggi.",
+  "sourceHash": "bbbfa041972463345875f4b705bbe96c54dbea6d97f7838a2418a3fd99b3fb21",
+  "model": "gemini-flash-latest"
+}

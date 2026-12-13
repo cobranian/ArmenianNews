@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "El sharakan",
+      "title": "Una notación perdida",
+      "text": "Desde el siglo VIII, los himnos sagrados se anotaban con khaz, cuyo secreto se perdió en el siglo XVII.",
+      "spoken": "Desde el siglo VIII, estos himnos se anotaban con signos hoy indescifrables.",
+      "big": false
+    },
+    {
+      "eyebrow": "Siglo V · Los orígenes",
+      "title": "Mesrop Mashtots",
+      "text": "Tras crear el alfabeto armenio, san Mesrop Mashtots compuso él mismo 129 himnos canónicos.",
+      "spoken": "Tras crear el alfabeto, san Mesrop Mashtots compuso él mismo 129 himnos.",
+      "big": false
+    },
+    {
+      "eyebrow": "Sistema modal",
+      "title": "Ocho modos",
+      "text": "En el siglo VIII, Esteban de Siunia organizó los himnos según el octoecos armenio, de ocho modos.",
+      "spoken": "En el siglo VIII, los himnos se organizaron en un sistema de ocho modos musicales.",
+      "big": false
+    },
+    {
+      "eyebrow": "Siglo XII · Renovación",
+      "title": "Nersés Shnorhalí",
+      "text": "El catolicós Nersés compuso nuevas melodías y casi un tercio de los cantos litúrgicos armenios.",
+      "spoken": "En el siglo XII, Nersés Shnorhalí compuso casi un tercio de los cantos litúrgicos.",
+      "big": false
+    },
+    {
+      "eyebrow": "El Sharaknots",
+      "title": "1116",
+      "text": "El libro oficial de los oficios litúrgicos armenios, el Sharaknots, reúne cerca de 1116 himnos.",
+      "spoken": "El Sharaknots, recopilación oficial de los oficios, reúne cerca de 1116 himnos.",
+      "big": true
+    },
+    {
+      "eyebrow": "Notación musical",
+      "title": "Komitas Vardapet",
+      "text": "Komitas emprendió el desciframiento de los khaz y la transcripción de las melodías a la notación moderna.",
+      "spoken": "Komitas intentó descifrar los antiguos neumas antes del genocidio armenio.",
+      "big": false
+    },
+    {
+      "eyebrow": "Tradición viva",
+      "title": "Oración eterna",
+      "text": "Escrito en armenio clásico, el sharakan sigue haciendo vibrar la liturgia sagrada en Echmiadzín.",
+      "spoken": "Transmitido en armenio clásico, el sharakan resuena siempre en Echmiadzín.",
+      "big": false
+    }
+  ],
+  "outroTitle": "El sharakan",
+  "ytTitle": "El sharakan, tesoro milenario del canto litúrgico armenio",
+  "ytLead": "Nacido en el siglo V con Mesrop Mashtots, el sharakan es el himno sagrado de la Iglesia armenia. Anotado al inicio con misteriosos neumas, este vasto repertorio resuena todavía hoy.",
+  "sourceHash": "bbbfa041972463345875f4b705bbe96c54dbea6d97f7838a2418a3fd99b3fb21",
+  "model": "gemini-flash-latest"
+}
