@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:23:49.491Z",
+  "generatedAt": "2026-12-13T17:23:42.366Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,7 +1150,14 @@
         "categoryKey": "society",
         "articles": [
           {
-            "title": "Հայաստանի 4 համայնքներում կայացած ՏԻՄ ընտրությունների քվեարկությունն ավարտված է",
+            "title": "ՏԻՄ ընտրությունների ընթացքում ՆԳՆ-ն ստացել է ենթադրյալ իրավախախտումների վերաբերյալ 21 հաղորդում, 2 դեպքով նյութեր են փոխանցվել նախաքննական մարմին",
+            "url": "https://hy.armradio.am/archives/776496",
+            "date": "2026-12-13T16:59:37.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/939016045_1836002017627928_5035076611987660891_n-768x512.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "Ավարտվեց ՏԻՄ ընտրությունների քվեարկությունը. մեկնարկել է ձայների հաշվարկը",
             "url": "https://hy.armradio.am/archives/776487",
             "date": "2026-12-13T16:03:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/9be7MpsTeTzxzxsQ-768x515.webp",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/776434",
             "date": "2026-12-13T06:43:36.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/MHM0167576-768x527.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Ճանապարհներին տեղ-տեղ մերկասառույց է, կան փակ ուղղություններ",
-            "url": "https://hy.armradio.am/archives/776431",
-            "date": "2026-12-13T06:11:04.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/962624335_1706014777574815_3803310919602631651_n-768x576.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -2735,6 +2735,12 @@
       "categoryKey": "armenie",
       "articles": [
         {
+          "title": "Un expert appelle Erevan à imposer le passage des infrastructures par son territoire",
+          "url": "https://armenieinfo.tv/mer-oughin-36594/",
+          "date": "2026-12-13T16:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36594.jpg"
+        },
+        {
           "title": "Budget 2027 : un ex-ministre des Finances juge le cadre macroéconomique acceptable mais appelle à agir sur l’ombre",
           "url": "https://armenieinfo.tv/mer-oughin-36600/",
           "date": "2026-12-13T11:30:00.000Z",
@@ -2787,12 +2793,6 @@
           "url": "https://armenieinfo.tv/mer-oughin-36575/",
           "date": "2026-12-11T10:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36575.jpg"
-        },
-        {
-          "title": "Selon Gor Abrahamian, Pachinian place Moscou et l’opposition face à un choix avec ses référendums",
-          "url": "https://armenieinfo.tv/mer-oughin-36580/",
-          "date": "2026-12-11T09:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36580.jpg"
         }
       ]
     },
@@ -5618,7 +5618,42 @@
         "label": "Top Stories",
         "articles": [
           {
-            "title": "Twenty Years After Hrant Dink’s Assassination, Scholars and Journalists Gather in Los Angeles to Examine His Legacy",
+            "title": "Moscow Presses Yerevan for ‘Details’ on Referendum and Questions TRIPP Project",
+            "url": "https://asbarez.com/moscow-presses-yerevan-for-details-on-referendum-and-questions-tripp-project/",
+            "date": "2026-12-11T20:33:00.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/07/28143709/EEUSummitAstana.jpg",
+            "rubric": "politique"
+          },
+          {
+            "title": "Nithya Raman Taps Anna Hovasapian for Senior Leadership Role",
+            "url": "https://asbarez.com/nithya-raman-taps-anna-hovasapian-for-senior-leadership-role/",
+            "date": "2026-12-11T19:44:02.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11114119/Anna-Hovasapianfeataure.png",
+            "rubric": "diaspora"
+          },
+          {
+            "title": "ARF Western U.S. Central Committee Visits ARS Regional Executive Board",
+            "url": "https://asbarez.com/arf-western-u-s-central-committee-visits-ars-regional-executive-board/",
+            "date": "2026-12-11T18:45:59.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11104455/7-ARF-CC-Visits-ARS-Regional-Executive-Board-image-1170x658-1.jpg",
+            "rubric": "diaspora"
+          },
+          {
+            "title": "AUA Builds on 35 Years of Diaspora Support",
+            "url": "https://asbarez.com/investing-in-armenias-future-aua-builds-on-35-years-of-diaspora-support/",
+            "date": "2026-12-11T17:52:19.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11094747/AUA35.jpg",
+            "rubric": "diaspora"
+          },
+          {
+            "title": "TUMO Partners with Anthropic to Bring its AI Classmate to Math and Reading Lessons",
+            "url": "https://asbarez.com/tumo-partners-with-anthropic-to-bring-its-ai-classmate-to-math-and-reading-lessons/",
+            "date": "2026-12-11T17:43:28.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11094218/tumo-students.jpg",
+            "rubric": "societe"
+          },
+          {
+            "title": "20 Years After Hrant Dink’s Assassination, Scholars and Journalists Will Gather in L.A. to Examine His Legacy",
             "url": "https://asbarez.com/twenty-years-after-hrant-dinks-assassination-scholars-and-journalists-gather-in-los-angeles-to-examine-his-legacy/",
             "date": "2026-12-10T22:15:41.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10141346/Hrant-Dink-Funeral.jpg",
@@ -5651,41 +5686,6 @@
             "date": "2026-12-10T20:43:45.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10124156/20261210-ConstitutionBrief-cover1.png",
             "rubric": "politique"
-          },
-          {
-            "title": "Incoming Senate Armed Services Chairman Calls for Congressional Investigation of Trump’s Retreat on Section 907",
-            "url": "https://asbarez.com/incoming-senate-armed-services-chairman-calls-for-congressional-investigation-of-trumps-retreat-on-section-907/",
-            "date": "2026-12-10T18:55:01.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10105025/120526_Reed_ANCAteam_print.png",
-            "rubric": "politique"
-          },
-          {
-            "title": "‘Ghosts of the Genocide’ Published by Armenian Series at Fresno State",
-            "url": "https://asbarez.com/ghosts-of-the-genocide-published-by-armenian-series-at-fresno-state/",
-            "date": "2026-12-10T18:32:52.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10114731/Ghosts-of-the-Genocide-1.jpg",
-            "rubric": "culture"
-          },
-          {
-            "title": "UNESCO Grants Enhanced Protection Status to Tatev Monastery Complex in Armenia",
-            "url": "https://asbarez.com/unesco-grants-enhanced-protection-status-to-tatev-monastery-complex-in-armenia/",
-            "date": "2026-12-10T18:10:36.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/07/30114220/Great-Hermitage-of-Tatev.jpg",
-            "rubric": "monde"
-          },
-          {
-            "title": "Massis Kabob Marks Opening of 8th Location at Hollywood-Burbank Airport",
-            "url": "https://asbarez.com/massis-kabob-marks-opening-of-8th-location-at-hollywood-burbank-airport/",
-            "date": "2026-12-09T22:39:22.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/09143308/Massis-Kabob-Openning-at-Burbank-Airport-19.jpg",
-            "rubric": "economie"
-          },
-          {
-            "title": "Senate Unanimously Approves Bill to Rename Glendale Post Office Building for Armenian-American Former Navy Secretary",
-            "url": "https://asbarez.com/senate-unanimously-approves-bill-to-rename-glendale-post-office-building-for-armenian-american-former-navy-secretary/",
-            "date": "2026-12-09T22:31:19.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2024/06/03165340/Paul-Ignatius-feature.jpg",
-            "rubric": "politique"
           }
         ]
       },
@@ -5693,6 +5693,12 @@
         "categoryKey": "community",
         "label": "Community",
         "articles": [
+          {
+            "title": "Nithya Raman Taps Anna Hovasapian for Senior Leadership Role",
+            "url": "https://asbarez.com/nithya-raman-taps-anna-hovasapian-for-senior-leadership-role/",
+            "date": "2026-12-11T19:44:02.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/11114119/Anna-Hovasapianfeataure.png"
+          },
           {
             "title": "Massis Kabob Marks Opening of 8th Location at Hollywood-Burbank Airport",
             "url": "https://asbarez.com/massis-kabob-marks-opening-of-8th-location-at-hollywood-burbank-airport/",
@@ -5746,12 +5752,6 @@
             "url": "https://asbarez.com/a-once-in-a-lifetime-experience-tri-regional-conference-in-boston/",
             "date": "2026-11-24T20:33:37.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/11/24135100/boston-ayf-juniours20261-edited.jpeg"
-          },
-          {
-            "title": "Mr. and Mrs. Varant and Hoori Melkonian Commit $2.5 Million to Establish Melkonian Sports Complex",
-            "url": "https://asbarez.com/mr-and-mrs-varant-and-hoori-melkonian-commit-2-5-million-to-establish-melkonian-sports-complex/",
-            "date": "2026-11-23T18:18:42.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/11/23101431/MSC-2.png"
           }
         ]
       },
@@ -6839,6 +6839,20 @@
             "rubric": "societe"
           },
           {
+            "title": "Ղազախստանը յետ է կանչել ԵԱՏՄ պայմանագիրը Հայաստանի նկատմամբ կասեցման նախագիծը",
+            "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia-768x403.png",
+            "rubric": "politique"
+          },
+          {
+            "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
+            "url": "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan.jpg",
+            "rubric": "diaspora"
+          },
+          {
             "title": "Ալիեւը կը խուսափի զանգուածային սպանութիւններու պատասխանատուութենէն՝ Սպիտակ տան մէջ շողոքորթելով Թրամփը.",
             "url": "https://www.oragark.com/hy/aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian/",
             "date": "2026-12-12T03:00:00.000Z",
@@ -6858,20 +6872,6 @@
             "date": "2026-12-12T03:00:00.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan.jpg",
             "rubric": "politique"
-          },
-          {
-            "title": "Ղազախստանը յետ է կանչել ԵԱՏՄ պայմանագիրը Հայաստանի նկատմամբ կասեցման նախագիծը",
-            "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia-768x403.png",
-            "rubric": "politique"
-          },
-          {
-            "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
-            "url": "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan.jpg",
-            "rubric": "diaspora"
           },
           {
             "title": "Հրանդ Տինքի վերջին հարցազրոյցը. իր սպանութեան 20րդ տարելիցի առթիւ",
@@ -10849,64 +10849,64 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
-            "title": "How cancer cells use sugar to grow: New insights into osteosarcoma",
-            "url": "https://med.news.am/en/news/43336",
-            "date": "2026-12-10T04:32:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/11/42270.jpg"
+            "title": "ANSA: Italian doctors perform 12-hour combined heart and lung transplant",
+            "url": "https://med.news.am/en/news/43347",
+            "date": "2026-12-11T08:41:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/10/ilpzHUc0fRcRxaG2.webp"
           },
           {
-            "title": "UCL: Losing just 5% of body weight in midlife may improve heart health 12 years later",
-            "url": "https://med.news.am/en/news/43335",
-            "date": "2026-12-09T18:43:00.000Z",
-            "image": "https://med.news.am/static/news/b/2021/12/30350.jpg"
+            "title": "JAND: Sausages and hot dogs show the strongest link to faster biological aging",
+            "url": "https://med.news.am/en/news/43346",
+            "date": "2026-12-11T06:29:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/10/Cnk2ertWzBDOxHfp.webp"
           },
           {
-            "title": "BJSM: Just a few minutes of vigorous activity a day linked to a 50% lower risk of dementia",
-            "url": "https://med.news.am/en/news/43334",
-            "date": "2026-12-09T16:16:00.000Z",
-            "image": "https://med.news.am/static/news/b/2024/03/35528.jpg"
+            "title": "Researchers discover a mechanism linking blood aging to cancer and heart disease",
+            "url": "https://med.news.am/en/news/43345",
+            "date": "2026-12-11T04:38:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/10/42086.jpg"
           },
           {
-            "title": "The Lancet Healthy Longevity: People who are satisfied with their lives live longer",
-            "url": "https://med.news.am/en/news/43333",
-            "date": "2026-12-09T14:36:00.000Z",
-            "image": "https://med.news.am/static/news/b/2022/07/32210.jpg"
+            "title": "Natural superfood or health risk? What scientists found out about bee pollen",
+            "url": "https://med.news.am/en/news/43344",
+            "date": "2026-12-10T18:16:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/10/t3RMeVhMG062jUAH.webp"
           },
           {
-            "title": "DOM: Feijoa powder linked to lower systolic blood pressure in adults with prediabetes",
-            "url": "https://med.news.am/en/news/43332",
-            "date": "2026-12-09T12:41:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/09/Z0eE3hUpZsRxmEcg.webp"
+            "title": "NAPR: Up to 15% of sports supplements may contain undeclared harmful substances",
+            "url": "https://med.news.am/en/news/43343",
+            "date": "2026-12-10T16:35:00.000Z",
+            "image": "https://med.news.am/static/news/b/2017/11/16172.jpg"
           },
           {
-            "title": "The plant-based food highest in iron revealed",
-            "url": "https://med.news.am/en/news/43331",
-            "date": "2026-12-09T10:19:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/09/c0L27uzSXFRwxVZ6.webp"
+            "title": "Beyond the Heart: Scientists Identify a Complex Link Between the Brain and the Immune System",
+            "url": "https://med.news.am/en/news/43342",
+            "date": "2026-12-10T14:49:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/08/41637.jpg"
           },
           {
-            "title": "JCO Precision Oncology: 10% of children with cancer have a genetic predisposition",
-            "url": "https://med.news.am/en/news/43330",
-            "date": "2026-12-09T06:27:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/09/ZSm4of1cq0B42ZJW.webp"
+            "title": "Hidden ‘hideouts’ in the skin may explain why eczema and psoriasis return",
+            "url": "https://med.news.am/en/news/43341",
+            "date": "2026-12-10T12:32:00.000Z",
+            "image": "https://med.news.am/static/news/b/2025/12/40196.jpg"
           },
           {
-            "title": "Early dinner or late breakfast? Researchers test two eating schedules in teens with obesity",
-            "url": "https://med.news.am/en/news/43327",
-            "date": "2026-12-09T04:32:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/09/41913.jpg"
+            "title": "Showering for more than 10 minutes can damage the skin barrier",
+            "url": "https://med.news.am/en/news/43339",
+            "date": "2026-12-10T10:24:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/10/q96xufESpkqBg791.webp"
           },
           {
-            "title": "Nature Communications: Whole peas and pea flour are linked to blood sugar regulation in different ways",
-            "url": "https://med.news.am/en/news/43326",
-            "date": "2026-12-08T18:34:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/08/WUgoSgeQkxMVu7a4.webp"
+            "title": "WHO: Malaria incidence rose nearly 9% over 10 years",
+            "url": "https://med.news.am/en/news/43338",
+            "date": "2026-12-10T09:37:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/10/l6zVJeHkQVWzhBV9.webp"
           },
           {
-            "title": "Two deaths and mass quarantine as India investigates suspected Nipah virus outbreak",
-            "url": "https://med.news.am/en/news/43325",
-            "date": "2026-12-08T16:41:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/01/40449.jpg"
+            "title": "Frontiers: The brain reorganizes connections between regions across sleep stages",
+            "url": "https://med.news.am/en/news/43337",
+            "date": "2026-12-10T06:13:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/10/eFEr2jz3P1xt9rzj.webp"
           }
         ]
       },
@@ -11115,6 +11115,24 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Քիքբոքսինգի միջազգային մրցաշարին Ժիվկո Իվանովի գլխավորած թիմը մասնակցել է Ծառուկյանի լուսանկարով մարզահագուստով",
+            "url": "https://news.am/hy/news/1081094",
+            "date": "2026-12-13T17:24:21.000Z",
+            "image": "https://news.am/storage/media/26/12/13/2bl7jHr7yJ7ZLrg2.webp"
+          },
+          {
+            "title": "Բանգլադեշի նախկին վարչապետը Հնդկաստանի քաղաքացիություն է ստացել և կարող է մեկնել Եվրոպա",
+            "url": "https://news.am/hy/news/1081075",
+            "date": "2026-12-13T16:51:00.000Z",
+            "image": "https://news.am/storage/media/26/06/28/dNtghZAwsFLpKB6P.webp"
+          },
+          {
+            "title": "ՏԻՄ ընտրությունների ընթացքում ենթադրյալ իրավախախտումների վերաբերյալ ստացվել է 21 հաղորդում",
+            "url": "https://news.am/hy/news/1081088",
+            "date": "2026-12-13T16:39:34.000Z",
+            "image": "https://news.am/storage/media/26/12/13/TREwO8n0bkKiEss8.webp"
+          },
+          {
             "title": "Մեծ Բրիտանիան մտադիր է ավելի շատ ապաստան հայցողների տեղավորել հարուստ շրջաններում",
             "url": "https://news.am/hy/news/1081071",
             "date": "2026-12-13T15:56:00.000Z",
@@ -11155,24 +11173,6 @@
             "url": "https://news.am/hy/news/1081039",
             "date": "2026-12-13T13:24:00.000Z",
             "image": "https://news.am/storage/media/26/05/29/Sb4wIZdBu5HaPsv7.webp"
-          },
-          {
-            "title": "Սի Ծինփինը Թրամփի հրավերով մեկնել է Մայամի՝ G20-ի գագաթնաժողովին մասնակցելու համար",
-            "url": "https://news.am/hy/news/1081063",
-            "date": "2026-12-13T13:23:34.000Z",
-            "image": "https://news.am/storage/media/26/11/19/04YfNbJ4C89M1H2T.webp"
-          },
-          {
-            "title": "Լապիդ․ Իսրայելը կիրագործի Գազայի վերաբերյալ ԱՄՆ-ի ծրագիրը, բայց ՀԱՄԱՍ-ը չպետք է մնա իշխանության ղեկին",
-            "url": "https://news.am/hy/news/1081038",
-            "date": "2026-12-13T13:09:00.000Z",
-            "image": "https://news.am/storage/media/26/12/13/u7HCjVJYTIhV3Gj7.webp"
-          },
-          {
-            "title": "FT․ «Լսել Թրամփին, ժպտալ ու հեռանալ»․ ի՞նչ են ակնկալում G20-ի գագաթնաժողովից",
-            "url": "https://news.am/hy/news/1081034",
-            "date": "2026-12-13T12:38:00.000Z",
-            "image": "https://news.am/storage/media/26/12/03/k4YcksYCIyq6Z4ov.webp"
           }
         ]
       },
@@ -11259,7 +11259,7 @@
             "image": "https://sport.news.am/static/news/b/2026/12/170877.jpg"
           },
           {
-            "title": "Լաուտարո Մարտինեսի դուբլը «Ինտերին» փրկեց պարտությունից",
+            "title": "Լաուտարո Մարտինեսի դուբլը «Ինտերին» փրկեց պարտությունից (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/170876/",
             "date": "2026-12-13T15:57:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170876.jpg"
@@ -11313,6 +11313,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Իսրայելի ֆինանսների առաջին կին նախարարը հայտարարել է «Սպարտայի հայեցակարգից» հրաժարվելու մասին",
+            "url": "https://news.am/hy/news/1081074",
+            "date": "2026-12-13T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/4JwZy1H10NYH7Ren.webp"
+          },
+          {
             "title": "Թուրքական Pasifik Eurasia ընկերությունն առաջին անգամ պատվեր է ստացել երկաթուղով Հայաստան 1 000 տոննա բեռ փոխադրելու համար",
             "url": "https://news.am/hy/news/1081076",
             "date": "2026-12-13T14:53:48.000Z",
@@ -11365,12 +11371,6 @@
             "url": "https://news.am/hy/news/1080930",
             "date": "2026-12-12T17:20:00.000Z",
             "image": "https://news.am/storage/media/26/12/01/BV5X96ILZLaM3Or6.webp"
-          },
-          {
-            "title": "CNBC-ի հարցում․ ամերիկացիների ռեկորդային՝ 73 տոկոսը հավանություն չի տալիս գնաճի դեմ պայքարի Թրամփի քաղաքականությանը",
-            "url": "https://news.am/hy/news/1080925",
-            "date": "2026-12-12T17:05:00.000Z",
-            "image": "https://news.am/storage/media/26/12/09/QLyxdNU5ldwIn3kg.webp"
           }
         ]
       },
@@ -11511,6 +11511,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "ԱՄՆ-ում ալկոհոլից, կանեփից և նիկոտինից հրաժարվող դեռահասների բաժինը հասել է ռեկորդային բարձր մակարդակի",
+            "url": "https://med.news.am/hy/news/43364",
+            "date": "2026-12-13T16:51:00.000Z",
+            "image": "https://med.news.am/static/news/b/2022/04/31180.jpg"
+          },
+          {
             "title": "Science․ Զարկերակային գերճնշման դեմ դեղամիջոցները կարող են օգնել օստեոարթրիտի բուժմանը",
             "url": "https://med.news.am/hy/news/43363",
             "date": "2026-12-13T14:43:00.000Z",
@@ -11563,12 +11569,6 @@
             "url": "https://med.news.am/hy/news/43355",
             "date": "2026-12-12T15:26:00.000Z",
             "image": "https://med.news.am/static/news/b/2017/01/12881.jpg"
-          },
-          {
-            "title": "Մալարիան կարող է վերադառնալ կես տարի անց. գիտնականները կրկնավարակումներն ուսումնասիրելու մոդել են ստեղծել",
-            "url": "https://med.news.am/hy/news/43354",
-            "date": "2026-12-12T13:39:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/03/40715.jpg"
           }
         ]
       },
@@ -11576,6 +11576,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Ֆիլիպիններում կործանվել է ուղղաթիռ, որի մեջ եղել է Սանտա Կլաուսի հագուստով տղամարդ",
+            "url": "https://news.am/hy/news/1081077",
+            "date": "2026-12-13T17:07:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/xq9iUhVI2DqS2Lzb.webp"
+          },
           {
             "title": "Սերբիայի զինամթերքի գործարանում տեղի ունեցած պայթյուններից հետո Օբրենովաց քաղաքում արգելել են ջուր խմել",
             "url": "https://news.am/hy/news/1081073",
@@ -11629,12 +11635,6 @@
             "url": "https://news.am/hy/news/1080997",
             "date": "2026-12-13T09:05:00.000Z",
             "image": "https://news.am/storage/media/26/12/13/Y85AxqiT6fG9eToI.webp"
-          },
-          {
-            "title": "Սիդնեյում երաժշտական փառատոնի ժամանակ երկու մարդ մահացել է գերդոզավորումից",
-            "url": "https://news.am/hy/news/1080989",
-            "date": "2026-12-13T07:48:00.000Z",
-            "image": "https://news.am/storage/media/26/12/13/MIYkQUUfeO4l4KXB.webp"
           }
         ]
       },
@@ -11709,6 +11709,12 @@
         "label": "Մշակույթ",
         "articles": [
           {
+            "title": "Փարիզի հանրահայտ Օրսե թանգարանն իր 40-ամյակը նշել է 1980-ականների ոճի դիսկոտեկով",
+            "url": "https://news.am/hy/news/1081078",
+            "date": "2026-12-13T17:22:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/oao4N99AmLMGoGpw.webp"
+          },
+          {
             "title": "«Anpassungskrise». Գերմանիայում ընտրել են տարվա բառը",
             "url": "https://news.am/hy/news/1081025",
             "date": "2026-12-13T11:22:00.000Z",
@@ -11761,12 +11767,6 @@
             "url": "https://news.am/hy/news/1080711",
             "date": "2026-12-11T12:12:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/HbClSWqtLc6WPHym.webp"
-          },
-          {
-            "title": "Դեկտեմբերի 12-ին կվառվեն գլխավոր տոնածառի լույսերը. այդ օրը մետրոպոլիտենը կաշխատի մինչև գիշերը ժամը 01:00-ն",
-            "url": "https://news.am/hy/news/1080669",
-            "date": "2026-12-11T09:17:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/KYzENjBmtHzaeqxQ.webp"
           }
         ]
       }
@@ -11776,6 +11776,18 @@
         "categoryKey": "politics",
         "label": "Политика",
         "articles": [
+          {
+            "title": "Экс-премьер Бангладеш получила гражданство Индии и может уехать в Европу",
+            "url": "https://news.am/ru/news/1081075",
+            "date": "2026-12-13T16:51:00.000Z",
+            "image": "https://news.am/storage/media/26/06/28/dNtghZAwsFLpKB6P.webp"
+          },
+          {
+            "title": "Поступило 21 сообщение о предполагаемых нарушениях на выборах в органы местного самоуправления",
+            "url": "https://news.am/ru/news/1081088",
+            "date": "2026-12-13T16:39:34.000Z",
+            "image": "https://news.am/storage/media/26/12/13/TREwO8n0bkKiEss8.webp"
+          },
           {
             "title": "Великобритания намерена размещать больше просителей убежища в богатых районах",
             "url": "https://news.am/ru/news/1081071",
@@ -11823,18 +11835,6 @@
             "url": "https://news.am/ru/news/1081063",
             "date": "2026-12-13T13:23:34.000Z",
             "image": "https://news.am/storage/media/26/11/19/04YfNbJ4C89M1H2T.webp"
-          },
-          {
-            "title": "Лапид: Израиль будет выполнять план США по Газе, но ХАМАС не должен оставаться у власти",
-            "url": "https://news.am/ru/news/1081038",
-            "date": "2026-12-13T13:09:00.000Z",
-            "image": "https://news.am/storage/media/26/12/13/u7HCjVJYTIhV3Gj7.webp"
-          },
-          {
-            "title": "FT: «Выслушать Трампа, улыбнуться и уехать» — чего ждут от саммита G20",
-            "url": "https://news.am/ru/news/1081034",
-            "date": "2026-12-13T12:38:00.000Z",
-            "image": "https://news.am/storage/media/26/12/03/k4YcksYCIyq6Z4ov.webp"
           }
         ]
       },
@@ -11975,6 +11975,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Первая женщина — министр финансов Израиля объявила об отказе от «концепции Спарты»",
+            "url": "https://news.am/ru/news/1081074",
+            "date": "2026-12-13T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/4JwZy1H10NYH7Ren.webp"
+          },
+          {
             "title": "Турецкая компания Pasifik Eurasia получила заказ на первую железнодорожную перевозку 1 тыс. тонн грузов в Армению",
             "url": "https://news.am/ru/news/1081076",
             "date": "2026-12-13T14:53:48.000Z",
@@ -12027,12 +12033,6 @@
             "url": "https://news.am/ru/news/1080930",
             "date": "2026-12-12T17:20:00.000Z",
             "image": "https://news.am/storage/media/26/12/01/BV5X96ILZLaM3Or6.webp"
-          },
-          {
-            "title": "Опрос CNBC: Рекордные 73% американцев не одобряют политику Трампа в борьбе с инфляцией",
-            "url": "https://news.am/ru/news/1080925",
-            "date": "2026-12-12T17:05:00.000Z",
-            "image": "https://news.am/storage/media/26/12/09/QLyxdNU5ldwIn3kg.webp"
           }
         ]
       },
@@ -12173,6 +12173,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "В США отказ подростков от алкоголя, каннабиса и никотина достиг рекордно высокого уровня",
+            "url": "https://med.news.am/ru/news/43364",
+            "date": "2026-12-13T16:51:00.000Z",
+            "image": "https://med.news.am/static/news/b/2022/04/31180.jpg"
+          },
+          {
             "title": "Science: Препараты от гипертонии могут помочь в лечении остеоартрита",
             "url": "https://med.news.am/ru/news/43363",
             "date": "2026-12-13T14:43:00.000Z",
@@ -12225,12 +12231,6 @@
             "url": "https://med.news.am/ru/news/43355",
             "date": "2026-12-12T15:26:00.000Z",
             "image": "https://med.news.am/static/news/b/2017/01/12881.jpg"
-          },
-          {
-            "title": "Малярия может вернуться через полгода: ученые создали модель для изучения повторных заражений",
-            "url": "https://med.news.am/ru/news/43354",
-            "date": "2026-12-12T13:39:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/03/40715.jpg"
           }
         ]
       },
@@ -12238,6 +12238,12 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "На Филиппинах разбился вертолет с Санта-Клаусом на борту",
+            "url": "https://news.am/ru/news/1081077",
+            "date": "2026-12-13T17:07:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/xq9iUhVI2DqS2Lzb.webp"
+          },
           {
             "title": "В сербском Обреноваце запретили пить воду после взрывов на заводе боеприпасов",
             "url": "https://news.am/ru/news/1081073",
@@ -12291,12 +12297,6 @@
             "url": "https://news.am/ru/news/1080997",
             "date": "2026-12-13T09:05:00.000Z",
             "image": "https://news.am/storage/media/26/12/13/Y85AxqiT6fG9eToI.webp"
-          },
-          {
-            "title": "Два человека умерли от передозировки на музыкальном фестивале в Сиднее",
-            "url": "https://news.am/ru/news/1080989",
-            "date": "2026-12-13T07:48:00.000Z",
-            "image": "https://news.am/storage/media/26/12/13/MIYkQUUfeO4l4KXB.webp"
           }
         ]
       },
@@ -12371,6 +12371,12 @@
         "label": "Культура",
         "articles": [
           {
+            "title": "Знаменитый музей Орсе в Париже отметил 40-летие дискотекой в стиле 1980-х",
+            "url": "https://news.am/ru/news/1081078",
+            "date": "2026-12-13T17:22:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/oao4N99AmLMGoGpw.webp"
+          },
+          {
             "title": "«Anpassungskrise»: В Германии назвали слово года",
             "url": "https://news.am/ru/news/1081025",
             "date": "2026-12-13T11:22:00.000Z",
@@ -12423,12 +12429,6 @@
             "url": "https://news.am/ru/news/1080711",
             "date": "2026-12-11T12:12:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/HbClSWqtLc6WPHym.webp"
-          },
-          {
-            "title": "В Ереване 12 декабря зажгутся огни главной новогодней елки: в этот день метро будет работать до 01:00 ночи",
-            "url": "https://news.am/ru/news/1080669",
-            "date": "2026-12-11T09:17:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/KYzENjBmtHzaeqxQ.webp"
           }
         ]
       }

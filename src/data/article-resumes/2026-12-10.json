@@ -33,7 +33,7 @@
     "geminiAt": "2026-12-10T13:30:39.237Z"
   },
   "https://armenianweekly.com/2026/12/10/ayf-olympics-better-every-year/": {
-    "attempts": 21,
+    "attempts": 22,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/10/ayf-olympics-better-every-year/",
     "lang": "en",
@@ -42,7 +42,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/nj-arsen-chapter-feature-768x512.jpg",
     "rubric": "sports",
     "date": "2026-12-10T16:34:34.000Z",
-    "checkedAt": "2026-12-13T16:33:34.449Z"
+    "checkedAt": "2026-12-13T17:32:22.357Z"
   },
   "https://armenianweekly.com/2026/12/10/former-u-s-envoy-to-baku-advocates-for-western-azerbaijani-rights/": {
     "attempts": 2,
@@ -62,7 +62,7 @@
     "geminiAt": "2026-12-10T13:30:39.237Z"
   },
   "https://armenianweekly.com/2026/12/10/guillaume-toumanian-reflects-on-inwardness-in-his-paintings/": {
-    "attempts": 23,
+    "attempts": 24,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/10/guillaume-toumanian-reflects-on-inwardness-in-his-paintings/",
     "lang": "en",
@@ -71,7 +71,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/toumanian-feature-768x512.jpg",
     "rubric": "diaspora",
     "date": "2026-12-10T15:42:38.000Z",
-    "checkedAt": "2026-12-13T16:33:34.449Z"
+    "checkedAt": "2026-12-13T17:32:22.357Z"
   },
   "https://armenianweekly.com/2026/12/10/inhabiting-the-void-testimony-and-remembrance-in-jana-sevcikovas-gyumri/": {
     "attempts": 1,
@@ -90,7 +90,7 @@
     "lastCallAt": "2026-12-10T16:30:51.427Z"
   },
   "https://armenianweekly.com/2026/12/10/the-region-in-brief-194/": {
-    "attempts": 21,
+    "attempts": 22,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/10/the-region-in-brief-194/",
     "lang": "en",
@@ -99,7 +99,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/armenia-stranded-vehicles-feature-768x512.jpg",
     "rubric": "monde",
     "date": "2026-12-10T17:56:12.000Z",
-    "checkedAt": "2026-12-13T16:33:34.449Z"
+    "checkedAt": "2026-12-13T17:32:22.357Z"
   },
   "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-10/": {
     "attempts": 1,
@@ -4827,7 +4827,7 @@
     "lastCallAt": "2026-12-10T08:30:10.283Z"
   },
   "https://hy.armradio.am/archives/775880": {
-    "attempts": 21,
+    "attempts": 22,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/775880",
     "lang": "hy",
@@ -4836,7 +4836,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/10/gor-e1796889522811.jpg",
     "rubric": "sports",
     "date": "2026-12-10T07:59:01.000Z",
-    "checkedAt": "2026-12-13T16:33:34.449Z"
+    "checkedAt": "2026-12-13T17:32:22.357Z"
   },
   "https://hy.armradio.am/archives/775888": {
     "url": "https://hy.armradio.am/archives/775888",
@@ -5298,6 +5298,118 @@
     "hash": "15aa7581a450",
     "lastCallAt": "2026-12-10T05:30:09.940Z",
     "geminiAt": "2026-12-10T05:30:09.940Z"
+  },
+  "https://med.news.am/en/news/43337": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Neuroscientist Huimin Song of Southeast University in China reviewed studies of brain networks, publishing the findings in Frontiers in Neuroinformatics. The review describes the brain as a complex network with a \"small-world\" organization that balances local processing and long-range communication. During non-REM sleep, connections between distant regions weaken and local activity becomes more synchronized, with these changes deepening as sleep progresses. In REM sleep, some long-range connections are restored, supporting internally generated mental activity like dreaming while the brain remains less responsive to external signals."
+    },
+    "url": "https://med.news.am/en/news/43337",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Frontiers: The brain reorganizes connections between regions across sleep stages",
+    "image": "https://med.news.am/storage/media/26/12/10/eFEr2jz3P1xt9rzj.webp",
+    "rubric": "societe",
+    "date": "2026-12-10T06:13:00.000Z",
+    "checkedAt": "2026-12-13T17:32:22.357Z",
+    "hash": "91d8264223bd",
+    "lastCallAt": "2026-12-13T17:32:22.357Z"
+  },
+  "https://med.news.am/en/news/43338": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The World Health Organization reports global malaria incidence rose nearly 9% between 2015 and 2025, reaching 64.2 cases per 1,000 people in endemic areas. In 2025, approximately 287 million people contracted the disease, an increase of 9 million from the previous year, and deaths reached 634,000. Control efforts face challenges from drug and insecticide resistance, climate change, conflicts, and funding shortages. Africa remains the most affected region, with Nigeria, the Democratic Republic of the Congo, Ethiopia, and Uganda accounting for nearly half of all cases, while 464,000 children under five died there in 2025."
+    },
+    "url": "https://med.news.am/en/news/43338",
+    "lang": "en",
+    "source": "newsam",
+    "title": "WHO: Malaria incidence rose nearly 9% over 10 years",
+    "image": "https://med.news.am/storage/media/26/12/10/l6zVJeHkQVWzhBV9.webp",
+    "rubric": "societe",
+    "date": "2026-12-10T09:37:00.000Z",
+    "checkedAt": "2026-12-13T17:32:22.357Z",
+    "hash": "f2a266dd5fae",
+    "lastCallAt": "2026-12-13T17:32:22.357Z"
+  },
+  "https://med.news.am/en/news/43339": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Dermatologist Javier Pedraz Muñoz of Quirónsalud Pozuelo Hospital advised El Confidencial that showers longer than ten minutes can damage the skin's protective barrier. He explained that prolonged exposure to hot water and harsh cleansers strips natural lipids, causing dryness and irritation. Pedraz recommends limiting showers to five to ten minutes using warm water and gentle cleansers. This guidance aligns with the American Academy of Dermatology, which notes that people with conditions like atopic dermatitis, psoriasis, or rosacea should be especially careful."
+    },
+    "url": "https://med.news.am/en/news/43339",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Showering for more than 10 minutes can damage the skin barrier",
+    "image": "https://med.news.am/storage/media/26/12/10/q96xufESpkqBg791.webp",
+    "rubric": "societe",
+    "date": "2026-12-10T10:24:00.000Z",
+    "checkedAt": "2026-12-13T17:32:22.357Z",
+    "hash": "7e72f420616b",
+    "lastCallAt": "2026-12-13T17:32:22.357Z"
+  },
+  "https://med.news.am/en/news/43341": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Scientists from the Wellcome Sanger Institute, the University of Cambridge, and other institutions published a study in Nature Medicine identifying hidden microscopic niches in human skin. They analyzed 3.7 million skin cells using artificial intelligence to create an atlas revealing 26 microenvironments, including two previously unknown niches. One niche in sebaceous glands contains memory T cells that may persist shielded from treatment and trigger inflammation after medication stops, potentially explaining why eczema and psoriasis recur in the same spots. Researchers also found plasma cell clusters around sweat glands in eczema-affected skin producing antibodies, with disease-risk genes more active in these niches."
+    },
+    "url": "https://med.news.am/en/news/43341",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Hidden ‘hideouts’ in the skin may explain why eczema and psoriasis return",
+    "image": "https://med.news.am/static/news/b/2025/12/40196.jpg",
+    "rubric": "societe",
+    "date": "2026-12-10T12:32:00.000Z",
+    "checkedAt": "2026-12-13T17:32:22.357Z",
+    "hash": "6449b88ddc08",
+    "lastCallAt": "2026-12-13T17:32:22.357Z"
+  },
+  "https://med.news.am/en/news/43342": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Researchers from Shanghai University published a hypothesis in Science Bulletin linking heart and brain diseases through a heart–brain–immune axis. They note over 300 million people in China have cardiovascular or cerebrovascular disease, with over half of stroke survivors experiencing heart damage and one in five coronary artery disease patients showing neurological impairment. The axis involves abnormal heart-to-brain signals, deep brain dysfunction, and autonomic-immune imbalance that reinforce each other. The authors propose exercise may benefit this entire system by altering molecular processes across tissues, though this hypothesis requires laboratory testing."
+    },
+    "url": "https://med.news.am/en/news/43342",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Beyond the Heart: Scientists Identify a Complex Link Between the Brain and the Immune System",
+    "image": "https://med.news.am/static/news/b/2026/08/41637.jpg",
+    "rubric": "societe",
+    "date": "2026-12-10T14:49:00.000Z",
+    "checkedAt": "2026-12-13T17:32:22.357Z",
+    "hash": "623bfd73009d",
+    "lastCallAt": "2026-12-13T17:32:22.357Z"
+  },
+  "https://med.news.am/en/news/43343": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Sports nutrition experts Luxita Sharma and Ang Eo Ning warn that 10% to 15% of commercial supplements contain undeclared pharmacologically active substances like stimulants and steroids. They state 40% to 70% of athletes use supplements, though evidence for many products remains limited. While creatine, caffeine, and protein have proven benefits, the experts emphasize a balanced diet meeting energy, carbohydrate, and protein needs as the foundation. They recommend professional advice over advertising claims for supplement decisions."
+    },
+    "url": "https://med.news.am/en/news/43343",
+    "lang": "en",
+    "source": "newsam",
+    "title": "NAPR: Up to 15% of sports supplements may contain undeclared harmful substances",
+    "image": "https://med.news.am/static/news/b/2017/11/16172.jpg",
+    "rubric": "societe",
+    "date": "2026-12-10T16:35:00.000Z",
+    "checkedAt": "2026-12-13T17:32:22.357Z",
+    "hash": "ad0033a25210",
+    "lastCallAt": "2026-12-13T17:32:22.357Z"
+  },
+  "https://med.news.am/en/news/43344": {
+    "attempts": 1,
+    "resumes": {
+      "en": "News-Medical Life Sciences reports that bee pollen contains proteins, vitamins, minerals, and antioxidants like quercetin, but its composition varies by plant species, geography, and climate. Laboratory and animal studies suggest potential effects on inflammation and metabolism, but human clinical evidence for medicinal benefits remains insufficient. The tough pollen wall limits nutrient absorption, and researchers are exploring processing methods to improve bioavailability. Bee pollen poses significant allergy risks, including anaphylaxis, especially for those with plant pollen allergies, and samples have shown contamination with heavy metals and pesticides."
+    },
+    "url": "https://med.news.am/en/news/43344",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Natural superfood or health risk? What scientists found out about bee pollen",
+    "image": "https://med.news.am/storage/media/26/12/10/t3RMeVhMG062jUAH.webp",
+    "rubric": "societe",
+    "date": "2026-12-10T18:16:00.000Z",
+    "checkedAt": "2026-12-13T17:32:22.357Z",
+    "hash": "08776b339bef",
+    "lastCallAt": "2026-12-13T17:32:22.357Z"
   },
   "https://med.news.am/hy/news/43336": {
     "attempts": 1,
