@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:23:33.225Z",
+  "generatedAt": "2026-12-13T21:23:35.136Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -317,17 +317,17 @@
           "rubric": "culture"
         },
         {
-          "title": "Cinq films français pour changer notre regard sur la biodiversité",
-          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
-          "rubric": "monde"
-        },
-        {
           "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
           "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
+          "rubric": "monde"
+        },
+        {
+          "title": "Cinq films français pour changer notre regard sur la biodiversité",
+          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
           "rubric": "monde"
         },
         {
@@ -6839,13 +6839,6 @@
             "rubric": "societe"
           },
           {
-            "title": "Բրայզան ասում է այն, ինչ ձեզնից թաքցնում է Նիկոլ Փաշինեանն իր թիմով․ Մարիաննա Ղահրամանեան",
-            "url": "https://www.oragark.com/hy/bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan.jpg",
-            "rubric": "politique"
-          },
-          {
             "title": "Ղազախստանը յետ է կանչել ԵԱՏՄ պայմանագիրը Հայաստանի նկատմամբ կասեցման նախագիծը",
             "url": "https://www.oragark.com/hy/kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia/",
             "date": "2026-12-12T03:00:00.000Z",
@@ -6872,6 +6865,13 @@
             "date": "2026-12-12T03:00:00.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/12/05-us-confirms-turkish-grey-wolves-belong-to-terrorist-organizations-768x540.jpg",
             "rubric": "economie"
+          },
+          {
+            "title": "Բրայզան ասում է այն, ինչ ձեզնից թաքցնում է Նիկոլ Փաշինեանն իր թիմով․ Մարիաննա Ղահրամանեան",
+            "url": "https://www.oragark.com/hy/bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-bryza-says-what-nikol-pashinyan-and-his-team-hide-from-you-marianna-ghahramanyan.jpg",
+            "rubric": "politique"
           },
           {
             "title": "Հրանդ Տինքի վերջին հարցազրոյցը. իր սպանութեան 20րդ տարելիցի առթիւ",
@@ -11115,6 +11115,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Նենսի Փելոսին Կոնգրեսից հեռանալուց առաջ նշել է Թրամփին հակազդելու լավագույն միջոցը",
+            "url": "https://news.am/hy/news/1081103",
+            "date": "2026-12-13T20:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/hGbxLBab5GZDXpgB.webp"
+          },
+          {
             "title": "Պատվիրակությունների ավտոշարասյուներ և զննման կետեր․ Մայամին խստացնում է անվտանգության միջոցառումները G20-ի գագաթնաժողովից առաջ",
             "url": "https://news.am/hy/news/1081102",
             "date": "2026-12-13T20:25:00.000Z",
@@ -11167,12 +11173,6 @@
             "url": "https://news.am/hy/news/1081081",
             "date": "2026-12-13T18:08:00.000Z",
             "image": "https://news.am/storage/media/26/10/21/m7Q3rudfpfZGwZ29.webp"
-          },
-          {
-            "title": "Ալիևը հայտարարել է Ադրբեջանի և ԱՄՆ-ի հարաբերություններում «նոր էջ բացելու» մասին",
-            "url": "https://news.am/hy/news/1081101",
-            "date": "2026-12-13T17:59:53.000Z",
-            "image": "https://news.am/storage/media/26/05/26/CsgbQwN9o7hEIFlc.webp"
           }
         ]
       },
@@ -11247,6 +11247,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Մանչեսթեր Յունայթեդը» պարտվեց «Քրիսթալ Փելասին» (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170883/",
+            "date": "2026-12-13T20:55:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170883.jpg"
+          },
+          {
             "title": "Գեւորգ Ղազարյանը հյուրընկալվել է «ՆԻԿԱՐՄ» ՖԱ-ում (ֆոտո)",
             "url": "https://sport.news.am/arm/news/170881/",
             "date": "2026-12-13T19:05:00.000Z",
@@ -11299,12 +11305,6 @@
             "url": "https://sport.news.am/arm/news/170872/",
             "date": "2026-12-13T07:33:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170872.jpg"
-          },
-          {
-            "title": "Դենիս Ջորկաեֆ․ Գնահատում եմ «Նոայի» պատրաստակամությունը՝ համագործակցելու ֆեդերացիայի հետ",
-            "url": "https://sport.news.am/arm/news/170871/",
-            "date": "2026-12-13T06:39:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170871.jpg"
           }
         ]
       },
@@ -11312,6 +11312,12 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Կրեմլում նշել են Մայամիում կայանալիք G20-ի գագաթնաժողովի գլխավոր թեմաները",
+            "url": "https://news.am/hy/news/1081117",
+            "date": "2026-12-13T21:03:47.000Z",
+            "image": "https://news.am/storage/media/26/11/23/oLktNHesKoukgSXC.webp"
+          },
           {
             "title": "Իսրայելի ֆինանսների առաջին կին նախարարը հայտարարել է «Սպարտայի հայեցակարգից» հրաժարվելու մասին",
             "url": "https://news.am/hy/news/1081074",
@@ -11365,12 +11371,6 @@
             "url": "https://news.am/hy/news/1080961",
             "date": "2026-12-12T20:12:51.000Z",
             "image": "https://news.am/storage/media/26/12/13/s6uHOOmECOiUw4mM.webp"
-          },
-          {
-            "title": "Թրամփի միգրացիոն քաղաքականությունը պատմության մեջ առաջին անգամ կարող է հանգեցնել ԱՄՆ բնակչության կրճատման",
-            "url": "https://news.am/hy/news/1080930",
-            "date": "2026-12-12T17:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/01/BV5X96ILZLaM3Or6.webp"
           }
         ]
       },
@@ -11777,10 +11777,22 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Нэнси Пелоси перед уходом из Конгресса назвала лучший способ противостоять Трампу",
+            "url": "https://news.am/ru/news/1081103",
+            "date": "2026-12-13T20:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/hGbxLBab5GZDXpgB.webp"
+          },
+          {
             "title": "Кортежи и пункты досмотра: Майами усиливает безопасность перед саммитом G20",
             "url": "https://news.am/ru/news/1081102",
             "date": "2026-12-13T20:25:00.000Z",
             "image": "https://news.am/storage/media/26/12/03/k4YcksYCIyq6Z4ov.webp"
+          },
+          {
+            "title": "«Гражданский договор» проиграл также в Нор Ачне",
+            "url": "https://news.am/ru/news/1081116",
+            "date": "2026-12-13T20:17:39.000Z",
+            "image": "https://news.am/storage/media/26/12/14/T9Ic2efFb8JCxCiY.webp"
           },
           {
             "title": "Ованнес Акопян поздравил блок «Строитель»",
@@ -11823,18 +11835,6 @@
             "url": "https://news.am/ru/news/1081081",
             "date": "2026-12-13T18:08:00.000Z",
             "image": "https://news.am/storage/media/26/10/21/m7Q3rudfpfZGwZ29.webp"
-          },
-          {
-            "title": "Алиев заявил об «открытии новой страницы» в отношениях Азербайджана и США",
-            "url": "https://news.am/ru/news/1081101",
-            "date": "2026-12-13T17:59:53.000Z",
-            "image": "https://news.am/storage/media/26/05/26/CsgbQwN9o7hEIFlc.webp"
-          },
-          {
-            "title": "Марин Ле Пен усомнилась в легитимности Макрона для заключения бюджетного соглашения ЕС",
-            "url": "https://news.am/ru/news/1081080",
-            "date": "2026-12-13T17:52:00.000Z",
-            "image": "https://news.am/storage/media/26/12/08/YN0hxiWNk6s29QYA.webp"
           }
         ]
       },
@@ -11975,6 +11975,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "В Кремле назвали главные темы саммита G20 в Майами",
+            "url": "https://news.am/ru/news/1081117",
+            "date": "2026-12-13T21:03:47.000Z",
+            "image": "https://news.am/storage/media/26/11/23/oLktNHesKoukgSXC.webp"
+          },
+          {
             "title": "Первая женщина — министр финансов Израиля объявила об отказе от «концепции Спарты»",
             "url": "https://news.am/ru/news/1081074",
             "date": "2026-12-13T16:36:00.000Z",
@@ -12027,12 +12033,6 @@
             "url": "https://news.am/ru/news/1080961",
             "date": "2026-12-12T20:12:51.000Z",
             "image": "https://news.am/storage/media/26/12/13/s6uHOOmECOiUw4mM.webp"
-          },
-          {
-            "title": "Миграционная политика Трампа может привести к сокращению населения США впервые в истории",
-            "url": "https://news.am/ru/news/1080930",
-            "date": "2026-12-12T17:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/01/BV5X96ILZLaM3Or6.webp"
           }
         ]
       },
