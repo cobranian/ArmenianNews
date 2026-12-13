@@ -996,7 +996,7 @@
     "lastCallAt": "2026-12-13T04:34:11.880Z"
   },
   "https://hy.armradio.am/archives/776429": {
-    "attempts": 9,
+    "attempts": 10,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/776429",
     "lang": "hy",
@@ -1005,7 +1005,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2025/04/Nikol-Pashinyan-1-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-13T05:28:36.000Z",
-    "checkedAt": "2026-12-13T14:32:20.157Z"
+    "checkedAt": "2026-12-13T14:49:37.427Z"
   },
   "https://hy.armradio.am/archives/776431": {
     "attempts": 1,
@@ -1072,7 +1072,7 @@
     "lastCallAt": "2026-12-13T08:33:06.114Z"
   },
   "https://hy.armradio.am/archives/776445": {
-    "attempts": 7,
+    "attempts": 8,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/776445",
     "lang": "hy",
@@ -1081,7 +1081,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/06/MHM0165066-768x512.jpg",
     "rubric": "societe",
     "date": "2026-12-13T08:01:27.000Z",
-    "checkedAt": "2026-12-13T14:32:20.157Z"
+    "checkedAt": "2026-12-13T14:49:37.427Z"
   },
   "https://hy.armradio.am/archives/776448": {
     "attempts": 1,
@@ -1291,6 +1291,22 @@
     "hash": "714ac7e5b2c7",
     "lastCallAt": "2026-12-13T12:34:31.350Z"
   },
+  "https://med.news.am/hy/news/43363": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հոնկոնգի պոլիտեխնիկական համալսարանի գիտնականները հայտնաբերել են մեխանիզմ, կապում օստեոարթրիտը զարկերակային բարձր ճնշման հետ։ Դրանց տվյալներով, էնդոթելին-1 (ET-1) պեպտիդը, որը նեղացնում է արյունատար անոթները, կարևոր դեր ունի երկու հիվանդությունների զարգացման մեջ։ Գիտնականները առաջարկում են դիտարկել օստեոարթրիտը ոչ միայն որպես հոդերի տարիքային մաշվածություն, այլև որպես անոթային աշխատանքի խանգարումներով պայմանավորված համակարգային հիվանդություն։ Նրանց հոդվածը՝ «Օստեոարթրիտը՝ որպես անոթային հիվանդություն», հրապարակվել է Science ամսագրում։"
+    },
+    "url": "https://med.news.am/hy/news/43363",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Science․ Զարկերակային գերճնշման դեմ դեղամիջոցները կարող են օգնել օստեոարթրիտի բուժմանը",
+    "image": "https://med.news.am/static/news/b/2024/04/35679.jpg",
+    "rubric": "societe",
+    "date": "2026-12-13T14:43:00.000Z",
+    "checkedAt": "2026-12-13T14:49:37.427Z",
+    "hash": "8d0fe892fc98",
+    "lastCallAt": "2026-12-13T14:49:37.427Z"
+  },
   "https://med.news.am/ru/news/43358": {
     "attempts": 1,
     "resumes": {
@@ -1370,6 +1386,22 @@
     "checkedAt": "2026-12-13T12:34:31.350Z",
     "hash": "00845620166f",
     "lastCallAt": "2026-12-13T12:34:31.350Z"
+  },
+  "https://med.news.am/ru/news/43363": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Учёные Политехнического университета Гонконга опубликовали в журнале Science статью, связывающую остеоартрит с повышенным артериальным давлением через пептид эндотелин-1 (ET-1). По их модели, чрезмерная активность ET-1 нарушает кровоснабжение суставов, усиливает воспаление и ускоряет разрушение хряща, особенно при гипертонии. В работе в Nature Microbiology показано, что респираторные вирусы, включая SARS-CoV-2, стимулируют выброс ET-1, что может объяснять ухудшение суставов после инфекций. Команда планирует протестировать блокираторы рецепторов ET-1, уже одобренные в США для лечения лёгочной гипертензии, на способность замедлять остеоартрит."
+    },
+    "url": "https://med.news.am/ru/news/43363",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Science: Препараты от гипертонии могут помочь в лечении остеоартрита",
+    "image": "https://med.news.am/static/news/b/2024/04/35679.jpg",
+    "rubric": "societe",
+    "date": "2026-12-13T14:43:00.000Z",
+    "checkedAt": "2026-12-13T14:49:37.427Z",
+    "hash": "d4a1e9d83e35",
+    "lastCallAt": "2026-12-13T14:49:37.427Z"
   },
   "https://news.am/hy/news/1080971": {
     "attempts": 1,
@@ -2082,6 +2114,22 @@
     "hash": "69cdf6813922",
     "lastCallAt": "2026-12-13T13:33:14.049Z"
   },
+  "https://news.am/hy/news/1081059": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Երուսաղեմի քաղաքային խորհրդի անդամները, ներառյալ փոխքաղաքապետ Յոսի Հավիլիոն և «Երուսաղեմյան միություն» խմբակցության ներկայացուցիչները, դիմել են Իսրայելի «Շին Բեթ» ծառայությանը՝ խնդրելով վերանայել և հնարավորինս թուլացնել անվտանգության միջոցառումները Ազա փողոցում, որտեղ գտնվում է նախկին վարչապետ Բենիամին Նեթանյահուի բնակարանը։ Նրանք նշում են, որ վերջին տարիներին արգելապատնեշները և այլ սահմանափակումները դժվարացրել են փողոցի մուտքը, խոչընդոտել բնակիչների, անցորդների և տեղական ձեռնարկությունների ազատ տեղաշարժին և աշխատանքը։ Քաղաքային խորհրդի անդամները առաջարկում են գնահատել, թե որ սահմանափակումները են դեռ անհրաժեշտ անվտանգության համար, և վերացնել այնները, որոնք այլևս անհարկի են։"
+    },
+    "url": "https://news.am/hy/news/1081059",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Երուսաղեմի իշխանությունները «Շին Բեթին» խնդրել են թուլացնել անվտանգության միջոցառումները Նեթանյահուի բնակարանի փողոցում",
+    "image": "https://news.am/storage/media/26/12/13/1Tyoh1jwE7AVkUT5.webp",
+    "rubric": "politique",
+    "date": "2026-12-13T14:40:00.000Z",
+    "checkedAt": "2026-12-13T14:49:37.427Z",
+    "hash": "a1abddeeca47",
+    "lastCallAt": "2026-12-13T14:49:37.427Z"
+  },
   "https://news.am/hy/news/1081061": {
     "attempts": 1,
     "resumes": {
@@ -2129,6 +2177,20 @@
     "checkedAt": "2026-12-13T14:32:20.157Z",
     "hash": "b6c2aebebcb1",
     "lastCallAt": "2026-12-13T14:32:20.157Z"
+  },
+  "https://news.am/hy/news/1081072": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1081072",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Պուտինը հայտարարել է, որ Ռուսաստանի բանակը պատրաստ է հետ մղել Եվրոպայի հարձակումը",
+    "image": "https://news.am/storage/media/26/11/18/wMSweIcDAc6IkSIF.webp",
+    "rubric": "politique",
+    "date": "2026-12-13T14:26:28.000Z",
+    "checkedAt": "2026-12-13T14:49:37.427Z",
+    "hash": "c34cb606f267",
+    "lastCallAt": "2026-12-13T14:49:37.427Z"
   },
   "https://news.am/ru/news/1080971": {
     "attempts": 1,
@@ -2826,6 +2888,22 @@
     "hash": "3746ed7cc214",
     "lastCallAt": "2026-12-13T13:33:14.049Z"
   },
+  "https://news.am/ru/news/1081059": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Члены муниципального совета Иерусалима, включая заместителя мэра Йоси Хавилио и фракцию «Иерусалимский союз», обратились в «Шин Бет» с просьбой пересмотреть меры безопасности на улице Аза. Там находится квартира семьи бывшего премьер-министра Биньямина Нетаньяху. Авторы письма указывают, что заграждения и барьеры за последние годы затрудняли доступ жителей, прохожих и работу предприятий. Советники просят убрать те ограничения, которые больше не нужны, и оценить необходимость оставшихся."
+    },
+    "url": "https://news.am/ru/news/1081059",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Власти Иерусалима попросили «Шин Бет» ослабить меры безопасности на улице Нетаньяху",
+    "image": "https://news.am/storage/media/26/12/13/1Tyoh1jwE7AVkUT5.webp",
+    "rubric": "politique",
+    "date": "2026-12-13T14:40:00.000Z",
+    "checkedAt": "2026-12-13T14:49:37.427Z",
+    "hash": "8e535fce5af9",
+    "lastCallAt": "2026-12-13T14:49:37.427Z"
+  },
   "https://news.am/ru/news/1081061": {
     "attempts": 1,
     "resumes": {
@@ -3066,6 +3144,22 @@
     "hash": "fe8a0d2a4530",
     "lastCallAt": "2026-12-13T05:32:22.375Z"
   },
+  "https://style.news.am/arm/news/117592/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Նուբար Գյուլբենկյանը ծնվել է 1896 թվականի հունիսին Կոստանդնուպոլսի Քադըքյոյ թաղամասում, նավթային մագնատ Գալուստ Գյուլբենկյանի որդի է։ Նա հայտնի էր փլեյբոյ, գուրման և թանկարժեք ավտոմեքենաներ, էկզոտիկ պարուհիներ և գեղեցկուհիներ հավաքածուով։ Նուբարի և հոր միջև կարևոր հակամարտություն առաջացավ, երբ Գալուստ Գյուլբենկյանը դատարան է դիմել՝ որդին 50 հազար դոլարի դիմաց հոր սիրուհի հետ կապ ունենալու մեղադրանքով։ Երկրորդ համաշխարհային պատերազմի տարիներին Նուբարը իրականացրել է գաղտնի գործողություններ, իսկ նրա դատական գործը տեղ է գտել բրիտանական իրավունքի պատմության մեջ։"
+    },
+    "url": "https://style.news.am/arm/news/117592/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Նավթային կայսրության ժառանգը, սիրուհիների ու Rolls-Royce-ների կոլեկցիոները, սեփական հոր թշնամին․ ինչպես էր ապրում Եվրոպայի գլխավոր փլեյբոյ Նուբար Գյուլբենկյանը",
+    "image": "https://style.news.am/static/news/b/2026/12/117592.jpg",
+    "rubric": "culture",
+    "date": "2026-12-13T14:35:00.000Z",
+    "checkedAt": "2026-12-13T14:49:37.427Z",
+    "hash": "e2e5a424d28b",
+    "lastCallAt": "2026-12-13T14:49:37.427Z"
+  },
   "https://style.news.am/arm/news/117593/": {
     "attempts": 1,
     "resumes": {
@@ -3146,6 +3240,22 @@
     "hash": "76122dfb5a19",
     "lastCallAt": "2026-12-13T10:35:20.522Z"
   },
+  "https://style.news.am/eng/news/117592/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Nubar Gulbenkian, son of oil magnate Calouste Gulbenkian, was born in June 1896 in Kadıköy, Constantinople. Family lore claims he was smuggled out of the Ottoman Empire as an infant in a Gladstone bag during Armenian persecutions. Known for his beard, monocle, and lavish lifestyle in London, he clashed with his frugal father. A major scandal erupted when Calouste allegedly paid $50,000 after discovering Nubar's involvement with one of his mistresses. Nubar also participated in secret operations during World War II and was involved in a notable British legal case."
+    },
+    "url": "https://style.news.am/eng/news/117592/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Heir to an Oil Empire, Collector of Mistresses and Rolls-Royces, and His Father’s Enemy: The Life of Europe’s Greatest Playboy, Nubar Gulbenkian",
+    "image": "https://style.news.am/static/news/b/2026/12/117592.jpg",
+    "rubric": "culture",
+    "date": "2026-12-13T14:35:00.000Z",
+    "checkedAt": "2026-12-13T14:49:37.427Z",
+    "hash": "465d2c3fe772",
+    "lastCallAt": "2026-12-13T14:49:37.427Z"
+  },
   "https://style.news.am/rus/news/117589/": {
     "attempts": 1,
     "resumes": {
@@ -3177,6 +3287,22 @@
     "checkedAt": "2026-12-13T05:32:22.375Z",
     "hash": "3dfda97dc3a6",
     "lastCallAt": "2026-12-13T05:32:22.375Z"
+  },
+  "https://style.news.am/rus/news/117592/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Статья NEWS.am посвящена биографии Нубара Гюльбенкяна (1896–1972), сына нефтяного магната Галуста Гюльбенкяна. Родился он в Константинополе, по легенде вывезенный младенцем в чемодане во время преследований армян. Известен как эксцентричный плейбой, коллекционер Rolls-Royce и орхидей, носил монокль и бороду. Описывается семейный конфликт с отцом, якобы из-за связи Нубара с любовницей отца и суммы в 50 тысяч долларов, ставший причиной разрыва и судебных споров."
+    },
+    "url": "https://style.news.am/rus/news/117592/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Наследник нефтяной империи, коллекционер любовниц и Rolls-Royce, враг собственного отца: как жил главный плейбой Европы Нубар Гюльбенкян",
+    "image": "https://style.news.am/static/news/b/2026/12/117592.jpg",
+    "rubric": "culture",
+    "date": "2026-12-13T14:35:00.000Z",
+    "checkedAt": "2026-12-13T14:49:37.427Z",
+    "hash": "eb2997f2e294",
+    "lastCallAt": "2026-12-13T14:49:37.427Z"
   },
   "https://style.news.am/rus/news/117593/": {
     "attempts": 1,
