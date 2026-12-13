@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "The Sharakan",
+      "title": "A Lost Notation",
+      "text": "As early as the 8th century, sacred hymns used khaz notation, whose key was lost in the 17th century.",
+      "spoken": "From the 8th century, these hymns were noted with signs that became indecipherable.",
+      "big": false
+    },
+    {
+      "eyebrow": "5th Century · Origins",
+      "title": "Mesrop Mashtots",
+      "text": "After creating the Armenian alphabet, Saint Mesrop Mashtots composed 129 canonical hymns.",
+      "spoken": "After creating the alphabet, Saint Mesrop Mashtots composed 129 hymns himself.",
+      "big": false
+    },
+    {
+      "eyebrow": "Modal System",
+      "title": "Eight Modes",
+      "text": "In the 8th century, Stepanos of Syunik organized the hymns under the Octoechos, a system of eight modes.",
+      "spoken": "In the 8th century, hymns were organized into a system of eight musical modes.",
+      "big": false
+    },
+    {
+      "eyebrow": "12th Century · Renewal",
+      "title": "Nerses IV Shnorhali",
+      "text": "Catholicos Nerses IV Shnorhali composed new melodies and nearly a third of all Armenian hymns.",
+      "spoken": "In the 12th century, Nerses IV Shnorhali wrote nearly a third of liturgical hymns.",
+      "big": false
+    },
+    {
+      "eyebrow": "The Sharaknots",
+      "title": "1,116",
+      "text": "The official collection of liturgical offices, the Sharaknots, contains approximately 1,116 hymns.",
+      "spoken": "The Sharaknots, the official hymnal of the offices, contains about 1,116 hymns.",
+      "big": true
+    },
+    {
+      "eyebrow": "Musical Notation",
+      "title": "Komitas Vardapet",
+      "text": "Komitas Vardapet undertook to decipher the ancient khazes and transcribe these melodies.",
+      "spoken": "Komitas attempted to decipher the ancient neumes before the Armenian Genocide.",
+      "big": false
+    },
+    {
+      "eyebrow": "Living Tradition",
+      "title": "Eternal Prayer",
+      "text": "Written in Classical Armenian, the sharakan continues to bring the sacred liturgy to life in Etchmiadzin.",
+      "spoken": "Passed down in Classical Armenian, the sharakan still resonates in Etchmiadzin.",
+      "big": false
+    }
+  ],
+  "outroTitle": "The Sharakan",
+  "ytTitle": "The Sharakan: Millennia of Armenian Liturgical Chant",
+  "ytLead": "Born in the 5th century with Mesrop Mashtots, the sharakan is the sacred hymn of the Armenian Church. Originally written in mysterious neumes, this vast repertoire still resonates today.",
+  "sourceHash": "bbbfa041972463345875f4b705bbe96c54dbea6d97f7838a2418a3fd99b3fb21",
+  "model": "gemini-flash-latest"
+}
