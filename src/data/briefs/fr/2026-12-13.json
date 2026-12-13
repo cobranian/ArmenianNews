@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-13",
+  "lang": "fr",
+  "generatedAt": "2026-12-13T03:39:31.740Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La presse arménienne met en avant les défis économiques et institutionnels du pays, ainsi que la répression de l'opposition en Azerbaïdjan. Les questions constitutionnelles, environnementales et culturelles complètent l'actualité du jour.",
+  "topics": [
+    {
+      "title": "Croissance économique : infrastructures, investissements et financement",
+      "text": "La prochaine phase de croissance de l'Arménie nécessite des infrastructures et des investissements selon ArmenieInfoTV. Le Courrier d'Erevan interroge les leviers pour financer cette prochaine étape. Parallèlement, le taux de pauvreté a diminué d'un cinquième, bien que les inégalités aient légèrement augmenté.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-prochaine-phase-de-croissance-economique-de-larmenie-necessite-des-infrastructures-et-des-investissements/",
+          "title": "La prochaine phase de croissance économique de l’Arménie nécessite des infrastructures et des investissements"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-taux-de-pauvrete-en-armenie-diminue-dun-cinquieme-malgre-une-legere-hausse-des-inegalites/",
+          "title": "Le taux de pauvreté en Arménie diminue d’un cinquième, malgré une légère hausse des inégalités"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-quels-leviers-pour-financer-la-prochaine-etape-de-la-croissance",
+          "title": "Arménie : quels leviers pour financer la prochaine étape de la croissance ?"
+        }
+      ]
+    },
+    {
+      "title": "Répression de l'opposition en Azerbaïdjan",
+      "text": "Le leader de l'opposition azerbaïdjanaise Ali Karimli affirme qu'il « pourrait ne pas survivre » à une peine de 17 ans de prison. L'avocat et activiste d'opposition Namizad Safarov a été condamné à sept ans de prison.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-leader-de-lopposition-azerbaidjanaise-ali-karimli-affirme-quil-pourrait-ne-pas-survivre-a-une-peine-de-17-ans/",
+          "title": "Le leader de l’opposition azerbaïdjanaise Ali Karimli affirme qu’il « pourrait ne pas survivre » à une peine de 17 ans"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lavocat-et-activiste-dopposition-azerbaidjanais-namizad-safarov-condamne-a-sept-ans-de-prison/",
+          "title": "L’avocat et activiste d’opposition azerbaïdjanais Namizad Safarov condamné à sept ans de prison"
+        }
+      ]
+    },
+    {
+      "title": "Débats autour de la Constitution de 1995 et de la Déclaration d'indépendance",
+      "text": "Un auteur soutient que le pouvoir a cédé à l'opposition sur la référence à la Déclaration d'indépendance dans la Constitution. Maria Karapetian compare le débat constitutionnel de 1994 à la situation actuelle en affirmant « nous ne perdrons pas ».",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36512/",
+          "title": "Constitution de 1995 : un auteur soutient que le pouvoir a cédé à l’opposition sur la référence à la Déclaration"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36316/",
+          "title": "Maria Karapetian compare le débat constitutionnel de 1994 à la situation actuelle et affirme que « nous ne perdrons pas »"
+        }
+      ]
+    },
+    {
+      "title": "Relations Arménie-Russie et rhétorique azerbaïdjanaise",
+      "text": "Ruben Babayan accuse Moscou de chantage et appelle l'Arménie à défendre sa souveraineté. Khourchoudian estime que la rhétorique d'Aliev sur l'« Azerbaïdjan occidental » sert aussi les intérêts de Moscou. Vahram Atanessian conteste le « mirage » du nom Artsakh et la carte historique comme base politique.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36525/",
+          "title": "Arménie : Vahram Atanessian conteste le « mirage » du nom Artsakh et la carte historique comme base politique"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36518/",
+          "title": "Ruben Babayan : Moscou use du chantage, l’Arménie doit résister et défendre sa souveraineté"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36506/",
+          "title": "Khourchoudian: la rhétorique d’Aliev sur l’« Azerbaïdjan occidental » sert aussi les intérêts de Moscou"
+        }
+      ]
+    },
+    {
+      "title": "Initiatives environnementales et candidature UNESCO",
+      "text": "L'Arménie lance un effort majeur de restauration de la biodiversité. Le pays prépare la candidature des pierres de dragon et du site archéologique de Tirinkatar pour l'UNESCO. À la COP31, l'Arménie a appelé à renforcer la coopération pour la préservation des écosystèmes de montagne.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-lance-un-effort-majeur-de-restauration-de-la-biodiversite/",
+          "title": "L’Arménie lance un effort majeur de restauration de la biodiversité"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-prepare-la-candidature-des-pierres-de-dragon-et-du-site-archeologique-de-tirinkatar-pour-lunesco/",
+          "title": "L’Arménie prépare la candidature des pierres de dragon et du site archéologique de Tirinkatar pour l’UNESCO"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/la-cop31-larmenie-appele-renforcer-la-cooperation-pour-la-preservation-des-ecosystemes-de-montagne",
+          "title": "À la COP31, l’Arménie a appelé à renforcer la coopération pour la préservation des écosystèmes de montagne"
+        }
+      ]
+    },
+    {
+      "title": "Actualité sociale et culturelle à Erevan",
+      "text": "La patinoire du Lac des Cygnes ouvre aujourd'hui à Erevan. Un atelier de formation professionnelle d'une journée sous le thème « Un gouvernement, une équipe » s'est tenu dans la capitale. La construction du cinéma Moscou est évoquée dans le cadre du patrimoine culturel arménien.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268192",
+          "title": "« Un gouvernement, une équipe » : un atelier de formation professionnelle d’une journée s’est tenu à Erevan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268190",
+          "title": "Zareh Sinanyan est en déplacement de travail aux États-Unis"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-12/",
+          "title": "Culture arménienne — Construction du cinéma Moscou"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/la-patinoire-du-lac-des-cygnes-ouvre-aujourdhui-erevan",
+          "title": "La patinoire du Lac des Cygnes ouvre aujourd'hui à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Hommage aux victimes des génocides au Parlement belge",
+      "text": "Un hommage a été rendu aux victimes des génocides au Parlement belge.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268185",
+          "title": "Un hommage a été rendu aux victimes des génocides au Parlement belge"
+        }
+      ]
+    }
+  ]
+}

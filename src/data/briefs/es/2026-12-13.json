@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-13",
+  "lang": "es",
+  "generatedAt": "2026-12-13T03:39:31.740Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada destaca por las previsiones económicas internacionales para Armenia, la actividad diplomática en el Cáucaso Meridional y los hitos de la diáspora y la cooperación internacional.",
+  "topics": [
+    {
+      "title": "Organismos internacionales prevén crecimiento económico sostenido para Armenia",
+      "text": "El Banco Mundial proyecta un crecimiento del 5,6% para 2026 y el Banco Asiático de Desarrollo estima un 5,5% para 2027. Ambos informes analizan la evolución de la economía armenia en el mediano plazo.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/banco-mundial-crecimiento-armenia-2026/",
+          "title": "Banco Mundial prevé 5,6% de crecimiento en Armenia en 2026 y analiza la agricultura"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/banco-asiatico-desarrollo-crecimiento-armenia-2027/",
+          "title": "Banco Asiático de Desarrollo prevé 5,5% de crecimiento para Armenia en 2027"
+        }
+      ]
+    },
+    {
+      "title": "Rusia impulsa una nueva reunión del formato 3+3 en el Cáucaso Meridional",
+      "text": "Moscú prepara un nuevo encuentro de ministros de Exteriores bajo la plataforma 3+3, que agrupa a los tres países del Cáucaso Sur y sus tres vecinos regionales. La iniciativa busca abordar la seguridad y la cooperación regional.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/reunion-cancilleres-formato-3-mas-3-caucaso/",
+          "title": "Rusia prepara nueva reunión de cancilleres del formato 3+3 en el Cáucaso Meridional"
+        }
+      ]
+    },
+    {
+      "title": "Erdogan abordará con Trump el corredor TRIPP y la cuestión de los S-400",
+      "text": "El presidente turco Recep Tayyip Erdogan tiene previsto reunirse con su homólogo estadounidense Donald Trump para discutir el proyecto de corredor de transporte del Cáucaso Meridional y la adquisición de sistemas de defensa rusos S-400.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/erdogan-trump-corredor-caucaso-tripp/",
+          "title": "Erdogan tratará con Trump el corredor del Cáucaso Meridional TRIPP y los S-400"
+        }
+      ]
+    },
+    {
+      "title": "Armenia y Francia lanzan un Cibercampus para ciberseguridad e inteligencia artificial",
+      "text": "Ambos países impulsan la creación de un Cibercampus conjunto destinado a fortalecer las capacidades en ciberseguridad y desarrollo de inteligencia artificial. La iniciativa refuerza la cooperación tecnológica bilateral.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-francia-cibercampus-ciberseguridad/",
+          "title": "Armenia y Francia impulsan un Cibercampus para fortalecer la ciberseguridad y la inteligencia artificial"
+        }
+      ]
+    },
+    {
+      "title": "AGBU conmemora 120 años con un llamado a la unidad nacional en Ereván",
+      "text": "La Unión General Armenia de Beneficencia (AGBU) celebró su 120 aniversario en la capital armenia con un evento que enfatizó la unidad nacional. La organización destacó su rol histórico en el apoyo a la diáspora y la patria.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/agbu-120-aniversario-erevan/",
+          "title": "AGBU celebra 120 aniversario en Ereván con llamado a la unidad nacional"
+        }
+      ]
+    },
+    {
+      "title": "UNICEF y Armenia inauguran un Centro de Derechos del Niño",
+      "text": "El Fondo de las Naciones Unidas para la Infancia (UNICEF) y el gobierno armenio pusieron en marcha un nuevo Centro de Derechos del Niño. La instalación busca fortalecer la protección y promoción de los derechos de la infancia en el país.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/unicef-armenia-centro-derechos-del-nino/",
+          "title": "UNICEF y Armenia inauguran un Centro de Derechos del Niño"
+        }
+      ]
+    },
+    {
+      "title": "El embajador armenio en Argentina se despide de la comunidad",
+      "text": "Hovhannes Virabyan, embajador de Armenia en Argentina, se despidió de la comunidad armenia local afirmando que deja el país pero no se aleja de él. Su partida cierra una etapa de la representación diplomática en Buenos Aires.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/el-embajador-armenio-hovhannes-virabyan-se-despidio-de-la-comunidad-armenia-me-voy-de-argentina-pero-no-me-alejo-de-argentina/",
+          "title": "El embajador armenio Hovhannes Virabyan se despidió de la comunidad armenia: “Me voy de Argentina, pero no me alejo de Argentina”"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-13",
+  "lang": "de",
+  "generatedAt": "2026-12-13T03:39:31.740Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über wirtschaftliche Entwicklungen, innenpolitische Debatten sowie kulturelle und gesellschaftliche Themen.",
+  "topics": [
+    {
+      "title": "Wirtschaftswachstum und Armutsrückgang",
+      "text": "Die nächste Wachstumsphase Armeniens erfordert laut Analysen massive Investitionen in die Infrastruktur. Gleichzeitig ist die Armutsquote um ein Fünftel gesunken, wobei die Ungleichheit leicht zugenommen hat.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-prochaine-phase-de-croissance-economique-de-larmenie-necessite-des-infrastructures-et-des-investissements/",
+          "title": "La prochaine phase de croissance économique de l’Arménie nécessite des infrastructures et des investissements"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-taux-de-pauvrete-en-armenie-diminue-dun-cinquieme-malgre-une-legere-hausse-des-inegalites/",
+          "title": "Le taux de pauvreté en Arménie diminue d’un cinquième, malgré une légère hausse des inégalités"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-quels-leviers-pour-financer-la-prochaine-etape-de-la-croissance",
+          "title": "Arménie : quels leviers pour financer la prochaine étape de la croissance ?"
+        }
+      ]
+    },
+    {
+      "title": "Verfassungsdebatte von 1995 und heutige Parallelen",
+      "text": "Ein Verfasser argumentiert, dass die damalige Führung bei der Erwähnung der Unabhängigkeitserklärung Zugeständnisse an die Opposition machte. Maria Karapetjan vergleicht die damalige Diskussion mit der aktuellen Lage und zeigt sich zuversichtlich.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36512/",
+          "title": "Constitution de 1995 : un auteur soutient que le pouvoir a cédé à l’opposition sur la référence à la Déclaration"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36316/",
+          "title": "Maria Karapetian compare le débat constitutionnel de 1994 à la situation actuelle et affirme que « nous ne perdrons pas »"
+        }
+      ]
+    },
+    {
+      "title": "Repressionen gegen Oppositionelle in Aserbaidschan",
+      "text": "Der Oppositionsführer Ali Kerimli warnt, eine 17-jährige Haftstrafe möglicherweise nicht zu überleben. Der Anwalt und Aktivist Namizad Sefarov wurde zu sieben Jahren Gefängnis verurteilt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-leader-de-lopposition-azerbaidjanaise-ali-karimli-affirme-quil-pourrait-ne-pas-survivre-a-une-peine-de-17-ans/",
+          "title": "Le leader de l’opposition azerbaïdjanaise Ali Karimli affirme qu’il « pourrait ne pas survivre » à une peine de 17 ans"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lavocat-et-activiste-dopposition-azerbaidjanais-namizad-safarov-condamne-a-sept-ans-de-prison/",
+          "title": "L’avocat et activiste d’opposition azerbaïdjanais Namizad Safarov condamné à sept ans de prison"
+        }
+      ]
+    },
+    {
+      "title": "Biodiversität und UNESCO-Kandidaturen",
+      "text": "Armenien startet ein grosses Programm zur Wiederherstellung der biologischen Vielfalt. Zudem bereitet das Land die Nominierung der Drachensteine und der archäologischen Stätte Tirinkatar für die UNESCO-Liste vor.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-lance-un-effort-majeur-de-restauration-de-la-biodiversite/",
+          "title": "L’Arménie lance un effort majeur de restauration de la biodiversité"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-prepare-la-candidature-des-pierres-de-dragon-et-du-site-archeologique-de-tirinkatar-pour-lunesco/",
+          "title": "L’Arménie prépare la candidature des pierres de dragon et du site archéologique de Tirinkatar pour l’UNESCO"
+        }
+      ]
+    },
+    {
+      "title": "Kulturelle und gesellschaftliche Ereignisse",
+      "text": "In Jerewan wurde die Eisbahn « Lac des Cygnes » eröffnet. Ausserdem wird über den Bau des Kinos « Moskau » als Teil des kulturellen Erbes berichtet.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-12/",
+          "title": "Culture arménienne — Construction du cinéma Moscou"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/la-patinoire-du-lac-des-cygnes-ouvre-aujourdhui-erevan",
+          "title": "La patinoire du Lac des Cygnes ouvre aujourd'hui à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Internationale Auftritte und Gedenken",
+      "text": "Armenien rief auf der COP31 zu stärkerer Zusammenarbeit zum Schutz von Bergökosystemen auf. Im belgischen Parlament fand eine Ehrung der Opfer von Völkermorden statt.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268185",
+          "title": "Un hommage a été rendu aux victimes des génocides au Parlement belge"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/la-cop31-larmenie-appele-renforcer-la-cooperation-pour-la-preservation-des-ecosystemes-de-montagne",
+          "title": "À la COP31, l’Arménie a appelé à renforcer la coopération pour la préservation des écosystèmes de montagne"
+        }
+      ]
+    }
+  ]
+}

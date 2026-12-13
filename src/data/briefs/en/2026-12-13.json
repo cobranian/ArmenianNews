@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-13",
+  "lang": "en",
+  "generatedAt": "2026-12-13T03:39:31.740Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian officials engage in domestic workshops and international forums while the Constitutional Court prepares for a high-profile preliminary hearing. Meanwhile, economic reports track global market movements and the diaspora sees a significant organizational declaration.",
+  "topics": [
+    {
+      "title": "Government holds 'One Government, One Team' workshop in Yerevan",
+      "text": "Prime Minister Nikol Pashinyan and officials attended a workshop in Yerevan titled \"One Government, One Team,\" according to Armenpress. The event focused on internal government coordination and team building.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268192",
+          "title": "PM, officials attend “One Government, One Team” workshop in Yerevan"
+        }
+      ]
+    },
+    {
+      "title": "Constitutional Court President attends Venice Commission plenary session",
+      "text": "The President of Armenia's Constitutional Court participated in a plenary session of the Venice Commission, the Council of Europe's advisory body on constitutional matters. The session addresses constitutional law and democratic institutions.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268178",
+          "title": "Constitutional Court President participates in Venice Commission plenary session"
+        }
+      ]
+    },
+    {
+      "title": "Preliminary hearing scheduled in Kocharyan case",
+      "text": "A preliminary hearing in the case involving former President Robert Kocharyan and his son is scheduled for next week. The proceedings continue to draw significant public and political attention in Armenia.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268176",
+          "title": "Preliminary hearing in Kocharyan, son's case scheduled for next week"
+        }
+      ]
+    },
+    {
+      "title": "High Commissioner for Diaspora Affairs visits United States",
+      "text": "Armenia's High Commissioner for Diaspora Affairs is conducting a visit to the United States. The trip aims to engage with Armenian communities and organizations across the country.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268190",
+          "title": "Armenia’s High Commissioner for Diaspora Affairs visits U.S."
+        }
+      ]
+    },
+    {
+      "title": "ARF Western USA declares Zareh Sinanyan persona non grata",
+      "text": "The Armenian Revolutionary Federation (ARF) Western USA has declared Zareh Sinanyan, the High Commissioner for Diaspora Affairs, persona non grata. The declaration highlights ongoing tensions between the organization and the government official.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/arf-western-usa-declares-zareh-sinanyan-persona-non-grata/",
+          "title": "ARF Western USA Declares Zareh Sinanyan Persona Non Grata"
+        }
+      ]
+    },
+    {
+      "title": "Global market update: precious metals up, oil and European stocks down",
+      "text": "NYMEX data shows precious metals prices rose on December 11, while oil prices declined. US stocks were reported separately as European stocks trended downward on the same date.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268156",
+          "title": "NYMEX: Precious Metals Prices Up - 11-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268157",
+          "title": "US stocks - 11-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268158",
+          "title": "European Stocks down - 11-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268155",
+          "title": "Oil Prices Down - 11-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Armenia secures 20 officials on FIFA 2027 international list",
+      "text": "Armenia has placed 20 match officials on FIFA's international list for 2027, according to Armenpress. The representation includes referees and assistant referees for international football matches.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268177",
+          "title": "Armenia has 20 match officials on FIFA's 2027 international list"
+        }
+      ]
+    }
+  ]
+}
