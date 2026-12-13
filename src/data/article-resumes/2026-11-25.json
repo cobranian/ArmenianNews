@@ -861,15 +861,19 @@
   },
   "https://en.armradio.am/2026/11/25/armenias-central-bank-seeks-public-feedback-on-crypto-asset-transaction-reporting-rules/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "en": "Armenia's Central Bank is conducting public consultations on draft regulations for crypto-asset transaction reporting. On November 25, the Financial Monitoring Center presented a draft decision establishing unified formats, procedures, and deadlines for mandatory reports on transactions worth AMD 5 million or more. Financial institutions must also report their own crypto-asset transactions exceeding AMD 20 million. The rules aim to standardize reporting across all financial institutions under the Law on Combating Money Laundering and Terrorism Financing."
+    },
     "url": "https://en.armradio.am/2026/11/25/armenias-central-bank-seeks-public-feedback-on-crypto-asset-transaction-reporting-rules/",
     "lang": "en",
     "source": "armradio",
     "title": "Armenia’s Central Bank seeks public feedback on crypto-asset transaction reporting rules",
-    "image": "https://en.armradio.am/wp-content/uploads/2018/05/Cryptocurrency-Getty-Images-300x178.jpg",
+    "image": "https://en.armradio.am/wp-content/uploads/2018/05/Cryptocurrency-Getty-Images.jpg",
     "rubric": "economie",
     "date": "2026-11-25T10:44:41.000Z",
-    "checkedAt": "2026-11-29T11:29:45.267Z"
+    "checkedAt": "2026-12-13T15:35:38.938Z",
+    "hash": "139b6bde4b3d",
+    "lastCallAt": "2026-12-13T15:35:38.938Z"
   },
   "https://en.armradio.am/2026/11/25/armenias-eurovote-initiative-wins-2026-eastern-partnership-civil-society-award/": {
     "attempts": 1,
