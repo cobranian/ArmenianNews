@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:23:41.310Z",
+  "generatedAt": "2026-12-14T22:23:39.914Z",
   "switzerland": [
     {
       "title": "Sainte Liturgie à l'occasion des Fêtes de fin d'année à Neuchâtel",
@@ -400,6 +400,23 @@
       "rawDate": "DÉC 18 9:08",
       "image": "https://armenopole.com/images/events/christmas-market-lebanon.jpg?v=127708",
       "country": "lebanon",
+      "resumeLangs": [
+        "fr",
+        "de",
+        "it",
+        "en",
+        "es",
+        "ru"
+      ]
+    },
+    {
+      "title": "Weltkinder auf armenisch",
+      "url": "https://armenopole.com/weltkinder-auf-armenisch.html",
+      "location": "Bavière",
+      "date": "2026-12-18T17:00",
+      "rawDate": "DÉC 18 17:00",
+      "image": "https://armenopole.com/images/events/weltkinder-auf-armenisch.jpg?v=104850",
+      "country": "germany",
       "resumeLangs": [
         "fr",
         "de",
@@ -1604,6 +1621,7 @@
         "it",
         "en",
         "es",
+        "hy",
         "ru"
       ]
     },
