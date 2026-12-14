@@ -155,6 +155,13 @@ test('articles.yml : cron quotidien 0 3 * * *', async () => {
   assert.match(y, /^name: Culture — brouillon quotidien$/m)
 })
 
+// Du 7 au 13 déc. 2026 : PR refusée une nuit, branche restée, push refusé les
+// six suivantes. La branche poussée par le job repart avec lui.
+test('articles.yml : une PR refusée ne laisse pas de branche orpheline', async () => {
+  const y = await read('articles.yml')
+  assert.match(y, /if ! gh pr create [^\n]+; then\n\s+git push origin --delete "culture\/\$SLUG" \|\| true\n\s+exit 1\n/)
+})
+
 test('articles.yml : idées seulement sans issue ouverte (--ideas-open)', async () => {
   const y = await read('articles.yml')
   assert.match(y, /gh issue list --state open --author app\/github-actions --search 'in:title "Culture : idées de sujets"'/)

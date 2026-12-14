@@ -488,18 +488,10 @@
         "culture:arno-babadjanian-grand-compositeur-classique-et-populaire": "2026-11-28T23:32:15.285Z",
         "culture:toros-roslin-et-l-apogee-de-la-miniature-en-cilicie": "2026-11-29T13:46:04.169Z",
         "culture:zorats-karer-et-les-megalithes-de-karahunj": "2026-12-02T07:04:16.011Z",
-        "culture:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T11:59:53.467Z",
         "culture:alexandre-tamanian-et-la-conception-architecturale-d-erevan": "2026-12-04T14:56:53.637Z",
         "culture:shvi-flute-pastorale-traditionnelle-armenienne": "2026-12-06T15:37:45.132Z",
         "culture:sharakan-joyau-du-chant-liturgique-armenien": "2026-12-13T15:39:49.949Z",
         "culture:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T10:51:06.736Z"
-      },
-      "failed": {
-        "culture:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": {
-          "uncertain": true,
-          "last": "2026-12-03T12:00:25.260Z",
-          "error": "telegram : fetch failed"
-        }
       }
     },
     "telegram-org": {
@@ -675,16 +667,8 @@
         "culture:zorats-karer-et-les-megalithes-de-karahunj": "2026-12-02T07:04:16.011Z",
         "culture:yeghiche-tcharents-grande-voix-de-la-poesie-armenienne-moderne": "2026-12-03T11:59:53.467Z",
         "culture:alexandre-tamanian-et-la-conception-architecturale-d-erevan": "2026-12-04T14:56:53.637Z",
-        "culture:shvi-flute-pastorale-traditionnelle-armenienne": "2026-12-06T15:37:45.132Z",
         "culture:sharakan-joyau-du-chant-liturgique-armenien": "2026-12-13T15:39:49.949Z",
         "culture:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T10:51:06.736Z"
-      },
-      "failed": {
-        "culture:shvi-flute-pastorale-traditionnelle-armenienne": {
-          "uncertain": true,
-          "last": "2026-12-06T15:38:13.408Z",
-          "error": "telegram : fetch failed"
-        }
       }
     },
     "telegram-es": {
@@ -788,7 +772,6 @@
         "culture:hovhannes-toumanian-le-poete-national-armenien": "2026-11-22T13:43:05.113Z",
         "culture:forteresse-d-erebouni-et-la-fondation-d-erevan": "2026-11-23T16:40:59.571Z",
         "culture:moise-de-khorene-le-pere-de-l-historiographie-armenienne": "2026-11-24T21:48:00.628Z",
-        "culture:djivan-gasparyan-et-le-rayonnement-international-du-doudouk": "2026-11-25T16:43:46.710Z",
         "culture:william-saroyan-et-la-memoire-armenienne-en-litterature": "2026-11-26T13:35:33.791Z",
         "culture:arshile-gorky-pionnier-armeno-americain-de-l-expressionnisme-abstrait": "2026-11-27T19:13:49.719Z",
         "culture:arno-babadjanian-grand-compositeur-classique-et-populaire": "2026-11-28T23:32:15.285Z",
@@ -799,13 +782,6 @@
         "culture:shvi-flute-pastorale-traditionnelle-armenienne": "2026-12-06T15:37:45.132Z",
         "culture:sharakan-joyau-du-chant-liturgique-armenien": "2026-12-13T15:39:49.949Z",
         "culture:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T10:51:06.736Z"
-      },
-      "failed": {
-        "culture:djivan-gasparyan-et-le-rayonnement-international-du-doudouk": {
-          "uncertain": true,
-          "last": "2026-11-25T16:44:10.204Z",
-          "error": "telegram : fetch failed"
-        }
       }
     },
     "telegram-ru": {

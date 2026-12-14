@@ -190,14 +190,16 @@ test('iPhone : chaque station passe par l’élément nu, aucun AudioContext', a
   assert.ok(!isAppleMobile({ ua: DESKTOP }))
   const { engine, doc, contexts } = make({ ua: IPHONE })
   await engine.play()
-  for (const s of STATIONS.slice(1)) {
+  // Les hors antenne sont sautées par ⏭ : seules les jouables comptent.
+  const jouables = STATIONS.filter((s) => !s.offAir)
+  for (const s of jouables.slice(1)) {
     engine.next()
     await settle()
     assert.equal(engine.getState().stationId, s.id)
   }
   const [cors, plain] = doc.created
   assert.equal(cors.plays, 0, 'l’élément CORS ne joue jamais sur iPhone')
-  assert.equal(plain.plays, STATIONS.length)
+  assert.equal(plain.plays, jouables.length)
   assert.equal(contexts(), 0)
   assert.equal(engine.analyser(), null)
 })

@@ -76,7 +76,13 @@ jobs:
           git commit -m "Culture : brouillon « $TITLE »"
           git push -u origin "culture/$SLUG"
           gh label create traduire --color F28C28 --description "Traduire le français relu en en, hy et ru" 2>/dev/null || true
-          gh pr create --base main --head "culture/$SLUG" --title "Culture : $TITLE" --body-file "$RUNNER_TEMP/body.md"
+          # Sans PR, la branche doit repartir : le sujet, sans PR ouverte, est
+          # retiré chaque nuit, et son push serait refusé (« fetch first ») pour
+          # toujours — une semaine sans brouillon, du 7 au 13 déc. 2026.
+          if ! gh pr create --base main --head "culture/$SLUG" --title "Culture : $TITLE" --body-file "$RUNNER_TEMP/body.md"; then
+            git push origin --delete "culture/$SLUG" || true
+            exit 1
+          fi
           if node scripts/culture-check.mjs "$SLUG" > "$RUNNER_TEMP/check.txt"; then state=success; else state=failure; fi
           cat "$RUNNER_TEMP/check.txt"
           gh api "repos/$GITHUB_REPOSITORY/statuses/$(git rev-parse HEAD)" \
