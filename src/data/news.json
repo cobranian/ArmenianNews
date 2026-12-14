@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-14T05:45:53.111Z",
+  "generatedAt": "2026-12-14T06:23:34.774Z",
   "courrier": [
     {
       "sectionKey": "actualite",
       "articles": [
+        {
+          "title": "Nikol Pachinian est arrivé à Miami pour participer au sommet du G20",
+          "url": "https://courrier.am/nikol-pachinian-est-arrive-miami-pour-participer-au-sommet-du-g20",
+          "date": null,
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/images_1.jpg.avif?itok=wNE6F-K-",
+          "rubric": "politique"
+        },
         {
           "title": "Pashinyan évoque un possible référendum sur l’adhésion de l’Arménie à l’UE",
           "url": "https://courrier.am/pashinyan-evoque-un-possible-referendum-sur-ladhesion-de-larmenie-lue",
@@ -65,13 +72,6 @@
           "url": "https://courrier.am/larmenie-prevoit-de-reprendre-seule-la-surveillance-de-ses-frontieres-avec-la-turquie-et-liran",
           "date": "2026-11-30T19:14:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/frontiere_armenie_turquie_13.jpg.avif?itok=eyIms_Co",
-          "rubric": "politique"
-        },
-        {
-          "title": "L’Arménie et les Émirats arabes unis prévoient un accord sur l’échange d’expériences gouvernementales en 2027",
-          "url": "https://courrier.am/larmenie-et-les-emirats-arabes-unis-prevoient-un-accord-sur-lechange-dexperiences-gouvernementales",
-          "date": "2026-11-27T06:00:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/Screenshot_1_10.png.avif?itok=0v8hIPX7",
           "rubric": "politique"
         }
       ]
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
-          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
-          "date": "2026-12-11T13:50:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
-        },
-        {
           "title": "Le dram arménien atteint un niveau historique face à l’euro",
           "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
           "date": "2026-12-11T05:39:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
+        },
+        {
+          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
+          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
+          "date": "2026-12-11T13:50:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -317,17 +317,17 @@
           "rubric": "culture"
         },
         {
-          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
-          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
-          "rubric": "monde"
-        },
-        {
           "title": "Cinq films français pour changer notre regard sur la biodiversité",
           "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
+          "rubric": "monde"
+        },
+        {
+          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
+          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
           "rubric": "monde"
         },
         {
@@ -1075,6 +1075,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "TRIPP-ի ռիսկերը, ռուսական ազդեցությունն ու եվրաինտեգրման հեռանկարը՝ Ստոկհոլմի ուշադրության կենտրոնում",
+            "url": "https://hy.armradio.am/archives/776524",
+            "date": "2026-12-14T05:45:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/Stokholm1.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "ԿԸՀ-ն հրապարակել է 4 համայքներում ՏԻՄ ընտրությունների արդյունքները",
             "url": "https://hy.armradio.am/archives/776534",
             "date": "2026-12-14T04:54:37.000Z",
@@ -1135,13 +1142,6 @@
             "url": "https://hy.armradio.am/archives/776207",
             "date": "2026-12-11T14:19:01.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/10/MHM0166980-768x502.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Քայլ դեպի Եվրոպա․ արդարադատությունից մինչև մարդու իրավունքներ ու ազատ ընտրություններ",
-            "url": "https://hy.armradio.am/archives/776214",
-            "date": "2026-12-11T14:06:10.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/01/Armenia-EU-flags.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -3844,6 +3844,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+            "url": "https://armenpress.am/en/article/1268214",
+            "date": "2026-12-14T06:09:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/FLM4EEnsa9Sj28l80k6Q48jS1EddX31JxAlMxAv8.webp"
+          },
+          {
             "title": "China earthquake death toll rises to at least 61",
             "url": "https://armenpress.am/en/article/1268212",
             "date": "2026-12-14T05:30:00.000Z",
@@ -3896,12 +3902,6 @@
             "url": "https://armenpress.am/en/article/1268043",
             "date": "2026-12-11T06:09:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/kRRzpEcUJD1xh4xQl5ZxTFleKRjnWn1PaCGXqm9I.webp"
-          },
-          {
-            "title": "Von der Leyen rules out third term, says it’s time to move on",
-            "url": "https://armenpress.am/en/article/1268035",
-            "date": "2026-12-11T05:15:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/61mXtf8QoheWKRnqo5T6lcWRoqi5YQFRUutvB4pP.webp"
           }
         ]
       },
@@ -4321,6 +4321,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Թրամփը չի բացառել նոր հարձակումն Իրանի վրա և սպառնացել է վետո կիրառել հարվածները սահմանափակող օրինագծի նկատմամբ",
+            "url": "https://armenpress.am/hy/article/1268214",
+            "date": "2026-12-14T06:04:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/FLM4EEnsa9Sj28l80k6Q48jS1EddX31JxAlMxAv8.webp"
+          },
+          {
             "title": "Չինաստանում երկրաշարժի զոհերի թիվը գերազանցել է 60-ը",
             "url": "https://armenpress.am/hy/article/1268212",
             "date": "2026-12-14T05:27:01.000Z",
@@ -4373,12 +4379,6 @@
             "url": "https://armenpress.am/hy/article/1268179",
             "date": "2026-12-12T10:38:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/12/3bBA7ZmlPIueUjPi0s1qFH0iqrzgK9LcGunkYyRD.webp"
-          },
-          {
-            "title": "Հնդկաստանն ու Կանադան ավարտել են առևտրային համաձայնագրի շուրջ աշխատանքները",
-            "url": "https://armenpress.am/hy/article/1268174",
-            "date": "2026-12-12T08:48:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/12/fhkdPvzZHOkwpX75JLEBiavAnipm2u2Uq4hlyg3m.webp"
           }
         ]
       },
@@ -4668,6 +4668,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Известны предварительные результаты выборов в органы местного самоуправления, прошедшие в 4 общинах Армении",
+            "url": "https://armenpress.am/ru/article/1268213",
+            "date": "2026-12-14T05:36:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/UNvHXZRBrXqAYToefVn1snA1j8RBdU0rVKvw6bH2.webp"
+          },
+          {
             "title": "Никол Пашинян прибыл с рабочим визитом в США",
             "url": "https://armenpress.am/ru/article/1268209",
             "date": "2026-12-14T05:01:00.000Z",
@@ -4720,12 +4726,6 @@
             "url": "https://armenpress.am/ru/article/1268198",
             "date": "2026-12-13T07:02:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/13/k4RdzrEe5SLXaQ48bY1eokC2sVZ5SOTA16sN9fNR.webp"
-          },
-          {
-            "title": "«Одно правительство, одна команда»: в Ереване прошел однодневный семинар по повышению квалификации",
-            "url": "https://armenpress.am/ru/article/1268192",
-            "date": "2026-12-12T13:54:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/12/mEtcjZ52ZjSEqbwUBdVDvxd15Va3kerpOFSdPv2W.webp"
           }
         ]
       },
@@ -4798,6 +4798,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Трамп не исключил нового наступления на Иран и пригрозил наложить вето на законопроект, ограничивающий нанесение ударов",
+            "url": "https://armenpress.am/ru/article/1268214",
+            "date": "2026-12-14T06:09:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/FLM4EEnsa9Sj28l80k6Q48jS1EddX31JxAlMxAv8.webp"
+          },
+          {
             "title": "В результате землетрясения в Китае погибли 39 человек",
             "url": "https://armenpress.am/ru/article/1268210",
             "date": "2026-12-14T05:10:00.000Z",
@@ -4850,12 +4856,6 @@
             "url": "https://armenpress.am/ru/article/1268165",
             "date": "2026-12-12T08:02:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/12/9k8WPpVJx1df1mGOp1G7TdeUNYtPpnl1yBzxX6pj.webp"
-          },
-          {
-            "title": "Страны ЕАЭС заявили о готовности к запуску общего рынка электроэнергии",
-            "url": "https://armenpress.am/ru/article/1268122",
-            "date": "2026-12-11T12:53:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/pGLRoN8EqINr5jBEGKBbkrGtCx3ZpbOEjeJGhNut.webp"
           }
         ]
       },
@@ -5618,13 +5618,6 @@
         "label": "Top Stories",
         "articles": [
           {
-            "title": "ARF Western U.S. Declares Zareh Sinanyan Persona Non Grata",
-            "url": "https://asbarez.com/arf-western-u-s-declares-zareh-sinanyan-persona-non-grata/",
-            "date": "2026-12-12T19:15:00.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/07/02105915/ARFWUS-576x375-1.jpg",
-            "rubric": "diaspora"
-          },
-          {
             "title": "Moscow Presses Yerevan for ‘Details’ on Referendum and Questions TRIPP Project",
             "url": "https://asbarez.com/moscow-presses-yerevan-for-details-on-referendum-and-questions-tripp-project/",
             "date": "2026-12-11T20:33:00.000Z",
@@ -5686,6 +5679,13 @@
             "date": "2026-12-10T20:45:50.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/05/14150045/DavidBabayanincourt.jpg",
             "rubric": "societe"
+          },
+          {
+            "title": "ANC-International Publishes Two Policy Papers on Armenia’s Draft Constitution and TRIPP Agreements",
+            "url": "https://asbarez.com/anc-international-publishes-two-policy-papers-on-armenias-draft-constitution-and-tripp-agreements/",
+            "date": "2026-12-10T20:43:45.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/10124156/20261210-ConstitutionBrief-cover1.png",
+            "rubric": "politique"
           }
         ]
       },
@@ -10453,6 +10453,24 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "Armenia’s Pashinyan arrives in US on working visit",
+            "url": "https://news.am/en/news/1081126",
+            "date": "2026-12-14T04:11:00.000Z",
+            "image": "https://news.am/storage/media/26/12/14/BvYNH2fqUgMMy3f3.webp"
+          },
+          {
+            "title": "Armenia-Greece defense consultations held in Athens",
+            "url": "https://news.am/en/news/1081045",
+            "date": "2026-12-13T12:18:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/6mzMOjDMNLUChRf3.webp"
+          },
+          {
+            "title": "Armenia PM leaves for US to attend G20 summit",
+            "url": "https://news.am/en/news/1080972",
+            "date": "2026-12-13T04:30:00.000Z",
+            "image": "https://news.am/storage/media/26/12/09/ceZfW4g7pqi5d3oW.webp"
+          },
+          {
             "title": "Israel's new PM will be much better with the outside world, Trump says",
             "url": "https://news.am/en/news/1080777",
             "date": "2026-12-11T14:27:00.000Z",
@@ -10493,24 +10511,6 @@
             "url": "https://news.am/en/news/1080686",
             "date": "2026-12-11T10:46:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/zAlqCMWRUA1k3evH.webp"
-          },
-          {
-            "title": "PM Pashinyan: Peace between Armenia, Azerbaijan opens new chapter in South Caucasus history",
-            "url": "https://news.am/en/news/1080680",
-            "date": "2026-12-11T10:15:00.000Z",
-            "image": "https://news.am/storage/media/26/12/09/ceZfW4g7pqi5d3oW.webp"
-          },
-          {
-            "title": "China president to attend G20 summit in US",
-            "url": "https://news.am/en/news/1080660",
-            "date": "2026-12-11T09:14:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/GkpDdak5xmB5l2DL.webp"
-          },
-          {
-            "title": "Deputy FM: Russia ready to help normalize Azerbaijan-Armenia relations",
-            "url": "https://news.am/en/news/1080653",
-            "date": "2026-12-11T08:15:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/iLQXaFf4350Up2Dz.webp"
           }
         ]
       },
@@ -10585,6 +10585,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "English Premier League: Arteta enters top 10 managers by number of wins",
+            "url": "https://sport.news.am/eng/news/170880/",
+            "date": "2026-12-14T06:31:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170880.jpg"
+          },
+          {
+            "title": "Bundesliga: Matchday 13 results and standings",
+            "url": "https://sport.news.am/eng/news/170889/",
+            "date": "2026-12-14T06:05:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170889.jpg"
+          },
+          {
             "title": "BBC: Harry Kane named Sports Personality of the Year",
             "url": "https://sport.news.am/eng/news/170886/",
             "date": "2026-12-14T05:32:00.000Z",
@@ -10631,18 +10643,6 @@
             "url": "https://sport.news.am/eng/news/170848/",
             "date": "2026-12-11T19:06:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170848.jpg"
-          },
-          {
-            "title": "Spertsyan enters the top 10 most valuable players in the Saudi League",
-            "url": "https://sport.news.am/eng/news/170849/",
-            "date": "2026-12-11T17:32:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170849.jpg"
-          },
-          {
-            "title": "FIFA has cancelled The Best FIFA Football Awards ceremony in Dubai",
-            "url": "https://sport.news.am/eng/news/170842/",
-            "date": "2026-12-11T12:40:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170842.jpg"
           }
         ]
       },
@@ -10650,6 +10650,12 @@
         "categoryKey": "economics",
         "label": "Economics",
         "articles": [
+          {
+            "title": "Turkish company receives order to transport 1,000 tons of cargo by rail to Armenia",
+            "url": "https://news.am/en/news/1081076",
+            "date": "2026-12-13T14:53:00.000Z",
+            "image": "https://news.am/storage/media/26/12/13/TGEaAiVCsglxxoXy.webp"
+          },
           {
             "title": "Single electricity market to operate in Eurasian Economic Union starting from January 1",
             "url": "https://news.am/en/news/1080761",
@@ -10703,12 +10709,6 @@
             "url": "https://news.am/en/news/1080535",
             "date": "2026-12-10T15:45:00.000Z",
             "image": "https://news.am/storage/media/26/12/10/uQqEFZvgCOKUE92S.webp"
-          },
-          {
-            "title": "Armenia premier: EAEU must remain space of equal opportunities",
-            "url": "https://news.am/en/news/1080531",
-            "date": "2026-12-10T15:10:00.000Z",
-            "image": "https://news.am/storage/media/26/12/10/JD2JduRfhxzsdnB5.webp"
           }
         ]
       },
@@ -10716,6 +10716,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "Earned $300K on OnlyFans but revealed she hasn't had sex in 15 years: 'Baywatch' star's candid confession",
+            "url": "https://style.news.am/eng/news/117600/",
+            "date": "2026-12-14T06:30:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117600.jpg"
+          },
           {
             "title": "Heir to an Oil Empire, Collector of Mistresses and Rolls-Royces, and His Father’s Enemy: The Life of Europe’s Greatest Playboy, Nubar Gulbenkian",
             "url": "https://style.news.am/eng/news/117592/",
@@ -10769,12 +10775,6 @@
             "url": "https://style.news.am/eng/news/117582/",
             "date": "2026-12-12T10:28:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117582.jpg"
-          },
-          {
-            "title": "Cher Withdraws Bid for Conservatorship Over Son: 50-Year-Old Elijah Blue Allman Remains in Psychiatric Hospital",
-            "url": "https://style.news.am/eng/news/117581/",
-            "date": "2026-12-12T09:52:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117581.jpg"
           }
         ]
       },
@@ -11115,6 +11115,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Թրամփը հույս ունի, որ Սաուդյան Արաբիան շուտով կմիանա «Աբրահամի համաձայնագրերին»",
+            "url": "https://news.am/hy/news/1081134",
+            "date": "2026-12-14T05:56:00.000Z",
+            "image": "https://news.am/storage/media/26/12/08/3y1D04DXFOEJWbni.webp"
+          },
+          {
             "title": "FT. ԵՄ առաջնորդները մտադիր են Մայամիում G20-ի գագաթնաժողովում խուսափել Թրամփի հետ առճակատումից",
             "url": "https://news.am/hy/news/1081120",
             "date": "2026-12-14T04:48:00.000Z",
@@ -11167,12 +11173,6 @@
             "url": "https://news.am/hy/news/1081112",
             "date": "2026-12-13T19:50:58.000Z",
             "image": "https://news.am/storage/media/26/12/13/0nflN6dWitFJk5SK.webp"
-          },
-          {
-            "title": "TOI. Իսրայելի վարչապետը պատրաստվում է Մար-ա-Լագոյում հանդիպել Թրամփի հետ",
-            "url": "https://news.am/hy/news/1081106",
-            "date": "2026-12-13T19:05:43.000Z",
-            "image": "https://news.am/storage/media/26/12/13/lyPnVY3MXlr0VgUv.webp"
           }
         ]
       },
@@ -11247,6 +11247,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Պրեմիեր լիգա․ Արտետան ամենաշատ հաղթանակներ ունեցող մարզիչների տասնյակում է",
+            "url": "https://sport.news.am/arm/news/170880/",
+            "date": "2026-12-14T06:31:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170880.jpg"
+          },
+          {
+            "title": "Բունդեսլիգա․ 13-րդ տուրի արդյունքներն ու մրցաշարային դրությունը",
+            "url": "https://sport.news.am/arm/news/170889/",
+            "date": "2026-12-14T06:05:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170889.jpg"
+          },
+          {
             "title": "BBC. Հարի Քեյնը՝ տարվա մարզիկ",
             "url": "https://sport.news.am/arm/news/170886/",
             "date": "2026-12-14T05:32:00.000Z",
@@ -11293,18 +11305,6 @@
             "url": "https://sport.news.am/arm/news/170878/",
             "date": "2026-12-13T16:10:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170878.jpg"
-          },
-          {
-            "title": "«Նոան» հաղթեց «Գանձասարին» (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/170877/",
-            "date": "2026-12-13T16:01:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170877.jpg"
-          },
-          {
-            "title": "Լաուտարո Մարտինեսի դուբլը «Ինտերին» փրկեց պարտությունից (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/170876/",
-            "date": "2026-12-13T15:57:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170876.jpg"
           }
         ]
       },
@@ -11379,6 +11379,12 @@
         "label": "NEWS.am Style",
         "articles": [
           {
+            "title": "Նա OnlyFans-ում վաստակել է 300,000 դոլար, բայց խոստովանել է, որ 15 տարի սեքսով չի զբաղվել. «Baywatch» ֆիլմի աստղի խոստովանությունը",
+            "url": "https://style.news.am/arm/news/117600/",
+            "date": "2026-12-14T06:30:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117600.jpg"
+          },
+          {
             "title": "ԴԵԿՏԵՄԲԵՐԻ 14-Ի ՁԵՐ ՌՈՄԱՆՏԻԿ ՀՈՐՈՍԿՈՊԸ",
             "url": "https://style.news.am/arm/news/117599/",
             "date": "2026-12-14T05:00:00.000Z",
@@ -11431,12 +11437,6 @@
             "url": "https://style.news.am/arm/news/117591/",
             "date": "2026-12-13T05:00:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117591.jpg"
-          },
-          {
-            "title": "116 տարի՝ առանց ծխախոտի և ալկոհոլի․ մոլորակի ամենատարեց բնակչուհին բացահայտել է երկարակեցության իր գաղտնիքները",
-            "url": "https://style.news.am/arm/news/117588/",
-            "date": "2026-12-12T15:18:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117588.jpg"
           }
         ]
       },
@@ -11577,6 +11577,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Երկու անչափահաս թքել են Երուսաղեմի հայկական թաղամասի Սուրբ Հակոբյանց վանքի ուղղությամբ",
+            "url": "https://news.am/hy/news/1081132",
+            "date": "2026-12-14T05:41:47.000Z",
+            "image": "https://news.am/storage/media/26/12/14/fNnyaFvfraoNksTK.webp"
+          },
+          {
             "title": "Ստամբուլում ոստիկանությունը ձերբակալել է մզկիթում պարի տեսանյութ նկարահանած չորս դեռահասի",
             "url": "https://news.am/hy/news/1081122",
             "date": "2026-12-14T05:19:00.000Z",
@@ -11629,12 +11635,6 @@
             "url": "https://news.am/hy/news/1081061",
             "date": "2026-12-13T13:05:15.000Z",
             "image": "https://news.am/storage/media/26/12/13/6hjI16ODeTwJmLM8.webp"
-          },
-          {
-            "title": "Իրանի ԻՀՊԿ-ն հայտնել է, որ Հորմուզի նեղուցում երեք լցանավ պայթել է ծովային ականների վրա",
-            "url": "https://news.am/hy/news/1081058",
-            "date": "2026-12-13T12:55:11.000Z",
-            "image": "https://news.am/storage/media/26/11/04/wR1JddtTircbOfY4.webp"
           }
         ]
       },
@@ -11777,6 +11777,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Золотой Трамп, гольф-клюшки с его именем и ужин в Мар-а-Лаго: как американский президент превратил саммит G20 в демонстрацию роскоши",
+            "url": "https://news.am/ru/news/1081136",
+            "date": "2026-12-14T06:20:00.000Z",
+            "image": "https://news.am/storage/media/26/12/14/zipx4ZqrFv3kCuIn.webp"
+          },
+          {
             "title": "Трамп надеется, что Саудовская Аравия скоро присоединится к «Соглашениям Авраама»",
             "url": "https://news.am/ru/news/1081134",
             "date": "2026-12-14T05:56:00.000Z",
@@ -11829,12 +11835,6 @@
             "url": "https://news.am/ru/news/1081116",
             "date": "2026-12-13T20:17:39.000Z",
             "image": "https://news.am/storage/media/26/12/14/T9Ic2efFb8JCxCiY.webp"
-          },
-          {
-            "title": "Ованнес Акопян поздравил блок «Строитель»",
-            "url": "https://news.am/ru/news/1081112",
-            "date": "2026-12-13T19:50:58.000Z",
-            "image": "https://news.am/storage/media/26/12/13/0nflN6dWitFJk5SK.webp"
           }
         ]
       },
@@ -11909,6 +11909,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Премьер-лига: Артета вошел в топ-10 тренеров по количеству побед",
+            "url": "https://sport.news.am/rus/news/170880/",
+            "date": "2026-12-14T06:31:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170880.jpg"
+          },
+          {
+            "title": "Бундеслига։ Результаты 13-го тура и турнирное положение",
+            "url": "https://sport.news.am/rus/news/170889/",
+            "date": "2026-12-14T06:05:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170889.jpg"
+          },
+          {
             "title": "BBC: Харри Кейн признан спортсменом года",
             "url": "https://sport.news.am/rus/news/170886/",
             "date": "2026-12-14T05:32:00.000Z",
@@ -11955,18 +11967,6 @@
             "url": "https://sport.news.am/rus/news/170875/",
             "date": "2026-12-13T15:00:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170875.jpg"
-          },
-          {
-            "title": "Уверенная победа «Пюника» (видео)",
-            "url": "https://sport.news.am/rus/news/170874/",
-            "date": "2026-12-13T13:54:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170874.jpg"
-          },
-          {
-            "title": "«Лацио» оказался сильнее «Ромы» (видео)",
-            "url": "https://sport.news.am/rus/news/170873/",
-            "date": "2026-12-13T13:30:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170873.jpg"
           }
         ]
       },
@@ -11974,6 +11974,12 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "Золотой Трамп, гольф-клюшки с его именем и ужин в Мар-а-Лаго: как американский президент превратил саммит G20 в демонстрацию роскоши",
+            "url": "https://news.am/ru/news/1081136",
+            "date": "2026-12-14T06:20:00.000Z",
+            "image": "https://news.am/storage/media/26/12/14/zipx4ZqrFv3kCuIn.webp"
+          },
           {
             "title": "В Кремле назвали главные темы саммита G20 в Майами",
             "url": "https://news.am/ru/news/1081117",
@@ -12027,12 +12033,6 @@
             "url": "https://news.am/ru/news/1080979",
             "date": "2026-12-13T06:04:00.000Z",
             "image": "https://news.am/storage/media/26/11/03/hqV2UHE50Vb0Wd1z.webp"
-          },
-          {
-            "title": "Азербайджанский SOCAR и американский Apollo подписали соглашение о финансировании НПЗ в Сумгаите на $8 млрд.",
-            "url": "https://news.am/ru/news/1080961",
-            "date": "2026-12-12T20:12:51.000Z",
-            "image": "https://news.am/storage/media/26/12/13/s6uHOOmECOiUw4mM.webp"
           }
         ]
       },
@@ -12040,6 +12040,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "Заработала $300 тысяч на OnlyFans, но призналась, что 15 лет не занималась сексом: откровение звезды «Спасателей Малибу»",
+            "url": "https://style.news.am/rus/news/117600/",
+            "date": "2026-12-14T06:30:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117600.jpg"
+          },
           {
             "title": "ВАШ РОМАНТИЧЕСКИЙ ГОРОСКОП НА 14 ДЕКАБРЯ",
             "url": "https://style.news.am/rus/news/117599/",
@@ -12093,12 +12099,6 @@
             "url": "https://style.news.am/rus/news/117587/",
             "date": "2026-12-12T14:29:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117587.jpg"
-          },
-          {
-            "title": "Амаль Клуни повторила культовый образ Жаклин Кеннеди для встречи с Папой Римским",
-            "url": "https://style.news.am/rus/news/117586/",
-            "date": "2026-12-12T13:11:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117586.jpg"
           }
         ]
       },
@@ -12173,6 +12173,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "CellMet: чрезмерные физические нагрузки ускоряют старение нескольких органов",
+            "url": "https://med.news.am/ru/news/43369",
+            "date": "2026-12-14T06:21:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/13/vepMINb1r3VGslUO.webp"
+          },
+          {
             "title": "Профессора с мировым именем в Армении: конференция AENT 2026 соберёт ведущих специалистов",
             "url": "https://med.news.am/ru/news/43367",
             "date": "2026-12-14T05:30:00.000Z",
@@ -12225,12 +12231,6 @@
             "url": "https://med.news.am/ru/news/43360",
             "date": "2026-12-13T08:43:00.000Z",
             "image": "https://med.news.am/static/news/b/2024/04/35879.jpg"
-          },
-          {
-            "title": "Учёные разработали мини-мРНК, которая может упростить создание персонализированных вакцин от рака",
-            "url": "https://med.news.am/ru/news/43359",
-            "date": "2026-12-13T06:37:00.000Z",
-            "image": "https://med.news.am/static/news/b/2024/08/36719.jpg"
           }
         ]
       },

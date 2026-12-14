@@ -36,7 +36,7 @@
     "lastCallAt": "2026-12-14T05:33:21.085Z"
   },
   "https://armenpress.am/en/article/1268209": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/en/article/1268209",
     "lang": "en",
@@ -45,7 +45,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/14/jUmz9xSo8SPqzxPV5a618wLbjxaXqPkJgelgLqLE.webp",
     "rubric": "armenie",
     "date": "2026-12-14T04:57:00.000Z",
-    "checkedAt": "2026-12-14T05:57:04.224Z"
+    "checkedAt": "2026-12-14T06:35:12.760Z"
   },
   "https://armenpress.am/en/article/1268210": {
     "attempts": 1,
@@ -100,6 +100,24 @@
     "checkedAt": "2026-12-14T05:57:04.224Z",
     "hash": "043fb838c40f",
     "lastCallAt": "2026-12-14T05:57:04.224Z"
+  },
+  "https://armenpress.am/en/article/1268214": {
+    "attempts": 1,
+    "resumes": {
+      "en": "US President Donald Trump said he may veto the National Defense Authorization Act if it includes restrictions on funding for military action against Iran. The bill authorizes $1.15 trillion in military spending. House Democrats introduced an amendment barring funds for military force in or against Iran without congressional authorization. Trump made the comments at his Doral golf club while meeting Saudi Arabia's defense minister before the G20 summit. He claimed the US suffered 18 fatalities in three to four weeks of fighting in Iran and stated Iran is severely weakened economically and militarily.",
+      "de": "US-Präsident Donald Trump sagte, er könnte das National Defense Authorization Act vetoieren, falls es Einschränkungen für die Finanzierung militärischer Aktionen gegen Iran enthält. Der Gesetzesentwurf genehmigt 1,15 Billionen Dollar für Militärausgaben. Demokraten im Repräsentantenhaus brachten einen Änderungsantrag ein, der Gelder für militärische Gewalt in oder gegen Iran ohne Kongressautorisierung verbietet. Trump äußerte sich in seinem Doral Golfclub bei einem Treffen mit Saudi-Arabiens Verteidigungsminister vor dem G20-Gipfel. Er behauptete, die USA hätten in drei bis vier Wochen Kämpfen im Iran 18 Todesopfer erlitten und der Iran sei wirtschaftlich und militärisch stark geschwächt.",
+      "it": "Il presidente degli Stati Uniti Donald Trump ha dichiarato che potrebbe porre il veto al National Defense Authorization Act se includerà restrizioni sui fondi per azioni militari contro l'Iran. La legge autorizza 1.150 miliardi di dollari in spese militari. I democratici alla Camera hanno presentato un emendamento che vieterebbe fondi per l'uso della forza militare in o contro l'Iran senza autorizzazione del Congresso. Trump ha parlato al suo golf club di Doral incontrando il ministro della difesa saudita prima del vertice G20. Ha affermato che gli USA hanno subito 18 morti in tre-quattro settimane di combattimenti in Iran e che l'Iran è ora gravemente indebolito economicamente e militarmente."
+    },
+    "url": "https://armenpress.am/en/article/1268214",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/14/FLM4EEnsa9Sj28l80k6Q48jS1EddX31JxAlMxAv8.webp",
+    "rubric": "monde",
+    "date": "2026-12-14T06:09:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "58fe31444da5",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
   },
   "https://armenpress.am/es/article/1268207": {
     "attempts": 1,
@@ -214,6 +232,22 @@
     "hash": "653d69a13be2",
     "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
+  "https://armenpress.am/hy/article/1268214": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ նախագահ Դոնալդ Թրամփը Մեծ քսանյակի գագաթնաժողովից առաջ հայտարարել է, որ վետո կդնի ազգային պաշտպանության օրինագծի վրա, եթե դրանում ներառվեն Իրանի դեմ ռազմական գործողությունների սահմանափակումներ։ Նա չբացառել է Իրանի դեմ նոր հարձակում՝ ասելով, որ հնարավոր է անցնել հարձակման և վերջ դնել սա։ Թրամփը նշել է, որ Իրանն այժմ տնտեսապես և ռազմապես թուլացած վիճակում է, իսկ Իսրայելի հետագա գործողությունները Իսրայելի որոշելիքն են։"
+    },
+    "url": "https://armenpress.am/hy/article/1268214",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Թրամփը չի բացառել նոր հարձակումն Իրանի վրա և սպառնացել է վետո կիրառել հարվածները սահմանափակող օրինագծի նկատմամբ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/14/FLM4EEnsa9Sj28l80k6Q48jS1EddX31JxAlMxAv8.webp",
+    "rubric": "monde",
+    "date": "2026-12-14T06:04:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "433ae66cb61b",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
   "https://armenpress.am/ru/article/1268207": {
     "attempts": 1,
     "resumes": {
@@ -261,6 +295,39 @@
     "checkedAt": "2026-12-14T05:33:21.085Z",
     "hash": "6bf14e9e46ec",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
+  },
+  "https://armenpress.am/ru/article/1268213": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "ЦИК Армении подвела предварительные итоги выборов в общинах Абовян, Наири, Нор-Ачн Котайкской области и Масис Араратской области. В Нор-Ачн (17 участков, 11 959 голосов) лидирует партия «Вместе во имя общины» мэра Гагика Матевосяна с 55,89%. В Наири (19 участков, 12 737 голосов) блок «Солидарность» мэра Норайра Саргсяна набрал 68%. В Абовяне (42 участка, 22 959 голосов) партия «Предприниматель» мэра Эдуарда Бабаяна получила 72,27%. В Масисе (44 участка, 36 785 голосов) оппозиционный блок «Строитель» победил с 68,81%."
+    },
+    "url": "https://armenpress.am/ru/article/1268213",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Известны предварительные результаты выборов в органы местного самоуправления, прошедшие в 4 общинах Армении",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/14/UNvHXZRBrXqAYToefVn1snA1j8RBdU0rVKvw6bH2.webp",
+    "rubric": "armenie",
+    "date": "2026-12-14T05:36:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "e6a85d046a56",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://armenpress.am/ru/article/1268214": {
+    "attempts": 2,
+    "resumes": {
+      "ru": "Президент США Дональд Трамп перед саммитом G20 заявил журналистам, что наложит вето на законопроект об обороне, если документ ограничит полномочия по нанесению ударов по Ирану. Он не исключил возможности нового наступления, подчеркнув, что Соединенные Штаты близки к завершению войны. Трамп также сообщил, что за три-четыре недели серьезных боевых действий у США погибли 18 человек, а Иран сейчас крайне ослаблен. На вопрос о том, продолжит ли Израиль наносить удары по Ирану, президент ответил, что это решение должен принять сам Израиль."
+    },
+    "url": "https://armenpress.am/ru/article/1268214",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Трамп не исключил нового наступления на Иран и пригрозил наложить вето на законопроект, ограничивающий нанесение ударов",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/14/FLM4EEnsa9Sj28l80k6Q48jS1EddX31JxAlMxAv8.webp",
+    "rubric": "monde",
+    "date": "2026-12-14T06:09:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "19522dda1cc3",
+    "lastCallAt": "2026-12-14T06:35:12.760Z",
+    "geminiAt": "2026-12-14T06:35:12.760Z"
   },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
     "attempts": 1,
@@ -712,6 +779,24 @@
     "hash": "db3fe7ccadd6",
     "lastCallAt": "2026-12-07T08:31:26.858Z"
   },
+  "https://courrier.am/nikol-pachinian-est-arrive-miami-pour-participer-au-sommet-du-g20": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le Premier ministre arménien Nikol Pachinian est arrivé à Miami pour une visite de travail du 13 au 16 décembre. Il participe au sommet du G20 les 14 et 15 décembre sur invitation de Donald Trump. Il est accompagné d'une délégation de treize personnes, dont Ararat Mirzoyan et Alen Simonyan. Une rencontre avec les dirigeants de l'Azerbaïdjan, de l'Ouzbékistan et du Kazakhstan est prévue le 15 décembre pour signer une déclaration sur la paix régionale.",
+      "de": "Der armenische Premierminister Nikol Pachinian ist für einen Arbeitsbesuch vom 13. bis 16. Dezember in Miami eingetroffen. Er nimmt auf Einladung von Donald Trump am G20-Gipfel am 14. und 15. Dezember teil. Begleitet wird er von einer 13-köpfigen Delegation, darunter Außenminister Ararat Mirzoyan. Am 15. Dezember ist ein Treffen mit den Führern Aserbaidschans, Usbekistans und Kasachstans zur Unterzeichnung einer regionalen Friedenserkärung geplant.",
+      "it": "Il Primo Ministro armeno Nikol Pachinian è arrivato a Miami per una visita di lavoro dal 13 al 16 dicembre. Parteciperà al vertice del G20 il 14 e 15 dicembre su invito di Donald Trump. Guida una delegazione di tredici persone, inclusi Ararat Mirzoyan e Alen Simonyan. Il 15 dicembre è previsto un incontro con i leader di Azerbaigian, Uzbekistan e Kazakhstan per firmare una dichiarazione sulla pace regionale."
+    },
+    "url": "https://courrier.am/nikol-pachinian-est-arrive-miami-pour-participer-au-sommet-du-g20",
+    "lang": "fr",
+    "source": "courrier",
+    "title": "Nikol Pachinian est arrivé à Miami pour participer au sommet du G20",
+    "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/images_1.jpg.avif?itok=wNE6F-K-",
+    "rubric": "politique",
+    "date": null,
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "b0bad26a9c16",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
   "https://courrier.am/pashinyan-poutine-les-relations-avec-la-russie-constituent-un-axe-strategique-pour-larmenie": {
     "attempts": 1,
     "resumes": {
@@ -903,6 +988,22 @@
     "hash": "472a532cc0c1",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
   },
+  "https://hy.armradio.am/archives/776524": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Շվեդիայի միջազգային հարաբերությունների ինստիտուտի (SIPRI) Արևելյան Եվրոպայի ուսումնասիրությունների Ստոկհոլմյան կենտրոնը (SCEEUS) ակտիվորեն ուսումնասիրում է Հարավային Կովկասի հարցերը։ Վերլուծաբան Յակոբ Հեդենսկոգը նշեց, որ տարածաշրջանը կարևոր է ԵՄ ընդլայնման, Վրաստանի թեկնածուի կարգավիճակի և ռուսական ագրեսիայի դեմ Հայաստանի դիմակայունության տեսանկյունից։ Նա հավելեց, որ Ուկրաինայի դեմ պատերազմը և հիբրիդային պատերազմը անհետևանքներ կունենան Ռուսաստանի ազդեցության վրա, դյուրին դարձնելով եվրոպական ինտեգրման ճանապարհը Հայաստանի և Վրաստանի համար։ Հեդենսկոգը TRIPP-ի գործարկման դեպքում տեսնում է ինչպես տնտեսական-էներգետիկ ինտեգրման հնարավորություն, այնպես էլ ռիսկ, որ Ադրբեջանը կարող է շահագրգռված չլինել Հայաստանի հետ սահմանը բացելու, քանի որ կունենա հնարավորություն շրջանցել այն։ Ստոկհոլմյան կենտրոնում հույս ունեն, որ խաղաղության համաձայնագիրը կստորագրվի և սահմանները կբացվեն։"
+    },
+    "url": "https://hy.armradio.am/archives/776524",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "TRIPP-ի ռիսկերը, ռուսական ազդեցությունն ու եվրաինտեգրման հեռանկարը՝ Ստոկհոլմի ուշադրության կենտրոնում",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/Stokholm1.jpg",
+    "rubric": "politique",
+    "date": "2026-12-14T05:45:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "94d735f1054d",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
   "https://hy.armradio.am/archives/776534": {
     "attempts": 1,
     "resumes": {
@@ -1016,6 +1117,38 @@
     "hash": "c0a8daea25a3",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
   },
+  "https://med.news.am/ru/news/43369": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Международная группа ученых опубликовала в журнале Cell Metabolism результаты исследования на мышах, показавшего, что чрезмерные физические нагрузки ускоряют биологическое старение нескольких органов. В течение 12 недель животных заставляли бегать на дорожке: тренировки по 15–45 минут замедляли старение, а 75-минутные — повышали уровень маркеров p16 и p21 в сердце, легких, печени, почках и коже, а также снижали плотность коллагена на 26%. Ученые связали это с закислением мышечных клеток, запускающим выработку белка EPDR1, который через кровь влияет на фибробласты и старение тканей. По оценкам авторов, нагрузка мышей соответствует 11–15 часам спорта в неделю у человека, однако для подтверждения механизма нужны клинические исследования."
+    },
+    "url": "https://med.news.am/ru/news/43369",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "CellMet: чрезмерные физические нагрузки ускоряют старение нескольких органов",
+    "image": "https://med.news.am/storage/media/26/12/13/vepMINb1r3VGslUO.webp",
+    "rubric": "societe",
+    "date": "2026-12-14T06:21:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "caa62fa1d95d",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://news.am/en/news/1081126": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Prime Minister Nikol Pashinyan arrived in Miami, US, on December 13 for a working visit lasting until December 16. He announced the arrival on Facebook, stating he leads a 13-member government delegation including Foreign Minister Ararat Mirzoyan and Security Council Secretary Alen Simonyan. Pashinyan will participate in the G20 summit in Miami on Monday and Tuesday at the invitation of US President Donald Trump. Trump is also scheduled to host leaders of Armenia, Azerbaijan, Uzbekistan, and Kazakhstan on Tuesday to sign a multilateral agreement for peace and prosperity in Central Asia and the South Caucasus."
+    },
+    "url": "https://news.am/en/news/1081126",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Armenia’s Pashinyan arrives in US on working visit",
+    "image": "https://news.am/storage/media/26/12/14/BvYNH2fqUgMMy3f3.webp",
+    "rubric": "politique",
+    "date": "2026-12-14T04:11:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "1969336dca4e",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
   "https://news.am/hy/news/1081118": {
     "attempts": 2,
     "resumes": {
@@ -1112,6 +1245,38 @@
     "checkedAt": "2026-12-14T04:42:46.667Z",
     "hash": "22cd22300537",
     "lastCallAt": "2026-12-14T04:42:46.667Z"
+  },
+  "https://news.am/hy/news/1081132": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբերի 12-ի երեկոյան, Երուսաղեմի հայկական թաղամասում՝ Սուրբ Հակոբյանց վանքի ուղղությամբ, երկու իսրայելցի անչափահաս թքել են։ Միջադեպի վկայի՝ ռաբբի Բինյամին Կլոգերը, RFDC կազմակերպության կամավորն է։ Համայնքի ներկայացուցիչ Վարդան Գինդոյանը հարցրել է անչափահասներին՝ արդյոք հասկանում են իրենց արարքի քրեական բնույթը, ինչի պատասխանով նրանք ասել են. «Մեզ համար միևնույն է»։ Երրորդ անչափահասը՝ Magen David Adom-ի կամավորն, պահանջել է Գինդոյանին հեռանալ երկրի։ Գինդոյանը կանչել է ոստիկանություն, որը հարցեր է տվել անչափահասներին և հանձնարարել դադարեցնել նկարահանումը և ներկայացնել պաշտոնական բողոք։"
+    },
+    "url": "https://news.am/hy/news/1081132",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Երկու անչափահաս թքել են Երուսաղեմի հայկական թաղամասի Սուրբ Հակոբյանց վանքի ուղղությամբ",
+    "image": "https://news.am/storage/media/26/12/14/fNnyaFvfraoNksTK.webp",
+    "rubric": "societe",
+    "date": "2026-12-14T05:41:47.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "db9b00b3bcd4",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://news.am/hy/news/1081134": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ նախագահ Դոնալդ Թրամփը հույս է հայտնել, որ Սաուդյան Արաբիան շուտով կմիանա «Աբրահամի համաձայնագրերին» և կկարգավորի Իսրայելի հետ հարաբերությունները։ Նա այս հայտարարությունը արել է Մայամիում G20 գագաթնաժողովի շրջանակում Սաուդյան Արաբիայի պաշտպանության նախարար Խալիդ բեն Սալմանի հետ հանդիպումից առաջ։ Թրամփի հատուկ բանագնաց Ջարեդ Քուշները համաձայնագրերը համարել է հաջողված, նշելով, որ շատ երկրներ կցանկանան միանալ, իսկ Գազայում պատերազմն ավարտելը կարևոր է։ 2020 թվականին կնքված համաձայնագրերը նախատեսում են Իսրայելի և Բահրեյնի, ԱՄԷ-ի ու Մարոկկոյի միջև դիվանագիտական հարաբերությունների հաստատում։"
+    },
+    "url": "https://news.am/hy/news/1081134",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփը հույս ունի, որ Սաուդյան Արաբիան շուտով կմիանա «Աբրահամի համաձայնագրերին»",
+    "image": "https://news.am/storage/media/26/12/08/3y1D04DXFOEJWbni.webp",
+    "rubric": "politique",
+    "date": "2026-12-14T05:56:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "6293671cd1e7",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
   },
   "https://news.am/ru/news/1081118": {
     "attempts": 1,
@@ -1241,6 +1406,38 @@
     "hash": "eb587774a808",
     "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
+  "https://news.am/ru/news/1081136": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Саммит G20 пройдет в Флориде на гольф-курорте Trump National Doral и в резиденции Мар-а-Лаго. Участников ждут 4,6-метровая золотая статуя Трампа и подарки — наборы гольф-клюшек с его именем. Белый дом не ожидает крупных дипломатических прорывов по Украине, Ирану или торговле. Владимир Путин подключится по видеосвязи, а Владимира Зеленского не пригласили, так как Украина не входит в G20. Также отказали в участии президенту ЮАР Сирилу Рамафосе и руководителям ВБ и МВФ. Трамп проведет встречи с Си Цзиньпином, Эрдоганом и Моди, а также отдельное мероприятие с лидерами Армении, Азербайджана, Узбекистана и Казахстана."
+    },
+    "url": "https://news.am/ru/news/1081136",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Золотой Трамп, гольф-клюшки с его именем и ужин в Мар-а-Лаго: как американский президент превратил саммит G20 в демонстрацию роскоши",
+    "image": "https://news.am/storage/media/26/12/14/zipx4ZqrFv3kCuIn.webp",
+    "rubric": "politique",
+    "date": "2026-12-14T06:20:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "5623771f0db4",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://sport.news.am/arm/news/170880/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Անգլիայի չեմպիոն «Արսենալի» գլխավոր մարզիչ Միկել Արտետան 159-րդ հաղթանակը է տարվել թիմի հետ և Պրեմիեր լիգայի պատմության մեջ ամենաշատ հաղթանակներ ունեցող մարզիչների տասնյակում է մտել։ 15-րդ տուրում «Արսենալը» տուն բազայում 4:1 հաշվով հաղթել է «Բորնմուտին»։ Ռեկորդակիր «Մանչեսթեր Յունայթեդի» նախկին մարզիչ Ալեքս Ֆերգյուսոնն է 528 հաղթանակներով։"
+    },
+    "url": "https://sport.news.am/arm/news/170880/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Պրեմիեր լիգա․ Արտետան ամենաշատ հաղթանակներ ունեցող մարզիչների տասնյակում է",
+    "image": "https://sport.news.am/static/news/b/2026/12/170880.jpg",
+    "rubric": "sports",
+    "date": "2026-12-14T06:31:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "9ef134e0c634",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
   "https://sport.news.am/arm/news/170886/": {
     "attempts": 1,
     "resumes": {
@@ -1273,6 +1470,38 @@
     "hash": "94a44b9ae695",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
   },
+  "https://sport.news.am/arm/news/170889/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Գերմանիայի Բունդեսլիգայի 13-րդ տուրը ավարտվել է։ Դորտմունդի «Բորուսիան» 30 միավորով է առաջնորդում մրցաշարային աղյուսակը։ «Բորուսիա Մյոնխենգլադբախ» և «Այնտրախտ Ֆրանկֆուրտ» թիմերը խաղացան 2:2 հաշվով։ Տեքստում նշված է, որ «Բավարիան» պարտվել է «Հոֆենհայմին», իսկ Դորտմունդի «Բորուսիան» հաղթել է «Աուգսբուրգին»։"
+    },
+    "url": "https://sport.news.am/arm/news/170889/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բունդեսլիգա․ 13-րդ տուրի արդյունքներն ու մրցաշարային դրությունը",
+    "image": "https://sport.news.am/static/news/b/2026/12/170889.jpg",
+    "rubric": "sports",
+    "date": "2026-12-14T06:05:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "610845a5782b",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://sport.news.am/eng/news/170880/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Arsenal manager Mikel Arteta entered the Premier League's top ten managers by wins after a 4-1 victory over Bournemouth in the 15th round on December 14. The league's press office confirmed Arteta now has 159 wins, placing him tenth on the all-time list. Sir Alex Ferguson leads the ranking with 528 wins, followed by Arsene Wenger with 476 and David Moyes with 294."
+    },
+    "url": "https://sport.news.am/eng/news/170880/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "English Premier League: Arteta enters top 10 managers by number of wins",
+    "image": "https://sport.news.am/static/news/b/2026/12/170880.jpg",
+    "rubric": "sports",
+    "date": "2026-12-14T06:31:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "0320f2a43d66",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
   "https://sport.news.am/eng/news/170886/": {
     "attempts": 1,
     "resumes": {
@@ -1288,6 +1517,38 @@
     "checkedAt": "2026-12-14T05:57:04.224Z",
     "hash": "272700dab216",
     "lastCallAt": "2026-12-14T05:57:04.224Z"
+  },
+  "https://sport.news.am/eng/news/170889/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The 13th round of the German Bundesliga concluded on December 14. Borussia Dortmund leads the standings with 30 points. In a match played during the round, Borussia Mönchengladbach drew 2:2 with Eintracht."
+    },
+    "url": "https://sport.news.am/eng/news/170889/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Bundesliga: Matchday 13 results and standings",
+    "image": "https://sport.news.am/static/news/b/2026/12/170889.jpg",
+    "rubric": "sports",
+    "date": "2026-12-14T06:05:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "91ad05c2262b",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://sport.news.am/rus/news/170880/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Главный тренер лондонского «Арсенала» Микель Артета вошел в топ-10 тренеров Премьер-лиги по количеству побед после успеха над «Борнмутом» (4:1) в 15-м туре. На его счету 159 побед, что позволило ему занять 10-е место в рейтинге. Лидером списка остается сэр Алекс Фергюсон с 528 победами, вторым — Арсен Венгер (476), третьим — Дэвид Мойес (294)."
+    },
+    "url": "https://sport.news.am/rus/news/170880/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Премьер-лига: Артета вошел в топ-10 тренеров по количеству побед",
+    "image": "https://sport.news.am/static/news/b/2026/12/170880.jpg",
+    "rubric": "sports",
+    "date": "2026-12-14T06:31:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "54d987f47990",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
   },
   "https://sport.news.am/rus/news/170886/": {
     "attempts": 1,
@@ -1305,6 +1566,22 @@
     "hash": "11859bdb306e",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
   },
+  "https://sport.news.am/rus/news/170889/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Завершился 13-й тур немецкой Бундеслиги. «Боруссия Дортмунд» обыграла «Аугсбург» со счетом 4:2. Матч «Боруссия Менхенгладбах» — «Айнтрахт» завершился вничью 2:2. «Бавария» проиграла «Хоффенхайму» 1:3. Дортмундская «Боруссия» возглавляет турнирную таблицу с 30 очками."
+    },
+    "url": "https://sport.news.am/rus/news/170889/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Бундеслига։ Результаты 13-го тура и турнирное положение",
+    "image": "https://sport.news.am/static/news/b/2026/12/170889.jpg",
+    "rubric": "sports",
+    "date": "2026-12-14T06:05:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "a57371290c93",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
   "https://style.news.am/arm/news/117599/": {
     "attempts": 1,
     "resumes": {
@@ -1321,6 +1598,38 @@
     "hash": "8b99665b34ba",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
   },
+  "https://style.news.am/arm/news/117600/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "57-ամյա ամերիկացի դերասանուհի Էրիկա Էլենիակը, հայտնի «Baywatch» սերիալով, Fox News Digital-ին տված հարցազրույցում խոստովանել է, որ 15 տարի սեռական հարաբերություն չի ունեցել։ Դերասանուհին ասել է, որ դստեր հոր՝ Ռոշ Դեյգլի հետ բաժանումից հետո որոշել է միայնակ մեծացնել դստերը՝ Ինդիանային, և ամբողջությամբ կորցրել է նոր հարաբերությունների ցանկությունը։ Օգոստոսին միանալու հետո OnlyFans-ի միջոցով երեք ամսում է վաստակել մոտ 300,000 դոլար, ինչը օգնել է լուծել լուրջ ֆինանսական դժվարությունները և վերականգնել ինքնավստահությունը։"
+    },
+    "url": "https://style.news.am/arm/news/117600/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Նա OnlyFans-ում վաստակել է 300,000 դոլար, բայց խոստովանել է, որ 15 տարի սեքսով չի զբաղվել. «Baywatch» ֆիլմի աստղի խոստովանությունը",
+    "image": "https://style.news.am/static/news/b/2026/12/117600.jpg",
+    "rubric": "culture",
+    "date": "2026-12-14T06:30:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "7c1f0abe1065",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://style.news.am/eng/news/117600/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "American actress Erika Eleniak, 57, known for her role in 'Baywatch,' revealed she has not had sex in 15 years. She stated she earned $300,000 on OnlyFans but remains celibate. Eleniak explained she is waiting for the right person and a meaningful connection before becoming intimate again."
+    },
+    "url": "https://style.news.am/eng/news/117600/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Earned $300K on OnlyFans but revealed she hasn't had sex in 15 years: 'Baywatch' star's candid confession",
+    "image": "https://style.news.am/static/news/b/2026/12/117600.jpg",
+    "rubric": "culture",
+    "date": "2026-12-14T06:30:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "48eecebd4904",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
   "https://style.news.am/rus/news/117599/": {
     "attempts": 1,
     "resumes": {
@@ -1336,5 +1645,21 @@
     "checkedAt": "2026-12-14T05:33:21.085Z",
     "hash": "f1f648872a30",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
+  },
+  "https://style.news.am/rus/news/117600/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Статья представляет собой подборку новостей о знаменитостях. Амаль Клуни в черном ансамбле Gucci встретилась с Папой Римским Львом XIV в Ватикане вместе с мужем Джорджем Клуни. Дениз Ричардс заявила, что после развода с Аароном Файперсом ищет отношения без обязательств. Леди Гага озвучит персонажа и примет участие в motion capture для игры The Witcher 4, выход которой запланирован на 2028 год. Илон Маск и Эшли Сент-Клэр спорят об опеке над сыном Ромулусом в Верховном суде Манхэттена. Квентин Тарантино раскритиковал современных голливудских актеров за отсутствие жизненного опыта. Шер отозвала ходатайство об опеке над имуществом 50-летнего сына Элайджи Блу Оллмана. Серену Уильямс и Алексиса Оганяна судят за $50 тысяч из-за укуса собаки преподавательницы плавания их дочери во Флориде. Ким Кардашьян опровергла слухи о романе с Трэвисом Баркером, мужем сестры Кортни."
+    },
+    "url": "https://style.news.am/rus/news/117600/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Заработала $300 тысяч на OnlyFans, но призналась, что 15 лет не занималась сексом: откровение звезды «Спасателей Малибу»",
+    "image": "https://style.news.am/static/news/b/2026/12/117600.jpg",
+    "rubric": "culture",
+    "date": "2026-12-14T06:30:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "48bed2150bb1",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
   }
 }

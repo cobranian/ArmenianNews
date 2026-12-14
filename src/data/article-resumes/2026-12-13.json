@@ -523,7 +523,7 @@
     "lastCallAt": "2026-12-13T04:34:11.880Z"
   },
   "https://hy.armradio.am/archives/776429": {
-    "attempts": 26,
+    "attempts": 27,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/776429",
     "lang": "hy",
@@ -532,7 +532,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2025/04/Nikol-Pashinyan-1-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-13T05:28:36.000Z",
-    "checkedAt": "2026-12-14T05:57:04.224Z"
+    "checkedAt": "2026-12-14T06:35:12.760Z"
   },
   "https://hy.armradio.am/archives/776431": {
     "attempts": 1,
@@ -599,7 +599,7 @@
     "lastCallAt": "2026-12-13T08:33:06.114Z"
   },
   "https://hy.armradio.am/archives/776445": {
-    "attempts": 24,
+    "attempts": 25,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/776445",
     "lang": "hy",
@@ -608,7 +608,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/06/MHM0165066-768x512.jpg",
     "rubric": "societe",
     "date": "2026-12-13T08:01:27.000Z",
-    "checkedAt": "2026-12-14T05:57:04.224Z"
+    "checkedAt": "2026-12-14T06:35:12.760Z"
   },
   "https://hy.armradio.am/archives/776448": {
     "attempts": 1,
@@ -803,7 +803,7 @@
     "lastCallAt": "2026-12-13T18:39:25.126Z"
   },
   "https://hy.armradio.am/archives/776499": {
-    "attempts": 12,
+    "attempts": 13,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/776499",
     "lang": "hy",
@@ -812,7 +812,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ZvgezkqyvQTzpqUq-768x512.webp",
     "rubric": "societe",
     "date": "2026-12-13T17:43:23.000Z",
-    "checkedAt": "2026-12-14T05:57:04.224Z"
+    "checkedAt": "2026-12-14T06:35:12.760Z"
   },
   "https://med.news.am/en/news/43358": {
     "attempts": 1,
@@ -1230,6 +1230,54 @@
     "checkedAt": "2026-12-13T18:39:25.126Z",
     "hash": "cf685b1f6fe4",
     "lastCallAt": "2026-12-13T18:39:25.126Z"
+  },
+  "https://news.am/en/news/1080972": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Prime Minister Nikol Pashinyan of Armenia will be in the US on a working visit from December 13-15. At the invitation of US President Donald Trump, he will participate in the Group of Twenty (G20) summit in Miami. Pashinyan is also scheduled to meet with international colleagues as part of the visit."
+    },
+    "url": "https://news.am/en/news/1080972",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Armenia PM leaves for US to attend G20 summit",
+    "image": "https://news.am/storage/media/26/12/09/ceZfW4g7pqi5d3oW.webp",
+    "rubric": "politique",
+    "date": "2026-12-13T04:30:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "41c145d88936",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://news.am/en/news/1081045": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Bilateral defense consultations between Armenia and Greece were held in Athens, the Armenian Ministry of Defense reported. The talks covered bilateral cooperation, regional security, and Armed Forces reforms. Officials expressed satisfaction with 2026 cooperation outcomes, noting programs have become long-term. Levon Ayvazyan and Brigadier General Christos Spyropoulos signed the 2027 bilateral cooperation program including dozens of events in both countries."
+    },
+    "url": "https://news.am/en/news/1081045",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Armenia-Greece defense consultations held in Athens",
+    "image": "https://news.am/storage/media/26/12/13/6mzMOjDMNLUChRf3.webp",
+    "rubric": "politique",
+    "date": "2026-12-13T12:18:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "124a43c5de2a",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
+  },
+  "https://news.am/en/news/1081076": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Turkish logistics company Pasifik Eurasia has received an order to transport 1,000 tons of export cargo by rail from Turkey to Armenia. The company stated that technical matters for rail transportation between the two countries have been resolved following bilateral negotiations. This development opens a new transport route and market for Pasifik Eurasia, which aims to expand its activities and increase cargo volumes. The order information was disclosed on Turkey’s capital market platform, KAP."
+    },
+    "url": "https://news.am/en/news/1081076",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Turkish company receives order to transport 1,000 tons of cargo by rail to Armenia",
+    "image": "https://news.am/storage/media/26/12/13/TGEaAiVCsglxxoXy.webp",
+    "rubric": "economie",
+    "date": "2026-12-13T14:53:00.000Z",
+    "checkedAt": "2026-12-14T06:35:12.760Z",
+    "hash": "362462e3d610",
+    "lastCallAt": "2026-12-14T06:35:12.760Z"
   },
   "https://news.am/hy/news/1080971": {
     "attempts": 1,
