@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import {
   fetchWikipedia, fetchTopicWikipedia, fetchWikidataFacts, fetchEntity, resolveTitles, fetchCommonsCandidates, downloadImage, wikidataTime, stripHtml, WIKI_UA, hseTitle, fetchHse, fetchHseSource, wikitextToText, translationOverlap,
 } from '../scripts/lib/culture-sources.mjs'
+import { isStale } from '../scripts/lib/culture-short-credits.mjs'
 
 // Un faux fetch qui route par hôte/paramètre et note les appels.
 function router(routes) {
@@ -112,6 +113,21 @@ test('fetchCommonsCandidates : un fichier NOMMÉ (P18) passe dès 500 px, la rec
   ])
   const c = await fetchCommonsCandidates({ files: ['Portrait.jpg', 'Minuscule.jpg'], search: 'Tamanian' }, impl)
   assert.deepEqual(c.map((x) => x.file), ['File:Portrait.jpg'])
+})
+
+// Anania de Shirak, 14 déc. 2026 : un fichier renommé sur Commons répond sous
+// son ANCIEN titre, avec l'adresse du nouveau. Gardé tel quel, il passait pour
+// une image remplacée à la main (isStale) à chaque publication, qui se
+// suspendait sans fin.
+test('fetchCommonsCandidates : un fichier renommé sur Commons prend son nom actuel, sans doublon', async () => {
+  const renamed = ii('File:Ancien nom.jpg')
+  renamed.imageinfo[0].descriptionurl = 'https://commons.wikimedia.org/wiki/File:Busto_%C5%9Cirakaci.jpg'
+  const { impl } = router([[(u) => u.searchParams.get('prop') === 'imageinfo', { query: { pages: [renamed, ii('File:B.jpg'), ii('File:Busto Ŝirakaci.jpg')] } }]])
+  const seul = await fetchCommonsCandidates({ files: ['File:Ancien nom.jpg'], limit: 1 }, impl)
+  assert.equal(seul[0].file, 'File:Busto Ŝirakaci.jpg')
+  assert.equal(isStale(seul[0]), false)
+  const tous = await fetchCommonsCandidates({ files: ['File:Ancien nom.jpg', 'File:B.jpg', 'File:Busto Ŝirakaci.jpg'], limit: 5 }, impl)
+  assert.deepEqual(tous.map((c) => c.file), ['File:Busto Ŝirakaci.jpg', 'File:B.jpg'])
 })
 
 test('stripHtml décode les entités courantes', () => {

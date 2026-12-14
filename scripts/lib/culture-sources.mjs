@@ -285,6 +285,12 @@ const MIN_WIDTH = 800
 const MIN_NAMED_WIDTH = 500
 const MIME = /^image\/(jpeg|png|webp)$/
 
+// Un fichier RENOMMÉ sur Commons répond sous le titre demandé (l'ancien), mais
+// avec l'adresse du nouveau : le nom retenu est celui de l'adresse, sans quoi
+// isStale (culture-short-credits.mjs) y verrait à jamais une image remplacée à
+// la main, et la publication se suspendrait à chaque passage.
+const commonsFile = (url, title) => (url?.includes('/wiki/File:') ? decodeURIComponent(url.split('/wiki/').pop()).replace(/_/g, ' ') : title)
+
 // `max` : le plafond de titres envoyés à Commons (50 au plus par requête).
 // `minWidth` : largeur minimale (800 par défaut ; un portrait, montré plus petit, se contente de moins).
 export async function fetchCommonsCandidates({ files = [], search = '', limit = 3, max = 15, minWidth = MIN_WIDTH } = {}, fetchImpl = fetch) {
@@ -313,8 +319,8 @@ export async function fetchCommonsCandidates({ files = [], search = '', limit = 
     .map((p) => {
       const i = p.imageinfo?.[0]
       const m = i?.extmetadata ?? {}
-      return {
-        file: p.title,
+      const c = {
+        file: commonsFile(i?.descriptionurl, p.title),
         thumbUrl: i?.thumburl ?? i?.url,
         width: i?.width,
         height: i?.height,
@@ -326,9 +332,13 @@ export async function fetchCommonsCandidates({ files = [], search = '', limit = 
         licenseUrl: m.LicenseUrl?.value ?? null,
         commonsUrl: i?.descriptionurl,
       }
+      return { c, asked: p.title }
     })
-    .filter((c) => c.thumbUrl && c.commonsUrl && c.author && isFreeLicense(c.license) && MIME.test(c.mime ?? '') && c.width >= (named.has(c.file) ? Math.min(minWidth, MIN_NAMED_WIDTH) : minWidth))
-    .sort((a, b) => (rank.get(a.file) ?? 99) - (rank.get(b.file) ?? 99))
+    .filter(({ c, asked }) => c.thumbUrl && c.commonsUrl && c.author && isFreeLicense(c.license) && MIME.test(c.mime ?? '') && c.width >= (named.has(asked) ? Math.min(minWidth, MIN_NAMED_WIDTH) : minWidth))
+    .sort((a, b) => (rank.get(a.asked) ?? 99) - (rank.get(b.asked) ?? 99))
+    // L'ancien et le nouveau nom demandés ensemble : une seule image.
+    .map(({ c }) => c)
+    .filter((c, n, all) => all.findIndex((x) => x.file === c.file) === n)
     .slice(0, limit)
 }
 
