@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:23:37.041Z",
+  "generatedAt": "2026-12-14T05:45:53.111Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -92,16 +92,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Elsa.jpg.avif?itok=5cue4Rqx"
         },
         {
-          "title": "Faire converger les énergies pour relever les défis environnementaux",
-          "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
-          "date": "2026-12-08T15:58:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_3.png.avif?itok=_3B5MO9H"
-        },
-        {
           "title": "Anna, 9 ans au moment du séisme: «Ce jour-là, j’ai perdu mon enfance»",
           "url": "https://courrier.am/anna-9-ans-au-moment-du-seisme-ce-jour-la-jai-perdu-mon-enfance",
           "date": "2026-12-08T15:58:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261204_073204467.RAW-01.COVER_.jpg.avif?itok=_4X8tx-j"
+        },
+        {
+          "title": "Faire converger les énergies pour relever les défis environnementaux",
+          "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
+          "date": "2026-12-08T15:58:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_3.png.avif?itok=_3B5MO9H"
         },
         {
           "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-11T05:39:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-11T05:39:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -3714,6 +3714,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Preliminary results of local elections announced in four Armenian communities",
+            "url": "https://armenpress.am/en/article/1268213",
+            "date": "2026-12-14T05:38:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/UNvHXZRBrXqAYToefVn1snA1j8RBdU0rVKvw6bH2.webp"
+          },
+          {
             "title": "Pashinyan arrives in Miami for G20 summit",
             "url": "https://armenpress.am/en/article/1268209",
             "date": "2026-12-14T04:57:00.000Z",
@@ -3766,12 +3772,6 @@
             "url": "https://armenpress.am/en/article/1268181",
             "date": "2026-12-12T11:46:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/12/ONEdfpKGHtCEpLAphF705HnohnOj52zvLkZAFkej.webp"
-          },
-          {
-            "title": "Erdoğan seeks to discuss route through Armenia with Trump: Bloomberg",
-            "url": "https://armenpress.am/en/article/1268180",
-            "date": "2026-12-12T11:33:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/12/FQi4FUb69RhsD0d9a1LlSsX90Yujo5WnqiLjuek8.webp"
           }
         ]
       },
@@ -3844,6 +3844,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "China earthquake death toll rises to at least 61",
+            "url": "https://armenpress.am/en/article/1268212",
+            "date": "2026-12-14T05:30:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/ttPrPY1DXWBy52HzPDynvKiUPesssF2bkZslyJb4.webp"
+          },
+          {
             "title": "Powerful earthquake kills 39 in northwestern China",
             "url": "https://armenpress.am/en/article/1268210",
             "date": "2026-12-14T05:03:00.000Z",
@@ -3896,12 +3902,6 @@
             "url": "https://armenpress.am/en/article/1268035",
             "date": "2026-12-11T05:15:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/61mXtf8QoheWKRnqo5T6lcWRoqi5YQFRUutvB4pP.webp"
-          },
-          {
-            "title": "Trump congratulates Israel's new PM Eisenkot",
-            "url": "https://armenpress.am/en/article/1268034",
-            "date": "2026-12-11T05:03:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/11/q3OkFLq7dnp8q2A9BxYcSeDE8B2k2A64t5bJkCgL.webp"
           }
         ]
       },
@@ -4191,6 +4191,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Հայտնի են Հայաստանի 4 համայնքում կայացած ՏԻՄ ընտրությունների նախնական արդյունքները",
+            "url": "https://armenpress.am/hy/article/1268213",
+            "date": "2026-12-14T05:28:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/UNvHXZRBrXqAYToefVn1snA1j8RBdU0rVKvw6bH2.webp"
+          },
+          {
             "title": "Նիկոլ Փաշինյանն աշխատանքային այցով ժամանել է ԱՄՆ",
             "url": "https://armenpress.am/hy/article/1268209",
             "date": "2026-12-14T04:50:00.000Z",
@@ -4243,12 +4249,6 @@
             "url": "https://armenpress.am/hy/article/1268199",
             "date": "2026-12-13T06:53:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/13/NNunaMqzVU9qyC6HiaisLSLTbXgyuzvr9fY2SN2s.webp"
-          },
-          {
-            "title": "Վարչապետն աշխատանքային այցով մեկնել է ԱՄՆ",
-            "url": "https://armenpress.am/hy/article/1268198",
-            "date": "2026-12-13T06:41:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/13/k4RdzrEe5SLXaQ48bY1eokC2sVZ5SOTA16sN9fNR.webp"
           }
         ]
       },
@@ -4321,6 +4321,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Չինաստանում երկրաշարժի զոհերի թիվը գերազանցել է 60-ը",
+            "url": "https://armenpress.am/hy/article/1268212",
+            "date": "2026-12-14T05:27:01.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/ttPrPY1DXWBy52HzPDynvKiUPesssF2bkZslyJb4.webp"
+          },
+          {
             "title": "Ռուբիոն և Տոկաևը քննարկել են ռազմավարական գործընկերությունն ընդլայնելու հեռանկարները",
             "url": "https://armenpress.am/hy/article/1268211",
             "date": "2026-12-14T05:21:55.000Z",
@@ -4373,12 +4379,6 @@
             "url": "https://armenpress.am/hy/article/1268174",
             "date": "2026-12-12T08:48:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/12/fhkdPvzZHOkwpX75JLEBiavAnipm2u2Uq4hlyg3m.webp"
-          },
-          {
-            "title": "ԱՄՆ-ի Մեմֆիս քաղաքում տեղի ունեցած հրաձգության հետևանքով երկու մարդ է զոհվել",
-            "url": "https://armenpress.am/hy/article/1268168",
-            "date": "2026-12-12T08:02:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/12/9PiWxLwWfE0G3hkAKpSpQ9JU9yCnauMvfhLxVCZq.webp"
           }
         ]
       },
@@ -6839,13 +6839,6 @@
             "rubric": "societe"
           },
           {
-            "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
-            "url": "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/",
-            "date": "2026-12-12T03:00:00.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan.jpg",
-            "rubric": "diaspora"
-          },
-          {
             "title": "Ալիեւը կը խուսափի զանգուածային սպանութիւններու պատասխանատուութենէն՝ Սպիտակ տան մէջ շողոքորթելով Թրամփը.",
             "url": "https://www.oragark.com/hy/aliyev-evades-responsibility-for-mass-murder-by-flattering-trump-in-the-white-house-harut-sassounian/",
             "date": "2026-12-12T03:00:00.000Z",
@@ -6872,6 +6865,13 @@
             "date": "2026-12-12T03:00:00.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-kazakhstan-withdraws-draft-on-suspending-the-eaeu-treaty-for-armenia-768x403.png",
             "rubric": "politique"
+          },
+          {
+            "title": "ԱՄՆ դիւանագիտական պատմութեան մէջ ամենասկանդալային գործիչներից մէկը․ Նարինէ Մկրտչեան",
+            "url": "https://www.oragark.com/hy/one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan/",
+            "date": "2026-12-12T03:00:00.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-one-of-the-most-scandalous-figures-in-us-diplomatic-history-narine-mkrtchyan.jpg",
+            "rubric": "diaspora"
           },
           {
             "title": "Հրանդ Տինքի վերջին հարցազրոյցը. իր սպանութեան 20րդ տարելիցի առթիւ",
@@ -10585,6 +10585,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "BBC: Harry Kane named Sports Personality of the Year",
+            "url": "https://sport.news.am/eng/news/170886/",
+            "date": "2026-12-14T05:32:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170886.jpg"
+          },
+          {
             "title": "Real Madrid thrash Osasuna (video)",
             "url": "https://sport.news.am/eng/news/170887/",
             "date": "2026-12-13T21:54:00.000Z",
@@ -10637,12 +10643,6 @@
             "url": "https://sport.news.am/eng/news/170842/",
             "date": "2026-12-11T12:40:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170842.jpg"
-          },
-          {
-            "title": "Denis Nevedrov: I’m confident that we will also beat Hungary and advance to the next round",
-            "url": "https://sport.news.am/eng/news/170840/",
-            "date": "2026-12-11T11:07:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170840.jpg"
           }
         ]
       },
@@ -11777,6 +11777,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Трамп надеется, что Саудовская Аравия скоро присоединится к «Соглашениям Авраама»",
+            "url": "https://news.am/ru/news/1081134",
+            "date": "2026-12-14T05:56:00.000Z",
+            "image": "https://news.am/storage/media/26/12/08/3y1D04DXFOEJWbni.webp"
+          },
+          {
             "title": "FT: лидеры ЕС намерены избегать конфронтации с Трампом на саммите G20 в Майами",
             "url": "https://news.am/ru/news/1081120",
             "date": "2026-12-14T04:48:00.000Z",
@@ -11829,12 +11835,6 @@
             "url": "https://news.am/ru/news/1081112",
             "date": "2026-12-13T19:50:58.000Z",
             "image": "https://news.am/storage/media/26/12/13/0nflN6dWitFJk5SK.webp"
-          },
-          {
-            "title": "TOI: Премьер-министр Израиля готовится встретиться с Трампом в Мар-а-Лаго",
-            "url": "https://news.am/ru/news/1081106",
-            "date": "2026-12-13T19:05:43.000Z",
-            "image": "https://news.am/storage/media/26/12/13/lyPnVY3MXlr0VgUv.webp"
           }
         ]
       },
@@ -12239,6 +12239,12 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "Двое подростков плюнули в сторону монастыря Святого Иакова в Армянском квартале Иерусалима",
+            "url": "https://news.am/ru/news/1081132",
+            "date": "2026-12-14T05:41:47.000Z",
+            "image": "https://news.am/storage/media/26/12/14/fNnyaFvfraoNksTK.webp"
+          },
+          {
             "title": "В Стамбуле полицейские задержали 4 подростков, снявших видео с танцами в мечети",
             "url": "https://news.am/ru/news/1081122",
             "date": "2026-12-14T05:19:00.000Z",
@@ -12291,12 +12297,6 @@
             "url": "https://news.am/ru/news/1081061",
             "date": "2026-12-13T13:05:15.000Z",
             "image": "https://news.am/storage/media/26/12/13/6hjI16ODeTwJmLM8.webp"
-          },
-          {
-            "title": "КСИР Ирана заявил о подрыве трех нефтяных танкеров на морских минах в Ормузском проливе",
-            "url": "https://news.am/ru/news/1081058",
-            "date": "2026-12-13T12:55:11.000Z",
-            "image": "https://news.am/storage/media/26/11/04/wR1JddtTircbOfY4.webp"
           }
         ]
       },

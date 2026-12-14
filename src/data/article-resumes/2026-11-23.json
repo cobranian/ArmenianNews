@@ -446,7 +446,9 @@
   },
   "https://en.armradio.am/2026/11/23/pashinyan-discusses-eu-armenia-relations-visa-liberalization-and-tripp-with-eu-ambassadors/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "en": "Prime Minister Nikol Pashinyan met with EU member state ambassadors accredited to Armenia. They discussed Armenia-EU relations, including visa liberalization dialogue progress and economic diversification efforts. Pashinyan highlighted EU support for democratic reforms and mentioned the draft new Constitution. The meeting also covered peace opportunities with Azerbaijan, regional cooperation, and the launch of the TRIPP project's practical phase."
+    },
     "url": "https://en.armradio.am/2026/11/23/pashinyan-discusses-eu-armenia-relations-visa-liberalization-and-tripp-with-eu-ambassadors/",
     "lang": "en",
     "source": "armradio",
@@ -454,7 +456,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/11/71514_b-768x512.webp",
     "rubric": "economie",
     "date": "2026-11-23T18:29:00.000Z",
-    "checkedAt": "2026-11-30T03:32:08.229Z"
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "2678c5397f26",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://en.armradio.am/2026/11/23/two-rescued-brown-bears-returned-to-the-wild-in-armenia-fitted-with-satellite-tracking-collars/": {
     "attempts": 1,

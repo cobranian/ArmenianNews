@@ -60,7 +60,7 @@
     "checkedAt": "2026-11-29T14:29:50.124Z"
   },
   "https://armenianweekly.com/2026/11/24/pashinyan-shouldnt-resign-and-go-home-he-must-face-life-in-prison/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/11/24/pashinyan-shouldnt-resign-and-go-home-he-must-face-life-in-prison/",
     "lang": "en",
@@ -69,7 +69,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/11/71506-768x512.webp",
     "rubric": "opinion",
     "date": "2026-11-24T12:45:38.000Z",
-    "checkedAt": "2026-11-29T15:29:52.731Z"
+    "checkedAt": "2026-12-14T05:57:04.224Z"
   },
   "https://armenianweekly.com/2026/11/24/virginia-voskerichian-a-name-we-cannot-forget/": {
     "attempts": 1,
@@ -689,7 +689,9 @@
   },
   "https://en.armradio.am/2026/11/24/a-letter-from-the-future-a-musical-performance-by-sergey-smbatyans-music-for-future-foundation-in-support-of-unicef/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "en": "On November 20, World Children’s Day, the Music for Future Foundation led by conductor Sergey Smbatyan presented the musical performance “A Letter from the Future” in support of UNICEF. The event opened with remarks by Dr. Ghassan Khalil, UNICEF Representative in Armenia, who stressed every child’s right to be heard and participate in decisions affecting their lives. Young musicians from the foundation’s “Armenian Virtuosos” program performed works by Mendelssohn, Vivaldi, Bach, Popper, Brahms, Baghdasaryan, and Khachaturian. The concert marked the start of a new collaboration between the foundation and UNICEF to advance children’s rights."
+    },
     "url": "https://en.armradio.am/2026/11/24/a-letter-from-the-future-a-musical-performance-by-sergey-smbatyans-music-for-future-foundation-in-support-of-unicef/",
     "lang": "en",
     "source": "armradio",
@@ -697,7 +699,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/11/ABI_2424-1-768x512.jpg",
     "rubric": "culture",
     "date": "2026-11-24T10:36:48.000Z",
-    "checkedAt": "2026-11-30T01:31:26.796Z"
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "1e3829ccd7d2",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://en.armradio.am/2026/11/24/armenia-france-sign-memorandum-to-develop-cybersecurity-campus/": {
     "attempts": 1,
@@ -737,7 +741,9 @@
   },
   "https://en.armradio.am/2026/11/24/armenia-to-host-two-fiba-european-basketball-championships-in-2027-and-2028/": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "en": "FIBA Europe awarded Armenia hosting rights for the 2027 FIBA U16 Women's European Championship Division C and the 2028 FIBA U20 Women's European Championship Division B. The U16 tournament will run from July 6 to 11, 2027, and the U20 event from July 1 to 9, 2028. Yerevan will host European basketball championships for four consecutive years from 2025 to 2028. This summer, Armenia won the FIBA Men's European Championship Division C hosted in Yerevan."
+    },
     "url": "https://en.armradio.am/2026/11/24/armenia-to-host-two-fiba-european-basketball-championships-in-2027-and-2028/",
     "lang": "en",
     "source": "armradio",
@@ -745,7 +751,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/11/921349073_1481785887237047_5051049387199771830_n-768x384.jpg",
     "rubric": "sports",
     "date": "2026-11-24T09:51:24.000Z",
-    "checkedAt": "2026-11-30T01:31:26.796Z"
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "89125f970e86",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://en.armradio.am/2026/11/24/armenian-russian-deputy-pms-discuss-trade-economic-and-humanitarian-cooperation-in-moscow/": {
     "attempts": 1,
@@ -1190,8 +1198,10 @@
     "lastCallAt": "2026-11-29T14:29:50.124Z"
   },
   "https://www.norsevan.com/post/espectacular-kaiane-a-sala-llena": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "es": "El conjunto de danzas KAIANE de la Unión Cultural Armenia celebró su 66° aniversario el miércoles 4 de noviembre de 2026 en el Teatro El Nacional de Buenos Aires, con sala llena. La presentación incluyó repertorio de Khachatur Avetisyan, participación de la orquesta en vivo dirigida por Andrés Istephanian, y las invitadas Mary Ebekian y Valeria Cherekian en poesía y canto. La locución estuvo a cargo de Ivan Bisceglia Lomlomdjian y saludaron los directores artísticos Raffi Grigoryan, Carlos Agaya, Marcela Boyadjian y los del Juvenil. Asistieron autoridades como el Primado Monseñor Arén Shaheenian, la cónsul Ruzanna Azroyan, representantes diplomáticos de Rusia y Palestina, funcionarios porteños y dirigentes de instituciones armenias y colectividades."
+    },
     "url": "https://www.norsevan.com/post/espectacular-kaiane-a-sala-llena",
     "lang": "es",
     "source": "norsevan",
@@ -1199,12 +1209,12 @@
     "image": "https://static.wixstatic.com/media/5902e4_16efe3022b4943c3956986263a190f36~mv2.jpg",
     "rubric": "diaspora",
     "date": "2026-11-24T13:10:36.000Z",
-    "checkedAt": "2026-11-29T15:29:52.731Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
     "hash": "a1640978cd54",
-    "lastCallAt": "2026-11-29T15:29:52.731Z"
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://www.norsevan.com/post/lanzamiento-del-proyecto-tripp": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://www.norsevan.com/post/lanzamiento-del-proyecto-tripp",
     "lang": "es",
@@ -1213,9 +1223,9 @@
     "image": "https://static.wixstatic.com/media/5902e4_3b4ed7594b174b68a94057d490cd2119~mv2.webp",
     "rubric": "politique",
     "date": "2026-11-24T17:56:46.000Z",
-    "checkedAt": "2026-12-14T04:42:46.667Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
     "hash": "e9230ea24399",
-    "lastCallAt": "2026-12-14T04:42:46.667Z"
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://www.norsevan.com/post/repudian-al-primer-ministro-por-agredir-a-periodista": {
     "attempts": 1,
@@ -1234,8 +1244,10 @@
     "lastCallAt": "2026-11-29T14:29:50.124Z"
   },
   "https://www.norsevan.com/post/siguen-golpeando-a-los-ciudadanos-de-artsaj": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "es": "La Unión de Artsaj condenó la aclaración del 19 de noviembre de 2026 del Servicio de Migración y Ciudadanía de Armenia sobre consignar \"Azerbaiyán\" como lugar de nacimiento en pasaportes biométricos de desplazados de Nagorno-Karabaj. La entidad afirma que ni la OACI ni la ISO 3166 exigen esa designación, sino que responde a una decisión política y legal armenia modificable. Argumentan que Artsaj nunca fue parte de la Azerbaiyán independiente y que los nacidos antes de 1991 lo fueron en la URSS, mientras que los certificados posteriores registran Armenia o la República de Nagorno-Karabaj."
+    },
     "url": "https://www.norsevan.com/post/siguen-golpeando-a-los-ciudadanos-de-artsaj",
     "lang": "es",
     "source": "norsevan",
@@ -1243,9 +1255,9 @@
     "image": "https://static.wixstatic.com/media/5902e4_84db1735cb964122a02b3fe26986f6ae~mv2.jpg",
     "rubric": "societe",
     "date": "2026-11-24T13:20:26.000Z",
-    "checkedAt": "2026-11-29T15:29:52.731Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
     "hash": "3dc8c0d5e835",
-    "lastCallAt": "2026-11-29T15:29:52.731Z"
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://www.thecaliforniacourier.com/31790-2/": {
     "attempts": 1,

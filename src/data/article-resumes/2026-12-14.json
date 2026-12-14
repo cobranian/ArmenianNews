@@ -36,7 +36,7 @@
     "lastCallAt": "2026-12-14T05:33:21.085Z"
   },
   "https://armenpress.am/en/article/1268209": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/en/article/1268209",
     "lang": "en",
@@ -45,7 +45,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/14/jUmz9xSo8SPqzxPV5a618wLbjxaXqPkJgelgLqLE.webp",
     "rubric": "armenie",
     "date": "2026-12-14T04:57:00.000Z",
-    "checkedAt": "2026-12-14T05:33:21.085Z"
+    "checkedAt": "2026-12-14T05:57:04.224Z"
   },
   "https://armenpress.am/en/article/1268210": {
     "attempts": 1,
@@ -64,6 +64,42 @@
     "checkedAt": "2026-12-14T05:33:21.085Z",
     "hash": "8c48434e03b7",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
+  },
+  "https://armenpress.am/en/article/1268212": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A 5.8-magnitude earthquake struck Baiyin City in Gansu Province, northwestern China, at 5:13 a.m. local time on December 14. Chinese state broadcaster CCTV reported the death toll has risen to at least 61, with 121 injured. Earlier reports had cited 39 deaths and 88 injuries. A total of 6,380 homes have collapsed or been damaged, and search and rescue operations are ongoing.",
+      "de": "Ein Erdbeben der Stärke 5,8 erschütterte am 14. Dezember um 5:13 Uhr Ortszeit die Stadt Baiyin in der Provinz Gansu im Nordwesten Chinas. Der staatliche Sender CCTV meldete, dass die Zahl der Todesopfer auf mindestens 61 gestiegen ist, 121 Menschen wurden verletzt. Zuvor waren 39 Tote und 88 Verletzte gemeldet worden. Insgesamt sind 6.380 Häuser eingestürzt oder beschädigt, Such- und Rettungsarbeiten dauern an.",
+      "it": "Un terremoto di magnitudo 5,8 ha colpito la città di Baiyin, nella provincia del Gansu, nella Cina nordoccidentale, alle 5:13 ora locale del 14 dicembre. L'emittente statale CCTV ha riferito che il bilancio delle vittime è salito ad almeno 61 morti e 121 feriti. Precedenti resoconti parlavano di 39 morti e 88 feriti. In totale 6.380 abitazioni sono crollate o sono state danneggiate, mentre le operazioni di ricerca e soccorso sono in corso."
+    },
+    "url": "https://armenpress.am/en/article/1268212",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "China earthquake death toll rises to at least 61",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/14/ttPrPY1DXWBy52HzPDynvKiUPesssF2bkZslyJb4.webp",
+    "rubric": "monde",
+    "date": "2026-12-14T05:30:00.000Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "fec48f3bd345",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
+  },
+  "https://armenpress.am/en/article/1268213": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's Central Electoral Commission announced preliminary results for local elections in four communities. In Nor Hachn, Kotayk Province, the Together for the Community Party won 55.89% with incumbent Mayor Gagik Matevosyan. In Nairi, the Solidarity Alliance of Civil Contract and Together for the Community secured 68% for incumbent Mayor Norayr Sargsyan. In Abovyan, the Businessman Party led by incumbent Mayor Eduard Babayan received 72.27%. In Masis, Ararat Province, the Builder Alliance won 68.81% against Civil Contract's 31.14%.",
+      "de": "Armeniens Zentrale Wahlkommission veröffentlichte vorläufige Ergebnisse der Kommunalwahlen in vier Gemeinden. In Nor Hachn, Provinz Kotajk, gewann die Partei \"Gemeinsam für die Gemeinde\" mit Amtsinhaber Gagik Matewosjan 55,89 %. In Nairi erhielt die Solidaritätsallianz aus Zivilvertrag und \"Gemeinsam für die Gemeinde\" 68 % für Amtsinhaber Norajr Sargsjan. In Abowjan kam die Geschäftsleute-Partei von Amtsinhaber Eduard Babajan auf 72,27 %. In Masis, Provinz Ararat, siegte die Bauherren-Allianz mit 68,81 % gegen den Zivilvertrag (31,14 %).",
+      "it": "La Commissione elettorale centrale dell'Armenia ha annunciato i risultati preliminari delle elezioni locali in quattro comunità. A Nor Hachn, provincia di Kotayk, il partito Together for the Community ha ottenuto il 55,89% con il sindaco uscente Gagik Matevosyan. A Nairi, l'alleanza Solidarity tra Civil Contract e Together for the Community ha preso il 68% per il sindaco uscente Norayr Sargsyan. Ad Abovyan, il Businessman Party del sindaco uscente Eduard Babayan ha ricevuto il 72,27%. A Masis, provincia di Ararat, la Builder Alliance ha vinto con il 68,81% contro il 31,14% di Civil Contract."
+    },
+    "url": "https://armenpress.am/en/article/1268213",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Preliminary results of local elections announced in four Armenian communities",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/14/UNvHXZRBrXqAYToefVn1snA1j8RBdU0rVKvw6bH2.webp",
+    "rubric": "armenie",
+    "date": "2026-12-14T05:38:00.000Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "043fb838c40f",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://armenpress.am/es/article/1268207": {
     "attempts": 1,
@@ -144,6 +180,39 @@
     "checkedAt": "2026-12-14T05:33:21.085Z",
     "hash": "41896b8a7c78",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
+  },
+  "https://armenpress.am/hy/article/1268212": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Չինաստանի Գանսուի նահանգի Բային քաղաքում դեկտեմբերի 14-ին՝ տեղական ժամանակով ժամը 05:13-ին, տեղի է ունեցել 5,8 մագնիտուդով երկրաշարժ: Չինաստանի պետական CCTV հեռուստաընկերության փոխանցմամբ՝ աղետի հետևանքով զոհերի թիվը հասել է առնվազն 61-ի, իսկ ավելի վաղ հաղորդվել էր նաև 88 վիրավորի մասին: Երկրաշարժից փլուզվել կամ վնասվել է 6380 տուն: Դեպքի վայրում շարունակվում են որոնողափրկարարական աշխատանքները:"
+    },
+    "url": "https://armenpress.am/hy/article/1268212",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Չինաստանում երկրաշարժի զոհերի թիվը գերազանցել է 60-ը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/14/ttPrPY1DXWBy52HzPDynvKiUPesssF2bkZslyJb4.webp",
+    "rubric": "monde",
+    "date": "2026-12-14T05:27:01.000Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "93a940048ad3",
+    "lastCallAt": "2026-12-14T05:57:04.224Z",
+    "geminiAt": "2026-12-14T05:57:04.224Z"
+  },
+  "https://armenpress.am/hy/article/1268213": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայաստանի կենտրոնական ընտրական հանձնաժողովը ներկայացրել է Նոր Հաճն, Նաիրի, Աբովյան և Մասիս համայնքներում կայացած ՏԻՄ ընտրությունների նախնական արդյունքները։ Նոր Հաճնում «Միասին հանուն համայնքի» կուսակցությունը ստացել է 55.89 տոկոսը (6613 ձայն), «Քաղաքացիական պայմանագիր» կուսակցությունը՝ 28.03 տոկոսը (3317 ձայն), «Գործարար» կուսակցությունը՝ 16.05 տոկոսը (1900 ձայն)։ Նաիրում «Համերաշխություն» դաշինքը ստացել է 68 տոկոսը (8698 ձայն), Քրիստոնեաժողովրդական կուսակցությունը՝ 10 տոկոսը (1354 ձայն), Հայաստանի շնորհապետական կուսակցությունը՝ 11 տոկոսը (1448 ձայն)։ Աբովյանում «Գործարար» կուսակցությունը ստացել է 72.27 տոկոսը (16374 ձայն), «Քաղաքացիական պայմանագիր» կուսակցությունը՝ 18.56 տոկոսը (4199 ձայն)։ Մասիսում «Կառուցող» դաշինքը ստացել է 68.81 տոկոսը (25115 ձայն), «Քաղաքացիական պայմանագիր» կուսակցությունը՝ 31.14 տոկոսը (11365 ձայն)։"
+    },
+    "url": "https://armenpress.am/hy/article/1268213",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Հայտնի են Հայաստանի 4 համայնքում կայացած ՏԻՄ ընտրությունների նախնական արդյունքները",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/14/UNvHXZRBrXqAYToefVn1snA1j8RBdU0rVKvw6bH2.webp",
+    "rubric": "armenie",
+    "date": "2026-12-14T05:28:00.000Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "653d69a13be2",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://armenpress.am/ru/article/1268207": {
     "attempts": 1,
@@ -1140,6 +1209,38 @@
     "hash": "010505cca22a",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
   },
+  "https://news.am/ru/news/1081132": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В субботу вечером, 12 декабря, двое израильских подростков плюнули в сторону монастыря Святого Иакова в Армянском квартале Иерусалима. Раббин Биньямин Клогер из организации RFDC стал свидетелем инцидента и вступил в конфликт с подростками. Представитель общины Вардан Гиндоян предупредил их об уголовной ответственности, а третий подросток — волонтёр Magen David Adom — потребовал от Гиндояна уйти из страны. Полиция опросила подростков и распорядилась прекратить съёмку и подать официальную жалобу."
+    },
+    "url": "https://news.am/ru/news/1081132",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Двое подростков плюнули в сторону монастыря Святого Иакова в Армянском квартале Иерусалима",
+    "image": "https://news.am/storage/media/26/12/14/fNnyaFvfraoNksTK.webp",
+    "rubric": "societe",
+    "date": "2026-12-14T05:41:47.000Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "baf747c73e9e",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
+  },
+  "https://news.am/ru/news/1081134": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент США Дональд Трамп заявил перед встречей с министром обороны Саудовской Аравии Халидом бен Салманом в Майами, что надеется на скорый вход Эр-Рияда в «Соглашения Авраама». По его словам, другие страны присоединяются по мере прояснения проблемы с Ираном. Спецпосланник Джаред Кушнер назвал соглашения успешными и отметил высокий интерес других государств. В 2020 году документы были подписаны Израилем, Бахрейном, ОАЭ и Марокко, однако Саудовская Аравия требует прогресса в создании палестинского государства."
+    },
+    "url": "https://news.am/ru/news/1081134",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Трамп надеется, что Саудовская Аравия скоро присоединится к «Соглашениям Авраама»",
+    "image": "https://news.am/storage/media/26/12/08/3y1D04DXFOEJWbni.webp",
+    "rubric": "politique",
+    "date": "2026-12-14T05:56:00.000Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "eb587774a808",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
+  },
   "https://sport.news.am/arm/news/170886/": {
     "attempts": 1,
     "resumes": {
@@ -1171,6 +1272,22 @@
     "checkedAt": "2026-12-14T05:33:21.085Z",
     "hash": "94a44b9ae695",
     "lastCallAt": "2026-12-14T05:33:21.085Z"
+  },
+  "https://sport.news.am/eng/news/170886/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Bayern Munich and England striker Harry Kane has been named the 2026 BBC Sports Personality of the Year following a public vote. Athlete Amy Hunt finished in second place, while two-time Olympic skeleton champion Matt Weston placed third. During the year, Kane won the German championship, secured bronze at the World Cup, and received the Ballon d'Or."
+    },
+    "url": "https://sport.news.am/eng/news/170886/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "BBC: Harry Kane named Sports Personality of the Year",
+    "image": "https://sport.news.am/static/news/b/2026/12/170886.jpg",
+    "rubric": "sports",
+    "date": "2026-12-14T05:32:00.000Z",
+    "checkedAt": "2026-12-14T05:57:04.224Z",
+    "hash": "272700dab216",
+    "lastCallAt": "2026-12-14T05:57:04.224Z"
   },
   "https://sport.news.am/rus/news/170886/": {
     "attempts": 1,
