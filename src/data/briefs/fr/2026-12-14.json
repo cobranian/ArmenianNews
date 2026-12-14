@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-14",
+  "lang": "fr",
+  "generatedAt": "2026-12-14T03:32:14.463Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La visite de travail du Premier ministre arménien aux États-Unis marque l'actualité politique, tandis que les débats internes sur la paix, l'économie et la société se poursuivent.",
+  "topics": [
+    {
+      "title": "Visite du Premier ministre aux États-Unis",
+      "text": "Le Premier ministre arménien effectue une visite de travail aux États-Unis. Cette déplacement s'inscrit dans le cadre des relations bilatérales entre les deux pays.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268198",
+          "title": "Le Premier ministre effectue une visite de travail aux États-Unis"
+        }
+      ]
+    },
+    {
+      "title": "Opposition qualifiée d'obstacle à la paix",
+      "text": "Le Premier ministre arménien qualifie l'opposition parlementaire de dernier obstacle à la paix. Cette déclaration intervient dans un contexte de tensions politiques internes.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-qualifie-lopposition-parlementaire-de-dernier-obstacle-a-la-paix/",
+          "title": "Le Premier ministre arménien qualifie l’opposition parlementaire de dernier obstacle à la paix"
+        }
+      ]
+    },
+    {
+      "title": "Appel à imposer le passage des infrastructures par l'Arménie",
+      "text": "Un expert appelle Erevan à imposer le passage des infrastructures par son territoire. Cette recommandation concerne les enjeux de connectivité régionale.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36594/",
+          "title": "Un expert appelle Erevan à imposer le passage des infrastructures par son territoire"
+        }
+      ]
+    },
+    {
+      "title": "Budget 2027 : cadre macroéconomique jugé acceptable",
+      "text": "Un ancien ministre des Finances juge le cadre macroéconomique du budget 2027 acceptable mais appelle à agir sur l'économie de l'ombre. Cette analyse porte sur les perspectives budgétaires à moyen terme.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36600/",
+          "title": "Budget 2027 : un ex-ministre des Finances juge le cadre macroéconomique acceptable mais appelle à agir sur l’ombre"
+        }
+      ]
+    },
+    {
+      "title": "Soins pour trois enfants palestiniens de Gaza",
+      "text": "L'Arménie soigne trois enfants palestiniens originaires de Gaza. Cette action humanitaire s'inscrit dans le cadre de la coopération médicale internationale.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-soigne-trois-enfants-palestiniens-de-gaza/",
+          "title": "L’Arménie soigne trois enfants palestiniens de Gaza"
+        }
+      ]
+    },
+    {
+      "title": "Décès de la chimiste Maya Inchikian",
+      "text": "La chimiste Maya Inchikian, figure arménienne, est décédée. Son parcours professionnel est mis en avant dans les hommages.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-13/",
+          "title": "Figure arménienne — Mort de la chimiste Maya Inchikian"
+        }
+      ]
+    },
+    {
+      "title": "Polémique à la Fédération de football d'Arménie",
+      "text": "La FFA annonce un audit promis par Djorkaeff, tandis que Molina relance ses accusations en épargnant Melikbekyan. Cette situation reflète des tensions au sein de l'instance dirigeante du football arménien.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ffa-djorkaeff-promet-un-audit-molina-relance-ses-accusations-et-epargne-melikbekyan/",
+          "title": "FFA : Djorkaeff promet un audit, Molina relance ses accusations et épargne Melikbekyan"
+        }
+      ]
+    }
+  ]
+}

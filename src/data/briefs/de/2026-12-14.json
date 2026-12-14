@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-14",
+  "lang": "de",
+  "generatedAt": "2026-12-14T03:32:14.463Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Der armenische Premierminister reist in die USA, während innenpolitisch die Opposition als Hindernis für den Friedensprozess bezeichnet wird. Zudem behandelt die Berichterstattung humanitäre Hilfe, bildungspolitische Reformen und sicherheitspolitische Forderungen.",
+  "topics": [
+    {
+      "title": "Premierminister Pachinian besucht die USA",
+      "text": "Der armenische Premierminister führt einen Arbeitsbesuch in den Vereinigten Staaten durch. Ziel der Reise sind Gespräche über die bilaterale Zusammenarbeit und regionale Fragen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268198",
+          "title": "Le Premier ministre effectue une visite de travail aux États-Unis"
+        }
+      ]
+    },
+    {
+      "title": "Opposition als Hindernis für den Friedensprozess",
+      "text": "Premierminister Pachinian bezeichnet die parlamentarische Opposition als letztes Hindernis für den Frieden. Er wirft ihr vor, den Normalisierungsprozess zu blockieren.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-qualifie-lopposition-parlementaire-de-dernier-obstacle-a-la-paix/",
+          "title": "Le Premier ministre arménien qualifie l’opposition parlementaire de dernier obstacle à la paix"
+        }
+      ]
+    },
+    {
+      "title": "Bildungsreformen und internationale Kooperation",
+      "text": "Pachinian traf die Geschäftsführerin von Teach For All, um über Bildungsreformen zu sprechen. Beide Seiten erörterten Möglichkeiten einer vertieften Zusammenarbeit im Bildungssektor.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-et-la-pdg-de-teach-for-all-discutent-des-reformes-educatives-et-de-la-cooperation/",
+          "title": "Pachinian et la PDG de Teach For All discutent des réformes éducatives et de la coopération"
+        }
+      ]
+    },
+    {
+      "title": "Humanitäre Hilfe für Kinder aus Gaza",
+      "text": "Armenien betreut medizinisch drei palästinensische Kinder aus dem Gazastreifen. Die Massnahme erfolgt im Rahmen humanitärer Unterstützung.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-soigne-trois-enfants-palestiniens-de-gaza/",
+          "title": "L’Arménie soigne trois enfants palestiniens de Gaza"
+        }
+      ]
+    },
+    {
+      "title": "Forderung nach harter Antwort auf Aljew-Äusserungen",
+      "text": "Der Politologe Robert Gevondian fordert Jerewan auf, entschieden auf Aussagen des aserbaidschanischen Präsidenten Aljew zu reagieren. Er warnt vor sicherheitspolitischen Risiken durch Untätigkeit.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36499/",
+          "title": "Le politologue Robert Ghévondian appelle Erevan à répondre fermement aux déclarations d’Aliev"
+        }
+      ]
+    },
+    {
+      "title": "Infrastrukturkorridore über armenisches Territorium",
+      "text": "Ein Experte empfiehlt der Regierung, den Transit von Infrastrukturprojekten über armenisches Staatsgebiet verbindlich vorzuschreiben. Dies diene der Stärkung der strategischen Position des Landes.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36594/",
+          "title": "Un expert appelle Erevan à imposer le passage des infrastructures par son territoire"
+        }
+      ]
+    },
+    {
+      "title": "Probleme bei Vertragsverlängerung für vertriebenen Soldaten",
+      "text": "Ein aus Arzach vertriebener Militärangehöriger erhält keine Vertragsverlängerung, weil seiner Familie die armenische Staatsbürgerschaft fehlt. Der Fall wirft Fragen zum Status von Vertriebenen auf.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/militaire-deplace-dartsakh-prive-de-renouvellement-de-contrat-a-cause-de-labsence-de-citoyennete-armenienne-de-sa-famille/",
+          "title": "Militaire déplacé d’Artsakh privé de renouvellement de contrat à cause de l’absence de citoyenneté arménienne de sa famille"
+        }
+      ]
+    }
+  ]
+}

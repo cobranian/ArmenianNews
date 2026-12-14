@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-14",
+  "lang": "en",
+  "generatedAt": "2026-12-14T03:32:14.463Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Today's headlines from News.am cover a range of international sports results, medical research breakthroughs, and cultural features.",
+  "topics": [
+    {
+      "title": "European Football Roundup",
+      "text": "Real Madrid secured a decisive victory over Osasuna. In a separate match, Lautaro Martinez scored twice to salvage a draw for Inter, while Lazio claimed victory in the Rome derby against Roma.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170887/",
+          "title": "Real Madrid thrash Osasuna (video)"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170876/",
+          "title": "Lautaro Martinez's brace saved Inter from defeat"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170873/",
+          "title": "Lazio beat Roma (video)"
+        }
+      ]
+    },
+    {
+      "title": "Advances in Cancer Immunotherapy and Vaccine Research",
+      "text": "A short course of immunotherapy cleared detectable residual cancer in 92% of myeloma patients involved in a study. Separately, scientists have developed a mini-mRNA technology that could streamline the production of personalized cancer vaccines.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43365",
+          "title": "Short course of immunotherapy cleared detectable residual cancer in 92% of patients with myeloma"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43359",
+          "title": "Scientists develop mini-mRNA that could simplify the production of personalized cancer vaccines"
+        }
+      ]
+    },
+    {
+      "title": "Neurological Research Yields New Insights",
+      "text": "Researchers have uncovered unexpected cellular changes in the brain related to Parkinson’s disease. In a separate case, a blind BBC correspondent underwent rare surgery to remove the contents of both eyes to relieve pain.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43362",
+          "title": "What happens in the brain in Parkinson’s disease? Researchers uncover unexpected cellular changes"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43358",
+          "title": "Blind BBC correspondent undergoes rare surgery to remove the contents of both eyes to relieve pain"
+        }
+      ]
+    },
+    {
+      "title": "Public Health Trends and Post-Viral Recovery",
+      "text": "Abstinence from alcohol, cannabis, and nicotine has reached a record high among U.S. teenagers. Additionally, scientists explain why a cough can persist for up to eight weeks following a viral infection.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43364",
+          "title": "Abstinence from alcohol, cannabis, and nicotine reaches record high among U.S. teens"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43361",
+          "title": "A cough can last up to eight weeks: Scientists explain why the airways take so long to recover after a viral infection"
+        }
+      ]
+    },
+    {
+      "title": "Pharmaceutical Repurposing for Osteoarthritis",
+      "text": "New scientific findings suggest that common blood pressure drugs may help treat osteoarthritis, offering a potential new avenue for managing the condition.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43363",
+          "title": "Science: Blood Pressure Drugs May Help Treat Osteoarthritis"
+        }
+      ]
+    },
+    {
+      "title": "Rare Meat Allergy Linked to Tick Bite Proves Fatal",
+      "text": "An American man died after a routine dinner due to a rare meat allergy triggered by a tick bite, highlighting the severe risks of alpha-gal syndrome.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43360",
+          "title": "American man dies after routine dinner due to rare meat allergy triggered by tick bite"
+        }
+      ]
+    },
+    {
+      "title": "Cultural Profiles: Aristocracy and Celebrity Lifestyles",
+      "text": "A feature explores the life of Nubar Gulbenkian, the heir to an oil empire known as Europe's greatest playboy. Another piece reveals the outrageous demands of ultra-rich clients through the eyes of celebrity nannies.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://style.news.am/eng/news/117592/",
+          "title": "Heir to an Oil Empire, Collector of Mistresses and Rolls-Royces, and His Father’s Enemy: The Life of Europe’s Greatest Playboy, Nubar Gulbenkian"
+        },
+        {
+          "source": "newsam",
+          "url": "https://style.news.am/eng/news/117589/",
+          "title": "Breast Milk on Demand and Chasing Billionaires: Celebrity Nannies Reveal the Outrageous Demands of the Ultra-Rich"
+        }
+      ]
+    }
+  ]
+}

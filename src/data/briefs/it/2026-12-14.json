@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-14",
+  "lang": "it",
+  "generatedAt": "2026-12-14T03:32:14.463Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La giornata è segnata dall'attività diplomatica del Primo Ministro in visita negli Stati Uniti e dalle tensioni politiche interne, mentre emergono questioni sociali legate agli sfollati dell'Artsakh e iniziative umanitarie.",
+  "topics": [
+    {
+      "title": "Visita di lavoro del Primo Ministro negli Stati Uniti",
+      "text": "Il Primo Ministro armeno ha intrapreso una visita di lavoro negli Stati Uniti. La trasferta avviene in un contesto di dibattito interno sull'opposizione parlamentare e di pressioni per una risposta ferma alle dichiarazioni azere.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-qualifie-lopposition-parlementaire-de-dernier-obstacle-a-la-paix/",
+          "title": "Le Premier ministre arménien qualifie l’opposition parlementaire de dernier obstacle à la paix"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36499/",
+          "title": "Le politologue Robert Ghévondian appelle Erevan à répondre fermement aux déclarations d’Aliev"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268198",
+          "title": "Le Premier ministre effectue une visite de travail aux États-Unis"
+        }
+      ]
+    },
+    {
+      "title": "Sfollati dell'Artsakh e diritti di cittadinanza",
+      "text": "Un militare sfollato dall'Artsakh si vede negare il rinnovo del contratto a causa dell'assenza di cittadinanza armena per la sua famiglia. Il caso evidenzia le difficoltà burocratiche che colpiscono le persone dislocate dal Nagorno-Karabakh.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/militaire-deplace-dartsakh-prive-de-renouvellement-de-contrat-a-cause-de-labsence-de-citoyennete-armenienne-de-sa-famille/",
+          "title": "Militaire déplacé d’Artsakh privé de renouvellement de contrat à cause de l’absence de citoyenneté arménienne de sa famille"
+        }
+      ]
+    },
+    {
+      "title": "Assistenza medica a bambini palestinesi",
+      "text": "L'Armenia sta curando tre bambini palestinesi provenienti da Gaza. L'iniziativa umanitaria conferma l'impegno del paese nell'accoglienza e nel supporto medico a minori vittime di conflitti.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-soigne-trois-enfants-palestiniens-de-gaza/",
+          "title": "L’Arménie soigne trois enfants palestiniens de Gaza"
+        }
+      ]
+    },
+    {
+      "title": "Dibattito su riforme educative e cooperazione internazionale",
+      "text": "Il Primo Ministro ha discusso di riforme educative e cooperazione con la direttrice generale di Teach For All. L'incontro si inserisce nel percorso di modernizzazione del sistema scolastico armeno attraverso partnership globali.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-et-la-pdg-de-teach-for-all-discutent-des-reformes-educatives-et-de-la-cooperation/",
+          "title": "Pachinian et la PDG de Teach For All discutent des réformes éducatives et de la coopération"
+        }
+      ]
+    },
+    {
+      "title": "Prospettive macroeconomiche per il bilancio 2027",
+      "text": "Un ex ministro delle Finanze giudica accettabile il quadro macroeconomico del bilancio 2027, sottolineando però la necessità di intervenire sull'economia sommersa. La valutazione punta a rafforzare la trasparenza fiscale nel medio termine.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36600/",
+          "title": "Budget 2027 : un ex-ministre des Finances juge le cadre macroéconomique acceptable mais appelle à agir sur l’ombre"
+        }
+      ]
+    },
+    {
+      "title": "Controversie nella federazione calcistica",
+      "text": "La Federcalcio armena affronta tensioni interne: è stato promesso un audit mentre l'allenatore Molina rilancia le sue accuse, risparmiando però il presidente Melikbekyan. La situazione riflette fratture persistenti nella governance sportiva.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ffa-djorkaeff-promet-un-audit-molina-relance-ses-accusations-et-epargne-melikbekyan/",
+          "title": "FFA : Djorkaeff promet un audit, Molina relance ses accusations et épargne Melikbekyan"
+        }
+      ]
+    }
+  ]
+}
