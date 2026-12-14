@@ -1204,7 +1204,7 @@
     "lastCallAt": "2026-11-29T15:29:52.731Z"
   },
   "https://www.norsevan.com/post/lanzamiento-del-proyecto-tripp": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.norsevan.com/post/lanzamiento-del-proyecto-tripp",
     "lang": "es",
@@ -1213,9 +1213,9 @@
     "image": "https://static.wixstatic.com/media/5902e4_3b4ed7594b174b68a94057d490cd2119~mv2.webp",
     "rubric": "politique",
     "date": "2026-11-24T17:56:46.000Z",
-    "checkedAt": "2026-11-29T14:29:50.124Z",
+    "checkedAt": "2026-12-14T04:42:46.667Z",
     "hash": "e9230ea24399",
-    "lastCallAt": "2026-11-29T14:29:50.124Z"
+    "lastCallAt": "2026-12-14T04:42:46.667Z"
   },
   "https://www.norsevan.com/post/repudian-al-primer-ministro-por-agredir-a-periodista": {
     "attempts": 1,
@@ -1248,15 +1248,20 @@
     "lastCallAt": "2026-11-29T15:29:52.731Z"
   },
   "https://www.thecaliforniacourier.com/31790-2/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հեղինակը պնդում է, որ վարչապետ Նիկոլ Փաշինյանը պետք է ձերբակալվի, դատվի և դատապարտվի ցմահ ազատազրկման՝ Արցախը հանձնելու, Ադրբեջանին Հայաստանի տարածքներ զիջելու, ազգային սրբազաններ արժեզրկելու և Սահմանադրությունը խախտելու համար։ Փաշինյանը հայտարարել է, որ հրաժարական կտա, եթե հանրաքվեով մերժվի Սահմանադրությունը, կամ մինչև 2031 թ., եթե այն ընդունվի, սակայն ընդդիմադիր կուսակցությունները մերժել են այս առաջարկը։ Գրողը նշում է, որ Փաշինյանի կուսակցությունը չունի հանրաքվեի համար անհրաժեշտ երկու երրորդ մանդատները, իսկ նախագահ Ալիևը դեռևս չստորագրել է խաղաղության պայմանագիրը, ներկայացնելով նոր պահանջներ։ Փաշինյանը հարյուրավոր անգամ է ստել հանրությանը, այդ թվում 2019 թ. հայտարարել է «Արցախը Հայաստան է», ապա ճանաչել այն Ադրբեջանի մաս։ Նա փորձել է արտահերթ ընտրություններ և ընդդիմադիրների ձերբակալություններով ապահովել ձայները, սակայն այս մանևրները արդյունավետ չեն եղել։"
+    },
     "url": "https://www.thecaliforniacourier.com/31790-2/",
     "lang": "hy",
     "source": "californiacourier",
     "title": "Փաշինյանը չպետք է հրաժարական տա ու հեռանա. նա պետք է դատապարտվի ցմահ ազատազրկման",
-    "image": "/cc/f0a3a3803fe6b378.webp",
+    "image": "/cc/d54cb49e1b15ed78.webp",
     "rubric": "opinion",
     "date": "2026-11-24T19:05:03.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
+    "checkedAt": "2026-12-14T04:42:46.667Z",
+    "hash": "6f0521cffa34",
+    "lastCallAt": "2026-12-14T04:42:46.667Z"
   },
   "https://www.thecaliforniacourier.com/pashinian-releases-new-draft-constitution-for-armenia/": {
     "url": "https://www.thecaliforniacourier.com/pashinian-releases-new-draft-constitution-for-armenia/",
