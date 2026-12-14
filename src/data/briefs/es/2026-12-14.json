@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-14",
+  "lang": "es",
+  "generatedAt": "2026-12-14T10:43:15.797Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La agenda política armenia se centra en el debate sobre elecciones anticipadas y la posible adhesión a la Unión Europea, mientras el primer ministro realiza una visita oficial a Estados Unidos.",
+  "topics": [
+    {
+      "title": "Debate sobre elecciones anticipadas en Armenia",
+      "text": "Taguhi Ghazaryan señaló que la decisión de convocar o no elecciones anticipadas corresponde al partido Contrato Civil. Esta declaración surge en medio de las discusiones políticas internas sobre el calendario electoral.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268245",
+          "title": "Taguhi Ghazaryan: “La decisión de convocar o no elecciones anticipadas la tomará Contrato Civil”"
+        }
+      ]
+    },
+    {
+      "title": "Mayoría a favor de la adhesión de Armenia a la UE",
+      "text": "Según una encuesta reciente, la mayoría de los encuestados apoya una posible adhesión de Armenia a la Unión Europea. El sondeo refleja la orientación proeuropea de una parte significativa de la opinión pública.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268237",
+          "title": "La mayoría de los encuestados apoya una posible adhesión de Armenia a la Unión Europea"
+        }
+      ]
+    },
+    {
+      "title": "Visita oficial de Nikol Pashinyan a Estados Unidos",
+      "text": "El primer ministro Nikol Pashinyan llegó a Estados Unidos para una visita oficial. Se espera que la agenda incluya reuniones de alto nivel para abordar la cooperación bilateral y temas regionales.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268209",
+          "title": "Nikol Pashinyan llegó a Estados Unidos en visita oficial"
+        }
+      ]
+    },
+    {
+      "title": "Terremoto registrado cerca de Garni",
+      "text": "Se registró un sismo a 19 kilómetros al noreste de la localidad de Garni, en Armenia. Por el momento, las autoridades no han informado sobre víctimas ni daños materiales significativos.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268207",
+          "title": "Se registró un terremoto a 19 km al noreste de la localidad de Garni, en Armenia"
+        }
+      ]
+    }
+  ]
+}
