@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Nel VII secolo",
+      "title": "Anania di Shirak",
+      "text": "Nel VII secolo, lo studioso Anania di Shirak afferma che la Terra è sferica e la Via Lattea composta da stelle.",
+      "spoken": "Nel VII secolo, Anania di Shirak afferma già che la Terra è sferica.",
+      "big": false
+    },
+    {
+      "eyebrow": "Trebisonda",
+      "title": "Verso il 651",
+      "text": "Dopo otto anni di studi con Tychikos, Anania torna in Armenia verso il 651 per insegnarvi il quadrivium.",
+      "spoken": "Formatosi per otto anni a Trebisonda, torna in Armenia verso il 651.",
+      "big": true
+    },
+    {
+      "eyebrow": "Matematica",
+      "title": "Il K'nnikon",
+      "text": "Nel K'nnikon, completato verso il 666, elabora un sistema di calcolo basato su appena dodici lettere dell'alfabeto.",
+      "spoken": "Verso il 666, crea un calcolo inedito basato su dodici lettere dell'alfabeto.",
+      "big": false
+    },
+    {
+      "eyebrow": "Cosmologia",
+      "title": "La Luna e il Sole",
+      "text": "Dimostra che la Luna riflette la luce del Sole, spiega le eclissi e collega le maree alla sua attrazione.",
+      "spoken": "Dimostra che la Luna riflette il Sole e lega le maree alla sua attrazione.",
+      "big": false
+    },
+    {
+      "eyebrow": "Geografia",
+      "title": "L'Ashkharhatsuyts",
+      "text": "La sua opera geografica descrive il mondo noto e illustra le quindici province storiche della Grande Armenia.",
+      "spoken": "Il suo trattato descrive le quindici province della Grande Armenia.",
+      "big": false
+    },
+    {
+      "eyebrow": "Computo ecclesiastico",
+      "title": "532 anni",
+      "text": "Invitato a Dvin nel 667 dal catholicos, elabora un calendario basato su un grande ciclo lunisolare di 532 anni.",
+      "spoken": "Nel 667, calcola un ciclo lunisolare perpetuo di 532 anni.",
+      "big": true
+    },
+    {
+      "eyebrow": "Posterità",
+      "title": "Padre delle scienze",
+      "text": "Considerato il padre delle scienze armene, il suo nome è portato da una prestigiosa medaglia della Repubblica.",
+      "spoken": "L'Armenia onora il padre delle sue scienze con la medaglia Anania Shirakatsi.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Anania di Shirak",
+  "ytTitle": "Anania di Shirak, l'astronomo armeno del VII secolo che sapeva la Terra tonda",
+  "ytLead": "Nel VII secolo, Anania di Shirak pose le basi di matematica, cosmologia e geografia in Armenia. Questo studioso affermò la sfericità della Terra e spiegò razionalmente le eclissi.",
+  "sourceHash": "5f1d61dbb6674d208fe5f15fe7e12d54fe75340724b1765292bd0337aee86946",
+  "model": "gemini-flash-latest"
+}

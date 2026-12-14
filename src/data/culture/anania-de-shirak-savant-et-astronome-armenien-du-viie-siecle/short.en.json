@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "In the 7th century",
+      "title": "Anania of Shirak",
+      "text": "In the 7th century, Anania of Shirak asserted that the Earth is spherical and the Milky Way is made of stars.",
+      "spoken": "In the 7th century, Anania of Shirak asserted that the Earth is spherical.",
+      "big": false
+    },
+    {
+      "eyebrow": "Trebizond",
+      "title": "Around 651",
+      "text": "After eight years with Tychicus, Anania returned to Armenia around 651 to teach the quadrivium.",
+      "spoken": "Trained eight years in Trebizond, he returned to Armenia around 651 to teach.",
+      "big": true
+    },
+    {
+      "eyebrow": "Mathematics",
+      "title": "The K'nnikon",
+      "text": "In his encyclopedia finished around 666, he designed a numerical system based on twelve letters.",
+      "spoken": "Around 666, he designed a novel numeral system based on twelve letters.",
+      "big": false
+    },
+    {
+      "eyebrow": "Cosmology",
+      "title": "The Moon and the Sun",
+      "text": "He showed the Moon reflects sunlight, explained eclipses, and linked tides to lunar gravity.",
+      "spoken": "He showed the Moon reflects the Sun and linked tides to lunar attraction.",
+      "big": false
+    },
+    {
+      "eyebrow": "Geography",
+      "title": "Ashkharhatsuyts",
+      "text": "His geographical work described the known world and detailed the fifteen provinces of Greater Armenia.",
+      "spoken": "His great treatise details the fifteen provinces of Greater Armenia.",
+      "big": false
+    },
+    {
+      "eyebrow": "Ecclesiastical computus",
+      "title": "532 years",
+      "text": "Invited to Dvin in 667 by the Catholicos, he created a perpetual calendar based on a 532-year cycle.",
+      "spoken": "In 667, he calculated a perpetual 532-year lunisolar cycle.",
+      "big": true
+    },
+    {
+      "eyebrow": "Posterity",
+      "title": "Father of sciences",
+      "text": "Seen as the father of Armenian exact sciences, his name is honored by a prestigious state medal.",
+      "spoken": "Armenia honors the father of its sciences with the Anania Shirakatsi Medal.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Anania of Shirak",
+  "ytTitle": "Anania of Shirak: The 7th-century Armenian astronomer who knew the Earth was round",
+  "ytLead": "In the 7th century, Anania of Shirak laid the foundations of Armenian mathematics, cosmology, and geography. This polymath notably affirmed the Earth's sphericity and rationally explained eclipses.",
+  "sourceHash": "5f1d61dbb6674d208fe5f15fe7e12d54fe75340724b1765292bd0337aee86946",
+  "model": "gemini-flash-latest"
+}

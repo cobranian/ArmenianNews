@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "En el siglo VII",
+      "title": "Anania Shirakatsi",
+      "text": "En el siglo VII, Anania Shirakatsi afirma que la Tierra es esférica y la Vía Láctea está formada por estrellas.",
+      "spoken": "En el siglo VII, Anania Shirakatsi ya afirma que la Tierra es esférica.",
+      "big": false
+    },
+    {
+      "eyebrow": "Trebisonda",
+      "title": "Hacia 651",
+      "text": "Tras ocho años junto al sabio Tíquico, Anania regresa a Armenia hacia 651 para enseñar el quadrivium.",
+      "spoken": "Formado ocho años en Trebisonda, vuelve a Armenia hacia 651 a enseñar.",
+      "big": true
+    },
+    {
+      "eyebrow": "Matemáticas",
+      "title": "El K'nnikon",
+      "text": "En su enciclopedia de hacia 666, diseña una notación numérica basada en doce letras del alfabeto.",
+      "spoken": "Hacia 666, diseña un cálculo inédito basado en doce letras del alfabeto.",
+      "big": false
+    },
+    {
+      "eyebrow": "Cosmología",
+      "title": "La Luna y el Sol",
+      "text": "Demuestra que la Luna refleja la luz del Sol, explica los eclipses y vincula las mareas a su atracción.",
+      "spoken": "Demuestra que la Luna refleja al Sol y vincula las mareas a su atracción.",
+      "big": false
+    },
+    {
+      "eyebrow": "Geografía",
+      "title": "Ashkharhatsuyts",
+      "text": "Su obra geográfica describe el mundo conocido y detalla las quince provincias de la Gran Armenia.",
+      "spoken": "Su gran tratado detalla las quince provincias de la Gran Armenia.",
+      "big": false
+    },
+    {
+      "eyebrow": "Cómputo eclesiástico",
+      "title": "532 años",
+      "text": "Invitado a Dvin en 667 por el catolicós, diseña un calendario perpetuo basado en un ciclo de 532 años.",
+      "spoken": "En 667, calcula un ciclo lunisolar perpetuo de 532 años.",
+      "big": true
+    },
+    {
+      "eyebrow": "Posteridad",
+      "title": "Padre de las ciencias",
+      "text": "Considerado el padre de las ciencias exactas de su país, una prestigiosa medalla nacional lleva su nombre.",
+      "spoken": "Armenia honra al padre de sus ciencias con la Medalla Anania Shirakatsi.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Anania Shirakatsi",
+  "ytTitle": "Anania Shirakatsi, el astrónomo armenio del siglo VII que vio la Tierra redonda",
+  "ytLead": "En el siglo VII, Anania Shirakatsi sentó las bases de las matemáticas, la cosmología y la geografía armenias. Este sabio universal afirmó la esfericidad de la Tierra y explicó racionalmente los eclipses.",
+  "sourceHash": "5f1d61dbb6674d208fe5f15fe7e12d54fe75340724b1765292bd0337aee86946",
+  "model": "gemini-flash-latest"
+}
