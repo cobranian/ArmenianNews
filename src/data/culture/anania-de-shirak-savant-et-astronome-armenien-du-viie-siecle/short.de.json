@@ -3,56 +3,56 @@
     {
       "eyebrow": "Im 7. Jahrhundert",
       "title": "Anania Schirakatsi",
-      "text": "Bereits im 7. Jahrhundert lehrte Anania Schirakatsi, dass die Erde rund und die Milchstrasse voller Sterne ist.",
-      "spoken": "Im 7. Jahrhundert lehrte Anania Schirakatsi bereits die Kugelgestalt der Erde.",
+      "text": "Im 7. Jahrhundert vertritt Anania Schirakatsi, dass die Erde kugelförmig ist und die Milchstrasse aus Sternen besteht.",
+      "spoken": "Im 7. Jahrhundert erklärt Anania Schirakatsi bereits, dass die Erde eine Kugel ist.",
       "big": false
     },
     {
       "eyebrow": "Trapezunt",
       "title": "Um 651",
-      "text": "Nach acht Jahren bei Tychikos kehrte Anania um 651 nach Armenien zurück, um das Quadrivium zu lehren.",
-      "spoken": "Nach acht Jahren in Trapezunt kehrte er um 651 nach Armenien zurück.",
+      "text": "Nach acht Jahren bei Tychikos kehrt Anania Schirakatsi um 651 nach Armenien zurück, um das Quadrivium zu lehren.",
+      "spoken": "Nach acht Jahren in Trapezunt kehrt er um 651 nach Armenien zurück, um zu lehren.",
       "big": true
     },
     {
       "eyebrow": "Mathematik",
       "title": "Das K'nnikon",
-      "text": "In seiner Enzyklopädie um 666 schuf er ein neues Zahlensystem auf Basis von zwölf Buchstaben.",
-      "spoken": "Um 666 erfand er ein Zahlensystem mit nur zwölf armenischen Buchstaben.",
+      "text": "In seiner um 666 vollendeten Enzyklopädie schafft er ein Zahlensystem auf Basis von zwölf Buchstaben.",
+      "spoken": "Um 666 entwickelt er ein neues Zahlensystem auf Basis von zwölf Buchstaben.",
       "big": false
     },
     {
       "eyebrow": "Kosmologie",
       "title": "Mond und Sonne",
-      "text": "Er zeigte, dass der Mond Sonnenlicht reflektiert, erklärte Finsternisse und verband Gezeiten mit ihm.",
-      "spoken": "Er zeigte, dass der Mond Sonnenlicht spiegelt und Ebbe und Flut lenkt.",
+      "text": "Er zeigt, dass der Mond Sonnenlicht reflektiert, erklärt Finsternisse und verknüpft Gezeiten mit seiner Anziehung.",
+      "spoken": "Er zeigt, dass der Mond das Sonnenlicht reflektiert, und verknüpft die Gezeiten damit.",
       "big": false
     },
     {
       "eyebrow": "Geografie",
-      "title": "Aschcharhac'oyc'",
-      "text": "Sein Geografiewerk beschreibt die bekannte Welt und die fünfzehn Provinzen Grossarmeniens im Detail.",
-      "spoken": "Sein Geografiewerk beschreibt die fünfzehn Provinzen Grossarmeniens.",
+      "title": "Aschcharhac'ujc'",
+      "text": "Sein Geografiewerk beschreibt die bekannte Welt und detailliert die fünfzehn Provinzen Grossarmeniens.",
+      "spoken": "Sein grosses Werk beschreibt die fünfzehn Provinzen Grossarmeniens.",
       "big": false
     },
     {
-      "eyebrow": "Computistik",
+      "eyebrow": "Komputistik",
       "title": "532 Jahre",
-      "text": "In Dwin entwarf er 667 auf Einladung des Katholikos einen ewigen Kalender auf Basis eines Zyklus von 532 Jahren.",
-      "spoken": "Im Jahr 667 entwarf er einen ewigen Kalenderzyklus von 532 Jahren.",
+      "text": "Im Jahr 667 nach Dvin eingeladen, entwirft er einen Kalender auf Basis eines Lunisolarzyklus von 532 Jahren.",
+      "spoken": "667 entwirft er einen ewigen Lunisolarzyklus von 532 Jahren.",
       "big": true
     },
     {
       "eyebrow": "Nachwirkung",
-      "title": "Vater der Wissenschaften",
-      "text": "Als Vater der armenischen Naturwissenschaften geehrt, verleiht die Republik die Anania-Schirakatsi-Medaille.",
-      "spoken": "Armenien ehrt den Gelehrten mit der Anania-Schirakatsi-Medaille.",
+      "title": "Vater der Naturwissenschaften",
+      "text": "Als Vater der Naturwissenschaften geehrt, verleiht Armenien ihm zu Ehren die Anania-Schirakatsi-Medaille.",
+      "spoken": "Armenien ehrt den Vater seiner Wissenschaften mit der Anania-Schirakatsi-Medaille.",
       "big": false
     }
   ],
   "outroTitle": "Anania Schirakatsi",
-  "ytTitle": "Anania Schirakatsi: Der armenische Astronom aus dem 7. Jahrhundert",
-  "ytLead": "Im 7. Jahrhundert legte Anania Schirakatsi das Fundament für Mathematik, Kosmologie und Geografie in Armenien. Dieser Pionier erklärte bereits die Kugelgestalt der Erde und das Phänomen der Finsternisse rational.",
+  "ytTitle": "Anania Schirakatsi: Der armenische Astronom des 7. Jahrhunderts",
+  "ytLead": "Im 7. Jahrhundert legte Anania Schirakatsi das Fundament für Mathematik, Kosmologie und Geografie in Armenien. Der Universalgelehrte erkannte die Kugelgestalt der Erde und erklärte Finsternisse rational.",
   "sourceHash": "5f1d61dbb6674d208fe5f15fe7e12d54fe75340724b1765292bd0337aee86946",
   "model": "gemini-flash-latest"
 }
