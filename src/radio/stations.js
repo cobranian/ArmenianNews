@@ -98,7 +98,14 @@ export const STATIONS = [
   // so it feeds the analyser directly: no proxy, no `plain` flag. Its 256 kbps
   // mount is the highest bitrate here (the section eyebrow still says 128 —
   // it describes the common case, not this one).
-  { id: 'jazz', stream: 'https://am.radioaurora.am/jz' },
+  //
+  // Marquée le 14 déc. 2026, muette chez nous depuis le 29 nov. : 403 ici ET sur
+  // l'adresse que son site annonce désormais (https://de.auroramedia.am/jazz.mp3,
+  // lue sur radiojazzfm.am), depuis le poste comme depuis la CI. La station peut
+  // donc émettre chez elle et refuser les autres sites : ne montez pas de proxy
+  // pour passer ce refus, demandez-lui l'accès. Au retour, vérifier les DEUX
+  // adresses ; la nouvelle demanderait son hôte dans `media-src` (firebase.json ×2).
+  { id: 'jazz', stream: 'https://am.radioaurora.am/jz', offAir: true },
   /* Trois ajouts du 11 août 2026. Les URL viennent des stations elles-mêmes,
    * jamais d'un annuaire : mytuner et onlineradiobox CHIFFRENT le flux dans
    * leur page (`cipher` + `iv`), et une URL déchiffrée chez eux ne serait de
