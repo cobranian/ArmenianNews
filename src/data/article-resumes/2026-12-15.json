@@ -602,8 +602,12 @@
     "lastCallAt": "2026-12-15T11:31:38.139Z"
   },
   "https://armenpress.am/en/article/1268379": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Internal Affairs Minister Arpine Sargsyan met EU Commissioner Magnus Brunner in Brussels. Sargsyan, chief negotiator for visa liberalization, presented progress on Action Plan benchmarks and ongoing EU assessment missions. She confirmed Armenia aims to meet first-phase requirements by 2027 and complete the plan by 2029. Brunner praised Armenia's rapid progress. Both sides also discussed signing a cooperation document with the EU Drugs Agency and integrated border management.",
+      "de": "Armeniens Innenministerin Arpine Sargsyan traf in Brüssel EU-Kommissar Magnus Brunner. Sargsyan, Chefverhandlerin für die Visaliberalisierung, stellte Fortschritte bei den Aktionsplan-Benchmarks und laufende EU-Bewertungsmissionen vor. Sie bekräftigte das Ziel, die erste Phase bis 2027 und den gesamten Plan bis 2029 abzuschließen. Brunner lobte die schnellen Fortschritte. Zudem besprachen beide die Unterzeichnung eines Kooperationsdokuments mit der EU-Drogenagentur und integriertes Grenzmanagement.",
+      "it": "Il Ministro degli Interni armeno Arpine Sargsyan ha incontrato a Bruxelles il Commissario UE Magnus Brunner. Sargsyan, capo negoziatrice per la liberalizzazione dei visti, ha illustrato i progressi sui parametri del Piano d'azione e le missioni di valutazione UE in corso. Ha confermato l'obiettivo di completare la prima fase entro il 2027 e l'intero piano entro il 2029. Brunner ha elogiato i rapidi progressi. Le parti hanno anche discusso la firma di un accordo con l'Agenzia UE per le droghe e la gestione integrata delle frontiere."
+    },
     "url": "https://armenpress.am/en/article/1268379",
     "lang": "en",
     "source": "armenpress",
@@ -611,9 +615,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/3v3p4bhLcsjZhQKBShGjRC6yT78RMvNiy9AF9RXj.webp",
     "rubric": "armenie",
     "date": "2026-12-15T10:51:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
     "hash": "d47b9c3b7557",
-    "lastCallAt": "2026-12-15T12:32:10.800Z"
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://armenpress.am/en/article/1268380": {
     "attempts": 1,
@@ -689,18 +693,22 @@
     "geminiAt": "2026-12-15T12:32:10.800Z"
   },
   "https://armenpress.am/en/article/1268390": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Minister of High-Tech Industry and Artificial Intelligence David Tadevosyan met with Qatar's Ambassador to Armenia, Mansour Abdulla Salem Saad Al Sulaitin. They discussed cooperation in high technology, AI, digitalization, cybersecurity, and semiconductors. Topics included joint AI solutions, data center expertise, public-private ties, and a potential MoU between ministries. They also explored Armenian companies entering the Qatari market, startup-investment platforms, student exchanges with Qatar University, and cooperation with the TUMO Center.",
+      "de": "Armeniens Minister für Hochtechnologie und Künstliche Intelligenz, David Tadevosyan, traf sich mit Katars Botschafter in Armenien, Mansour Abdulla Salem Saad Al Sulaitin. Sie besprachen Zusammenarbeit in Hochtechnologie, KI, Digitalisierung, Cybersicherheit und Halbleitern. Themen waren gemeinsame KI-Lösungen, Datencenter-Expertise, öffentlich-private Partnerschaften und ein mögliches MoU zwischen den Ministerien. Auch der Markteintritt armenischer Firmen in Katar, Startup-Plattformen, Studentenaustausch mit der Qatar University und Kooperation mit dem TUMO Center wurden erörtert.",
+      "it": "Il Ministro armeno dell'Industria High-Tech e Intelligenza Artificiale David Tadevosyan ha incontrato l'Ambasciatore del Qatar in Armenia, Mansour Abdulla Salem Saad Al Sulaitin. Hanno discusso cooperazione in alta tecnologia, IA, digitalizzazione, sicurezza informatica e semiconduttori. I temi includevano soluzioni IA congiunte, competenze sui data center, legami pubblico-privati e un potenziale MoU tra ministeri. Hanno anche esplorato l'ingresso di aziende armene nel mercato qatariota, piattaforme startup-investitori, scambi studenteschi con l'Università del Qatar e collaborazione con il TUMO Center."
+    },
     "url": "https://armenpress.am/en/article/1268390",
     "lang": "en",
     "source": "armenpress",
     "title": "Armenia, Qatar discuss cooperation in AI, high technology and cybersecurity",
-    "image": null,
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/ksFhJkgDmSmQIgkIyVUIkk4L2Zz1x9b5oRfENJTe.webp",
     "rubric": "armenie",
     "date": "2026-12-15T12:19:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
     "hash": "7d6ef01d0c69",
-    "lastCallAt": "2026-12-15T12:32:10.800Z"
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://armenpress.am/en/article/1268391": {
     "attempts": 1,
@@ -719,6 +727,56 @@
     "checkedAt": "2026-12-15T12:32:10.800Z",
     "hash": "fc8ed9b20c22",
     "lastCallAt": "2026-12-15T12:32:10.800Z"
+  },
+  "https://armenpress.am/en/article/1268394": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/en/article/1268394",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Armenia’s universal health insurance: achievements and experience discussed at conference",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/zh9vd9eI1zhKZohHNy73D1SbH0cWpW0dBGhysDGo.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T12:57:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "30741ebdc9de",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://armenpress.am/en/article/1268396": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Central Bank Governor Martin Galstyan stated on December 15 that continued policy rate increases could lead to higher lending rates in Armenia. The Board raised the policy rate by 0.25 percentage points to 7.25% earlier that day. Galstyan explained that excess banking system liquidity has so far prevented lending rates from rising despite two previous hikes. He noted the mechanism typically works with a lag of 1–1.5 years to anchor inflation expectations.",
+      "de": "Zentralbankgouverneur Martin Galstjan erklärte am 15. Dezember, dass weitere Leitzinserhöhungen zu höheren Kreditzinsen in Armenien führen könnten. Der Vorstand erhöhte den Leitzins an diesem Tag um 0,25 Prozentpunkte auf 7,25 %. Galstjan führte aus, dass die überschüssige Liquidität im Bankensystem bisher verhinderte, dass Kreditzinsen trotz zweier vorheriger Erhöhungen stiegen. Er betonte, dass der Mechanismus typischerweise mit einer Verzögerung von 1–1,5 Jahren wirkt, um Inflationserwartungen zu verankern.",
+      "it": "Il governatore della Banca Centrale Martin Galstyan ha dichiarato il 15 dicembre che ulteriori aumenti del tasso di politica monetaria potrebbero portare a tassi di prestito più alti in Armenia. Il Consiglio ha alzato il tasso di 0,25 punti percentuali al 7,25% lo stesso giorno. Galstyan ha spiegato che l'eccesso di liquidità nel sistema bancario ha finora impedito l'aumento dei tassi di prestito nonostante due precedenti rialzi. Ha notato che il meccanismo funziona tipicamente con un ritardo di 1–1,5 anni per ancorare le aspettative di inflazione."
+    },
+    "url": "https://armenpress.am/en/article/1268396",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Central Bank does not rule out higher lending rates following continued policy rate increases",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/b6pzJ7OeXFH3wxjyKzqzds6dSmrTijcL5iEY0KRp.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T13:10:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "60626e1d9d61",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://armenpress.am/en/article/1268399": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Economy Minister Gevorg Papoyan met French Ambassador Florian Escudié on 15 December. Papoyan congratulated Escudié on his appointment and expressed confidence in deepening the strategic partnership. The meeting focused on expanding bilateral economic cooperation, increasing trade, and promoting Armenian exports to France and other European markets. Both sides emphasized establishing direct business links between Armenian producers and European importers and commercial chains, and agreed to continue joint efforts to turn opportunities into tangible results.",
+      "de": "Armeniens Wirtschaftsminister Gevorg Papoyan traf am 15. Dezember den französischen Botschafter Florian Escudié. Papoyan gratulierte Escudié zu seinem Amtsantritt und zeigte sich zuversichtlich, die strategische Partnerschaft zu vertiefen. Das Gespräch konzentrierte sich auf die Ausweitung der bilateralen Wirtschaftsbeziehungen, die Steigerung des Handels und die Förderung armenischer Exporte nach Frankreich und in andere europäische Märkte. Beide Seiten betonten die Bedeutung direkter Geschäftsverbindungen zwischen armenischen Produzenten und europäischen Importeuren sowie Handelsketten und vereinbarten, die Zusammenarbeit fortzusetzen, um Chancen in konkrete Ergebnisse umzusetzen.",
+      "it": "Il ministro dell'Economia armeno Gevorg Papoyan ha incontrato l'ambasciatore francese Florian Escudié il 15 dicembre. Papoyan ha congratulato Escudié per la nomina ed espresso fiducia nel rafforzamento del partenariato strategico. L'incontro si è concentrato sull'ampliamento della cooperazione economica bilaterale, sull'aumento degli scambi commerciali e sulla promozione delle esportazioni armene verso la Francia e altri mercati europei. Entrambe le parti hanno sottolineato l'importanza di creare collegamenti diretti tra produttori armeni e importatori e catene commerciali europee, concordando di continuare gli sforzi congiunti per trasformare le opportunità in risultati concreti."
+    },
+    "url": "https://armenpress.am/en/article/1268399",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Papoyan and Escudié agree to continue efforts to strengthen Armenian–French economic cooperation",
+    "image": null,
+    "rubric": "armenie",
+    "date": "2026-12-15T13:21:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "24344ce459cf",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://armenpress.am/es/article/1268266": {
     "attempts": 1,
@@ -975,6 +1033,33 @@
     "checkedAt": "2026-12-15T10:31:10.255Z",
     "hash": "ace6f88fe796",
     "lastCallAt": "2026-12-15T10:31:10.255Z"
+  },
+  "https://armenpress.am/es/article/1268390": {
+    "url": "https://armenpress.am/es/article/1268390",
+    "lang": "es",
+    "source": "armenpress",
+    "title": "Davit Tadevosyan recibió al embajador de Qatar en Armenia",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/ksFhJkgDmSmQIgkIyVUIkk4L2Zz1x9b5oRfENJTe.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T12:45:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/es/article/1268398": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El presidente de la Asamblea Nacional de Armenia, Ruben Rubinyan, convocó una sesión extraordinaria para el 21 de diciembre a las 11:00, por iniciativa del Gobierno. La decisión se basa en los artículos 100 de la Constitución y 44 de la Ley Constitucional 'Reglamento de la Asamblea Nacional'. El orden del día será establecido por el promotor de la iniciativa, según informó el sitio web oficial del Parlamento."
+    },
+    "url": "https://armenpress.am/es/article/1268398",
+    "lang": "es",
+    "source": "armenpress",
+    "title": "El 21 de diciembre se celebrará una sesión extraordinaria de la Asamblea Nacional",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/Wk1GKPU4z4ltcrXMlmJb20Xg6F56iNMOzEHaxCgM.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T13:05:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "dd9e0bec67d8",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://armenpress.am/fr/article/1268314": {
     "attempts": 1,
@@ -1913,6 +1998,116 @@
     "lastCallAt": "2026-12-15T12:32:10.800Z",
     "geminiAt": "2026-12-15T12:32:10.800Z"
   },
+  "https://armenpress.am/hy/article/1268393": {
+    "url": "https://armenpress.am/hy/article/1268393",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Կյանքից հեռացել է ՀՀ արվեստի վաստակավոր գործիչ Յուրի Բաբախանյանը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/y6pPcHOsuy9ggbQSUAWAIejA09X8VAJGOT5UBvb8.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T12:28:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1268394": {
+    "url": "https://armenpress.am/hy/article/1268394",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Առողջության համընդհանուր ապահովագրության ձեռքբերումներն ու փորձը. համաժողովի շրջանակում կայացել է մասնագիտական քննարկում",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/zh9vd9eI1zhKZohHNy73D1SbH0cWpW0dBGhysDGo.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T12:44:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1268395": {
+    "url": "https://armenpress.am/hy/article/1268395",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Թաիլանդում դենգե տենդի բռնկում է գրանցվել",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/5PJdwZFU2INVRTnc3NKU5ufuS7obzdhBhHIIsE2t.webp",
+    "rubric": "monde",
+    "date": "2026-12-15T12:46:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1268396": {
+    "url": "https://armenpress.am/hy/article/1268396",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ԿԲ-ն չի բացառում, որ քաղաքականության տոկոսադրույքի կանոնավոր բարձրացումը կարող է հանգեցնել վարկերի տոկոսադրույքների աճին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/b6pzJ7OeXFH3wxjyKzqzds6dSmrTijcL5iEY0KRp.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T12:48:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1268397": {
+    "url": "https://armenpress.am/hy/article/1268397",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Մեծ Բրիտանիայի վարչապետը խոստացել է չհրաժարվել ֆունտ ստեռլինգից",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/53uWG3ZjdLkmyuQxBiCMvh2T8GGrYIPDOBBR8u8G.webp",
+    "rubric": "monde",
+    "date": "2026-12-15T12:57:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1268398": {
+    "url": "https://armenpress.am/hy/article/1268398",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Դեկտեմբերի 21-ին կգումարվի ԱԺ արտահերթ նստաշրջան",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/Wk1GKPU4z4ltcrXMlmJb20Xg6F56iNMOzEHaxCgM.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T12:54:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1268399": {
+    "url": "https://armenpress.am/hy/article/1268399",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Պապոյանն ու Էսկյուդիեն պայմանավորվել են շարունակել աշխատանքները հայ-ֆրանսիական տնտեսական համագործակցությանը նոր թափ հաղորդելու ուղղությամբ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/QSUYJIkGzZfwNDq3aN6ug7tdfwvgkOXAn8jtRNVf.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T13:17:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1268400": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Բուլղարիայի պաշտպանության նախարար Դիմիտար Ստոյանովը հայտնել է, որ երկրի զինված ուժերին հրահանգվել է բարձրացնել զգոնությունը զինամթերքի պահեստներում և ուժեղացնել ռազմական գործարանների անվտանգությունը: Ըստ նրա՝ անվտանգության միջոցները ձեռնարկվել են նախապես, ինչպես նաև զինվորականները շարունակում են տրանսպորտով ու անձնակազմով աջակցել «Տոպլոֆիկացիա Սոֆիա» ընկերությանը: Ավելի վաղ՝ դեկտեմբերի 12-ին, Սերբիայի Բարիչ քաղաքի «Պրվա Իսկրա» զինամթերքի գործարանում տեղի ունեցած պայթյունի հետևանքով զոհվել էր 14 մարդ, իսկ վիրավորների թիվը գերազանցել էր 1700-ը:"
+    },
+    "url": "https://armenpress.am/hy/article/1268400",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Բուլղարիայի պաշտպանության նախարարը հայտնել է, որ զինամթերքի պահեստները խիստ պահպանության տակ են. BTA",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/QkMaSBRcYQoZaviZ1AbgOzLOrWWfejuugRjWgPG8.webp",
+    "rubric": "monde",
+    "date": "2026-12-15T13:14:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "2298c2d43eff",
+    "lastCallAt": "2026-12-15T13:31:52.487Z",
+    "geminiAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://armenpress.am/hy/article/1268401": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Քաղաքագետ Նարեկ Մինասյանը գնահատեց վարչապետ Նիկոլ Փաշինյանի դեկտեմբերի 14-15-ին Ռիո դե Ժանեիրոյում անցկացված G20 գագաթնաժողովում մասնակցությունը՝ նշելով, որ պատմության մեջ առաջին անգամ Հայաստանը հրավիրված էր այդ հարթակ։ Նա ընդգծեց, որ ԱՄՆ նախագահ Դոնալդ Թրամփը դեկտեմբերի 15-ին ընդունել է Հայաստանի, Ադրբեջանի, Ղազախստանի և Ուզբեկստանի ղեկավարներին՝ Կենտրոնական Ասիայում և Հարավային Կովկասում երկարատև խաղաղության և բարգավաճման հաստատմանն ուղղված բազմակողմ համաձայնագրի ստորագրման համար։ Մինասյանը նշեց, որ ԹՐԻՓՓ նախագիծը դառնում է միջազգային օրակարգի կարևոր բաղադրիչ՝ մեծացնելով Հայաստանի միջազգային դիրքերը և տնտեսական հետաքրքրությունը, իսկ Ղազախստանի և Ուզբեկստանի նախագահները հայտնել են նախագծի կառուցման և շահագործման գործընթացին մասնակցելու պատրաստակամություն։"
+    },
+    "url": "https://armenpress.am/hy/article/1268401",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ԹՐԻՓՓ-ը դառնում է միջազգային օրակարգի կարևոր բաղադրիչ՝ մեծացնելով Հայաստանի միջազգային դիրքերը. քաղաքագետ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/xrIZRLVTDhIPEZueViW2xI3TN3ORkGCA1idKe1UP.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T13:21:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "c50b7c395575",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
   "https://armenpress.am/ru/article/1268266": {
     "attempts": 1,
     "resumes": {
@@ -2460,6 +2655,44 @@
     "hash": "7e7d410cfab2",
     "lastCallAt": "2026-12-15T12:32:10.800Z"
   },
+  "https://armenpress.am/ru/article/1268390": {
+    "url": "https://armenpress.am/ru/article/1268390",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Давид Тадевосян принял посла Катара в Армении",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/ksFhJkgDmSmQIgkIyVUIkk4L2Zz1x9b5oRfENJTe.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T12:12:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1268398": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По инициативе правительства Армении и решению председателя Нацсобрания Рубена Рубиняна 21 декабря в 11:00 состоится внеочередная сессия парламента. Об этом сообщает \"Арменпресс\" со ссылкой на публикацию на сайте Национального Собрания. Сессия созвана на основании статьи 100 Конституции и статьи 44 Конституционного закона о порядке работы парламента. Повестка дня определена инициатором заседания — правительством."
+    },
+    "url": "https://armenpress.am/ru/article/1268398",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "21 декабря будет созвана внеочередная сессия Национального Собрания Армении",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/15/Wk1GKPU4z4ltcrXMlmJb20Xg6F56iNMOzEHaxCgM.webp",
+    "rubric": "armenie",
+    "date": "2026-12-15T12:57:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "8d52f03786a7",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://armenpress.am/ru/article/1268399": {
+    "url": "https://armenpress.am/ru/article/1268399",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Министр экономики Армении и посол Франции обсудили возможности углубления двустороннего экономического сотрудничества",
+    "image": null,
+    "rubric": "armenie",
+    "date": "2026-12-15T13:17:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
   "https://civilnet.am/en/news/1015978": {
     "attempts": 1,
     "resumes": {
@@ -2568,6 +2801,17 @@
     "rubric": "economie",
     "date": "2026-12-15T11:50:21.000Z",
     "checkedAt": "2026-12-15T12:32:10.800Z",
+    "stub": true
+  },
+  "https://civilnet.am/hy/news/1015988": {
+    "url": "https://civilnet.am/hy/news/1015988",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "ԿԲ-ն գազի կտրուկ թանկացումը համարում է քիչ հավանական, բայց մեծ ազդեցությամբ «X» սցենար",
+    "image": "https://civilnet.am/storage/media/26/12/15/xVy6d0KmEXoddrnD.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T13:18:44.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
     "stub": true
   },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
@@ -3328,6 +3572,17 @@
     "hash": "d269a7ef2586",
     "lastCallAt": "2026-12-15T11:31:38.139Z"
   },
+  "https://en.armradio.am/2026/12/15/first-major-redesign-of-euro-banknotes-revealed/": {
+    "url": "https://en.armradio.am/2026/12/15/first-major-redesign-of-euro-banknotes-revealed/",
+    "lang": "en",
+    "source": "armradio",
+    "title": "First major redesign of euro banknotes revealed",
+    "image": "https://en.armradio.am/wp-content/uploads/2026/12/Euro-768x432.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T12:29:21.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
   "https://en.armradio.am/2026/12/15/pashinyan-attends-official-dinner-hosted-by-trump-for-g20-leaders/": {
     "attempts": 2,
     "resumes": {},
@@ -3583,6 +3838,17 @@
     "rubric": "societe",
     "date": "2026-12-15T11:37:35.000Z",
     "checkedAt": "2026-12-15T12:32:10.800Z",
+    "stub": true
+  },
+  "https://hy.armradio.am/archives/777028": {
+    "url": "https://hy.armradio.am/archives/777028",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Առաջնահերթ է Վիզաների ազատականացման գործողությունների ծրագրով սահմանված 74 հենանիշերի իրականացումը․ ՆԳ փոխնախարար",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6605-768x512.jpeg",
+    "rubric": "societe",
+    "date": "2026-12-15T12:23:10.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
     "stub": true
   },
   "https://med.news.am/en/news/43373": {
@@ -4071,6 +4337,60 @@
     "checkedAt": "2026-12-15T12:32:10.800Z",
     "hash": "504228b8d75a",
     "lastCallAt": "2026-12-15T12:32:10.800Z"
+  },
+  "https://news.am/en/news/1081479": {
+    "url": "https://news.am/en/news/1081479",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Russia Foreign Intelligence Service: Munich Security Conference to discuss drawing Armenia, Georgia, Azerbaijan into “anti-Russian orbit”",
+    "image": "https://news.am/storage/media/26/12/15/UVJb8xC4cJdnHpvO.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T11:53:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/en/news/1081481": {
+    "url": "https://news.am/en/news/1081481",
+    "lang": "en",
+    "source": "newsam",
+    "title": "US dollar, euro exchange rates drop in Armenia",
+    "image": "https://news.am/storage/media/26/12/15/zAR1J9CVJqgnk1lc.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T12:00:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/en/news/1081494": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Mexican social media influencer Carlos Aguilar Leon, known as \"La Gorreria Irapuato,\" was shot and killed during a Facebook livestream from his shop in Irapuato, Guanajuato, over the weekend. He had over 20,000 followers across platforms where he sold clothing. Prosecutors are investigating the killing, which also wounded another person present. The incident marks the latest in a series of influencer killings linked to cartel violence in Mexico."
+    },
+    "url": "https://news.am/en/news/1081494",
+    "lang": "en",
+    "source": "newsam",
+    "title": "AP: Social media influencer shot dead during livestream in Mexico",
+    "image": "https://news.am/storage/media/26/12/15/sCwgxjAoXHF7KGko.webp",
+    "rubric": "societe",
+    "date": "2026-12-15T12:56:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "0330c6b4c6f2",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://news.am/en/news/1081516": {
+    "attempts": 1,
+    "resumes": {
+      "en": "On December 11, 2026, the Armenia Marriott Hotel Yerevan hosted a presentation of findings on innovative and green investment projects in Armenia. Commissioned by ArmSwissBank CJSC under the Green Climate Fund Readiness programme, Haskoning of the Netherlands and Alpha Partners of Armenia are conducting the work with ClimFin of the United States. The initiative aims to develop a climate investment pipeline aligned with national priorities and the bank's capacity, endorsed by the Ministry of Environment. The review covers 12 subsectors including energy efficiency, clean transport, and climate-resilient agriculture, with feedback informing the selection of six priority projects for GCF concept notes."
+    },
+    "url": "https://news.am/en/news/1081516",
+    "lang": "en",
+    "source": "newsam",
+    "title": "ArmSwissBank presents findings on innovative and green project opportunities in Armenia",
+    "image": "https://news.am/storage/media/26/12/15/wyuuLUTx5uepSCzc.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T13:28:58.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "60b8dec8f887",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://news.am/hy/news/1081332": {
     "attempts": 1,
@@ -5198,6 +5518,17 @@
     "checkedAt": "2026-12-15T12:32:10.800Z",
     "stub": true
   },
+  "https://news.am/hy/news/1081491": {
+    "url": "https://news.am/hy/news/1081491",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Եվրոպական հետախուզական ծառայությունների գնահատմամբ՝ Ռուսաստանն այնքան ուժեղ ու վտանգավոր չէ, որքան փորձում է երևալ",
+    "image": "https://news.am/storage/media/26/12/15/4MRdTdYYIHP6atiy.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T12:41:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1081492": {
     "url": "https://news.am/hy/news/1081492",
     "lang": "hy",
@@ -5225,6 +5556,109 @@
     "hash": "71c2684b15dd",
     "lastCallAt": "2026-12-15T12:32:10.800Z",
     "geminiAt": "2026-12-15T12:32:10.800Z"
+  },
+  "https://news.am/hy/news/1081494": {
+    "url": "https://news.am/hy/news/1081494",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Մեքսիկայում ուղիղ եթերի ժամանակ գնդակահարել են La Gorreria Irapuato անունով հայտնի բլոգերին․ AP",
+    "image": "https://news.am/storage/media/26/12/15/sCwgxjAoXHF7KGko.webp",
+    "rubric": "societe",
+    "date": "2026-12-15T12:56:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1081495": {
+    "url": "https://news.am/hy/news/1081495",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հայաստանը պետք է հիմնական ուշադրությունը դարձնի աշխատանքի և կապիտալի արտադրողականությանը․ Մարտին Գալստյան",
+    "image": "https://news.am/storage/media/26/12/15/jJIf7Q6o1gPENjpr.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T12:24:41.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1081497": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Եվրահանձնաժողովի նախագահ Ուրսուլա ֆոն դեր Լայենը հայտարարել է, որ դեկտեմբերի 17-ին մտադիր է մեկնել Սերբիա և այցելել Բարիչի գործարանի պայթյունի վայր։ Սերբիան դեկտեմբերի 14-ին օգնության հարցում է ուղարկել՝ գործարկելով ԵՄ քաղաքացիական պաշտպանության մեխանիզմը։ Այդ շրջանակում անդամ երկրները կարող են ուղարկել փորձագետներ և շարժական լաբորատորիաներ։ Ֆոն դեր Լայենի հետ Սերբիա կժամանի նաև ԵՄ ընդլայնման հարցերով հանձնակատար Մարտա Կոսը։"
+    },
+    "url": "https://news.am/hy/news/1081497",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ֆոն դեր Լայենը մտադիր է այցելել Սերբիայի գործարանում տեղի ունեցած պայթյունի վայր",
+    "image": "https://news.am/storage/media/26/12/15/Md8ejiXDutx2fDSK.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T13:10:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "d990da88cabd",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://news.am/hy/news/1081504": {
+    "url": "https://news.am/hy/news/1081504",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Փոխվե՞լ են արդյոք Ամանորին գների հնարավոր բարձրացման վերաբերյալ սպասումները․ Գալստյանը ներկայացրել է առկա տվյալները",
+    "image": "https://news.am/storage/media/26/12/15/JgLkixJbYHuEhJrE.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T12:55:08.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1081507": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Երևանի Նազարբեկյան 31Ա հասցեի շենքի վերելակը այսօր ժամը 10:42-ին ընկել է հորանը։ Դեպքի հետևանքով երկու քաղաքացի վիրավորվել են, նրանց վիճակը ծանր է։ Ոստիկանությունը մեկնել է մեկ մարտական հաշվարկ։ ՆԳՆ Փրկարար ծառայության Երևան քաղաքի փրկարարական վարչության հրշեջ փրկարարական ջոատը մեկնել է դեպքի վայր։"
+    },
+    "url": "https://news.am/hy/news/1081507",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Երևանի Նազարբեկյան 31Ա շենքի վերելակը ընկել է հորանը. Կան վիրավորներ",
+    "image": "https://news.am/storage/media/26/12/15/jldFp9VmOa6B9uXw.webp",
+    "rubric": "societe",
+    "date": "2026-12-15T13:00:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "acaa0545f5bd",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://news.am/hy/news/1081508": {
+    "url": "https://news.am/hy/news/1081508",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "2026–ին 34 միավորված համայնքներում ընտրություններից 26-ում հաղթել են ՔՊ–ն և «Համերաշխություն» դաշինքը․ Խուդաթյան",
+    "image": "https://news.am/storage/media/26/12/15/yACVPkZMgsXQCiEz.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T12:58:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1081509": {
+    "url": "https://news.am/hy/news/1081509",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՀՀ կենտրոնական բանկը ռեկորդային ծավալով արտարժույթ է գնել․ ԿԲ նախագահը նշել է պատճառը",
+    "image": "https://news.am/storage/media/26/12/15/nB8SzA9wk0IrpGn7.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T13:10:10.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1081516": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "2026 թվականի դեկտեմբերի 11-ին «Արմենիա Մարիոթ» հյուրանոցում «ԱրմՍվիսԲանկ» ՓԲԸ-ն ներկայացրել է նորարարական և կանաչ ներդրումային ծրագրերի բացահայտման արդյունքները։ Հետազոտությունը իրականացվել է Կանաչ կլիմայի հիմնադրամի աջակցության ծրագրի շրջանակում՝ «Haskoning», «Ալֆա Փարթներս» և «ClimFin» ընկերությունների կողմից։ Դիտարկված են 12 ենթաօլորտներ, ներառյալ էներգաարդյունավետություն, մաքուր տրանսպորտ և կլիմայակայուն գյուղատնտեսություն։ Հանդիպման մասնակիցները քննարկել են վարկավորման պայմանները, ռիսկերը և նորարարական ֆինանսական լուծումների անհրաժեշտությունը։"
+    },
+    "url": "https://news.am/hy/news/1081516",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱրմՍվիսԲանկը ներկայացրել է Հայաստանում նորարարական և կանաչ ծրագրերի բացահայտման արդյունքները",
+    "image": "https://news.am/storage/media/26/12/15/wyuuLUTx5uepSCzc.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T13:28:34.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "f75e85659ce0",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://news.am/ru/news/1081330": {
     "attempts": 1,
@@ -6021,6 +6455,17 @@
     "checkedAt": "2026-12-15T12:32:10.800Z",
     "stub": true
   },
+  "https://news.am/ru/news/1081475": {
+    "url": "https://news.am/ru/news/1081475",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Оппозиционер: Пашиняна не спасут ни блогерское PR-попрошайничество в среде сильных мира сего, ни бананы",
+    "image": "https://news.am/storage/media/26/12/15/fH3s2qoGyLy7Rp4R.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T11:36:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1081477": {
     "url": "https://news.am/ru/news/1081477",
     "lang": "ru",
@@ -6086,6 +6531,72 @@
     "hash": "461d99c35229",
     "lastCallAt": "2026-12-15T12:32:10.800Z"
   },
+  "https://news.am/ru/news/1081489": {
+    "url": "https://news.am/ru/news/1081489",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Срок ареста Андраника Теваняна продлили на три месяца: Арегназ Манукян останется под домашним арестом еще три месяца",
+    "image": "https://news.am/storage/media/26/12/15/i1I8rPiIBGa6GhQG.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T12:06:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081490": {
+    "url": "https://news.am/ru/news/1081490",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Армении возбуждено уголовное дело из-за высказывания о проблемах со здоровьем бывшего госминистра Арцаха Артака Бегларяна",
+    "image": "https://news.am/storage/media/26/12/15/80pf6e1WQPhGDNFE.webp",
+    "rubric": "societe",
+    "date": "2026-12-15T12:08:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081491": {
+    "url": "https://news.am/ru/news/1081491",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В европейских разведслужбах назвали Россию менее сильной и опасной, чем она пытается казаться",
+    "image": "https://news.am/storage/media/26/12/15/4MRdTdYYIHP6atiy.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T12:41:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081492": {
+    "url": "https://news.am/ru/news/1081492",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Международные эксперты обсудили гарантии защиты прав человека",
+    "image": "https://news.am/storage/media/26/12/15/EP0SHKiWDC6FSZps.webp",
+    "rubric": "societe",
+    "date": "2026-12-15T12:11:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081493": {
+    "url": "https://news.am/ru/news/1081493",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Замглавы МВД Армении: Выполнение 74 критериев Плана действий по либерализации визового режима - приоритет",
+    "image": "https://news.am/storage/media/26/12/15/8iTPRmVuHIyYt8RD.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T12:14:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081494": {
+    "url": "https://news.am/ru/news/1081494",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "AP: блогера La Gorreria Irapuato застрелили в Мексике в ходе прямого эфира",
+    "image": "https://news.am/storage/media/26/12/15/sCwgxjAoXHF7KGko.webp",
+    "rubric": "societe",
+    "date": "2026-12-15T12:56:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1081495": {
     "url": "https://news.am/ru/news/1081495",
     "lang": "ru",
@@ -6096,6 +6607,76 @@
     "date": "2026-12-15T12:24:41.000Z",
     "checkedAt": "2026-12-15T12:32:10.800Z",
     "stub": true
+  },
+  "https://news.am/ru/news/1081497": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Глава Еврокомиссии Урсула фон дер Ляйен анонсировала визит в Сербию 17 декабря для осмотра места взрыва на заводе в Бариче. Она заявила, что после инцидента Сербия 14 декабря обратилась к Механизму гражданской защиты ЕС, что позволит странам-участницам направить экспертов и мобильные лаборатории. Вместе с фон дер Ляйен в Сербию прибудет комиссар по расширению Марта Кос."
+    },
+    "url": "https://news.am/ru/news/1081497",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Фон дер Ляйен намерена посетить место взрыва на заводе в Сербии",
+    "image": "https://news.am/storage/media/26/12/15/Md8ejiXDutx2fDSK.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T13:10:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "bb3ee9981abc",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://news.am/ru/news/1081504": {
+    "url": "https://news.am/ru/news/1081504",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Изменились ли ожидания граждан Армении от возможного роста цен на Новый год? Глава ЦБ представил имеющиеся у него данные",
+    "image": "https://news.am/storage/media/26/12/15/JgLkixJbYHuEhJrE.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T12:55:08.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081507": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В Ереване на улице Назарбекяна, дом 31А, лифт упал в шахту с девятого этажа. В момент происшествия в кабине находились два человека, оба пострадали и находятся в тяжелом состоянии. На место ЧП выехали спасатели, информацию подтвердила полиция."
+    },
+    "url": "https://news.am/ru/news/1081507",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Ереване лифт сорвался с 9-го этажа в шахту: есть пострадавшие",
+    "image": "https://news.am/storage/media/26/12/15/jldFp9VmOa6B9uXw.webp",
+    "rubric": "societe",
+    "date": "2026-12-15T13:00:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "19bc44594cf9",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
+  },
+  "https://news.am/ru/news/1081508": {
+    "url": "https://news.am/ru/news/1081508",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Глава МТУИ Армении напоминает оппозиционерам: В 2026 году партия «Гражданский договор» и блок «Солидарность» победили на выборах в 26 из 34 укрупненных общин",
+    "image": "https://news.am/storage/media/26/12/15/yACVPkZMgsXQCiEz.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T12:58:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081509": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "15 декабря председатель ЦБ Армении Мартын Галстян сообщил, что в этом году регулятор приобрел на рынке рекордные 2 млрд долларов. Интервенции позволили укрепить курс драма и предотвратить его снижение ниже исторического минимума. Галстян отметил, что текущий курс доллара (360,5 драма) выше минимума в 305 драмов, зафиксированного несколько лет назад. Причиной ситуации назван значительный приток капитала в страну."
+    },
+    "url": "https://news.am/ru/news/1081509",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Центробанк Армении приобрел рекордное количество валюты: Глава ЦБ назвал причину",
+    "image": "https://news.am/storage/media/26/12/15/nB8SzA9wk0IrpGn7.webp",
+    "rubric": "economie",
+    "date": "2026-12-15T13:10:10.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "9ab44c106959",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%b0%d1%80%d0%b0%d1%80%d0%b0%d1%82-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b8-%d0%ba%d1%80%d0%b8%d1%81%d1%82%d0%be%d1%84%d0%b5%d1%80-%d0%bb%d0%b0%d0%bd%d0%b4%d0%b0%d1%83-%d0%be%d0%b1%d1%81/": {
     "attempts": 1,
@@ -6112,6 +6693,17 @@
     "checkedAt": "2026-12-15T09:31:38.310Z",
     "hash": "d8b9fd1f3be4",
     "lastCallAt": "2026-12-15T09:31:38.310Z"
+  },
+  "https://ru.armradio.am/2026/12/15/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd-%d0%ba%d0%b0%d0%b7%d0%b0%d1%80%d1%8f%d0%bd-%d0%bf%d1%80%d0%b8%d0%be%d1%80%d0%b8%d1%82%d0%b5%d1%82%d0%bd%d0%be%d0%b9-%d0%b7%d0%b0%d0%b4%d0%b0%d1%87%d0%b5%d0%b9-%d1%8f/": {
+    "url": "https://ru.armradio.am/2026/12/15/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd-%d0%ba%d0%b0%d0%b7%d0%b0%d1%80%d1%8f%d0%bd-%d0%bf%d1%80%d0%b8%d0%be%d1%80%d0%b8%d1%82%d0%b5%d1%82%d0%bd%d0%be%d0%b9-%d0%b7%d0%b0%d0%b4%d0%b0%d1%87%d0%b5%d0%b9-%d1%8f/",
+    "lang": "ru",
+    "source": "armradio",
+    "title": "Армен Казарян: приоритетной задачей является выполнение 74 контрольных показателей, установленных Планом действий по либерализации визового режима",
+    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/Screenshot-2026-12-15-170151-768x455.png",
+    "rubric": "politique",
+    "date": "2026-12-15T13:03:01.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "stub": true
   },
   "https://ru.armradio.am/2026/12/15/%d0%b0%d1%80%d0%bf%d0%b8%d0%bd%d0%b5-%d1%81%d0%b0%d1%80%d0%b3%d1%81%d1%8f%d0%bd-%d1%81-%d0%bc%d0%b0%d0%b3%d0%bd%d1%83%d1%81%d0%be%d0%bc-%d0%b1%d1%80%d1%83%d0%bd%d0%bd%d0%b5%d1%80%d0%be%d0%bc-%d0%be/": {
     "attempts": 1,
@@ -6652,6 +7244,22 @@
     "date": "2026-12-15T12:03:00.000Z",
     "checkedAt": "2026-12-15T12:32:10.800Z",
     "stub": true
+  },
+  "https://sport.news.am/arm/news/170921/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Երեւանի ԲԿՄԱ ֆուտբոլային ակումբը 15 դեկտեմբերի պաշտոնական հայտարարությամբ արձագանել է «Ուրարտու» ակումբի նախագահ Ջևան Չելոյանցի մեկնաբանությանը՝ ԲԿՄԱ-ի լուծարման մասին։ ԲԿՄԱ-ն նշեց, որ նման գնահատականները տարակուսելի են՝ հաշվի առնելով ակումբի տարիների աշխատանքը և համագործակցությունը։ ԲԿՄԱ-ն հիշեցրեց, որ «Ուրարտու»-ն վարձավճարով տրամադրել է ֆուտբոլիստներ խաղաժամանակ ապահովելու համար, իսկ դրանք հետագայում վերադարձել են կամ չշարունակել կարիերան։ ԲԿՄԱ-ն համարեց անազնիվ քաղել աշխատանքի պտուղները և համագործակցության առաջարկներ անել, իսկ հրապարակավ խոսել լուծարման մասին։"
+    },
+    "url": "https://sport.news.am/arm/news/170921/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԲԿՄԱ-ի հայտարարությունը՝ Ջևան Չելոյանցի մեկնաբանության վերաբերյալ",
+    "image": "https://sport.news.am/static/news/b/2026/12/170921.jpg",
+    "rubric": "sports",
+    "date": "2026-12-15T13:01:00.000Z",
+    "checkedAt": "2026-12-15T13:31:52.487Z",
+    "hash": "1f17870fbe67",
+    "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://sport.news.am/eng/news/170908/": {
     "attempts": 1,
