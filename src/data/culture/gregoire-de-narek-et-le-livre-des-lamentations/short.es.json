@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Gregorio de Narek · Siglo X",
+      "title": "El forjador del verbo",
+      "text": "Para expresar su clamor místico, el monje Gregorio de Narek forjó más de dos mil quinientas palabras en armenio clásico.",
+      "spoken": "Para su clamor místico, Gregorio de Narek forjó más de dos mil quinientas palabras.",
+      "big": false
+    },
+    {
+      "eyebrow": "Monasterio de Narekavank",
+      "title": "951",
+      "text": "Nacido en 951 en Vaspurakan cerca del lago de Van, Gregorio es confiado al monasterio de Narek con su hermano Hovhannes.",
+      "spoken": "Nacido en 951 cerca del lago de Van, Gregorio creció en el monasterio de Narek.",
+      "big": true
+    },
+    {
+      "eyebrow": "El Libro de las lamentaciones",
+      "title": "Desde el fondo del corazón",
+      "text": "Concluida hacia 1003, su obra cumbre abre casi todos sus capítulos con: «Palabras a Dios desde lo más profundo del corazón».",
+      "spoken": "Concluida hacia 1003, su obra maestra habla a Dios desde lo más profundo del corazón.",
+      "big": false
+    },
+    {
+      "eyebrow": "Una segunda Biblia",
+      "title": "Bajo la almohada",
+      "text": "Venerado en los hogares armenios, el Narek se ponía bajo la almohada por sus virtudes curativas junto a los enfermos.",
+      "spoken": "Considerado una segunda Biblia, el Narek cuidaba la cabecera de los enfermos.",
+      "big": false
+    },
+    {
+      "eyebrow": "Matenadaran de Ereván",
+      "title": "1173",
+      "text": "El manuscrito conservado más antiguo del Libro de las lamentaciones data de 1173 y contiene cuatro retratos de Grigor Mlichetsi.",
+      "spoken": "El manuscrito conservado más antiguo data de 1173 y reposa en Ereván.",
+      "big": true
+    },
+    {
+      "eyebrow": "Inspiración musical",
+      "title": "1985",
+      "text": "La recopilación inspiró al compositor Alfred Schnittke su monumental Concierto para coro en 1985.",
+      "spoken": "En 1985, el compositor Alfred Schnittke le dedicó su Concierto para coro.",
+      "big": true
+    },
+    {
+      "eyebrow": "Reconocimiento universal",
+      "title": "Doctor de la Iglesia",
+      "text": "El 12 de abril de 2015 en el Vaticano, el papa Francisco proclamó al poeta místico 36.º doctor de la Iglesia universal.",
+      "spoken": "El 12 de abril de 2015, el papa Francisco lo proclamó 36.º doctor de la Iglesia.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Gregorio de Narek",
+  "ytTitle": "Gregorio de Narek, el poeta armenio proclamado doctor de la Iglesia",
+  "ytLead": "Monje de Narekavank en el siglo X, Gregorio de Narek revolucionó la lengua armenia con su Libro de las lamentaciones. Elevado al rango de segunda Biblia por el pueblo armenio, su legado místico brilla hoy en todo el mundo.",
+  "sourceHash": "830b43573b5ab34f49d9e122f48646eb6938a5f18043a13518c9547c82dbbacf",
+  "model": "gemini-flash-latest"
+}

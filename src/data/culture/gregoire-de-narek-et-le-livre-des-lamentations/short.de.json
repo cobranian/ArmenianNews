@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Gregor von Narek · 10. Jahrhundert",
+      "title": "Der Schmied des Wortes",
+      "text": "Für seinen mystischen Schrei schuf Gregor von Narek über zweitausendfünfhundert neue Wörter im klassischen Armenisch.",
+      "spoken": "Für seinen mystischen Schrei schuf Gregor über zweitausendfünfhundert neue Wörter.",
+      "big": false
+    },
+    {
+      "eyebrow": "Kloster Narekawank",
+      "title": "951",
+      "text": "951 in Vaspurakan nahe dem Vansee geboren, kam Gregor mit seinem Bruder Hovhannes früh ins Kloster Narek.",
+      "spoken": "951 am Vansee geboren, wuchs Gregor im Kloster Narek auf.",
+      "big": true
+    },
+    {
+      "eyebrow": "Das Buch der Klagelieder",
+      "title": "Aus der Tiefe des Herzens",
+      "text": "Sein um 1003 vollendetes Werk beginnt fast jedes Kapitel mit «Worte an Gott aus der Tiefe des Herzens».",
+      "spoken": "Sein um 1003 vollendetes Werk spricht zu Gott aus der Tiefe des Herzens.",
+      "big": false
+    },
+    {
+      "eyebrow": "Eine zweite Bibel",
+      "title": "Unter dem Kopfkissen",
+      "text": "In armenischen Häusern verehrt, lag das Narek wegen seiner heilsamen Kraft oft unter dem Kopfkissen der Kranken.",
+      "spoken": "Als zweite Bibel verehrt, wachte das Narek am Krankenbett.",
+      "big": false
+    },
+    {
+      "eyebrow": "Matenadaran in Eriwan",
+      "title": "1173",
+      "text": "Die älteste Handschrift des Werks stammt von 1173 und enthält vier Porträts von Grigor Mlitschetsi.",
+      "spoken": "Die älteste erhaltene Handschrift stammt von 1173 und liegt in Eriwan.",
+      "big": true
+    },
+    {
+      "eyebrow": "Musikalische Inspiration",
+      "title": "1985",
+      "text": "Die Sammlung inspirierte Alfred Schnittke 1985 zu seinem monumentalen Konzert für Chor.",
+      "spoken": "1985 widmete ihm Alfred Schnittke sein Konzert für Chor.",
+      "big": true
+    },
+    {
+      "eyebrow": "Weltweite Anerkennung",
+      "title": "Kirchenlehrer",
+      "text": "Am 12. April 2015 erhob Papst Franziskus im Vatikan den mystischen Dichter zum 36. Kirchenlehrer.",
+      "spoken": "Am 12. April 2015 erhob ihn Papst Franziskus zum 36. Kirchenlehrer.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Gregor von Narek",
+  "ytTitle": "Gregor von Narek: Armenischer Mystiker und Kirchenlehrer",
+  "ytLead": "Als Mönch von Narekawank revolutionierte Gregor von Narek im 10. Jahrhundert mit dem Buch der Klagelieder die armenische Sprache. Von seinem Volk als zweite Bibel verehrt, strahlt sein Meisterwerk heute weltweit.",
+  "sourceHash": "830b43573b5ab34f49d9e122f48646eb6938a5f18043a13518c9547c82dbbacf",
+  "model": "gemini-flash-latest"
+}
