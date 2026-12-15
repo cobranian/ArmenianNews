@@ -1586,7 +1586,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/Tin1iCMqUy1RpSaSpmaTvyDh7WdY6xdsTvkz6jcY.webp",
     "rubric": "armenie",
     "date": "2026-12-15T19:35:00.000Z",
-    "checkedAt": "2026-12-15T22:01:51.464Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z",
     "hash": "cfcc1de9d8f6",
     "lastCallAt": "2026-12-15T20:32:24.612Z"
   },
@@ -3993,7 +3993,7 @@
     "checkedAt": "2026-12-15T19:32:04.442Z"
   },
   "https://asbarez.am/archives/514484": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/514484",
     "lang": "hy",
@@ -4002,7 +4002,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/15114357/1215Eisenkot.jpg",
     "rubric": "monde",
     "date": "2026-12-15T19:44:43.000Z",
-    "checkedAt": "2026-12-15T22:01:51.464Z"
+    "checkedAt": "2026-12-15T22:31:04.733Z"
   },
   "https://asbarez.am/archives/514489": {
     "url": "https://asbarez.am/archives/514489",
@@ -4062,15 +4062,16 @@
     "stub": true
   },
   "https://asbarez.am/archives/514519": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514519",
     "lang": "hy",
     "source": "asbarez",
     "title": "Արտակ Բեգլարեանի Կուրութիւնը Ծաղրելուն Համար Քրէական Գործ Յարուցուած Է",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/15131334/1215Ardag.jpg",
     "rubric": "armenie",
-    "date": "2026-12-15T21:13:01.000Z",
-    "checkedAt": "2026-12-15T21:31:04.145Z",
-    "stub": true
+    "date": "2026-12-15T22:12:04.000Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z"
   },
   "https://asbarez.am/archives/514528": {
     "attempts": 1,
@@ -4083,6 +4084,17 @@
     "rubric": "armenie",
     "date": "2026-12-15T21:28:08.000Z",
     "checkedAt": "2026-12-15T22:01:51.464Z"
+  },
+  "https://asbarez.am/archives/514542": {
+    "url": "https://asbarez.am/archives/514542",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Ազդեցիկ Քաղաքական Եւ Համայնքային Գործիչ Ուոլթըր Քարապեան Կնքեց Իր Մահկանացուն",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/15140419/1215WalterKarabaian1-1.jpg",
+    "rubric": "politique",
+    "date": "2026-12-15T21:51:47.000Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z",
+    "stub": true
   },
   "https://asbarez.com/aua-center-for-ethics-in-public-affairs-welcomes-three-new-researchers/": {
     "attempts": 1,
@@ -8374,7 +8386,7 @@
     "image": "https://news.am/storage/media/26/12/15/HpPC7w2RJWJBBvQz.webp",
     "rubric": "societe",
     "date": "2026-12-15T20:38:00.000Z",
-    "checkedAt": "2026-12-15T22:01:51.464Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z",
     "hash": "189430fbfc2f"
   },
   "https://news.am/hy/news/1081606": {
@@ -8452,6 +8464,19 @@
     "checkedAt": "2026-12-15T21:31:04.145Z",
     "hash": "01fc34b6a1f6",
     "lastCallAt": "2026-12-15T21:31:04.145Z"
+  },
+  "https://news.am/hy/news/1081613": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1081613",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփն ամփոփել է Դորալում անցկացված G20-ի գագաթնաժողովի արդյունքները. «ԱՄՆ-ին կրկին հարգում են ավելի, քան՝ երբևէ»",
+    "image": "https://news.am/storage/media/26/12/16/OfWrXojwqvvh2bvx.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T22:09:08.000Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z",
+    "hash": "6d060314a500"
   },
   "https://news.am/ru/news/1081330": {
     "attempts": 1,
@@ -10128,7 +10153,7 @@
     "image": "https://news.am/storage/media/26/12/15/HpPC7w2RJWJBBvQz.webp",
     "rubric": "societe",
     "date": "2026-12-15T20:38:00.000Z",
-    "checkedAt": "2026-12-15T22:01:51.464Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z",
     "hash": "fbadc1948b71"
   },
   "https://news.am/ru/news/1081606": {
@@ -10206,6 +10231,19 @@
     "checkedAt": "2026-12-15T21:31:04.145Z",
     "hash": "994713cca103",
     "lastCallAt": "2026-12-15T21:31:04.145Z"
+  },
+  "https://news.am/ru/news/1081613": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1081613",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Трамп подвёл итоги саммита G20 в Дорале: «США вновь уважают как никогда прежде»",
+    "image": "https://news.am/storage/media/26/12/16/OfWrXojwqvvh2bvx.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T22:09:08.000Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z",
+    "hash": "84613147cd2f"
   },
   "https://ru.armradio.am/2026/12/15/%d0%b0%d1%80%d0%b0%d1%80%d0%b0%d1%82-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b8-%d0%ba%d1%80%d0%b8%d1%81%d1%82%d0%be%d1%84%d0%b5%d1%80-%d0%bb%d0%b0%d0%bd%d0%b4%d0%b0%d1%83-%d0%be%d0%b1%d1%81/": {
     "attempts": 1,
@@ -10740,8 +10778,8 @@
     "image": "https://soyarmenio.com/wp-content/uploads/2026/12/mirziyoyev-Uzbekistan-tripp-767x422.jpg",
     "rubric": "economie",
     "date": "2026-12-15T21:45:00.000Z",
-    "checkedAt": "2026-12-15T22:01:51.464Z",
-    "hash": "71c28f1637d7"
+    "checkedAt": "2026-12-15T22:31:04.733Z",
+    "hash": "4ce491a2d8f7"
   },
   "https://soyarmenio.com/pashinyan-armenia-g20-miami-agenda-paz/": {
     "attempts": 1,
@@ -10817,6 +10855,19 @@
     "checkedAt": "2026-12-15T19:32:04.442Z",
     "hash": "b9eda56524ad",
     "lastCallAt": "2026-12-15T19:32:04.442Z"
+  },
+  "https://soyarmenio.com/tokayev-kazajistan-ferrocarriles-carreteras-tripp/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://soyarmenio.com/tokayev-kazajistan-ferrocarriles-carreteras-tripp/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Tokayev anuncia que firmas de Kazajistán están listas para construir vías y carreteras de TRIPP",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Tokayev-767x431.jpg",
+    "rubric": "monde",
+    "date": "2026-12-15T22:10:00.000Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z",
+    "hash": "6aa810d548b9"
   },
   "https://soyarmenio.com/tokayev-mirziyoyev-respaldan-tripp-g20/": {
     "attempts": 1,
@@ -11218,7 +11269,7 @@
     "image": "https://sport.news.am/static/news/b/2026/12/170933.jpg",
     "rubric": "sports",
     "date": "2026-12-15T21:52:00.000Z",
-    "checkedAt": "2026-12-15T22:01:51.464Z",
+    "checkedAt": "2026-12-15T22:31:04.733Z",
     "hash": "b3e26b9cefa8"
   },
   "https://sport.news.am/eng/news/170908/": {
