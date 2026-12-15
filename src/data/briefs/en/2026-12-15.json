@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-15",
+  "lang": "en",
+  "generatedAt": "2026-12-15T03:31:04.660Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian media focus on the G20 summit where Prime Minister Pashinyan highlighted peace progress with Azerbaijan and the TRIPP connectivity project, while new IRI polling shows declining domestic support for the government and strong backing for EU membership. Other key stories include an assassination attempt report by the premier's wife, EU sanctions on Russian officials over interference in Armenia, and cultural and sports updates.",
+  "topics": [
+    {
+      "title": "Pashinyan at G20: Peace with Azerbaijan and TRIPP corridor",
+      "text": "Prime Minister Nikol Pashinyan told the G20 summit that peace has been established with Azerbaijan and hailed the TRIPP connectivity project as a milestone. He also held brief talks with the Chinese president, the Italian prime minister, and had informal exchanges with Donald Trump and other leaders on the sidelines.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268316",
+          "title": "Nikol Pashinyan speaks briefly with Chinese president"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268315",
+          "title": "Nikol Pashinyan speaks briefly with Italian prime minister in Miami"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268311",
+          "title": "Aliyev says a new phase has begun in Armenia–Azerbaijan relations"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268314",
+          "title": "Peace has been established between Armenia and Azerbaijan, Pashinyan tells G20 summit"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/14/pashinyan-hails-armenia-azerbaijan-peace-milestone-and-tripp-connectivity-project-at-g20-summit/",
+          "title": "Pashinyan hails Armenia-Azerbaijan peace milestone and TRIPP connectivity project at G20 Summit"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/14/armenian-pm-participates-in-g20-summit/",
+          "title": "Armenian PM participates in G20 summit"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268301",
+          "title": "Pashinyan has informal exchanges with Trump and other leaders on sidelines of G20 summit"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268291",
+          "title": "G20 summit participants arrive at Trump’s golf club in Florida"
+        }
+      ]
+    },
+    {
+      "title": "IRI survey shows waning support for Pashinyan, strong EU backing",
+      "text": "A new International Republican Institute survey finds only 23% of respondents trust Prime Minister Pashinyan, while 53% favor EU membership. The poll also identifies Turkey and Azerbaijan as the main political threats and shows the Armenian Church and Army retain the highest public trust.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/pashinyans-popularity-wanes-as-opposition-to-tripp-grows-iri-survey-finds/",
+          "title": "Pashinyan’s Popularity Wanes as Opposition to TRIPP Grows, IRI Survey Finds"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015975",
+          "title": "New survey reveals Armenians skeptical toward TRIPP"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1081234",
+          "title": "PM Pashinyan trusted by 23% of respondents in Armenia, as per IRI survey"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1081233",
+          "title": "IRI survey: 53% of respondents in Armenia favor country’s EU membership"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1081217",
+          "title": "Turkey and Azerbaijan are main political threats to Armenia, IRI survey says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1081216",
+          "title": "IRI survey: Armenian church, army remain institutions with highest public trust"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/14/iri-survey-finds-growing-focus-on-economic-prosperity-among-armenians-strong-support-for-eu-accession-confidence-in-democratic-institutions/",
+          "title": "IRI survey finds growing focus on economic prosperity among Armenians, strong support for EU accession, confidence in democratic institutions"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015967",
+          "title": "Support for potential EU membership drops slightly among Armenians, yet over 50% would still vote ‘yes’ if a referendum were held now"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1015965",
+          "title": "More than 60% of Armenians believe June parliamentary election was free and fair"
+        }
+      ]
+    },
+    {
+      "title": "EU sanctions Russian officials for interference in Armenia",
+      "text": "The European Union has imposed sanctions on prominent Russian presidential administration officials, accusing them of interfering in Armenia's internal affairs. The move comes amid shifting geopolitical dynamics in the South Caucasus.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1081229",
+          "title": "EU accuses prominent Russia presidential administration officials of interfering in Armenia’s affairs, imposes sanctions"
+        }
+      ]
+    },
+    {
+      "title": "Anna Hakobyan reports 2021 assassination attempt",
+      "text": "The Prime Minister's wife, Anna Hakobyan, has reported to law enforcement authorities that an assassination attempt was made against her in 2021. The Prosecutor General's Office is now processing the report.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/14/anna-hakobyan-reports-2021-assassination-attempt-to-law-enforcement-authorities/",
+          "title": "Anna Hakobyan reports 2021 assassination attempt to law enforcement authorities"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1081202",
+          "title": "Armenia Prosecutor's Office processes premier's wife’s report on assassination attempt against her"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1081192",
+          "title": "Armenia PM’s wife: Assassination attempt was made on me in 2021 (VIDEO)"
+        }
+      ]
+    },
+    {
+      "title": "Armenia–Azerbaijan peace opens Central Asia transport links",
+      "text": "Uzbek President Shavkat Mirziyoyev stated that the peace process between Armenia and Azerbaijan creates opportunities to expand transport connections between Central Asia and the South Caucasus. Cement imports from Türkiye by rail have also commenced.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268319",
+          "title": "Armenia–Azerbaijan peace opens opportunities to expand transport links between Central Asia and South Caucasus, Mirziyoyev says"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268318",
+          "title": "Cement imported into Armenia from Türkiye by rail"
+        }
+      ]
+    },
+    {
+      "title": "Arman Tsarukyan wins at Hype Dubai, eyes Yerevan fight",
+      "text": "Armenian UFC contender Arman Tsarukyan secured a victory at the Hype Dubai event. He is also slated to compete in an upcoming event in Yerevan.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170907/",
+          "title": "Arman Tsarukyan wins at Hype Dubai (video)"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/170897/",
+          "title": "Arman Tsarukyan to сompete in Yerevan"
+        }
+      ]
+    },
+    {
+      "title": "Human Rights Watch warns on mandatory phone registration bill",
+      "text": "Human Rights Watch has stated that Armenia's proposed mandatory phone registration legislation poses a significant threat to privacy rights. The bill is currently under discussion.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/human-rights-watch-says-armenias-mandatory-phone-registration-bill-threatens-privacy/",
+          "title": "Human Rights Watch Says Armenia’s Mandatory Phone Registration Bill Threatens Privacy"
+        }
+      ]
+    }
+  ]
+}

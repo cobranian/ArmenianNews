@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-15",
+  "lang": "es",
+  "generatedAt": "2026-12-15T03:31:04.660Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La agenda informativa está dominada por la participación armenia en el G20 de Miami y los avances en la normalización con Azerbaiyán, junto con temas de política interior, sociedad y diáspora.",
+  "topics": [
+    {
+      "title": "Diálogo Armenia-Azerbaiyán en el G20 de Miami",
+      "text": "El primer ministro Nikol Pashinyan y el presidente Ilham Aliyev mantuvieron un encuentro informal en la cumbre del G20 en Doral, donde celebraron los avances hacia la paz aunque Azerbaiyán aún no ha firmado el tratado. Aliyev anunció una nueva etapa en las relaciones y destacó el rol de Donald Trump, mientras líderes de Kazajistán y Uzbekistán respaldaron la iniciativa TRIPP vinculada al Corredor Medio.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/aliyev-nueva-etapa-azerbaiyan-armenia-g20/",
+          "title": "Aliyev anuncia una nueva etapa de Azerbaiyán con Armenia y destaca el rol de Trump en el G20"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/nikol-pashinyan-e-ilham-aliyev-celebraron-la-paz-en-el-g20-pese-a-que-azerbaiyan-todavia-no-firmo-el-tratado-con-armenia-nos-hicimos-amigos/",
+          "title": "Nikol Pashinyan e Ilham Aliyev celebraron la “paz” en el G20, pese a que Azerbaiyán todavía no firmó el tratado con Armenia: “Nos hicimos amigos”"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tokayev-mirziyoyev-respaldan-tripp-g20/",
+          "title": "Tokayev y Mirziyoyev respaldan TRIPP en el G20 de Miami y lo vinculan al Corredor Medio y La Franja y la Ruta"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/arranca-g20-doral-miami-pashinyan-aliyev-erdoga/",
+          "title": "Arranca el G20 en Doral (Miami) con diálogo informal entre Pashinyan, Aliyev y Erdogan"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/ruta-trump-tripp-asia-central-g20-miami/",
+          "title": "Ruta Trump (TRIPP) se amplía hacia Asia Central en el G20 de Miami"
+        }
+      ]
+    },
+    {
+      "title": "Actividad diplomática de Pashinyan en Estados Unidos",
+      "text": "Durante su visita oficial a EE. UU., el primer ministro armenio sostuvo una breve conversación con el presidente de China y su embajador en Washington dialogó con líderes tecnológicos y financieros como antesala del G20.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268316",
+          "title": "Nikol Pashinyan mantuvo una breve conversación con el presidente de China"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/embajador-armenia-estados-unidos-reuniones-lideres/",
+          "title": "Embajador de Armenia en Estados Unidos dialoga con líderes tecnológicos y financieros antes del G20"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268209",
+          "title": "Nikol Pashinyan llegó a Estados Unidos en visita oficial"
+        }
+      ]
+    },
+    {
+      "title": "Primer envío ferroviario comercial Turquía-Armenia",
+      "text": "Armenia importó cemento desde Turquía a través del ferrocarril en lo que constituye el primer envío de este tipo, transportando 1.000 toneladas. El presidente uzbeko Mirziyoyev señaló que la paz entre Armenia y Azerbaiyán abre oportunidades para ampliar conexiones de transporte entre Asia Central y el Cáucaso Sur.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268318",
+          "title": "Armenia importó cemento de Turquía por vía ferroviaria"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268319",
+          "title": "Mirziyóyev: “La paz entre Armenia y Azerbaiyán abre nuevas oportunidades para ampliar las conexiones de transporte entre Asia Central y el Cáucaso Sur”"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pacific-eurasia-transporta-tren-turquia-armenia/",
+          "title": "Pacific Eurasia transporta 1.000 toneladas en el primer envío ferroviario Turquía-Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Cooperación militar Armenia-Grecia para 2027",
+      "text": "Ambos países firmaron en Atenas su programa de cooperación militar para el año 2027, reforzando los lazos de defensa en el contexto regional.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-grecia-programa-cooperacion-militar-2027/",
+          "title": "Armenia y Grecia firman en Atenas su programa de cooperación militar para 2027"
+        }
+      ]
+    },
+    {
+      "title": "Encuesta IRI: apoyo al rumbo prooccidental y a Contrato Civil",
+      "text": "Una encuesta del International Republican Institute muestra que el partido Contrato Civil sube al 34% de intención de voto y que el 53% de los armenios respalda la orientación prooccidental del gobierno. La mayoría de los consultados también apoya una eventual adhesión a la Unión Europea.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/encuesta-iri-armenia-contrato-civil-2026/",
+          "title": "Encuesta del IRI en Armenia: Contrato Civil sube al 34% y el 53% apoya el rumbo prooccidental"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268237",
+          "title": "La mayoría de los encuestados apoya una posible adhesión de Armenia a la Unión Europea"
+        }
+      ]
+    },
+    {
+      "title": "Situación de derechos humanos y libertad de prensa en Azerbaiyán",
+      "text": "Reporteros Sin Fronteras ubicó a Azerbaiyán como el cuarto país con más periodistas encarcelados y calificó a Ilham Aliyev como 'depredador de la libertad de prensa'. En Armenia, la Defensora de los Derechos Humanos advirtió que las fuerzas políticas son las principales obstaculizadoras de la igualdad de derechos y la lucha contra la discriminación.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/azerbaiyan-se-ubico-como-el-4o-pais-del-mundo-con-mas-periodistas-encarcelados-reporteros-sin-fronteras-califico-a-ilham-aliyev-como-un-depredador-de-la-libertad-de-prensa/",
+          "title": "Azerbaiyán se ubicó como el 4º país del mundo con más periodistas encarcelados: Reporteros Sin Fronteras calificó a Ilham Aliyev como un “depredador de la libertad de prensa”"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268287",
+          "title": "Defensora de los Derechos Humanos: “Las fuerzas políticas son los principales actores que obstaculizan el desarrollo de la igualdad de derechos y la lucha contra la discriminación en Armenia”"
+        }
+      ]
+    },
+    {
+      "title": "Salud adolescente y sismicidad en Armenia",
+      "text": "La OMS alerta que el 79% de los adolescentes en Armenia no alcanza los niveles recomendados de actividad física. Además, se registró un terremoto a 19 km al noreste de Garni.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/oms-alerta-adolescentes-armenia-actividad-fisica/",
+          "title": "El 79% de los adolescentes en Armenia no alcanza la actividad física recomendada, alerta la OMS"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268207",
+          "title": "Se registró un terremoto a 19 km al noreste de la localidad de Garni, en Armenia"
+        }
+      ]
+    }
+  ]
+}

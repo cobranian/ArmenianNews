@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-15",
+  "lang": "de",
+  "generatedAt": "2026-12-15T03:31:04.660Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten über die Teilnahme von Premierminister Nikol Pashinyan am G20-Gipfel in Miami sowie über innenpolitische Entwicklungen und regionale Themen.",
+  "topics": [
+    {
+      "title": "Pashinyan nimmt am G20-Gipfel in Miami teil",
+      "text": "Der armenische Premierminister Nikol Pashinyan ist in Miami eingetroffen, um am G20-Gipfel teilzunehmen. Er führte dort Gespräche mit US-Präsident Donald Trump und weiteren Staats- und Regierungschefs. Auch der türkische Präsident Erdoğan diskutierte am Rande des Gipfels neue Handelsrouten mit Trump.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-se-rend-a-miami-pour-le-sommet-du-g20/",
+          "title": "Pachinian se rend à Miami pour le sommet du G20"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-turc-erdogan-discute-de-nouvelles-routes-commerciales-avec-trump-au-sommet-du-g20/",
+          "title": "Le président turc Erdoğan discute de nouvelles routes commerciales avec Trump au sommet du G20"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268301",
+          "title": "Nikol Pashinyan a échangé avec Donald Trump et d’autres dirigeants en marge du sommet du G20"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268296",
+          "title": "Nikol Pashinyan est arrivé sur le site où se tient le sommet du G20"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268291",
+          "title": "Les participants au sommet du G20 arrivent au club de golf de Donald Trump, en Floride"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-mise-en-oeuvre-du-projet-tripp-apportera-des-benefices-pratiques-a-tous-les-pays-de-la-region-et-de-la-cei-declare-pachinian/",
+          "title": "La mise en œuvre du projet TRIPP apportera des bénéfices pratiques à tous les pays de la région et de la CEI, déclare Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Friedensabkommen mit Aserbaidschan: Parlamentarische Unterstützung signalisiert",
+      "text": "Die Fraktion «Armenische Kraft» hat angekündigt, im Parlament für die Ratifizierung eines Friedensabkommens mit Aserbaidschan zu stimmen, falls die Vorlage eingebracht wird. Dies deutet auf eine mögliche parlamentarische Mehrheit für den Vertrag hin.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268232",
+          "title": "La faction « Force arménienne » votera en faveur de la ratification de l’accord de paix avec l’Azerbaïdjan si la question est soumise au Parlement"
+        }
+      ]
+    },
+    {
+      "title": "Pashinyan greift Opposition scharf an",
+      "text": "Premierminister Pashinyan hat die Opposition in einer Rede als Verräter, Opportunisten und Lügner bezeichnet. Die verbale Eskalation spiegelt die anhaltenden innenpolitischen Spannungen wider.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/vous-etes-des-traitres-des-opportunistes-et-des-menteurs-declare-pachinian-a-lopposition/",
+          "title": "Vous êtes des traîtres, des opportunistes et des menteurs, déclare Pachinian à l’opposition"
+        }
+      ]
+    },
+    {
+      "title": "Mehrheit der Armenier hält Juni-Wahlen für frei und fair",
+      "text": "Laut einer Umfrage von Civilnet sind über 60 Prozent der Armenier der Ansicht, dass die Parlamentswahlen im Juni frei und fair abgelaufen sind. Das Ergebnis stärkt die Legitimität der aktuellen Regierung.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015965",
+          "title": "Plus de 60 % des Arméniens estiment que les élections législatives de juin ont été libres et équitables"
+        }
+      ]
+    },
+    {
+      "title": "Gericht verurteilt Kocharian zu Entschuldigung",
+      "text": "Ein armenisches Gericht hat den ehemaligen Präsidenten Robert Kocharian verpflichtet, sich bei Parlamentspräsident Alen Simonyan für die Beleidigung als «dumm» zu entschuldigen. Das Urteil markiert einen seltenen rechtlichen Schritt gegen einen Ex-Staatschef.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-tribunal-armenien-ordonne-a-lancien-president-robert-kotcharian-de-sexcuser-pour-avoir-traite-alen-simonyan-de-stupide/",
+          "title": "Un tribunal arménien ordonne à l’ancien président Robert Kotcharian de s’excuser pour avoir traité Alen Simonyan de ‘stupide’"
+        }
+      ]
+    },
+    {
+      "title": "Türkisches Unternehmen übernimmt Transport nach Armenien",
+      "text": "Ein türkisches Logistikunternehmen wird 1000 Tonnen Güter nach Armenien transportieren. Die Entwicklung deutet auf eine schrittweise Normalisierung der wirtschaftlichen Beziehungen zwischen den beiden Ländern hin.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/une-entreprise-turque-prend-en-charge-le-transport-de-1000-tonnes-de-marchandises-vers-larmenie/",
+          "title": "Une entreprise turque prend en charge le transport de 1000 tonnes de marchandises vers l’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Geburtsort «Aserbaidschan» bleibt in Pässen von Karabach-Armeniern",
+      "text": "Armenien beibehält die Angabe «Aserbaidschan» als Geburtsort in den Pässen von Armeniern aus Bergkarabach. Die Regelung betrifft die Dokumentation der betroffenen Bevölkerungsgruppe.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-maintient-la-mention-azerbaidjan-comme-lieu-de-naissance-dans-les-passeports-des-armeniens-du-karabagh/",
+          "title": "L’Arménie maintient la mention « Azerbaïdjan » comme lieu de naissance dans les passeports des Arméniens du Karabagh"
+        }
+      ]
+    }
+  ]
+}

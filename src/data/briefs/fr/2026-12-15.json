@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-15",
+  "lang": "fr",
+  "generatedAt": "2026-12-15T03:31:04.660Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "L'actualité est dominée par la participation du Premier ministre Nikol Pachinian au sommet du G20 à Miami, où il a rencontré plusieurs dirigeants, ainsi que par des développements politiques internes et des questions régionales.",
+  "topics": [
+    {
+      "title": "Participation de Nikol Pachinian au sommet du G20 à Miami",
+      "text": "Le Premier ministre arménien est arrivé à Miami pour prendre part au sommet du G20. En marge de la rencontre, il a échangé avec le président américain Donald Trump et d'autres dirigeants mondiaux.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-se-rend-a-miami-pour-le-sommet-du-g20/",
+          "title": "Pachinian se rend à Miami pour le sommet du G20"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268301",
+          "title": "Nikol Pashinyan a échangé avec Donald Trump et d’autres dirigeants en marge du sommet du G20"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268296",
+          "title": "Nikol Pashinyan est arrivé sur le site où se tient le sommet du G20"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268291",
+          "title": "Les participants au sommet du G20 arrivent au club de golf de Donald Trump, en Floride"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-mise-en-oeuvre-du-projet-tripp-apportera-des-benefices-pratiques-a-tous-les-pays-de-la-region-et-de-la-cei-declare-pachinian/",
+          "title": "La mise en œuvre du projet TRIPP apportera des bénéfices pratiques à tous les pays de la région et de la CEI, déclare Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Tensions politiques internes et critiques de l'opposition",
+      "text": "Nikol Pachinian a vivement critiqué l'opposition lors d'une intervention publique, la qualifiant de traîtres et de menteurs. Par ailleurs, un tribunal a ordonné à l'ancien président Robert Kotcharian de présenter des excuses pour des propos tenus à l'encontre du président de l'Assemblée nationale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/vous-etes-des-traitres-des-opportunistes-et-des-menteurs-declare-pachinian-a-lopposition/",
+          "title": "Vous êtes des traîtres, des opportunistes et des menteurs, déclare Pachinian à l’opposition"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-tribunal-armenien-ordonne-a-lancien-president-robert-kotcharian-de-sexcuser-pour-avoir-traite-alen-simonyan-de-stupide/",
+          "title": "Un tribunal arménien ordonne à l’ancien président Robert Kotcharian de s’excuser pour avoir traité Alen Simonyan de ‘stupide’"
+        }
+      ]
+    },
+    {
+      "title": "Accord de paix avec l'Azerbaïdjan : position du parlement",
+      "text": "La faction « Force arménienne » a annoncé qu'elle voterait en faveur de la ratification de l'accord de paix avec l'Azerbaïdjan si le texte est soumis au Parlement. Cette déclaration intervient dans un contexte de discussions régionales sur la normalisation des relations.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268232",
+          "title": "La faction « Force arménienne » votera en faveur de la ratification de l’accord de paix avec l’Azerbaïdjan si la question est soumise au Parlement"
+        }
+      ]
+    },
+    {
+      "title": "Nouvelles routes commerciales et projet régional TRIPP",
+      "text": "Le président turc Recep Tayyip Erdoğan a discuté de nouvelles routes commerciales avec Donald Trump lors du G20. Nikol Pachinian a souligné que la mise en œuvre du projet TRIPP apporterait des bénéfices pratiques à la région et aux pays de la CEI.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-turc-erdogan-discute-de-nouvelles-routes-commerciales-avec-trump-au-sommet-du-g20/",
+          "title": "Le président turc Erdoğan discute de nouvelles routes commerciales avec Trump au sommet du G20"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-mise-en-oeuvre-du-projet-tripp-apportera-des-benefices-pratiques-a-tous-les-pays-de-la-region-et-de-la-cei-declare-pachinian/",
+          "title": "La mise en œuvre du projet TRIPP apportera des bénéfices pratiques à tous les pays de la région et de la CEI, déclare Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Transport de marchandises par une entreprise turque vers l'Arménie",
+      "text": "Une entreprise turque a pris en charge le transport de 1000 tonnes de marchandises à destination de l'Arménie. Cette opération s'inscrit dans le cadre du développement des échanges commerciaux entre les deux pays.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/une-entreprise-turque-prend-en-charge-le-transport-de-1000-tonnes-de-marchandises-vers-larmenie/",
+          "title": "Une entreprise turque prend en charge le transport de 1000 tonnes de marchandises vers l’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Situation des Arméniens du Karabagh : mentions dans les passeports",
+      "text": "L'Arménie maintient la mention « Azerbaïdjan » comme lieu de naissance dans les passeports délivrés aux Arméniens originaires du Karabagh. Cette décision administrative concerne les documents d'identité de cette population.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-maintient-la-mention-azerbaidjan-comme-lieu-de-naissance-dans-les-passeports-des-armeniens-du-karabagh/",
+          "title": "L’Arménie maintient la mention « Azerbaïdjan » comme lieu de naissance dans les passeports des Arméniens du Karabagh"
+        }
+      ]
+    },
+    {
+      "title": "Coopération judiciaire avec les États-Unis et liberté de la presse",
+      "text": "La procureure générale Anna Vardapetyan a examiné des questions de coopération juridique avec le chargé d'affaires américain par intérim. Par ailleurs, Reporters sans frontières classe l'Azerbaïdjan au quatrième rang mondial pour le nombre de journalistes emprisonnés.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268292",
+          "title": "Anna Vardapetyan et le chargé d’affaires par intérim des États-Unis ont examiné des questions de coopération juridique"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lazerbaidjan-se-classe-quatrieme-mondial-pour-le-nombre-de-journalistes-emprisonnes-selon-rsf/",
+          "title": "L’Azerbaïdjan se classe quatrième mondial pour le nombre de journalistes emprisonnés, selon RSF"
+        }
+      ]
+    }
+  ]
+}
