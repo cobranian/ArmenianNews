@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:23:46.915Z",
+  "generatedAt": "2026-12-15T08:23:46.726Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-11T05:39:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-11T05:39:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -439,16 +439,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
-          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
-          "date": "2026-11-12T07:03:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
-        },
-        {
           "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
           "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
           "date": "2026-11-12T06:46:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
+        },
+        {
+          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
+          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
+          "date": "2026-11-12T07:03:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -548,6 +548,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Pashinyan attends official dinner hosted by Trump for G20 leaders",
+            "url": "https://en.armradio.am/2026/12/15/pashinyan-attends-official-dinner-hosted-by-trump-for-g20-leaders/",
+            "date": "2026-12-15T07:23:20.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2026/12/13A5410-1536x1024-1-768x512.jpg",
+            "category": "Politics"
+          },
+          {
             "title": "Armenian PM, Kazakh President discuss bilateral ties and TRIPP project",
             "url": "https://en.armradio.am/2026/12/15/armenian-pm-kazakh-president-discuss-bilateral-ties-and-tripp-project/",
             "date": "2026-12-15T06:03:17.000Z",
@@ -609,19 +616,19 @@
             "date": "2026-12-10T10:08:38.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2025/10/Nikol-Pashinyan-CIS-10-768x512.jpg",
             "category": "Politics"
-          },
-          {
-            "title": "Pashinyan describes “Western Azerbaijan” narrative as unacceptable",
-            "url": "https://en.armradio.am/2026/12/09/pashinyan-describes-western-azerbaijan-narrative-as-unacceptable/",
-            "date": "2026-12-09T13:32:41.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/08/Nikol-Pashinyan-NA-83-768x512.jpg",
-            "category": "Politics"
           }
         ]
       },
       {
         "categoryKey": "society",
         "articles": [
+          {
+            "title": "California doctor Lilit Baltaian extradited from Spain after fleeing $1.5 million Medicare fraud case",
+            "url": "https://en.armradio.am/2026/12/15/california-doctor-lilit-baltaian-extradited-from-spain-after-fleeing-1-5-million-medicare-fraud-case/",
+            "date": "2026-12-15T07:21:49.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2026/12/dsc_0377-768x511.jpg",
+            "category": "Society"
+          },
           {
             "title": "Anna Hakobyan reports 2021 assassination attempt to law enforcement authorities",
             "url": "https://en.armradio.am/2026/12/14/anna-hakobyan-reports-2021-assassination-attempt-to-law-enforcement-authorities/",
@@ -683,13 +690,6 @@
             "url": "https://en.armradio.am/2026/12/08/armenian-embassy-supports-publication-of-armenian-poet-bedros-tourians-works-in-georgian/",
             "date": "2026-12-08T11:52:03.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2026/12/925704196_1471247448530317_6029857126495314844_n-768x618.jpg",
-            "category": "Society"
-          },
-          {
-            "title": "10 injured in minibus crash on Yerevan-Gyumri highway",
-            "url": "https://en.armradio.am/2026/12/08/10-injured-in-minibus-crash-on-yerevan-gyumri-highway/",
-            "date": "2026-12-08T08:10:44.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/12/8v6mkuGbXYCt5JOyQhCrnxJA8O3CWUfbRj1U2fgR-768x512.webp",
             "category": "Society"
           }
         ]
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Արփինե Սարգսյանը Բրյուսելում հանդիպել է Մագնուս Բրունների հետ. քննարկվել է վիզաների ազատականացման ընթացքը",
+            "url": "https://hy.armradio.am/archives/776964",
+            "date": "2026-12-15T07:26:23.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/938439256_1176126198226454_8950634887593326881_n-768x512.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Իսպանիան ԱՄՆ-ին է հանձնել 4,5 տարվա ազատազրկման դատապարտված բժիշկ Լիլիթ Բալթայանին",
             "url": "https://hy.armradio.am/archives/776961",
             "date": "2026-12-15T07:05:09.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/776675",
             "date": "2026-12-14T14:15:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/MHM0159903-1536x967-1-768x484.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Ապամոնտաժվել են ինքնակամ տեղադրված մետաղական կրպակներ",
-            "url": "https://hy.armradio.am/archives/776670",
-            "date": "2026-12-14T13:45:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3910-768x430.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Ռուսաստանի և Ուկրաինայի միջև ռազմագերիների փոխանակումը կմեկնարկի երեքշաբթի. БЕЛТА",
+            "url": "https://hy.armradio.am/archives/776978",
+            "date": "2026-12-15T08:06:29.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/667973144694120-768x411.jpeg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Բաֆեթն իր կարողության մեծ մասը կտակել է բարեգործական նպատակների համար",
             "url": "https://hy.armradio.am/archives/776953",
             "date": "2026-12-15T06:41:39.000Z",
@@ -1435,13 +1442,6 @@
             "url": "https://hy.armradio.am/archives/776566",
             "date": "2026-12-14T07:14:18.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2025/09/iran-mfa-768x432.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Թրամփը կոչ է արել հարգանք դրսևորել Պուտինի նկատմամբ G20-ի գագաթնաժողովի ընթացքում",
-            "url": "https://hy.armradio.am/archives/776554",
-            "date": "2026-12-14T06:37:46.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6584-768x432.jpeg",
             "category": "Կարևոր"
           }
         ]
@@ -1602,6 +1602,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Состоялась встреча премьер-министра Армении и президента Казахстана",
+            "url": "https://ru.armradio.am/2026/12/15/%d1%81%d0%be%d1%81%d1%82%d0%be%d1%8f%d0%bb%d0%b0%d1%81%d1%8c-%d0%b2%d1%81%d1%82%d1%80%d0%b5%d1%87%d0%b0-%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80%d0%b0-9/",
+            "date": "2026-12-15T07:45:00.000Z",
+            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/13A5185-768x512.jpg",
+            "category": "Главная"
+          },
+          {
             "title": "Никол Пашинян принял участие в торжественном официальном ужине, организованном президентом США Дональдом Трампом",
             "url": "https://ru.armradio.am/2026/12/15/%d0%bd%d0%b8%d0%ba%d0%be%d0%bb-%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%bf%d1%80%d0%b8%d0%bd%d1%8f%d0%bb-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b8%d0%b5-%d0%b2-%d1%82%d0%be%d1%80%d0%b6%d0%b5%d1%81/",
             "date": "2026-12-15T07:11:00.000Z",
@@ -1663,13 +1670,6 @@
             "date": "2026-12-14T11:22:27.000Z",
             "image": "https://ru.armradio.am/wp-content/uploads/2025/09/%D0%94%D0%B2%D0%B0-%D1%81%D1%82%D1%83%D0%BB%D0%B0.webp",
             "category": "Все новости"
-          },
-          {
-            "title": "Министры иностранных дел стран ЕС одобрят в Брюсселе 22-й пакет санкций против России",
-            "url": "https://ru.armradio.am/2026/12/14/%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80%d1%8b-%d0%b8%d0%bd%d0%be%d1%81%d1%82%d1%80%d0%b0%d0%bd%d0%bd%d1%8b%d1%85-%d0%b4%d0%b5%d0%bb-%d1%81%d1%82%d1%80%d0%b0%d0%bd-%d0%b5%d1%81-%d0%be%d0%b4%d0%be/",
-            "date": "2026-12-14T09:37:52.000Z",
-            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/65FsFilU69AFkQnVEUqdVEHyLRLBc4pmaxfoT5H7-768x431.jpg",
-            "category": "В мире"
           }
         ]
       },
@@ -1752,6 +1752,13 @@
         "categoryKey": "economics",
         "articles": [
           {
+            "title": "В Армению из Турции по железной дороге импортирован цемент",
+            "url": "https://ru.armradio.am/2026/12/15/%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8e-%d0%b8%d0%b7-%d1%82%d1%83%d1%80%d1%86%d0%b8%d0%b8-%d0%bf%d0%be-%d0%b6%d0%b5%d0%bb%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%b4%d0%be%d1%80%d0%be%d0%b3%d0%b5/",
+            "date": "2026-12-15T07:28:00.000Z",
+            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3917-768x416.png",
+            "category": "Главная"
+          },
+          {
             "title": "Курсы валют и цены на драгоценные металлы в Армении (14.12.2026)",
             "url": "https://ru.armradio.am/2026/12/14/%d0%ba%d1%83%d1%80%d1%81%d1%8b-%d0%b2%d0%b0%d0%bb%d1%8e%d1%82-%d0%b8-%d1%86%d0%b5%d0%bd%d1%8b-%d0%bd%d0%b0-%d0%b4%d1%80%d0%b0%d0%b3%d0%be%d1%86%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d0%bc%d0%b5%d1%82%d0%b0-3/",
             "date": "2026-12-14T13:56:00.000Z",
@@ -1812,13 +1819,6 @@
             "url": "https://ru.armradio.am/2026/12/09/%d0%b2%d0%b0%d0%b3%d0%b5-%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d0%b8%d1%81%d1%8f%d0%bd-%d1%80%d0%b5%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d1%8d%d0%ba%d0%be%d0%bd%d0%be%d0%bc%d0%b8%d1%87%d0%b5%d1%81%d0%ba/",
             "date": "2026-12-09T09:03:00.000Z",
             "image": "https://ru.armradio.am/wp-content/uploads/2026/12/f45232cb-2f04-495e-adf2-958196d6f377-768x512.avif",
-            "category": "Главная"
-          },
-          {
-            "title": "Председатель КГД обсудил вопросы сотрудничества с представителями Шведского налогового агентства",
-            "url": "https://ru.armradio.am/2026/12/08/%d0%bf%d1%80%d0%b5%d0%b4%d1%81%d0%b5%d0%b4%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%ba%d0%b3%d0%b4-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb-%d0%b2%d0%be%d0%bf%d1%80%d0%be%d1%81%d1%8b-%d1%81%d0%be%d1%82/",
-            "date": "2026-12-08T12:47:00.000Z",
-            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/tP44q9mRbbx7oxJR-768x511.webp",
             "category": "Главная"
           }
         ]
@@ -3159,6 +3159,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Vingt arbitres arméniens inscrits sur la liste internationale de la FIFA pour 2027",
+          "url": "https://armenieinfo.tv/vingt-arbitres-armeniens-inscrits-sur-la-liste-internationale-de-la-fifa-pour-2027/",
+          "date": "2026-12-15T07:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797148933-3197.jpg",
+          "rubric": "sports"
+        },
+        {
           "title": "Une entreprise turque prend en charge le transport de 1000 tonnes de marchandises vers l’Arménie",
           "url": "https://armenieinfo.tv/une-entreprise-turque-prend-en-charge-le-transport-de-1000-tonnes-de-marchandises-vers-larmenie/",
           "date": "2026-12-14T19:30:00.000Z",
@@ -3219,13 +3226,6 @@
           "url": "https://armenieinfo.tv/la-mise-en-oeuvre-du-projet-tripp-apportera-des-benefices-pratiques-a-tous-les-pays-de-la-region-et-de-la-cei-declare-pachinian/",
           "date": "2026-12-14T07:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1796994126-7804.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Moscou insiste sur le maintien des garanties de sécurité de l’Arménie au sein de l’OTSC malgré la suspension",
-          "url": "https://armenieinfo.tv/moscou-insiste-sur-le-maintien-des-garanties-de-securite-de-larmenie-au-sein-de-lotsc-malgre-la-suspension/",
-          "date": "2026-12-14T06:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797049931-1164.jpg",
           "rubric": "politique"
         }
       ]
@@ -3714,6 +3714,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Central Bank raises policy rate by 0.25 percentage points to 7.25%",
+            "url": "https://armenpress.am/en/article/1268357",
+            "date": "2026-12-15T08:12:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/oqxq9VSyJIRZefYBYc5Uqvn9wh3UZYWcHrkzX44k.webp"
+          },
+          {
+            "title": "Ucom’s General Director shares his management experience at ICT Leaders meeting",
+            "url": "https://armenpress.am/en/article/1268355",
+            "date": "2026-12-15T08:05:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/0KAf2lK4sSJWDHikaNjaJnFFptaAAVzVvVrIaPR4.webp"
+          },
+          {
+            "title": "Armenia seeks expanded economic ties with Iran’s Lorestan province – Tehran Times",
+            "url": "https://armenpress.am/en/article/1268353",
+            "date": "2026-12-15T08:01:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/USYF64QbMwDaTEMcFcu5KrFtBOd9erBuHxQqSx3o.webp"
+          },
+          {
             "title": "Pashinyan praises ‘excellent’ meeting with Kazakh president in Miami",
             "url": "https://armenpress.am/en/article/1268348",
             "date": "2026-12-15T07:16:00.000Z",
@@ -3754,30 +3772,24 @@
             "url": "https://armenpress.am/en/article/1268328",
             "date": "2026-12-15T06:00:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/vjOINi4pxzI2ag69RvJsw7m5Cqz7UkSfoxxLePXS.webp"
-          },
-          {
-            "title": "G20: Armenian PM, Kazakh president discuss cooperation, TRIPP project",
-            "url": "https://armenpress.am/en/article/1268326",
-            "date": "2026-12-15T05:29:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/9h711Enb0p9YcWzGonAZdKbWH2ISLFfEtr1xaSkM.webp"
-          },
-          {
-            "title": "PM lauds Armenia’s historic G20 participation, expects domestic support to continue current course",
-            "url": "https://armenpress.am/en/article/1268325",
-            "date": "2026-12-15T05:25:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/7gff246V7wAPxNfhrFWnqzKQSSpzpfvkhQO1gcav.webp"
-          },
-          {
-            "title": "Armenia’s G20 debut highlights growing international engagement; US keen to advance TRIPP – analyst",
-            "url": "https://armenpress.am/en/article/1268266",
-            "date": "2026-12-15T05:10:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/141OquF36KAl15fQcw65fxzYkXtbD90FcIWnw4qn.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Central Bank raises policy rate by 0.25 percentage points to 7.25%",
+            "url": "https://armenpress.am/en/article/1268357",
+            "date": "2026-12-15T08:12:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/oqxq9VSyJIRZefYBYc5Uqvn9wh3UZYWcHrkzX44k.webp"
+          },
+          {
+            "title": "Armenia seeks expanded economic ties with Iran’s Lorestan province – Tehran Times",
+            "url": "https://armenpress.am/en/article/1268353",
+            "date": "2026-12-15T08:01:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/USYF64QbMwDaTEMcFcu5KrFtBOd9erBuHxQqSx3o.webp"
+          },
           {
             "title": "Central Bank issues Notre-Dame de Paris silver collector coin",
             "url": "https://armenpress.am/en/article/1268337",
@@ -3825,18 +3837,6 @@
             "url": "https://armenpress.am/en/article/1268273",
             "date": "2026-12-14T12:47:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/14/ge4h7SxOY4oxg3CXz8ya8TUT7siOdc48JwgFwOSQ.webp"
-          },
-          {
-            "title": "NYMEX: Precious Metals Prices Up - 11-12-26",
-            "url": "https://armenpress.am/en/article/1268156",
-            "date": "2026-12-12T06:56:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/12/SLYzqqGC75gllEYxu0XiMxoCJNBIDETJz3ord4IF.webp"
-          },
-          {
-            "title": "US stocks - 11-12-26",
-            "url": "https://armenpress.am/en/article/1268157",
-            "date": "2026-12-12T06:56:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/12/gMo1yBIZUufmMrSlSOzCXkkoxW4VHoDqBZleYRke.webp"
           }
         ]
       },
@@ -3974,6 +3974,12 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "Ghazaryan challenges D. Djorkaeff’s registration as FFA presidential candidate",
+            "url": "https://armenpress.am/en/article/1268350",
+            "date": "2026-12-15T07:52:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/fs2QuPcoYtnEKqqb63S9CD7dUB8J7qK4aS8d6hYe.webp"
+          },
+          {
             "title": "FFA presidential candidate Gevorg Ghazaryan appeals to Pashinyan ahead of election",
             "url": "https://armenpress.am/en/article/1268293",
             "date": "2026-12-14T15:27:00.000Z",
@@ -4026,12 +4032,6 @@
             "url": "https://armenpress.am/en/article/1267750",
             "date": "2026-12-08T11:39:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/08/xAnYRmwZV4f2zQrJNVa4Q3oZbp1n8yJg5nkLFzHA.webp"
-          },
-          {
-            "title": "Football Federation announces 2026 Futsal Player and Coach of the Year winners",
-            "url": "https://armenpress.am/en/article/1267746",
-            "date": "2026-12-08T11:18:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/08/oLS1EQdBmaTPqQDwfBiin5E6Pid97mOS1gbYce5k.webp"
           }
         ]
       },
@@ -4191,6 +4191,42 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "2027-ին 400 հազարից ավելի ՀՀ քաղաքացի կմիանա Առողջության համընդհանուր ապահովագրության համակարգին. Անահիտ Ավանեսյան",
+            "url": "https://armenpress.am/hy/article/1268359",
+            "date": "2026-12-15T08:27:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/WVGWAkdUrJrxhlTZKwFnJYwrOVXI2KR4GYtRfvnP.webp"
+          },
+          {
+            "title": "ՀՀ ԿԲ-ն քաղաքականության տոկոսադրույքը բարձրացրել է 0.25 տոկոսային կետով՝ 7.25%",
+            "url": "https://armenpress.am/hy/article/1268357",
+            "date": "2026-12-15T08:08:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/oqxq9VSyJIRZefYBYc5Uqvn9wh3UZYWcHrkzX44k.webp"
+          },
+          {
+            "title": "Ucom-ի գլխավոր տնօրենը «ICT Leaders» հանդիպմանը կիսել է կառավարման իր փորձը",
+            "url": "https://armenpress.am/hy/article/1268355",
+            "date": "2026-12-15T08:02:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/0KAf2lK4sSJWDHikaNjaJnFFptaAAVzVvVrIaPR4.webp"
+          },
+          {
+            "title": "Բացահայտվել են վարորդական վկայականներ ձեռք բերելու համար կաշառքի միջնորդության պատրվակով քաղաքացիներից խաբեությամբ տարբեր չափի գումարներ ստանալու դեպքեր",
+            "url": "https://armenpress.am/hy/article/1268354",
+            "date": "2026-12-15T08:01:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/pX8TYbWdNlL6ONC8XpxL11gSSy4srEORoUYbKMmc.webp"
+          },
+          {
+            "title": "Հայաստանը ձգտում է ընդլայնել տնտեսական կապերն Իրանի Լոռեսթան նահանգի հետ. Tehrantimes",
+            "url": "https://armenpress.am/hy/article/1268353",
+            "date": "2026-12-15T07:53:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/USYF64QbMwDaTEMcFcu5KrFtBOd9erBuHxQqSx3o.webp"
+          },
+          {
+            "title": "Ֆասթ Բանկի Mastercard Business Digital քարտերը գործում են 15% քեշբեքով մի շարք վճարումների համար",
+            "url": "https://armenpress.am/hy/article/1268349",
+            "date": "2026-12-15T07:27:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/jjDx3gofhGytdT8fLT6uZXjg52y4zJ7kaPHE2Fa3.webp"
+          },
+          {
             "title": "MyAmeria` թվային անակնկալ ստեղծելու և սիրելիներին ուղարկելու համար",
             "url": "https://armenpress.am/hy/article/1268347",
             "date": "2026-12-15T07:08:00.000Z",
@@ -4213,48 +4249,30 @@
             "url": "https://armenpress.am/hy/article/1268341",
             "date": "2026-12-15T06:54:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/4uqGBf7IHWkfQF2rK1K9oEA1ds8nNepSA3TY0a8Z.webp"
-          },
-          {
-            "title": "Արարատ Միրզոյանն ու Քրիստոֆեր Լանդաուն քննարկել են ՀՀ-ԱՄՆ գործընկերության օրակարգին վերաբերող հարցեր",
-            "url": "https://armenpress.am/hy/article/1268340",
-            "date": "2026-12-15T06:45:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/p4dK0u1QmbctMYPu9k4FTPlAMIDPJcHovmtkBosg.webp"
-          },
-          {
-            "title": "Տրանսպորտային միջոցներ վարելու բժշկական հակացուցումների առկայության դեպքում անձի վարելու իրավունքը դադարեցվում է ինքնաշխատ եղանակով. ՆԳՆ",
-            "url": "https://armenpress.am/hy/article/1268339",
-            "date": "2026-12-15T06:41:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/U3TAiVtz89fcpOCLH8OHG9ruK0K38MuKWgZCHEf3.webp"
-          },
-          {
-            "title": "ՀՀ ԿԲ-ն շրջանառության մեջ է դրել «Փարիզի Աստվածամոր տաճար» արծաթե հուշադրամը",
-            "url": "https://armenpress.am/hy/article/1268337",
-            "date": "2026-12-15T06:33:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/juuWsHCUC2SCv7W0cUP8sRrSnSgiAQ69RDyoDX98.webp"
-          },
-          {
-            "title": "Ջեյ Դի Վենսը Նիկոլ Փաշինյանին ներկայացրել է որպես առաջին քրիստոնեական երկրի ղեկավար",
-            "url": "https://armenpress.am/hy/article/1268336",
-            "date": "2026-12-15T06:24:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/fdy2V23aiRwpBLAaG7Nfk7uRjLMqnrWkj7MnJLCO.webp"
-          },
-          {
-            "title": "Նա չեմպիոն է, հաղթող. Դոնալդ Թրամփը՝ Փաշինյանին",
-            "url": "https://armenpress.am/hy/article/1268331",
-            "date": "2026-12-15T06:10:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/22dGIfHaW2Svq5R3II5cYFxso9heISOX9ii70b9M.webp"
-          },
-          {
-            "title": "ՀՀ վարչապետը մասնակցել է Դոնալդ Թրամփի անունից տրված պաշտոնական ընթրիքին",
-            "url": "https://armenpress.am/hy/article/1268332",
-            "date": "2026-12-15T06:06:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/DdMbVGbWRTKBRpiBguHvXVhFdbBhBCY8CNf2Laxv.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "ՀՀ ԿԲ-ն քաղաքականության տոկոսադրույքը բարձրացրել է 0.25 տոկոսային կետով՝ 7.25%",
+            "url": "https://armenpress.am/hy/article/1268357",
+            "date": "2026-12-15T08:08:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/oqxq9VSyJIRZefYBYc5Uqvn9wh3UZYWcHrkzX44k.webp"
+          },
+          {
+            "title": "Հայաստանը ձգտում է ընդլայնել տնտեսական կապերն Իրանի Լոռեսթան նահանգի հետ. Tehrantimes",
+            "url": "https://armenpress.am/hy/article/1268353",
+            "date": "2026-12-15T07:53:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/USYF64QbMwDaTEMcFcu5KrFtBOd9erBuHxQqSx3o.webp"
+          },
+          {
+            "title": "Ֆասթ Բանկի Mastercard Business Digital քարտերը գործում են 15% քեշբեքով մի շարք վճարումների համար",
+            "url": "https://armenpress.am/hy/article/1268349",
+            "date": "2026-12-15T07:27:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/jjDx3gofhGytdT8fLT6uZXjg52y4zJ7kaPHE2Fa3.webp"
+          },
           {
             "title": "MyAmeria` թվային անակնկալ ստեղծելու և սիրելիներին ուղարկելու համար",
             "url": "https://armenpress.am/hy/article/1268347",
@@ -4296,30 +4314,36 @@
             "url": "https://armenpress.am/hy/article/1268318",
             "date": "2026-12-14T21:12:20.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/cqh6vQ9wijsbgqcq289FcwZ4RXixoEVzONaxPFck.webp"
-          },
-          {
-            "title": "ՊԵԿ-ը ներկայացնում է՝ ինչպես օգտվել ExIm տեղեկատվական հարթակից",
-            "url": "https://armenpress.am/hy/article/1268284",
-            "date": "2026-12-14T13:43:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/L3974MLVhb5PysEKrpiJFpFyc16TsRAefgAUsIog.webp"
-          },
-          {
-            "title": "ՀՀ ԿԲ. թանկարժեք մետաղների գներ և փոխարժեքներ - 14/12/26",
-            "url": "https://armenpress.am/hy/article/1268274",
-            "date": "2026-12-14T12:45:51.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/XTk5UhHIluTRDHjG395OhcfqjduozQZ1LW9XbWIA.webp"
-          },
-          {
-            "title": "Ասիական ինդեքսները նվազել են - 14/12/26",
-            "url": "https://armenpress.am/hy/article/1268273",
-            "date": "2026-12-14T12:44:37.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/ge4h7SxOY4oxg3CXz8ya8TUT7siOdc48JwgFwOSQ.webp"
           }
         ]
       },
       {
         "categoryKey": "world",
         "articles": [
+          {
+            "title": "Էստոնիայում պլանավորում են մինչև 2035 թ. պաշտպանությանը հատկացնել 27 մլրդ եվրո",
+            "url": "https://armenpress.am/hy/article/1268360",
+            "date": "2026-12-15T08:18:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/ITpZQpxxhgKFcpkcuVdoAZIhtaa6TvQocce2Zob5.webp"
+          },
+          {
+            "title": "Կոլումբիան խզել է դիվանագիտական հարաբերությունները Կուբայի և Նիկարագուայի հետ",
+            "url": "https://armenpress.am/hy/article/1268358",
+            "date": "2026-12-15T08:12:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/G2K0wZFGu78BQovhVgiX0IqChUzY91agIRMBux1V.webp"
+          },
+          {
+            "title": "Փեզեշքիանը Վատիկանի պետքարտուղարին հրավիրել է Իրան",
+            "url": "https://armenpress.am/hy/article/1268356",
+            "date": "2026-12-15T08:05:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/IMv7OPT7i9ReDsKaN9bvUtc1Fa5hLlvQyJoPXb0I.webp"
+          },
+          {
+            "title": "ԱՄՆ-ում հայտարարել են, որ հետ են մղել Քուվեյթում գտնվող ավիաբազայի վրա իրանական հարձակումը",
+            "url": "https://armenpress.am/hy/article/1268351",
+            "date": "2026-12-15T07:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/WOKE0k9A2aR1tmXsm1GdlzZwiEk8NXgDHO9euzz9.webp"
+          },
           {
             "title": "Financial Times-ը հայտնել է, թե ինչ են նվիրել G20-ի գագաթնաժողովի մասնակիցներին",
             "url": "https://armenpress.am/hy/article/1268346",
@@ -4355,30 +4379,6 @@
             "url": "https://armenpress.am/hy/article/1268327",
             "date": "2026-12-15T05:41:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/1d4zhZ5Pdyj5zN9v5mMaPiUeyMt3fhjXexuX1ZRN.webp"
-          },
-          {
-            "title": "Թրամփը նշել է G20-ի ընթացքում տիրող միասնության մասին՝ չնայած Պուտինին ուղղված քննադատություններին",
-            "url": "https://armenpress.am/hy/article/1268324",
-            "date": "2026-12-15T05:13:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/HcipeKjWALUvC3vvPzvMzB3R0XmbedJqX24elOo0.webp"
-          },
-          {
-            "title": "Հարավային Կորեայում քաղաքացիներին անվճար ԱԲ օգնականներ կտրամադրեն",
-            "url": "https://armenpress.am/hy/article/1268308",
-            "date": "2026-12-14T17:58:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/VJEqyTfcpLbgsp318OAaViNtq82xEchzJ6RC7657.webp"
-          },
-          {
-            "title": "Պուտինի պնդմամբ՝ Ռուսաստանի դեմ պատժամիջոցները վնասում են Եվրոպայի տնտեսությանը",
-            "url": "https://armenpress.am/hy/article/1268307",
-            "date": "2026-12-14T17:31:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/NtMwEiGHKUIlzD1712rwQbwYGBMp6TRZUSMi22Lg.webp"
-          },
-          {
-            "title": "Թրամփն ակնկալում է Չինաստանի հետ նավթի վերամշակման խոշոր գործարք կնքել",
-            "url": "https://armenpress.am/hy/article/1268306",
-            "date": "2026-12-14T17:14:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/JNrUa47CBBFJ7XpezOnIZ3KqVTzsiXsVbp7iSF3B.webp"
           }
         ]
       },
@@ -4451,6 +4451,12 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "Գևորգ Ղազարյանը դիմել է ՀՖՖ բողոքարկման կոմիտե՝ վիճարկելով Դենիս Ջորկաեֆին որպես ՀՖՖ նախագահի թեկնածու գրանցելու որոշումը",
+            "url": "https://armenpress.am/hy/article/1268350",
+            "date": "2026-12-15T07:36:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/fs2QuPcoYtnEKqqb63S9CD7dUB8J7qK4aS8d6hYe.webp"
+          },
+          {
             "title": "Ծանրորդ Արա Աղանյանը 5-րդն է վարկանիշային մրցաշարում",
             "url": "https://armenpress.am/hy/article/1268309",
             "date": "2026-12-14T17:49:00.000Z",
@@ -4503,12 +4509,6 @@
             "url": "https://armenpress.am/hy/article/1268088",
             "date": "2026-12-11T10:12:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/zBymGRXIyMjc05xjRbnFmJkLgW3gTp5DWXvD7pGG.webp"
-          },
-          {
-            "title": "Եվրոպա լիգա. «Արարատ-Արմենիա»-ն շարունակում է պարտությունների շարքը",
-            "url": "https://armenpress.am/hy/article/1268032",
-            "date": "2026-12-10T19:44:27.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/10/yquTEqroozFkzI12dMJHWOXnfEjeLwIU9ydTjoIi.webp"
           }
         ]
       },
@@ -4668,6 +4668,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Центральный банк Армении повысил ставку рефинансирования на 0,25 процентных пункта до 7,25%",
+            "url": "https://armenpress.am/ru/article/1268357",
+            "date": "2026-12-15T08:19:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/oqxq9VSyJIRZefYBYc5Uqvn9wh3UZYWcHrkzX44k.webp"
+          },
+          {
+            "title": "Генеральный директор Ucom поделился управленческим опытом на встрече ICT Leaders",
+            "url": "https://armenpress.am/ru/article/1268355",
+            "date": "2026-12-15T08:06:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/0KAf2lK4sSJWDHikaNjaJnFFptaAAVzVvVrIaPR4.webp"
+          },
+          {
+            "title": "Пашинян высоко оценил встречу с президентом Казахстана в Майами",
+            "url": "https://armenpress.am/ru/article/1268348",
+            "date": "2026-12-15T07:39:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/U94YWhYaoZ93VOVQuWHrgFmgIBwNmWQgBX19Dx71.webp"
+          },
+          {
             "title": "Арарат Мирзоян и Кристофер Ландау обсудили вопросы повестки партнерства Армения-США",
             "url": "https://armenpress.am/ru/article/1268340",
             "date": "2026-12-15T07:20:00.000Z",
@@ -4708,30 +4726,18 @@
             "url": "https://armenpress.am/ru/article/1268325",
             "date": "2026-12-15T05:43:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/7gff246V7wAPxNfhrFWnqzKQSSpzpfvkhQO1gcav.webp"
-          },
-          {
-            "title": "У США серьезное отношение к Среднему коридору, и в этом контексте также и к запуску TRIPP: мнение политолога",
-            "url": "https://armenpress.am/ru/article/1268266",
-            "date": "2026-12-15T05:13:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/141OquF36KAl15fQcw65fxzYkXtbD90FcIWnw4qn.webp"
-          },
-          {
-            "title": "Мир между Арменией и Азербайджаном открывает новые возможности для расширения транспортных связей между Центральной Азией и Южным Кавказом: Мирзиёев",
-            "url": "https://armenpress.am/ru/article/1268319",
-            "date": "2026-12-15T05:06:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/npXxhYkhRFPDS3PRfJNcWQCMLXdjjG0Nnt3XOhn2.webp"
-          },
-          {
-            "title": "Из Турции в Армению по железной дороге поступила партия цемента",
-            "url": "https://armenpress.am/ru/article/1268318",
-            "date": "2026-12-15T04:56:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/cqh6vQ9wijsbgqcq289FcwZ4RXixoEVzONaxPFck.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Центральный банк Армении повысил ставку рефинансирования на 0,25 процентных пункта до 7,25%",
+            "url": "https://armenpress.am/ru/article/1268357",
+            "date": "2026-12-15T08:19:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/oqxq9VSyJIRZefYBYc5Uqvn9wh3UZYWcHrkzX44k.webp"
+          },
           {
             "title": "Вводится в обращение новая памятная монета Республики Армения",
             "url": "https://armenpress.am/ru/article/1268337",
@@ -4785,18 +4791,30 @@
             "url": "https://armenpress.am/ru/article/1268158",
             "date": "2026-12-12T06:56:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/12/U1nlXV50UN9NlJ9P1FOAwISRXcIiULJp4RuFDKyO.webp"
-          },
-          {
-            "title": "Цены на драгоценные металлы выросли - 11-12-26",
-            "url": "https://armenpress.am/ru/article/1268156",
-            "date": "2026-12-12T06:55:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/12/SLYzqqGC75gllEYxu0XiMxoCJNBIDETJz3ord4IF.webp"
           }
         ]
       },
       {
         "categoryKey": "world",
         "articles": [
+          {
+            "title": "Масуд Пезешкиан пригласил госсекретаря Ватикана в Иран",
+            "url": "https://armenpress.am/ru/article/1268356",
+            "date": "2026-12-15T08:15:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/IMv7OPT7i9ReDsKaN9bvUtc1Fa5hLlvQyJoPXb0I.webp"
+          },
+          {
+            "title": "В США заявили, что отразили нападение Ирана на авиабазу в Кувейте",
+            "url": "https://armenpress.am/ru/article/1268351",
+            "date": "2026-12-15T07:49:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/WOKE0k9A2aR1tmXsm1GdlzZwiEk8NXgDHO9euzz9.webp"
+          },
+          {
+            "title": "Financial Times сообщила, что было подарено участникам саммита G20",
+            "url": "https://armenpress.am/ru/article/1268346",
+            "date": "2026-12-15T07:27:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/8fNOcBRWVuGMq4BcnGnOwUtJHsVnhic1F2jkSvWV.webp"
+          },
           {
             "title": "Си Цзиньпин призвал Макрона сделать “правильный выбор” в развитии отношений с Китаем",
             "url": "https://armenpress.am/ru/article/1268335",
@@ -4838,24 +4856,6 @@
             "url": "https://armenpress.am/ru/article/1268300",
             "date": "2026-12-14T15:59:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/14/fwGOqPUzpqUIWIWN4LR22WJdaHmYpgDotym7ffZP.webp"
-          },
-          {
-            "title": "Участники саммита G20 прибывают в гольф-клуб Трампа во Флориде",
-            "url": "https://armenpress.am/ru/article/1268291",
-            "date": "2026-12-14T14:26:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/f7zVOc7EHNvaH8X5k9h1nhiGNTVpPVqh4wlwrshS.webp"
-          },
-          {
-            "title": "НАТО усилит ПВО Литвы на период председательства в Совете ЕС",
-            "url": "https://armenpress.am/ru/article/1268285",
-            "date": "2026-12-14T13:46:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/C67gvcRxP4RbsTZnUZSO7igfSh8dZpoIv2Tdi72D.webp"
-          },
-          {
-            "title": "В Черном море атакованы три следовавших в РФ турецких судна — ранены трое азербайджанцев",
-            "url": "https://armenpress.am/ru/article/1268280",
-            "date": "2026-12-14T13:29:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/UNAIawZBn6X3yDPL0PjkDUPsRsls9dOq27j8XIdg.webp"
           }
         ]
       },
@@ -5145,6 +5145,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Pashinyan calificó de excelente su reunión con el presidente de Kazajistán en Miami",
+            "url": "https://armenpress.am/es/article/1268348",
+            "date": "2026-12-15T07:26:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/U94YWhYaoZ93VOVQuWHrgFmgIBwNmWQgBX19Dx71.webp"
+          },
+          {
             "title": "Ararat Mirzoyan y Christopher Landau analizaron temas relacionados con la agenda de cooperación entre Armenia y Estados Unidos",
             "url": "https://armenpress.am/es/article/1268340",
             "date": "2026-12-15T07:22:00.000Z",
@@ -5197,12 +5203,6 @@
             "url": "https://armenpress.am/es/article/1268314",
             "date": "2026-12-15T04:10:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/SmLmDHerX2yfZSxSkMgL0VdtnKv2bZePcn9GaWXh.webp"
-          },
-          {
-            "title": "Aliyev afirmó que comenzó una nueva etapa en las relaciones entre Armenia y Azerbaiyán",
-            "url": "https://armenpress.am/es/article/1268311",
-            "date": "2026-12-15T04:07:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/mHZcnkqGZzjLqmwHFPZHMz0hwWc39xRKTzjslB0w.webp"
           }
         ]
       },
@@ -6897,6 +6897,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Defensora de los Derechos Humanos de Armenia: las fuerzas políticas frenan la igualdad y potencian la discriminación",
+          "url": "https://soyarmenio.com/armenia-fuerzas-politicas-igualdad-discriminacion/",
+          "date": "2026-12-15T07:30:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2025/09/pashinyan-diablo.jpeg",
+          "rubric": "politique"
+        },
+        {
           "title": "UE sanciona a cargos y propagandistas de Rusia por injerencia informativa contra Armenia",
           "url": "https://soyarmenio.com/ue-sanciona-rusia-injerencia-armenia-2026/",
           "date": "2026-12-15T06:30:00.000Z",
@@ -6958,13 +6965,6 @@
           "date": "2026-12-14T17:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/foro-movimiento-principio-768x572.jpg",
           "rubric": "opinion"
-        },
-        {
-          "title": "Pacific Eurasia transporta 1.000 toneladas en el primer envío ferroviario Turquía-Armenia",
-          "url": "https://soyarmenio.com/pacific-eurasia-transporta-tren-turquia-armenia/",
-          "date": "2026-12-14T16:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pacific-eurasia-Turquia-armenia-767x299.jpg",
-          "rubric": "monde"
         }
       ]
     },
@@ -10043,6 +10043,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "TRIPP сыграет большую роль в преодолении кризиса глобальных цепочек поставок — Пашинян на саммите G20",
+            "url": "https://civilnet.am/ru/news/1015978",
+            "date": "2026-12-14T19:40:30.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/14/NJhN0JJxDL1HOwWi.webp"
+          },
+          {
             "title": "Воскресные выборы в органы местного самоуправления: конкуренция, явка, итоги",
             "url": "https://civilnet.am/ru/news/1015971",
             "date": "2026-12-14T11:25:12.000Z",
@@ -10095,12 +10101,6 @@
             "url": "https://civilnet.am/ru/news/1015887",
             "date": "2026-12-10T06:37:33.000Z",
             "image": "https://civilnet.am/storage/media/26/12/10/enBpFRzVJlxNWXA9.webp"
-          },
-          {
-            "title": "Пути сообщения будут разблокированы в рамках единого пакета, а не по отдельности — премьер-министр",
-            "url": "https://civilnet.am/ru/news/1015852",
-            "date": "2026-12-08T08:17:20.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/08/54DO5cCuuZfyBLbw.webp"
           }
         ]
       },
@@ -10108,6 +10108,12 @@
         "categoryKey": "economy",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "TRIPP сыграет большую роль в преодолении кризиса глобальных цепочек поставок — Пашинян на саммите G20",
+            "url": "https://civilnet.am/ru/news/1015978",
+            "date": "2026-12-14T19:40:30.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/14/NJhN0JJxDL1HOwWi.webp"
+          },
           {
             "title": "Армения заказала проекты строительства железной и автомобильной дорог в рамках TRIPP — Пашинян",
             "url": "https://civilnet.am/ru/news/1015854",
@@ -10161,12 +10167,6 @@
             "url": "https://civilnet.am/ru/news/1015363",
             "date": "2026-11-12T10:35:51.000Z",
             "image": "https://civilnet.am/storage/media/26/11/12/uPmt0rRsivn1eifr.webp"
-          },
-          {
-            "title": "Всемирный банк прогнозирует Армении уверенный рост, но предупреждает: многие семьи остаются уязвимыми",
-            "url": "https://civilnet.am/ru/news/1014945",
-            "date": "2026-10-23T06:05:53.000Z",
-            "image": "https://civilnet.am/storage/media/26/10/23/ehK0zyGqzW1JVi22.webp"
           }
         ]
       },
@@ -10471,6 +10471,12 @@
             "image": "https://news.am/storage/media/26/12/15/V2zwf5NVvBNfmaBj.webp"
           },
           {
+            "title": "Newspaper: Putin reopening doors to Russia market – what did he promise Armenia’s Pashinyan?",
+            "url": "https://news.am/en/news/1081334",
+            "date": "2026-12-15T03:47:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/VqACZVAIXDix3Wga.webp"
+          },
+          {
             "title": "Nikol Pashinyan, JD Vance embrace, chat warmly at Mar-a-Lago (VIDEO)",
             "url": "https://news.am/en/news/1081332",
             "date": "2026-12-15T03:38:00.000Z",
@@ -10505,12 +10511,6 @@
             "url": "https://news.am/en/news/1081297",
             "date": "2026-12-14T16:46:00.000Z",
             "image": "https://news.am/storage/media/26/12/14/Erv07562lxuzGStu.webp"
-          },
-          {
-            "title": "Armenia premier speaks with Trump, Macron, European Commission president (PHOTOS)",
-            "url": "https://news.am/en/news/1081292",
-            "date": "2026-12-14T16:29:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/7FG83eoIanAqzvDL.webp"
           }
         ]
       },
@@ -10585,6 +10585,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "NBA: Game results, highlights of the day",
+            "url": "https://sport.news.am/eng/news/170915/",
+            "date": "2026-12-15T07:40:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170915.jpg"
+          },
+          {
             "title": "Serie A: Matchday 15 results and standings",
             "url": "https://sport.news.am/eng/news/170912/",
             "date": "2026-12-15T07:07:00.000Z",
@@ -10637,12 +10643,6 @@
             "url": "https://sport.news.am/eng/news/170894/",
             "date": "2026-12-14T11:09:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170894.jpg"
-          },
-          {
-            "title": "Manchester United’s unwanted record for goals conceded",
-            "url": "https://sport.news.am/eng/news/170893/",
-            "date": "2026-12-14T10:05:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170893.jpg"
           }
         ]
       },
@@ -10650,6 +10650,18 @@
         "categoryKey": "economics",
         "label": "Economics",
         "articles": [
+          {
+            "title": "Newspaper: Putin reopening doors to Russia market – what did he promise Armenia’s Pashinyan?",
+            "url": "https://news.am/en/news/1081334",
+            "date": "2026-12-15T03:47:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/VqACZVAIXDix3Wga.webp"
+          },
+          {
+            "title": "President: Kazakhstan ready to participate in construction, operation of TRIPP project",
+            "url": "https://news.am/en/news/1081312",
+            "date": "2026-12-14T18:41:00.000Z",
+            "image": "https://news.am/storage/media/26/10/30/LZeGfQUtnmmIUATG.webp"
+          },
           {
             "title": "US dollar exchange rate up somewhat, euro falls in Armenia",
             "url": "https://news.am/en/news/1081235",
@@ -10697,18 +10709,6 @@
             "url": "https://news.am/en/news/1080692",
             "date": "2026-12-11T11:02:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/NkhgnglUfBZpTX37.webp"
-          },
-          {
-            "title": "Armenia plans to introduce single state system for registering mobile phone international identifiers - IMEI codes",
-            "url": "https://news.am/en/news/1080663",
-            "date": "2026-12-11T09:18:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/zQEdmgAsIxPh9iLU.webp"
-          },
-          {
-            "title": "Economic ties within EAEU have become guarantee of Armenia's stability, Russia deputy FM says",
-            "url": "https://news.am/en/news/1080652",
-            "date": "2026-12-11T08:10:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/6zJojbb4ilTTkmjb.webp"
           }
         ]
       },
@@ -10716,6 +10716,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "Angelina Jolie, Brad Pitt’s Daughter Shiloh Is Following in Parents’ Footsteps With New Career Move",
+            "url": "https://style.news.am/eng/news/117623/",
+            "date": "2026-12-15T08:05:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117623.jpg"
+          },
           {
             "title": "Andy Serkis, Ian McKellen and More Return to Middle-earth in Trailer for New Lord of the Rings: The Hunt for Gollum",
             "url": "https://style.news.am/eng/news/117621/",
@@ -10769,12 +10775,6 @@
             "url": "https://style.news.am/eng/news/117609/",
             "date": "2026-12-14T11:19:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117609.jpg"
-          },
-          {
-            "title": "500 calories a day and naked scenes in freezing rain: Aaron Taylor-Johnson reveals brutal ordeal for new role",
-            "url": "https://style.news.am/eng/news/117608/",
-            "date": "2026-12-14T10:43:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117608.jpg"
           }
         ]
       },
@@ -11115,6 +11115,30 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Մեծ Բրիտանիայի վարչապետը զգուշացրել է, որ առաջիկա շաբաթներին ԱԲ-ի պատճառով կարող է «վտանգավոր միջադեպ» տեղի ունենալ",
+            "url": "https://news.am/hy/news/1081369",
+            "date": "2026-12-15T08:26:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/l1v4qRx051jABoZL.webp"
+          },
+          {
+            "title": "Մագնուս Բրունները ողջունել է Հայաստան–ԵՄ վիզաների ազատականացման գործընթացում առաջընթացը",
+            "url": "https://news.am/hy/news/1081424",
+            "date": "2026-12-15T08:04:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/Cj2dSdChPADJRRIt.webp"
+          },
+          {
+            "title": "Ռումինիան Ռուսաստանից կպահանջի վերադարձնել 110 տարի առաջ պահպանության հանձնված ոսկին",
+            "url": "https://news.am/hy/news/1081366",
+            "date": "2026-12-15T07:59:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/wsNIgYIivZfpDlyz.webp"
+          },
+          {
+            "title": "Կոլումբիայի նախագահ դե լա Էսպրիելյան հայտարարել է Կուբայի և Նիկարագուայի հետ հարաբերությունները խզելու մասին",
+            "url": "https://news.am/hy/news/1081365",
+            "date": "2026-12-15T07:44:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/sdiM9c4oTJrjxsHY.webp"
+          },
+          {
             "title": "Թրամփը կատակել է, թե ԱՄՆ նախագահի պաշտոնից հեռանալուց հետո կփորձի դառնալ Հնդկաստանի վարչապետ",
             "url": "https://news.am/hy/news/1081364",
             "date": "2026-12-15T07:29:00.000Z",
@@ -11125,6 +11149,12 @@
             "url": "https://news.am/hy/news/1081363",
             "date": "2026-12-15T07:14:00.000Z",
             "image": "https://news.am/storage/media/26/12/15/cbOE7wyCubkDnceL.webp"
+          },
+          {
+            "title": "Թրամփը քիչ էր մնում քներ Մայամիում անցկացվող G20 գագաթնաժողովի ժամանակ. նիստից արված կադրերը տարածվել են ԶԼՄ-ներում և սոցցանցերում",
+            "url": "https://news.am/hy/news/1081404",
+            "date": "2026-12-15T07:07:48.000Z",
+            "image": "https://news.am/storage/media/26/12/15/7HFLfyBwReXFUwVU.webp"
           },
           {
             "title": "Սի Ծինփինը G20-ի գագաթնաժողովին ժամանել է իր թերմոսով",
@@ -11143,36 +11173,6 @@
             "url": "https://news.am/hy/news/1081359",
             "date": "2026-12-15T06:28:00.000Z",
             "image": "https://news.am/storage/media/26/11/21/nPLsJsFIX52weMDj.webp"
-          },
-          {
-            "title": "Միրզոյանն ու ԱՄՆ փոխպետքարտուղարը քննարկել են տարածաշրջանային խաղաղությանը վերաբերող հարցեր (վիդեո)",
-            "url": "https://news.am/hy/news/1081392",
-            "date": "2026-12-15T06:27:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/NFYG0i2FGQQ6dU2D.webp"
-          },
-          {
-            "title": "Թրամփը հայտարարել է, որ կատակով է առաջարկել իր դստերը նշանակել ՄԱԿ-ում ԱՄՆ-ի մշտական ներկայացուցիչ",
-            "url": "https://news.am/hy/news/1081358",
-            "date": "2026-12-15T06:13:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/ABZGeceI9PKKtK5X.webp"
-          },
-          {
-            "title": "Դատախազության աշխատանքից «ընդհանրապես դժգոհ» քաղաքացիների մասնաբաժինը նվազել է 4 տոկոսային կետով",
-            "url": "https://news.am/hy/news/1081387",
-            "date": "2026-12-15T05:58:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/Qb4vaVk1OVoMafYN.webp"
-          },
-          {
-            "title": "Վարչապետը մասնակցել է Դոնալդ Թրամփի անունից տրված պաշտոնական ընթրիքին (ֆոտո)",
-            "url": "https://news.am/hy/news/1081386",
-            "date": "2026-12-15T05:54:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/xvCXzMA7Nz6LP7oD.webp"
-          },
-          {
-            "title": "IRI հարցումներով Քաղաքապետարանի աշխատանքից գոհունակությունն աճել է․ «Ժողովուրդ»",
-            "url": "https://news.am/hy/news/1081384",
-            "date": "2026-12-15T05:47:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/XJUDeKo1sM59mRfx.webp"
           }
         ]
       },
@@ -11247,10 +11247,28 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Դենիս Ջորկաեֆը ներկայացրեց ՀՖՖ ռազմավարության նախագիծը",
+            "url": "https://sport.news.am/arm/news/170916/",
+            "date": "2026-12-15T08:01:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170916.jpg"
+          },
+          {
+            "title": "NBA. Օրվա արդյունքներն ու լավագույն դրվագները (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/170915/",
+            "date": "2026-12-15T07:40:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170915.jpg"
+          },
+          {
             "title": "Էրլինգ Հոլանդի հրաժարագինը 150 միլիոն եվրո է",
             "url": "https://sport.news.am/arm/news/170914/",
             "date": "2026-12-15T07:09:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170914.jpg"
+          },
+          {
+            "title": "Իտալիայի Ա Սերիա․ 15-րդ տուրի արդյունքերն ու մրցաշարային դրությունը",
+            "url": "https://sport.news.am/arm/news/170912/",
+            "date": "2026-12-15T07:07:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170912.jpg"
           },
           {
             "title": "Պրեմիեր լիգա․ 15-րդ տուրի արդյունքներն ու մրցաշարային դրությունը",
@@ -11287,24 +11305,6 @@
             "url": "https://sport.news.am/arm/news/170906/",
             "date": "2026-12-14T19:27:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170906.jpg"
-          },
-          {
-            "title": "Պերեսը ցանկանում է վաճառել Վինիսիուսին եւ ձեռք բերել Հոլանդին",
-            "url": "https://sport.news.am/arm/news/170905/",
-            "date": "2026-12-14T18:26:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170905.jpg"
-          },
-          {
-            "title": "Օլիմպիական վարկանիշային մրցաշար․ Արա Աղանյանը 5-րդն է",
-            "url": "https://sport.news.am/arm/news/170904/",
-            "date": "2026-12-14T17:40:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170904.jpg"
-          },
-          {
-            "title": "Դենիս Ջորկաեֆ․ Առաջիկա օրերին կներկայացնեմ մեր թիմի ծրագրի հիմնական դրույթները",
-            "url": "https://sport.news.am/arm/news/170903/",
-            "date": "2026-12-14T16:03:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170903.jpg"
           }
         ]
       },
@@ -11312,6 +11312,24 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Քաղաքականության տոկոսադրույքը բարձրացվել է 0.25 տոկոսային կետով՝ հասնելով 7.25%–ի. ԿԲ",
+            "url": "https://news.am/hy/news/1081427",
+            "date": "2026-12-15T08:13:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/nvNeJLRUDGMsmuFo.webp"
+          },
+          {
+            "title": "AP. Բաֆեթն իր երեխաներից յուրաքանչյուրին 20 մլն դոլար է կտակել",
+            "url": "https://news.am/hy/news/1081368",
+            "date": "2026-12-15T08:11:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/FFQvzKqyRgSFsv8G.webp"
+          },
+          {
+            "title": "25 տարում 1 շնչին ընկնող եկամտով Հայաստանը մոտեցել է համաշխարհային միջինին, բայց զիջում է Վրաստանին. Ջրբաշյան",
+            "url": "https://news.am/hy/news/1081413",
+            "date": "2026-12-15T07:32:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/3udg0I2RJgzrjvi9.webp"
+          },
           {
             "title": "Եվրոպական բաժնետոմսերի շուկաները առևտրի արդյունքում միասնական միտում չեն ցուցաբերել",
             "url": "https://news.am/hy/news/1081362",
@@ -11353,24 +11371,6 @@
             "url": "https://news.am/hy/news/1081328",
             "date": "2026-12-14T21:32:29.000Z",
             "image": "https://news.am/storage/media/26/11/30/7O0GEbmlxgg8NI1L.webp"
-          },
-          {
-            "title": "Գերմանական պաշտպանական ընկերությունները հայտարարել են, որ իրենց դուրս են մղում Մեծ Բրիտանիայի շուկայից",
-            "url": "https://news.am/hy/news/1081261",
-            "date": "2026-12-14T20:29:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/qJ6iCScUeHxabAd6.webp"
-          },
-          {
-            "title": "Հայաստանում գներն աճում են, իսկ իշխանությունը բարձրացնում է սեփական աշխատավարձերը. Կարապետյան",
-            "url": "https://news.am/hy/news/1081323",
-            "date": "2026-12-14T20:19:46.000Z",
-            "image": "https://news.am/storage/media/26/12/15/PORTybsMkIIKb8in.webp"
-          },
-          {
-            "title": "Առանց Թուրքիայի Եվրոպան պակաս մրցունակ կդառնա. Էրդողան",
-            "url": "https://news.am/hy/news/1081320",
-            "date": "2026-12-14T20:00:24.000Z",
-            "image": "https://news.am/storage/media/26/06/22/BKdH5b5wrBwpUBJg.webp"
           }
         ]
       },
@@ -11378,6 +11378,24 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "Արդի Արվեստի Կենտրոնում կբացվի Ad Astra ցուցահանդեստը․ արվեստի հավաքորդների երեկո՝ նոր ձևաչափով",
+            "url": "https://style.news.am/arm/news/117618/",
+            "date": "2026-12-15T08:30:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117618.jpg"
+          },
+          {
+            "title": "Անջելինա Ջոլիի և Բրեդ Փիթի դուստրը՝ Շայլոն, հետևում է ծնողների օրինակին․ նա նոր քայլ է կատարել կարիերայում",
+            "url": "https://style.news.am/arm/news/117623/",
+            "date": "2026-12-15T08:05:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117623.jpg"
+          },
+          {
+            "title": "Վարուժ Մարգարյանն ու Էթերի Հովհաննիսյանը համատեղ տեսանյութ են հրապարակել՝ բացահայտելով, որ միասին են",
+            "url": "https://style.news.am/arm/news/117620/",
+            "date": "2026-12-15T07:30:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117620.jpg"
+          },
           {
             "title": "Հայազգի Էնդի Սերկիսը, Յան Մաքքելենը և այլ դերասաններ վերադառնում են Միջերկիր․ ներկայացվել է «Մատանիների տիրակալը․ Գոլլումի որսը» ֆիլմի թրեյլերը",
             "url": "https://style.news.am/arm/news/117621/",
@@ -11419,24 +11437,6 @@
             "url": "https://style.news.am/arm/news/117613/",
             "date": "2026-12-14T16:25:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117613.jpg"
-          },
-          {
-            "title": "Հարսանեկան զգեստով տղամարդը մեծ իրարանցում է առաջացրել ինտերնետում. նա դիմել է ԱԲ–ին՝ նախկին կնոջ զգեստը վաճառելու համար",
-            "url": "https://style.news.am/arm/news/117612/",
-            "date": "2026-12-14T15:35:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117612.jpg"
-          },
-          {
-            "title": "Եգիպտացորեն, լոբի, դդում և չիլի. Հին սննդակարգ, որը կարող է երկարացնել կյանքը",
-            "url": "https://style.news.am/arm/news/117611/",
-            "date": "2026-12-14T12:26:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117611.jpg"
-          },
-          {
-            "title": "«Մենք լիովին կորցրե՞լ ենք մտածելու ունակությունը». Բլոգերը խնդրել է ChatGPT-ին պատրաստել մակարոնով հավ և զայրացրել ինտերնետը",
-            "url": "https://style.news.am/arm/news/117610/",
-            "date": "2026-12-14T11:41:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117610.jpg"
           }
         ]
       },
@@ -11517,6 +11517,12 @@
             "image": "https://img.youtube.com/vi/S-v2mMtpVqg/maxresdefault.jpg"
           },
           {
+            "title": "Բանջարեղենն ու ընդեղենը 27%-ով նվազեցնում են լյարդի քաղցկեղի ռիսկը՝ առանց մսից հրաժարվելու․ Nutrients",
+            "url": "https://med.news.am/hy/news/43378",
+            "date": "2026-12-15T06:04:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/14/OAnnoq4dfYbRiO1d.webp"
+          },
+          {
             "title": "Գարեջուրը կարող է մարդկանց ավելի գրավիչ դարձնել մոծակների համար. հետազոտություն",
             "url": "https://med.news.am/hy/news/43373",
             "date": "2026-12-15T04:15:00.000Z",
@@ -11563,12 +11569,6 @@
             "url": "https://med.news.am/hy/news/43369",
             "date": "2026-12-14T06:21:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/13/vepMINb1r3VGslUO.webp"
-          },
-          {
-            "title": "Աշխարհահռչակ պրոֆեսորները՝ Հայաստանում․ AENT 2026 գիտաժողովը կհամախմբի ոլորտի առաջատարներին",
-            "url": "https://med.news.am/hy/news/43367",
-            "date": "2026-12-14T05:30:00.000Z",
-            "image": "https://img.youtube.com/vi/sTUl9tdDk6g/maxresdefault.jpg"
           }
         ]
       },
@@ -11576,6 +11576,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "3-4մ խորությամբ բաց փոս՝ Ջրվեժում. քաղաքացին կոտրել է ոտքը (վիդեո)",
+            "url": "https://news.am/hy/news/1081416",
+            "date": "2026-12-15T07:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/RLqhEpDw3SFKC1kt.webp"
+          },
           {
             "title": "Արարատում Nissan-ը կոտրել է բետոնե սյունը, բախվել հողաթմբերին, բախվել ծառին և հայտնվել դաշտում. վիրավորին դուրս են բերել փրկարարները",
             "url": "https://news.am/hy/news/1081410",
@@ -11629,12 +11635,6 @@
             "url": "https://news.am/hy/news/1081202",
             "date": "2026-12-14T10:17:00.000Z",
             "image": "https://news.am/storage/media/26/12/14/YAMkHxHW8JsDrfsD.webp"
-          },
-          {
-            "title": "Սուրբծննդյան տոնավաճառի մեջ պիկապի մխրճվելու հետևանքով 10 մարդ է տուժել",
-            "url": "https://news.am/hy/news/1081185",
-            "date": "2026-12-14T09:38:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/BvWxcqFL8GYhUByw.webp"
           }
         ]
       },
@@ -11642,6 +11642,12 @@
         "categoryKey": "society",
         "label": "Հասարակություն",
         "articles": [
+          {
+            "title": "Առողջապահական և սոցիալական քաղաքականության մեր որոշումները գնահատելիս պետք է առաջնորդվենք երկու հարցով. Բաթոյան",
+            "url": "https://news.am/hy/news/1081420",
+            "date": "2026-12-15T08:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/gUcAs2dr2ROuOeFz.webp"
+          },
           {
             "title": "Հայ եկեղեցին և բանակը շարունակում են մնալ հանրային ամենաբարձր վստահություն վայելող ինստիտուտները. IRI հարցում",
             "url": "https://news.am/hy/news/1081216",
@@ -11695,12 +11701,6 @@
             "url": "https://news.am/hy/news/1080824",
             "date": "2026-12-12T04:08:00.000Z",
             "image": "https://news.am/storage/media/26/12/12/MidbZaHSwIykG7zR.webp"
-          },
-          {
-            "title": "Որպես անհետ կորած որոնվող 61-ամյա տղամարդը հայտնաբերվել է. որտե՞ղ էր նա",
-            "url": "https://news.am/hy/news/1080747",
-            "date": "2026-12-11T13:09:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/lZygzqAIqOJ2WoIQ.webp"
           }
         ]
       },
@@ -11777,6 +11777,24 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Премьер Британии предупредил об угрозе «опасного инцидента» из-за ИИ в ближайшие недели",
+            "url": "https://news.am/ru/news/1081369",
+            "date": "2026-12-15T08:26:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/l1v4qRx051jABoZL.webp"
+          },
+          {
+            "title": "Румыния потребует от России вернуть золото, переданное на хранение 110 лет назад",
+            "url": "https://news.am/ru/news/1081366",
+            "date": "2026-12-15T07:59:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/wsNIgYIivZfpDlyz.webp"
+          },
+          {
+            "title": "Глава Колумбии де ла Эсприэлья объявил о разрыве отношений с Кубой и Никарагуа",
+            "url": "https://news.am/ru/news/1081365",
+            "date": "2026-12-15T07:44:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/sdiM9c4oTJrjxsHY.webp"
+          },
+          {
             "title": "Трамп пошутил, что после ухода с поста главы США попробует стать премьером Индии",
             "url": "https://news.am/ru/news/1081364",
             "date": "2026-12-15T07:29:00.000Z",
@@ -11817,24 +11835,6 @@
             "url": "https://news.am/ru/news/1081392",
             "date": "2026-12-15T06:27:00.000Z",
             "image": "https://news.am/storage/media/26/12/15/NFYG0i2FGQQ6dU2D.webp"
-          },
-          {
-            "title": "Трамп заявил, что в шутку предлагал назначить свою дочь постпредом США при ООН",
-            "url": "https://news.am/ru/news/1081358",
-            "date": "2026-12-15T06:13:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/ABZGeceI9PKKtK5X.webp"
-          },
-          {
-            "title": "Генпрокуратура Армении: Доля граждан, «совсем недовольных» работой ведомства, снизилась на 4 процентных пункта",
-            "url": "https://news.am/ru/news/1081387",
-            "date": "2026-12-15T05:58:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/Qb4vaVk1OVoMafYN.webp"
-          },
-          {
-            "title": "Премьер-министр Армении принял участие в официальном ужине от имени Дональда Трампа",
-            "url": "https://news.am/ru/news/1081386",
-            "date": "2026-12-15T05:54:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/xvCXzMA7Nz6LP7oD.webp"
           }
         ]
       },
@@ -11909,6 +11909,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "NBA: Результаты и лучшие эпизоды дня (видео)",
+            "url": "https://sport.news.am/rus/news/170915/",
+            "date": "2026-12-15T07:40:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/170915.jpg"
+          },
+          {
             "title": "Серия А: Результаты 15-го тура и турнирное положение",
             "url": "https://sport.news.am/rus/news/170912/",
             "date": "2026-12-15T07:07:00.000Z",
@@ -11961,12 +11967,6 @@
             "url": "https://sport.news.am/rus/news/170897/",
             "date": "2026-12-14T12:04:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170897.jpg"
-          },
-          {
-            "title": "Мбаппе побил исторический рекорд Месси",
-            "url": "https://sport.news.am/rus/news/170894/",
-            "date": "2026-12-14T11:09:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170894.jpg"
           }
         ]
       },
@@ -11974,6 +11974,18 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "AP: Баффетт завещал своим детям по $20 млн",
+            "url": "https://news.am/ru/news/1081368",
+            "date": "2026-12-15T08:11:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/FFQvzKqyRgSFsv8G.webp"
+          },
+          {
+            "title": "Эксперт: За 25 лет Армения приблизилась к среднемировому уровню дохода на душу населения, но уступает Грузии",
+            "url": "https://news.am/ru/news/1081413",
+            "date": "2026-12-15T07:32:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/3udg0I2RJgzrjvi9.webp"
+          },
           {
             "title": "Европейские рынки акций не показали единой динамики по итогам торгов",
             "url": "https://news.am/ru/news/1081362",
@@ -12021,18 +12033,6 @@
             "url": "https://news.am/ru/news/1081323",
             "date": "2026-12-14T20:19:46.000Z",
             "image": "https://news.am/storage/media/26/12/15/PORTybsMkIIKb8in.webp"
-          },
-          {
-            "title": "Эрдоган: Без Турции Европа станет менее конкурентоспособной",
-            "url": "https://news.am/ru/news/1081320",
-            "date": "2026-12-14T20:00:24.000Z",
-            "image": "https://news.am/storage/media/26/06/22/BKdH5b5wrBwpUBJg.webp"
-          },
-          {
-            "title": "Президент Казахстана: Мы готовы принять активное участие в эксплуатации и строительстве TRIPP",
-            "url": "https://news.am/ru/news/1081312",
-            "date": "2026-12-14T18:41:02.000Z",
-            "image": "https://news.am/storage/media/26/10/30/LZeGfQUtnmmIUATG.webp"
           }
         ]
       },
@@ -12040,6 +12040,12 @@
         "categoryKey": "style",
         "label": "NEWS.am Style",
         "articles": [
+          {
+            "title": "Дочь Анджелины Джоли и Брэда Питта Шайло пошла по стопам родителей: она выбрала новый творческий путь",
+            "url": "https://style.news.am/rus/news/117623/",
+            "date": "2026-12-15T08:05:00.000Z",
+            "image": "https://style.news.am/static/news/b/2026/12/117623.jpg"
+          },
           {
             "title": "Энди Серкис, Иэн Маккеллен и другие возвращаются в Средиземье: вышел трейлер нового фильма «Властелин колец: Охота на Голлума»",
             "url": "https://style.news.am/rus/news/117621/",
@@ -12093,12 +12099,6 @@
             "url": "https://style.news.am/rus/news/117610/",
             "date": "2026-12-14T11:41:00.000Z",
             "image": "https://style.news.am/static/news/b/2026/12/117610.jpg"
-          },
-          {
-            "title": "Синие волосы, черные грилзы и цепи с черепами: 13-летняя дочь Ким Кардашьян шокировала публику новым готическим образом в Швейцарии",
-            "url": "https://style.news.am/rus/news/117609/",
-            "date": "2026-12-14T11:19:00.000Z",
-            "image": "https://style.news.am/static/news/b/2026/12/117609.jpg"
           }
         ]
       },
@@ -12239,6 +12239,18 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "ДТП в Араратской области: спасатели извлекли пострадавшую из машины с помощью спецтехники",
+            "url": "https://news.am/ru/news/1081410",
+            "date": "2026-12-15T07:22:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/f0wZtqXmcYI1O7tM.webp"
+          },
+          {
+            "title": "ДТП на трассе Ванадзор - Спитак: есть пострадавшие",
+            "url": "https://news.am/ru/news/1081395",
+            "date": "2026-12-15T06:34:00.000Z",
+            "image": "https://news.am/storage/media/26/12/15/RvhABLlXf3t2loKy.webp"
+          },
+          {
             "title": "В Эр-Рияде прогремел взрыв при перехвате запущенной из Йемена ракеты",
             "url": "https://news.am/ru/news/1081350",
             "date": "2026-12-15T05:27:00.000Z",
@@ -12285,18 +12297,6 @@
             "url": "https://news.am/ru/news/1081185",
             "date": "2026-12-14T09:38:00.000Z",
             "image": "https://news.am/storage/media/26/12/14/BvWxcqFL8GYhUByw.webp"
-          },
-          {
-            "title": "Супруга Никола Пашиняна лишь через пять лет решила сообщить о совершенном на нее покушении",
-            "url": "https://news.am/ru/news/1081192",
-            "date": "2026-12-14T09:30:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/iIlpY91xV3aoMYJs.webp"
-          },
-          {
-            "title": "Депутат: Из-за тумана на трассе Ереван – Гюмри столкнулись свыше 70 автомобилей",
-            "url": "https://news.am/ru/news/1081184",
-            "date": "2026-12-14T09:07:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/LqfQm0F8LNsFwPAJ.webp"
           }
         ]
       },
