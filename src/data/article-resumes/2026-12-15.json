@@ -2573,15 +2573,20 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1268380": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՊԵԿ-ն տեղեկացնում է, որ 2026 թ. նոյեմբերի 26-ին ՀՀ կառավարության N 1721-Ն որոշմամբ հաստատվել է միասնական էլեկտրոնային համակարգ, որի նպատակն է չլիցենզավորված խաղային գործունեություն իրականացնող կայքերը հայտնաբերել և արգելափակել։ Համակարգին կունենան հասանելիություն պետական մարմինները, ինտերնետ-օպերատորները, բանկերը և վճարահաշվարկային կազմակերպությունները։ Օպերատորները պարտավոր են արգելափակման ցուցակում կայքներ ներառելուց հետո երկու աշխատանքային օրվա ընթացքում սահմանափակել դրանց հասանելիությունը, իսկ բանկերը՝ դադարեցնել դրանց օգտին ֆինանսական գործարքները։"
+    },
     "url": "https://armenpress.am/hy/article/1268380",
     "lang": "hy",
     "source": "armenpress",
     "title": "Չլիցենզավորված խաղային գործունեություն իրականացնողներին հայտնաբերելու և արգելափակելու նպատակով կներդրվի միասնական էլեկտրոնային համակարգ. ՊԵԿ",
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/RuvqmQnL8epeB3xPJit1bGTlGtNlWbMhcclE5sWA.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-15T10:51:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "ff6237840dca",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://armenpress.am/hy/article/1268381": {
     "url": "https://armenpress.am/hy/article/1268381",
@@ -2627,6 +2632,10 @@
     "lastCallAt": "2026-12-15T11:31:38.139Z"
   },
   "https://armenpress.am/hy/article/1268385": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իսրայելի նոր պաշտպանության նախարար Ավիգդոր Լիբերմանը դեկտեմբերի 15-ին հեռախոսազրույց է ունեցել ԱՄՆ հատուկ բանագնաց Սթիվ Ուիթքոֆի հետ։ Զրույցի ընթացքում քննարկվել են իրանական սպառնալիքը, Գազայի հատվածի և տարածաշրջանային անվտանգության մարտահրավերները։ Լիբերմանը նշել է, որ պայմանավորվածություն է ձեռք բերվել առաջիկայում հանդիպել և շարունակել սերտ համագործակցությունը Իսրայելի և ԱՄՆ-ի միջև։ Վաղ‌تر Լիբերմանը զրուցել է նաև ԱՄՆ փոխնախագահ Ջեյ Դի Վենսի և հատուկ բանագնաց Ջարեդ Քուշների հետ։"
+    },
     "url": "https://armenpress.am/hy/article/1268385",
     "lang": "hy",
     "source": "armenpress",
@@ -2634,19 +2643,23 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/5W2IPyda3wY0zIcIlN1tJ3bXR5ZO4SFs9vd06kAZ.webp",
     "rubric": "monde",
     "date": "2026-12-15T11:30:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "d01f77174025",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://armenpress.am/hy/article/1268386": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1268386",
     "lang": "hy",
     "source": "armenpress",
     "title": "ԿԲ-ն քաղաքականության տոկոսադրույքը չի բարձրացնի, երբ մի քանի ցուցանիշներ փոխեն իրենց վարքագիծը. Մարտին Գալստյան",
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/gUa9yhk5NkBKQV55vfGUhni5JxQum3TIolZRmZ49.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-15T11:26:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "f7d6deefe3ed",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://armenpress.am/hy/article/1268388": {
     "url": "https://armenpress.am/hy/article/1268388",
@@ -3716,6 +3729,8 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1268381": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/ru/article/1268381",
     "lang": "ru",
     "source": "armenpress",
@@ -3723,8 +3738,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/AmWeZ4MNjnOUkdrr8gkDHvaduQ2cedu13GCUCVL3.webp",
     "rubric": "monde",
     "date": "2026-12-15T10:55:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "9ecd780b3b25",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://armenpress.am/ru/article/1268383": {
     "attempts": 1,
@@ -3743,6 +3759,10 @@
     "lastCallAt": "2026-12-15T11:31:38.139Z"
   },
   "https://armenpress.am/ru/article/1268384": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Правительство России 14 декабря приняло решение о временном запрете экспорта сжиженных углеводородных газов непроизводящими компаниями, документ опубликован 15 декабря. Ограничение действует до 30 апреля 2027 года для стабилизации внутреннего рынка топлива. Исключены гуманитарная помощь, международный транзит и поставки для личного пользования. Также введен возрастающий коэффициент экспортной пошлины для непроизводителей при отсутствии запрета."
+    },
     "url": "https://armenpress.am/ru/article/1268384",
     "lang": "ru",
     "source": "armenpress",
@@ -3750,10 +3770,15 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/RN9kt9ngY15JF7J5U6vbb54EhANHoEuMPWbadcDo.webp",
     "rubric": "monde",
     "date": "2026-12-15T11:25:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "926fe6e2d73b",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://armenpress.am/ru/article/1268385": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Новый министр обороны Израиля Авигдор Либерман 15 декабря вечером провел телефонный разговор со спецпосланником США Стивом Уиткоффом. Они обсудили иранскую угрозу, сектор Газа и проблемы безопасности. Стороны договорились о встрече в ближайшем будущем и продолжении тесного сотрудничества. Ранее Либерман говорил с вице-президентом США Дж. Д. Вэнсом и спецпосланником Джаредом Кушнером."
+    },
     "url": "https://armenpress.am/ru/article/1268385",
     "lang": "ru",
     "source": "armenpress",
@@ -3761,8 +3786,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/5W2IPyda3wY0zIcIlN1tJ3bXR5ZO4SFs9vd06kAZ.webp",
     "rubric": "monde",
     "date": "2026-12-15T11:34:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "c7eb38578258",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://armenpress.am/ru/article/1268389": {
     "attempts": 1,
@@ -4501,6 +4527,10 @@
     "lastCallAt": "2026-12-15T10:31:10.255Z"
   },
   "https://civilnet.am/hy/news/1015986": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Կենտրոնական բանկի խորհուրդը դեկտեմբերի 15-ին որոշել է բարձրացնել վերաֆինանսավորման տոկոսադրույքը 0,25 տոկոսային կետով՝ մինչև 7,25%։ ԿԲ նախագահ Մարտին Գալստյանը նշել է, որ որոշումը պայմանավորված է թիրախից բարձր գնաճով և ավելցուկային ներքին պահանջարկով, որոնք կարող են խաթարել գնաճային սպասումների կայունությունը։ Նոյեմբերին գնաճը կազմել է 4,3%, իսկ 12-ամսյա բնականոն գնաճը՝ 4,5%։ Երրորդ եռամսյակում տնտեսական աճը դանդաղել է մինչև 5,8%, սակայն դեռ բարձր է երկարաժամկետ կայուն մակարդակից, իսկ հիմնական շարժիչները շարունակում են լինել շինարարությունը և ծառայությունները։"
+    },
     "url": "https://civilnet.am/hy/news/1015986",
     "lang": "hy",
     "source": "civilnet",
@@ -4508,8 +4538,9 @@
     "image": "https://civilnet.am/storage/media/26/12/15/E6LrM5ogGZ1sMtEk.webp",
     "rubric": "economie",
     "date": "2026-12-15T11:50:21.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "f2d2ebb5c3ea",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://civilnet.am/hy/news/1015988": {
     "attempts": 1,
@@ -4704,6 +4735,10 @@
     "lastCallAt": "2026-12-15T08:31:48.179Z"
   },
   "https://en.armradio.am/2026/12/15/cyprus-makes-progress-in-armenian-language-education-council-of-europe-report-says/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Council of Europe's Committee of Experts published an evaluation stating Cyprus has made progress in Armenian language education, including improved teacher training and plans to introduce Armenian at a Limassol lower secondary school in 2026-2027. However, the recommendation to establish a university Chair of Armenian remains unimplemented. For Cypriot Maronite Arabic, experts found teaching frequency insufficient despite its introduction at Terra Santa School, urging incentives for teacher recruitment and training. The report commended new radio programmes involving youth but called for greater presence on television and digital media. A consultation meeting and action plan for June 2026 were welcomed."
+    },
     "url": "https://en.armradio.am/2026/12/15/cyprus-makes-progress-in-armenian-language-education-council-of-europe-report-says/",
     "lang": "en",
     "source": "armradio",
@@ -4711,8 +4746,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2013/07/Armenian_alphabet_002-1024x682.jpg",
     "rubric": "societe",
     "date": "2026-12-15T11:23:53.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "8b0e2fd62604",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://en.armradio.am/2026/12/15/eu-sanctions-eight-russians-and-three-entities-over-disinformation-activities-targeting-armenia-and-other-countries/": {
     "attempts": 1,
@@ -5078,6 +5114,10 @@
     "stub": true
   },
   "https://hy.armradio.am/archives/777022": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՀՀ քննչական կոմիտեի տեղեկատվությամբ, վարչապետի տիկին Աննա Հակոբյանի հաղորդման հիման վրա հարուցվել է քրեական վարույթ՝ սպանության փորձի հատկանիշներով։ Դեկտեմբերի 14-ին Հակոբյանը հայտարարել էր, որ 2021 թվականին նրա դեմ մահափորձ է եղել։ Նա նշեց, որ հանցագործության մասին հաղորդում ներկայացնելուց հետո է որոշել հանրությանը տեղեկացնել։"
+    },
     "url": "https://hy.armradio.am/archives/777022",
     "lang": "hy",
     "source": "armradio",
@@ -5085,10 +5125,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2021/06/Murch-768x432.jpg",
     "rubric": "societe",
     "date": "2026-12-15T11:21:07.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "17f1e7a79ada",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://hy.armradio.am/archives/777025": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/777025",
     "lang": "hy",
     "source": "armradio",
@@ -5096,8 +5139,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/78aa4992-9319-4063-b02d-b53b0b8af50c.avif",
     "rubric": "societe",
     "date": "2026-12-15T11:37:35.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z"
   },
   "https://hy.armradio.am/archives/777028": {
     "attempts": 1,
@@ -5465,6 +5507,10 @@
     "stub": true
   },
   "https://med.news.am/hy/news/43380": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Չինաստանում գիտնականները մշակել են «սև խոռոչ» անվանումով փորձարարական սարք, որը արյունից հեռացնում է շրջանառվող ուռուցքային բջիջները։ Սարքը արյունը քնային զարկերակից վերցնելով, հատուկ միկրոհեղուկային խցիկով և լծային երակով վերադարձնում է օրգանիզմ, որտեղ հակամարմինները ճանաչում և որսում են EpCAM սպիտակուցով բջիջները։ Լաբորատոր փորձերում սարքը դանդաղ հոսքի դեպքում կրծքագեղձի քաղցկեղի բջիջների 99%-ից ավելի, իսկ 1,2 մլ/ժամ արագությամբ՝ մոտ 95%-ը է վճռել։ Մկների վրա փորձարկումներում վիրահատությամբ հեռացված կրծքագեղձի ուռուցքներից հետո համակցված բուժում ստացած խմբում 28 օր անց կենդանել է մկների 50%-ը, իսկ մեկ մեթոդով բուժված խմբերում՝ 20%-ը, իսկ բուժում չստացած խմբում ոչ մեկը։ Գիտնականները նշում են, որ ստուգել են միայն մոտեցման իրականացրելիությունը, իսկ մարդկանց փորձարկումներից առաջ անհրաժեշտ է մեծացնել սարքի թողունակությունը և գնահատել երկարաժամկետ անվտանգությունը։"
+    },
     "url": "https://med.news.am/hy/news/43380",
     "lang": "hy",
     "source": "newsam",
@@ -5472,8 +5518,9 @@
     "image": "https://med.news.am/storage/media/26/12/15/ckYdONd5gQxotfKo.webp",
     "rubric": "societe",
     "date": "2026-12-15T10:42:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "683684f2b527",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://med.news.am/hy/news/43381": {
     "attempts": 1,
@@ -5618,6 +5665,10 @@
     "lastCallAt": "2026-12-15T09:31:38.310Z"
   },
   "https://med.news.am/ru/news/43380": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Китайские ученые разработали экспериментальное устройство, названное «черной дырой», которое удаляет циркулирующие опухолевые клетки из крови. Система забирает кровь из сонной артерии, пропускает через микрофлюидный резервуар с антителами к белку EpCAM и возвращает через яремную вену. В лабораторных тестах улавливалось более 99% клеток рака молочной железы при низкой скорости и около 95% при 1,2 мл в час. На мышах после удаления опухоли комбинированная терапия (очистка крови и химиотерапия) обеспечила 50% выживаемости за 28 дней против 20% при отдельном применении методов. Исследователи отмечают, что это проверка концепции; перед испытаниями на людях нужно повысить производительность и проверить безопасность."
+    },
     "url": "https://med.news.am/ru/news/43380",
     "lang": "ru",
     "source": "newsam",
@@ -5625,8 +5676,9 @@
     "image": "https://med.news.am/storage/media/26/12/15/ckYdONd5gQxotfKo.webp",
     "rubric": "societe",
     "date": "2026-12-15T10:42:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "32f199315803",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://med.news.am/ru/news/43381": {
     "attempts": 1,
@@ -5851,6 +5903,10 @@
     "stub": true
   },
   "https://news.am/en/news/1081419": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Two aircraft collided on a taxiway at New York's John F. Kennedy International Airport around 12:11 a.m. Tuesday. El Al flight 8 struck Delta Air Lines flight 5264, operated by Endeavor Air, while both were departing Terminal 4. Three people sustained minor injuries, and the FDNY dispatched 141 personnel and 46 vehicles. Passengers were bused to the terminal as authorities investigate the cause."
+    },
     "url": "https://news.am/en/news/1081419",
     "lang": "en",
     "source": "newsam",
@@ -5858,8 +5914,9 @@
     "image": "https://news.am/storage/media/26/12/15/kBfJnvYYuAbL1mlG.webp",
     "rubric": "societe",
     "date": "2026-12-15T11:14:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "3fb4b76bd2b1",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://news.am/en/news/1081424": {
     "url": "https://news.am/en/news/1081424",
@@ -5938,6 +5995,8 @@
     "stub": true
   },
   "https://news.am/en/news/1081466": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://news.am/en/news/1081466",
     "lang": "en",
     "source": "newsam",
@@ -5945,10 +6004,13 @@
     "image": "https://news.am/storage/media/26/12/15/0HEnEdwkVoFYL2oj.webp",
     "rubric": "politique",
     "date": "2026-12-15T11:11:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z"
   },
   "https://news.am/en/news/1081468": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Kremlin spokesman Dmitry Peskov confirmed Russia is in contact with Turkey regarding the S-400 missile systems delivered to Ankara. He described the matter as very sensitive and declined to confirm if Turkey requested permission to re-export the systems to a third country. Earlier, Bloomberg reported Turkey had begun transferring the systems to Indonesia."
+    },
     "url": "https://news.am/en/news/1081468",
     "lang": "en",
     "source": "newsam",
@@ -5956,8 +6018,9 @@
     "image": "https://news.am/storage/media/26/12/15/DF76CvetMiIyEheT.webp",
     "rubric": "politique",
     "date": "2026-12-15T11:35:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "ebd15d1bcdd8",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://news.am/en/news/1081474": {
     "attempts": 1,
@@ -5976,6 +6039,10 @@
     "lastCallAt": "2026-12-15T12:32:10.800Z"
   },
   "https://news.am/en/news/1081479": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russia's Foreign Intelligence Service (SVR) stated that participants at the Munich Security Conference in February 2027 will discuss a unified policy to contain Russia. According to the SVR, the conference will also address attempts to draw Armenia, Azerbaijan, and Georgia into an \"anti-Russian orbit.\" The SVR statement further noted plans to push Ukraine into long-term confrontation with Russia and identified a change of power in Belarus as a priority issue."
+    },
     "url": "https://news.am/en/news/1081479",
     "lang": "en",
     "source": "newsam",
@@ -5983,8 +6050,9 @@
     "image": "https://news.am/storage/media/26/12/15/UVJb8xC4cJdnHpvO.webp",
     "rubric": "politique",
     "date": "2026-12-15T11:53:00.000Z",
-    "checkedAt": "2026-12-15T13:31:52.487Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "d8462d52f10d",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://news.am/en/news/1081481": {
     "attempts": 1,
@@ -7135,6 +7203,8 @@
     "stub": true
   },
   "https://news.am/hy/news/1081473": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://news.am/hy/news/1081473",
     "lang": "hy",
     "source": "newsam",
@@ -7142,8 +7212,9 @@
     "image": "https://news.am/storage/media/26/12/15/Dk2S5B4rmHamifF6.webp",
     "rubric": "societe",
     "date": "2026-12-15T11:32:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "6d2e44409f23",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://news.am/hy/news/1081474": {
     "url": "https://news.am/hy/news/1081474",
@@ -8807,6 +8878,10 @@
     "lastCallAt": "2026-12-15T09:31:38.310Z"
   },
   "https://news.am/ru/news/1081419": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Ночью на рулежной дорожке A8 аэропорта Джона Кеннеди в Нью-Йорке столкнулись хвостами два лайнера. Первое сообщение поступило в 00:45 по местному времени вторника, на место ЧП выехали 46 расчетов пожарной службы и скорой помощи (141 сотрудник). Пассажиров обоих рейсов эвакуировали автобусами в терминал, аэропорт продолжает работать в штатном режиме. Причины происшествия устанавливаются властями."
+    },
     "url": "https://news.am/ru/news/1081419",
     "lang": "ru",
     "source": "newsam",
@@ -8814,8 +8889,9 @@
     "image": "https://news.am/storage/media/26/12/15/kBfJnvYYuAbL1mlG.webp",
     "rubric": "societe",
     "date": "2026-12-15T11:14:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "db5bcd0ead77",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://news.am/ru/news/1081420": {
     "attempts": 1,
@@ -8969,6 +9045,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1081460": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Генеральный директор Ucom Ральф Йирикян выступил на встрече инициативы ICT Leaders Союза работодателей сферы ИКТ (UEICT) на тему «Мышление руководителя: лидерство, стратегия и принятие решений». Мероприятие объединило руководителей ИКТ-компаний для обсуждения современных подходов к лидерству, стратегического управления и вызовов развития бизнеса. Йирикян поделился опытом эффективного лидерства, стратегического мышления, управления изменениями и принятия решений в условиях технологического прогресса. Встреча прошла в интерактивном формате, позволив участникам обменяться опытом и задать вопросы спикеру."
+    },
     "url": "https://news.am/ru/news/1081460",
     "lang": "ru",
     "source": "newsam",
@@ -8976,8 +9056,9 @@
     "image": "https://news.am/storage/media/26/12/15/FNwI8QMMaWdiiFjf.webp",
     "rubric": "economie",
     "date": "2026-12-15T10:34:16.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "a7529a99a7b1",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://news.am/ru/news/1081461": {
     "url": "https://news.am/ru/news/1081461",
@@ -9034,6 +9115,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1081473": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "8 декабря на 59-м километре трассы Ереван — Гюмри в Арагацотнской области перевернулся микроавтобус Mercedes Sprinter компании «Фаэтон». За рулем находился 34-летний житель Гюмри Гор Караханян; анализ крови подтвердил его алкогольное опьянение. В ДТП пострадали 13 человек — водитель и 12 пассажиров, все жители Ширакской области, их доставлили в больницы Талина, Аштарака и Еревана. Среди пострадавших — преподаватель известного вуза Армении, за чью жизнь борются врачи."
+    },
     "url": "https://news.am/ru/news/1081473",
     "lang": "ru",
     "source": "newsam",
@@ -9041,8 +9126,9 @@
     "image": "https://news.am/storage/media/26/12/15/Dk2S5B4rmHamifF6.webp",
     "rubric": "societe",
     "date": "2026-12-15T11:32:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "9596fb3f445c",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://news.am/ru/news/1081474": {
     "url": "https://news.am/ru/news/1081474",
@@ -10206,6 +10292,10 @@
     "stub": true
   },
   "https://ru.armradio.am/2026/12/15/%d0%b4%d0%b5%d0%bb%d0%b5%d0%b3%d0%b0%d1%86%d0%b8%d1%8f-%d0%bc%d0%be-%d0%bf%d1%80%d0%b8%d0%bd%d1%8f%d0%bb%d0%b0-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b8%d0%b5-%d0%b2-%d1%81%d0%be%d0%b2%d0%b5%d1%89%d0%b0/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "С 7 по 11 декабря делегация Министерства обороны Армении во главе с заместителем министра Арманом Саргсяном участвовала в совещаниях в Таллинне. Мероприятие на тему развития управления и контроля в секторе безопасности прошло при поддержке Женевского центра управления сектором безопасности. Об этом сообщил пресс-секретарь ведомства Арам Торосян."
+    },
     "url": "https://ru.armradio.am/2026/12/15/%d0%b4%d0%b5%d0%bb%d0%b5%d0%b3%d0%b0%d1%86%d0%b8%d1%8f-%d0%bc%d0%be-%d0%bf%d1%80%d0%b8%d0%bd%d1%8f%d0%bb%d0%b0-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b8%d0%b5-%d0%b2-%d1%81%d0%be%d0%b2%d0%b5%d1%89%d0%b0/",
     "lang": "ru",
     "source": "armradio",
@@ -10213,8 +10303,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/JEf01rMQF99WMj3D-768x512.webp",
     "rubric": "politique",
     "date": "2026-12-15T10:58:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "4305104e030c",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%b4%d0%be%d0%bd%d0%b0%d0%bb%d1%8c%d0%b4-%d1%82%d1%80%d0%b0%d0%bc%d0%bf-%d0%be%d0%bd-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd/": {
     "url": "https://ru.armradio.am/2026/12/15/%d0%b4%d0%be%d0%bd%d0%b0%d0%bb%d1%8c%d0%b4-%d1%82%d1%80%d0%b0%d0%bc%d0%bf-%d0%be%d0%bd-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd/",
@@ -10244,6 +10335,10 @@
     "lastCallAt": "2026-12-15T14:31:24.490Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%bd%d0%b0-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b8-%d0%b7%d0%b0%d1%8f%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b0%d0%bd%d0%bd%d1%8b-%d0%b0%d0%ba%d0%be%d0%bf%d1%8f%d0%bd-%d0%be-%d0%bf/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "На основании заявления Анны Акопян, супруги премьер-министра Армении, Следственный комитет возбудил уголовное дело по факту покушения на убийство. Об этом 14 декабря сообщило Следственное управление РА. Акопян заявила, что преступление было совершено в 2021 году, а она обратилась в правоохранительные органы и сообщила об этом общественности только сейчас."
+    },
     "url": "https://ru.armradio.am/2026/12/15/%d0%bd%d0%b0-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b8-%d0%b7%d0%b0%d1%8f%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b0%d0%bd%d0%bd%d1%8b-%d0%b0%d0%ba%d0%be%d0%bf%d1%8f%d0%bd-%d0%be-%d0%bf/",
     "lang": "ru",
     "source": "armradio",
@@ -10251,8 +10346,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/101451507_0_0_1601_901_1920x0_80_0_0_17816709ac419a590ec602a94089f526-1-768x432.jpg",
     "rubric": "societe",
     "date": "2026-12-15T11:27:00.000Z",
-    "checkedAt": "2026-12-15T12:32:10.800Z",
-    "stub": true
+    "checkedAt": "2026-12-16T04:31:23.803Z",
+    "hash": "b52eed2581b4",
+    "lastCallAt": "2026-12-16T04:31:23.803Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%bd%d0%b8%d0%ba%d0%be%d0%bb-%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b2-g20-%d0%be%d1%87%d0%b5%d0%b2%d0%b8%d0%b4%d0%bd%d0%be%d0%b5-%d0%bd/": {
     "attempts": 1,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:23:53.890Z",
+  "generatedAt": "2026-12-16T04:23:51.028Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-15T12:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-15T12:24:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -1075,10 +1075,17 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Այսօր ՄԱԿ- ի ԱԽ-ն 11-րդ անգամ կփորձի գլխավոր քարտուղար ընտրել. չհաջողելու դեպքում ժ/պ կարող է դառնալ Մովսես Աբելյանը՝ Հայաստանից",
+            "url": "https://hy.armradio.am/archives/777154",
+            "date": "2026-12-16T04:15:52.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/f5cff6298e0a2f_5cff6298e0a71-770x_-768x509.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "TRIPP-ը տարածաշրջանային նախագծից վերափոխվում է համաշխարհային նախագծի․ ՀՀ բարձրագույն պետական պարգև` Թրամփին",
             "url": "https://hy.armradio.am/archives/777128",
             "date": "2026-12-15T18:05:05.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/72476_b-768x512.jpg",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/72481_b-768x512.jpg",
             "category": "Կարևոր"
           },
           {
@@ -1135,13 +1142,6 @@
             "url": "https://hy.armradio.am/archives/776939",
             "date": "2026-12-15T06:15:21.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/13A5410-768x512.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Տեղի է ունեցել ՀՀ վարչապետի և Ղազախստանի նախագահի հանդիպումը",
-            "url": "https://hy.armradio.am/archives/776914",
-            "date": "2026-12-15T04:11:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/13A5185-768x512.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Պուտինը վստահ է, որ մինչեւ հունիս Ռուսաստանը կգրավի ողջ Դոնբասը",
+            "url": "https://hy.armradio.am/archives/777149",
+            "date": "2026-12-16T04:00:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/2137223539_0_278_3146_2048_1920x0_80_0_0_9568cd58d696ca43038e5b1aead9fc59-768x432.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Հաքերները՝ ԱԲ-ի օգնությամբ, կոտրել են NASA-ի և ԱՄՆ-ի պետական գերատեսչությունների համակարգերը",
             "url": "https://hy.armradio.am/archives/777135",
             "date": "2026-12-15T18:50:14.000Z",
@@ -1436,13 +1443,6 @@
             "date": "2026-12-14T13:30:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/awhatsapp-image-2026-12-14-at-10-35-22-768x512.avif",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Հորմուզի նեղուցում ծովային ականների պայթյունից չորս նավթատար տանկեր է վնասվել և բռնկվել",
-            "url": "https://hy.armradio.am/archives/776637",
-            "date": "2026-12-14T11:53:24.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/cOGtbTeS2J8Fyh0iF8l04X41rxewWf8rIANwO2dN_1200-768x432.webp",
-            "category": "Միջազգային"
           }
         ]
       },
@@ -3714,6 +3714,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "G20: Armenian FM engages with Azerbaijani, Uzbek and Turkish counterparts",
+            "url": "https://armenpress.am/en/article/1268430",
+            "date": "2026-12-16T04:01:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/Qk5W16rpRdhswRn6jl4RUzhNGjqPHmHo6EpNnDnk.webp"
+          },
+          {
+            "title": "G20: Armenian PM, French President discuss bilateral cooperation and TRIPP",
+            "url": "https://armenpress.am/en/article/1268431",
+            "date": "2026-12-16T03:56:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/mcocrqGgPqRgdd9LSkyhhLXh5iB8nFsmjUO7Dr8q.webp"
+          },
+          {
+            "title": "Pashinyan participates in G20 sessions on energy and innovation",
+            "url": "https://armenpress.am/en/article/1268432",
+            "date": "2026-12-16T03:52:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/1k8unPjrfZ3FLXTuueILBzn8WdSB7IdWDpWkJB8t.webp"
+          },
+          {
             "title": "Donald Trump awarded Armenia’s highest state honour, the Order of Glory",
             "url": "https://armenpress.am/en/article/1268428",
             "date": "2026-12-15T18:40:00.000Z",
@@ -3754,24 +3772,6 @@
             "url": "https://armenpress.am/en/article/1268420",
             "date": "2026-12-15T16:55:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/zr8tVBvvH3yWUsiwQpl7BQcpCeK45tLTUCIWhnui.webp"
-          },
-          {
-            "title": "TRIPP expansion is a historic development, Pashinyan says",
-            "url": "https://armenpress.am/en/article/1268417",
-            "date": "2026-12-15T16:49:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/vqRuCikdYbXc5vVyIb3wyy35CHZ7DGhUtwqtOa9K.webp"
-          },
-          {
-            "title": "Trump Route for International Peace and Prosperity declaration signed at G20 summit",
-            "url": "https://armenpress.am/en/article/1268412",
-            "date": "2026-12-15T16:16:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/Tin1iCMqUy1RpSaSpmaTvyDh7WdY6xdsTvkz6jcY.webp"
-          },
-          {
-            "title": "Sharp rise in gas prices could hurt Armenia’s economy, central bank governor says",
-            "url": "https://armenpress.am/en/article/1268415",
-            "date": "2026-12-15T16:11:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/Awvmitee8vaphEgmOx2WfmCFY68hvC6iCWIPEJb0.webp"
           }
         ]
       },
@@ -4203,9 +4203,9 @@
             "image": "https://armenpress.am/storage/images/articles/2026/12/16/mcocrqGgPqRgdd9LSkyhhLXh5iB8nFsmjUO7Dr8q.webp"
           },
           {
-            "title": "Արարարատ Միրզոյանը Մայամիում շփումներ է ունեցել Ադրբեջանի, Ուզբեկստանի և Թուրքիայի գործընկերների հետ",
+            "title": "Արարատ Միրզոյանը Մայամիում շփումներ է ունեցել Ադրբեջանի, Ուզբեկստանի և Թուրքիայի գործընկերների հետ",
             "url": "https://armenpress.am/hy/article/1268430",
-            "date": "2026-12-15T21:09:33.000Z",
+            "date": "2026-12-15T21:09:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/16/Qk5W16rpRdhswRn6jl4RUzhNGjqPHmHo6EpNnDnk.webp"
           },
           {
@@ -5145,6 +5145,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Pashinyan: “El proyecto TRIPP se amplía y eso es un acontecimiento histórico”",
+            "url": "https://armenpress.am/es/article/1268417",
+            "date": "2026-12-16T04:20:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/15/vqRuCikdYbXc5vVyIb3wyy35CHZ7DGhUtwqtOa9K.webp"
+          },
+          {
             "title": "En el marco del G20 se firmó la declaración Ruta Trump para la Paz y la Prosperidad Internacional",
             "url": "https://armenpress.am/es/article/1268412",
             "date": "2026-12-15T19:35:00.000Z",
@@ -5197,12 +5203,6 @@
             "url": "https://armenpress.am/es/article/1268340",
             "date": "2026-12-15T07:22:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/p4dK0u1QmbctMYPu9k4FTPlAMIDPJcHovmtkBosg.webp"
-          },
-          {
-            "title": "J. D. Vance presentó a Nikol Pashinyan como el líder del primer país cristiano",
-            "url": "https://armenpress.am/es/article/1268336",
-            "date": "2026-12-15T07:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/fdy2V23aiRwpBLAaG7Nfk7uRjLMqnrWkj7MnJLCO.webp"
           }
         ]
       },
@@ -11115,6 +11115,42 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "«Ժողովուրդ». Հայհոյել է և՛ Ալեն Սիմոնյանը, և՛ քաղաքացին, բայց դատարանում միայն քաղաքացին է պատժվում",
+            "url": "https://news.am/hy/news/1081622",
+            "date": "2026-12-16T04:26:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/jh95haggILUciPbb.webp"
+          },
+          {
+            "title": "«Իրավունք». «Սաղ պրագրամը խառնել են». առաջիկա Կառավարության նիստին նոր նշանակումներ են սպասվում",
+            "url": "https://news.am/hy/news/1081619",
+            "date": "2026-12-16T04:20:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/8Bk9orrJCMI7jZtk.webp"
+          },
+          {
+            "title": "«Հրապարակ»․ Ո՞վ կփոխարինի Վճռաբեկ դատարանի նախագահ Լիլիթ Թադեւոսյանին",
+            "url": "https://news.am/hy/news/1081624",
+            "date": "2026-12-16T04:14:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/9PqQNszuvFPs74Je.webp"
+          },
+          {
+            "title": "«Իրավունք». Աննա Հակոբյանի դեմ մահափորձի մասին հաղորդում կայացնելուց հետո իրավապահ համակարգում քաոս է սկսվել",
+            "url": "https://news.am/hy/news/1081617",
+            "date": "2026-12-16T04:01:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/wYkNyP0Z8rlrtHT0.webp"
+          },
+          {
+            "title": "«Հրապարակ»․ Ո՞րն է Համալիրում «Ուժեղ Հայաստանի» հրավիրած հավաքի նպատակը",
+            "url": "https://news.am/hy/news/1081623",
+            "date": "2026-12-16T03:54:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/aALlUOJUtnDcpYEu.webp"
+          },
+          {
+            "title": "«Իրավունք». ՔՊ-ականները շունչները պահած սպասում են շեֆի վերադարձին. «Քթերիցս գալու է»",
+            "url": "https://news.am/hy/news/1081615",
+            "date": "2026-12-16T03:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/glH927uRsDwhxDvI.webp"
+          },
+          {
             "title": "Թրամփն ամփոփել է Դորալում անցկացված G20-ի գագաթնաժողովի արդյունքները. «ԱՄՆ-ին կրկին հարգում են ավելի, քան՝ երբևէ»",
             "url": "https://news.am/hy/news/1081613",
             "date": "2026-12-15T22:09:08.000Z",
@@ -11137,42 +11173,6 @@
             "url": "https://news.am/hy/news/1081609",
             "date": "2026-12-15T20:49:28.000Z",
             "image": "https://news.am/storage/media/26/12/16/cWnvahPrHW5DfIJK.jfif"
-          },
-          {
-            "title": "«TRIPP-ի հռչակագիրն ունի ևս մի կարևոր՝ չինական չափում». Վահե Դավթյան",
-            "url": "https://news.am/hy/news/1081608",
-            "date": "2026-12-15T20:45:12.000Z",
-            "image": "https://news.am/storage/media/26/12/16/9eZWTzpA2uUEl1v0.webp"
-          },
-          {
-            "title": "Ռուսաստանը կարող է հասնել պատժամիջոցների վերացմանը՝ դադարեցնելով Ուկրաինայի դեմ պատերազմը. Մակրոն",
-            "url": "https://news.am/hy/news/1081607",
-            "date": "2026-12-15T20:44:23.000Z",
-            "image": "https://news.am/storage/media/26/11/13/JUBlSWgX40aVLcSs.webp"
-          },
-          {
-            "title": "Իսրայելի նոր վարչապետն անցկացրել է անվտանգության կաբինետի առաջին նիստը",
-            "url": "https://news.am/hy/news/1081603",
-            "date": "2026-12-15T20:23:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp"
-          },
-          {
-            "title": "Խամենեիի խորհրդականը հայտարարել է, որ ԱՄՆ-ը շուտով ստիպված կլինի հեռանալ տարածաշրջանից",
-            "url": "https://news.am/hy/news/1081595",
-            "date": "2026-12-15T20:08:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/MoiAdNBl1BQNzJas.webp"
-          },
-          {
-            "title": "Ռուբիոն Թուրքիայի, Ղազախստանի և Ուզբեկստանի միացումը TRIPP-ին պատմական քայլ է անվանել",
-            "url": "https://news.am/hy/news/1081602",
-            "date": "2026-12-15T19:22:06.000Z",
-            "image": "https://news.am/storage/media/26/12/03/ps8Fugy5hH4OP7et.webp"
-          },
-          {
-            "title": "Փաստաթուղթ՝ Իրանի դեմ թյուրքական կոալիցիա ստեղծելու և դրանում Հայաստանը ներգրավելու մասին",
-            "url": "https://news.am/hy/news/1081601",
-            "date": "2026-12-15T19:16:53.000Z",
-            "image": "https://news.am/storage/media/26/12/15/dYGKcrlTlwBJeb0R.webp"
           }
         ]
       },
@@ -11511,6 +11511,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Կետոգեն սննդակարգն ազդում է Ալցհայմերի և Պարկինսոնի հիվանդություններին առնչվող գեների վրա․ Journal of Neuroinflammation",
+            "url": "https://med.news.am/hy/news/43385",
+            "date": "2026-12-16T04:29:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/03/40782.jpg"
+          },
+          {
             "title": "Տղամարդկանց անպտղությունը կապված է քաղցկեղի և վաղաժամ մահվան բարձր ռիսկի հետ. HRU",
             "url": "https://med.news.am/hy/news/43384",
             "date": "2026-12-15T18:33:00.000Z",
@@ -11563,12 +11569,6 @@
             "url": "https://med.news.am/hy/news/43378",
             "date": "2026-12-15T06:04:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/14/OAnnoq4dfYbRiO1d.webp"
-          },
-          {
-            "title": "Գարեջուրը կարող է մարդկանց ավելի գրավիչ դարձնել մոծակների համար. հետազոտություն",
-            "url": "https://med.news.am/hy/news/43373",
-            "date": "2026-12-15T04:15:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/14/4DayCBIQI3GyfbP4.webp"
           }
         ]
       },
@@ -11576,6 +11576,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "«Իրավունք». Աննա Հակոբյանի դեմ մահափորձի մասին հաղորդում կայացնելուց հետո իրավապահ համակարգում քաոս է սկսվել",
+            "url": "https://news.am/hy/news/1081617",
+            "date": "2026-12-16T04:01:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/wYkNyP0Z8rlrtHT0.webp"
+          },
           {
             "title": "Երևանում բшխվել են կանչով բուժառուի տուն մեկնող շտապօգնության ավտոմեքենան ու «BMW»-ն",
             "url": "https://news.am/hy/news/1081585",
@@ -11629,12 +11635,6 @@
             "url": "https://news.am/hy/news/1081473",
             "date": "2026-12-15T11:32:00.000Z",
             "image": "https://news.am/storage/media/26/12/15/Dk2S5B4rmHamifF6.webp"
-          },
-          {
-            "title": "ԱՄՆ-ում երկու ինքնաթիռների բախման հետևանքով երեք մարդ է տուժել․ CNN",
-            "url": "https://news.am/hy/news/1081419",
-            "date": "2026-12-15T11:14:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/kBfJnvYYuAbL1mlG.webp"
           }
         ]
       },
@@ -11709,6 +11709,12 @@
         "label": "Մշակույթ",
         "articles": [
           {
+            "title": "«Ժողովուրդ». Ե՛վ հսկող, և՛ կազմակերպիչ․ Ժաննա Անդրեասյանը մշակութային աճուրդ կկազմակերպի մասնավորի ձեռքով",
+            "url": "https://news.am/hy/news/1081618",
+            "date": "2026-12-16T04:08:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/LJcnOz28pHF9Z43v.webp"
+          },
+          {
             "title": "Կարևորելով աճուրդային մշակույթի զարգացումը. ստորագրվել է հուշագիր",
             "url": "https://news.am/hy/news/1081451",
             "date": "2026-12-15T09:58:00.000Z",
@@ -11761,12 +11767,6 @@
             "url": "https://news.am/hy/news/1080945",
             "date": "2026-12-12T16:47:29.000Z",
             "image": "https://news.am/storage/media/26/12/12/OEhSWZCNRvcddjIs.webp"
-          },
-          {
-            "title": "Հայաստանն առաջին երկիրն է, որտեղ բացվել է չինական գուանցայ ճենապակու ցուցահանդեսը",
-            "url": "https://news.am/hy/news/1080931",
-            "date": "2026-12-12T15:34:02.000Z",
-            "image": "https://news.am/storage/media/26/12/12/hGzKxFZQ1g3AEaZJ.webp"
           }
         ]
       }
@@ -12173,6 +12173,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Journal of Neuroinflammation: Кетодиета влияет на гены, связанные с болезнями Альцгеймера и Паркинсона",
+            "url": "https://med.news.am/ru/news/43385",
+            "date": "2026-12-16T04:29:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/03/40782.jpg"
+          },
+          {
             "title": "HRU: Мужское бесплодие связано с повышенным риском рака и преждевременной смерти",
             "url": "https://med.news.am/ru/news/43384",
             "date": "2026-12-15T18:33:00.000Z",
@@ -12225,12 +12231,6 @@
             "url": "https://med.news.am/ru/news/43378",
             "date": "2026-12-15T06:04:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/14/OAnnoq4dfYbRiO1d.webp"
-          },
-          {
-            "title": "Исследование: Пиво может делать людей привлекательнее для комаров",
-            "url": "https://med.news.am/ru/news/43373",
-            "date": "2026-12-15T04:15:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/14/4DayCBIQI3GyfbP4.webp"
           }
         ]
       },
