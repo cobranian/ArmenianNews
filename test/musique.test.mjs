@@ -18,7 +18,10 @@ const directives = (csp) => Object.fromEntries(csp.split(';').map((d) => d.trim(
 
 // les seules origines que les pages Musique ajoutent, par directive
 const PLAYERS = {
-  'script-src': ['https://www.youtube.com', 'https://s.ytimg.com', 'https://open.spotify.com', 'https://w.soundcloud.com'],
+  // embed-cdn.spotifycdn.com : l'API iFrame de Spotify y charge son vrai script (bug du 2026-12-16 : lecteur muet)
+  // 'unsafe-eval' : le script de Spotify fabrique du code à la volée ; accordé aux SEULES pages Musique (décision de
+  // l'auteur du 2026-12-16), le reste du site garde sa règle stricte (test ci-dessous : « ne vise que les adresses Musique »)
+  'script-src': ['https://www.youtube.com', 'https://s.ytimg.com', 'https://open.spotify.com', 'https://embed-cdn.spotifycdn.com', 'https://w.soundcloud.com', "'unsafe-eval'"],
   'frame-src': ['https://www.youtube.com', 'https://open.spotify.com', 'https://w.soundcloud.com', 'https://widget.deezer.com',
     'https://embed.music.apple.com', 'https://archive.org', 'https://bandcamp.com'],
   'connect-src': ['https://open.spotify.com'],
