@@ -2540,15 +2540,20 @@
     "lastCallAt": "2026-12-15T10:31:10.255Z"
   },
   "https://armenpress.am/hy/article/1268377": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայաստանի կենտրոնական բանկի խորհուրդը դեկտեմբերի 15-ին որոշել է 0.25 տոկոսային կետով բարձրացնել քաղաքականության տոկոսադրույքը՝ այն սահմանելով 7.25%։ ԿԲ նախագահ Մարտին Գալստյանը ասուլիսում նշեց, որ 2026 թվականի չորրորդ եռամսյակում 12-ամսյա գնաճը կազմել է 4.3%, իսկ բնականոն գնաճը՝ 4.5%։ Նա ներկայացրեց, որ համաշխարհային տնտեսությունում պահպանվում են պահանջարկի թուլացման և գնաճային ճնշումների ավելացման ռիսկեր, ինչը ավելի հավանական է դնում առաջատար երկրների կենտրոնական բանկերի կողմից քաղաքականությունների խստացման սցենարները։ Հայաստանում 2026 թվականի երրորդ եռամսյակում տնտեսական աճը որոշակիորեն դանդաղել է՝ կազմելով 5.8%, սակայն պահպանվում են բարձր պահանջարկի և գնաճային սպասումների ապախարսխման ռիսկերը։ Խորհուրդը կարևորեց երկու ուղղությամբ ռիսկերի կառավարման հավասարակշռումը և պատրաստ է ձեռնարկել համարժեք գործողություններ միջնաժամկետ հորիզոնում գնաճի 3% նպատակի ապահովման համար։"
+    },
     "url": "https://armenpress.am/hy/article/1268377",
     "lang": "hy",
     "source": "armenpress",
     "title": "Ինչո՞վ է պայմանավորված քաղաքականության տոկոսադրույքի փոփոխությունը. ԿԲ նախագահի պարզաբանումը",
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/xMNsHJ1PyT17tZUeOHv7Hn9hQVWNp1DhNTGE5NJM.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-15T10:32:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T05:31:10.530Z",
+    "hash": "6092a88474be",
+    "lastCallAt": "2026-12-16T05:31:10.530Z"
   },
   "https://armenpress.am/hy/article/1268378": {
     "url": "https://armenpress.am/hy/article/1268378",
@@ -6214,6 +6219,22 @@
     "hash": "cdd2cd1ea157",
     "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
+  "https://news.am/en/news/1081543": {
+    "attempts": 1,
+    "resumes": {
+      "en": "US President Donald Trump announced a new era in Armenia-Azerbaijan relations during a signing ceremony in Miami, USA. He stated the 45-year conflict caused suffering and hindered regional economic development. Trump praised Armenian Prime Minister Nikol Pashinyan and Azerbaijani President Ilham Aliyev as strong leaders ready for cooperation. The multilateral declaration signing, attended by leaders from Kazakhstan, Uzbekistan, and Turkey, advances the TRIPP project on the sidelines of the G20 summit."
+    },
+    "url": "https://news.am/en/news/1081543",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Trump announces new era in Armenia-Azerbaijan relations",
+    "image": "https://news.am/storage/media/26/12/15/10LakOHe23BWtD1z.webp",
+    "rubric": "politique",
+    "date": "2026-12-15T15:07:00.000Z",
+    "checkedAt": "2026-12-16T05:31:10.530Z",
+    "hash": "a915db0669a3",
+    "lastCallAt": "2026-12-16T05:31:10.530Z"
+  },
   "https://news.am/hy/news/1081332": {
     "attempts": 1,
     "resumes": {},
@@ -7121,6 +7142,10 @@
     "lastCallAt": "2026-12-15T10:31:10.255Z"
   },
   "https://news.am/hy/news/1081460": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ucom-ի գլխավոր տնօրեն Ռալֆ Յիրիկյանը դեկտեմբերի 14-ին ելույթ է տվել ՏՀՏ Գործատուների Միության «ICT Leaders» նախաձեռնության շրջանակում՝ թեմայով «Ղեկավարի մտածելակերպը․ առաջնորդություն, ռազմավարություն և որոշումների կայացում»։ Հանդիպումն է համախմբել ՏՀՏ ոլորտի ընկերությունների ղեկավարներին՝ քննարկելու առաջնորդության ժամանակակից մոտեցումները և բիզնեսի զարգացման մարտահրավերները։ Յիրիկյանը կիսվել է իր կառավարման փորձով, անդրադարձելով արդյունավետ առաջնորդության սկզբունքներին, ռազմավարական մտածողությանը և որոշումների կայացման առանձնահատկություններին։ Նախաձեռնությունը նպատակ ունի խթանելու ոլորտի ղեկավարների միջև մասնագիտական երկխոսությունը և գործարար համագործակցությունը։"
+    },
     "url": "https://news.am/hy/news/1081460",
     "lang": "hy",
     "source": "newsam",
@@ -7128,8 +7153,9 @@
     "image": "https://news.am/storage/media/26/12/15/FNwI8QMMaWdiiFjf.webp",
     "rubric": "economie",
     "date": "2026-12-15T10:33:20.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T05:31:10.530Z",
+    "hash": "12683c796221",
+    "lastCallAt": "2026-12-16T05:31:10.530Z"
   },
   "https://news.am/hy/news/1081461": {
     "url": "https://news.am/hy/news/1081461",
@@ -10270,6 +10296,10 @@
     "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%b3%d0%b8%d0%b1%d1%80%d0%b8%d0%b4%d0%bd%d1%8b%d0%b5-%d1%83%d0%b3%d1%80%d0%be%d0%b7%d1%8b-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b5%d1%81-%d0%b2%d0%b2%d0%be%d0%b4%d0%b8%d1%82-%d1%81%d0%b0%d0%bd/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Совет ЕС ввел санкции против Сергея Кириенко, Татьяны Матвеевой, Сергея Новикова и Вадима Титова — высокопоставленных чиновников Администрации президента России. Им предъявляются обвинения во вмешательстве в выборы, манипулировании информацией, дезинформации и политической дестабилизации государств-членов ЕС, Армении и Молдовы. По версии Совета, они участвовали в информационных операциях Кремля против Украины и западного общества для продвижения интересов РФ."
+    },
     "url": "https://ru.armradio.am/2026/12/15/%d0%b3%d0%b8%d0%b1%d1%80%d0%b8%d0%b4%d0%bd%d1%8b%d0%b5-%d1%83%d0%b3%d1%80%d0%be%d0%b7%d1%8b-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b5%d1%81-%d0%b2%d0%b2%d0%be%d0%b4%d0%b8%d1%82-%d1%81%d0%b0%d0%bd/",
     "lang": "ru",
     "source": "armradio",
@@ -10277,8 +10307,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/bl1200-1793253307836-768x432.jpg",
     "rubric": "monde",
     "date": "2026-12-15T10:33:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T05:31:10.530Z",
+    "hash": "618b4e5b589d",
+    "lastCallAt": "2026-12-16T05:31:10.530Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d1%83%d0%bb%d1%83%d1%87%d1%88%d0%b8%d1%82-%d1%82%d1%80%d0%b0%d0%bd%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%be%d0%b1%d1%89%d0%b5%d0%bd/": {
     "url": "https://ru.armradio.am/2026/12/15/%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d1%83%d0%bb%d1%83%d1%87%d1%88%d0%b8%d1%82-%d1%82%d1%80%d0%b0%d0%bd%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%be%d0%b1%d1%89%d0%b5%d0%bd/",
@@ -11854,6 +11885,10 @@
     "lastCallAt": "2026-12-15T09:31:38.310Z"
   },
   "https://style.news.am/arm/news/117625/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Page Six-ի տվյալներով, Բևերլի Հիլզում Քանյե Ուեսթի 35 միլիոն դոլար արժողությամբ առանձնատան հարևանությամբ մեծ սպիտակ գմբեթաձև կառուցվածք է հայտնվել։ Զույգի ծրագրերի մասին խոսել է Բիանկա Սենսորի մորաքույրը Քելլին, ասելով, որ բազմաթիվ հարազատներ պատրաստվում են հաջորդ ամիս մեկնել ԱՄՆ՝ մասնակցելու տոնակատարությանը։ Նա հստակեցրել է, որ Ուեսթն ու Սենսորին արդեն ամուսնացած են, բայց պատրաստվում են կրկին փոխանակվել ամուսնական երդումներով։ Համացանցում հայտնվել է ենթադրյալ հարսանեկան հրավիրատոմսը՝ 2026 թվականի դեկտեմբերի 20-ի ամսաթվով, որը համընկնում է նրանց գաղտնի ամուսնանալու չորսերորդ տարեդարձի հետ։"
+    },
     "url": "https://style.news.am/arm/news/117625/",
     "lang": "hy",
     "source": "newsam",
@@ -11861,8 +11896,9 @@
     "image": "https://style.news.am/static/news/b/2026/12/117625.jpg",
     "rubric": "culture",
     "date": "2026-12-15T10:30:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T05:31:10.530Z",
+    "hash": "e36f10ed645c",
+    "lastCallAt": "2026-12-16T05:31:10.530Z"
   },
   "https://style.news.am/arm/news/117626/": {
     "attempts": 1,
@@ -12043,6 +12079,10 @@
     "lastCallAt": "2026-12-15T09:31:38.310Z"
   },
   "https://style.news.am/eng/news/117625/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A massive white dome and party tents have appeared outside Kanye West's $35 million Beverly Hills mansion, fueling speculation about a second wedding ceremony with Bianca Censori. Aerial photos published by Page Six show the structures next to the 20,000-square-foot property purchased in October 2024. Bianca's aunt Kelly stated on Australian radio station The Fox that family members plan to travel for a vow renewal next month, clarifying the couple is already married. A purported invitation circulating online reportedly lists December 20, 2026, as the date, marking four years since their secret California wedding. Neither West nor Censori has officially confirmed the event."
+    },
     "url": "https://style.news.am/eng/news/117625/",
     "lang": "en",
     "source": "newsam",
@@ -12050,8 +12090,9 @@
     "image": "https://style.news.am/static/news/b/2026/12/117625.jpg",
     "rubric": "culture",
     "date": "2026-12-15T10:30:00.000Z",
-    "checkedAt": "2026-12-15T11:31:38.139Z",
-    "stub": true
+    "checkedAt": "2026-12-16T05:31:10.530Z",
+    "hash": "0a8b89547171",
+    "lastCallAt": "2026-12-16T05:31:10.530Z"
   },
   "https://style.news.am/eng/news/117626/": {
     "attempts": 1,
