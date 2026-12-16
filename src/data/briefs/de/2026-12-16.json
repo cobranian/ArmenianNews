@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-16",
+  "lang": "de",
+  "generatedAt": "2026-12-16T03:30:57.233Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere Quellen berichten heute über die Unterzeichnung der TRIPP-Erklärung am G20-Gipfel sowie über Investitionszusagen aus Zentralasien. Ausserdem stehen Justiz, Wirtschaft und Gesellschaft in Armenien im Fokus.",
+  "topics": [
+    {
+      "title": "TRIPP-Erklärung am G20-Gipfel unterzeichnet",
+      "text": "Die Erklärung zur «Trump Route for International Peace and Prosperity» wurde am Rande des G20-Gipfels unterzeichnet. Mehrere Staatschefs, darunter Erdoğan und Aliyev, äusserten sich positiv zum Projekt. Auch die Teilnahme von Premierminister Paschinjan am Gipfel wird erwähnt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268428",
+          "title": "Le TRIPP passe d’un projet régional à un projet mondial : Donald Trump décoré de l’Ordre de la Gloire, la plus haute distinction de l’État arménien"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268423",
+          "title": "Le TRIPP a rendu irréversible la paix entre l’Azerbaïdjan et l’Arménie, affirme Aliyev"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268424",
+          "title": "Le TRIPP correspond à bien des égards à notre vision de longue date du développement des connexions de transport dans la région, affirme Erdoğan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268420",
+          "title": "Déclaration sur l’accord relatif à la Route Trump pour la paix et la prospérité internationales signée"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-de-la-cour-constitutionnelle-darmenie-participe-a-la-149e-session-pleniere-de-la-commission-de-venise/",
+          "title": "Le président de la Cour constitutionnelle d’Arménie participe à la 149e session plénière de la Commission de Venise"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268412",
+          "title": "La Déclaration sur la « Route Trump pour la paix et la prospérité internationales » a été signée en marge du sommet du G20"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/nikol-pachinian-est-arrive-miami-pour-participer-au-sommet-du-g20",
+          "title": "Nikol Pachinian est arrivé à Miami pour participer au sommet du G20"
+        }
+      ]
+    },
+    {
+      "title": "Zentralasiatische Investitionen für das TRIPP-Projekt",
+      "text": "Kasachstan und Usbekistan sagten Investitionen von über 350 Millionen Dollar für den Transportkorridor zu. Usbekistan will jährlich mindestens eine Million Tonnen Güter über die Strecke befördern. Kasachische Unternehmen sollen Bahn- und Strassenbau übernehmen.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268427",
+          "title": "L’Ouzbékistan transportera au moins un million de tonnes de marchandises par an via le TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268426",
+          "title": "Les entreprises kazakhes sont prêtes à entreprendre la construction des voies ferrées et des routes nécessaires au TRIPP, affirme Tokaïev"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268422",
+          "title": "Le Kazakhstan et l’Ouzbékistan s’engagent à investir plus de 350 millions de dollars dans le projet TRIPP, affirme Trump"
+        }
+      ]
+    },
+    {
+      "title": "Türkei genehmigt Restaurierung eines armenischen Klosters",
+      "text": "Die türkische Regierung hat die Restaurierung des historischen armenischen Klosters in Kiğı bewilligt. Der Schritt wird als kulturpolitisches Signal gewertet.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-turquie-approuve-la-restauration-dun-monastere-armenien-historique-a-kigi/",
+          "title": "La Turquie approuve la restauration d’un monastère arménien historique à Kiğı"
+        }
+      ]
+    },
+    {
+      "title": "Armenischer Dram auf Rekordhoch gegenüber dem Euro",
+      "text": "Der armenische Dram erreichte einen historischen Höchststand im Vergleich zum Euro. Die Entwicklung wird von Wirtschaftskreisen aufmerksam beobachtet.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "title": "Le dram arménien atteint un niveau historique face à l’euro"
+        }
+      ]
+    },
+    {
+      "title": "Verfassungsgerichtspräsident bei der Venedig-Kommission",
+      "text": "Der Präsident des armenischen Verfassungsgerichts nahm an der 149. Plenarsitzung der Venedig-Kommission teil. Es ging um Fragen der Rechtsstaatlichkeit und Justizreform.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-de-la-cour-constitutionnelle-darmenie-participe-a-la-149e-session-pleniere-de-la-commission-de-venise/",
+          "title": "Le président de la Cour constitutionnelle d’Arménie participe à la 149e session plénière de la Commission de Venise"
+        }
+      ]
+    },
+    {
+      "title": "Gesellschaftliche Debatten und Menschenrechtsfragen",
+      "text": "Human Rights Watch fordert das Parlament auf, den Gesetzentwurf zur obligatorischen Registrierung von Mobiltelefonen zu überprüfen. Zudem wurden in einem Monat 41'000 Anträge auf biometrische Pässe und ID-Karten gestellt. Ein Bericht thematisiert das Leben in provisorischen Unterkünften.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/une-enfance-et-toute-une-vie-dans-un-domik",
+          "title": "Une enfance et toute une vie dans un \"domik\""
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/human-rights-watch-appelle-le-parlement-revoir-le-projet-denregistrement-obligatoire-des-telephones",
+          "title": "Human Rights Watch appelle le Parlement à revoir le projet d’enregistrement obligatoire des téléphones portables"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/41-000-demandes-de-passeports-et-de-cartes-didentite-biometriques-deposees-en-un-mois",
+          "title": "41 000 demandes de passeports et de cartes d’identité biométriques déposées en un mois"
+        }
+      ]
+    },
+    {
+      "title": "20 armenische Schiedsrichter auf FIFA-Internationaler Liste 2027",
+      "text": "Zwanzig armenische Schiedsrichter wurden auf die internationale FIFA-Liste für das Jahr 2027 aufgenommen. Dies unterstreicht die Entwicklung des armenischen Fussballs.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/vingt-arbitres-armeniens-inscrits-sur-la-liste-internationale-de-la-fifa-pour-2027/",
+          "title": "Vingt arbitres arméniens inscrits sur la liste internationale de la FIFA pour 2027"
+        }
+      ]
+    }
+  ]
+}
