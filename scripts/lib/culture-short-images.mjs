@@ -16,6 +16,17 @@
 // Une candidate qu'aucune page du sujet ne montre n'entre donc pas. Wikipédia référence aussi du bruit (icônes, drapeaux, et une
 // « Mona Lisa detail eyes.jpg » sur la page de Gorky) : d'où les filtres, et
 // la revue des images dans la PR avant publication.
+//
+// Momik (PR #302, 16 déc. 2026) : 4 images sur 6 hors sujet. L'Antinoüs du
+// Vatican et le Penseur de Rodin sont les ICÔNES des bandeaux « Portail de la
+// sculpture » — `prop=images` rend tout fichier lié, modèles compris ; un
+// autoportrait de Sargis Pitsak, autre enlumineur, illustrait la page russe.
+// D'où deux règles : la page est lue par l'API media-list (ce qu'elle MONTRE,
+// `showInGallery`, sans les icônes), et une image n'entre que si elle est
+// rangée dans la catégorie Commons du sujet (Wikidata P373) ou si son nom le
+// cite. Moins d'images vaut mieux qu'une image fausse : la vidéo répartit
+// celles qu'elle a (slides.mjs). La catégorie apporte aussi des images que
+// les pages n'ont pas (le khatchkar de Momik à Noravank).
 import { existsSync } from 'node:fs'
 import { readdir, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
@@ -40,32 +51,65 @@ const pause = (ms) => new Promise((r) => setTimeout(r, ms))
 export const wikiImageTitles = (sources = []) =>
   sources.filter((s) => (s?.kind ?? 'wikipedia') === 'wikipedia' && PAGE_LANGS.includes(s.lang) && s.title).map(({ lang, title }) => ({ lang, title }))
 
-// Les fichiers image d'une page, dans l'ordre de la page. L'API rend le
-// préfixe dans la langue du wiki (« Fichier: », « Պատկեր: ») : ramené à File:,
-// et les « _ » en espaces, comme les titres de Commons.
+// Les images qu'une page MONTRE, dans l'ordre de la page : l'API media-list
+// marque `showInGallery: false` (ou omet) les icônes de bandeaux, de portails
+// et de navigation, que `prop=images` rendait avec le reste. Le préfixe est
+// dans la langue du wiki (« Fichier: », « Պատկեր: ») : ramené à File:, et les
+// « _ » en espaces, comme les titres de Commons.
 export async function fetchPageImageFiles({ lang, title }, fetchImpl = fetch) {
-  const j = await getJson(api(`${lang}.wikipedia.org`, { redirects: '1', prop: 'images', imlimit: '100', titles: title }), fetchImpl)
-  return (j?.query?.pages?.[0]?.images ?? [])
+  const url = `https://${lang}.wikipedia.org/api/rest_v1/page/media-list/${encodeURIComponent(title.replace(/ /g, '_'))}?redirect=true`
+  const j = await getJson(url, fetchImpl)
+  return (j?.items ?? [])
+    .filter((i) => i.type === 'image' && i.showInGallery && i.title)
     .map((i) => i.title.replace(/^[^:]+:/, 'File:').replace(/_/g, ' '))
     .filter((f) => BITMAP.test(f))
 }
+
+// Les fichiers de la catégorie Commons du sujet (Wikidata P373), sans ses
+// sous-catégories : rangés là par les contributeurs de Commons, ils montrent
+// le sujet ou son œuvre. Pas de P373 : aucun.
+export async function fetchSubjectCategoryFiles(qid, fetchImpl = fetch) {
+  if (!/^Q\d+$/.test(qid ?? '')) return []
+  const e = await getJson(`https://www.wikidata.org/wiki/Special:EntityData/${qid}.json`, fetchImpl)
+  const cat = Object.values(e?.entities ?? {})[0]?.claims?.P373?.[0]?.mainsnak?.datavalue?.value
+  if (!cat) return []
+  const j = await getJson(api('commons.wikimedia.org', { list: 'categorymembers', cmtitle: `Category:${cat}`, cmtype: 'file', cmlimit: '100' }), fetchImpl)
+  return (j?.query?.categorymembers ?? []).map((m) => m.title.replace(/_/g, ' ')).filter((f) => BITMAP.test(f))
+}
+
+const fold = (s) => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').replace(/_/g, ' ').toLowerCase()
+
+// Les noms du sujet : les titres de ses pages Wikipédia, sans précision entre
+// parenthèses (« Momik », « Մոմիկ », « Момик »). Trois lettres au moins.
+export const subjectNames = (sources = []) =>
+  [...new Set(wikiImageTitles(sources).map(({ title }) => fold(title.replace(/\s*\(.*\)\s*$/, '')).trim()))].filter((n) => n.length >= 3)
+
+export const namesSubject = (file, names) => names.some((n) => fold(file).includes(n))
+
+// « Noravank Momik's khachkar a.jpg », « … b.jpg », « … (02).jpg » : la même
+// prise sous plusieurs angles. Une seule par série. L'indice est séparé du
+// nom (« P1 », « Khachkar ») et fait 3 chiffres au plus (une année n'en est
+// pas un : deux khatchkars de 1306 et 1308 sont deux œuvres).
+export const series = (file) =>
+  fold(file).replace(/\.[a-z]+$/, '').replace(/(?:[\s._-]+(?:[a-z]|\d{1,3})|\s*\(\d{1,3}\))$/, '').trim()
 
 const usable = (c) =>
   c && c.width && c.height && c.width / c.height >= RATIO.min && c.width / c.height <= RATIO.max && !NOT_A_PICTURE.test(c.file)
 
 // `infos` : la sortie de fetchCommonsCandidates (licence, MIME et largeur
 // déjà vérifiés), dans l'ordre des titres demandés. Les candidates passent
-// en tête, puis Wikipédia ; la photo de l'article et les doublons sont exclus.
+// en tête, puis Wikipédia ; la photo de l'article, les doublons et les autres
+// prises d'une même série (series) sont exclus.
 export function pickShortImages({ articleImage, candidates = [], infos = [] }) {
   const byFile = new Map(infos.map((c) => [c.file, c]))
   const order = [...candidates.map((c) => c.file), ...infos.map((c) => c.file)]
-  const seen = new Set(articleImage?.file ? [articleImage.file] : [])
+  const seen = new Set(articleImage?.file ? [series(articleImage.file)] : [])
   const out = []
   for (const file of order) {
-    if (seen.has(file)) continue
-    seen.add(file)
     const c = byFile.get(file)
-    if (usable(c)) out.push(c)
+    if (!usable(c) || seen.has(series(file))) continue
+    seen.add(series(file))
+    out.push(c)
     if (out.length === SHORT_EXTRA) break
   }
   return out
@@ -85,11 +129,28 @@ export async function gatherShortImages(meta, { fetchCommonsCandidates = commons
       console.warn(`  ✗ images de ${page.lang}:${page.title} : ${e.message}`)
     }
   }
+  let inCategory = []
+  try {
+    await pause(wait)
+    inCategory = await fetchSubjectCategoryFiles(meta.qid, fetchImpl)
+  } catch (e) {
+    console.warn(`  ✗ catégorie Commons de ${meta.qid} : ${e.message}`)
+  }
+  const category = new Set(inCategory)
+  const names = subjectNames(meta.sources)
+  const about = (f) => category.has(f) || namesSubject(f, names)
+  // Ce que les pages montrent ET qui désigne le sujet, puis le reste de sa
+  // catégorie (déjà pertinent par construction).
+  const relevant = pages.map((p) => p.filter(about))
+  relevant.push(inCategory)
   const onPages = new Set(pages.flat())
-  const candidates = (meta.candidates ?? []).filter((c) => onPages.has(c.file?.replace(/_/g, ' ')))
+  const candidates = (meta.candidates ?? []).filter((c) => {
+    const f = c.file?.replace(/_/g, ' ')
+    return (onPages.has(f) || category.has(f)) && about(f)
+  })
   const files = new Set(candidates.map((c) => c.file))
-  for (let i = 0; files.size < COMMONS_MAX && pages.some((p) => i < p.length); i++)
-    for (const p of pages) if (i < p.length && files.size < COMMONS_MAX) files.add(p[i])
+  for (let i = 0; files.size < COMMONS_MAX && relevant.some((p) => i < p.length); i++)
+    for (const p of relevant) if (i < p.length && files.size < COMMONS_MAX) files.add(p[i])
   await pause(wait)
   const infos = await fetchCommonsCandidates({ files: [...files], limit: COMMONS_MAX, max: COMMONS_MAX }, fetchImpl)
   return pickShortImages({ articleImage: meta.image, candidates, infos })

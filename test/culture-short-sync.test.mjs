@@ -132,54 +132,87 @@ test('usableShortImages : crédit à jour ET fichier présent, sinon écartée',
   assert.deepEqual(usableShortImages(dir, {}), [])
 })
 
+// Un faux réseau Wikimedia : `pages` = images montrées par lang (media-list),
+// `category` = fichiers de la catégorie Commons du sujet (Wikidata P373).
+const wiki = ({ pages = {}, category = null, fail = [] } = {}) => async (url) => {
+  const u = new URL(url)
+  const ok = (body) => ({ ok: true, status: 200, json: async () => body })
+  const lang = u.host.split('.')[0]
+  if (fail.includes(lang)) return { ok: false, status: 429, json: async () => ({}) }
+  if (u.host === 'www.wikidata.org')
+    return ok({ entities: { Q1: { claims: category ? { P373: [{ mainsnak: { datavalue: { value: 'Sujet' } } }] } : {} } } })
+  if (u.host === 'commons.wikimedia.org') return ok({ query: { categorymembers: (category ?? []).map((title) => ({ title })) } })
+  return ok({ items: (pages[lang] ?? []).map((title) => ({ title, type: 'image', showInGallery: true })) })
+}
+const echo = async ({ files }) => files.map((f) => info(f))
+
 test('gatherShortImages : une page Wikipédia en échec n’empêche pas les autres', async () => {
-  const impl = async (url) => {
-    if (new URL(url).host === 'fr.wikipedia.org') return { ok: false, status: 429, json: async () => ({}) }
-    return { ok: true, status: 200, json: async () => ({ query: { pages: [{ images: [{ title: 'File:En.jpg' }] }] } }) }
-  }
-  const meta = { sources: [{ kind: 'wikipedia', lang: 'fr', title: 'X' }, { kind: 'wikipedia', lang: 'en', title: 'X' }], candidates: [] }
-  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: async ({ files }) => files.map((f) => info(f)) })
-  assert.deepEqual(got.map((c) => c.file), ['File:En.jpg'])
+  const impl = wiki({ pages: { en: ['File:Duduk en.jpg'] }, fail: ['fr'] })
+  const meta = { sources: [{ kind: 'wikipedia', lang: 'fr', title: 'Duduk' }, { kind: 'wikipedia', lang: 'en', title: 'Duduk' }], candidates: [] }
+  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: echo })
+  assert.deepEqual(got.map((c) => c.file), ['File:Duduk en.jpg'])
 })
 
 // PR #261 (shvi, 6 déc. 2026) : la recherche Commons « Shvi Armenian » avait
 // rangé dans les candidates deux refuges géorgiens (un sentier
 // « …-4-shvi-kldeebis-tba », შავი = « noir »), et ils ouvraient la vidéo.
 // Une candidate n'entre dans le Short que si une page Wikipédia du sujet
-// montre ce fichier.
+// montre ce fichier (ou que sa catégorie Commons le range).
 test('gatherShortImages : une candidate absente des pages Wikipédia du sujet est écartée', async () => {
-  const impl = async () => ({
-    ok: true, status: 200,
-    json: async () => ({ query: { pages: [{ images: [{ title: 'Fichier:Shvi deux.jpg' }, { title: 'Fichier:Blul_Yerevan.jpg' }] }] } }),
-  })
   let asked = []
   const meta = {
-    sources: [{ kind: 'wikipedia', lang: 'fr', title: 'Shevi' }],
+    sources: [{ kind: 'wikipedia', lang: 'fr', title: 'Shvi' }],
     image: info('File:Article.jpg'),
-    candidates: [info('File:Article.jpg'), info('File:Refuge géorgien.jpg'), info('File:Blul Yerevan.jpg')],
+    candidates: [info('File:Article.jpg'), info('File:Refuge géorgien shvi.jpg'), info('File:Shvi Yerevan.jpg')],
   }
-  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: async ({ files }) => ((asked = files), files.map((f) => info(f))) })
-  assert.deepEqual(got.map((c) => c.file), ['File:Blul Yerevan.jpg', 'File:Shvi deux.jpg'])
-  assert.ok(!asked.includes('File:Refuge géorgien.jpg'), 'la candidate hors sujet n’est même pas demandée à Commons')
+  const impl = wiki({ pages: { fr: ['Fichier:Shvi deux.jpg', 'Fichier:Shvi_Yerevan.jpg'] } })
+  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: async ({ files }) => ((asked = files), echo({ files })) })
+  assert.deepEqual(got.map((c) => c.file), ['File:Shvi Yerevan.jpg', 'File:Shvi deux.jpg'])
+  assert.ok(!asked.includes('File:Refuge géorgien shvi.jpg'), 'la candidate hors sujet n’est même pas demandée à Commons')
+})
+
+// Momik (PR #302, 16 déc. 2026) : la page russe montrait un autoportrait de
+// Sargis Pitsak, autre enlumineur, et la page hy un tympan de Noravank qui
+// n'est pas de lui. Une image montrée par une page n'entre que si sa
+// catégorie Commons est celle du sujet, ou si son nom le cite.
+test('gatherShortImages : une image d’un AUTRE sujet montrée par la page est écartée ; la catégorie du sujet complète', async () => {
+  const impl = wiki({
+    pages: {
+      fr: ['Fichier:Cross stone by Momik.jpg', 'Fichier:Faceofgod.JPG'],
+      ru: ['Файл:Sargis Pitsak, self portrait, 1338.jpg', 'Файл:Ms6782.2.jpg'],
+    },
+    category: ['File:Ms6782.2.jpg', 'File:Colophon (1292).jpg'],
+  })
+  const meta = {
+    qid: 'Q1',
+    sources: [{ kind: 'wikipedia', lang: 'fr', title: 'Momik' }, { kind: 'wikipedia', lang: 'ru', title: 'Момик' }],
+    candidates: [],
+  }
+  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: echo })
+  assert.deepEqual(got.map((c) => c.file).sort(), ['File:Colophon (1292).jpg', 'File:Cross stone by Momik.jpg', 'File:Ms6782.2.jpg'])
+})
+
+test('gatherShortImages : catégorie illisible → les images qui nomment le sujet restent', async () => {
+  const base = wiki({ pages: { fr: ['Fichier:Momik.jpg', 'Fichier:Autre.jpg'] }, category: ['File:Cat.jpg'] })
+  const impl = async (url) => (new URL(url).host === 'www.wikidata.org' ? { ok: false, status: 500, json: async () => ({}) } : base(url))
+  const meta = { qid: 'Q1', sources: [{ kind: 'wikipedia', lang: 'fr', title: 'Momik' }], candidates: [] }
+  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: echo })
+  assert.deepEqual(got.map((c) => c.file), ['File:Momik.jpg'])
 })
 
 test('gatherShortImages : aucune page lisible → aucune candidate, plutôt qu’une image hors sujet', async () => {
   const impl = async () => ({ ok: false, status: 429, json: async () => ({}) })
   const meta = { sources: [{ kind: 'wikipedia', lang: 'fr', title: 'X' }], candidates: [info('File:Refuge.jpg')] }
-  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: async ({ files }) => files.map((f) => info(f)) })
+  const got = await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: echo })
   assert.deepEqual(got, [])
 })
 
 test('gatherShortImages : chaque langue a sa part des 50 titres, le français ne prend pas tout', async () => {
-  const impl = async (url) => {
-    const lang = new URL(url).host.split('.')[0]
-    const images = Array.from({ length: 80 }, (_, i) => ({ title: `File:${lang}${i}.jpg` }))
-    return { ok: true, status: 200, json: async () => ({ query: { pages: [{ images }] } }) }
-  }
+  const pages = Object.fromEntries(['fr', 'en'].map((lang) => [lang, Array.from({ length: 80 }, (_, i) => `File:Duduk ${lang}${i}.jpg`)]))
   let asked = []
-  const meta = { sources: ['fr', 'en'].map((lang) => ({ kind: 'wikipedia', lang, title: 'X' })), candidates: [] }
-  await gatherShortImages(meta, { fetchImpl: impl, wait: 0, fetchCommonsCandidates: async ({ files }) => ((asked = files), []) })
-  assert.ok(asked.some((f) => f.startsWith('File:en')), 'des fichiers de la page anglaise sont examinés')
+  const meta = { sources: ['fr', 'en'].map((lang) => ({ kind: 'wikipedia', lang, title: 'Duduk' })), candidates: [] }
+  await gatherShortImages(meta, { fetchImpl: wiki({ pages }), wait: 0, fetchCommonsCandidates: async ({ files }) => ((asked = files), []) })
+  assert.ok(asked.some((f) => f.startsWith('File:Duduk en')), 'des fichiers de la page anglaise sont examinés')
   assert.ok(asked.length <= 50)
 })
 
