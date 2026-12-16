@@ -1,0 +1,157 @@
+{
+  "slug": "mkhitar-goch-et-la-codification-du-droit-armenien",
+  "qid": "Q2622569",
+  "rubrique": "histoire",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Mkhitar Goch",
+      "url": "https://fr.wikipedia.org/wiki/Mkhitar_Goch",
+      "revision": 202839055,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Mkhitar Gosh",
+      "url": "https://en.wikipedia.org/wiki/Mkhitar_Gosh",
+      "revision": 1357029610,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Մխիթար Գոշ",
+      "url": "https://hy.wikipedia.org/wiki/%D5%84%D5%AD%D5%AB%D5%A9%D5%A1%D6%80_%D4%B3%D5%B8%D5%B7",
+      "revision": 11034429,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Мхитар Гош",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%85%D0%B8%D1%82%D0%B0%D1%80_%D0%93%D0%BE%D1%88",
+      "revision": 146190009,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Mkhitar Gosh.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Mkhitar_Gosh.jpg/1920px-Mkhitar_Gosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2176,
+      "height": 3264,
+      "mime": "image/jpeg",
+      "author": "Rita Willaert",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mkhitar_Gosh.jpg"
+    },
+    {
+      "file": "File:Mkhitar Gosh, Girk datastani.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Mkhitar_Gosh%2C_Girk_datastani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1181,
+      "height": 909,
+      "mime": "image/jpeg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mkhitar_Gosh,_Girk_datastani.jpg"
+    },
+    {
+      "file": "File:Mkhitar Gosh Tomp 2015 jun pic 02.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mkhitar_Gosh_Tomp_2015_jun_pic_02.JPG/1920px-Mkhitar_Gosh_Tomp_2015_jun_pic_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3240,
+      "height": 4320,
+      "mime": "image/jpeg",
+      "author": "Arman musikyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mkhitar_Gosh_Tomp_2015_jun_pic_02.JPG"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Mkhitar Gosh.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Mkhitar_Gosh.jpg/1920px-Mkhitar_Gosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1800,
+    "mime": "image/jpeg",
+    "author": "Rita Willaert",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mkhitar_Gosh.jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Mkhitar Gosh, Girk datastani.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Mkhitar_Gosh%2C_Girk_datastani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1181,
+      "height": 909,
+      "mime": "image/jpeg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mkhitar_Gosh,_Girk_datastani.jpg"
+    },
+    {
+      "file": "File:Mkhitar Gosh Tomp 2015 jun pic 02.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mkhitar_Gosh_Tomp_2015_jun_pic_02.JPG/1920px-Mkhitar_Gosh_Tomp_2015_jun_pic_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3240,
+      "height": 4320,
+      "mime": "image/jpeg",
+      "author": "Arman musikyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mkhitar_Gosh_Tomp_2015_jun_pic_02.JPG"
+    },
+    {
+      "file": "File:Modern Armenian Sculpture.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Modern_Armenian_Sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1679,
+      "height": 2519,
+      "mime": "image/jpeg",
+      "author": "Rita Willaert from Belgium",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Modern_Armenian_Sculpture.jpg"
+    },
+    {
+      "file": "File:The sculpture of Mkhitar Gosh.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/The_sculpture_of_Mkhitar_Gosh.jpg/1920px-The_sculpture_of_Mkhitar_Gosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3840,
+      "height": 2160,
+      "mime": "image/jpeg",
+      "author": "Նարինե Մուրադյան",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:The_sculpture_of_Mkhitar_Gosh.jpg"
+    },
+    {
+      "file": "File:Goshavank monastery complex general wiev from south (from shrine og Mkhitar Gosh).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Goshavank_monastery_complex_general_wiev_from_south_%28from_shrine_og_Mkhitar_Gosh%29.jpg/1920px-Goshavank_monastery_complex_general_wiev_from_south_%28from_shrine_og_Mkhitar_Gosh%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "mime": "image/jpeg",
+      "author": "Armen Manukov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Goshavank_monastery_complex_general_wiev_from_south_(from_shrine_og_Mkhitar_Gosh).jpg"
+    },
+    {
+      "file": "File:Mkhitar Gosh grave.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mkhitar_Gosh_grave.jpg/1920px-Mkhitar_Gosh_grave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5393,
+      "height": 5550,
+      "mime": "image/jpeg",
+      "author": "Divot",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mkhitar_Gosh_grave.jpg"
+    }
+  ]
+}
