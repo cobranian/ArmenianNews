@@ -145,6 +145,9 @@ export function Footer() {
             <h3>{t('privacy.games.title')}</h3>
             <p>{t('privacy.games.body')}</p>
 
+            <h3>{t('privacy.music.title')}</h3>
+            <p>{t('privacy.music.body')}</p>
+
             <h3>{t('privacy.newsletter.title')}</h3>
             <p>{t('privacy.newsletter.body')}</p>
 

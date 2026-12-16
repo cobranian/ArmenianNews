@@ -12,7 +12,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { navLinks } from '../src/navLinks.js'
 import { pageShell } from '../scripts/lib/static-shell.mjs'
-import { SITES, ALL_LANGS, pathFor, culturePath } from '../sites.config.js'
+import { SITES, ALL_LANGS, pathFor, culturePath, musicPath } from '../sites.config.js'
 import { BRIEF_STRINGS } from '../src/briefStrings.js'
 import { CULTURE_STRINGS } from '../src/cultureStrings.js'
 
@@ -21,13 +21,14 @@ const attendu = (lang) => [
   [culturePath(lang), CULTURE_STRINGS[lang].nav],
   [pathFor(lang, 'agenda'), BRIEF_STRINGS[lang].agenda],
   [pathFor(lang, 'radio'), BRIEF_STRINGS[lang].radioNav],
+  [musicPath(lang), BRIEF_STRINGS[lang].music],
   [pathFor(lang, 'games'), BRIEF_STRINGS[lang].games],
 ]
 
-test('ordre voulu : Actualités, Culture, Agenda, Radio, Jeux', () => {
+test('ordre voulu : Actualités, Culture, Agenda, Radio, Musique, Jeux', () => {
   assert.deepEqual(
     navLinks('fr').map(([, label]) => label),
-    ['Actualités', 'Culture', 'Agenda', 'Radio', 'Jeux'],
+    ['Actualités', 'Culture', 'Agenda', 'Radio', 'Musique', 'Jeux'],
   )
 })
 

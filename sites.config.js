@@ -520,6 +520,23 @@ export function briefPath(lang, date = null) {
 // le mot change (kultur, cultura), et SLASH FINAL, pour la même raison que
 // VIEWS et BRIEF_SLUGS. Le slug d'article est commun à toutes les langues :
 // les hreflang d'un article ne diffèrent que par le préfixe.
+// La page Musique (2026-12-16) : une application à part (dépôt armenian-music-catalogue), recopiée dans
+// dist/ par `npm run musique:copie`, servie par les réécritures de firebase.json. Ce n'est PAS une vue
+// (VIEWS ferait bâtir une page React). Mêmes règles de slug : latin, traduit, slash final. Ces slugs sont
+// aussi ceux de LANGS dans maquette/src/i18n.js du dépôt de la musique : les changer des deux côtés.
+export const MUSIC_SLUGS = {
+  fr: 'musique/',
+  de: 'musik/',
+  it: 'musica/',
+  en: 'music/',
+  es: 'musica/',
+  hy: 'music/',
+  ru: 'music/',
+}
+
+export const musicUrl = (lang) => LANG_URL[lang] + MUSIC_SLUGS[lang]
+export const musicPath = (lang) => musicUrl(lang).slice(SITES[siteOf(lang)].host.length)
+
 export const CULTURE_SLUGS = {
   fr: 'culture/',
   de: 'kultur/',

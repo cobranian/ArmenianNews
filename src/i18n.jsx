@@ -18,6 +18,7 @@ const STRINGS = {
     'nav.radio': 'En direct',
     'nav.agenda': 'Agenda',
     'nav.games': 'Jeux',
+    'nav.music': "Musique",
     'games.play': 'Jouer',
     'games.rules': 'Les règles',
     'nav.social': 'Réseaux',
@@ -171,6 +172,9 @@ const STRINGS = {
     'privacy.games.title': 'Jeux et mode ami',
     'privacy.games.body':
       "Contre le robot, les échecs et le backgammon tournent entièrement dans votre navigateur. Le mode « avec un ami » passe par Firebase, un service de Google, et seulement après un clic sur ce mode. Une connexion anonyme, sans compte ni adresse e-mail, crée alors un identifiant aléatoire gardé dans votre navigateur. Cet identifiant est aussi écrit dans la salle, avec un indicateur « en ligne » ou « hors ligne » : votre ami voit ainsi si vous êtes là. Les coups — au backgammon, avec les secrets de dés révélés après chaque lancer — et votre prénom, si vous en saisissez un, transitent par une base Firebase Realtime Database hébergée en Europe (europe-west1), où votre ami les lit. Toute personne qui a le lien d'invitation (ou le code de la salle) peut aussi suivre la partie en direct, même sans y jouer : ne partagez ce lien qu'avec qui vous voulez. Après 24 heures, une salle ne peut plus être rejointe. Elle est ensuite effacée automatiquement : un nettoyage lancé chaque heure supprime les salles de plus de 24 heures, donc normalement environ 25 heures après leur création ; si ce nettoyage est interrompu, l'effacement a lieu au passage suivant. Le compte anonyme Firebase est lui-même supprimé automatiquement après 30 jours.",
+    'privacy.music.title': "Musique",
+    'privacy.music.body':
+      "La page Musique n'héberge aucun enregistrement : chaque chanson est jouée par le lecteur officiel de la plateforme qui la diffuse (YouTube, Spotify, Apple Music, Deezer, SoundCloud, Bandcamp ou Internet Archive). Ces lecteurs ne se chargent qu'après votre accord, donné une fois et retirable sur la page. Dès qu'un lecteur se charge, la plateforme concernée reçoit votre adresse IP et applique sa propre politique de confidentialité, cookies compris. Les pochettes s'affichent depuis les serveurs de ces plateformes, qui voient donc aussi votre adresse IP. Vos favoris, vos listes de lecture, votre service préféré et votre accord sont gardés dans votre navigateur et ne nous sont jamais transmis. Les courtes biographies des artistes viennent de Wikipédia (licence CC BY-SA 4.0) et de Wikidata.",
     'privacy.newsletter.title': "Lettre d'information",
     'privacy.newsletter.body':
       "Si vous vous abonnez, votre adresse e-mail est confiée à Buttondown, un service hébergé aux États-Unis : elle est donc traitée à l'étranger, selon la politique de confidentialité de Buttondown, qui peut mesurer l'ouverture des lettres et les clics. Elle ne sert qu'à cet envoi ; chaque lettre contient un lien de désinscription, et une demande à l'adresse ci-dessous la fait effacer.",
@@ -341,6 +345,7 @@ const STRINGS = {
     'nav.radio': 'Live',
     'nav.agenda': 'Agenda',
     'nav.games': 'Spiele',
+    'nav.music': "Musik",
     'games.play': 'Spielen',
     'games.rules': 'Die Regeln',
     'nav.social': 'Social Media',
@@ -470,6 +475,9 @@ const STRINGS = {
     'privacy.games.title': 'Spiele und Freundesmodus',
     'privacy.games.body':
       'Gegen den Roboter laufen Schach und Backgammon vollständig in Ihrem Browser. Der Modus «mit einem Freund» nutzt Firebase, einen Dienst von Google, und zwar erst nach einem Klick auf diesen Modus. Eine anonyme Anmeldung, ohne Konto und ohne E-Mail-Adresse, erzeugt dann eine zufällige Kennung, die in Ihrem Browser gespeichert wird. Diese Kennung wird auch in den Raum geschrieben, zusammen mit einer Anzeige «online» oder «offline»: So sieht Ihr Freund, ob Sie da sind. Die Züge – beim Backgammon mit den Würfelgeheimnissen, die nach jedem Wurf offengelegt werden – und Ihr Vorname, falls Sie einen eingeben, laufen über eine Firebase Realtime Database in Europa (europe-west1), wo Ihr Freund sie liest. Wer den Einladungslink (oder den Code des Raums) hat, kann die Partie ebenfalls live verfolgen, auch ohne mitzuspielen: Teilen Sie den Link nur mit Personen Ihrer Wahl. Nach 24 Stunden kann ein Raum nicht mehr betreten werden. Danach wird er automatisch gelöscht: Eine stündliche Bereinigung entfernt Räume, die älter als 24 Stunden sind, also normalerweise etwa 25 Stunden nach ihrer Erstellung; wird diese Bereinigung unterbrochen, erfolgt die Löschung beim nächsten Durchlauf. Das anonyme Firebase-Konto selbst wird nach 30 Tagen automatisch gelöscht.',
+    'privacy.music.title': "Musik",
+    'privacy.music.body':
+      "Die Musikseite hostet keine Aufnahmen: Jedes Lied wird vom offiziellen Player der Plattform abgespielt, die es anbietet (YouTube, Spotify, Apple Music, Deezer, SoundCloud, Bandcamp oder Internet Archive). Diese Player werden erst nach Ihrer Zustimmung geladen, die Sie einmal geben und auf der Seite widerrufen können. Sobald ein Player geladen wird, erhält die jeweilige Plattform Ihre IP-Adresse, und es gilt ihre eigene Datenschutzerklärung, einschliesslich Cookies. Die Cover werden von den Servern dieser Plattformen angezeigt, die dabei ebenfalls Ihre IP-Adresse sehen. Ihre Favoriten, Ihre Wiedergabelisten, Ihr bevorzugter Dienst und Ihre Zustimmung bleiben in Ihrem Browser und werden uns nie übermittelt. Die kurzen Künstlerbiografien stammen aus Wikipedia (Lizenz CC BY-SA 4.0) und Wikidata.",
     'privacy.newsletter.title': 'Newsletter',
     'privacy.newsletter.body':
       'Wenn Sie sich anmelden, wird Ihre E-Mail-Adresse dem Dienst Buttondown anvertraut, der in den USA gehostet wird: Sie wird also im Ausland verarbeitet, gemäss der Datenschutzerklärung von Buttondown, die Öffnungen und Klicks messen kann. Sie dient einzig diesem Versand; jeder Newsletter enthält einen Abmeldelink, und es genügt eine Anfrage an die untenstehende Adresse, um sie löschen zu lassen.',
@@ -611,6 +619,7 @@ const STRINGS = {
     'nav.radio': 'In diretta',
     'nav.agenda': 'Eventi',
     'nav.games': 'Giochi',
+    'nav.music': "Musica",
     'games.play': 'Gioca',
     'games.rules': 'Le regole',
     'nav.social': 'Social',
@@ -740,6 +749,9 @@ const STRINGS = {
     'privacy.games.title': 'Giochi e modalità con un amico',
     'privacy.games.body':
       'Contro il robot, gli scacchi e il backgammon funzionano interamente nel vostro browser. La modalità «con un amico» passa per Firebase, un servizio di Google, e solo dopo un clic su questa modalità. Un accesso anonimo, senza account né indirizzo e-mail, crea allora un identificativo casuale conservato nel vostro browser. Questo identificativo viene scritto anche nella stanza, con un indicatore «online» o «offline»: così il vostro amico vede se ci siete. Le mosse — nel backgammon, con i segreti dei dadi rivelati dopo ogni lancio — e il vostro nome, se lo inserite, passano per una base Firebase Realtime Database ospitata in Europa (europe-west1), dove il vostro amico li legge. Chiunque abbia il link d’invito (o il codice della stanza) può anche seguire la partita in diretta, pur senza giocare: condividete il link solo con chi volete. Dopo 24 ore non è più possibile entrare in una stanza. In seguito viene cancellata automaticamente: una pulizia eseguita ogni ora elimina le stanze più vecchie di 24 ore, quindi normalmente circa 25 ore dopo la loro creazione; se la pulizia si interrompe, la cancellazione avviene al passaggio successivo. Anche l’account anonimo Firebase viene eliminato automaticamente dopo 30 giorni.',
+    'privacy.music.title': "Musica",
+    'privacy.music.body':
+      "La pagina Musica non ospita alcuna registrazione: ogni canzone è riprodotta dal lettore ufficiale della piattaforma che la diffonde (YouTube, Spotify, Apple Music, Deezer, SoundCloud, Bandcamp o Internet Archive). Questi lettori si caricano solo dopo il vostro consenso, dato una volta e revocabile sulla pagina. Appena un lettore si carica, la piattaforma interessata riceve il vostro indirizzo IP e applica la propria informativa sulla privacy, cookie compresi. Le copertine sono mostrate dai server di queste piattaforme, che vedono quindi anche il vostro indirizzo IP. I vostri preferiti, le vostre playlist, il servizio preferito e il consenso restano nel vostro browser e non ci vengono mai trasmessi. Le brevi biografie degli artisti provengono da Wikipedia (licenza CC BY-SA 4.0) e da Wikidata.",
     'privacy.newsletter.title': 'Newsletter',
     'privacy.newsletter.body':
       'Se vi iscrivete, il vostro indirizzo e-mail è affidato a Buttondown, un servizio ospitato negli Stati Uniti: viene quindi trattato all’estero, secondo l’informativa sulla privacy di Buttondown, che può misurare aperture e clic. Serve soltanto a questo invio; ogni newsletter contiene un link di disiscrizione, e una richiesta all’indirizzo qui sotto lo fa cancellare.',
@@ -884,6 +896,7 @@ const STRINGS = {
     'nav.radio': 'Live',
     'nav.agenda': 'Events',
     'nav.games': 'Games',
+    'nav.music': "Music",
     'games.play': 'Play',
     'games.rules': 'The rules',
     'nav.social': 'Social',
@@ -1023,6 +1036,9 @@ const STRINGS = {
     'privacy.games.title': 'Games and friend mode',
     'privacy.games.body':
       'Against the robot, chess and backgammon run entirely in your browser. The “play a friend” mode uses Firebase, a Google service, and only after you click on that mode. An anonymous sign-in, with no account and no email address, then creates a random ID kept in your browser. This ID is also written into the room, together with an “online” or “offline” indicator, so your friend can see whether you are there. The moves (in backgammon, with the dice secrets revealed after each roll) and your first name, if you enter one, go through a Firebase Realtime Database hosted in Europe (europe-west1), where your friend reads them. Anyone who has the invitation link (or the room code) can also follow the game live, even without playing: only share the link with people you choose. After 24 hours, a room can no longer be joined. It is then deleted automatically: an hourly clean-up removes rooms older than 24 hours, so normally about 25 hours after they were created; if that clean-up is interrupted, deletion happens on the next run. The anonymous Firebase account itself is deleted automatically after 30 days.',
+    'privacy.music.title': "Music",
+    'privacy.music.body':
+      "The Music page hosts no recordings: each song is played by the official player of the platform that distributes it (YouTube, Spotify, Apple Music, Deezer, SoundCloud, Bandcamp or Internet Archive). These players load only after your consent, given once and revocable on the page. As soon as a player loads, the platform concerned receives your IP address and applies its own privacy policy, cookies included. Cover images are shown from these platforms' servers, which therefore also see your IP address. Your favourites, playlists, preferred service and consent are kept in your browser and never sent to us. The short artist biographies come from Wikipedia (CC BY-SA 4.0 licence) and Wikidata.",
     'privacy.newsletter.title': 'Newsletter',
     'privacy.newsletter.body':
       'If you subscribe, your email address is entrusted to Buttondown, a service hosted in the United States: it is therefore processed abroad, under Buttondown’s privacy policy, and Buttondown may measure opens and clicks. It is used for this mailing only; every issue contains an unsubscribe link, and a request to the address below has it deleted.',
@@ -1199,6 +1215,7 @@ const STRINGS = {
     'nav.radio': 'Ուղիղ',
     'nav.agenda': 'Միջոցառումներ',
     'nav.games': 'Խաղեր',
+    'nav.music': "Երաժշտություն",
     'games.play': 'Խաղալ',
     'games.rules': 'Կանոնները',
     'nav.social': 'Ցանցեր',
@@ -1338,6 +1355,9 @@ const STRINGS = {
     'privacy.games.title': 'Խաղեր և խաղ ընկերոջ հետ',
     'privacy.games.body':
       'Ռոբոտի դեմ շախմատը և բեքգեմոնը ամբողջությամբ աշխատում են ձեր դիտարկիչում։ «Ընկերոջ հետ» ռեժիմն օգտագործում է Firebase-ը՝ Google-ի ծառայությունը, և միայն այդ ռեժիմի վրա սեղմելուց հետո։ Այդ ժամանակ անանուն մուտքը, առանց հաշվի և առանց էլ. փոստի, ստեղծում է պատահական նույնացուցիչ, որը պահվում է ձեր դիտարկիչում։ Այս նույնացուցիչը գրվում է նաև սենյակում՝ «առցանց» կամ «անցանց» նշանի հետ, որպեսզի ձեր ընկերը տեսնի՝ դուք այնտեղ եք, թե ոչ։ Քայլերը (բեքգեմոնում՝ զառերի գաղտնիքների հետ, որոնք բացվում են յուրաքանչյուր նետումից հետո) և ձեր անունը, եթե այն գրեք, անցնում են Firebase Realtime Database տվյալների բազայով, որը գտնվում է Եվրոպայում (europe-west1)։ Այնտեղ դրանք կարդում է ձեր ընկերը։ Հրավերի հղումն (կամ սենյակի կոդն) ունեցող ցանկացած մարդ նույնպես կարող է ուղիղ հետևել խաղին՝ նույնիսկ առանց խաղալու, ուստի հղումը կիսեք միայն ձեր ընտրած մարդկանց հետ։ 24 ժամ անց սենյակին այլևս հնարավոր չէ միանալ։ Այնուհետև այն ինքնաբերաբար ջնջվում է։ Ամեն ժամ կատարվող մաքրումը հեռացնում է 24 ժամից ավելի հին սենյակները, այսինքն՝ սովորաբար ստեղծվելուց մոտ 25 ժամ անց։ Եթե մաքրումն ընդհատվի, ջնջումը տեղի կունենա հաջորդ անգամ։ Firebase-ի անանուն հաշիվն ինքը ինքնաբերաբար ջնջվում է 30 օր անց։',
+    'privacy.music.title': "Երաժշտություն",
+    'privacy.music.body':
+      "Երաժշտության էջը ոչ մի ձայնագրություն չի պահում․ յուրաքանչյուր երգ նվագարկվում է այն տարածող հարթակի պաշտոնական նվագարկիչով (YouTube, Spotify, Apple Music, Deezer, SoundCloud, Bandcamp կամ Internet Archive)։ Այդ նվագարկիչները բեռնվում են միայն ձեր համաձայնությունից հետո, որը տրվում է մեկ անգամ և կարող է հետ կանչվել էջում։ Նվագարկիչը բեռնվելուն պես համապատասխան հարթակը ստանում է ձեր IP հասցեն և կիրառում իր գաղտնիության քաղաքականությունը, ներառյալ թխուկները։ Շապիկները ցուցադրվում են այդ հարթակների սերվերներից, որոնք նույնպես տեսնում են ձեր IP հասցեն։ Ձեր ընտրյալները, երգացանկերը, նախընտրած ծառայությունը և համաձայնությունը պահվում են ձեր դիտարկիչում և երբեք մեզ չեն փոխանցվում։ Արտիստների համառոտ կենսագրությունները վերցված են Վիքիպեդիայից (CC BY-SA 4.0 արտոնագիր) և Վիքիտվյալներից։",
     'privacy.newsletter.title': 'Տեղեկագիր',
     'privacy.newsletter.body':
       'Եթե բաժանորդագրվեք, ձեր էլ. փոստի հասցեն կվստահվի Buttondown-ին՝ Միացյալ Նահանգներում տեղակայված ծառայության, ուստի այն մշակվում է արտերկրում՝ Buttondown-ի գաղտնիության քաղաքականության համաձայն, և Buttondown-ը կարող է հաշվել նամակների բացումներն ու հղումների սեղմումները։ Այն ծառայում է միայն այդ առաքմանը. յուրաքանչյուր նամակ պարունակում է բաժանորդագրությունը դադարեցնելու հղում, իսկ ստորև նշված հասցեին ուղղված խնդրանքով այն կջնջվի։',
@@ -1496,6 +1516,7 @@ const STRINGS = {
     'nav.radio': 'В эфире',
     'nav.agenda': 'Афиша',
     'nav.games': 'Игры',
+    'nav.music': "Музыка",
     'games.play': 'Играть',
     'games.rules': 'Правила',
     'nav.social': 'Соцсети',
@@ -1645,6 +1666,9 @@ const STRINGS = {
     'privacy.games.title': 'Игры и игра с другом',
     'privacy.games.body':
       'Против робота шахматы и бэкгаммон работают полностью в вашем браузере. Режим «с другом» использует Firebase, сервис Google, и только после нажатия на этот режим. Тогда анонимный вход, без аккаунта и без электронной почты, создаёт случайный идентификатор, который хранится в вашем браузере. Этот идентификатор также записывается в комнату вместе с отметкой «в сети» или «не в сети»: так ваш друг видит, на месте ли вы. Ходы (в бэкгаммоне — вместе с секретами костей, которые раскрываются после каждого броска) и ваше имя, если вы его ввели, проходят через базу Firebase Realtime Database в Европе (europe-west1). Там их читает ваш друг. Любой, у кого есть ссылка-приглашение (или код комнаты), тоже может следить за партией в реальном времени, даже не играя: делитесь ссылкой только с теми, с кем хотите. Через 24 часа к комнате больше нельзя присоединиться. Затем она удаляется автоматически: ежечасная очистка стирает комнаты старше 24 часов, то есть обычно примерно через 25 часов после создания; если очистка прервётся, удаление произойдёт при следующем запуске. Сам анонимный аккаунт Firebase автоматически удаляется через 30 дней.',
+    'privacy.music.title': "Музыка",
+    'privacy.music.body':
+      "Страница «Музыка» не хранит никаких записей: каждая песня воспроизводится официальным плеером платформы, которая её распространяет (YouTube, Spotify, Apple Music, Deezer, SoundCloud, Bandcamp или Internet Archive). Эти плееры загружаются только после вашего согласия, которое даётся один раз и может быть отозвано на странице. Как только плеер загружается, соответствующая платформа получает ваш IP-адрес и применяет собственную политику конфиденциальности, включая файлы cookie. Обложки загружаются с серверов этих платформ, которые поэтому тоже видят ваш IP-адрес. Ваше избранное, плейлисты, предпочитаемый сервис и согласие хранятся в вашем браузере и никогда нам не передаются. Краткие биографии исполнителей взяты из Википедии (лицензия CC BY-SA 4.0) и Викиданных.",
     'privacy.newsletter.title': 'Рассылка',
     'privacy.newsletter.body':
       'Если вы подпишетесь, ваш адрес электронной почты будет доверен Buttondown — сервису, размещённому в США: поэтому он обрабатывается за рубежом в соответствии с политикой конфиденциальности Buttondown, и Buttondown может учитывать открытия писем и переходы по ссылкам. Он используется только для этой рассылки; в каждом письме есть ссылка для отписки, а по запросу на указанный ниже адрес он будет удалён.',
@@ -1796,6 +1820,7 @@ const STRINGS = {
     'nav.radio': 'En vivo',
     'nav.agenda': 'Eventos',
     'nav.games': 'Juegos',
+    'nav.music': "Música",
     'games.play': 'Jugar',
     'games.rules': 'Las reglas',
     'nav.social': 'Redes',
@@ -1935,6 +1960,9 @@ const STRINGS = {
     'privacy.games.title': 'Juegos y modo con un amigo',
     'privacy.games.body':
       'Contra el robot, el ajedrez y el backgammon funcionan por completo en su navegador. El modo «con un amigo» usa Firebase, un servicio de Google, y solo después de un clic en ese modo. Un inicio de sesión anónimo, sin cuenta ni correo electrónico, crea entonces un identificador aleatorio guardado en su navegador. Este identificador también se escribe en la sala, junto con un indicador «en línea» o «desconectado»: así su amigo ve si usted está ahí. Las jugadas (en el backgammon, con los secretos de dados revelados después de cada tirada) y su nombre, si lo escribe, pasan por una base Firebase Realtime Database alojada en Europa (europe-west1), donde su amigo las lee. Cualquier persona que tenga el enlace de invitación (o el código de la sala) también puede seguir la partida en directo, aunque no juegue: comparta el enlace solo con quien usted quiera. Pasadas 24 horas, ya no se puede entrar en una sala. Después se borra automáticamente: una limpieza cada hora elimina las salas de más de 24 horas, es decir, normalmente unas 25 horas después de su creación; si esa limpieza se interrumpe, el borrado se hace en la pasada siguiente. La propia cuenta anónima de Firebase se elimina automáticamente a los 30 días.',
+    'privacy.music.title': "Música",
+    'privacy.music.body':
+      "La página Música no aloja ninguna grabación: cada canción se reproduce con el reproductor oficial de la plataforma que la difunde (YouTube, Spotify, Apple Music, Deezer, SoundCloud, Bandcamp o Internet Archive). Estos reproductores solo se cargan después de su consentimiento, dado una vez y revocable en la página. En cuanto se carga un reproductor, la plataforma correspondiente recibe su dirección IP y aplica su propia política de privacidad, cookies incluidas. Las portadas se muestran desde los servidores de estas plataformas, que por tanto también ven su dirección IP. Sus favoritos, sus listas de reproducción, su servicio preferido y su consentimiento se guardan en su navegador y nunca se nos transmiten. Las breves biografías de los artistas proceden de Wikipedia (licencia CC BY-SA 4.0) y de Wikidata.",
     'privacy.newsletter.title': 'Boletín semanal',
     'privacy.newsletter.body':
       'Si se suscribe, su dirección de correo electrónico se confía a Buttondown, un servicio alojado en Estados Unidos: se trata, por lo tanto, en el extranjero, conforme a la política de privacidad de Buttondown, que puede medir la apertura de los boletines y los clics. Solo se usa para ese envío; cada boletín incluye un enlace para cancelar la suscripción, y una solicitud a la dirección indicada abajo la hace borrar.',

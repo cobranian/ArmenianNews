@@ -76,7 +76,9 @@ test('le Worker n’ouvre le CORS qu’à nos sites', () => {
 // côté bloque l'appel en production seulement, et la ligne ne s'affiche jamais.
 test('le Worker est autorisé par connect-src sur les deux vitrines', () => {
   const host = new URL(NOW_PLAYING_URL).origin
-  const csps = [...read('firebase.json').matchAll(/"value":\s*"(default-src[^"]*)"/g)].map((m) => m[1])
+  // la CSP du site (règle « ** ») ; celle des pages Musique en dérive (test/musique.test.mjs)
+  const csps = JSON.parse(read('firebase.json')).hosting
+    .map((h) => h.headers.find((x) => x.source === '**').headers.find((k) => k.key === 'Content-Security-Policy').value)
   assert.equal(csps.length, 2)
   for (const csp of csps) {
     const connect = csp.split(';').find((d) => d.trim().startsWith('connect-src'))

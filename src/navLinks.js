@@ -8,7 +8,7 @@
 // src/seo.js et src/site.js (voir CLAUDE.md, section Lint). Les libellés
 // viennent de BRIEF_STRINGS (gardés égaux aux nav.* d'i18n.jsx par
 // test/brief-strings.test.mjs) et de CULTURE_STRINGS.
-import { pathFor, culturePath } from '../sites.config.js'
+import { pathFor, culturePath, musicPath } from '../sites.config.js'
 import { BRIEF_STRINGS } from './briefStrings.js'
 import { CULTURE_STRINGS } from './cultureStrings.js'
 
@@ -23,6 +23,7 @@ export function navLinks(lang) {
     [culturePath(lang), CULTURE_STRINGS[lang].nav, 'culture'],
     [pathFor(lang, 'agenda'), s.agenda, 'agenda'],
     [pathFor(lang, 'radio'), s.radioNav, 'radio'],
+    [musicPath(lang), s.music, 'music'],
     [pathFor(lang, 'games'), s.games, 'games'],
   ]
 }

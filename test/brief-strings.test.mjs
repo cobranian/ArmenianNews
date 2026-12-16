@@ -35,7 +35,7 @@ test('radio et agenda concordent avec nav.radio / nav.agenda d’i18n.jsx', asyn
 // libellés via src/navLinks.js : ils doivent rester ceux d'i18n.jsx.
 test('news, games et social concordent avec nav.* d’i18n.jsx', () => {
   for (const l of BLOC_LANGS) {
-    for (const k of ['news', 'games', 'social']) {
+    for (const k of ['news', 'games', 'music', 'social']) {
       assert.equal(BRIEF_STRINGS[l][k], valeur(l, `nav.${k}`), `${l}.${k}`)
     }
   }

@@ -91,8 +91,10 @@ test('vite.config.js : virtual:actu-videos déclaré et branché, âge mesuré s
 test('CSP : ACTU_VIDEO_HOST dans les deux media-src de firebase.json', async () => {
   const { ACTU_VIDEO_HOST } = await import('../scripts/lib/actu-videos.mjs')
   assert.match(ACTU_VIDEO_HOST, /^https:\/\/pub-[0-9a-f]{32}\.r2\.dev$/)
-  const fb = readFileSync(new URL('../firebase.json', import.meta.url), 'utf8')
-  const media = [...fb.matchAll(/media-src ([^;"]*)/g)].map(m => m[1].split(' '))
+  // la CSP du site (règle « ** ») de chaque vitrine ; celle des pages Musique en dérive (test/musique.test.mjs)
+  const fb = JSON.parse(readFileSync(new URL('../firebase.json', import.meta.url), 'utf8'))
+  const csps = fb.hosting.map((h) => h.headers.find((x) => x.source === '**').headers.find((k) => k.key === 'Content-Security-Policy').value)
+  const media = csps.map((c) => c.match(/media-src ([^;]*)/)[1].split(' '))
   assert.equal(media.length, 2)
   for (const m of media) assert.ok(m.includes(ACTU_VIDEO_HOST))
 })

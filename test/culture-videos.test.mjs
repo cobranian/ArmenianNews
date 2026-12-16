@@ -86,8 +86,9 @@ test('le fichier de données : entrées valides, articles et langues existants',
 })
 
 test('CSP : les deux vitrines ouvrent youtube-nocookie en frame-src, et rien d’autre', async () => {
-  const fb = await readFile(new URL('../firebase.json', import.meta.url), 'utf-8')
-  const csps = [...fb.matchAll(/"value":\s*"(default-src[^"]*)"/g)].map((m) => m[1])
+  // la CSP du site (règle « ** ») ; seules les pages Musique ouvrent d'autres lecteurs (test/musique.test.mjs)
+  const fb = JSON.parse(await readFile(new URL('../firebase.json', import.meta.url), 'utf-8'))
+  const csps = fb.hosting.map((h) => h.headers.find((x) => x.source === '**').headers.find((k) => k.key === 'Content-Security-Policy').value)
   assert.equal(csps.length, 2)
   for (const csp of csps) {
     const frame = csp.split(';').map((d) => d.trim()).find((d) => d.startsWith('frame-src'))
