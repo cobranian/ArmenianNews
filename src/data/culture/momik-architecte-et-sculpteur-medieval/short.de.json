@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Momik · Norawank",
+      "title": "Ein zollgrosses Kreuz",
+      "text": "Mit sechzehn Jahren besiegt Momik vierzig Steinmetzen und formt Stein geschmeidig wie eine kleine Wachskerze.",
+      "spoken": "Mit sechzehn Jahren besiegt Momik vierzig Steinmetzen in Norawank.",
+      "big": false
+    },
+    {
+      "eyebrow": "Buchmalerei · Gladsor",
+      "title": "Das Matenadaran",
+      "text": "Vier von seiner Hand illuminierte Handschriften überdauerten, wovon drei der Stolz des Matenadaran sind.",
+      "spoken": "Vier Handschriften von ihm überdauerten, davon drei im Matenadaran.",
+      "big": false
+    },
+    {
+      "eyebrow": "Chatschkare aus Stein",
+      "title": "Steinerne Spitze",
+      "text": "Als Meister des Chatschkars vertieft Momik Reliefs mit dem Bohrer und bezieht menschliche Gestalten ein.",
+      "spoken": "Mit dem Bohrer meisselt Momik Chatschkare wie steinerne Spitze.",
+      "big": false
+    },
+    {
+      "eyebrow": "Kirche von Areni",
+      "title": "1321",
+      "text": "Im Jahr 1321 erbaut er die Muttergotteskirche in Areni und verziert ihr Tympanon mit der Muttergottes mit Kind.",
+      "spoken": "Im Jahr 1321 erbaut er die Kirche von Areni und meisselt das Tympanon.",
+      "big": true
+    },
+    {
+      "eyebrow": "Amaghu-Schlucht",
+      "title": "Norawank",
+      "text": "In Norawank entwirft Momik die Vorhalle der Hauptkirche und das Kleinod des Ortes: die Mausoleumskirche von Fürst Burtel.",
+      "spoken": "In Norawank errichtet Momik die Mausoleumskirche von Fürst Burtel.",
+      "big": false
+    },
+    {
+      "eyebrow": "Volkserinnerung",
+      "title": "Sturz von der Kuppel",
+      "text": "Einer Legende nach stürzte ihn ein Diener von der Kuppel, um seine Heirat mit der Tochter eines Fürsten zu verhindern.",
+      "spoken": "Die Legende besagt, ein Diener habe ihn von seiner Kuppel gestürzt.",
+      "big": false
+    },
+    {
+      "eyebrow": "Letzte Ruhe",
+      "title": "1333",
+      "text": "Momik stirbt 1333 in Norawank, wo sein Todesdatum auf dem Chatschkar seiner Grabstätte eingemeisselt bleibt.",
+      "spoken": "Momik stirbt 1333 in Norawank, wo seine Grabstätte erhalten ist.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Momik",
+  "ytTitle": "Momik, Meister der Stein- und Buchkunst",
+  "ytLead": "Als Architekt, Bildhauer und Buchmaler im mittelalterlichen Sjunik schuf Momik Meisterwerke armenischer Kunst von Norawank bis Areni.",
+  "sourceHash": "3be7de26cd178b1caf2c4b20377b57e9c5f6e8aba4ea9d4f44215beb10b23a3e",
+  "model": "gemini-flash-latest"
+}
