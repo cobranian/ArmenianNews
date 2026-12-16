@@ -1,0 +1,182 @@
+{
+  "slug": "momik-architecte-et-sculpteur-medieval",
+  "qid": "Q1964407",
+  "rubrique": "arts",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Momik",
+      "url": "https://fr.wikipedia.org/wiki/Momik",
+      "revision": 208258000,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Momik",
+      "url": "https://en.wikipedia.org/wiki/Momik",
+      "revision": 1343405813,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Մոմիկ",
+      "url": "https://hy.wikipedia.org/wiki/%D5%84%D5%B8%D5%B4%D5%AB%D5%AF",
+      "revision": 10693916,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Момик",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BC%D0%B8%D0%BA",
+      "revision": 139085007,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "peopleofar",
+      "lang": "en",
+      "title": "Animated Film about the Brilliant Architect Momik [TRAILER]",
+      "url": "https://www.peopleofar.com/2015/03/21/animated-film-about-the-brilliant-architect-momik/",
+      "revision": "2015-03-22T00:24:16",
+      "license": "Tous droits réservés",
+      "postId": 10435
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "de",
+      "title": "Momik",
+      "url": "https://de.wikipedia.org/wiki/Momik",
+      "revision": 259792662,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "it",
+      "title": "Momik",
+      "url": "https://it.wikipedia.org/wiki/Momik",
+      "revision": 153463593,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Noravank Momik's khachkar.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Noravank_Momik%27s_khachkar.jpg/1920px-Noravank_Momik%27s_khachkar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
+      "mime": "image/jpeg",
+      "author": "Ապատ63",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Noravank_Momik%27s_khachkar.jpg"
+    },
+    {
+      "file": "File:Colophon of Momik (1292).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Colophon_of_Momik_%281292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1642,
+      "height": 2048,
+      "mime": "image/jpeg",
+      "author": "Momik",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Colophon_of_Momik_(1292).jpg"
+    },
+    {
+      "file": "File:Cross stone by Momik.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cross_stone_by_Momik.jpg/1920px-Cross_stone_by_Momik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3840,
+      "height": 5760,
+      "mime": "image/jpeg",
+      "author": "Photo credit: Areg Balayan for My Armenia program",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Cross_stone_by_Momik.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Noravank Momik's khachkar.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Noravank_Momik%27s_khachkar.jpg/1920px-Noravank_Momik%27s_khachkar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1600,
+    "mime": "image/jpeg",
+    "author": "Ապատ63",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Noravank_Momik%27s_khachkar.jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Colophon of Momik (1292).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Colophon_of_Momik_%281292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1642,
+      "height": 2048,
+      "mime": "image/jpeg",
+      "author": "Momik",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Colophon_of_Momik_(1292).jpg"
+    },
+    {
+      "file": "File:Cross stone by Momik.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cross_stone_by_Momik.jpg/1920px-Cross_stone_by_Momik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3840,
+      "height": 5760,
+      "mime": "image/jpeg",
+      "author": "Photo credit: Areg Balayan for My Armenia program",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Cross_stone_by_Momik.jpg"
+    },
+    {
+      "file": "File:Areni Church W Portal.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Areni_Church_W_Portal.JPG/1920px-Areni_Church_W_Portal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 3456,
+      "mime": "image/jpeg",
+      "author": "Travis K. Witt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Areni_Church_W_Portal.JPG"
+    },
+    {
+      "file": "File:Noravank Monastery Khatchkar cross, Armenia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Noravank_Monastery_Khatchkar_cross%2C_Armenia.jpg/1920px-Noravank_Monastery_Khatchkar_cross%2C_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2684,
+      "height": 4026,
+      "mime": "image/jpeg",
+      "author": "Sue Powell",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Noravank_Monastery_Khatchkar_cross,_Armenia.jpg"
+    },
+    {
+      "file": "File:Areni S. Astvatsatsin Church.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Areni_S._Astvatsatsin_Church.JPG/1920px-Areni_S._Astvatsatsin_Church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 3456,
+      "mime": "image/jpeg",
+      "author": "Travis K. Witt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Areni_S._Astvatsatsin_Church.JPG"
+    },
+    {
+      "file": "File:Ms6782.2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ms6782.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 593,
+      "height": 778,
+      "mime": "image/jpeg",
+      "author": "Momik",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ms6782.2.jpg"
+    }
+  ]
+}

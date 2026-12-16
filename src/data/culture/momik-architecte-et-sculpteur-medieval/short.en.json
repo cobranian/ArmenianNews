@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Momik · Noravank",
+      "title": "An Inch-Sized Cross",
+      "text": "At sixteen, Momik beat forty stonemasons by carving stone with the pliability of a small wax candle.",
+      "spoken": "At sixteen, Momik beat forty stonemasons at Noravank.",
+      "big": false
+    },
+    {
+      "eyebrow": "Gladzor Illumination",
+      "title": "The Matenadaran",
+      "text": "Four illuminated manuscripts by his hand survived the centuries, with three preserved at the Matenadaran.",
+      "spoken": "Four manuscripts by his hand survived, including three at the Matenadaran.",
+      "big": false
+    },
+    {
+      "eyebrow": "Stone Khachkars",
+      "title": "Mineral Lace",
+      "text": "A master of the khachkar, Momik used the drill to carve stone lace and frequently integrated human figures.",
+      "spoken": "Using the drill, Momik carved khachkars like stone lace.",
+      "big": false
+    },
+    {
+      "eyebrow": "Areni Church",
+      "title": "1321",
+      "text": "In 1321, he built Areni Church and carved the tympanum depicting the Virgin and Child in stone.",
+      "spoken": "In 1321, he built Areni Church and carved its tympanum.",
+      "big": true
+    },
+    {
+      "eyebrow": "Amaghu Gorge",
+      "title": "Noravank",
+      "text": "At Noravank, Momik designed the narthex of the main church and its crown jewel: Prince Burtel's mausoleum church.",
+      "spoken": "At Noravank, Momik built Prince Burtel's mausoleum church.",
+      "big": false
+    },
+    {
+      "eyebrow": "Folk Legend",
+      "title": "Fall from the Dome",
+      "text": "Legend recounts that a jealous prince had him pushed from the dome to keep him from marrying his daughter.",
+      "spoken": "Legend says a servant pushed him to his death from the dome.",
+      "big": false
+    },
+    {
+      "eyebrow": "Eternal Rest",
+      "title": "1333",
+      "text": "Momik passed away in 1333 at Noravank, where the date remains engraved on the khachkar marking his grave.",
+      "spoken": "Momik passed away in 1333 at Noravank, where his grave is marked.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Momik",
+  "ytTitle": "Momik, the Master Who Carved Stone Like Wax",
+  "ytLead": "Architect, sculptor, and illuminator of medieval Syunik, Momik created some of Armenia's greatest masterpieces. From Noravank to Areni, his virtuoso art shaped stone and parchment.",
+  "sourceHash": "3be7de26cd178b1caf2c4b20377b57e9c5f6e8aba4ea9d4f44215beb10b23a3e",
+  "model": "gemini-flash-latest"
+}

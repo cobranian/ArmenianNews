@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Momik · Noravank",
+      "title": "Una croce di un pollice",
+      "text": "A sedici anni Momik batte quaranta scalpellini, plasmando la pietra come fosse una piccola candela di cera.",
+      "spoken": "A sedici anni Momik batte quaranta scalpellini a Noravank.",
+      "big": false
+    },
+    {
+      "eyebrow": "Miniatura · Gladzor",
+      "title": "Il Matenadaran",
+      "text": "Quattro manoscritti miniati di sua mano sono sopravvissuti, di cui tre custoditi al Matenadaran di Erevan.",
+      "spoken": "Quattro manoscritti di sua mano sono sopravvissuti, tre al Matenadaran.",
+      "big": false
+    },
+    {
+      "eyebrow": "Khachkar di pietra",
+      "title": "Merletto minerale",
+      "text": "Maestro del khachkar, Momik usa il trapano per scolpire un merletto di pietra e inserisce spesso figure umane.",
+      "spoken": "Col trapano, Momik scolpisce il khachkar come un merletto di pietra.",
+      "big": false
+    },
+    {
+      "eyebrow": "Chiesa di Areni",
+      "title": "1321",
+      "text": "Nel 1321 costruisce la chiesa della Santa Madre di Dio ad Areni, ornando la lunetta con la Vergine col Bambino.",
+      "spoken": "Nel 1321 costruisce la chiesa di Areni e ne scolpisce la lunetta.",
+      "big": true
+    },
+    {
+      "eyebrow": "Gole di Amaghu",
+      "title": "Noravank",
+      "text": "A Noravank progetta l'atrio della chiesa principale e il gioiello del sito: la chiesa-mausoleo del principe Burtel.",
+      "spoken": "A Noravank Momik erige la chiesa-mausoleo del principe Burtel.",
+      "big": false
+    },
+    {
+      "eyebrow": "Memoria popolare",
+      "title": "La caduta dalla cupola",
+      "text": "La leggenda narra che un principe lo fece precipitare nel vuoto dalla cupola per non concedergli sua figlia.",
+      "spoken": "La leggenda narra che un servitore lo fece cadere dalla cupola.",
+      "big": false
+    },
+    {
+      "eyebrow": "Eterno riposo",
+      "title": "1333",
+      "text": "Momik si spegne nel 1333 a Noravank, dove la data della sua morte resta incisa sul khachkar della sua tomba.",
+      "spoken": "Momik muore nel 1333 a Noravank, dove è sepolto sotto un khachkar.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Momik",
+  "ytTitle": "Momik, il maestro che scolpiva la pietra come cera",
+  "ytLead": "Architetto, scultore e miniatore del Syunik medievale, Momik firmò capolavori assoluti dell'arte armena tra Noravank e Areni.",
+  "sourceHash": "3be7de26cd178b1caf2c4b20377b57e9c5f6e8aba4ea9d4f44215beb10b23a3e",
+  "model": "gemini-flash-latest"
+}
