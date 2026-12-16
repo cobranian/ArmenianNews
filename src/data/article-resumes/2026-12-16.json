@@ -192,6 +192,20 @@
     "hash": "5766cc61c760",
     "lastCallAt": "2026-12-16T11:31:16.224Z"
   },
+  "https://armenieinfo.tv/mer-oughin-36645/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenieinfo.tv/mer-oughin-36645/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Karen Khanlari cite Arthur Mkrtchian sur le Karabakh et juge que les autorités et la FRA ne l’ont pas suivi",
+    "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36645.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-16T18:30:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "076fb31f398a",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
+  },
   "https://armenieinfo.tv/pachinian-au-g20-la-paix-a-ete-etablie-entre-larmenie-et-lazerbaidjan-depuis-le-sommet-de-washington/": {
     "attempts": 1,
     "resumes": {
@@ -3542,7 +3556,7 @@
     "stub": true
   },
   "https://asbarez.com/rep-josh-gottheimer-jerusalems-armenian-quarter-must-be-preserved-and-protected/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.com/rep-josh-gottheimer-jerusalems-armenian-quarter-must-be-preserved-and-protected/",
     "lang": "en",
@@ -3551,9 +3565,9 @@
     "image": "https://media.asbarez.com/wp-content/uploads/2026/12/16095505/121326_Gottheimer_Djernazian_4x3-1.jpg",
     "rubric": "politique",
     "date": "2026-12-16T17:41:45.000Z",
-    "checkedAt": "2026-12-16T18:31:46.147Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
     "hash": "2610fa4aa7f0",
-    "lastCallAt": "2026-12-16T18:31:46.147Z"
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
   },
   "https://civilnet.am/en/news/1015997": {
     "attempts": 1,
@@ -5271,6 +5285,17 @@
     "checkedAt": "2026-12-16T18:31:46.147Z",
     "stub": true
   },
+  "https://hy.armradio.am/archives/777343": {
+    "url": "https://hy.armradio.am/archives/777343",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "«Ազգային համախմբում» նախաձեռնության հավաքը՝ ՄՀՀ-ում",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/MHM0167742-768x458.jpg",
+    "rubric": "politique",
+    "date": "2026-12-16T18:48:01.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "stub": true
+  },
   "https://med.news.am/hy/news/43385": {
     "attempts": 1,
     "resumes": {
@@ -5362,6 +5387,20 @@
     "date": "2026-12-16T16:49:00.000Z",
     "checkedAt": "2026-12-16T17:30:56.526Z",
     "stub": true
+  },
+  "https://med.news.am/hy/news/43393": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43393",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ընկույզների կանոնավոր օգտագործումը նպաստում է շաքարախտի վտանգի 39%-ով նվազմանը. Gut",
+    "image": "https://med.news.am/static/news/b/2025/12/40072.jpg",
+    "rubric": "societe",
+    "date": "2026-12-16T18:35:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "a0df43c66cd2",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
   },
   "https://med.news.am/hy/news/43395": {
     "url": "https://med.news.am/hy/news/43395",
@@ -5480,6 +5519,22 @@
     "checkedAt": "2026-12-16T17:30:56.526Z",
     "hash": "ebae5b830d97",
     "lastCallAt": "2026-12-16T17:30:56.526Z"
+  },
+  "https://med.news.am/ru/news/43393": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Исследователи проанализировали данные 7738 участников нескольких крупных исследований и выявили связь регулярного употребления древесных орехов с составом кишечной микрофлоры и метаболическим здоровьем. Обнаружены восемь видов бактерий, ассоциированных с потреблением орехов, среди которых Maccoyibacter intestinihominis показала наибольшую связь со снижением риска диабета второго типа на 39% и меньшим набором веса. Аналогичных закономерностей для арахиса не выявлено. Результаты опубликованы в журнале Gut."
+    },
+    "url": "https://med.news.am/ru/news/43393",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Gut: Регулярное употребление орехов связано со снижением риска диабета на 39%",
+    "image": "https://med.news.am/static/news/b/2025/12/40072.jpg",
+    "rubric": "societe",
+    "date": "2026-12-16T18:35:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "01796690b23a",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
   },
   "https://news.am/en/news/1081619": {
     "url": "https://news.am/en/news/1081619",
@@ -7017,6 +7072,17 @@
     "checkedAt": "2026-12-16T18:31:46.147Z",
     "stub": true
   },
+  "https://news.am/hy/news/1081807": {
+    "url": "https://news.am/hy/news/1081807",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Եվրախորհրդարանի պատգամավորները Եվրահանձնաժողովից պահանջել են ամբողջությամբ արգելել ռուսական նավթի ներմուծումը",
+    "image": "https://news.am/storage/media/26/05/01/LIWg2gqkqXpjnuSK.webp",
+    "rubric": "politique",
+    "date": "2026-12-16T18:33:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1081809": {
     "attempts": 1,
     "resumes": {
@@ -7032,6 +7098,33 @@
     "checkedAt": "2026-12-16T17:30:56.526Z",
     "hash": "447a42fd6f81",
     "lastCallAt": "2026-12-16T17:30:56.526Z"
+  },
+  "https://news.am/hy/news/1081810": {
+    "url": "https://news.am/hy/news/1081810",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ Գերագույն դատարանը կքննի Թրամփի բողոքը զրպարտության գործով 83 միլիոն դոլար վճարելու որոշման դեմ",
+    "image": "https://news.am/storage/media/26/10/19/H1k2v8tWLs5v7yKV.webp",
+    "rubric": "politique",
+    "date": "2026-12-16T18:48:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1081814": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Axios-ի հղմամբ, ամերիկացիները տոնական ժամանակահատվածում շարունակեցին ակտիվ ծախսեր կատարել, չնայած բարձր գնաճին։ Նոյեմբերին ընդհանուր վաճառքի ծավալը մնաց հոկտեմբերի մակարդակին, իսկ բենզինի և ավտոմեքենաների վաճառքը բացառելուց հետո աճը կազմեց 0,7%։ Bank of America-ի տվյալներով, նոյեմբերին տնային տնտեսությունների վարկային և դեբետային քարտերով ծախսերը աճեցին 5,2%-ով նախորդ տարվա համեմատ, ցածր եկամուտ ունեցողների դեպքում գրեթե 6%-ով։ Բանկի տնտեսագետները նշեցին, որ վարկային քարտերի օգտագործման մասնաբաժինը գրեթե չի փոխվել, իսկ իրական աշխատավարձերը նոյեմբերին նվազել են 0,7%-ով։ Գլխավոր ռիսկն է, որ երկարատև բարձր գնաճն ի վերջո կստիպի ամերիկացիներին կրճատել ծախսերը 2027 թվականին։"
+    },
+    "url": "https://news.am/hy/news/1081814",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ամերիկացիները շարունակում են ծախսել, բայց գնաճը սպառնում է 2027 թվականի սպառողական վերելքին. Axios",
+    "image": "https://news.am/storage/media/26/12/16/89VmHT6KHT9ZAM7D.webp",
+    "rubric": "economie",
+    "date": "2026-12-16T19:04:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "3dbfa1ff5931",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
   },
   "https://news.am/hy/news/1081817": {
     "url": "https://news.am/hy/news/1081817",
@@ -7070,6 +7163,18 @@
     "checkedAt": "2026-12-16T18:31:46.147Z",
     "hash": "be25d52ab8d5",
     "lastCallAt": "2026-12-16T18:31:46.147Z"
+  },
+  "https://news.am/hy/news/1081826": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1081826",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հայաստանի ընդդիմության լայն համախմբումը. «Օրվա ամփոփում»՝ ռուսերեն",
+    "image": "https://img.youtube.com/vi/hKP6TYPIVb0/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-16T19:02:29.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z"
   },
   "https://news.am/ru/news/1081621": {
     "attempts": 1,
@@ -8098,6 +8203,17 @@
     "hash": "036aee031857",
     "lastCallAt": "2026-12-16T18:31:46.147Z"
   },
+  "https://news.am/ru/news/1081807": {
+    "url": "https://news.am/ru/news/1081807",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Депутаты Европарламента потребовали от Еврокомиссии полностью запретить российскую нефть",
+    "image": "https://news.am/storage/media/26/05/01/LIWg2gqkqXpjnuSK.webp",
+    "rubric": "politique",
+    "date": "2026-12-16T18:33:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1081809": {
     "url": "https://news.am/ru/news/1081809",
     "lang": "ru",
@@ -8107,6 +8223,44 @@
     "rubric": "societe",
     "date": "2026-12-16T17:26:07.000Z",
     "checkedAt": "2026-12-16T18:31:46.147Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081810": {
+    "url": "https://news.am/ru/news/1081810",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Верховный суд США рассмотрит апелляцию Трампа по делу о клевете со штрафом на 83 млн. долларов",
+    "image": "https://news.am/storage/media/26/10/19/H1k2v8tWLs5v7yKV.webp",
+    "rubric": "politique",
+    "date": "2026-12-16T18:48:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081814": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Axios сообщает, что американцы продолжают активно тратить деньги в преддверии праздников, несмотря на высокую инфляцию. В ноябре розничные продажи без учета бензина выросли на 0,5%, а без автомобилей — на 0,7%. Расходы увеличились в категориях одежды, спортивных товаров, хобби, интернет-продажах и ресторанах. По данным Bank of America, в ноябре расходы по картам выросли на 5,2% в годовом исчислении, причем у домохозяйств с низкими доходами темпы выше. Экономисты отмечают отсутствие признаков чрезмерного напряжения финансов, однако инфляция опережает рост зарплат восемь месяцев подряд, а реальные зарплаты в ноябре снизились на 0,7%. Главный риск для 2027 года — длительная инфляция заставит сократить расходы."
+    },
+    "url": "https://news.am/ru/news/1081814",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Axios: Американцы продолжают тратить деньги, но инфляция угрожает потребительскому буму в 2027 году",
+    "image": "https://news.am/storage/media/26/12/16/89VmHT6KHT9ZAM7D.webp",
+    "rubric": "economie",
+    "date": "2026-12-16T19:04:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "423bacaadedc",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
+  },
+  "https://news.am/ru/news/1081817": {
+    "url": "https://news.am/ru/news/1081817",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Правительство прекратит полномочия Совета старейшин Ванадзора: состоятся внеочередные выборы",
+    "image": "https://news.am/storage/media/26/12/16/TkhlQ8v13GwAEfrl.webp",
+    "rubric": "politique",
+    "date": "2026-12-16T18:08:50.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
     "stub": true
   },
   "https://news.am/ru/news/1081820": {
@@ -8119,6 +8273,29 @@
     "date": "2026-12-16T18:16:55.000Z",
     "checkedAt": "2026-12-16T18:31:46.147Z",
     "stub": true
+  },
+  "https://news.am/ru/news/1081821": {
+    "url": "https://news.am/ru/news/1081821",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Задержан Артур Арутюнян, известный под прозвищем «Палач»",
+    "image": "https://news.am/storage/media/26/12/16/4F770bBkTBykuSIo.webp",
+    "rubric": "politique",
+    "date": "2026-12-16T18:30:19.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1081826": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1081826",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Армянская оппозиция заявила о широкой консолидации: «Итоги дня» – видеоновости на русском",
+    "image": "https://img.youtube.com/vi/hKP6TYPIVb0/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-16T19:01:57.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z"
   },
   "https://ru.armradio.am/2026/12/16/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%be%d0%b0%d1%8d-%d0%bf%d0%bb%d0%b0%d0%bd%d0%b8%d1%80%d1%83%d1%8e%d1%82-%d1%81%d0%be%d0%b3%d0%bb%d0%b0%d1%88%d0%b5%d0%bd%d0%b8%d0%b5-%d0%be-%d1%81/": {
     "url": "https://ru.armradio.am/2026/12/16/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%be%d0%b0%d1%8d-%d0%bf%d0%bb%d0%b0%d0%bd%d0%b8%d1%80%d1%83%d1%8e%d1%82-%d1%81%d0%be%d0%b3%d0%bb%d0%b0%d1%88%d0%b5%d0%bd%d0%b8%d0%b5-%d0%be-%d1%81/",
@@ -8654,6 +8831,22 @@
     "date": "2026-12-16T17:33:00.000Z",
     "checkedAt": "2026-12-16T18:31:46.147Z",
     "stub": true
+  },
+  "https://sport.news.am/arm/news/170953/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՀՖՖ նախագահի թեկնածու Դենիս Ջորկաեֆը 16 դեկտեմբերի ներկայացրել է հայկական ֆուտբոլի զարգացման ծրագրի 7 հիմնական ուղղությունները։ Նա ընդգծել է, որ ծրագրի հիմքը կրթությունը (մարզիչներ, մրցավարներ, բժշկություն) և կառավարումն են (թափանցիկություն, վստահություն, հաշվետվողականություն)։ Ջորկաեֆը նշել է, որ նպատակն է 2031թ. հասնել ավելի շատ և լավ խաղացողների և ավելի վստահելի Ֆեդերացիային։ ՀՖՖ նախագահի ընտրությունը կկայանա դեկտեմբերի 21-ին, մյուս թեկնածուն է Գևորգ Ղազարյանը։"
+    },
+    "url": "https://sport.news.am/arm/news/170953/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Դենիս Ջորկաեֆը ներկայացրել է հայկական ֆուտբոլի զարգացման ծրագրի 7 ուղղությունները",
+    "image": "https://sport.news.am/static/news/b/2026/12/170953.jpg",
+    "rubric": "sports",
+    "date": "2026-12-16T19:01:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "b71d8a8ff45d",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
   },
   "https://sport.news.am/arm/news/170954/": {
     "url": "https://sport.news.am/arm/news/170954/",
@@ -9328,6 +9521,22 @@
     "hash": "9772cff902a6",
     "lastCallAt": "2026-12-16T18:31:46.147Z"
   },
+  "https://style.news.am/arm/news/117653/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ավստրալիայի One Nation կուսակցության առաջնորդ Փոլին Հենսոնը սեպտեմբերի 14-ին Քվինսլենդի Բունյա քաղաքում անցկացված Սուրբ Ծննդյան շքերթի ժամանակ Guinness գարեջուր է հյուրասիրել հյուսիսային եղջերուին։ Քաղաքական գործիչը մի քանի կում արելուց հետո գավաթը մեկնել է կենդանին, որը խմել է գարեջուրը և լիզել է թափված կաթիլները։ Անցորդներից մեկի կտրուկ քննադատության հետևանքով դեպքը դառնացել է սկանդալի կենտրոն։"
+    },
+    "url": "https://style.news.am/arm/news/117653/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ավստրալացի քաղաքական գործչին սուլել են Սուրբ Ծննդյան շքերթի ժամանակ՝ եղջերուին գարեջուր հյուրասիրելուց հետո",
+    "image": "https://style.news.am/static/news/b/2026/12/117653.jpg",
+    "rubric": "culture",
+    "date": "2026-12-16T19:01:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "1fc42afcc83e",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
+  },
   "https://style.news.am/eng/news/117636/": {
     "url": "https://style.news.am/eng/news/117636/",
     "lang": "en",
@@ -9579,6 +9788,22 @@
     "checkedAt": "2026-12-16T18:31:46.147Z",
     "hash": "fbf8dd9456ad",
     "lastCallAt": "2026-12-16T18:31:46.147Z"
+  },
+  "https://style.news.am/eng/news/117653/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The provided text does not contain an article about an Australian politician being booed at a Christmas parade after offering a reindeer a pint of beer. Instead, the text consists of unrelated lifestyle and entertainment news snippets covering topics such as fashion trends, celebrity news, viral social media stories, and a house lifted by balloons in California."
+    },
+    "url": "https://style.news.am/eng/news/117653/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Australian Politician Booed at Christmas Parade After Offering a Reindeer a Pint of Beer",
+    "image": "https://style.news.am/static/news/b/2026/12/117653.jpg",
+    "rubric": "culture",
+    "date": "2026-12-16T19:01:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "3fa441de299d",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
   },
   "https://style.news.am/rus/news/117635/": {
     "attempts": 1,
@@ -9856,6 +10081,22 @@
     "lastCallAt": "2026-12-16T18:31:46.147Z",
     "geminiAt": "2026-12-16T18:31:46.147Z"
   },
+  "https://style.news.am/rus/news/117653/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Австралийского политика освистали на рождественском параде после того, как она угостила оленя пивом. Инцидент произошел во время праздничного шествия, когда чиновник решила напоить животное алкоголем. Наблюдатели выразили недовольство действиями политика, отреагировав свистом. Детали происшествия обсуждаются в соцсетях и СМИ."
+    },
+    "url": "https://style.news.am/rus/news/117653/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Австралийского политика освистали на рождественском параде после того, как она угостила оленя пивом",
+    "image": "https://style.news.am/static/news/b/2026/12/117653.jpg",
+    "rubric": "culture",
+    "date": "2026-12-16T19:01:00.000Z",
+    "checkedAt": "2026-12-16T19:31:22.811Z",
+    "hash": "26cd70f43cd4",
+    "lastCallAt": "2026-12-16T19:31:22.811Z"
+  },
   "https://www.diarioarmenia.org.ar/un-libro-frances-sobre-la-gastronomia-armenia-destaca-a-restaurant-armenia/": {
     "attempts": 1,
     "resumes": {
@@ -10020,7 +10261,7 @@
     "stub": true
   },
   "https://www.thecaliforniacourier.com/en-sen-prenant-a-lanca-lazerbaidjan-et-la-turquie-renforcent-son-prestige/": {
-    "attempts": 5,
+    "attempts": 6,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/en-sen-prenant-a-lanca-lazerbaidjan-et-la-turquie-renforcent-son-prestige/",
     "lang": "fr",
@@ -10029,7 +10270,7 @@
     "image": null,
     "rubric": "opinion",
     "date": "2026-12-16T14:19:48.000Z",
-    "checkedAt": "2026-12-16T18:31:46.147Z"
+    "checkedAt": "2026-12-16T19:31:22.811Z"
   },
   "https://www.thecaliforniacourier.com/trump-says-armenian-and-azerbaijan-leaders-talked-about-killing-each-others-soldiers-for-years/": {
     "attempts": 2,
