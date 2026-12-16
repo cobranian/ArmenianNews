@@ -63,15 +63,15 @@
   ],
   "candidates": [
     {
-      "file": "File:Իջևանի քաղաքային զբոսայգի 19.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%D4%BB%D5%BB%D6%87%D5%A1%D5%B6%D5%AB_%D6%84%D5%A1%D5%B2%D5%A1%D6%84%D5%A1%D5%B5%D5%AB%D5%B6_%D5%A6%D5%A2%D5%B8%D5%BD%D5%A1%D5%B5%D5%A3%D5%AB_19.jpg/1920px-%D4%BB%D5%BB%D6%87%D5%A1%D5%B6%D5%AB_%D6%84%D5%A1%D5%B2%D5%A1%D6%84%D5%A1%D5%B5%D5%AB%D5%B6_%D5%A6%D5%A2%D5%B8%D5%BD%D5%A1%D5%B5%D5%A3%D5%AB_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 2159,
-      "height": 4355,
+      "file": "File:Noravank Momik's khachkar.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Noravank_Momik%27s_khachkar.jpg/1920px-Noravank_Momik%27s_khachkar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3024,
+      "height": 4032,
       "mime": "image/jpeg",
-      "author": "Անահիտ Վահանյան",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D4%BB%D5%BB%D6%87%D5%A1%D5%B6%D5%AB_%D6%84%D5%A1%D5%B2%D5%A1%D6%84%D5%A1%D5%B5%D5%AB%D5%B6_%D5%A6%D5%A2%D5%B8%D5%BD%D5%A1%D5%B5%D5%A3%D5%AB_19.jpg"
+      "author": "Ապատ63",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Noravank_Momik%27s_khachkar.jpg"
     },
     {
       "file": "File:Colophon of Momik (1292).jpg",
@@ -98,20 +98,31 @@
   ],
   "imageChoice": 0,
   "image": {
-    "file": "File:Իջևանի քաղաքային զբոսայգի 19.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%D4%BB%D5%BB%D6%87%D5%A1%D5%B6%D5%AB_%D6%84%D5%A1%D5%B2%D5%A1%D6%84%D5%A1%D5%B5%D5%AB%D5%B6_%D5%A6%D5%A2%D5%B8%D5%BD%D5%A1%D5%B5%D5%A3%D5%AB_19.jpg/1920px-%D4%BB%D5%BB%D6%87%D5%A1%D5%B6%D5%AB_%D6%84%D5%A1%D5%B2%D5%A1%D6%84%D5%A1%D5%B5%D5%AB%D5%B6_%D5%A6%D5%A2%D5%B8%D5%BD%D5%A1%D5%B5%D5%A3%D5%AB_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file": "File:Noravank Momik's khachkar.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Noravank_Momik%27s_khachkar.jpg/1920px-Noravank_Momik%27s_khachkar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "width": 1200,
-    "height": 2421,
+    "height": 1600,
     "mime": "image/jpeg",
-    "author": "Անահիտ Վահանյան",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D4%BB%D5%BB%D6%87%D5%A1%D5%B6%D5%AB_%D6%84%D5%A1%D5%B2%D5%A1%D6%84%D5%A1%D5%B5%D5%AB%D5%B6_%D5%A6%D5%A2%D5%B8%D5%BD%D5%A1%D5%B5%D5%A3%D5%AB_19.jpg"
+    "author": "Ապատ63",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Noravank_Momik%27s_khachkar.jpg"
   },
   "agendaEvent": null,
   "overlap": 0,
   "model": "gemini-flash-latest",
   "shortImages": [
+    {
+      "file": "File:Colophon of Momik (1292).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Colophon_of_Momik_%281292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1642,
+      "height": 2048,
+      "mime": "image/jpeg",
+      "author": "Momik",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Colophon_of_Momik_(1292).jpg"
+    },
     {
       "file": "File:Cross stone by Momik.jpg",
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cross_stone_by_Momik.jpg/1920px-Cross_stone_by_Momik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -124,59 +135,48 @@
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Cross_stone_by_Momik.jpg"
     },
     {
-      "file": "File:Anderson, James (1813-1877), Antinoo ai Musei vaticani, ca. 1860.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Anderson%2C_James_%281813-1877%29%2C_Antinoo_ai_Musei_vaticani%2C_ca._1860.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 945,
-      "height": 1353,
-      "mime": "image/png",
-      "author": "James Anderson derivative work: M0tty (talk)",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Anderson,_James_(1813-1877),_Antinoo_ai_Musei_vaticani,_ca._1860.png"
-    },
-    {
-      "file": "File:Auguste Rodin - Penseur.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Auguste_Rodin_-_Penseur.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 1456,
-      "height": 2044,
-      "mime": "image/png",
-      "author": "retouche par Walké",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Auguste_Rodin_-_Penseur.png"
-    },
-    {
-      "file": "File:Faceofgod.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Faceofgod.JPG/1920px-Faceofgod.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "File:Areni Church W Portal.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Areni_Church_W_Portal.JPG/1920px-Areni_Church_W_Portal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "width": 2304,
-      "height": 1728,
+      "height": 3456,
       "mime": "image/jpeg",
-      "author": "Eupator",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Faceofgod.JPG"
+      "author": "Travis K. Witt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Areni_Church_W_Portal.JPG"
     },
     {
-      "file": "File:Noravank-astvatsatsin-IMG 2015.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Noravank-astvatsatsin-IMG_2015.JPG/1920px-Noravank-astvatsatsin-IMG_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 1944,
-      "height": 2592,
+      "file": "File:Noravank Monastery Khatchkar cross, Armenia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Noravank_Monastery_Khatchkar_cross%2C_Armenia.jpg/1920px-Noravank_Monastery_Khatchkar_cross%2C_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2684,
+      "height": 4026,
       "mime": "image/jpeg",
-      "author": "Copyright 2005 Arlen Dilsizian",
-      "license": "CC BY 2.5",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Noravank-astvatsatsin-IMG_2015.JPG"
+      "author": "Sue Powell",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Noravank_Monastery_Khatchkar_cross,_Armenia.jpg"
     },
     {
-      "file": "File:Sargis Pitsak, self portrait, 1338.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sargis_Pitsak%2C_self_portrait%2C_1338.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 647,
-      "height": 768,
+      "file": "File:Areni S. Astvatsatsin Church.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Areni_S._Astvatsatsin_Church.JPG/1920px-Areni_S._Astvatsatsin_Church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2304,
+      "height": 3456,
       "mime": "image/jpeg",
-      "author": "Sargis Pitsak",
+      "author": "Travis K. Witt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Areni_S._Astvatsatsin_Church.JPG"
+    },
+    {
+      "file": "File:Ms6782.2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ms6782.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 593,
+      "height": 778,
+      "mime": "image/jpeg",
+      "author": "Momik",
       "license": "Public domain",
       "licenseUrl": null,
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sargis_Pitsak,_self_portrait,_1338.jpg"
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ms6782.2.jpg"
     }
   ]
 }
