@@ -2837,6 +2837,10 @@
     "lastCallAt": "2026-12-15T14:31:24.490Z"
   },
   "https://armenpress.am/hy/article/1268404": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իրանի նավթի նախարարի պաշտոնակատար Համիդ Բովարդը հայտարարել է, որ երկիրը շարունակում է նավթ վաճառել և դրա իրացման հետ կապված խնդիրներ չունի, չնայած ԱՄՆ-ի հակառակ հայտարարություններին։ Բովարդը նշել է, որ իշխանությունները նախատեսում են մեծացնել գազի արդյունահանումը և ապահովել անխափան մատակարարումներ, իսկ քաղաքացիներին կոչ է արել կրճատել սպառումը 15-20%-ով։ Նա հավելել է, որ սպառողների պահանջները բավարարելուց հետո ջանքեր կգործադրվեն գազով ապահովելու էլեկտրակայանները և արդյունաբերությունը։ Դեկտեմբերի 14-ին Ազգային անվտանգության բարձրագույն խորհրդի քարտուղար Մոհսեն Ռեզային տեղեկացրել է 1 միլիոն բառել նավթ մշակման պլանի մասին արտահանման համար։"
+    },
     "url": "https://armenpress.am/hy/article/1268404",
     "lang": "hy",
     "source": "armenpress",
@@ -2844,8 +2848,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/ylfMjPmUP623rom3to6sEqKGFzUfopn7pV0kcNmC.webp",
     "rubric": "monde",
     "date": "2026-12-15T13:42:00.000Z",
-    "checkedAt": "2026-12-15T14:31:24.490Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "768e855ae2ba",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://armenpress.am/hy/article/1268405": {
     "attempts": 2,
@@ -2876,15 +2881,20 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1268408": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՊԵԿ-ն տեղեկացնում է, որ դեկտեմբերի 14-ի դրությամբ Թուրքիայից երկաթուղային ճանապարհով Հայաստան ներմուծվել է 765 տոննա ցեմենտ, նախատեսված 999 տոննանից։ Բեռնափոխադրումը իրականացվել է Վեզիրհան-Ջանբազ-Կարս-Ախալքալաք-Թբիլիսի-Սադախլո-Այրում երթուղով։ Թուրքիայի Pasifik Eurasia ընկերությունը նախկինում հայտարարել էր, որ տեխնիկական կարգավորումները ավարտված են և ստանձնել է 1000 տոննա բեռ տեղափոխել։"
+    },
     "url": "https://armenpress.am/hy/article/1268408",
     "lang": "hy",
     "source": "armenpress",
     "title": "Թուրքիայից երկաթուղային ճանապարհով Հայաստան է ներմուծվել նախատեսված 999 տոննա ցեմենտից 765 տոննան. ՊԵԿ",
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/fUNRQuGrrNnArFhsFK1fPHzFe8INEjAugqBO1Vrd.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-15T14:31:00.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "fdb1f4e783cb",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://armenpress.am/hy/article/1268409": {
     "url": "https://armenpress.am/hy/article/1268409",
@@ -3817,15 +3827,20 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1268408": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По данным Комитета государственных доходов (КГД), в ответ на запрос «Арменпресс», из Турции в Армению по железной дороге предусмотрен импорт 999 тонн цемента. Маршрут проходит через Везирхан, Джанбаз, Карс, Ахалкалаки, Тбилиси, Садахло и Айрум. По состоянию на 14 декабря импортировано около 765 тонн. Ранее турецкая компания Pasifik Eurasia заявила о завершении технических регламентов и перевозке 1000 тонн экспортного груза."
+    },
     "url": "https://armenpress.am/ru/article/1268408",
     "lang": "ru",
     "source": "armenpress",
     "title": "Из Турции по железной дороге в Армению импортировано 765 тонн цемента из предусмотренных 999 тонн: КГД",
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/fUNRQuGrrNnArFhsFK1fPHzFe8INEjAugqBO1Vrd.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-15T14:32:00.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "3ec240ed0ee8",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://armenpress.am/ru/article/1268409": {
     "url": "https://armenpress.am/ru/article/1268409",
@@ -3855,6 +3870,10 @@
     "lastCallAt": "2026-12-15T15:31:40.785Z"
   },
   "https://armenpress.am/ru/article/1268412": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "На саммите G20 премьер-министр Армении Никол Пашинян, президенты США Дональд Трамп, Азербайджана Ильхам Алиев, Турции Реджеп Тайип Эрдоган, Казахстана Касым-Жомарт Токаева и Узбекистана Шавкат Мирзиёев подписали Декларацию соглашения «Маршрут Трампа во имя международного мира и процветания». Страны-участницы взяли на себя обязательства по продвижению проекта TRIPP и развитию инфраструктуры для долгосрочного мира в Центральной Азии и на Южном Кавказе. Практический этап армяно-американской программы официально стартовал 23 ноября 2026 года с подготовительных строительных работ в Мегри Сюникской области. О запуске проекта выступили Никол Пашинян и Дональд Трамп."
+    },
     "url": "https://armenpress.am/ru/article/1268412",
     "lang": "ru",
     "source": "armenpress",
@@ -3862,8 +3881,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/Tin1iCMqUy1RpSaSpmaTvyDh7WdY6xdsTvkz6jcY.webp",
     "rubric": "armenie",
     "date": "2026-12-15T15:30:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "0703bd13f789",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://armenpress.am/ru/article/1268414": {
     "url": "https://armenpress.am/ru/article/1268414",
@@ -3877,6 +3897,10 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1268415": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Председатель ЦБ Армении Мартин Галстян на пресс-конференции предупредил, что резкий рост цен на импортируемый природный газ может создать проблемы для экономики страны. Он объяснил, что при повышении цены на 1% инфляция растет на 0,06%, но при скачке в 6–10 раз включаются нелинейные эффекты с существенным негативным воздействием. Галстян добавил, что на рынке топлива уже есть диверсификация поставок из России и ЕС, однако инвесторы пока не снижают цены из-за неопределенности вокруг Ирана."
+    },
     "url": "https://armenpress.am/ru/article/1268415",
     "lang": "ru",
     "source": "armenpress",
@@ -3884,8 +3908,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/15/Awvmitee8vaphEgmOx2WfmCFY68hvC6iCWIPEJb0.webp",
     "rubric": "armenie",
     "date": "2026-12-15T15:28:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "c169a552e73a",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://armenpress.am/ru/article/1268417": {
     "attempts": 1,
@@ -4474,6 +4499,8 @@
     "lastCallAt": "2026-12-15T14:31:24.490Z"
   },
   "https://civilnet.am/hy/news/1015990": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://civilnet.am/hy/news/1015990",
     "lang": "hy",
     "source": "civilnet",
@@ -4481,10 +4508,15 @@
     "image": "https://civilnet.am/storage/media/26/12/15/PPhbxH6CaZVY4VUy.webp",
     "rubric": "politique",
     "date": "2026-12-15T14:17:34.000Z",
-    "checkedAt": "2026-12-15T14:31:24.490Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "cab04f98c221",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://civilnet.am/hy/news/1015991": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Անվտանգության խորհրդի քարտուղար Ալեն Սիմոնյանը դեկտեմբերի 5-ին այցելել է Ադրբեջան և հանդիպել նախագահի օգնական Հիքմեթ Հաջիևին։ Դեկտեմբերի 7-ին նա հայտնել է, որ այցի ընթացքում ադրբեջանական կողմին է փոխանցել Բաքվում պահվող հայ գերիներին հասցեագրված 1254 նամակները։ Անվտանգության խորհրդի տեղեկատվությամբ՝ դեկտեմբերի 15-ին նամակները հասել են իրենց հասցեատերերին։ Նամակները հոկտեմբերի 1-ին հանձնվել էին կառավարությանը Վերոնիկա Զոնաբենդի նախաձեռնությամբ։"
+    },
     "url": "https://civilnet.am/hy/news/1015991",
     "lang": "hy",
     "source": "civilnet",
@@ -4492,8 +4524,9 @@
     "image": "https://civilnet.am/storage/media/26/12/15/mRJGEKUyrmGgzxgk.webp",
     "rubric": "politique",
     "date": "2026-12-15T15:30:54.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "b4a711e2c358",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://civilnet.am/hy/news/1015992": {
     "attempts": 1,
@@ -4708,6 +4741,10 @@
     "lastCallAt": "2026-12-15T14:31:24.490Z"
   },
   "https://en.armradio.am/2026/12/15/three-people-injured-after-planes-clip-tails-at-jfk-airport-in-new-york/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Two planes collided tails at New York's John F. Kennedy International Airport around 00:11 local time on Tuesday. A Delta Connection CRJ-900 and an El Al Boeing 787 were involved, carrying 310 passengers total. Three people sustained minor injuries but refused medical attention. All passengers disembarked safely with no flight disruptions reported."
+    },
     "url": "https://en.armradio.am/2026/12/15/three-people-injured-after-planes-clip-tails-at-jfk-airport-in-new-york/",
     "lang": "en",
     "source": "armradio",
@@ -4715,8 +4752,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/12/screenshot-2026-12-15-at-08-29-28.webp",
     "rubric": "monde",
     "date": "2026-12-15T14:21:40.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "c1b3b0ed39ac",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://en.armradio.am/2026/12/15/tripp-evolves-from-a-regional-to-a-global-initiative-donald-trump-awarded-armenias-highest-state-honor-the-order-of-glory/": {
     "attempts": 1,
@@ -5023,6 +5061,10 @@
     "stub": true
   },
   "https://hy.armradio.am/archives/777037": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Արհեստական բանականությունը տասնամյակներ անլուծելի մնացած մաթեմատիկական խնդիրները լուծում է օրերի կամ ժամերի ընթացքում։ 2026 թվականին OpenAI-ի մոդելը լուծեց 80-ամյա «հարթության վրա միավոր հեռավորության խնդիրը», այլ մոդելը առաջընթաց գրանցեց Նավիե-Ստոքսի հավասարումների հարցում, իսկ Anthropic-ի Claude համակարգը ներկայացրեց Ռիմանի վարկածի ապացույցը։ Ամերիկյան պրոֆեսորներ Բրայնա Քրան, Ջակոպո Բորգա և Թրիստան Բաքմաստեր նշում են, որ մաթեմատիկան վերջին ամիսներում ավելի շատ է փոխվել, քան նախորդ հարյուր տարում, իսկ ակադեմիական գնահատման համակարգերը և դոկտորական ատենախոսությունները վերագնահատման փուլում են։ Գիտնականները հորդորում են բաց մոդելների հասանելիություն տրամադրել, որպեսզի հիմնարար գիտության զարգացումը չմնա մասնավոր ընկերությունների մենաշնորհ։"
+    },
     "url": "https://hy.armradio.am/archives/777037",
     "lang": "hy",
     "source": "armradio",
@@ -5030,8 +5072,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ai-math.jpg",
     "rubric": "societe",
     "date": "2026-12-15T13:45:59.000Z",
-    "checkedAt": "2026-12-15T14:31:24.490Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "64efc7b6fe3f",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://hy.armradio.am/archives/777041": {
     "url": "https://hy.armradio.am/archives/777041",
@@ -5045,6 +5088,10 @@
     "stub": true
   },
   "https://hy.armradio.am/archives/777057": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Երևանի առաջին ատյանի քաղաքացիական դատարանը «Ուժեղ Հայաստան» կուսակցության ֆեյսբուքյան գրառումը՝ վարչապետ Նիկոլ Փաշինյանը պատրաստվում է 300 հազար ադրբեջանցու Հայաստան բերել, զրպարտություն ճանաչեց և պարտավորեց հերքել այն։ Դատավճիռը դեռ օրինական ուժի մեջ չէ մտել, կուսակցության մամուլի քարտուղար Աղավնի Սուքիասյանը հայտնեց, որ փաստաբանական թիմը պատրաստվում է բողոքարկել որոշումը։ Դատարանը նաև կուսակցությանը պարտավորեց վճարել Փաշինյանին 150 հազար դրամ ոչ նյութական վնասի, 26 հազար դրամ պետական տուրքի և 50 հազար դրամ փաստաբանի վարձատրության համար։"
+    },
     "url": "https://hy.armradio.am/archives/777057",
     "lang": "hy",
     "source": "armradio",
@@ -5052,10 +5099,15 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2021/06/dataran-1024x577-1-768x433.png",
     "rubric": "societe",
     "date": "2026-12-15T14:34:47.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "59c82e6d3805",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://hy.armradio.am/archives/777059": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "2026 թվականի աշնանային կիսամյակում Հարվարդի համալսարանում 237 ուսանող ընտրել է «Միջանկյալ լինելու ուժն ու գեղեցկությունը․ Հայաստանի պատմությունը» դասընթացը, որը վարում է պրոֆեսոր Քրիստինա Մարանչին։ Դասընթացը ներառված է ընդհանուր կրթական ծրագրի «Գեղագիտություն և մշակույթ» բաժնում և ուսումնասիրում է աշխարհաքաղաքական խաչմերուկում գտնվելու ազդեցությունը հայկական ինքնության և Սփյուռքի վրա։ Նոյեմբերին Վենետիկում կայացել է Հայագիտական կենտրոնների երրորդ համաժողով, որտեղ քննարկվել է Ցանցային հայագիտական համալսարանի ստեղծման գաղափարը։ ԿԳՄՍ-ի տվյալներով՝ 11 երկրների 14 համալսարաններում գործում են հայագիտական կենտրոններ, որոնց թիվը 2030թ. հասնելու է 23-ին։"
+    },
     "url": "https://hy.armradio.am/archives/777059",
     "lang": "hy",
     "source": "armradio",
@@ -5063,10 +5115,15 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/04_CBT_Harvard_University_Memorial_Hall_Tower-768x588.jpg",
     "rubric": "societe",
     "date": "2026-12-15T14:14:00.000Z",
-    "checkedAt": "2026-12-15T14:31:24.490Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "fc6dd51bbe77",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://hy.armradio.am/archives/777061": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Եվրամիությունը հրապարակել է Ռուսաստանի ապակայունացնող գործողությունների համար պատասխանատու 8 անձի և 3 կազմակերպությունների դեմ պատժամիջոցների նոր ցանկ։ ԵՄ խորհրդի գնահատմամբ՝ ՌԴ նախագահի աշխատակազմի 4 բարձրաստիճան պաշտոնյաներ՝ Սերգեյ Կիրիենկոն, Տատյանա Մատվեևա, Սերգեյ Նովիկով և Վադիմ Պետրովիչ Տիտով ներգրավված են եղել ռազմավարական ազդեցության գործողություններում, որոնց թիրախում են եղել Հայաստանը, Մոլդովան, Ուկրաինան և արևմտյան հանրային կարծիքը։ Խոսքը է ընտրական գործընթացներին միջամտելու, տեղեկատվությունը մանիպուլացնելու, ապատեղեկատվություն տարածելու և քաղաքական ապակայունացման գործողությունների մասին։ Պատժամիջոցների ցանկում են նաև «Սոցիալական հետազոտությունների փորձագիտական ինստիտուտը» (EISI), «Դիալոգ Ռեգիոնս» կազմակերպությունը, Readovka լրատվամիջոցը և Cats Who Play ստուդիան։ Սահմանափակման միջոցները ընդգրկում են ակտիվների սառեցումն ու ճանապարհորդության արգելք։ Այժմ պատժամիջոցների տակ են ընդհանուր 118 ֆիզիկական անձ և 24 կազմակերպություն։"
+    },
     "url": "https://hy.armradio.am/archives/777061",
     "lang": "hy",
     "source": "armradio",
@@ -5074,8 +5131,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2025/04/2025-04-22T140523Z_1570036649_RC2X0DA9DP72_RTRMADP_3_RUSSIA-CHINA-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-15T14:55:20.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "6d986d625a05",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://hy.armradio.am/archives/777063": {
     "attempts": 1,
@@ -5094,6 +5152,10 @@
     "lastCallAt": "2026-12-15T15:31:40.785Z"
   },
   "https://hy.armradio.am/archives/777065": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՀՀ ԱԳՄԱ նախարարությունը հաստատեց, որ թուրքական «Pasifik Eurasia Lojistik» ընկերությունը Վրաստանի տարածքով երկաթուղով 1000 տոննա ցեմենտ է ներմուծել Հայաստան։ Թուրքիայի առևտրի նախարարությունը հանել է 1993 թվականից գործող ուղիղ առևտրի արգելքը։ Տնտեսագետ Աղասի Թավադյանը նշեց, որ Իրանի դեմ պատերազմի պատճառով նվազել են ներմուծման ծավալները, իսկ ուղիղ Կարս-Գյումրի ճանապարհով տրանսպորտավորման դեպքում ծախսերը ավելի քիչ կլինեին։ փորձագետ Արմեն Պետրոսյանը նշեց, որ որոշում կայացվել է 2025 թվականի գարնանը, իսկ նախկինում ապրանքը գնում էր Վրաստանով։"
+    },
     "url": "https://hy.armradio.am/archives/777065",
     "lang": "hy",
     "source": "armradio",
@@ -5101,8 +5163,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3917-768x416.png",
     "rubric": "economie",
     "date": "2026-12-15T14:45:34.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "66e6d7e04b25",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://hy.armradio.am/archives/777087": {
     "attempts": 1,
@@ -5117,6 +5180,8 @@
     "checkedAt": "2026-12-15T15:31:40.785Z"
   },
   "https://hy.armradio.am/archives/777093": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/777093",
     "lang": "hy",
     "source": "armradio",
@@ -5124,8 +5189,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/tripp-768x377.jpg",
     "rubric": "politique",
     "date": "2026-12-15T15:08:39.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z"
   },
   "https://hy.armradio.am/archives/777103": {
     "attempts": 2,
@@ -5145,6 +5209,10 @@
     "geminiAt": "2026-12-15T16:31:54.694Z"
   },
   "https://hy.armradio.am/archives/777106": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ նախագահ Դոնալդ Թրամփը Մայամիում G20 գագաթնաժողովի շրջանակում հայտարարել է, որ Ղազախստանը, Ուզբեկստանը և Թուրքիան միանում են «Թրամփի ուղու» (TRIPP) նախագծին՝ միանալով ԱՄՆ-ին, Հայաստանին և Ադրբեջանին։ Միջոցառմանը ներկա են եղել վարչապետ Նիկոլ Փաշինյանը, նախագահներ Կասիմ-Ժոմարտ Տոկաևը, Իլհամ Ալիևը, Ռեջեփ Թայիփ Էրդողանը և Շավքաթ Միրզիյոևը։ Թրամփը նշել է, որ նախագիծը դառնում է աշխարհի կարևորագույն առևտրային ուղիներից մեկը։ Ղազախստանը և Ուզբեկստանը պարտավորվել են ներդնել ավելի քան 350 միլիոն դոլար երկաթուղիների և ենթակառուցվածքային օբյեկտների կառուցման համար, կողմերը կաջակցեն տարեկան առնվազն 11 միլիոն տոննա բեռների տեղափոխմանը։"
+    },
     "url": "https://hy.armradio.am/archives/777106",
     "lang": "hy",
     "source": "armradio",
@@ -5152,8 +5220,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/tripp-1-768x425.jpg",
     "rubric": "politique",
     "date": "2026-12-15T15:45:41.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "dc4d6495c339",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://hy.armradio.am/archives/777110": {
     "attempts": 1,
@@ -5363,6 +5432,10 @@
     "lastCallAt": "2026-12-15T12:32:10.800Z"
   },
   "https://med.news.am/hy/news/43382": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Կոսովոյում ապրիլին կարմրուկի բռնկման սկզբից դեկտեմբերի 13-ը 524 դեպք է գրանցվել, ինչը ռեկորդային մակարդակ է։ Հիվանդացածների ավելի քան 95%-ը պատվաստված չէր, իսկ 411-ը հոսպիտալացվել էին, 15-ը ինտենսիվ թերապիայի բաժանմունքներում։ Բժիշկները կապում են տարածումը պատվաստումների նվազման (82% փոխարեն 95%-ի) և ապատեղեկատվության հետ։ Նոյեմբերին դեպքերի ավելի քան մեկ երրորդը գրանցվել էր, հիվանդացության ցուցանիշը՝ 32,6 դեպք 100 հազար բնակչի հաշվով։ Նախարարությունը 200 եվրո տուգանել է որոշել պատվաստման չլինող ծնողներին, իսկ ստուգումներ են կայացնում նախադպրոցական հաստատություններում։ Մահվան դեպքեր չկան։"
+    },
     "url": "https://med.news.am/hy/news/43382",
     "lang": "hy",
     "source": "newsam",
@@ -5370,8 +5443,9 @@
     "image": "https://med.news.am/storage/media/26/12/15/Jw0F8R2h6qmkqaZz.webp",
     "rubric": "societe",
     "date": "2026-12-15T14:34:00.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "97f7c1c7c861",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://med.news.am/hy/news/43383": {
     "attempts": 1,
@@ -5511,6 +5585,10 @@
     "lastCallAt": "2026-12-15T12:32:10.800Z"
   },
   "https://med.news.am/ru/news/43382": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В Косово с 16 апреля по 13 декабря зафиксировали 524 случая кори — рекордное число за время наблюдений. Более 95% заболевших не были привакцинированы, 58% — дети до двух лет, 411 человек потребовала госпитализация. Охват вакцинацией снизился с 95% до 82%, что медики связывают с дезинформацией. Власти ввели штрафы €200 за отказ от прививок и усилили контроль в детских садах, после чего число прививающихся выросло. Смертей не зафиксировано."
+    },
     "url": "https://med.news.am/ru/news/43382",
     "lang": "ru",
     "source": "newsam",
@@ -5518,8 +5596,9 @@
     "image": "https://med.news.am/storage/media/26/12/15/Jw0F8R2h6qmkqaZz.webp",
     "rubric": "societe",
     "date": "2026-12-15T14:34:00.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "038dcc78c451",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://med.news.am/ru/news/43383": {
     "attempts": 1,
@@ -5934,6 +6013,10 @@
     "lastCallAt": "2026-12-15T13:31:52.487Z"
   },
   "https://news.am/en/news/1081522": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The IMF stated that Armenia's rapprochement with Azerbaijan and Turkey offers significant trade opportunities, while noting risks from the Middle East conflict and export restrictions to Russia. The Fund projects real GDP growth of 5.5% in 2026 after 7.1% in 2025, with inflation gradually approaching the Central Bank's 3% target. The IMF Executive Board completed the second review under the 2025 Stand-By Arrangement, making an additional SDR 18.4 million available. The Board also approved a Resilience and Sustainability Facility arrangement of SDR 193.2 million to support energy security and climate-related reforms over 2027–28."
+    },
     "url": "https://news.am/en/news/1081522",
     "lang": "en",
     "source": "newsam",
@@ -5941,10 +6024,15 @@
     "image": "https://news.am/storage/media/26/12/14/1ln2oFRUD128dqfO.webp",
     "rubric": "economie",
     "date": "2026-12-15T13:44:00.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "246c85657a70",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://news.am/en/news/1081533": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's Security Council reported that 1,254 letters transferred to Azerbaijan during Secretary Alen Simonyan's recent visit have reached their recipients. The Council also published photos of Armenian prisoners in Baku, Azerbaijan's capital."
+    },
     "url": "https://news.am/en/news/1081533",
     "lang": "en",
     "source": "newsam",
@@ -5952,8 +6040,9 @@
     "image": "https://news.am/storage/media/26/12/15/7oI6lThCcCKl4nGN.webp",
     "rubric": "politique",
     "date": "2026-12-15T14:37:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "1744c0e0d9d4",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://news.am/en/news/1081535": {
     "attempts": 1,
@@ -5972,6 +6061,10 @@
     "lastCallAt": "2026-12-15T15:31:40.785Z"
   },
   "https://news.am/en/news/1081536": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A signing ceremony for a multilateral declaration on long-term peace and prosperity in the South Caucasus and Central Asia began in Miami, USA. Participants include Armenian Prime Minister Nikol Pashinyan, Azerbaijani President Ilham Aliyev, Kazakh President Kassym-Jomart Tokayev, Uzbek President Shavkat Mirziyoyev, and US President Donald Trump. The document commits parties to advancing the Trump Route for International Peace and Prosperity (TRIPP) project. The ceremony is taking place within the framework of the G20 summit."
+    },
     "url": "https://news.am/en/news/1081536",
     "lang": "en",
     "source": "newsam",
@@ -5979,8 +6072,9 @@
     "image": "https://news.am/storage/media/26/12/15/oXRwctKFU03HJW1f.webp",
     "rubric": "politique",
     "date": "2026-12-15T14:48:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "cdd2cd1ea157",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://news.am/hy/news/1081332": {
     "attempts": 1,
@@ -7323,6 +7417,10 @@
     "stub": true
   },
   "https://news.am/hy/news/1081523": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Կոլումբիայի Կաուկա դեպարտամենտի Պադիլյա համայնքում կիրակի տեղի ունեցած մասնավոր խնջույքի վրա զենքով հարձակման հետևանքով 13 երիտասարդ է զոհվել, մեկին վիրավորություն է ստացել։ Զոհերի մեջ է տեղական խորհրդի անդամներից մեկի որդին։ Կոլումբիայի բանակը հյուսիսային Կաուկայում զինծառայողներ է ուղարկել անվտանգությունը վերականգնելու նպատակով։ Ըստ Indepaz ինստիտուտի՝ տարեկանում երկրում գրանցվել է 119 զանգվածային սպանություն, իսկ սա վերջին 10 օրում Կաուկայում երրորդն է։"
+    },
     "url": "https://news.am/hy/news/1081523",
     "lang": "hy",
     "source": "newsam",
@@ -7330,8 +7428,9 @@
     "image": "https://news.am/storage/media/26/12/15/lya3LsMMh37GQW4X.webp",
     "rubric": "societe",
     "date": "2026-12-15T14:49:00.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "6cfb99f5dcf0",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://news.am/hy/news/1081524": {
     "url": "https://news.am/hy/news/1081524",
@@ -9223,6 +9322,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1081530": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "NEWS.am обратился в Первопрестольный Эчмиадзин для уточнения статуса Товмаса Аракеляна, которого называли священнослужителем в сообщениях о применении к нему насилия. Директор информационной службы иерей Есаи Артенян заявил, что Аракелян не является священнослужителем и не занимает должностей в церковных структурах. Артенян подчеркнул, что любое проявление насилия заслуживает осуждения, а выяснение обстоятельств инцидента относится к компетенции правоохранительных органов."
+    },
     "url": "https://news.am/ru/news/1081530",
     "lang": "ru",
     "source": "newsam",
@@ -9230,8 +9333,9 @@
     "image": "https://news.am/storage/media/26/12/15/gUdvJqnllKUcSGb8.webp",
     "rubric": "societe",
     "date": "2026-12-15T14:28:16.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "901ed0122a93",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://news.am/ru/news/1081533": {
     "url": "https://news.am/ru/news/1081533",
@@ -9946,6 +10050,10 @@
     "lastCallAt": "2026-12-15T09:31:38.310Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%b3%d0%b5%d0%b2%d0%be%d1%80%d0%b3-%d0%bf%d0%b0%d0%bf%d0%be%d1%8f%d0%bd-%d0%b8-%d0%bf%d0%be%d1%81%d0%be%d0%bb-%d1%84%d1%80%d0%b0%d0%bd%d1%86%d0%b8%d0%b8-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "15 декабря министр экономики Армении Геворг Папоян встретился с послом Франции Флорианом Эскудье. Стороны обсудили углубление двустороннего экономического сотрудничества и расширение торговых связей. Особое внимание уделили продвижению армянского экспорта во Францию и Европу, а также соответствию европейским стандартам качества. Участники выразили готовность продолжить совместную работу для превращения потенциала в практические результаты."
+    },
     "url": "https://ru.armradio.am/2026/12/15/%d0%b3%d0%b5%d0%b2%d0%be%d1%80%d0%b3-%d0%bf%d0%b0%d0%bf%d0%be%d1%8f%d0%bd-%d0%b8-%d0%bf%d0%be%d1%81%d0%be%d0%bb-%d1%84%d1%80%d0%b0%d0%bd%d1%86%d0%b8%d0%b8-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb/",
     "lang": "ru",
     "source": "armradio",
@@ -9953,8 +10061,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/cXLyAy9DUs0iZ5P1-768x511.webp",
     "rubric": "economie",
     "date": "2026-12-15T13:45:58.000Z",
-    "checkedAt": "2026-12-15T14:31:24.490Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "b84b2dd68540",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%b3%d0%b8%d0%b1%d1%80%d0%b8%d0%b4%d0%bd%d1%8b%d0%b5-%d1%83%d0%b3%d1%80%d0%be%d0%b7%d1%8b-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b5%d1%81-%d0%b2%d0%b2%d0%be%d0%b4%d0%b8%d1%82-%d1%81%d0%b0%d0%bd/": {
     "url": "https://ru.armradio.am/2026/12/15/%d0%b3%d0%b8%d0%b1%d1%80%d0%b8%d0%b4%d0%bd%d1%8b%d0%b5-%d1%83%d0%b3%d1%80%d0%be%d0%b7%d1%8b-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b5%d1%81-%d0%b2%d0%b2%d0%be%d0%b4%d0%b8%d1%82-%d1%81%d0%b0%d0%bd/",
@@ -10119,6 +10228,10 @@
     "lastCallAt": "2026-12-15T10:31:10.255Z"
   },
   "https://ru.armradio.am/2026/12/15/%d0%bf%d0%b8%d1%81%d1%8c%d0%bc%d0%b0-%d0%bf%d0%b5%d1%80%d0%b5%d0%b4%d0%b0%d0%bd%d1%8b%d0%b5-%d0%b0%d0%bb%d0%b5%d0%bd%d0%be%d0%bc-%d1%81%d0%b8%d0%bc%d0%be%d0%bd%d1%8f%d0%bd%d0%be%d0%bc-%d0%b0%d0%b7/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Секретарь Совета Безопасности Армении Ален Симонян передал азербайджанской стороне 1254 письма для армянских военнопленных во время визита в Азербайджан. Пресс-служба Совета Безопасности подтвердила, что все письма достигли адресатов. Ранее 1 октября письма были переданы правительству Армении для доставки в Баку. Симонян договорился с азербайджанской стороной о передаче корреспонденции и выразил надежду на их получение адресатами."
+    },
     "url": "https://ru.armradio.am/2026/12/15/%d0%bf%d0%b8%d1%81%d1%8c%d0%bc%d0%b0-%d0%bf%d0%b5%d1%80%d0%b5%d0%b4%d0%b0%d0%bd%d1%8b%d0%b5-%d0%b0%d0%bb%d0%b5%d0%bd%d0%be%d0%bc-%d1%81%d0%b8%d0%bc%d0%be%d0%bd%d1%8f%d0%bd%d0%be%d0%bc-%d0%b0%d0%b7/",
     "lang": "ru",
     "source": "armradio",
@@ -10126,8 +10239,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/J8VSl1j4p0AcN18m-768x512.webp",
     "rubric": "politique",
     "date": "2026-12-15T14:44:52.000Z",
-    "checkedAt": "2026-12-15T15:31:40.785Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "ec8073f2f1d7",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://ru.armradio.am/2026/12/15/%d1%81%d0%be%d0%b7%d0%b2%d0%b0%d0%bd%d0%be-%d0%b2%d0%bd%d0%b5%d0%be%d1%87%d0%b5%d1%80%d0%b5%d0%b4%d0%bd%d0%be%d0%b5-%d0%b7%d0%b0%d1%81%d0%b5%d0%b4%d0%b0%d0%bd%d0%b8%d0%b5-%d0%bd%d0%b0%d1%86%d0%b8-2/": {
     "url": "https://ru.armradio.am/2026/12/15/%d1%81%d0%be%d0%b7%d0%b2%d0%b0%d0%bd%d0%be-%d0%b2%d0%bd%d0%b5%d0%be%d1%87%d0%b5%d1%80%d0%b5%d0%b4%d0%bd%d0%be%d0%b5-%d0%b7%d0%b0%d1%81%d0%b5%d0%b4%d0%b0%d0%bd%d0%b8%d0%b5-%d0%bd%d0%b0%d1%86%d0%b8-2/",
@@ -10832,6 +10946,10 @@
     "stub": true
   },
   "https://sport.news.am/arm/news/170925/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ծանրամարտի Հայաստանի հավաքականի անդամ Գարիկ Կարապետյանը 16 դեկտեմբերի ժամանակով Դոհայում անցկացված Օլիմպիական վարկանիշային առաջին մրցաշարի 110 կգ քաշային կարգում ոսկե մեդալ է նվաճել։ Նա պոկում 180 կգ և հրումում 214 կգ բարձրացնելով, ընդհանուր 394 կգ արդյունքով առաջին տեղ է զբաղել։ Մրցաշարի 8 լավագույն ծանրորդները ընդգրկվում են Օլիմպիական խաղերի վարկանիշային ցուցակում։"
+    },
     "url": "https://sport.news.am/arm/news/170925/",
     "lang": "hy",
     "source": "newsam",
@@ -10839,8 +10957,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/170925.jpg",
     "rubric": "sports",
     "date": "2026-12-15T15:38:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "dbfd481a32c2",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://sport.news.am/arm/news/170926/": {
     "attempts": 1,
@@ -11282,6 +11401,10 @@
     "stub": true
   },
   "https://sport.news.am/rus/news/170924/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Защитник «Краснодара» Лукас Оласа прокомментировал переход Эдуарда Сперцяна в саудовский «Аль-Ахли» летом 2026 года. Он назвал армянского полузащитника важным футболистом и отличным капитаном, чей уход повлиял на команду. Оласа отметил, что они поддерживают хорошие отношения и общаются в соцсетях, а также выразил радость за заслуженный переход партнера. На момент публикации «Краснодар» с 31 очком занимал третье место в турнирной таблице РПЛ."
+    },
     "url": "https://sport.news.am/rus/news/170924/",
     "lang": "ru",
     "source": "newsam",
@@ -11289,10 +11412,15 @@
     "image": "https://sport.news.am/static/news/b/2026/12/170924.jpg",
     "rubric": "sports",
     "date": "2026-12-15T15:31:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "b35a0f97963e",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://sport.news.am/rus/news/170925/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Армянский тяжелоатлет Гарик Карапетян выиграл олимпийский рейтинговый турнир в Дохе. Соревнования проходили в весовой категории до 110 кг 15 декабря. В сумме двоеборья спортсмен поднял 394 кг, показав результат 180 кг в рывке и 214 кг в толчке. За это достижение Карапетян стал золотым призером турнира."
+    },
     "url": "https://sport.news.am/rus/news/170925/",
     "lang": "ru",
     "source": "newsam",
@@ -11300,8 +11428,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/170925.jpg",
     "rubric": "sports",
     "date": "2026-12-15T15:38:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "295331af4751",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://sport.news.am/rus/news/170927/": {
     "attempts": 1,
@@ -11524,6 +11653,10 @@
     "lastCallAt": "2026-12-15T17:31:37.198Z"
   },
   "https://style.news.am/arm/news/117630/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Լաս Վեգասի Larry Flynt’s Hustler Club ակումբը հունվարի 6-ից 9-ը RealDoll ընկերության հետ համագործակցությամբ կներկայացնի արհեստական բանականությամբ աշխատող սեքս-ռոբոտների ծառայությունները։ Ռոբոտները հասանելի կլինեն Consumer Electronics Show (CES) ցուցահանդեսի օրերին, որտեղ հյուրերը կկարողանան զրուցել նրանց հետ և առանձին սենյակներում ավելի մտերմիկ շփում ունենալ։ Կազմակերպիչները նշում են, որ ռոբոտների հետ շփումը կարող է օգնել օգտատերերին զարգացնել հաղորդակցության հմտությունները իրական հարաբերությունների համար։"
+    },
     "url": "https://style.news.am/arm/news/117630/",
     "lang": "hy",
     "source": "newsam",
@@ -11531,8 +11664,9 @@
     "image": "https://style.news.am/static/news/b/2026/12/117630.jpg",
     "rubric": "culture",
     "date": "2026-12-15T15:43:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "8a90ba0871cb",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://style.news.am/arm/news/117631/": {
     "attempts": 2,
@@ -11708,6 +11842,10 @@
     "lastCallAt": "2026-12-15T17:31:37.198Z"
   },
   "https://style.news.am/eng/news/117630/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The article title mentions a Las Vegas club offering intimate encounters with AI sex robots instead of dancers. However, the provided text contains multiple unrelated entertainment and technology news snippets, including stories about influencer Megan Pozillico, Nubar Gulbenkian, Pornhub trends, AI shopping, semen retention, a 2027 predictions report, Hollywood stars opposing AI clones, and Anthropic employees. No factual details about the Las Vegas club, its name, location, or timeline appear in the source text."
+    },
     "url": "https://style.news.am/eng/news/117630/",
     "lang": "en",
     "source": "newsam",
@@ -11715,8 +11853,9 @@
     "image": "https://style.news.am/static/news/b/2026/12/117630.jpg",
     "rubric": "culture",
     "date": "2026-12-15T15:43:00.000Z",
-    "checkedAt": "2026-12-15T17:31:37.198Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "eabad1e1af32",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://style.news.am/eng/news/117631/": {
     "attempts": 1,
@@ -11908,6 +12047,10 @@
     "geminiAt": "2026-12-15T17:31:37.198Z"
   },
   "https://style.news.am/rus/news/117630/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Заголовок статьи сообщает о клубе в Лас-Вегасе, который предложит гостям интимное общение с ИИ вместо танцовщиц. Однако в предоставленном тексте статьи отсутствует информация об этом заведении. Текст содержит лишь подборку других материалов: комментарий актрисы Николы Кохлан о разнице в возрасте с парнем, историю блогерши Меган Позиллико, использовавшей ChatGPT для рецепта, биографию Нубара Гюльбенкяна, воспоминания о новогоднем Ереване, отчет Pornhub о трендах 2026 года, роль ИИ в шопинге, тренд «режима монаха», прогнозы на 2027 год и протест голливудских звезд против цифровых двойников."
+    },
     "url": "https://style.news.am/rus/news/117630/",
     "lang": "ru",
     "source": "newsam",
@@ -11915,8 +12058,9 @@
     "image": "https://style.news.am/static/news/b/2026/12/117630.jpg",
     "rubric": "culture",
     "date": "2026-12-15T15:43:00.000Z",
-    "checkedAt": "2026-12-15T16:31:54.694Z",
-    "stub": true
+    "checkedAt": "2026-12-16T02:31:33.659Z",
+    "hash": "f34211a832e7",
+    "lastCallAt": "2026-12-16T02:31:33.659Z"
   },
   "https://style.news.am/rus/news/117631/": {
     "attempts": 1,
