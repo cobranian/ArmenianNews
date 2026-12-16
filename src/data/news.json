@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:59:08.584Z",
+  "generatedAt": "2026-12-16T13:24:56.967Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1225,6 +1225,13 @@
         "categoryKey": "economics",
         "articles": [
           {
+            "title": "Երկու մլրդ դոլար շուկայից ու նոր արտաքին վարկեր. ի՞նչ է կատարվում արժութի շուկայում",
+            "url": "https://hy.armradio.am/archives/777264",
+            "date": "2026-12-16T13:13:54.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2024/07/dolar-768x427.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "ՀԷՑ-ի ժամանակավոր կառավարիչը՝ էներգետիկ ճգնաժամի, ընկերության ապագայի ու իր աշխատավարձի մասին",
             "url": "https://hy.armradio.am/archives/777217",
             "date": "2026-12-16T09:43:29.000Z",
@@ -1286,13 +1293,6 @@
             "date": "2026-12-09T08:48:40.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2025/05/PEK-768x488.jpg",
             "category": "Տնտեսական"
-          },
-          {
-            "title": "Հաջորդ տարվա իրական տնտեսական աճը կանխատեսվել է 5,8 տոկոս. Վահե Հովհաննիսյան",
-            "url": "https://hy.armradio.am/archives/775640",
-            "date": "2026-12-09T08:19:43.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/f45232cb-2f04-495e-adf2-958196d6f377-768x512.avif",
-            "category": "Կարևոր"
           }
         ]
       },
@@ -3714,6 +3714,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Greek president, prime minister expected to visit Armenia next year",
+            "url": "https://armenpress.am/en/article/1268504",
+            "date": "2026-12-16T13:04:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/y16GX5qWP4KofUcfNYNc9IHjP63XfxqjtUqAAfP3.webp"
+          },
+          {
             "title": "Armenia presents TRIPP progress at BSEC ministerial meeting",
             "url": "https://armenpress.am/en/article/1268503",
             "date": "2026-12-16T12:56:00.000Z",
@@ -3766,18 +3772,24 @@
             "url": "https://armenpress.am/en/article/1268480",
             "date": "2026-12-16T09:54:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/16/36o8IxwO6xTjJnpE71QzEV5PfNdxojCSP5DnfW5S.webp"
-          },
-          {
-            "title": "ENA reports major increase in applications for new connections",
-            "url": "https://armenpress.am/en/article/1268477",
-            "date": "2026-12-16T09:31:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/16/xTgHIsYQoJty1bNqGLfD0ebz1lwyK6MHEAutvv6W.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Central Bank of Armenia: exchange rates and prices of precious metals - 16-12-26",
+            "url": "https://armenpress.am/en/article/1268507",
+            "date": "2026-12-16T13:10:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/uVCRR3aoMNkrvj8NiJKhVGJTCtDDUnLjSvGGWkMs.webp"
+          },
+          {
+            "title": "Asian Stocks - 16-12-26",
+            "url": "https://armenpress.am/en/article/1268506",
+            "date": "2026-12-16T13:08:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/1fNpScgxqo818j3zyjjvgTh9yVhfmjd6mgY5yJz7.webp"
+          },
           {
             "title": "Armenia signs contract for construction of HVDC converter station in Ayrum",
             "url": "https://armenpress.am/en/article/1268502",
@@ -3825,18 +3837,6 @@
             "url": "https://armenpress.am/en/article/1268399",
             "date": "2026-12-15T13:21:00.000Z",
             "image": null
-          },
-          {
-            "title": "Central Bank does not rule out higher lending rates following continued policy rate increases",
-            "url": "https://armenpress.am/en/article/1268396",
-            "date": "2026-12-15T13:10:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/b6pzJ7OeXFH3wxjyKzqzds6dSmrTijcL5iEY0KRp.webp"
-          },
-          {
-            "title": "Central Bank may halt policy rate increases if inflation slows, expectations stabilize",
-            "url": "https://armenpress.am/en/article/1268386",
-            "date": "2026-12-15T11:35:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/gUa9yhk5NkBKQV55vfGUhni5JxQum3TIolZRmZ49.webp"
           }
         ]
       },
@@ -4191,6 +4191,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Արամ Վարդևանյանն ու ԱՄԷ դեսպանը քննարկել են տնտեսական համագործակցությանը և տարածաշրջանային խաղաղությանը վերաբերող հարցեր",
+            "url": "https://armenpress.am/hy/article/1268508",
+            "date": "2026-12-16T13:14:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/dRdg3ZynOt7NxrQeSw0FCPYxhZBoBFGrLtUjT5hX.webp"
+          },
+          {
             "title": "Պլանավորվում են Հունաստանի վարչապետ Կիրիակոս Միցոտակիսի և նախագահ Կոնստանտինոս Տասուլասի այցերը Հայաստան",
             "url": "https://armenpress.am/hy/article/1268504",
             "date": "2026-12-16T12:55:00.000Z",
@@ -4243,18 +4249,24 @@
             "url": "https://armenpress.am/hy/article/1268489",
             "date": "2026-12-16T10:57:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/16/MFalk7HeZBwdq56YSjw5sDmS9sVrxY2hsMgD23UK.webp"
-          },
-          {
-            "title": "ՀՀ ՊԵԿ նախագահը հանդիպել է Հայաստանի տարբեր բուհերի ուսանողների հետ",
-            "url": "https://armenpress.am/hy/article/1268488",
-            "date": "2026-12-16T10:53:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/16/nl9SKOCueTct1oIVrlJRhwOETGPr8DYEsEP3UFlw.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "ՀՀ ԿԲ. թանկարժեք մետաղների գներ և փոխարժեքներ - 16/12/26",
+            "url": "https://armenpress.am/hy/article/1268507",
+            "date": "2026-12-16T13:09:36.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/uVCRR3aoMNkrvj8NiJKhVGJTCtDDUnLjSvGGWkMs.webp"
+          },
+          {
+            "title": "Ասիական ինդեքսներ - 16/12/26",
+            "url": "https://armenpress.am/hy/article/1268506",
+            "date": "2026-12-16T13:08:24.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/1fNpScgxqo818j3zyjjvgTh9yVhfmjd6mgY5yJz7.webp"
+          },
           {
             "title": "Մեկնարկել է ԿԷՑ ծրագրի ռազմավարական բաղադրիչներից մեկի՝ Այրումի ԲԼՀՀ փոխակերպիչ կայանի կառուցման փուլը",
             "url": "https://armenpress.am/hy/article/1268502",
@@ -4302,24 +4314,24 @@
             "url": "https://armenpress.am/hy/article/1268399",
             "date": "2026-12-15T13:17:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/pV578TuIkfi6XZHXzNOJJXhc0lJqnRzUSw8isrPr.webp"
-          },
-          {
-            "title": "ԿԲ-ն չի բացառում, որ քաղաքականության տոկոսադրույքի կանոնավոր բարձրացումը կարող է հանգեցնել վարկերի տոկոսադրույքների աճին",
-            "url": "https://armenpress.am/hy/article/1268396",
-            "date": "2026-12-15T12:48:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/b6pzJ7OeXFH3wxjyKzqzds6dSmrTijcL5iEY0KRp.webp"
-          },
-          {
-            "title": "ԿԲ-ն քաղաքականության տոկոսադրույքը չի բարձրացնի, երբ մի քանի ցուցանիշներ փոխեն իրենց վարքագիծը. Մարտին Գալստյան",
-            "url": "https://armenpress.am/hy/article/1268386",
-            "date": "2026-12-15T11:26:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/gUa9yhk5NkBKQV55vfGUhni5JxQum3TIolZRmZ49.webp"
           }
         ]
       },
       {
         "categoryKey": "world",
         "articles": [
+          {
+            "title": "ՄԱԿ-ը կարող է 2027 թվականը սկսել առանց նոր գլխավոր քարտուղարի, Մովսես Աբելյանը դիտարկվում է որպես ժամանակավոր ղեկավար. Bloomberg",
+            "url": "https://armenpress.am/hy/article/1268509",
+            "date": "2026-12-16T13:19:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/X5LA4w8fmhOUNXAt34vQ1PVpaRe9HncbHuzOM9jE.webp"
+          },
+          {
+            "title": "Հարավային Կորեան հաղորդել է ԿԺԴՀ-ի կողմից մի քանի բալիստիկ հրթիռի արձակման մասին",
+            "url": "https://armenpress.am/hy/article/1268505",
+            "date": "2026-12-16T13:05:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/RIH3aXKagf7GtLQo3ZUV8Rh6cWYZERBhiN3sDBSW.webp"
+          },
           {
             "title": "Բելառուսում մեկնարկել է Ռուսաստանի, ԱՄՆ-ի և Ուկրաինայի ներկայացուցիչների հանդիպումը",
             "url": "https://armenpress.am/hy/article/1268501",
@@ -4367,18 +4379,6 @@
             "url": "https://armenpress.am/hy/article/1268484",
             "date": "2026-12-16T10:15:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/16/R0S6sritGVExlruCEv0Y5jUf9JCFlLQU6dorKbLR.webp"
-          },
-          {
-            "title": "ԱՄՆ նախագահի բանագնացները ժամանել են Բելառուս՝ հետևելու Մոսկվայի և Կիևի միջև ռազմագերիների փոխանակմանը",
-            "url": "https://armenpress.am/hy/article/1268474",
-            "date": "2026-12-16T09:15:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/16/Lyar5ML3Nd4ihm03VzQR2kvczibMGfDENmrrIuHC.webp"
-          },
-          {
-            "title": "Կոնգոյում էբոլայից մահացությունը կրկին բարձրացել է՝ հասնելով 50%-ի",
-            "url": "https://armenpress.am/hy/article/1268470",
-            "date": "2026-12-16T08:58:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/16/3bxii1Epe1riO4VoMdbjPSehHlw8ulfmWl4Zrov5.webp"
           }
         ]
       },
@@ -4733,6 +4733,18 @@
         "categoryKey": "economy",
         "articles": [
           {
+            "title": "Центробанк Армении: Цены на драгоценные металлы и курсы валют - 16-12-26",
+            "url": "https://armenpress.am/ru/article/1268507",
+            "date": "2026-12-16T13:09:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/uVCRR3aoMNkrvj8NiJKhVGJTCtDDUnLjSvGGWkMs.webp"
+          },
+          {
+            "title": "Азиатские индексы - 16-12-26",
+            "url": "https://armenpress.am/ru/article/1268506",
+            "date": "2026-12-16T13:08:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/16/1fNpScgxqo818j3zyjjvgTh9yVhfmjd6mgY5yJz7.webp"
+          },
+          {
             "title": "Европейские индексы - 15-12-26",
             "url": "https://armenpress.am/ru/article/1268437",
             "date": "2026-12-16T05:41:00.000Z",
@@ -4779,18 +4791,6 @@
             "url": "https://armenpress.am/ru/article/1268337",
             "date": "2026-12-15T07:08:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/juuWsHCUC2SCv7W0cUP8sRrSnSgiAQ69RDyoDX98.webp"
-          },
-          {
-            "title": "Из Турции в Армению по железной дороге поступила партия цемента",
-            "url": "https://armenpress.am/ru/article/1268318",
-            "date": "2026-12-15T04:56:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/cqh6vQ9wijsbgqcq289FcwZ4RXixoEVzONaxPFck.webp"
-          },
-          {
-            "title": "Европейские индексы - 14-12-26",
-            "url": "https://armenpress.am/ru/article/1268323",
-            "date": "2026-12-15T04:43:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/hLufinUkwdJkIGi46Skhlhjo6TYloZ7znfcDzgkx.webp"
           }
         ]
       },
@@ -6897,6 +6897,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Nikol Pashinyan se reunió con Emmanuel Macron en Miami y abordaron TRIPP y el vínculo con Francia y la Unión Europea",
+          "url": "https://soyarmenio.com/pashinyan-macron-reunion-miami-tripp/",
+          "date": "2026-12-16T13:16:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-macron-miami-767x511.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "La Declaración de Miami presiona la reapertura de la frontera entre Armenia y Turquía tras tres décadas de bloqueo",
           "url": "https://soyarmenio.com/miami-reapertura-frontera-armenia-turquia-tripp/",
           "date": "2026-12-16T12:52:00.000Z",
@@ -6958,13 +6965,6 @@
           "date": "2026-12-15T19:13:07.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Seis-paises-TRIPP-768x512.jpg",
           "rubric": "monde"
-        },
-        {
-          "title": "Armenia eleva su ingreso nacional bruto per cápita al 94,1% del promedio mundial en 25 años",
-          "url": "https://soyarmenio.com/armenia-ingreso-nacional-bruto-per-capita-promedio/",
-          "date": "2026-12-15T17:05:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/erevan-768x1024.jpg",
-          "rubric": "economie"
         }
       ]
     },
@@ -6972,6 +6972,12 @@
       "categoryKey": "politica",
       "label": "Política",
       "articles": [
+        {
+          "title": "Nikol Pashinyan se reunió con Emmanuel Macron en Miami y abordaron TRIPP y el vínculo con Francia y la Unión Europea",
+          "url": "https://soyarmenio.com/pashinyan-macron-reunion-miami-tripp/",
+          "date": "2026-12-16T13:16:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-macron-miami-767x511.jpg"
+        },
         {
           "title": "La Declaración de Miami presiona la reapertura de la frontera entre Armenia y Turquía tras tres décadas de bloqueo",
           "url": "https://soyarmenio.com/miami-reapertura-frontera-armenia-turquia-tripp/",
@@ -7025,12 +7031,6 @@
           "url": "https://soyarmenio.com/seis-paises-firman-florida-declaracion-tripp/",
           "date": "2026-12-15T19:13:07.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Seis-paises-TRIPP-768x512.jpg"
-        },
-        {
-          "title": "Pashinyan destaca el salto de Armenia en el G20 de Miami y vincula el hito con la paz y la reforma constitucional",
-          "url": "https://soyarmenio.com/pashinyan-armenia-g20-miami-agenda-paz/",
-          "date": "2026-12-15T13:45:09.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-armenia-g20-767x510.jpg"
         }
       ]
     },
@@ -9569,6 +9569,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "TRIPP-ի հռչակագիրն ու Կենտրոնական Ասիայի երկրները",
+            "url": "https://civilnet.am/hy/news/1016017",
+            "date": "2026-12-16T13:09:39.000Z",
+            "image": "https://img.youtube.com/vi/OSXcywJEVBk/maxresdefault.jpg"
+          },
+          {
             "title": "Խաղի կանոնները փոխե՞լ, թե՞ ոչ",
             "url": "https://civilnet.am/hy/news/1016015",
             "date": "2026-12-16T12:14:10.000Z",
@@ -9621,12 +9627,6 @@
             "url": "https://civilnet.am/hy/news/1015982",
             "date": "2026-12-15T10:23:30.000Z",
             "image": "https://civilnet.am/storage/media/26/12/15/9kKIxFFZ81d5XWOT.webp"
-          },
-          {
-            "title": "TRIPP-ը մեծ դեր կխաղա համաշխարհային մատակարարման շղթաների ճգնաժամի հաղթահարման գործում․ Փաշինյանը՝ G20-ում",
-            "url": "https://civilnet.am/hy/news/1015978",
-            "date": "2026-12-14T19:40:30.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/14/NJhN0JJxDL1HOwWi.webp"
           }
         ]
       },
@@ -10465,6 +10465,12 @@
             "image": "https://news.am/storage/media/26/12/16/fyyXGZYrFVh5njvN.webp"
           },
           {
+            "title": "Kremlin spox says they haven’t seen Zelenskyy’s statement on resigning if hostilities cease",
+            "url": "https://news.am/en/news/1081715",
+            "date": "2026-12-16T10:50:00.000Z",
+            "image": "https://news.am/storage/media/26/06/05/g3E4PxvPpu4lAyoq.webp"
+          },
+          {
             "title": "International media continue covering Armenia PM’s social media activeness during G20 summit",
             "url": "https://news.am/en/news/1081707",
             "date": "2026-12-16T10:13:00.000Z",
@@ -10505,12 +10511,6 @@
             "url": "https://news.am/en/news/1081572",
             "date": "2026-12-15T17:16:00.000Z",
             "image": "https://news.am/storage/media/26/12/15/NAiuzgeAMCVN3WVp.webp"
-          },
-          {
-            "title": "PM Pashinyan on TRIPP: Armenia has become founding member of international project of this scale for the first time",
-            "url": "https://news.am/en/news/1081570",
-            "date": "2026-12-15T17:09:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/G0kxFAkyaPCSSYJK.webp"
           }
         ]
       },
@@ -11115,7 +11115,7 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
-            "title": "Թրամփն առաջ է մղում Հայաստանով անցնող TRIPP նախագիծը, մինչ համաշխարհային կարգը ճաքեր է տալիս․ The New Yorker",
+            "title": "Մինչ աշխարհակարգը փլուզվում է, Թրամփը Հայաստանի միջոցով առաջ է մղում TRIPP-ը․ The New Yorker",
             "url": "https://news.am/hy/news/1081748",
             "date": "2026-12-16T12:55:30.000Z",
             "image": "https://news.am/storage/media/26/12/16/C4HFFoPjVIzdr4nF.webp"
@@ -11313,10 +11313,28 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Իսկ ի՞նչ եք նվիրելու ինքներդ Ձեզ այս Ամանորին",
+            "url": "https://news.am/hy/news/1081761",
+            "date": "2026-12-16T13:21:54.000Z",
+            "image": "https://news.am/storage/media/26/12/16/WVy0HpDH4ZrD7d7V.webp"
+          },
+          {
+            "title": "«35 տարի ձեր մասին»․ Սերգեյ Առաքելյանը՝ IDBank-ի թվային վերափոխման ճանապարհի մասին",
+            "url": "https://news.am/hy/news/1081760",
+            "date": "2026-12-16T13:19:34.000Z",
+            "image": "https://news.am/storage/media/26/12/16/1OhzePFYlJtVJdXP.webp"
+          },
+          {
             "title": "Վերջին 10 տարիներին ամենաշատ ցորենն ենք ստացել. այս տարի միակն է, որ 200 հազար տոննայի շեմը հաղթահարել ենք. Պապոյան",
             "url": "https://news.am/hy/news/1081754",
             "date": "2026-12-16T13:00:00.000Z",
             "image": "https://news.am/storage/media/26/12/16/FqNmPQaq3j8g6Qu6.webp"
+          },
+          {
+            "title": "Դեկտեմբերի 10-ի դրությամբ «ՀԷՑ»-ի նոր բաժանորդների հայտերի թիվը հասել է 18 134-ի․ Ռոմանոս Պետրոսյան",
+            "url": "https://news.am/hy/news/1081749",
+            "date": "2026-12-16T12:56:20.000Z",
+            "image": "https://news.am/storage/media/26/12/16/cunW3Kft6t9IhC5W.webp"
           },
           {
             "title": "«Չվերթների դինամիկան աճում է». Արամ Վարդևանյանն ընդունել է ՀՀ-ում ԱՄԷ դեսպանին",
@@ -11353,24 +11371,6 @@
             "url": "https://news.am/hy/news/1081644",
             "date": "2026-12-16T08:05:00.000Z",
             "image": "https://news.am/storage/media/26/12/16/8B8Q13FzApUQOa9A.webp"
-          },
-          {
-            "title": "ԹՐԻՓՓ-ը Միջին միջանցքի ընդամենը մի բաղադրիչն է, որով ԱՄՆ-ն հետապնդում է 3 կարևոր ռազմավարական նպատակ. միջազգայնագետ",
-            "url": "https://news.am/hy/news/1081682",
-            "date": "2026-12-16T07:53:00.000Z",
-            "image": "https://news.am/storage/media/26/12/16/Q3Z1cj4uvAWIKkkq.webp"
-          },
-          {
-            "title": "ՀԷՑ ժամանակավոր կառավարիչ Ռոմանոս Պետրոսյանի մամուլի ասուլիսը",
-            "url": "https://news.am/hy/news/1081681",
-            "date": "2026-12-16T07:45:44.000Z",
-            "image": "https://i.ytimg.com/vi/7HgdUpATbgg/hqdefault.jpg?v=6b2241aa"
-          },
-          {
-            "title": "ՊԵԿ–ի մշակութային վերափոխումը շարունակական գործընթաց է. ՊԵԿ նախագահ",
-            "url": "https://news.am/hy/news/1081675",
-            "date": "2026-12-16T07:42:00.000Z",
-            "image": "https://news.am/storage/media/26/12/16/ctaKJ6q0xGrOtIRo.webp"
           }
         ]
       },
@@ -11783,6 +11783,12 @@
             "image": "https://news.am/storage/media/26/12/16/C4HFFoPjVIzdr4nF.webp"
           },
           {
+            "title": "Зампредседателя НС Армении и посол ОАЭ обсудили повестку экономического сотрудничества",
+            "url": "https://news.am/ru/news/1081751",
+            "date": "2026-12-16T12:53:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/UMcaavPlOx2gV3lA.webp"
+          },
+          {
             "title": "Марокко назначило посла в Израиле через шесть лет после возобновления дипотношений",
             "url": "https://news.am/ru/news/1081637",
             "date": "2026-12-16T12:25:00.000Z",
@@ -11829,12 +11835,6 @@
             "url": "https://news.am/ru/news/1081707",
             "date": "2026-12-16T10:13:57.000Z",
             "image": "https://news.am/storage/media/26/12/16/RODFIPZdRb4csiVl.webp"
-          },
-          {
-            "title": "Европарламент поддержал отмену запрета на продажу новых бензиновых и дизельных автомобилей с 2035 года",
-            "url": "https://news.am/ru/news/1081645",
-            "date": "2026-12-16T10:01:00.000Z",
-            "image": "https://news.am/storage/media/26/09/22/tYd74o9BFcATGl5N.webp"
           }
         ]
       },
@@ -11975,10 +11975,22 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Министр экономики Армении: Мы собрали самый большой за последние 10 лет урожай пшеницы",
+            "url": "https://news.am/ru/news/1081754",
+            "date": "2026-12-16T13:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/FqNmPQaq3j8g6Qu6.webp"
+          },
+          {
             "title": "Чиновник: Количество заявок на подключение новых абонентов «Элсетей Армении» по состоянию на 10 декабря достигло 18134",
             "url": "https://news.am/ru/news/1081749",
             "date": "2026-12-16T12:56:20.000Z",
             "image": "https://news.am/storage/media/26/12/16/cunW3Kft6t9IhC5W.webp"
+          },
+          {
+            "title": "Зампредседателя НС Армении и посол ОАЭ обсудили повестку экономического сотрудничества",
+            "url": "https://news.am/ru/news/1081751",
+            "date": "2026-12-16T12:53:00.000Z",
+            "image": "https://news.am/storage/media/26/12/16/UMcaavPlOx2gV3lA.webp"
           },
           {
             "title": "Заверение: Кредитная нагрузка компании «Электрические сети Армении» сократилась примерно с 400 до 340 миллионов долларов",
@@ -12021,18 +12033,6 @@
             "url": "https://news.am/ru/news/1081663",
             "date": "2026-12-16T07:08:54.000Z",
             "image": "https://news.am/storage/media/26/12/16/EFvZVXbUdiOEVwIi.webp"
-          },
-          {
-            "title": "При приватизации Таширской швейной фабрики выявлены нарушения — прокуратура",
-            "url": "https://news.am/ru/news/1081658",
-            "date": "2026-12-16T06:37:00.000Z",
-            "image": "https://news.am/storage/media/26/12/16/Qyp9xSiU3LeXdYsD.webp"
-          },
-          {
-            "title": "«Жоговурд»: Турецкий цемент доставили в Армению по железной дороге - кто выигрывает от новых торговых отношений?",
-            "url": "https://news.am/ru/news/1081628",
-            "date": "2026-12-16T04:56:00.000Z",
-            "image": "https://news.am/storage/media/26/12/16/GZoZBX7BK3xRmoNP.webp"
           }
         ]
       },
@@ -12239,13 +12239,13 @@
         "label": "Происшествия",
         "articles": [
           {
-            "title": "В детсаду № 49 в Ереване воспитательница применяла физическое насилие в отношении малышей: ее и директора уволили - возбуждено уголовное дело",
+            "title": "В детсаду № 49 в Ереване воспитательница применяла физическое насилие в отношении малышей: ее и директора уволили, возбуждено уголовное дело",
             "url": "https://news.am/ru/news/1081747",
             "date": "2026-12-16T12:39:00.000Z",
             "image": "https://news.am/storage/media/26/12/16/ceeU8mOVPKW3vXwb.webp"
           },
           {
-            "title": "СК Армении: По факту возгорания \"BMW\" в центре Еревана возбуждено уголовное дело по признакам убийства",
+            "title": "СК Армении: По факту возгорания «BMW» в центре Еревана возбуждено уголовное дело по признакам убийства",
             "url": "https://news.am/ru/news/1081745",
             "date": "2026-12-16T12:33:00.000Z",
             "image": "https://news.am/storage/media/26/12/16/qFgDJHVhE19tfhv4.webp"
