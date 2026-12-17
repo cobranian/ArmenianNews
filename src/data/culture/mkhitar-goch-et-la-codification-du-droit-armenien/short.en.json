@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Mkhitar Gosh · 12th century",
+      "title": "Against Death",
+      "text": "In the 12th century, Mkhitar Gosh advocated replacing the death penalty with penalties preserving human life.",
+      "spoken": "In the 12th century, Mkhitar Gosh already wanted to replace the death penalty.",
+      "big": false
+    },
+    {
+      "eyebrow": "Education",
+      "title": "Twice a Vardapet",
+      "text": "Already a vardapet, he concealed his title in Cilicia to study anew and receive the rank a second time.",
+      "spoken": "Already a vardapet, he hid his title in Cilicia to earn it a second time.",
+      "big": false
+    },
+    {
+      "eyebrow": "Tavush",
+      "title": "Goshavank",
+      "text": "After an earthquake destroyed Getik, he founded Nor-Getik, renamed Goshavank after his sparse beard.",
+      "spoken": "After an earthquake, he built Goshavank to educate the elite of his era.",
+      "big": false
+    },
+    {
+      "eyebrow": "The Book of Law",
+      "title": "1184",
+      "text": "In 1184, he began drafting the Datastanagirk to provide Armenians with a structured legal corpus.",
+      "spoken": "In 1184, he began drafting the first Armenian law code.",
+      "big": true
+    },
+    {
+      "eyebrow": "Literature",
+      "title": "190",
+      "text": "Gosh also authored 190 fables inspired by Aesop, inaugurating inventive prose in the Armenian language.",
+      "spoken": "A prolific author, he wrote 190 fables, pioneering inventive prose.",
+      "big": true
+    },
+    {
+      "eyebrow": "Poland · 1519",
+      "title": "Royal Law",
+      "text": "In 1519, King Sigismund allowed Poland's Armenians to be governed under Gosh's code until 1772.",
+      "spoken": "In 1519, Poland allowed its Armenians to be judged under his code.",
+      "big": false
+    },
+    {
+      "eyebrow": "Legacy",
+      "title": "State Honor",
+      "text": "Today, a high state award bears his name in Armenia to honor jurists and diplomats.",
+      "spoken": "Armenia now awards a state medal in his honor.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Mkhitar Gosh",
+  "ytTitle": "Mkhitar Gosh: The Thinker Who Codified Medieval Armenian Law",
+  "ytLead": "In the 12th century, Mkhitar Gosh compiled the first major Armenian law code, blending customary law and humanism. His legal corpus served as a benchmark in Armenia and within the Polish diaspora until the 18th century.",
+  "sourceHash": "31eb851bb1caa7087a1b5bd4e026a292a6f0ecb3532132d3752ffcb957a1af6b",
+  "model": "gemini-flash-latest"
+}
