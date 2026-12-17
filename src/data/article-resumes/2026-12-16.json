@@ -1259,6 +1259,8 @@
     "lastCallAt": "2026-12-16T14:31:12.825Z"
   },
   "https://armenpress.am/es/article/1268503": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/es/article/1268503",
     "lang": "es",
     "source": "armenpress",
@@ -1266,8 +1268,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/E9qMlIptoo8X3QQoMK1DROjbOKlYODL9IBIudG18.webp",
     "rubric": "armenie",
     "date": "2026-12-16T14:03:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "f4dfc17a02bb",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/es/article/1268524": {
     "attempts": 1,
@@ -2376,6 +2379,8 @@
     "lastCallAt": "2026-12-16T13:30:57.101Z"
   },
   "https://armenpress.am/hy/article/1268510": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1268510",
     "lang": "hy",
     "source": "armenpress",
@@ -2383,8 +2388,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/E5VIQ7O1Fs3VHhMWBlKGicEfK9bzz1o6YelzjBqT.webp",
     "rubric": "monde",
     "date": "2026-12-16T13:25:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "9db5e62beb00",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/hy/article/1268511": {
     "url": "https://armenpress.am/hy/article/1268511",
@@ -2398,6 +2404,10 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1268512": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Մոլդովայի վարչապետ Վասիլե Տոֆանը դեկտեմբերի 16-ից սկսած կկատարի պաշտպանության նախարարի պաշտոնակատարի պարտականությունները, մինչդեռ նոր գերատեսչության ղեկավարը նշանակվի։ Գործադիր գործառույթները կկատարի պետքարտուղար Սերժիու Պլոպը։ Կառավարության խոսնակ Դումիտրու Չիորիչին տեղեկացրել է, որ նախարարի համար դեռ թեկնածու չի ընտրվել, մի քանի անուններ քննարկվում են։ Պաշտոնը թափուր է մնացել դեկտեմբերի 8-ին Անատոլի Նոսատի հրաժարականից հետո կոռուպցիայի մեղադրանքների կապակցությամբ։"
+    },
     "url": "https://armenpress.am/hy/article/1268512",
     "lang": "hy",
     "source": "armenpress",
@@ -2405,32 +2415,47 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/0K8nKOp0Uvaj8oSlvZyJlj6fI6t8fygqdzjENfXy.webp",
     "rubric": "monde",
     "date": "2026-12-16T13:35:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "a4fac7231604",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/hy/article/1268513": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԿԳՄՍ նախարար Ժաննա Անդրեասյանն ընդունել է H2O Racing ընկերության տնօրեն Ռայմոնդո դի Սան Ջերմանոյի գլխավորած պատվիրակությունը։ Կողմերը քննարկել են 2027 թվականին Սևանա լճում UIM F1H2O ջրամոտորային սպորտի աշխարհի առաջնության փուլերից մեկի անցկացման հնարավորությունը։ Նախարարը ընդգծել է, որ նոր սպորտային միջավայրերի ստեղծումը կառավարության քաղաքականության առանցքում է, հղելով 2024 թվականի սեպտեմբերին կազմակերպված «Tour of Armenia» հեծանվավազքի օրինակին։ Հյուրերը բարձր գնահատել են Սևանա լճի ներուժը և նշել, որ մրցաշարը կնպաստի Հայաստանի միջազգային ճանաչելիության բարձրացմանը, զբոսաշրջային հոսքերի ավելացմանը և տնտեսական ակտիվության խթանմանը։"
+    },
     "url": "https://armenpress.am/hy/article/1268513",
     "lang": "hy",
     "source": "armenpress",
     "title": "Ժաննա Անդրեասյանն ու Ռայմոնդո դի Սան Ջերմանոյը քննարկել են Սևանա լճում UIM F1H2O ջրամոտորային սպորտի աշխարհի առաջնության անցկացման հնարավորությունը",
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/6XCDjcnzBO7vwZeAG5dgvjeMWkZUjTqW806pNTGb.webp",
-    "rubric": "armenie",
+    "rubric": "sports",
     "date": "2026-12-16T13:37:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "0314489db73b",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/hy/article/1268514": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայաստանի կրթության, գիտության, մշակույթի և սպորտի նախարար Ժաննա Անդրեասյանը ընդունել է Ֆրանկոֆոնիայի խաղերի միջազգային կոմիտեի տնօրեն Վիվիեն Լյուբզանսկին և նրա գլխավորած պատվիրակությունը։ Կողմերը քննարկել են 2027 թվականին Հայաստանում կայանալիք 10-րդ միջազգային մարզամշակութային խաղերի նախապատրաստական աշխատանքների ընթացքը։ Լյուբզանսկին ծանոթացել է մարզական ենթակառուցվածքներին, այդ թվում՝ «Հրազդան» մարզադաշտում կատարվող աշխատանքներին։ Դեպի օրեր կկայանա խաղերի հետհաշվարկի մեկնարկի պաշտոնական արարողությունը, որտեղ կներկայացվի մասկոտը։"
+    },
     "url": "https://armenpress.am/hy/article/1268514",
     "lang": "hy",
     "source": "armenpress",
     "title": "Ժաննա Անդրեասյանն ու Վիվիեն Լյուբզանսկին քննարկել են Ֆրանկոֆոնիայի խաղերի նախապատրաստական աշխատանքների ընթացքը",
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/pdgor12qd7hl7nfnQ7jWgCYoV3OQRCDvktLCr56O.webp",
-    "rubric": "armenie",
+    "rubric": "culture",
     "date": "2026-12-16T13:50:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "988c129ee186",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/hy/article/1268515": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իսրայելի վարչապետ Գադի Այզենկոտը դատապարտել է Երուսաղեմում աջակողմյան ցուցարարների կողմից արաբ վարորդների թիրախավորումը՝ դրանք անվանում է «ծանր և ռասիստական միջադեպեր»։ Ynet-ի տվյալներով՝ ցուցարարները հարձակվել են մոտոցիկլավարի, տարեց կնոջ և ավտոբուսի վարորդի վրա, վթարներ և վնասվածքներ պատճառելով։ Ոստիկանությունը ջրցան մեքենայով է ցրել անկարգությունները, չորս անձ ձերբակալվել է ոստիկանների և քաղաքացիների վրա հարձակումի համար։ Այզենկոտը ասել է, որ իրադարձությունները «կարմիր գծի հատում են» և զրուցել է անվտանգության նախարար Յաիր Գոլանի հետ հարձակվողներին պատասխանատվություն գցնելու համար։"
+    },
     "url": "https://armenpress.am/hy/article/1268515",
     "lang": "hy",
     "source": "armenpress",
@@ -2438,8 +2463,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/kRBLO7en24BMhrZAADEF9fdkVRUZuLdeJukJ7Dl5.webp",
     "rubric": "monde",
     "date": "2026-12-16T13:51:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "17ac38302d71",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/hy/article/1268516": {
     "url": "https://armenpress.am/hy/article/1268516",
@@ -2491,6 +2517,10 @@
     "lastCallAt": "2026-12-16T14:31:12.825Z"
   },
   "https://armenpress.am/hy/article/1268521": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Թուրքիայի նախագահ Ռեջեփ Թայիփ Էրդողանը հայտարարել է, որ Թուրքիան սերտ խորհրդակցություններ է վարում Ռուսաստանի հետ C-400 զենիթահրթիռային համակարգերի վերաբերյալ։ Նա նշել է, որ գործընկերները կապի մեջ են նաև Ինդոնեզիայի հետ, իսկ գործընթացը պահանջում է մանրակրկիտ մոտեցում՝ հաշվի առնելով բոլոր մասնակիցների շահերը։ Էրդողանը հավելել է, որ խնդիրը բազմակողմանի է և այն կառավարվում է պատշաճ կերպով՝ համատեղման և փոխադարձ հարգանքի հիման վրա։"
+    },
     "url": "https://armenpress.am/hy/article/1268521",
     "lang": "hy",
     "source": "armenpress",
@@ -2498,10 +2528,15 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/xFF3zR5RRr96krkSiFbTTA7f0y6XSjSeerft0cCN.webp",
     "rubric": "monde",
     "date": "2026-12-16T14:30:00.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "824665edff47",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/hy/article/1268522": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՀՖՖ նախագահի թեկնածու Դենիս Ջորկաեֆը «Ֆեյսբուք»-ի իր էջում ներկայացրել է հայկական ֆուտբոլի հիմնական խնդիրները և զարգացման յոթակողմանի ծրագիրը։ Նա առանձնացրել է 14–19 տարեկանում երիտասարդների զարգացման ճանապարհի ընդհատումը, մարզերում պայմանների անհավասարությունը, մարզիչների կրթության խնդիրները և նոր դաշտերի շահագործումը։ Ջորկաեֆը նշել է, որ մարզական համալիրների մեծ մասը կենտրոնացված է Երևանում, իսկ Վանաձորում և Իջևանում 2029 թվականից հետո անհրաժեշտ են մշտապես գործող ակումբներ։ Ծրագիրը հիմնված է տաղանդների զարգացման ուղի, մասսայական ֆուտբոլ, ազգային հավաքականներ, պրոֆեսիոնալ ակումբներ, կանանց ֆուտբոլ, ենթակառուցվածք և ֆուտզալ ուղղությունների վրա, ապահովող ոլորտներն են կրթությունը և կառավարումը։ Մինչև 2031 թ. նպատակն է ավելի լավ խաղացողներ և վստահելի Ֆեդերացիա։"
+    },
     "url": "https://armenpress.am/hy/article/1268522",
     "lang": "hy",
     "source": "armenpress",
@@ -2509,19 +2544,25 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/14/XpqSN86nd8P7SizbVup78kSPkh9llw1W6D1WxRTA.webp",
     "rubric": "sports",
     "date": "2026-12-16T14:38:00.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "72e39df27489",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/hy/article/1268523": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայաստանի պետական սիմֆոնիկ նվագախումբը դեկտեմբերի 18-ից 20-ը կհանդես գա Աբու Դաբիի Etihad Arena-ի բեմում Disney+ In Concert նախագծի շրջանակում։ Դիրիժոր Քրիստիան Շումանի ղեկավարությամբ նվագախումբը կկատարի ֆիլմերի սաունդտրեքները Live to Picture ձևաչափով մեծ էկրանին ցուցադրվող ֆիլմերին զուգահեռ։ Ծրագիրը ներառում է «Էնկանտո», «Սառցե սիրտը», «Տանը մենակ 2» և «Առյուծ արքան» ֆիլմերի երաժշտական կատարումները։ Տնօրեն Սարգիս Բալբաբյանը նշեց, որ սա տարվա միջազգային հյուրախաղերի ավարտն է և նվագախումբը արդեն սպասված հյուր է Մերձավոր Արևելքում։"
+    },
     "url": "https://armenpress.am/hy/article/1268523",
     "lang": "hy",
     "source": "armenpress",
     "title": "Տարեվերջյան հյուրախաղեր դեպի Աբու Դաբի. Հայաստանի պետական սիմֆոնիկ նվագախումբը կմասնակցի Disney+ In Concert նախագծին",
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/BqEXIzXhHwGMlt5Oip7hui8lbH3ZL08t6eHOwOId.webp",
-    "rubric": "armenie",
+    "rubric": "culture",
     "date": "2026-12-16T14:45:00.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "5a773070b0e6",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/hy/article/1268524": {
     "attempts": 1,
@@ -3351,6 +3392,10 @@
     "lastCallAt": "2026-12-16T13:07:10.779Z"
   },
   "https://armenpress.am/ru/article/1268504": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В следующем году в Армению приедут премьер-министр Греции Кириакос Мицотакис и президент Константинос Тасулас. Об этом сообщили в пресс-службе армянского посольства в Греции по итогам встречи посла Тиграна Мкртчяна с главой протокола МИД Греции Димитриосом Зевелакисом. Стороны обсудили достижения в двусторонних отношениях за пять лет и высокоуровневые визиты. В сентябре в Нью-Йорке Мицотакис принял приглашение Никол Пашиняна на официальный визит."
+    },
     "url": "https://armenpress.am/ru/article/1268504",
     "lang": "ru",
     "source": "armenpress",
@@ -3358,8 +3403,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/y16GX5qWP4KofUcfNYNc9IHjP63XfxqjtUqAAfP3.webp",
     "rubric": "armenie",
     "date": "2026-12-16T13:52:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "8db330702dfc",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/ru/article/1268506": {
     "url": "https://armenpress.am/ru/article/1268506",
@@ -3433,6 +3479,10 @@
     "lastCallAt": "2026-12-16T14:31:12.825Z"
   },
   "https://armenpress.am/ru/article/1268520": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Инициатива болельщиков «Первый армянский фронт» (FAF) организует шествие 21 декабря в день выборов президента ФФА. Марш стартует в 11:00 от памятника Вардану Мамиконяну, сбор участников запланирован на 10:30. Выборы главы Федерации футбола Армении пройдут в 12:00 в офисе ФФА. На пост претендуют бывший нападающий сборной Геворг Казарян и бывший советник президента ФФА Денис Джоркаефф."
+    },
     "url": "https://armenpress.am/ru/article/1268520",
     "lang": "ru",
     "source": "armenpress",
@@ -3440,8 +3490,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/16/tSXOml8sLQAwG0Oo0MW3pRVeY6gKhPK0c95l8WJN.webp",
     "rubric": "armenie",
     "date": "2026-12-16T14:24:00.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "fdcfa67edda3",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://armenpress.am/ru/article/1268524": {
     "attempts": 1,
@@ -3648,15 +3699,16 @@
     "checkedAt": "2026-12-17T01:36:14.297Z"
   },
   "https://asbarez.am/archives/514603": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514603",
     "lang": "hy",
     "source": "asbarez",
     "title": "«Մեզ Միաւորել Է Հայաստանի Գլխին Կախուած Գոյութենական Սպառնալիքը». Ընդդիմութեան Հաւաքը Մարզահամերգային Համալիրին Մէջ",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16151232/Screen-Shot-2026-12-16-at-11.50.13-AM.png",
     "rubric": "armenie",
-    "date": "2026-12-16T23:13:48.000Z",
-    "checkedAt": "2026-12-16T23:30:12.078Z",
-    "stub": true
+    "date": "2026-12-16T23:52:59.000Z",
+    "checkedAt": "2026-12-17T02:30:33.876Z"
   },
   "https://asbarez.am/archives/514616": {
     "url": "https://asbarez.am/archives/514616",
@@ -3692,7 +3744,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/514633": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/514633",
     "lang": "hy",
@@ -3701,7 +3753,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16153732/1217Dink1.jpg",
     "rubric": "armenie",
     "date": "2026-12-16T23:56:19.000Z",
-    "checkedAt": "2026-12-17T01:36:14.297Z"
+    "checkedAt": "2026-12-17T02:30:33.876Z"
   },
   "https://asbarez.am/archives/514636": {
     "url": "https://asbarez.am/archives/514636",
@@ -3715,6 +3767,8 @@
     "stub": true
   },
   "https://asbarez.am/archives/514641": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514641",
     "lang": "hy",
     "source": "asbarez",
@@ -3722,10 +3776,11 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16154110/1217Mayda.png",
     "rubric": "armenie",
     "date": "2026-12-16T23:42:15.000Z",
-    "checkedAt": "2026-12-17T00:30:27.125Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z"
   },
   "https://asbarez.am/archives/514645": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514645",
     "lang": "hy",
     "source": "asbarez",
@@ -3733,8 +3788,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16154314/1217Macron.jpg",
     "rubric": "armenie",
     "date": "2026-12-16T23:43:31.000Z",
-    "checkedAt": "2026-12-17T00:30:27.125Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z"
   },
   "https://asbarez.com/anca-crecenta-valley-holds-annual-christmas-reception/": {
     "attempts": 1,
@@ -4781,6 +4835,8 @@
     "lastCallAt": "2026-12-16T14:31:12.825Z"
   },
   "https://hy.armradio.am/archives/777268": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/777268",
     "lang": "hy",
     "source": "armradio",
@@ -4788,10 +4844,15 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2023/08/mak-768x448-1.jpeg",
     "rubric": "societe",
     "date": "2026-12-16T14:11:26.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "f3385fcceb3d",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://hy.armradio.am/archives/777272": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ռուսաստանը դեկտեմբերի 15-ից մայիսի 1-ը մինչև ժամանակավոր արգելք է դրել հեղուկ գազի արտահանման վրա միջնորդ-արտահանողներին։ Տնտեսագետ Սոս Խաչիկյանը նշում է, որ արգելքը կանխատեսելի էր ռուս-ուկրաինական պատերազմի և ենթակառուցվածքների խնդիրների պատճառով՝ ներքին շուկայի կայունության համար։ Նա հավանում է, որ այս փուլում մեծ բացասական ազդեցություն Հայաստանի տնտեսության վրա չունի, քանի որ շուկան դիվերսիֆիկացված է՝ մատակարարման աղբյուրներ Իրանն ու Իրաքն են։ Փորձագետ Արմեն Պետրոսյանը չբացառում է, որ Իրանը կարող է բարձրացնել գները կամ ներդնել սահմանափակումներ։ ՄԱԿ-ի տվյալներով, 2025 թվականին Հայաստանը Ռուսաստանից է ներմուծել 178 500 տոննա հեղուկ գազ, Իրանից ու Իրաքից՝ չնչին։ Խաչիկյանը հիշեցնում է Վրաստանի տարանցման հարկի մասին, որը կարող է ազդել գների վրա։"
+    },
     "url": "https://hy.armradio.am/archives/777272",
     "lang": "hy",
     "source": "armradio",
@@ -4799,10 +4860,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2025/07/Hexuk-gaz.jpg",
     "rubric": "economie",
     "date": "2026-12-16T13:47:00.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "e35e9bdbbe57",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://hy.armradio.am/archives/777274": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/777274",
     "lang": "hy",
     "source": "armradio",
@@ -4810,10 +4874,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/72473_b-1-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-16T13:43:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "640057da3da7",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://hy.armradio.am/archives/777276": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/777276",
     "lang": "hy",
     "source": "armradio",
@@ -4821,8 +4888,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6606.jpeg",
     "rubric": "societe",
     "date": "2026-12-16T14:39:26.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "1cb793bfc4c0",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://hy.armradio.am/archives/777292": {
     "attempts": 2,
@@ -5126,15 +5194,20 @@
     "lastCallAt": "2026-12-16T19:31:22.811Z"
   },
   "https://med.news.am/hy/news/43395": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Առողջության համընդհանուր ապահովագրության համակարգում համավճարների կիրառման մեխանիզմը քաղաքացիների դժգոհություն է առաջացնում։ Նեղ մասնագետների խորհրդատվության համար որոշ բուժհաստատություններ լրացուցիչ վճար են պահանջում, իսկ սոցիալապես խոցելի խմբերի համար արտոնություններ չեն նախատեսված։ Հիմնադրամը արձանագրում է համավճարից ավելի գումար գանձելու դեպքեր և հորդորում ստուգել վճարումների մուտքագրումը։ Մի քանի աշխատավայրում գրանցված անձանց ավել վճարված ապահովագրավճարների վերադարձի գործընթացում խնդիրներ կան, որոնք տեխնիկական լուծումների ներդրմամբ կլուծվեն ամենամսյա պարբերականությամբ։"
+    },
     "url": "https://med.news.am/hy/news/43395",
     "lang": "hy",
     "source": "newsam",
-    "title": "Նույն ծառայությունը՝ տարբեր գներով․ քաղաքացիները դժգոհ են համավճարի կիրառումից",
+    "title": "Առողջության ապահովագրության համակարգում համավճարների ազատ կիրառումը խառնաշփոթ է առաջացնում․ փորձագետ",
     "image": "https://img.youtube.com/vi/hLpczzfu_ls/maxresdefault.jpg",
     "rubric": "societe",
     "date": "2026-12-16T14:18:48.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "8ae75b3ffc86",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://med.news.am/ru/news/43385": {
     "attempts": 1,
@@ -5482,6 +5555,10 @@
     "stub": true
   },
   "https://news.am/en/news/1081755": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Prime Minister Nikol Pashinyan attended the G20 summit in Florida at the invitation of US President Donald Trump, according to Ukrainian UNN news agency. Armenia is not a G20 member; the invitation related to Washington's efforts to promote the TRIPP transport project linking Azerbaijan and Nakhchivan through Armenia to Turkey. The US administration invited representatives of 16 non-member countries, including Armenia, Azerbaijan, Kazakhstan, and Uzbekistan. Ukrainian President Volodymyr Zelenskyy did not receive an invitation, a decision attributed to the US administration rather than G20 rules."
+    },
     "url": "https://news.am/en/news/1081755",
     "lang": "en",
     "source": "newsam",
@@ -5489,8 +5566,9 @@
     "image": "https://news.am/storage/media/26/09/23/Lvi5LQDsJ8RubEF1.webp",
     "rubric": "politique",
     "date": "2026-12-16T13:36:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "0024314e384b",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://news.am/en/news/1081771": {
     "attempts": 1,
@@ -6482,15 +6560,20 @@
     "lastCallAt": "2026-12-16T14:31:12.825Z"
   },
   "https://news.am/hy/news/1081759": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ֆրանսիայի վարչապետ Սեբաստիեն Լըկոռնյուի կառավարությունը 2027 թվականի սոցիալական ապահովության բյուջեի կապակցությամբ խորհրդարանում չեղարկեց երկու անվստահության միջնորդությունները։ Առաջին միջնորդությանը կողմ է քվեարկել 145 պատգամավոր, երկրորդին՝ 169, մինչդեռ կառավարության հրաժարականի համար անհրաժեշտ էր 288 ձայն։ Միջնորդությունները ներկայացրել էին ձախակողմյան ուժերը և սոցիալիստները, իսկ աջակողմյան «Ազգային միավորում» կուսակցությունը հրաժարվել է դրանք աջակցելուց։ Լըկոռնյուի նախկինում կիրառել էր Սահմանադրության 49.3-րդ հոդվածը՝ բյուջեն ընդունելու առանց քվեարկության։"
+    },
     "url": "https://news.am/hy/news/1081759",
     "lang": "hy",
     "source": "newsam",
     "title": "Ֆրանսիայի բյուջեի շուրջ վեճերի ֆոնին Լըկոռնյուի կառավարությունը հաղթահարել է անվստահության նոր քվեարկությունները",
     "image": "https://news.am/storage/media/26/12/03/bXUSLZuxJJCIJKcy.webp",
-    "rubric": "politique",
+    "rubric": "economie",
     "date": "2026-12-16T14:50:00.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "775eb451e47d",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://news.am/hy/news/1081760": {
     "url": "https://news.am/hy/news/1081760",
@@ -6521,6 +6604,8 @@
     "geminiAt": "2026-12-16T13:30:57.101Z"
   },
   "https://news.am/hy/news/1081766": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://news.am/hy/news/1081766",
     "lang": "hy",
     "source": "newsam",
@@ -6528,8 +6613,7 @@
     "image": "https://i.ytimg.com/vi/lPh0ZSJwftc/maxresdefault.jpg",
     "rubric": "economie",
     "date": "2026-12-16T13:33:41.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z"
   },
   "https://news.am/hy/news/1081767": {
     "attempts": 1,
@@ -6564,6 +6648,10 @@
     "lastCallAt": "2026-12-16T14:31:12.825Z"
   },
   "https://news.am/hy/news/1081771": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ադրբեջանի բնակչության թիվը 2026 թվականի նոյեմբերի 1-ի դրությամբ կազմել է 10 միլիոն 285 հազար 489, հաղորդում է ԱՊԱ-ն։ Տարեցկզբից բնակչությունը ավելացել է 23 հազար 138-ով կամ 0,2%-ով։ Բնակչության 54,3%-ն ապրում է քաղաքներում, իսկ 45,7%-ը՝ գյուղական բնակավայրերում։ Տղամարդիկ կազմում են 49,8%-ը, կանայք՝ 50,2%-ը։"
+    },
     "url": "https://news.am/hy/news/1081771",
     "lang": "hy",
     "source": "newsam",
@@ -6571,10 +6659,15 @@
     "image": "https://news.am/storage/media/26/12/16/xBJt0WTvz1gjvHuF.webp",
     "rubric": "societe",
     "date": "2026-12-16T13:51:12.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "6446bfa945fa",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://news.am/hy/news/1081773": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբերի 16-ին ժամը 12:10-ի սահմաններում Երևան-Մեղրի Մ2 ավտոճանապարհի 27-րդ կմ հատվածում «Hyundai Santa» ավտոմեքենան դուրս է եկել երթևեկելի գոտուց, կոտրել բետոնե սյունը, մի քանի անգամ պտույտ է շրջվել, բախվել փայտե էլեկտրասյունը և հայտնվել դաշտում։ Վթարի հետևանքով երեք անձ վիրավոր են դարձել, որոնցին առաջինը օգնությունը են տվել քաղաքացիները, ապա՝ փրկարարները և Արտաշատի շտապօգնության բժիշկները։ Երկու վիրավոր տեղափոխվել են «Արտաշատ» բժշկական կենտրոն, մեկին՝ Երևանի մասնագիտացված հիվանդանոցներից մեկը։ Դեպքի մասին քննչական վարչությունում քրեական վարույթ է հարուցվել։"
+    },
     "url": "https://news.am/hy/news/1081773",
     "lang": "hy",
     "source": "newsam",
@@ -6582,8 +6675,9 @@
     "image": "https://news.am/storage/media/26/12/16/yPQD6yUtxO76W3oJ.webp",
     "rubric": "societe",
     "date": "2026-12-16T13:48:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "7d619c27bf93",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://news.am/hy/news/1081774": {
     "attempts": 1,
@@ -7792,15 +7886,20 @@
     "lastCallAt": "2026-12-16T14:31:12.825Z"
   },
   "https://news.am/ru/news/1081759": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Правительство премьер-министра Франции Себастьяна Лекорню пережило два голосования о недоверии в парламенте по поводу бюджета социального обеспечения на 2027 год. Первую резолюцию поддержали 145 депутатов, вторую — 169, что меньше необходимых 288 голосов для отставки кабинета. Резолюции выдвинули левые партии и социалисты после применения Лекорню статьи 49.3 Конституции. Партия «Национальное объединение» Марин Ле Пен отказалась голосовать за недоверие, обеспечив сохранение правительства."
+    },
     "url": "https://news.am/ru/news/1081759",
     "lang": "ru",
     "source": "newsam",
     "title": "Правительство Лекорню пережило новые голосования о недоверии на фоне споров о бюджете Франции",
     "image": "https://news.am/storage/media/26/12/03/bXUSLZuxJJCIJKcy.webp",
-    "rubric": "politique",
+    "rubric": "economie",
     "date": "2026-12-16T14:50:00.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "2effda72f185",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://news.am/ru/news/1081767": {
     "attempts": 1,
@@ -7835,6 +7934,10 @@
     "lastCallAt": "2026-12-16T14:31:12.825Z"
   },
   "https://news.am/ru/news/1081771": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По состоянию на 1 ноября 2026 года население Азербайджана составило 10 млн 285 тыс. 489 человек, сообщает АПА. С начала года численность жителей увеличилась на 23 тыс. 138 человек, или на 0,2%. Городское население составляет 54,3%, сельское — 45,7%. Женщины составляют 50,2%, мужчины — 49,8%."
+    },
     "url": "https://news.am/ru/news/1081771",
     "lang": "ru",
     "source": "newsam",
@@ -7842,10 +7945,15 @@
     "image": "https://news.am/storage/media/26/12/16/xBJt0WTvz1gjvHuF.webp",
     "rubric": "societe",
     "date": "2026-12-16T13:51:12.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "0ddf1699c082",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://news.am/ru/news/1081773": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "16 декабря в Араратской области на 27-м километре трассы Ереван — Мегри около 12:10 автомобиль Hyundai Santa съехал с дороги, снес бетонный столб, несколько раз перевернулся и врезался в электростолб. В результате ДТП пострадали три человека: двоих доставили в медицинский центр «Арташат», третьего — в специализированную больницу Еревана. По факту аварии возбуждено уголовное производство, устанавливаются личности водителя, владельца авто и пострадавших."
+    },
     "url": "https://news.am/ru/news/1081773",
     "lang": "ru",
     "source": "newsam",
@@ -7853,8 +7961,9 @@
     "image": "https://news.am/storage/media/26/12/16/yPQD6yUtxO76W3oJ.webp",
     "rubric": "societe",
     "date": "2026-12-16T13:48:00.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "caf03264257c",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://news.am/ru/news/1081774": {
     "attempts": 1,
@@ -8401,6 +8510,10 @@
     "lastCallAt": "2026-12-16T07:31:25.318Z"
   },
   "https://ru.armradio.am/2026/12/16/%d0%ba%d1%83%d1%80%d1%81%d1%8b-%d0%b2%d0%b0%d0%bb%d1%8e%d1%82-%d0%b8-%d1%86%d0%b5%d0%bd%d1%8b-%d0%bd%d0%b0-%d0%b4%d1%80%d0%b0%d0%b3%d0%be%d1%86%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d0%bc%d0%b5%d1%82%d0%b0-4/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По данным Центрального банка Армении на 16 декабря, курс доллара США снизился на 0,13 драма до 358,97 драма, а евро — на 1,18 драма до 384,46 драма. Российский рубль дешевел на 0,0501 драма, составив 4,2926 драма, британский фунт упал на 2,65 драма до 458,15 драма. Цена золота выросла на 146 драмов до 42 653 драма, серебро подешевело на 0,81 драма до 492 драмов."
+    },
     "url": "https://ru.armradio.am/2026/12/16/%d0%ba%d1%83%d1%80%d1%81%d1%8b-%d0%b2%d0%b0%d0%bb%d1%8e%d1%82-%d0%b8-%d1%86%d0%b5%d0%bd%d1%8b-%d0%bd%d0%b0-%d0%b4%d1%80%d0%b0%d0%b3%d0%be%d1%86%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d0%bc%d0%b5%d1%82%d0%b0-4/",
     "lang": "ru",
     "source": "armradio",
@@ -8408,8 +8521,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/XTk5UhHIluTRDHjG395OhcfqjduozQZ1LW9XbWIA-768x512.jpg",
     "rubric": "economie",
     "date": "2026-12-16T13:24:45.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "6efb1771f882",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://ru.armradio.am/2026/12/16/%d1%80%d0%b0%d1%81%d1%88%d0%b8%d1%80%d0%b5%d0%bd%d0%b8%d0%b5-%d0%bf%d1%80%d0%be%d0%b5%d0%ba%d1%82%d0%b0-tripp-%d0%b8%d1%81%d1%82%d0%be%d1%80%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d0%be/": {
     "attempts": 1,
@@ -10392,6 +10506,8 @@
     "lastCallAt": "2026-12-16T06:31:19.662Z"
   },
   "https://www.thecaliforniacourier.com/%d5%b0%d5%a1%d6%80%d5%b1%d5%a1%d5%af%d5%be%d5%a5%d5%ac%d5%b8%d5%be-%d5%a1%d5%b4%d5%a5%d6%80%d5%ab%d5%af%d5%a1%d5%b5%d5%ab-%d5%b0%d5%a1%d5%b5-%d5%a4%d5%a1%d5%bf%d5%ab-%d5%b0%d5%a1%d5%b6%d5%b1%d5%b6-2/": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://www.thecaliforniacourier.com/%d5%b0%d5%a1%d6%80%d5%b1%d5%a1%d5%af%d5%be%d5%a5%d5%ac%d5%b8%d5%be-%d5%a1%d5%b4%d5%a5%d6%80%d5%ab%d5%af%d5%a1%d5%b5%d5%ab-%d5%b0%d5%a1%d5%b5-%d5%a4%d5%a1%d5%bf%d5%ab-%d5%b0%d5%a1%d5%b6%d5%b1%d5%b6-2/",
     "lang": "hy",
     "source": "californiacourier",
@@ -10399,10 +10515,13 @@
     "image": "/cc/7651e79aca2b7f30.webp",
     "rubric": "opinion",
     "date": "2026-12-16T13:30:21.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "9359032eb11d",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://www.thecaliforniacourier.com/armenias-pashinyan-posts-like-a-teenager-at-g20-as-he-shares-behind-the-scenes-tour-of-trump-hotel/": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://www.thecaliforniacourier.com/armenias-pashinyan-posts-like-a-teenager-at-g20-as-he-shares-behind-the-scenes-tour-of-trump-hotel/",
     "lang": "en",
     "source": "californiacourier",
@@ -10410,8 +10529,9 @@
     "image": "/cc/dc6e888a75542fe0.webp",
     "rubric": "politique",
     "date": "2026-12-16T13:47:16.000Z",
-    "checkedAt": "2026-12-16T14:31:12.825Z",
-    "stub": true
+    "checkedAt": "2026-12-17T02:30:33.876Z",
+    "hash": "669f2a2af24d",
+    "lastCallAt": "2026-12-17T02:30:33.876Z"
   },
   "https://www.thecaliforniacourier.com/en-sen-prenant-a-lanca-lazerbaidjan-et-la-turquie-renforcent-son-prestige/": {
     "attempts": 8,
