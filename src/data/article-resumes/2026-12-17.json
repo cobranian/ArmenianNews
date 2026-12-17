@@ -3813,7 +3813,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/514668": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/514668",
     "lang": "hy",
@@ -3822,7 +3822,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17115604/1216RA1.jpg",
     "rubric": "monde",
     "date": "2026-12-17T20:07:07.000Z",
-    "checkedAt": "2026-12-17T21:30:17.855Z"
+    "checkedAt": "2026-12-17T23:32:16.233Z"
   },
   "https://asbarez.am/archives/514681": {
     "url": "https://asbarez.am/archives/514681",
@@ -3848,15 +3848,16 @@
     "checkedAt": "2026-12-17T22:31:21.357Z"
   },
   "https://asbarez.am/archives/514701": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514701",
     "lang": "hy",
     "source": "asbarez",
     "title": "ԱԺ Երկու Ընդդիմադիր Խմբակցութիւններու 41 Պատգամաւորներ Ստորագրեցին Հռչակագիր",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17135256/hrchagagir.jpg",
     "rubric": "armenie",
-    "date": "2026-12-17T21:30:44.000Z",
-    "checkedAt": "2026-12-17T22:31:21.357Z",
-    "stub": true
+    "date": "2026-12-17T23:03:36.000Z",
+    "checkedAt": "2026-12-17T23:32:16.233Z"
   },
   "https://asbarez.am/archives/514708": {
     "url": "https://asbarez.am/archives/514708",
@@ -3881,6 +3882,28 @@
     "date": "2026-12-17T22:15:50.000Z",
     "checkedAt": "2026-12-17T22:31:21.357Z"
   },
+  "https://asbarez.am/archives/514731": {
+    "url": "https://asbarez.am/archives/514731",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Ինչպէ՛ս Թուրքիան Ներգրաւուեցաւ «Թրամփի Ուղի»ին Մէջ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/11/23175100/TRIPP-Construction-1.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-17T22:50:48.000Z",
+    "checkedAt": "2026-12-17T23:32:16.233Z",
+    "stub": true
+  },
+  "https://asbarez.com/anca-renews-call-to-expel-cuellar-as-ethics-panel-recommends-censure/": {
+    "url": "https://asbarez.com/anca-renews-call-to-expel-cuellar-as-ethics-panel-recommends-censure/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "ANCA Renews Call to Expel Cuellar as Ethics Panel Recommends Censure",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/17150356/121726_Cuellar_crime_4x3.jpg",
+    "rubric": "politique",
+    "date": "2026-12-17T23:14:49.000Z",
+    "checkedAt": "2026-12-17T23:32:16.233Z",
+    "stub": true
+  },
   "https://asbarez.com/armenian-american-museum-welcomes-supporters-at-reception-sponsored-by-caruso/": {
     "attempts": 1,
     "resumes": {
@@ -3896,6 +3919,20 @@
     "checkedAt": "2026-12-17T21:30:17.855Z",
     "hash": "658525b86195",
     "lastCallAt": "2026-12-17T21:30:17.855Z"
+  },
+  "https://asbarez.com/as-pashinyan-supports-turkeys-tripp-role-more-questions-arise-about-armenias-position/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.com/as-pashinyan-supports-turkeys-tripp-role-more-questions-arise-about-armenias-position/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "As Pashinyan Defends Turkey’s TRIPP Role, More Questions Arise about Armenia’s Position",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/11/23134229/TRIPP-Construction-1.jpg",
+    "rubric": "politique",
+    "date": "2026-12-17T23:17:52.000Z",
+    "checkedAt": "2026-12-17T23:32:16.233Z",
+    "hash": "42ac4e44c964",
+    "lastCallAt": "2026-12-17T23:32:16.233Z"
   },
   "https://asbarez.com/azerbaijans-diplomatic-tour-served-to-normalize-forced-removal-of-armenians-and-recast-their-heritage/": {
     "attempts": 3,
