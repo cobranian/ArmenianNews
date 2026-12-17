@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:23:42.768Z",
+  "generatedAt": "2026-12-17T20:40:03.908Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1199,13 +1199,6 @@
             "category": "Կարևոր"
           },
           {
-            "title": "Անհայտ կորած անձանց միասնական ռեեստր կստեղծվի․ այն կվարի ԱԱԾ-ն",
-            "url": "https://hy.armradio.am/archives/777592",
-            "date": "2026-12-17T12:09:06.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/6zbwMXziZr5ftsj0-768x448.webp",
-            "category": "Կարևոր"
-          },
-          {
             "title": "5 մարզերի սահմանամերձ բնակավայրերի աջակցության ծրագրին կհատկացվի շուրջ 96 միլիոն լրացուցիչ դրամ",
             "url": "https://hy.armradio.am/archives/777588",
             "date": "2026-12-17T12:00:41.000Z",
@@ -1217,6 +1210,13 @@
             "url": "https://hy.armradio.am/archives/777582",
             "date": "2026-12-17T11:48:10.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/images-5.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "Ուսման վարձի փոխհատուցում կտրամադրվի պետական բուհեր ընդունված շուրջ 500 ուսանողի",
+            "url": "https://hy.armradio.am/archives/777578",
+            "date": "2026-12-17T11:34:18.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3919.png",
             "category": "Կարևոր"
           }
         ]
@@ -1375,7 +1375,7 @@
         "categoryKey": "world",
         "articles": [
           {
-            "title": "Ներկայացուցիչների պալատը հաղթահարել է Թրամփի վետոն Էպշտեյնի արխիվների հարցով. հերթը Սենատինն է",
+            "title": "Ներկայացուցիչների պալատը հաղթահարել է Թրամփի վետոն Էփշտեյնի արխիվների հարցով. հերթը Սենատինն է",
             "url": "https://hy.armradio.am/archives/777687",
             "date": "2026-12-17T18:47:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/b8e5a330-f9ff-11f1-a195-6ddc92c85b8a.jpg-768x431.webp",
@@ -3159,6 +3159,20 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Disparition de Vahram Atanessian, figure politique et intellectuelle de l’Artsakh",
+          "url": "https://armenieinfo.tv/disparition-de-vahram-atanessian-figure-politique-et-intellectuelle-de-lartsakh/",
+          "date": "2026-12-17T20:30:21.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visual-atanessian-disparition.jpg",
+          "rubric": "politique"
+        },
+        {
+          "title": "Le Premier ministre Pachinian salue la reconnaissance par la Turquie des frontières de l’Arménie",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-salue-la-reconnaissance-par-la-turquie-des-frontieres-de-larmenie/",
+          "date": "2026-12-17T19:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797512560-2981.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Le Président argentin Javier Milei décerne la Grand-Croix de l’Ordre du Libérateur Général San Martín à l’Ambassadeur arménien",
           "url": "https://armenieinfo.tv/le-president-argentin-javier-milei-decerne-la-grand-croix-de-lordre-du-liberateur-general-san-martin-a-lambassadeur-armenien/",
           "date": "2026-12-17T18:30:00.000Z",
@@ -3213,20 +3227,6 @@
           "date": "2026-12-16T19:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797388514-5721.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "Le président du Parlement ukrainien et le Premier ministre saluent une conférence sur Yaroslav Dashkevych",
-          "url": "https://armenieinfo.tv/le-president-du-parlement-ukrainien-et-le-premier-ministre-saluent-une-conference-sur-yaroslav-dashkevych/",
-          "date": "2026-12-16T17:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797235331-6665.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Une exposition internationale de porcelaine Guangcai s’ouvre à Erevan",
-          "url": "https://armenieinfo.tv/une-exposition-internationale-de-porcelaine-guangcai-souvre-a-erevan/",
-          "date": "2026-12-16T16:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797166923-2537.jpg",
-          "rubric": "culture"
         }
       ]
     }
@@ -5618,6 +5618,20 @@
         "label": "Top Stories",
         "articles": [
           {
+            "title": "Beyond Boarders: The Diaspora’s Role in Armenian Sports",
+            "url": "https://asbarez.com/beyond-boarders-the-diasporas-role-in-armenian-sports/",
+            "date": "2026-12-17T20:01:56.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/17115159/beyond-boarders-1.png",
+            "rubric": "sports"
+          },
+          {
+            "title": "Azerbaijan’s Diplomatic Tour Served to Normalize Forced Removal of Armenians and Recast Their Heritage",
+            "url": "https://asbarez.com/azerbaijans-diplomatic-tour-served-to-normalize-forced-removal-of-armenians-and-recast-their-heritage/",
+            "date": "2026-12-17T20:00:57.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/17120012/20261217-DiplomaticTrip-Feature-Charcoal-1024.png",
+            "rubric": "politique"
+          },
+          {
             "title": "Hrant Dink’s Family Demands New Investigation",
             "url": "https://asbarez.com/hrant-dinks-family-demands-new-investigation/",
             "date": "2026-12-16T21:43:07.000Z",
@@ -5672,20 +5686,6 @@
             "date": "2026-12-16T17:41:45.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/16095505/121326_Gottheimer_Djernazian_4x3-1.jpg",
             "rubric": "politique"
-          },
-          {
-            "title": "Armenia’s Sporting Year",
-            "url": "https://asbarez.com/armenias-sporting-year/",
-            "date": "2026-12-16T17:31:00.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/16093853/armenia-sporting-year-1.png",
-            "rubric": "sports"
-          },
-          {
-            "title": "ANCA Crecenta Valley Holds Annual Christmas Reception",
-            "url": "https://asbarez.com/anca-crecenta-valley-holds-annual-christmas-reception/",
-            "date": "2026-12-16T17:04:21.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/16090130/2026-12-16-ANCA-CV-Christmas-Reception-Group-Photo.jpg",
-            "rubric": "diaspora"
           }
         ]
       },
@@ -6034,6 +6034,12 @@
         "label": "Sports",
         "articles": [
           {
+            "title": "Beyond Boarders: The Diaspora’s Role in Armenian Sports",
+            "url": "https://asbarez.com/beyond-boarders-the-diasporas-role-in-armenian-sports/",
+            "date": "2026-12-17T20:01:56.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/17115159/beyond-boarders-1.png"
+          },
+          {
             "title": "Armenia’s Sporting Year",
             "url": "https://asbarez.com/armenias-sporting-year/",
             "date": "2026-12-16T17:31:00.000Z",
@@ -6086,12 +6092,6 @@
             "url": "https://asbarez.com/the-next-generation-building-the-future-of-american-soccer/",
             "date": "2026-10-26T20:02:55.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/10/26125659/next-gen-american-soccer2.png"
-          },
-          {
-            "title": "Building Armenian Basketball: One Club at a Time",
-            "url": "https://asbarez.com/building-armenian-basketball-one-club-at-a-time/",
-            "date": "2026-10-23T21:53:49.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/10/23143833/armenian-basketball.png"
           }
         ]
       }
@@ -6168,6 +6168,34 @@
         "label": "Գլխաւոր Լուրեր",
         "articles": [
           {
+            "title": "Կաթնաշոռի Մասին Ամէն Ինչ",
+            "url": "https://asbarez.am/archives/514690",
+            "date": "2026-12-17T20:29:06.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17122745/1219AH.png",
+            "rubric": "societe"
+          },
+          {
+            "title": "Աւետիս",
+            "url": "https://asbarez.am/archives/514681",
+            "date": "2026-12-17T20:22:02.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17122258/1219par1.jpg",
+            "rubric": "societe"
+          },
+          {
+            "title": "Ապրուած Օրեր. ԺԵ. Փարիզ, Անշո՛ւշտ",
+            "url": "https://asbarez.am/archives/514668",
+            "date": "2026-12-17T20:07:07.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17115604/1216RA1.jpg",
+            "rubric": "monde"
+          },
+          {
+            "title": "Մահակտակը",
+            "url": "https://asbarez.am/archives/514660",
+            "date": "2026-12-17T19:44:33.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2023/03/17140219/0000Chifjian-book2-1-1.jpg",
+            "rubric": "societe"
+          },
+          {
             "title": "Հրանդ Տինքի Սպանութենէն 20 Տարի Ետք Ընտանիքը Նոր Քննութիւն Կը Պահանջէ՝ Կասկածելով, Որ Մարդասպանը Առանձին Չէ Եղած",
             "url": "https://asbarez.am/archives/514633",
             "date": "2026-12-16T23:56:19.000Z",
@@ -6208,34 +6236,6 @@
             "date": "2026-12-16T23:39:10.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16153850/1217Lilit.jpg",
             "rubric": "societe"
-          },
-          {
-            "title": "«Ատրպէյճան Չի Կրնար Լեռնային Ղարաբաղի Ներկայացուցիչները Յանցագործներ Նկատել». Ֆրանսացի Իրաւաբան",
-            "url": "https://asbarez.am/archives/514628",
-            "date": "2026-12-16T23:36:10.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16153532/1217Artzakh.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Նոյնիսկ Թրամփին Ելոյթը Չի Կրնար Ընկերային Ցանցերուն Մէջ Աշխոյժ Փաշինեանը Կասեցնել Հրապարակումներ Ընելէ. «Ուաշինկթըն Փոսթ»",
-            "url": "https://asbarez.am/archives/514622",
-            "date": "2026-12-16T23:33:21.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16153253/1217Pash1.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "«Թուրանական Միջանցք» Եւ «Հայկական Դիւանագիտութեան Պարտութիւն». Ընդդիմութիւնը Կը Քննադատէ Թուրքիոյ Ներգրաւումը TRIPP-ի Մէջ",
-            "url": "https://asbarez.am/archives/514616",
-            "date": "2026-12-16T23:30:14.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16154723/72478.jpeg",
-            "rubric": "politique"
-          },
-          {
-            "title": "COAF-ը 23րդ Տարեկան Տօնական Ձեռնարկին Գոյացուց Աւելի Քան 12.5 Միլիոն Տոլար",
-            "url": "https://asbarez.am/archives/514579",
-            "date": "2026-12-16T23:16:05.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/16140118/1216COAF2.jpg",
-            "rubric": "economie"
           }
         ]
       },
@@ -6243,6 +6243,12 @@
         "categoryKey": "kaghoutigyanken",
         "label": "Գաղութի Կեանքէն",
         "articles": [
+          {
+            "title": "Կաթնաշոռի Մասին Ամէն Ինչ",
+            "url": "https://asbarez.am/archives/514690",
+            "date": "2026-12-17T20:29:06.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17122745/1219AH.png"
+          },
           {
             "title": "Քրեսենթա Հովիտի Հայ Դատը Կազմակերպեց Սուրբ Ծննդեան Իր Տարեկան Ընդունելութիւնը",
             "url": "https://asbarez.am/archives/514589",
@@ -6296,12 +6302,6 @@
             "url": "https://asbarez.am/archives/514339",
             "date": "2026-12-11T22:09:45.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11143432/1211Anna-Hovasapian-1.jpg"
-          },
-          {
-            "title": "Ազգային Առաջնորդարանի Տիկնանց Օժանդակ Մարմինի Ամանորի Եւ Ս. Ծննդեան Ճաշկերոյթը",
-            "url": "https://asbarez.am/archives/514306",
-            "date": "2026-12-11T21:45:52.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/11134216/1211Lady1.jpg"
           }
         ]
       },
@@ -6376,6 +6376,20 @@
         "label": "Յօդուածներ",
         "articles": [
           {
+            "title": "Ապրուած Օրեր. ԺԵ. Փարիզ, Անշո՛ւշտ",
+            "url": "https://asbarez.am/archives/514668",
+            "date": "2026-12-17T20:07:07.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17115604/1216RA1.jpg",
+            "rubric": "monde"
+          },
+          {
+            "title": "Մահակտակը",
+            "url": "https://asbarez.am/archives/514660",
+            "date": "2026-12-17T19:44:33.000Z",
+            "image": "https://media.asbarez.am/wp-content/uploads/2023/03/17140219/0000Chifjian-book2-1-1.jpg",
+            "rubric": "societe"
+          },
+          {
             "title": "Մենք Արեւելահայեր Կամ Արեւմտահայեր Չենք․ Մենք Հայ Ենք",
             "url": "https://asbarez.am/archives/514503",
             "date": "2026-12-15T20:09:11.000Z",
@@ -6430,20 +6444,6 @@
             "date": "2026-12-02T19:30:51.000Z",
             "image": "https://media.asbarez.am/wp-content/uploads/2026/12/02112800/1202marzig1.jpeg",
             "rubric": "societe"
-          },
-          {
-            "title": "Սիրուն Երէցեանի Անմար Յիշատակին",
-            "url": "https://asbarez.am/archives/513524",
-            "date": "2026-12-02T19:24:39.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/12/02114552/1202Siroun-Yeretsian-1.jpg",
-            "rubric": "armenie"
-          },
-          {
-            "title": "Գոհաբանութեան Եւ Հունձքի Տօն․ Երախտագիտութեան, Հաւատքի Եւ Օրհնութեան Նուիրական Խորհուրդը",
-            "url": "https://asbarez.am/archives/513352",
-            "date": "2026-11-25T22:06:45.000Z",
-            "image": "https://media.asbarez.am/wp-content/uploads/2026/11/25140634/0000HJ-Thanx.png",
-            "rubric": "opinion"
           }
         ]
       }
@@ -6897,6 +6897,27 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Gobierno de Armenia destina 8,5 millones de euros para el túnel de Bargushat, el más largo del país",
+          "url": "https://soyarmenio.com/armenia-contrato-tunel-bargushat-francia/",
+          "date": "2026-12-17T20:20:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-tunel-bargushat-768x432.jpg",
+          "rubric": "economie"
+        },
+        {
+          "title": "Gobierno de Armenia aprueba familias de acogida para adultos mayores y personas con discapacidad",
+          "url": "https://soyarmenio.com/armenia-familias-de-acogida-adultos-mayores-discapacidad/",
+          "date": "2026-12-17T19:55:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-adultos-mayores-768x512.jpg",
+          "rubric": "societe"
+        },
+        {
+          "title": "Nikol Pashinyan desafía a la oposición a lanzar un segundo movimiento de Karabaj tras unirse para rechazar el referéndum constitucional",
+          "url": "https://soyarmenio.com/pashinyan-segundo-movimiento-karabaj-oposicion/",
+          "date": "2026-12-17T19:30:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-movimiento-karabaj-768x526.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Jóvenes armenios y turcos realizan encuentros en Kars y Ani centrados en el patrimonio cultural",
           "url": "https://soyarmenio.com/jovenes-armenios-turcos-encuentros-kars-ani/",
           "date": "2026-12-17T18:40:00.000Z",
@@ -6944,27 +6965,6 @@
           "date": "2026-12-16T15:05:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/heineken-mercado-armenia-768x432.jpg",
           "rubric": "economie"
-        },
-        {
-          "title": "Nikol Pashinyan se reunió con Emmanuel Macron en Miami y abordaron TRIPP y el vínculo con Francia y la Unión Europea",
-          "url": "https://soyarmenio.com/pashinyan-macron-reunion-miami-tripp/",
-          "date": "2026-12-16T13:16:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-macron-miami-767x511.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "La Declaración de Miami presiona la reapertura de la frontera entre Armenia y Turquía tras tres décadas de bloqueo",
-          "url": "https://soyarmenio.com/miami-reapertura-frontera-armenia-turquia-tripp/",
-          "date": "2026-12-16T12:52:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Seis-paises-TRIPP-768x512.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Tokayev anuncia que firmas de Kazajistán están listas para construir vías y carreteras de TRIPP",
-          "url": "https://soyarmenio.com/tokayev-kazajistan-ferrocarriles-carreteras-tripp/",
-          "date": "2026-12-15T22:10:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Tokayev-767x431.jpg",
-          "rubric": "monde"
         }
       ]
     },
@@ -6972,6 +6972,12 @@
       "categoryKey": "politica",
       "label": "Política",
       "articles": [
+        {
+          "title": "Nikol Pashinyan desafía a la oposición a lanzar un segundo movimiento de Karabaj tras unirse para rechazar el referéndum constitucional",
+          "url": "https://soyarmenio.com/pashinyan-segundo-movimiento-karabaj-oposicion/",
+          "date": "2026-12-17T19:30:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-movimiento-karabaj-768x526.jpg"
+        },
         {
           "title": "Maka Bojorishvili afirma que la ruta TRIPP no amenaza el tránsito de Georgia y descarta sumarse al formato 3+3",
           "url": "https://soyarmenio.com/bojorishvili-ruta-tripp-transito-georgia/",
@@ -7025,12 +7031,6 @@
           "url": "https://soyarmenio.com/trump-condecoracion-estatal-armenia-tripp/",
           "date": "2026-12-15T20:55:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/trump-condecoracion-armenia-767x510.jpg"
-        },
-        {
-          "title": "Donald Trump anuncia una nueva era entre Armenia y Azerbaiyán en Miami",
-          "url": "https://soyarmenio.com/trump-nueva-era-armenia-azerbaiyan-tripp/",
-          "date": "2026-12-15T20:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/trump-armenia-Azerbaiyan-1-768x430.jpg"
         }
       ]
     },
@@ -7171,6 +7171,12 @@
       "label": "Economía",
       "articles": [
         {
+          "title": "Gobierno de Armenia destina 8,5 millones de euros para el túnel de Bargushat, el más largo del país",
+          "url": "https://soyarmenio.com/armenia-contrato-tunel-bargushat-francia/",
+          "date": "2026-12-17T20:20:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-tunel-bargushat-768x432.jpg"
+        },
+        {
           "title": "Heineken prepara su ingreso al mercado cervecero de Armenia y negocia con Gyumri Beer",
           "url": "https://soyarmenio.com/heineken-mercado-cervecero-armenia/",
           "date": "2026-12-16T15:05:00.000Z",
@@ -7223,12 +7229,6 @@
           "url": "https://soyarmenio.com/banco-asiatico-desarrollo-crecimiento-armenia-2027/",
           "date": "2026-12-12T14:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/ADB-767x480.jpg"
-        },
-        {
-          "title": "Ahorros bancarios en Armenia: US$10.920 millones y rumbo a US$12.000 millones",
-          "url": "https://soyarmenio.com/ahorros-bancarios-armenia-2026/",
-          "date": "2026-12-10T14:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2024/03/cajeros.jpg"
         }
       ]
     },
@@ -11115,6 +11115,24 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "ԱՄՆ Կոնգրեսը հաղթահարել է Էփշտեյնի գործով օրինագծի վրա Թրամփի դրած վետոն",
+            "url": "https://news.am/hy/news/1082079",
+            "date": "2026-12-17T20:15:47.000Z",
+            "image": "https://news.am/storage/media/26/11/26/4Yhy0zNqqoIadxZM.webp"
+          },
+          {
+            "title": "«Բայդենը կերե՞լ է ձեր տնային աշխատանքը». սենատորը ծաղրել է Nvidia-ի գործով ԱՄՆ առևտրի նախարարի արդարացումները",
+            "url": "https://news.am/hy/news/1082066",
+            "date": "2026-12-17T19:39:00.000Z",
+            "image": "https://news.am/storage/media/26/12/17/lHGT7ooJRbxaMSTY.webp"
+          },
+          {
+            "title": "Թրամփի երթուղին նոր հնարավորություններ է բացում Հայաստանի համար, սակայն ուժեղացնում է աշխարհաքաղաքական ռիսկերը. DW",
+            "url": "https://news.am/hy/news/1082076",
+            "date": "2026-12-17T19:25:32.000Z",
+            "image": "https://news.am/storage/media/26/12/16/Q3Z1cj4uvAWIKkkq.webp"
+          },
+          {
             "title": "Իտալիան մինչև 13 տարեկան երեխաներին արգելել է օգտվել սոցիալական ցանցերից",
             "url": "https://news.am/hy/news/1082057",
             "date": "2026-12-17T18:38:00.000Z",
@@ -11155,24 +11173,6 @@
             "url": "https://news.am/hy/news/1082052",
             "date": "2026-12-17T17:37:00.000Z",
             "image": "https://news.am/storage/media/26/12/17/lrACozftsJUr1Npx.webp"
-          },
-          {
-            "title": "Մեծ Բրիտանիայի վարչապետը խոստացել է մինչև 2030 թվականը վերացնել Լորդերի պալատը",
-            "url": "https://news.am/hy/news/1082048",
-            "date": "2026-12-17T17:22:00.000Z",
-            "image": "https://news.am/storage/media/26/07/04/lmHX1j88yDvcEQKB.webp"
-          },
-          {
-            "title": "Էստոնիան կացության թույլտվություն չունեցող ՌԴ և Բելառուսի քաղաքացիներին արգելել է անշարժ գույք գնել",
-            "url": "https://news.am/hy/news/1082045",
-            "date": "2026-12-17T17:07:00.000Z",
-            "image": "https://news.am/storage/media/26/11/27/TlGaNNhvM9gbFp9o.webp"
-          },
-          {
-            "title": "ԱՄՆ Ներկայացուցիչների պալատը կողմ է քվեարկել Էփշտեյնի գործով օրինագծի վրա Թրամփի դրած վետոն հաղթահարելուն",
-            "url": "https://news.am/hy/news/1082043",
-            "date": "2026-12-17T16:51:00.000Z",
-            "image": "https://news.am/storage/media/26/09/17/M5FWJFLgZK2czJM6.webp"
           }
         ]
       },
@@ -11577,6 +11577,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "ԱՄՆ պետքարտուղարությունը հնարավոր կիբերհարձակումից հետո անջատել է համակարգերի մի մասը. Reuters",
+            "url": "https://news.am/hy/news/1082077",
+            "date": "2026-12-17T19:54:00.000Z",
+            "image": "https://news.am/storage/media/26/07/13/RZe8ApXfodHChNXs.webp"
+          },
+          {
             "title": "Հսկայական փոս Ծիծեռնակաբերդի խճուղում. 7 մեքենա է վնասվել, վարորդները ստիպված փոսը աղբարկղով են փակել",
             "url": "https://news.am/hy/news/1082075",
             "date": "2026-12-17T19:24:35.000Z",
@@ -11629,12 +11635,6 @@
             "url": "https://news.am/hy/news/1081809",
             "date": "2026-12-16T17:26:07.000Z",
             "image": "https://news.am/storage/media/26/12/16/6WszsZplFLW4HAMu.webp"
-          },
-          {
-            "title": "Վրաստանի ՆԳ նախկին փոխնախարարի որդին ուսուցչին մահվան հասցրած ծեծի գործով ազատազրկվել է 6 տարի 8 ամսով",
-            "url": "https://news.am/hy/news/1081756",
-            "date": "2026-12-16T14:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/16/4PcIGzW8xwfHRVen.webp"
           }
         ]
       },
@@ -11642,6 +11642,12 @@
         "categoryKey": "society",
         "label": "Հասարակություն",
         "articles": [
+          {
+            "title": "Բռնաբարության մասին իր պատմությամբ հանրությանը վրդովեցրած բլոգեր Սարդարովն ակտիվիստուհիներին մեղադրել է ճնշումների մեջ",
+            "url": "https://news.am/hy/news/1082070",
+            "date": "2026-12-17T20:25:00.000Z",
+            "image": "https://news.am/storage/media/26/12/17/ECiqgM5e01IVl0NJ.webp"
+          },
           {
             "title": "Հայաստանում երկարաձգվել է խոցելի անձանց պետական աջակցության ծրագրերից մեկը",
             "url": "https://news.am/hy/news/1081972",
@@ -11695,12 +11701,6 @@
             "url": "https://news.am/hy/news/1081604",
             "date": "2026-12-15T20:38:00.000Z",
             "image": "https://news.am/storage/media/26/12/15/HpPC7w2RJWJBBvQz.webp"
-          },
-          {
-            "title": "Երևանի մանկապարտեզներից մեկում դաստիարակչուհին ծեծի է ենթարկել երեխաներին",
-            "url": "https://news.am/hy/news/1081566",
-            "date": "2026-12-15T16:43:27.000Z",
-            "image": "https://news.am/storage/media/26/12/15/mtTZezP4IR56iQLb.webp"
           }
         ]
       },
@@ -11777,6 +11777,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Конгресс США преодолел вето Трампа по делу Эпштейна",
+            "url": "https://news.am/ru/news/1082079",
+            "date": "2026-12-17T20:15:47.000Z",
+            "image": "https://news.am/storage/media/26/11/26/4Yhy0zNqqoIadxZM.webp"
+          },
+          {
+            "title": "«Байден съел вашу домашнюю работу?!»: сенатор высмеял оправдания министра торговли США по делу Nvidia",
+            "url": "https://news.am/ru/news/1082066",
+            "date": "2026-12-17T19:39:00.000Z",
+            "image": "https://news.am/storage/media/26/12/17/lHGT7ooJRbxaMSTY.webp"
+          },
+          {
             "title": "DW: Маршрут Трампа открывает Армении новые возможности, но усиливает геополитические риски",
             "url": "https://news.am/ru/news/1082076",
             "date": "2026-12-17T19:25:32.000Z",
@@ -11823,18 +11835,6 @@
             "url": "https://news.am/ru/news/1082052",
             "date": "2026-12-17T17:37:00.000Z",
             "image": "https://news.am/storage/media/26/12/17/lrACozftsJUr1Npx.webp"
-          },
-          {
-            "title": "Премьер Британии пообещал упразднить Палату лордов к 2030 году",
-            "url": "https://news.am/ru/news/1082048",
-            "date": "2026-12-17T17:22:00.000Z",
-            "image": "https://news.am/storage/media/26/07/04/lmHX1j88yDvcEQKB.webp"
-          },
-          {
-            "title": "Эстония запретила россиянам и белорусам без ВНЖ покупать недвижимость",
-            "url": "https://news.am/ru/news/1082045",
-            "date": "2026-12-17T17:07:00.000Z",
-            "image": "https://news.am/storage/media/26/11/27/TlGaNNhvM9gbFp9o.webp"
           }
         ]
       },
@@ -12239,6 +12239,18 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "Reuters: Госдеп США отключил часть систем после потенциальной кибератаки",
+            "url": "https://news.am/ru/news/1082077",
+            "date": "2026-12-17T19:54:00.000Z",
+            "image": "https://news.am/storage/media/26/07/13/RZe8ApXfodHChNXs.webp"
+          },
+          {
+            "title": "Огромная яма на Цицернакабердском шоссе: повреждены семь машин, водителям пришлось закрыть яму мусорным контейнером",
+            "url": "https://news.am/ru/news/1082075",
+            "date": "2026-12-17T19:24:35.000Z",
+            "image": "https://news.am/storage/media/26/12/17/TpDDvNElAtZwboBS.webp"
+          },
+          {
             "title": "«Ишханутюн»: Новоизбранный глава общины Джермук Ваагн Арсенян попал в ДТП и находится в больнице",
             "url": "https://news.am/ru/news/1082058",
             "date": "2026-12-17T17:18:29.000Z",
@@ -12285,18 +12297,6 @@
             "url": "https://news.am/ru/news/1081809",
             "date": "2026-12-16T17:26:07.000Z",
             "image": "https://news.am/storage/media/26/12/16/6WszsZplFLW4HAMu.webp"
-          },
-          {
-            "title": "Сын бывшего замглавы МВД Грузии получил 6 лет и 8 месяцев по делу о смертельном избиении учителя",
-            "url": "https://news.am/ru/news/1081756",
-            "date": "2026-12-16T14:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/16/4PcIGzW8xwfHRVen.webp"
-          },
-          {
-            "title": "ДТП в Араратской области: есть пострадавшие",
-            "url": "https://news.am/ru/news/1081773",
-            "date": "2026-12-16T13:48:00.000Z",
-            "image": "https://news.am/storage/media/26/12/16/yPQD6yUtxO76W3oJ.webp"
           }
         ]
       },
@@ -12304,6 +12304,12 @@
         "categoryKey": "society",
         "label": "Общество",
         "articles": [
+          {
+            "title": "Российский блогер Сардаров, возмутивший публику рассказом об изнасиловании, обвинил активисток в травле",
+            "url": "https://news.am/ru/news/1082070",
+            "date": "2026-12-17T20:25:00.000Z",
+            "image": "https://news.am/storage/media/26/12/17/ECiqgM5e01IVl0NJ.webp"
+          },
           {
             "title": "В Армении продлили одну из программ господдержки для уязвимых лиц",
             "url": "https://news.am/ru/news/1081972",
@@ -12357,12 +12363,6 @@
             "url": "https://news.am/ru/news/1081530",
             "date": "2026-12-15T14:28:16.000Z",
             "image": "https://news.am/storage/media/26/12/15/gUdvJqnllKUcSGb8.webp"
-          },
-          {
-            "title": "Полиция Берлина провела масштабную операцию по выселению жильцов из известного сквота: произошли столкновения",
-            "url": "https://news.am/ru/news/1081505",
-            "date": "2026-12-15T13:40:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/33yt8zLgfldhcmnE.webp"
           }
         ]
       },
