@@ -831,6 +831,13 @@
         "culture:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T12:38:32.009Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
+      },
+      "failed": {
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": {
+          "uncertain": true,
+          "last": "2026-12-17T15:12:19.071Z",
+          "error": "telegram : fetch failed"
+        }
       }
     },
     "telegram-ru": {
