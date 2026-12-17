@@ -48,6 +48,22 @@
     "checkedAt": "2026-12-17T15:36:50.399Z",
     "stub": true
   },
+  "https://armenianweekly.com/2026/12/17/sleep/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The author reflects on the difficulty of getting sufficient sleep with age, noting doctors recommend 7-9 hours nightly. They observe that many older people manage only about six hours of restless sleep. The piece mentions Armenians' fondness for meetings, joking that scheduling them for 3 a.m. would work since many in that demographic are awake anyway."
+    },
+    "url": "https://armenianweekly.com/2026/12/17/sleep/",
+    "lang": "en",
+    "source": "armenianweekly",
+    "title": "Sleep",
+    "image": "https://armenianweekly.com/wp-content/uploads/2026/12/imresizer-resize-233-768x512.jpg",
+    "rubric": "opinion",
+    "date": "2026-12-17T21:11:49.000Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
+    "hash": "a521543b2fbf",
+    "lastCallAt": "2026-12-17T21:30:17.855Z"
+  },
   "https://armenieinfo.tv/a-merignac-la-compagnie-yeraz-rend-hommage-a-charles-aznavour/": {
     "attempts": 2,
     "resumes": {
@@ -3797,7 +3813,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/514668": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/514668",
     "lang": "hy",
@@ -3806,7 +3822,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17115604/1216RA1.jpg",
     "rubric": "monde",
     "date": "2026-12-17T20:07:07.000Z",
-    "checkedAt": "2026-12-17T20:46:09.784Z"
+    "checkedAt": "2026-12-17T21:30:17.855Z"
   },
   "https://asbarez.am/archives/514681": {
     "url": "https://asbarez.am/archives/514681",
@@ -3820,7 +3836,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/514690": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/514690",
     "lang": "hy",
@@ -3829,10 +3845,26 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/17122745/1219AH.png",
     "rubric": "societe",
     "date": "2026-12-17T20:29:06.000Z",
-    "checkedAt": "2026-12-17T20:46:09.784Z"
+    "checkedAt": "2026-12-17T21:30:17.855Z"
+  },
+  "https://asbarez.com/armenian-american-museum-welcomes-supporters-at-reception-sponsored-by-caruso/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Armenian American Museum and Cultural Center of California hosted a Landmark Reception in Glendale, offering supporters a tour of the enclosed building featuring the completed Hazarashen Skylight and installed structural beams outlining seven programming spaces. Architect Aram Alajajian of Alajajian Marcoosi Architects and Executive Chairman Berdj Karapetian spoke during the construction-site tour about the project's progress and vision. The event continued with a cocktail reception at CBRE in the historic Masonic Temple, sponsored by Caruso, providing aerial views of the museum site. Board leaders Archbishop Hovnan Derderian, Reverend Hendrik Shanazarian, and Talin Yacoubian expressed gratitude for community support advancing the project toward completion."
+    },
+    "url": "https://asbarez.com/armenian-american-museum-welcomes-supporters-at-reception-sponsored-by-caruso/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Armenian American Museum Welcomes Supporters at Reception Sponsored by Caruso",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/17130426/Armenian-American-Museum-Landmark-Reception-CBRE.jpg",
+    "rubric": "diaspora",
+    "date": "2026-12-17T21:05:04.000Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
+    "hash": "658525b86195",
+    "lastCallAt": "2026-12-17T21:30:17.855Z"
   },
   "https://asbarez.com/azerbaijans-diplomatic-tour-served-to-normalize-forced-removal-of-armenians-and-recast-their-heritage/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.com/azerbaijans-diplomatic-tour-served-to-normalize-forced-removal-of-armenians-and-recast-their-heritage/",
     "lang": "en",
@@ -3841,12 +3873,12 @@
     "image": "https://media.asbarez.com/wp-content/uploads/2026/12/17120012/20261217-DiplomaticTrip-Feature-Charcoal-1024.png",
     "rubric": "politique",
     "date": "2026-12-17T20:00:57.000Z",
-    "checkedAt": "2026-12-17T20:46:09.784Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
     "hash": "eeba22dff2dd",
-    "lastCallAt": "2026-12-17T20:46:09.784Z"
+    "lastCallAt": "2026-12-17T21:30:17.855Z"
   },
   "https://asbarez.com/beyond-boarders-the-diasporas-role-in-armenian-sports/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.com/beyond-boarders-the-diasporas-role-in-armenian-sports/",
     "lang": "en",
@@ -3855,9 +3887,9 @@
     "image": "https://media.asbarez.com/wp-content/uploads/2026/12/17115159/beyond-boarders-1.png",
     "rubric": "sports",
     "date": "2026-12-17T20:01:56.000Z",
-    "checkedAt": "2026-12-17T20:46:09.784Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
     "hash": "a76f0eb26a88",
-    "lastCallAt": "2026-12-17T20:46:09.784Z"
+    "lastCallAt": "2026-12-17T21:30:17.855Z"
   },
   "https://civilnet.am/en/news/1016056": {
     "attempts": 1,
@@ -7976,6 +8008,33 @@
     "hash": "c91e8f6f3c81",
     "lastCallAt": "2026-12-17T20:46:09.784Z"
   },
+  "https://news.am/hy/news/1082080": {
+    "url": "https://news.am/hy/news/1082080",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Ուժեղ երկրները պետք է համագործակցեն». Զելենսկին դիմել է Իսրայելի նոր վարչապետին",
+    "image": "https://news.am/storage/media/26/11/23/1m6voZo7cUOnvXgJ.webp",
+    "rubric": "politique",
+    "date": "2026-12-17T20:51:53.000Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1082081": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "«Ուժեղ Հայաստան» խմբակցության ղեկավար Նարեկ Կարապետյանը արձագանել է վարչապետ Նիկոլ Փաշինյանի հայտարարությանը։ Նա նշել է, որ Փաշինյանը Համախմբման մեծ հավաքից հետո իր խոսքը անվանել է Ղարաբաղյան նոր շարժում։ Կարապետյանը ընդհակառակ է ասել, որ դա Ղարաբաղյան շարժում չէ, քանի որ Արցախում այլևս հայ չկա։"
+    },
+    "url": "https://news.am/hy/news/1082081",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սա Անկախության նոր շարժում է. Նարեկ Կարապետյանը` Փաշինյանին",
+    "image": "https://news.am/storage/media/26/12/18/wKudlFSX5VVJcHrf.webp",
+    "rubric": "politique",
+    "date": "2026-12-17T20:55:21.000Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
+    "hash": "2ea60947a21c",
+    "lastCallAt": "2026-12-17T21:30:17.855Z"
+  },
   "https://news.am/ru/news/1081854": {
     "attempts": 1,
     "resumes": {
@@ -9405,6 +9464,33 @@
     "hash": "4da3180098d3",
     "lastCallAt": "2026-12-17T20:46:09.784Z"
   },
+  "https://news.am/ru/news/1082080": {
+    "url": "https://news.am/ru/news/1082080",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Сильные страны должны сотрудничать»: Зеленский обратился к новому премьеру Израиля",
+    "image": "https://news.am/storage/media/26/11/23/1m6voZo7cUOnvXgJ.webp",
+    "rubric": "politique",
+    "date": "2026-12-17T20:51:53.000Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1082081": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Руководитель фракции «Сильная Армения» Нарек Карапетян прокомментировал заявление премьер-министра Никола Пашиняна. Пашинян назвал вчерашнее массовое собрание «Объединения за независимость» новым Карабахским движением. Карапетян возразил, что это не Карабахское движение, так как в Арцахе не осталось ни одного армянина. Депутат подчеркнул, что это новое движение за независимость."
+    },
+    "url": "https://news.am/ru/news/1082081",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Нарек Карапетян — Пашиняну: Это новое движение за независимость",
+    "image": "https://news.am/storage/media/26/12/18/wKudlFSX5VVJcHrf.webp",
+    "rubric": "politique",
+    "date": "2026-12-17T20:55:21.000Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
+    "hash": "732cd54a67e0",
+    "lastCallAt": "2026-12-17T21:30:17.855Z"
+  },
   "https://ru.armradio.am/2026/12/17/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%ba%d0%b0%d0%b7%d0%b0%d1%85%d1%81%d1%82%d0%b0%d0%bd-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb%d0%b8-%d0%bf%d1%80%d0%b5%d0%b4%d0%b2%d0%b0%d1%80/": {
     "url": "https://ru.armradio.am/2026/12/17/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%ba%d0%b0%d0%b7%d0%b0%d1%85%d1%81%d1%82%d0%b0%d0%bd-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb%d0%b8-%d0%bf%d1%80%d0%b5%d0%b4%d0%b2%d0%b0%d1%80/",
     "lang": "ru",
@@ -9585,8 +9671,10 @@
     "lastCallAt": "2026-12-17T09:35:53.572Z"
   },
   "https://soyarmenio.com/armenia-contrato-tunel-bargushat-francia/": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "es": "El gobierno de Armenia asignó 8,589 millones de euros del presupuesto estatal para el contrato de construcción del túnel de Bargushat, de 8,6 kilómetros, el más largo del país. El ministro David Khudatyan presentó la redistribución presupuestaria en la sesión del 17 de diciembre. La obra forma parte de la nueva carretera Sisian-Qajaran, de 60 kilómetros, dentro del Corredor Vial Norte-Sur. Tras una carta del Tesoro francés del 9 de septiembre de 2024, solo VINCI CONSTRUCTION GRANDS PROJECTS mostró interés y acordó trabajar con RAZEL-BEC SAS. El Memorando de Entendimiento con el consorcio fue avalado por la Decisión Gubernamental n.º 609-A del 30 de abril de 2026 y firmado el 5 de mayo de 2026."
+    },
     "url": "https://soyarmenio.com/armenia-contrato-tunel-bargushat-francia/",
     "lang": "es",
     "source": "soyarmenio",
@@ -9594,9 +9682,9 @@
     "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-tunel-bargushat-768x432.jpg",
     "rubric": "economie",
     "date": "2026-12-17T20:20:00.000Z",
-    "checkedAt": "2026-12-17T20:46:09.784Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
     "hash": "297c142f023f",
-    "lastCallAt": "2026-12-17T20:46:09.784Z"
+    "lastCallAt": "2026-12-17T21:30:17.855Z"
   },
   "https://soyarmenio.com/armenia-emiratos-arabes-unidos-acuerdo-defensa/": {
     "attempts": 1,
@@ -9710,6 +9798,22 @@
     "checkedAt": "2026-12-17T17:30:50.306Z",
     "hash": "bbbb19efb7f9",
     "lastCallAt": "2026-12-17T17:30:50.306Z"
+  },
+  "https://soyarmenio.com/pashinyan-erdogan-reconocio-fronteras-armenia/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El primer ministro armenio, Nikol Pashinyan, declaró el 17 de diciembre de 2026 que el presidente turco, Recep Tayyip Erdoğan, reconoció la soberanía y fronteras de Armenia al firmar la declaración de la Ruta Trump (TRIPP) el 15 de diciembre en Doral, Florida. Pashinyan calificó el acuerdo de Miami como un paso con proyección global y ratificó el impulso para abrir fronteras con Turquía y Azerbaiyán, así como firmar el tratado de paz pendiente desde agosto de 2025. Advirtió que el principal obstáculo inicial es la falta de infraestructura y citó como prioridades la construcción de la ruta TRIPP y la conexión ferroviaria Yeraskh-Akhurik."
+    },
+    "url": "https://soyarmenio.com/pashinyan-erdogan-reconocio-fronteras-armenia/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Nikol Pashinyan sostiene que Erdoğan reconoció las fronteras de Armenia y ratifica el impulso a abrir fronteras con Turquía y Azerbaiyán",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-erdogan-fronteras-767x511.jpg",
+    "rubric": "politique",
+    "date": "2026-12-17T20:45:00.000Z",
+    "checkedAt": "2026-12-17T21:30:17.855Z",
+    "hash": "c83bb2a3ce5c",
+    "lastCallAt": "2026-12-17T21:30:17.855Z"
   },
   "https://soyarmenio.com/pashinyan-segundo-movimiento-karabaj-oposicion/": {
     "attempts": 1,
