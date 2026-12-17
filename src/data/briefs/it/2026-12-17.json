@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-17",
+  "lang": "it",
+  "generatedAt": "2026-12-17T03:30:11.734Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La giornata è segnata dalla partecipazione del premier armeno al G20 di Miami, dove è stata firmata la dichiarazione sulla 'Trump Route' e si sono tenuti incontri bilaterali chiave, mentre all'interno si discute di riforme energetiche, aiuti agli sfollati e questioni legate alla diaspora.",
+  "topics": [
+    {
+      "title": "Firma della dichiarazione sulla 'Trump Route' al G20 di Miami",
+      "text": "Armenia, Stati Uniti, Azerbaigian, Turchia, Kazakistan e Uzbekistan hanno sottoscritto la dichiarazione congiunta sul corridoio di trasporto denominato 'Trump Route'. Il premier Pashinyan ha definito l'evento uno sviluppo storico e ha affermato che la pace con l'Azerbaigian è stata consolidata dal vertice di Washington. Il presidente uzbeko Mirziyoyev ha sottolineato le nuove prospettive per i collegamenti di trasporto regionali.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/g20-de-miami-la-turquie-le-kazakhstan-et-louzbekistan-rejoignent-le-projet-trump-route-pachinian-parle-dun-developpement-historique/",
+          "title": "G20 de Miami : la Turquie, le Kazakhstan et l’Ouzbékistan rejoignent le projet Trump Route, Pachinian parle d’un « développement historique »"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-paix-entre-larmenie-et-lazerbaidjan-ouvre-de-nouvelles-perspectives-pour-les-liaisons-de-transport-selon-mirziyoyev/",
+          "title": "La paix entre l’Arménie et l’Azerbaïdjan ouvre de nouvelles perspectives pour les liaisons de transport, selon Mirziyoyev"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015992",
+          "title": "L'Arménie, les États-Unis, l'Azerbaïdjan, la Turquie, le Kazakhstan et l'Ouzbékistan ont signé la déclaration sur la « Route Trump »"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-au-g20-la-paix-a-ete-etablie-entre-larmenie-et-lazerbaidjan-depuis-le-sommet-de-washington/",
+          "title": "Pachinian au G20 : « La paix a été établie entre l’Arménie et l’Azerbaïdjan depuis le sommet de Washington »"
+        }
+      ]
+    },
+    {
+      "title": "Incontro bilaterale tra Pashinyan e Macron a Miami",
+      "text": "A margine del G20, il premier armeno ha incontrato il presidente francese Emmanuel Macron. I due leader hanno discusso l'ampliamento del progetto TRIPP e il sostegno francese al processo di pace nel Caucaso meridionale. La riunione conferma il ruolo attivo della Francia nella mediazione regionale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/miami-nikol-pachinian-et-emmanuel-macron-evoquent-lelargissement-du-projet-tripp",
+          "title": "À Miami, Nikol Pachinian et Emmanuel Macron évoquent l’élargissement du projet TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268431",
+          "title": "Le Premier ministre arménien a rencontré le Président français à Miami"
+        }
+      ]
+    },
+    {
+      "title": "Stato acquisirà il controllo della rete elettrica ENA entro il 2027",
+      "text": "Secondo Civilnet, lo Stato armeno rileverà il controllo della società di distribuzione elettrica ENA entro ottobre 2027. La mossa rientra in una strategia più ampia di sovranità energetica e segue le discussioni sulla tariffazione e sugli investimenti infrastrutturali.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016006",
+          "title": "Électricité: l'État arménien prendra le contrôle d'ENA d'ici octobre 2027"
+        }
+      ]
+    },
+    {
+      "title": "Banca centrale: shock del prezzo del gas improbabile ma ad alto impatto",
+      "text": "La Banca centrale armena considera uno shock improvviso del prezzo del gas come uno scenario a bassa probabilità ma con conseguenze rilevanti per l'economia. L'istituto monitora la situazione per calibrare la politica monetaria e preservare la stabilità del dram.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1015988",
+          "title": "La Banque centrale considère une hausse brutale du prix du gaz comme un scénario peu probable mais à fort impact"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016002",
+          "title": "Le dram trop fort : ce que ça change pour les Arméniens"
+        }
+      ]
+    },
+    {
+      "title": "Quasi 9.500 famiglie sfollate dall'Artsakh ricevono aiuti abitativi",
+      "text": "Il governo ha erogato assistenza per l'alloggio a 9.464 famiglie sfollate dall'Artsakh. La misura fa parte del programma di sostegno sociale per l'integrazione degli sfollati e risponde alle esigenze abitative più urgenti.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/9-464-familles-deplacees-dartsakh-ont-recu-une-aide-au-logement",
+          "title": "9 464 familles déplacées d’Artsakh ont reçu une aide au logement"
+        }
+      ]
+    },
+    {
+      "title": "Cittadini armeni segnalano divieti d'ingresso in Russia",
+      "text": "Diversi cittadini armeni hanno denunciato divieti d'ingresso in Russia senza motivazioni chiare. Il fenomeno riguarda lavoratori, studenti e familiari di residenti e solleva preoccupazioni per la libera circolazione all'interno dello spazio eurasiatico.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/des-citoyens-armeniens-confrontes-a-des-interdictions-dentree-en-russie/",
+          "title": "Des citoyens arméniens confrontés à des interdictions d’entrée en Russie"
+        }
+      ]
+    },
+    {
+      "title": "Armenia ed Emirati Arabi Uniti firmeranno accordo di cooperazione nella difesa",
+      "text": "È prevista la firma di un accordo bilaterale tra Armenia ed Emirati Arabi Uniti nel settore della difesa. L'intesa mira a rafforzare la collaborazione tecnica e formativa tra le forze armate dei due paesi.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268524",
+          "title": "L’Arménie et les Émirats arabes unis signeront un accord de coopération dans le domaine de la défense"
+        }
+      ]
+    }
+  ]
+}

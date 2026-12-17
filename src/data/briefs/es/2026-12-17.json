@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-17",
+  "lang": "es",
+  "generatedAt": "2026-12-17T03:30:11.734Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa destaca la participación armenia en la cumbre del G20 y sus reuniones bilaterales, junto con avances en cooperación internacional y noticias económicas y judiciales.",
+  "topics": [
+    {
+      "title": "Cumbre del G20 y declaraciones sobre corredores de tránsito",
+      "text": "Armenia participó en la cumbre del G20 en Doral, Florida, donde se adoptó una declaración final. Expertos y funcionarios armenios señalaron que los acuerdos firmados transforman al país de un Estado bloqueado a un centro internacional de tránsito y amplían el alcance del proyecto TRIPP.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/paises-g20-declaracion-final-doral-florida/",
+          "title": "Países del G20 adoptan declaración final tras cumbre en Doral, Florida, y Brasil rechaza el texto"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268480",
+          "title": "Según una experta, gracias a la declaración firmada en el marco del G20, Armenia pasa de ser un país bloqueado a convertirse en un centro internacional de tránsito"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268469",
+          "title": "Armenia creará un sistema nacional de alerta temprana sobre drogas: Armenia y la Unión Europea firmaron un acuerdo"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268464",
+          "title": "Armen Petrosyan: “Tras la cumbre del G20, el TRIPP se convierte en un proyecto de alcance más amplio e interregional”"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268444",
+          "title": "Narek Minasyan: “El TRIPP puede cambiar la lógica de las relaciones entre Armenia y Azerbaiyán y generar intereses en preservar la paz”"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268432",
+          "title": "Nikol Pashinyan participó en sesiones de trabajo en el marco del G20"
+        }
+      ]
+    },
+    {
+      "title": "Reuniones bilaterales de Pashinyan y Mirzoyan en Miami",
+      "text": "El primer ministro Nikol Pashinyan se reunió con el presidente francés Emmanuel Macron para abordar el proyecto TRIPP y las relaciones con Francia y la UE. El canciller Ararat Mirzoyan mantuvo contactos con sus homólogos de Azerbaiyán, Uzbekistán y Turquía al margen del encuentro.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-macron-reunion-miami-tripp/",
+          "title": "Nikol Pashinyan se reunió con Emmanuel Macron en Miami y abordaron TRIPP y el vínculo con Francia y la Unión Europea"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/miami-reapertura-frontera-armenia-turquia-tripp/",
+          "title": "La Declaración de Miami presiona la reapertura de la frontera entre Armenia y Turquía tras tres décadas de bloqueo"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268431",
+          "title": "Pashinyan se reunió con Macron en Miami"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268430",
+          "title": "Ararat Mirzoyan mantuvo contactos en Miami con sus pares de Azerbaiyán, Uzbekistán y Turquía"
+        }
+      ]
+    },
+    {
+      "title": "Acuerdo Armenia-UE para sistema de alerta temprana sobre drogas",
+      "text": "Armenia y la Unión Europea firmaron un acuerdo para crear un sistema nacional de alerta temprana sobre drogas. La medida busca fortalecer la capacidad de respuesta ante nuevas sustancias psicoactivas en el país.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-union-europea-alerta-temprana-drogas/",
+          "title": "Armenia y la Unión Europea firman acuerdo para crear un sistema nacional de alerta temprana sobre drogas"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268469",
+          "title": "Armenia creará un sistema nacional de alerta temprana sobre drogas: Armenia y la Unión Europea firmaron un acuerdo"
+        }
+      ]
+    },
+    {
+      "title": "Cooperación en defensa con Emiratos Árabes Unidos",
+      "text": "Armenia y los Emiratos Árabes Unidos firmarán un acuerdo de cooperación en materia de defensa. El pacto forma parte del fortalecimiento de los lazos bilaterales en el ámbito de la seguridad.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268524",
+          "title": "Armenia y Emiratos Árabes Unidos firmarán un acuerdo de cooperación en materia de defensa"
+        }
+      ]
+    },
+    {
+      "title": "Heineken negocia entrada al mercado cervecero armenio",
+      "text": "La cervecera Heineken prepara su ingreso al mercado de Armenia y mantiene negociaciones con Gyumri Beer. La operación supondría la llegada de un actor global importante al sector de bebidas del país.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/heineken-mercado-cervecero-armenia/",
+          "title": "Heineken prepara su ingreso al mercado cervecero de Armenia y negocia con Gyumri Beer"
+        }
+      ]
+    },
+    {
+      "title": "EE. UU. acusa a seis armenios por robo de carga en Los Ángeles",
+      "text": "Autoridades estadounidenses acusaron a seis ciudadanos armenios por su presunta participación en robos de carga en Los Ángeles y buscan a un séptimo implicado que se encuentra en Armenia. El caso involucra a miembros de la diáspora en un contexto judicial transfronterizo.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/robo-los-angeles-acusados-armenios/",
+          "title": "Estados Unidos acusa a seis armenios por robo de carga en Los Ángeles y busca a un acusado en Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Oro para Garik Karapetyan en clasificatorio olímpico de halterofilia",
+      "text": "El pesista armenio Garik Karapetyan obtuvo la medalla de oro en el primer torneo clasificatorio para los Juegos Olímpicos. El resultado refuerza las opciones de Armenia en la halterofilia de cara a la cita olímpica.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268416",
+          "title": "El pesista Garik Karapetyan ganó la medalla de oro en el primer torneo clasificatorio para los Juegos Olímpicos"
+        }
+      ]
+    }
+  ]
+}
