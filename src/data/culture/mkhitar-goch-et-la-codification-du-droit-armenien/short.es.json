@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Mkhitar Gosh · Siglo XII",
+      "title": "Contra la muerte",
+      "text": "Ya en el siglo XII, Mkhitar Gosh recomendaba sustituir la pena de muerte por penas que preservaran la vida humana.",
+      "spoken": "En el siglo XII, Mkhitar Gosh ya buscaba sustituir la pena de muerte.",
+      "big": false
+    },
+    {
+      "eyebrow": "Formación",
+      "title": "Dos veces doctor",
+      "text": "Siendo ya vardapet, ocultó su título en Cilicia para estudiar de nuevo y recibir ese grado por segunda vez.",
+      "spoken": "Ya vardapet, ocultó su rango en Cilicia para obtenerlo por segunda vez.",
+      "big": false
+    },
+    {
+      "eyebrow": "Tavush",
+      "title": "Goshavank",
+      "text": "Tras destruirse Getik por un sismo, fundó Nor-Getik, rebautizado Goshavank por su barba rala.",
+      "spoken": "Tras un sismo, erigió Goshavank, donde formó a la élite de su tiempo.",
+      "big": false
+    },
+    {
+      "eyebrow": "El Libro de leyes",
+      "title": "1184",
+      "text": "En 1184, inició la redacción del Datastanagirk para dotar a los armenios de un cuerpo jurídico propio.",
+      "spoken": "En 1184, comenzó a redactar el primer código de leyes armenio.",
+      "big": true
+    },
+    {
+      "eyebrow": "Literatura",
+      "title": "190",
+      "text": "Gosh compuso 190 fábulas inspiradas en Esopo, inaugurando la prosa de ficción en lengua armenia.",
+      "spoken": "Autor prolífico, compuso 190 fábulas que abrieron la prosa de ficción.",
+      "big": true
+    },
+    {
+      "eyebrow": "Polonia · 1519",
+      "title": "Ley real",
+      "text": "En 1519, el rey Segismundo autorizó a los armenios de Polonia a regirse bajo el código de Gosh hasta 1772.",
+      "spoken": "En 1519, Polonia permitió a sus armenios juzgarse según su texto.",
+      "big": false
+    },
+    {
+      "eyebrow": "Posteridad",
+      "title": "Distinción estatal",
+      "text": "Una alta distinción estatal lleva su nombre en Armenia para honrar a juristas y diplomáticos.",
+      "spoken": "Armenia otorga hoy en día una medalla estatal que honra su memoria.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Mkhitar Gosh",
+  "ytTitle": "Mkhitar Gosh: el monje que codificó las leyes de la Armenia medieval",
+  "ytLead": "En el siglo XII, Mkhitar Gosh redactó el primer gran compendio de leyes armenias, uniendo derecho consuetudinario y humanismo. Su código sirvió de referencia en Armenia y en la diáspora polaca hasta el siglo XVIII.",
+  "sourceHash": "31eb851bb1caa7087a1b5bd4e026a292a6f0ecb3532132d3752ffcb957a1af6b",
+  "model": "gemini-flash-latest"
+}
