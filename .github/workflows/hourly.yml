@@ -346,6 +346,55 @@ jobs:
               gh issue close "$n" --comment "Prérendu revenu : les pages React sont cuites. $RUN_URL"
             done
 
+      # Page Musique (2026-12-18). Elle est construite à part, depuis le dépôt
+      # PRIVÉ du catalogue (cobranian/armenian-music-catalogue, sauvegardé chaque
+      # jour par l'ordinateur de l'auteur, maquette/public/music/ compris), puis
+      # recopiée dans dist/ par scripts/musique-copie.mjs. Lecture seule, par
+      # une clé de déploiement propre à ce dépôt (secret MUSIQUE_DEPLOY_KEY).
+      #
+      # Jamais bloquant pour les actualités, mais jamais de site SANS musique :
+      # le paquet construit est gardé en cache, la clé suivant le contenu du
+      # catalogue. Le catalogue inchangé (cas de 23 heures sur 24) n'est pas
+      # reconstruit ; dépôt injoignable ou construction ratée, on reprend le
+      # dernier paquet réussi (restore-keys).
+      - name: Musique — récupérer le catalogue
+        id: musique-src
+        continue-on-error: true
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: cobranian/armenian-music-catalogue
+          ssh-key: ${{ secrets.MUSIQUE_DEPLOY_KEY }}
+          persist-credentials: false
+          path: _musique
+          sparse-checkout: maquette
+
+      - name: Musique — paquet déjà construit ?
+        id: musique-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: _musique/maquette/dist-integre
+          key: musique-${{ hashFiles('_musique/maquette/src/**', '_musique/maquette/scripts/**', '_musique/maquette/public/**', '_musique/maquette/index.html', '_musique/maquette/package-lock.json') }}
+          restore-keys: musique-
+
+      - name: Musique — construire
+        id: musique-build
+        if: steps.musique-src.outcome == 'success' && steps.musique-cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        working-directory: _musique/maquette
+        # sans VITE_HOST_* : adresses réelles, pages ouvertes à Google
+        run: |
+          node -e "const i=require('./public/music/index.json'); if ((i.artists||[]).length < 1000) { console.error('catalogue trop petit'); process.exit(1) }"
+          npm ci
+          npm run build:integre
+
+      - name: Musique — recopier dans le site
+        run: |
+          if [ -f _musique/maquette/dist-integre/ch/musique-app/index.html ] && [ -f _musique/maquette/dist-integre/org/musique-app/index.html ]; then
+            MUSIQUE_DIR="$GITHUB_WORKSPACE/_musique/maquette/dist-integre" npm run musique:copie
+          else
+            echo "::warning::Page Musique absente de ce déploiement (ni catalogue ni paquet en cache)"
+          fi
+
       # IndexNow, premier temps : recopier les sitemaps EN LIGNE avant que le
       # déploiement ne les remplace. Après, on soumet l'écart (étape en fin de
       # job). Ne peut pas échouer : le script n'écrit que des ✓/✗ au log.

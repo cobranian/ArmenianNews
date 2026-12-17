@@ -372,6 +372,8 @@ test('les alternates du sitemap suivent la vue de leur entree', () => {
 test('robots.txt pointe vers le sitemap de son propre domaine', () => {
   assert.ok(robotsFor('org').includes('Sitemap: https://armenianews.org/sitemap.xml'))
   assert.ok(robotsFor('ch').includes('Sitemap: https://armenieinfo.ch/sitemap.xml'))
+  assert.ok(robotsFor('ch').includes('Sitemap: https://armenieinfo.ch/sitemap-musique.xml'))
+  assert.ok(robotsFor('org').includes('Sitemap: https://armenianews.org/sitemap-musique.xml'))
 })
 
 // L'INVARIANT CENTRAL DE CE CHANTIER. Les alternates d'une page de vue doivent

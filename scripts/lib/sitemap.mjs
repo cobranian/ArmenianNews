@@ -171,6 +171,7 @@ ${urls}
 `
 }
 
+// sitemap-musique.xml : plan des pages Musique, recopié par scripts/musique-copie.mjs (2026-12-18)
 export function robotsFor(siteId) {
   const site = SITES[siteId]
   if (!site) throw new Error(`site inconnu : ${siteId}`)
@@ -179,5 +180,6 @@ User-agent: *
 Allow: /
 
 Sitemap: ${site.host}/sitemap.xml
+Sitemap: ${site.host}/sitemap-musique.xml
 `
 }
