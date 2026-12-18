@@ -283,3 +283,14 @@ test('(b) Facebook : finish 200 { success: false } = refus net, pas de video_id'
   assert.match(e.message, /facebook-reel\/finish/)
   assert.equal(isUncertain(e), false)
 })
+
+// Le dépôt passe en privé : une release GitHub n'y est plus lisible sans
+// jeton, et Facebook comme Instagram iraient chercher un 404. Les Reels sont
+// donc servis par le bucket R2 public déjà utilisé par les vidéos
+// d'actualité, et l'ancienne adresse de release est refusée.
+test('(f) Reels servis par R2, ancienne release refusée', async () => {
+  const { ACTU_VIDEO_HOST } = await import('../scripts/lib/actu-videos.mjs')
+  assert.equal(REEL_BASE, `${ACTU_VIDEO_HOST}/reels/`)
+  const e = await fetchReel('https://github.com/cobranian/ArmenianNews/releases/download/reels-1/x.mp4', async () => new Response(VIDEO)).catch((x) => x)
+  assert.ok(e instanceof Error)
+})

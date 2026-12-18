@@ -1,5 +1,5 @@
-# Les Shorts d'un article Culture publié : rendus ici, déposés dans la release
-# `reels-1`, inscrits dans src/data/reels.json (Reels Facebook et Instagram) et
+# Les Shorts d'un article Culture publié : rendus ici, déposés dans le bucket
+# R2 des Reels (reels/), inscrits dans src/data/reels.json (Reels Facebook et Instagram) et
 # mis en file pour YouTube (src/data/youtube-queue.json).
 #
 # Lancé par articles-publish.yml et articles-merged.yml juste après la fusion
@@ -33,7 +33,7 @@ concurrency:
 
 jobs:
   video:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 90
     env:
       GH_TOKEN: ${{ github.token }}
@@ -99,8 +99,14 @@ jobs:
           # mises en file. L'étape finale rougit le run pour les autres.
           echo "failed=${FAILED# }" >> "$GITHUB_OUTPUT"
 
-      - name: Déposer dans la release, inscrire, mettre en file
+      - name: Déposer dans R2, inscrire, mettre en file
         if: steps.plan.outputs.langs != ''
+        env:
+          # Jeton Cloudflare limité à « R2 : écriture » sur le bucket actu-video
+          # (scripts/lib/r2.mjs). Les Reels y vivent depuis que le dépôt est
+          # privé : une release GitHub n'est plus lisible par Meta.
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
         run: node scripts/video-publish.mjs "$SLUG" --dir video/out
 
       - name: Pousser sur main, déployer
@@ -125,7 +131,7 @@ jobs:
             fi
             # Refusé (le settle horaire a réécrit la file entre-temps : trois
             # rebases identiques échoueraient pareil). On repart de main et on
-            # refait l'inscription, sans renvoyer les MP4 — déjà dans la release.
+            # refait l'inscription, sans renvoyer les MP4 — déjà dans R2.
             git rebase --abort 2>/dev/null || true
             sleep 10
             git fetch origin main
@@ -138,7 +144,7 @@ jobs:
             fi
             git commit -m "data: vidéos de « $SLUG »"
           done
-          echo "::error::Push sur main impossible après 3 essais : les MP4 sont dans la release, relancez le workflow pour les inscrire."
+          echo "::error::Push sur main impossible après 3 essais : les MP4 sont dans R2, relancez le workflow pour les inscrire."
           exit 1
 
       # Une langue qui n'a pas rendu doit se voir sur #128 : le run finit rouge,

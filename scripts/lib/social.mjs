@@ -27,6 +27,7 @@ import { BRIEF_STRINGS } from '../../src/briefStrings.js'
 import { longDate } from './brief-links.mjs'
 import { createHmac, randomBytes } from 'node:crypto'
 import { creditedShortImages, cleanCredit } from './culture-short-credits.mjs'
+import { ACTU_VIDEO_HOST } from './actu-videos.mjs'
 
 // Un canal = un compte sur une plateforme, pour UNE langue. Les noms sont ceux
 // des secrets GitHub : un canal n'est actif que si TOUS ses secrets sont posés.
@@ -180,13 +181,16 @@ export function cultureItems(articles) {
   return out
 }
 
-// Les Reels : les Shorts Culture en musique, servis depuis une release GitHub
-// (une vidéo par langue n'a rien à faire dans le dépôt ni dans dist/).
+// Les Reels : les Shorts Culture en musique, servis depuis le bucket R2 public
+// des vidéos d'actualité, sous reels/ (une vidéo par langue n'a rien à faire
+// dans le dépôt ni dans dist/). Jusqu'au 18 déc. 2026 ils venaient de la
+// release GitHub `reels-1`, illisible une fois le dépôt privé : Facebook et
+// Instagram y auraient trouvé un 404.
 // `reels` (src/data/reels.json) : { [slug]: { [lang]: { asset, music } } }.
 // Un Reel n'existe que si l'article ET sa vidéo existent dans la langue :
 // URL, titre, description et image sont ceux de l'article, jamais réécrits
 // — sauf pour une variante (champ `article`, voir variantReels).
-export const REEL_BASE = 'https://github.com/cobranian/ArmenianNews/releases/download/reels-1/'
+export const REEL_BASE = `${ACTU_VIDEO_HOST}/reels/`
 
 export function reelItems(articles, reels) {
   const metaOf = new Map(articles.map((a) => [a.slug, a.meta]))

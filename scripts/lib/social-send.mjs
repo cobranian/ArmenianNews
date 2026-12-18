@@ -167,12 +167,12 @@ async function igPublish(id, c, f, wait, what) {
   }
 }
 
-// La vidéo d'un Reel ne vient QUE de la release du dépôt (REEL_BASE) : aucun
+// La vidéo d'un Reel ne vient QUE du bucket R2 des Reels (REEL_BASE) : aucun
 // contenu publié ne fait télécharger une adresse arbitraire. L'URL est
-// normalisée avant le contrôle (un `../` sortirait sinon de la release).
-// GitHub redirige vers son CDN (objects/release-assets.githubusercontent.com,
-// URL signée) : la redirection est suivie à la main, en https seulement, et
-// sans aucune clé — rien d'authentifié ne part vers ces hôtes.
+// normalisée avant le contrôle (un `../` sortirait sinon de reels/).
+// R2 sert directement ; la redirection vers le CDN de GitHub
+// (objects/release-assets.githubusercontent.com) date de l'ancienne release
+// et reste suivie à la main, en https seulement, sans aucune clé.
 // Un échec ici est toujours sûr : rien n'est encore parti chez Meta.
 export async function fetchReel(url, f = fetch) {
   return (await downloadReel(url, f)).video
@@ -188,7 +188,7 @@ async function downloadReel(url, f) {
   } catch {
     throw new Error('reel/vidéo : URL invalide')
   }
-  if (!u.startsWith(REEL_BASE)) throw new Error(`reel/vidéo : hors de la release, refusée (${new URL(u).host})`)
+  if (!u.startsWith(REEL_BASE)) throw new Error(`reel/vidéo : hors du bucket des Reels, refusée (${new URL(u).host})`)
   let res
   for (let hops = 0; ; hops++) {
     try {
@@ -235,7 +235,7 @@ async function rupload(f, path, id, token, video, what) {
 }
 
 // Les Reels (Shorts Culture en musique). La vidéo est téléchargée AVANT
-// d'ouvrir quoi que ce soit chez Meta : une release injoignable ne laisse
+// d'ouvrir quoi que ce soit chez Meta : un bucket injoignable ne laisse
 // aucune session orpheline.
 const REEL_SENDERS = {
   // Reels Publishing API des Pages : start → dépôt → finish (qui publie).

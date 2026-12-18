@@ -49,7 +49,7 @@ test('hourly.yml : Google après IndexNow, même écart, secret seulement à cet
   const i = y.indexOf('IndexNow — soumettre les pages nouvelles')
   const g = y.indexOf('Google — renvoyer les sitemaps changés')
   assert.ok(i > 0 && g > i)
-  assert.match(y.slice(g), /^[^\n]*\n\s*if: success\(\)\n\s*env:\n\s*GSC_SERVICE_ACCOUNT: \$\{\{ secrets\.GSC_SERVICE_ACCOUNT \}\}\n\s*run: node scripts\/gsc-sitemaps\.mjs --since "\$RUNNER_TEMP\/sitemaps-avant"/)
+  assert.match(y.slice(g), /^[^\n]*\n\s*if: always\(\) && \(steps\.firebase\.outcome == 'success' \|\| steps\.vps\.outcome == 'success'\) && steps\.probe\.outcome != 'failure'\n\s*env:\n\s*GSC_SERVICE_ACCOUNT: \$\{\{ secrets\.GSC_SERVICE_ACCOUNT \}\}\n\s*run: node scripts\/gsc-sitemaps\.mjs --since "\$RUNNER_TEMP\/sitemaps-avant"/)
   assert.equal(y.match(/GSC_SERVICE_ACCOUNT: \$\{\{/g).length, 1)
 })
 

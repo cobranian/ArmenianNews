@@ -130,9 +130,11 @@ test('video.yml : push refusé → reset sur origin/main, inscription rejouée s
   assert.deepEqual([...pos].sort((a, b) => a - b), pos, 'ordre de la reprise')
 })
 
-test('video-publish.mjs : --register-only n’appelle jamais gh release upload', async () => {
+test('video-publish.mjs : --register-only n’envoie jamais de MP4 dans R2', async () => {
   const src = (await readFile(new URL('../scripts/video-publish.mjs', import.meta.url), 'utf-8')).replace(/\r\n/g, '\n')
   assert.match(src, /'register-only': \{ type: 'boolean', default: false \}/)
   assert.match(src, /for \(const f of values\['register-only'\] \? \[\] : found\)/)
-  assert.ok(src.indexOf("values['register-only'] ? [] : found") < src.indexOf("'release', 'upload'"))
+  // Un seul envoi, et dans la boucle que --register-only vide.
+  assert.equal(src.split('r2Put(').length - 1, 1)
+  assert.ok(src.indexOf("values['register-only'] ? [] : found") < src.indexOf('r2Put('))
 })
