@@ -26,7 +26,7 @@ permissions:
 # social, lui, n'est jamais annulé.
 jobs:
   snapshot:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     concurrency:
       group: deploy
       cancel-in-progress: true
@@ -353,6 +353,10 @@ jobs:
         run: node scripts/indexnow.mjs --save "$RUNNER_TEMP/sitemaps-avant"
 
       - name: Deploy to Firebase Hosting
+        # DEPLOY_TARGET (variable de dépôt) : `firebase` (défaut, sans
+        # variable), `both` pendant l'essai du VPS et les semaines de secours,
+        # `vps` une fois Firebase Hosting abandonné.
+        if: (vars.DEPLOY_TARGET || 'firebase') != 'vps'
         env:
           # UNE CLÉ PAR VITRINE, chacune Firebase Hosting Admin sur SON projet
           # seulement — et rien d'autre (cloisonnement du 11 nov. 2026). Avant,
@@ -433,6 +437,22 @@ jobs:
       # slug jumeau de l'autre langue doit rediriger. Quelques essais espacés,
       # parce que le CDN met parfois une dizaine de secondes à servir la
       # nouvelle version.
+      # Le VPS Infomaniak (docs/superpowers/specs/2026-12-18-hebergement-maison-
+      # infomaniak-design.md). Une version neuve par passage, activée seulement
+      # si l'envoi a réussi (scripts/lib/releases.mjs) ; la clé n'ouvre sur le
+      # VPS que robot-gate (infra/vps/robot-gate.sh). Le runner de la maison
+      # seul a rsync et le chemin réseau : ne pas poser DEPLOY_TARGET tant que
+      # ROBOT_RUNNER ne vaut pas `maison`.
+      - name: Déployer sur le VPS
+        if: vars.DEPLOY_TARGET == 'both' || vars.DEPLOY_TARGET == 'vps'
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          node scripts/deploy-vps.mjs --site ch
+          node scripts/deploy-vps.mjs --site org
+
       - name: Sonder la production (404 francs, slugs jumeaux, brève, culture, de/it, jeux)
         run: |
           # url, code attendu[, Location attendu tel que Firebase l'écrit —
@@ -505,6 +525,21 @@ jobs:
           GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
         run: node scripts/gsc-sitemaps.mjs --since "$RUNNER_TEMP/sitemaps-avant"
 
+      # « Je suis vivant » au service de surveillance (dead man's switch) : sans
+      # signal pendant 3 h — runner de la maison éteint, box coupée, job figé —
+      # Nareg est alerté sur son téléphone. /fail signale un passage en échec.
+      # Sans le secret, l'étape ne fait rien.
+      - name: Signal « robot vivant »
+        if: always()
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_URL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          [ -n "$HC_PING_URL" ] || exit 0
+          suffix=""
+          [ "$JOB_STATUS" = "success" ] || suffix="/fail"
+          curl -fsS -m 10 --retry 3 "$HC_PING_URL$suffix" > /dev/null || true
+
   # Publication sur les réseaux (scripts/social-post.mjs). Job À PART, pour que
   # ses secrets ne soient visibles que de lui : ni le scrape, ni le build, ni
   # les scripts tiers du déploiement ne les reçoivent. Les secrets vivent dans
@@ -517,7 +552,7 @@ jobs:
   social:
     needs: snapshot
     if: needs.snapshot.result == 'success'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     environment: social
     # Jamais annulé : un seul envoi à la fois, les suivants attendent (GitHub
     # n'en garde qu'un en attente — le plan suivant reprendra le reste).
@@ -677,7 +712,7 @@ jobs:
   youtube:
     needs: [snapshot, social]
     if: always() && needs.snapshot.result == 'success'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     concurrency:
       group: youtube
       cancel-in-progress: false

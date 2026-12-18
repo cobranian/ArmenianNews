@@ -29,7 +29,7 @@ concurrency:
 jobs:
   send:
     if: github.event_name == 'workflow_dispatch' || vars.NEWSLETTER_ENABLED == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     environment: newsletter
     permissions:
       contents: write # pousser le registre src/data/newsletter-sent.json
