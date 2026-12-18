@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:23:42.700Z",
+  "generatedAt": "2026-12-18T19:04:56.186Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Բրիտանիայի վարչապետը մտադիր է Լորդերի պալատը փոխարինել ընտրովի Սենատով",
+            "url": "https://hy.armradio.am/archives/777911",
+            "date": "2026-12-18T18:59:33.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/e7dc09b0-fae8-11f1-a992-c729a2a68608.jpg-768x432.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Խաղային ավտոմատ՝ գրպանում. Եվրոպան TikTok-ին ռեկորդային տուգանք նշանակեց",
             "url": "https://hy.armradio.am/archives/777860",
             "date": "2026-12-18T18:15:00.000Z",
@@ -1435,13 +1442,6 @@
             "url": "https://hy.armradio.am/archives/777709",
             "date": "2026-12-18T04:00:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2013/09/senate.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Ներկայացուցիչների պալատը հաղթահարել է Թրամփի վետոն Էփշտեյնի արխիվների հարցով. հերթը Սենատինն է",
-            "url": "https://hy.armradio.am/archives/777687",
-            "date": "2026-12-17T18:47:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/b8e5a330-f9ff-11f1-a195-6ddc92c85b8a.jpg-768x431.webp",
             "category": "Կարևոր"
           }
         ]
@@ -3147,6 +3147,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "L’Abkhazie ouvre une enquête criminelle sur un livre d’histoire concernant les Arméniens de la région",
+          "url": "https://armenieinfo.tv/labkhazie-ouvre-une-enquete-criminelle-sur-un-livre-dhistoire-concernant-les-armeniens-de-la-region/",
+          "date": "2026-12-18T18:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797474920-5996.jpg",
+          "rubric": "societe"
+        },
+        {
           "title": "Le parquet demande la confiscation de 6 biens immobiliers et 183 milliards de drams à Karen Vanetsyan",
           "url": "https://armenieinfo.tv/le-parquet-demande-la-confiscation-de-6-biens-immobiliers-et-183-milliards-de-drams-a-karen-vanetsyan/",
           "date": "2026-12-18T17:30:00.000Z",
@@ -3208,13 +3215,6 @@
           "date": "2026-12-17T18:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797136320-6473.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "La Turquie exporte du ciment par rail vers l’Arménie, une première historique",
-          "url": "https://armenieinfo.tv/la-turquie-exporte-du-ciment-par-rail-vers-larmenie-une-premiere-historique/",
-          "date": "2026-12-17T17:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797388553-6165.jpg",
-          "rubric": "economie"
         }
       ]
     }
@@ -5606,6 +5606,13 @@
         "label": "Top Stories",
         "articles": [
           {
+            "title": "UCLA Forum Explores How Armenia’s Education System Can Serve as a Global Blueprint",
+            "url": "https://asbarez.com/ucla-forum-explores-how-armenias-education-system-can-serve-as-a-global-blueprint/",
+            "date": "2026-12-18T18:38:30.000Z",
+            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/18103745/aei-ucla-forum.jpeg",
+            "rubric": "armenie"
+          },
+          {
             "title": "As Pashinyan Defends Turkey’s TRIPP Role, More Questions Arise about Armenia’s Position",
             "url": "https://asbarez.com/as-pashinyan-supports-turkeys-tripp-role-more-questions-arise-about-armenias-position/",
             "date": "2026-12-17T23:17:52.000Z",
@@ -5667,13 +5674,6 @@
             "date": "2026-12-16T20:53:24.000Z",
             "image": "https://media.asbarez.com/wp-content/uploads/2026/12/16140826/Amirian-1-1.jpg",
             "rubric": "culture"
-          },
-          {
-            "title": "Harry Kezelian III Appointed Director of Alex & Marie Manoogian Museum and Edward & Helen Mardigian Library",
-            "url": "https://asbarez.com/harry-kezelian-iii-appointed-director-of-alex-marie-manoogian-museum-and-edward-helen-mardigian-library/",
-            "date": "2026-12-16T20:47:26.000Z",
-            "image": "https://media.asbarez.com/wp-content/uploads/2026/12/16140631/Harry-Kezelian-III-1.jpg",
-            "rubric": "diaspora"
           }
         ]
       },
@@ -7027,6 +7027,12 @@
       "label": "Diáspora",
       "articles": [
         {
+          "title": "Aram I exige la retirada de Israel del sur del Líbano tras reunirse con el líder druso Sami Abi Al-Muna",
+          "url": "https://soyarmenio.com/aram-i-retirada-israel-sur-libano/",
+          "date": "2026-12-18T19:05:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/aram-israel-Libano-768x512.jpg"
+        },
+        {
           "title": "Debate en el Parlamento de Turquía por cementerios armenios y la inscripción perdida de Ahmed-i Xânî",
           "url": "https://soyarmenio.com/debate-parlamento-turquia-cementerios-armenios/",
           "date": "2026-12-18T05:00:00.000Z",
@@ -7079,12 +7085,6 @@
           "url": "https://soyarmenio.com/adolescentes-israelies-barrio-armenio-jerusalen/",
           "date": "2026-12-14T14:45:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/barrio-armenio-Jerusalen-768x487.jpg"
-        },
-        {
-          "title": "Al menos 1.487 ciudadanos armenios firmaron contrato con el ejército ruso en Ucrania",
-          "url": "https://soyarmenio.com/ciudadanos-armenios-ejercito-ruso-ucrania/",
-          "date": "2026-12-14T13:30:04.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2025/07/Karapetyan-y-lnos-mercenarios.jpg"
         }
       ]
     },
@@ -7225,6 +7225,12 @@
       "label": "Mundo",
       "articles": [
         {
+          "title": "Aram I exige la retirada de Israel del sur del Líbano tras reunirse con el líder druso Sami Abi Al-Muna",
+          "url": "https://soyarmenio.com/aram-i-retirada-israel-sur-libano/",
+          "date": "2026-12-18T19:05:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/aram-israel-Libano-768x512.jpg"
+        },
+        {
           "title": "Vaticano y Armenia presentan en Roma un sello conjunto por los 350 años de Mekhitar de Sebaste",
           "url": "https://soyarmenio.com/sello-mekhitar-de-sebaste-vaticano-haypost/",
           "date": "2026-12-18T17:05:00.000Z",
@@ -7277,12 +7283,6 @@
           "url": "https://soyarmenio.com/familia-hrant-dink-nueva-investigacion-asesinato/",
           "date": "2026-12-17T19:05:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/familia-hrant-dink-768x432.jpg"
-        },
-        {
-          "title": "Maka Bojorishvili afirma que la ruta TRIPP no amenaza el tránsito de Georgia y descarta sumarse al formato 3+3",
-          "url": "https://soyarmenio.com/bojorishvili-ruta-tripp-transito-georgia/",
-          "date": "2026-12-17T18:15:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/bojorishvili-tripp-georgia-768x512.jpg"
         }
       ]
     },
@@ -11102,6 +11102,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Գերմանիայում կոչ են արել հասնել նրան, որ Ադրբեջանը փոխհատուցում վճարի արցախահայերին, և դատապարտել եկեղեցու դեմ բռնաճնշումները",
+            "url": "https://news.am/hy/news/1082288",
+            "date": "2026-12-18T18:35:49.000Z",
+            "image": "https://news.am/storage/media/26/07/10/E2F2A166iEMzntaz.webp"
+          },
+          {
+            "title": "Թուրքիան այլևս խոչընդոտներ չի տեսնում «Թրամփի ուղու» բացման համար․ «Օրվա ամփոփում»՝ ռուսերեն",
+            "url": "https://news.am/hy/news/1082287",
+            "date": "2026-12-18T18:33:07.000Z",
+            "image": "https://img.youtube.com/vi/V0beYAFPlcc/maxresdefault.jpg"
+          },
+          {
             "title": "Ընդգծվել է հանուն Հայաստանի պետականության համազգային համախմբման հրամայականը. Արամ Ա–ն հանդիպել է ՀՅԴ–ականների հետ",
             "url": "https://news.am/hy/news/1082286",
             "date": "2026-12-18T18:22:14.000Z",
@@ -11148,18 +11160,6 @@
             "url": "https://news.am/hy/news/1082275",
             "date": "2026-12-18T16:10:21.000Z",
             "image": "https://news.am/storage/media/26/12/11/6zJojbb4ilTTkmjb.webp"
-          },
-          {
-            "title": "Պուտինը հայտարարել է ԱՊՀ երկրների ղեկավարների, այդ թվում՝ Փաշինյանի հետ հանդիպման մասին",
-            "url": "https://news.am/hy/news/1082273",
-            "date": "2026-12-18T16:06:37.000Z",
-            "image": "https://news.am/storage/media/26/05/29/wzyJT5j67bXwjQIB.webp"
-          },
-          {
-            "title": "Ռումինիան հայտարարել է, որ Ռուսաստանից համակարգվող մի շարք դիվերսիաներ է կանխել",
-            "url": "https://news.am/hy/news/1082259",
-            "date": "2026-12-18T16:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/2VLBMoqc7FuwkhrD.webp"
           }
         ]
       },
@@ -11234,6 +11234,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Ինտերի» մեկնարկային կազմը",
+            "url": "https://sport.news.am/arm/news/171007/",
+            "date": "2026-12-18T18:38:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171007.jpg"
+          },
+          {
             "title": "Նարեկ Գրիգորյանը՝ գոլի եւ գոլային փոխանցման հեղինակ Ռումինիայում (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/171006/",
             "date": "2026-12-18T18:19:00.000Z",
@@ -11286,12 +11292,6 @@
             "url": "https://sport.news.am/arm/news/170999/",
             "date": "2026-12-18T12:02:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170999.jpg"
-          },
-          {
-            "title": "ՊՍԺ-ն այս ամիս կերկարաձգի պայմանագրերը առանցքային խաղացողների հետ",
-            "url": "https://sport.news.am/arm/news/170996/",
-            "date": "2026-12-18T11:11:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170996.jpg"
           }
         ]
       },
@@ -11299,6 +11299,12 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "ԵՄ-ն Սերբիային 60 միլիոն եվրո կհատկացնի գործարանում 14 մարդու կյանք խլած պայթյուններից հետո",
+            "url": "https://news.am/hy/news/1082242",
+            "date": "2026-12-18T19:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/14/2PZWeZB8OHh5N8il.webp"
+          },
           {
             "title": "ԵՄ-ն Ուկրաինային կոչ է անում «չդանդաղեցնել բարեփոխումների տեմպը» նոր ֆինանսավորում ստանալուց առաջ",
             "url": "https://news.am/hy/news/1082245",
@@ -11352,12 +11358,6 @@
             "url": "https://news.am/hy/news/1082216",
             "date": "2026-12-18T12:37:36.000Z",
             "image": "https://news.am/storage/media/26/12/18/1tUxGPCkiZYPJSgv.webp"
-          },
-          {
-            "title": "Բնակիչներն իրենք պետք է մասնակցեն իրենց նոր շենքերի ջրամատակարարման ֆինանսավորմանը. Փաշինյան",
-            "url": "https://news.am/hy/news/1082215",
-            "date": "2026-12-18T12:32:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/CW4LClpVn5sSktrn.webp"
           }
         ]
       },
@@ -11564,6 +11564,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "ԵՄ-ն Սերբիային 60 միլիոն եվրո կհատկացնի գործարանում 14 մարդու կյանք խլած պայթյուններից հետո",
+            "url": "https://news.am/hy/news/1082242",
+            "date": "2026-12-18T19:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/14/2PZWeZB8OHh5N8il.webp"
+          },
+          {
             "title": "Ռումինիան հայտարարել է, որ Ռուսաստանից համակարգվող մի շարք դիվերսիաներ է կանխել",
             "url": "https://news.am/hy/news/1082259",
             "date": "2026-12-18T16:01:00.000Z",
@@ -11616,12 +11622,6 @@
             "url": "https://news.am/hy/news/1082077",
             "date": "2026-12-17T19:54:00.000Z",
             "image": "https://news.am/storage/media/26/07/13/RZe8ApXfodHChNXs.webp"
-          },
-          {
-            "title": "Հսկայական փոս Ծիծեռնակաբերդի խճուղում. 7 մեքենա է վնասվել, վարորդները ստիպված փոսը աղբարկղով են փակել",
-            "url": "https://news.am/hy/news/1082075",
-            "date": "2026-12-17T19:24:35.000Z",
-            "image": "https://news.am/storage/media/26/12/17/TpDDvNElAtZwboBS.webp"
           }
         ]
       },
@@ -11764,6 +11764,30 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "После заявлений Лукашенко о Карабахе главы МИД Азербайджана и Беларуси созвонились",
+            "url": "https://news.am/ru/news/1082290",
+            "date": "2026-12-18T19:10:05.000Z",
+            "image": "https://news.am/storage/media/26/08/28/SVhvwAAc1Ye1n9dG.webp"
+          },
+          {
+            "title": "В Германии призвали добиться от Азербайджана компенсации армянам Арцаха и осудить репрессии против церкви",
+            "url": "https://news.am/ru/news/1082288",
+            "date": "2026-12-18T18:35:49.000Z",
+            "image": "https://news.am/storage/media/26/07/10/E2F2A166iEMzntaz.webp"
+          },
+          {
+            "title": "Турция больше не видит препятствий для открытия «Маршрута Трампа»: «Итоги дня» – видеоновости на русском",
+            "url": "https://news.am/ru/news/1082287",
+            "date": "2026-12-18T18:32:36.000Z",
+            "image": "https://img.youtube.com/vi/V0beYAFPlcc/maxresdefault.jpg"
+          },
+          {
+            "title": "Арам I встретился с представителями Дашнакцутюн: подчеркнута необходимость общенационального сплочения во имя государственности Армении",
+            "url": "https://news.am/ru/news/1082286",
+            "date": "2026-12-18T18:22:14.000Z",
+            "image": "https://news.am/storage/media/26/12/18/GITLc6z8hi2xTC3H.webp"
+          },
+          {
             "title": "ЕС призывает Украину «не сбавлять темп» реформ в преддверии получения нового финансирования",
             "url": "https://news.am/ru/news/1082245",
             "date": "2026-12-18T18:01:00.000Z",
@@ -11798,30 +11822,6 @@
             "url": "https://news.am/ru/news/1082271",
             "date": "2026-12-18T16:49:00.000Z",
             "image": "https://img.youtube.com/vi/gIIaBWpkN1U/maxresdefault.jpg"
-          },
-          {
-            "title": "МИД России: 22 декабря будут обсуждены перспективы участия Армении в ЕАЭС",
-            "url": "https://news.am/ru/news/1082275",
-            "date": "2026-12-18T16:10:21.000Z",
-            "image": "https://news.am/storage/media/26/12/11/6zJojbb4ilTTkmjb.webp"
-          },
-          {
-            "title": "Путин анонсировал встречу с лидерами стран СНГ, в том числе с Пашиняном",
-            "url": "https://news.am/ru/news/1082273",
-            "date": "2026-12-18T16:06:37.000Z",
-            "image": "https://news.am/storage/media/26/05/29/wzyJT5j67bXwjQIB.webp"
-          },
-          {
-            "title": "Румыния заявила о предотвращении серии диверсий, координируемых из России",
-            "url": "https://news.am/ru/news/1082259",
-            "date": "2026-12-18T16:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/2VLBMoqc7FuwkhrD.webp"
-          },
-          {
-            "title": "Армения и ЕС обсудили реализацию Стратегической повестки партнёрства",
-            "url": "https://news.am/ru/news/1082272",
-            "date": "2026-12-18T15:52:36.000Z",
-            "image": "https://news.am/storage/media/26/12/18/hyfGU6YTZaovJevG.webp"
           }
         ]
       },
@@ -11896,6 +11896,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Объявлен стартовый состав «Интера»",
+            "url": "https://sport.news.am/rus/news/171007/",
+            "date": "2026-12-18T18:38:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171007.jpg"
+          },
+          {
+            "title": "Нарек Григорян - автор гола и голевой передачи в Румынии (видео)",
+            "url": "https://sport.news.am/rus/news/171006/",
+            "date": "2026-12-18T18:19:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171006.jpg"
+          },
+          {
             "title": "Forbes: Топ-10 самых высокооплачиваемых спортсменок года",
             "url": "https://sport.news.am/rus/news/171004/",
             "date": "2026-12-18T17:34:00.000Z",
@@ -11942,18 +11954,6 @@
             "url": "https://sport.news.am/rus/news/170990/",
             "date": "2026-12-18T07:24:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170990.jpg"
-          },
-          {
-            "title": "Лига конференций։ Лучшие голы дня (видео)",
-            "url": "https://sport.news.am/rus/news/170991/",
-            "date": "2026-12-18T06:50:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170991.jpg"
-          },
-          {
-            "title": "Бундеслига: Матчем «Бавария» - «Вердер» стартует 14-й тур",
-            "url": "https://sport.news.am/rus/news/170984/",
-            "date": "2026-12-18T06:09:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170984.jpg"
           }
         ]
       },
@@ -11961,6 +11961,12 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "ЕС выделит Сербии 60 млн евро после взрывов на заводе, унёсших жизни 14 человек",
+            "url": "https://news.am/ru/news/1082242",
+            "date": "2026-12-18T19:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/14/2PZWeZB8OHh5N8il.webp"
+          },
           {
             "title": "ЕС призывает Украину «не сбавлять темп» реформ в преддверии получения нового финансирования",
             "url": "https://news.am/ru/news/1082245",
@@ -12014,12 +12020,6 @@
             "url": "https://news.am/ru/news/1082216",
             "date": "2026-12-18T12:37:36.000Z",
             "image": "https://news.am/storage/media/26/12/18/1tUxGPCkiZYPJSgv.webp"
-          },
-          {
-            "title": "Пашинян: Жители должны сами участвовать в финансировании водоснабжения своих новых домов",
-            "url": "https://news.am/ru/news/1082215",
-            "date": "2026-12-18T12:32:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/CW4LClpVn5sSktrn.webp"
           }
         ]
       },
@@ -12226,6 +12226,12 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "ЕС выделит Сербии 60 млн евро после взрывов на заводе, унёсших жизни 14 человек",
+            "url": "https://news.am/ru/news/1082242",
+            "date": "2026-12-18T19:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/14/2PZWeZB8OHh5N8il.webp"
+          },
+          {
             "title": "Румыния заявила о предотвращении серии диверсий, координируемых из России",
             "url": "https://news.am/ru/news/1082259",
             "date": "2026-12-18T16:01:00.000Z",
@@ -12278,12 +12284,6 @@
             "url": "https://news.am/ru/news/1082077",
             "date": "2026-12-17T19:54:00.000Z",
             "image": "https://news.am/storage/media/26/07/13/RZe8ApXfodHChNXs.webp"
-          },
-          {
-            "title": "Огромная яма на Цицернакабердском шоссе: повреждены семь машин, водителям пришлось закрыть яму мусорным контейнером",
-            "url": "https://news.am/ru/news/1082075",
-            "date": "2026-12-17T19:24:35.000Z",
-            "image": "https://news.am/storage/media/26/12/17/TpDDvNElAtZwboBS.webp"
           }
         ]
       },
