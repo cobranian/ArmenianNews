@@ -6004,6 +6004,10 @@
     "lastCallAt": "2026-12-15T07:31:54.926Z"
   },
   "https://news.am/en/news/1081394": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Central Bank of Armenia issued a silver collector coin titled \"Notre-Dame de Paris\" on Tuesday as part of its \"Historical Doors\" series. The coin's reverse depicts the Portal of the Last Judgment from the cathedral's facade, while the obverse features Armenia's coat of arms. The cathedral, a masterpiece of Gothic architecture in Paris, has three portals adorned with 12th and 13th-century carvings. The coin was minted at the B.H. Mayer Mint in Germany."
+    },
     "url": "https://news.am/en/news/1081394",
     "lang": "en",
     "source": "newsam",
@@ -6011,8 +6015,9 @@
     "image": "https://news.am/storage/media/26/12/15/RecchsqfpZlLW99L.webp",
     "rubric": "culture",
     "date": "2026-12-15T06:30:00.000Z",
-    "checkedAt": "2026-12-15T09:31:38.310Z",
-    "stub": true
+    "checkedAt": "2026-12-18T05:30:43.771Z",
+    "hash": "3463799994af",
+    "lastCallAt": "2026-12-18T05:30:43.771Z"
   },
   "https://news.am/en/news/1081405": {
     "url": "https://news.am/en/news/1081405",
@@ -7046,15 +7051,20 @@
     "stub": true
   },
   "https://news.am/hy/news/1081393": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Միջազգային կազմակերպությունների և հասարակական կազմակերպությունների փորձով Հրայր Պալեանը հրապարակել է «Հայաստանի նոր Սահմանադրության կառավարման մոդելի տարբերակները» վերլուծական զեկույցը։ Զեկույցում համեմատական վերլուծության են ենթարկվում 1995 և 2015թ. Սահմանադրությունները, ինչպես նաև Կառավարության 2026 թվականի նոյեմբերի 23-ին հրապարակած նախագիծը։ Հեղինակը դիտարկում է կառավարման մոդելները, իշխանությունների հավասարակշռության և անկախ պետական ինստիտուտների ձևավորման հարցերը։"
+    },
     "url": "https://news.am/hy/news/1081393",
     "lang": "hy",
     "source": "newsam",
     "title": "Հրայր Պալեանը հրապարակել է Հայաստանի նոր Սահմանադրության նախագծի կառավարման մոդելներին վերաբերող վերլուծական զեկույց",
     "image": "https://news.am/storage/media/26/12/15/6EPirYf5JZvQ6NLQ.webp",
-    "rubric": "politique",
+    "rubric": "opinion",
     "date": "2026-12-15T06:36:19.000Z",
-    "checkedAt": "2026-12-15T07:31:54.926Z",
-    "stub": true
+    "checkedAt": "2026-12-18T05:30:43.771Z",
+    "hash": "787c3d9027d2",
+    "lastCallAt": "2026-12-18T05:30:43.771Z"
   },
   "https://news.am/hy/news/1081394": {
     "url": "https://news.am/hy/news/1081394",
@@ -7133,6 +7143,8 @@
     "stub": true
   },
   "https://news.am/hy/news/1081407": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://news.am/hy/news/1081407",
     "lang": "hy",
     "source": "newsam",
@@ -7140,8 +7152,7 @@
     "image": "https://i.ytimg.com/vi/S-v2mMtpVqg/hqdefault.jpg",
     "rubric": "economie",
     "date": "2026-12-15T06:30:04.000Z",
-    "checkedAt": "2026-12-15T07:31:54.926Z",
-    "stub": true
+    "checkedAt": "2026-12-18T05:30:43.771Z"
   },
   "https://news.am/hy/news/1081410": {
     "attempts": 1,
@@ -9006,17 +9017,26 @@
     "stub": true
   },
   "https://news.am/ru/news/1081393": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Грайр Палеан, имеющий около 35 лет опыта в международных структурах, опубликовал аналитический доклад «Варианты модели государственного управления для новой Конституции Армении». В документе рассматриваются различные модели управления, вопросы баланса между ветвями власти и формирования независимых государственных институтов. Автор также предлагает конституционные решения для Армении. Доклад доступен для ознакомления по указанной ссылке."
+    },
     "url": "https://news.am/ru/news/1081393",
     "lang": "ru",
     "source": "newsam",
     "title": "Опубликован аналитический доклад о моделях государственного управления для проекта новой Конституции Армении",
     "image": "https://news.am/storage/media/26/12/15/6EPirYf5JZvQ6NLQ.webp",
-    "rubric": "politique",
+    "rubric": "opinion",
     "date": "2026-12-15T06:36:19.000Z",
-    "checkedAt": "2026-12-15T07:31:54.926Z",
-    "stub": true
+    "checkedAt": "2026-12-18T05:30:43.771Z",
+    "hash": "7783918a918f",
+    "lastCallAt": "2026-12-18T05:30:43.771Z"
   },
   "https://news.am/ru/news/1081394": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Центральный банк Армении 15 декабря 2026 года вводит в обращение серебряную памятную монету «Собор Парижской Богоматери» из серии «Исторические двери». На реверсе монеты изображен «Портал Страшного суда» собора Нотр-Дам де Пари, созданный между 1220 и 1230 годами. Монета отчеканена на монетном дворе B.H. Mayer Mint в Германии. Об этом сообщили в пресс-службе ЦБ Армении."
+    },
     "url": "https://news.am/ru/news/1081394",
     "lang": "ru",
     "source": "newsam",
@@ -9024,8 +9044,9 @@
     "image": "https://news.am/storage/media/26/12/15/RecchsqfpZlLW99L.webp",
     "rubric": "culture",
     "date": "2026-12-15T06:30:00.000Z",
-    "checkedAt": "2026-12-15T07:31:54.926Z",
-    "stub": true
+    "checkedAt": "2026-12-18T05:30:43.771Z",
+    "hash": "c9a62b1c9d18",
+    "lastCallAt": "2026-12-18T05:30:43.771Z"
   },
   "https://news.am/ru/news/1081395": {
     "url": "https://news.am/ru/news/1081395",
