@@ -16,6 +16,9 @@
 set -euo pipefail
 
 BASE=/srv/site
+# Racine de remplacement pour les tests seulement : sshd pose toujours
+# SSH_CONNECTION, que le client ne peut pas vider — par SSH, jamais pris.
+if [ -z "${SSH_CONNECTION:-}" ] && [ -n "${ROBOT_GATE_BASE:-}" ]; then BASE=$ROBOT_GATE_BASE; fi
 REL='^[0-9]{8}-[0-9]{6}$'
 SITE='^(ch|org)$'
 cmd="${SSH_ORIGINAL_COMMAND:-}"
@@ -53,6 +56,12 @@ case "${w[0]}" in
     kind=rsync ;;
   *) deny ;;
 esac
+
+# rsync n'écrit que dans une version NEUVE : réécrire une version scellée,
+# ou celle en ligne, contournerait les contrôles d'activate.
+if [ "$kind" = rsync ] && [ -e "$BASE/$site/releases/$rel" ]; then
+  echo "robot-gate : la version $rel existe déjà" >&2; exit 1
+fi
 
 if [ "${ROBOT_GATE_PARSE:-}" = "1" ]; then
   echo "$kind $site${rel:+ $rel}"

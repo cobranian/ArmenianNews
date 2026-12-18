@@ -10,6 +10,9 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync, spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
+import { mkdtempSync, mkdirSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import { releaseName, toPrune, deploySite, keyDir } from '../scripts/lib/releases.mjs'
 
 test('releaseName en UTC, triable', () => {
@@ -114,3 +117,15 @@ test('porte : tout le reste est refusé', { skip: !hasBash }, () => {
 test('porte : mode analyse n’exécute rien', { skip: !hasBash }, () => {
   assert.equal(execFileSync('bash', [gate], { env: { ...process.env, ROBOT_GATE_PARSE: '1', SSH_ORIGINAL_COMMAND: 'list ch' }, encoding: 'utf8' }).trim(), 'list ch')
 })
+
+// rsync n'écrit que dans une version NEUVE : sinon la clé du robot pourrait
+// réécrire une version scellée, ou celle en ligne, sans passer par activate.
+test('porte : rsync refusé vers une version qui existe déjà', { skip: !hasBash }, () => {
+  const base = mkdtempSync(join(tmpdir(), 'gate-'))
+  mkdirSync(join(base, 'ch', 'releases', '20261218-120000'), { recursive: true })
+  const run = (rel) => spawnSync('bash', [gate], { env: { ...process.env, ROBOT_GATE_PARSE: '1', ROBOT_GATE_BASE: base.replace(/\\/g, '/'), SSH_CONNECTION: '', SSH_ORIGINAL_COMMAND: `rsync --server -logDtpre.iLsfxCIvu --delete . ch/releases/${rel}/` }, encoding: 'utf8' })
+  assert.notEqual(run('20261218-120000').status, 0)
+  assert.equal(run('20261218-130000').status, 0)
+  rmSync(base, { recursive: true, force: true })
+})
+
