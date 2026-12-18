@@ -5489,6 +5489,10 @@
     "lastCallAt": "2026-12-15T04:31:16.096Z"
   },
   "https://med.news.am/en/news/43378": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Spanish researchers published a systematic review and meta-analysis of 17 studies in the journal Nutrients. They found a healthy plant-based diet rich in fruits, vegetables, whole grains, legumes, and nuts was associated with a 27% lower risk of liver cancer and a 30% lower risk of cirrhosis. The benefits occurred without eliminating meat or fish. Unhealthy plant-based diets were linked to a 24% higher risk of liver disease."
+    },
     "url": "https://med.news.am/en/news/43378",
     "lang": "en",
     "source": "newsam",
@@ -5496,8 +5500,9 @@
     "image": "https://med.news.am/storage/media/26/12/14/OAnnoq4dfYbRiO1d.webp",
     "rubric": "societe",
     "date": "2026-12-15T06:04:00.000Z",
-    "checkedAt": "2026-12-16T15:30:52.666Z",
-    "stub": true
+    "checkedAt": "2026-12-18T06:30:59.230Z",
+    "hash": "19c32ccf7497",
+    "lastCallAt": "2026-12-18T06:30:59.230Z"
   },
   "https://med.news.am/en/news/43379": {
     "attempts": 1,
