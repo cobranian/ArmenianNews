@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-18",
+  "lang": "es",
+  "generatedAt": "2026-12-18T03:32:53.554Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa está dominada por las declaraciones del primer ministro Nikol Pashinyan sobre la normalización con Turquía, el proyecto de corredor TRIPP y la situación política interna, junto con decisiones judiciales y administrativas relevantes.",
+  "topics": [
+    {
+      "title": "Pashinyan afirma que Turquía reconoce las fronteras de Armenia",
+      "text": "El primer ministro Nikol Pashinyan sostiene que la firma del presidente Erdoğan implica el reconocimiento de las fronteras armenias y ratifica el impulso para abrir fronteras con Turquía y Azerbaiyán. Desde Ereván se anunció que se acordó una hoja de ruta para la apertura de la frontera terrestre y que el siguiente paso es el establecimiento de relaciones diplomáticas.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-erdogan-reconocio-fronteras-armenia/",
+          "title": "Nikol Pashinyan sostiene que Erdoğan reconoció las fronteras de Armenia y ratifica el impulso a abrir fronteras con Turquía y Azerbaiyán"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268629",
+          "title": "Pashinyan considera que el próximo paso en la normalización de las relaciones con Turquía es el establecimiento de vínculos diplomáticos"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268599",
+          "title": "Pashinyan considera que la firma de Erdogan representa el reconocimiento de las fronteras de Armenia por parte de Turquía"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268598",
+          "title": "Pashinyan anunció que se acordó la hoja de ruta para la apertura de la frontera entre Armenia y Turquía"
+        }
+      ]
+    },
+    {
+      "title": "Avances y financiación del proyecto de corredor TRIPP",
+      "text": "El gobierno armenio destinó 8,5 millones de euros para la construcción del túnel de Bargushat, el más largo del país, parte esencial del corredor TRIPP. Pashinyan destacó la necesidad de acelerar la delimitación fronteriza en Syunik para iniciar las obras y confirmó que no cambiará la composición accionaria de la Compañía de Desarrollo TRIPP, mientras la Casa Blanca detalló inversiones millonarias para Armenia y Azerbaiyán vinculadas al proyecto.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-contrato-tunel-bargushat-francia/",
+          "title": "Gobierno de Armenia destina 8,5 millones de euros para el túnel de Bargushat, el más largo del país"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/nikol-pashinyan-diferencia-tripp-ruta-trump/",
+          "title": "Nikol Pashinyan distingue entre TRIPP y Ruta Trump"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/casa-blanca-armenia-azerbaiyan-trip/",
+          "title": "Casa Blanca detalla US$10.000 millones con Armenia y US$20.000 millones con Azerbaiyán y aporta precisiones sobre el proyecto TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268604",
+          "title": "Pashinyan destacó la importancia de acelerar la delimitación fronteriza en Syunik para iniciar la construcción del TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268601",
+          "title": "Pashinyan anunció que no cambiará la composición accionaria de la Compañía de Desarrollo TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268589",
+          "title": "Armenia y Kazajistán analizaron preliminarmente la posibilidad de invertir en el tramo armenio del TRIPP"
+        }
+      ]
+    },
+    {
+      "title": "Oposición denuncia \"Constitución de Aliyev\" y Pashinyan carece de votos para referéndum",
+      "text": "Cuarenta y un diputados opositores firmaron una declaración contra la llamada \"Constitución de Aliyev\" y el primer ministro reconoció que continúa sin los votos necesarios para convocar a un referéndum constitucional. Pashinyan desafió a la oposición a lanzar un segundo movimiento de Karabaj tras su unión para rechazar la consulta popular.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-segundo-movimiento-karabaj-oposicion/",
+          "title": "Nikol Pashinyan desafía a la oposición a lanzar un segundo movimiento de Karabaj tras unirse para rechazar el referéndum constitucional"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/los-41-diputados-opositores-de-armenia-firmaron-una-declaracion-contra-la-constitucion-de-aliyev-y-pashinyan-continua-sin-los-votos-necesarios-para-convocar-a-un-referendum/",
+          "title": "Los 41 diputados opositores de Armenia firmaron una declaración contra la “Constitución de Aliyev” y Pashinyan continúa sin los votos necesarios para convocar a un referéndum"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268600",
+          "title": "Pashinyan respondió a la concentración de la oposición y habló sobre las dificultades en torno al referéndum constitucional"
+        }
+      ]
+    },
+    {
+      "title": "Tribunal alemán frena deportación de armenia de Artsaj y ONG denuncian pasaportes",
+      "text": "Un tribunal alemán impidió la deportación de una mujer armenia originaria de Artsaj hacia Azerbaiyán, determinando que no existen garantías para el retorno seguro de la población armenia. Paralelamente, 23 organizaciones denunciaron al gobierno de Armenia por consignar \"Azerbaiyán\" como lugar de nacimiento en los pasaportes de los desplazados de Artsaj.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/un-tribunal-aleman-impidio-la-deportacion-de-una-mujer-armenia-de-artsaj-a-azerbaiyan-y-determino-que-no-existen-garantias-para-el-retorno-seguro-de-la-poblacion-armenia/",
+          "title": "Un tribunal alemán impidió la deportación de una mujer armenia de Artsaj a Azerbaiyán y determinó que no existen garantías para el retorno seguro de la población armenia"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/23-organizaciones-denunciaron-al-gobierno-de-armenia-por-consignar-azerbaiyan-como-lugar-de-nacimiento-en-los-pasaportes-de-los-armenios-desplazados-de-artsaj/",
+          "title": "23 organizaciones denunciaron al gobierno de Armenia por consignar “Azerbaiyán” como lugar de nacimiento en los pasaportes de los armenios desplazados de Artsaj"
+        }
+      ]
+    },
+    {
+      "title": "Armenia y Emiratos Árabes Unidos avanzan en cooperación de defensa",
+      "text": "Fuentes oficiales indican que Armenia y los Emiratos Árabes Unidos progresan hacia la firma de un acuerdo de cooperación en materia de defensa, en el marco del fortalecimiento de las capacidades de seguridad nacionales.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-emiratos-arabes-unidos-acuerdo-defensa/",
+          "title": "Armenia y los Emiratos Árabes Unidos avanzan hacia la firma de un acuerdo de cooperación en defensa"
+        }
+      ]
+    },
+    {
+      "title": "Nuevas medidas sociales: familias de acogida para adultos mayores y discapacidad",
+      "text": "El gobierno aprobó un programa de familias de acogida destinado a adultos mayores y personas con discapacidad, ampliando la red de protección social para estos grupos vulnerables.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-familias-de-acogida-adultos-mayores-discapacidad/",
+          "title": "Gobierno de Armenia aprueba familias de acogida para adultos mayores y personas con discapacidad"
+        }
+      ]
+    },
+    {
+      "title": "Familia de Hrant Dink solicita nueva investigación tras nuevos informes",
+      "text": "Los familiares del periodista Hrant Dink pidieron la apertura de una nueva investigación judicial en Turquía tras la divulgación de dos informes recientes sobre su asesinato ocurrido en Estambul.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/familia-hrant-dink-nueva-investigacion-asesinato/",
+          "title": "Familia de Hrant Dink pide nueva investigación tras dos informes sobre su asesinato en Estambul"
+        }
+      ]
+    }
+  ]
+}

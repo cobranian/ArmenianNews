@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-18",
+  "lang": "fr",
+  "generatedAt": "2026-12-18T03:32:53.554Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "L'actualité est marquée par les développements diplomatiques entre l'Arménie et la Turquie, la situation politique intérieure avec l'opposition, ainsi que des nominations internationales et des coopérations économiques.",
+  "topics": [
+    {
+      "title": "Normalisation des relations arméno-turques : signature de la déclaration sur la « voie Trump »",
+      "text": "Le Premier ministre Nikol Pachinian a confirmé que la Turquie signera la déclaration sur la « voie Trump », marquant une avancée dans le processus de normalisation. Il considère l'établissement de relations diplomatiques comme la prochaine étape logique. La Turquie a par ailleurs commencé à exporter du ciment vers l'Arménie par rail, une première historique.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-salue-la-reconnaissance-par-la-turquie-des-frontieres-de-larmenie/",
+          "title": "Le Premier ministre Pachinian salue la reconnaissance par la Turquie des frontières de l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-turquie-exporte-du-ciment-par-rail-vers-larmenie-une-premiere-historique/",
+          "title": "La Turquie exporte du ciment par rail vers l’Arménie, une première historique"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268629",
+          "title": "Pashinyan considère l’établissement de relations diplomatiques comme la prochaine étape du processus de normalisation des relations avec la Turquie"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016043",
+          "title": "« Avant mon départ, je n'avais pas reçu de confirmation que la Turquie signerait aussi » : Pachinian à propos de la déclaration sur la « Route Trump »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268609",
+          "title": "À Miami, Pashinyan a appris que la Turquie signerait également la déclaration sur la « voie Trump »"
+        }
+      ]
+    },
+    {
+      "title": "Tensions politiques internes et critiques de l'opposition",
+      "text": "Nikol Pachinian a vivement critiqué le front commun de l'opposition, le qualifiant de « second mouvement du Karabakh ». L'analyste Samvel Meliksetian suggère que la Russie chercherait un gouvernement plus loyal à Erevan, tandis que l'opposition envisagerait un référendum. Une députée de la majorité appelle à gérer les relations avec Moscou avec sang-froid.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016049",
+          "title": "« Un second mouvement du Karabakh » : Pachinian s’en prend au front commun de l’opposition"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/samvel-meliksetian-la-russie-veut-un-gouvernement-plus-loyal-ici-lopposition-pourrait-recourir-a-un-referendum/",
+          "title": "Samvel Meliksetian : « La Russie veut un gouvernement plus loyal ici », l’opposition pourrait recourir à un référendum"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36663/",
+          "title": "Une députée du Contrat civil appelle à aborder les relations avec Moscou avec sang-froid et selon les seuls intérêts d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Movses Abelian pressenti pour diriger l'ONU",
+      "text": "Le diplomate arménien Movses Abelian est cité comme candidat sérieux pour succéder à António Guterres à la tête des Nations unies. Cette nomination potentielle intervient dans un contexte de crise de succession au sein de l'organisation internationale.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/crise-de-succession-a-lonu-larmenien-movses-abelian-pressenti-pour-prendre-la-tete-des-nations-unies/",
+          "title": "Crise de succession à l’ONU : l’Arménien Movses Abelian pressenti pour prendre la tête des Nations unies"
+        }
+      ]
+    },
+    {
+      "title": "Création d'un registre électronique unique pour les disparus de guerre",
+      "text": "L'Arménie va mettre en place un registre électronique unique centralisant les informations sur les personnes disparues lors des conflits. Cette mesure vise à améliorer la coordination et la transparence dans le traitement de ce dossier humanitaire sensible.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016039",
+          "title": "Disparus de guerre : l'Arménie va créer un registre électronique unique"
+        }
+      ]
+    },
+    {
+      "title": "Coopération économique avec les États-Unis : contrats signés",
+      "text": "Selon la Maison Blanche, des entreprises américaines ont conclu pour 10 milliards de dollars de contrats avec l'Arménie et 20 milliards avec l'Azerbaïdjan. Par ailleurs, l'Arménie allouera 2,6 millions de drams à la création de la société de développement du projet TRIPP.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016034",
+          "title": "Les entreprises américaines ont conclu 10 milliards de dollars de contrats avec l'Arménie et 20 milliards avec l'Azerbaïdjan, selon la Maison Blanche"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016037",
+          "title": "L'Arménie va allouer 2,6 millions de drams (environ 6 700 €) à la création de la société de développement de TRIPP"
+        }
+      ]
+    },
+    {
+      "title": "Reconnaissance des passeports biométriques arméniens par la France",
+      "text": "La France a officiellement reconnu les passeports biométriques arméniens, facilitant ainsi les déplacements des citoyens arméniens vers l'espace Schengen. Cette décision marque une étape dans le renforcement des liens bilatéraux.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268553",
+          "title": "La France reconnaît désormais les passeports biométriques arméniens"
+        }
+      ]
+    },
+    {
+      "title": "Disparition de Vahram Atanessian, figure de l'Artsakh",
+      "text": "Vahram Atanessian, personnalité politique et intellectuelle majeure de l'Artsakh, est décédé. Le Premier ministre Nikol Pachinian a également adressé un message de condoléances pour le décès de Gary Kiossayan.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/disparition-de-vahram-atanessian-figure-politique-et-intellectuelle-de-lartsakh/",
+          "title": "Disparition de Vahram Atanessian, figure politique et intellectuelle de l’Artsakh"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268625",
+          "title": "Message de condoléances du Premier ministre Nikol Pashinyan à l’occasion du décès de Gary Kiossayan"
+        }
+      ]
+    }
+  ]
+}

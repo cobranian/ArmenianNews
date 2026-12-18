@@ -99,14 +99,11 @@
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
         "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:bataille-d-avarayr-et-vardan-mamikonian": {
-          "attempts": 3,
-          "last": "2026-11-10T13:32:51.926Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:royaume-armenien-de-cilicie": {
           "attempts": 3,
           "last": "2026-11-10T15:33:26.933Z",
@@ -218,14 +215,11 @@
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
         "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:bataille-d-avarayr-et-vardan-mamikonian": {
-          "attempts": 3,
-          "last": "2026-11-10T13:32:51.926Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:royaume-armenien-de-cilicie": {
           "attempts": 3,
           "last": "2026-11-10T15:33:26.933Z",
@@ -309,14 +303,11 @@
         "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-13T20:35:45.584Z",
         "reel:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T20:36:31.249Z",
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
-        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z"
+        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "instagram-reel/media : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
           "attempts": 3,
           "last": "2026-11-10T18:32:20.209Z",
@@ -755,15 +746,8 @@
         "culture:sharakan-joyau-du-chant-liturgique-armenien": "2026-12-13T15:39:49.949Z",
         "culture:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T10:51:06.736Z",
         "culture:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T12:38:32.009Z",
-        "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
-      },
-      "failed": {
-        "culture:momik-architecte-et-sculpteur-medieval": {
-          "uncertain": true,
-          "last": "2026-12-16T13:14:10.006Z",
-          "error": "telegram : fetch failed"
-        }
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
+        "culture:momik-architecte-et-sculpteur-medieval": "2026-12-17T18:03:44.813Z"
       }
     },
     "telegram-hy": {
@@ -830,14 +814,7 @@
         "culture:djivan-gasparyan-et-le-rayonnement-international-du-doudouk": "2026-12-14T13:10:30.997Z",
         "culture:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T12:38:32.009Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
-      },
-      "failed": {
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": {
-          "uncertain": true,
-          "last": "2026-12-17T15:12:19.071Z",
-          "error": "telegram : fetch failed"
-        }
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T18:03:44.813Z"
       }
     },
     "telegram-ru": {
@@ -1005,14 +982,11 @@
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
         "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:bataille-d-avarayr-et-vardan-mamikonian": {
-          "attempts": 3,
-          "last": "2026-11-10T13:32:51.926Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:royaume-armenien-de-cilicie": {
           "attempts": 3,
           "last": "2026-11-10T15:33:26.933Z",
@@ -1122,14 +1096,11 @@
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
         "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:bataille-d-avarayr-et-vardan-mamikonian": {
-          "attempts": 3,
-          "last": "2026-11-10T13:32:51.926Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:royaume-armenien-de-cilicie": {
           "attempts": 3,
           "last": "2026-11-10T15:33:26.933Z",
@@ -1231,14 +1202,11 @@
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
         "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:bataille-d-avarayr-et-vardan-mamikonian": {
-          "attempts": 3,
-          "last": "2026-11-10T13:32:51.926Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:royaume-armenien-de-cilicie": {
           "attempts": 3,
           "last": "2026-11-10T15:33:26.933Z",
@@ -1311,14 +1279,11 @@
         "reel:temple-paien-de-garni": "2026-12-13T20:35:45.584Z",
         "reel:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T20:36:31.249Z",
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
-        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z"
+        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:bataille-d-avarayr-et-vardan-mamikonian": {
-          "attempts": 3,
-          "last": "2026-11-10T13:32:51.926Z",
-          "error": "instagram-reel/media : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:royaume-armenien-de-cilicie": {
           "attempts": 3,
           "last": "2026-11-10T15:33:26.933Z",
@@ -1434,14 +1399,11 @@
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
         "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:bataille-d-avarayr-et-vardan-mamikonian": {
-          "attempts": 3,
-          "last": "2026-11-10T13:32:51.926Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:royaume-armenien-de-cilicie": {
           "attempts": 3,
           "last": "2026-11-10T15:33:26.933Z",
@@ -1523,14 +1485,11 @@
         "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-13T20:35:45.584Z",
         "reel:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T20:36:31.249Z",
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
-        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z"
+        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "instagram-reel/media : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
           "attempts": 3,
           "last": "2026-11-10T18:32:20.209Z",
@@ -1884,14 +1843,11 @@
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-16T13:13:37.171Z",
         "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
-        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z"
+        "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       },
       "failed": {
-        "reel:bataille-d-avarayr-et-vardan-mamikonian": {
-          "attempts": 3,
-          "last": "2026-11-10T13:32:51.926Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
         "reel:royaume-armenien-de-cilicie": {
           "attempts": 3,
           "last": "2026-11-10T15:33:26.933Z",
@@ -2071,7 +2027,9 @@
         "reel:temple-paien-de-garni": "2026-12-13T20:35:45.584Z",
         "reel:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T20:36:31.249Z",
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
-        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z"
+        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       }
     },
     "instagram-hy": {
@@ -2173,7 +2131,9 @@
         "reel:temple-paien-de-garni": "2026-12-13T20:35:45.584Z",
         "reel:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T20:36:31.249Z",
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
-        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z"
+        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       }
     },
     "instagram-ru": {
@@ -2275,7 +2235,9 @@
         "reel:temple-paien-de-garni": "2026-12-13T20:35:45.584Z",
         "reel:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T20:36:31.249Z",
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
-        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z"
+        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z"
       }
     },
     "instagram-ch": {
@@ -2384,7 +2346,9 @@
         "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-13T20:35:45.584Z",
         "reel:anania-de-shirak-savant-et-astronome-armenien-du-viie-siecle": "2026-12-14T20:36:31.249Z",
         "reel:gregoire-de-narek-et-le-livre-des-lamentations": "2026-12-15T20:36:47.043Z",
-        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z"
+        "reel:momik-architecte-et-sculpteur-medieval": "2026-12-16T20:11:22.111Z",
+        "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-18T20:34:59.348Z"
       }
     }
   }
