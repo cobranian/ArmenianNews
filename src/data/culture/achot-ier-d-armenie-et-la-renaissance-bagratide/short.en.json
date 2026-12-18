@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Royal Renaissance",
+      "title": "Four centuries",
+      "text": "Ashot I restored the Armenian throne more than four centuries after the fall of the Arsacids.",
+      "spoken": "Ashot I restored Armenia's throne more than four centuries after its fall.",
+      "big": false
+    },
+    {
+      "eyebrow": "Diplomacy · Power",
+      "title": "862",
+      "text": "In 862, the Caliph named him \"prince of princes\", a rank also recognized by Byzantium.",
+      "spoken": "In 862, Byzantium and the Caliph recognized his princely primacy.",
+      "big": true
+    },
+    {
+      "eyebrow": "Sacred Art · Garni",
+      "title": "879",
+      "text": "In 879, the oldest precisely dated khachkar was carved in Garni, dedicated to his wife.",
+      "spoken": "In 879, the oldest dated khachkar was carved for his wife.",
+      "big": true
+    },
+    {
+      "eyebrow": "The Coronation",
+      "title": "Around 885",
+      "text": "Around 885, Ashot received his royal crown from the Caliph and gifts from the Byzantine emperor.",
+      "spoken": "Around 885, he was crowned king with the assent of the Caliph and Byzantium.",
+      "big": true
+    },
+    {
+      "eyebrow": "Material Prosperity",
+      "title": "Gold and silver",
+      "text": "Through centralized taxation, the kingdom prospered and rebuilt its towns in peace.",
+      "spoken": "Centralized taxation filled public treasuries with gold and silver.",
+      "big": false
+    },
+    {
+      "eyebrow": "Apostolic Faith",
+      "title": "Independence",
+      "text": "Convening a council, he declined doctrinal union with Constantinople without breaking the alliance.",
+      "spoken": "He declined doctrinal union with Byzantium without breaking the alliance.",
+      "big": false
+    },
+    {
+      "eyebrow": "The Bagratid Golden Age",
+      "title": "Legacy",
+      "text": "At his death in 890, he left a kingdom whose dynasty would reign until the mid-11th century.",
+      "spoken": "His dynasty would guide Armenia's destiny until the 11th century.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Ashot I",
+  "ytTitle": "Ashot I, the King Who Restored Armenian Royalty in the 9th Century",
+  "ytLead": "In the 9th century, Ashot I Bagratuni restored Armenian royalty after four centuries. Recognized by the Caliphate and Byzantium, he ushered in a golden age.",
+  "sourceHash": "fcf9eeb63e50bfb48b1a3a294f066cc1b44ac42e28caf24a16e3045a2b489bc9",
+  "model": "gemini-flash-latest"
+}

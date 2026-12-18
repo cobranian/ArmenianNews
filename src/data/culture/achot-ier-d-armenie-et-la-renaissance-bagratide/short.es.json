@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Renacimiento real",
+      "title": "Cuatro siglos",
+      "text": "Ashot I restauró el trono de Armenia más de cuatro siglos después de la abolición de la monarquía arsácida.",
+      "spoken": "Ashot I restauró el trono de Armenia más de cuatro siglos tras su caída.",
+      "big": false
+    },
+    {
+      "eyebrow": "Diplomacia · Poder",
+      "title": "862",
+      "text": "En 862, el califa lo nombró «príncipe de príncipes», dignidad reconocida por Bizancio.",
+      "spoken": "En 862, Bizancio y el califa reconocieron su primacía principesca.",
+      "big": true
+    },
+    {
+      "eyebrow": "Arte sacro · Garni",
+      "title": "879",
+      "text": "En 879 se esculpió en Garni el jachkar más antiguo fechado con precisión, dedicado a su esposa.",
+      "spoken": "En 879, el jachkar fechado más antiguo se esculpió para su esposa.",
+      "big": true
+    },
+    {
+      "eyebrow": "La coronación",
+      "title": "Hacia 885",
+      "text": "Hacia 885, Ashot recibió la corona real del califa y los presentes del emperador bizantino.",
+      "spoken": "Hacia 885, fue coronado rey con la aprobación del califa y de Bizancio.",
+      "big": true
+    },
+    {
+      "eyebrow": "Prosperidad material",
+      "title": "Oro y plata",
+      "text": "Al centralizar los impuestos, el reino se enriqueció y reconstruyó sus ciudades en paz.",
+      "spoken": "Los impuestos centralizados llenaron las arcas de oro y plata.",
+      "big": false
+    },
+    {
+      "eyebrow": "Fe apostólica",
+      "title": "Independencia",
+      "text": "Reunido en concilio, rechazó la unión dogmática con Constantinopla sin quebrar la alianza.",
+      "spoken": "Declinó la unión doctrinal con Bizancio sin quebrar la alianza.",
+      "big": false
+    },
+    {
+      "eyebrow": "La edad de oro bagrátida",
+      "title": "Legado",
+      "text": "A su muerte en 890, legó un reino cuya dinastía presidiría hasta mediados del siglo XI.",
+      "spoken": "Su dinastía presidiría los destinos armenios hasta el siglo XI.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Ashot I",
+  "ytTitle": "Ashot I, el rey que restauró la monarquía armenia en el siglo IX",
+  "ytLead": "En el siglo IX, Ashot I restauró la realeza armenia tras más de cuatro siglos. Reconocido por el califato y Bizancio, abrió una era de renovación política, económica y cultural.",
+  "sourceHash": "fcf9eeb63e50bfb48b1a3a294f066cc1b44ac42e28caf24a16e3045a2b489bc9",
+  "model": "gemini-flash-latest"
+}
