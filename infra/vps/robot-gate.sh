@@ -1,0 +1,77 @@
+#!/usr/bin/env bash
+# Commande forcée de la clé du robot sur le VPS (authorized_keys de `robot` :
+# command="/usr/local/bin/robot-gate",restrict ssh-ed25519 …).
+#
+# La clé vit dans les secrets GitHub et sur le runner de la maison : si l'un
+# des deux est compromis, elle ne permet QUE ces quatre commandes, chacune
+# confinée à /srv/site/<ch|org>/ :
+#   rsync --server … <site>/releases/<AAAAMMJJ-HHMMSS>/   envoyer une version
+#   activate <site> <version>   la servir (refusé si index.html ou 404.html manque)
+#   list <site>                 « current <version> » puis toutes les versions
+#   remove <site> <version>     effacer une version (jamais celle servie)
+# Le choix de ce qu'on efface est fait par scripts/lib/releases.mjs, testé.
+# ROBOT_GATE_PARSE=1 : valide et affiche la commande sans rien exécuter
+# (test/releases.test.mjs).
+set -euo pipefail
+
+BASE=/srv/site
+REL='^[0-9]{8}-[0-9]{6}$'
+SITE='^(ch|org)$'
+cmd="${SSH_ORIGINAL_COMMAND:-}"
+
+deny() { echo "robot-gate : refusé : $cmd" >&2; exit 1; }
+
+# Aucun métacaractère de shell, jamais : la commande n'est pas réinterprétée,
+# mais on ne laisse même pas l'occasion d'essayer.
+case "$cmd" in *[\;\&\|\`\$\<\>\(\)\{\}\\\"\'\*\?]*) deny ;; esac
+read -r -a w <<< "$cmd"
+[ "${#w[@]}" -gt 0 ] || deny
+
+rel=""
+case "${w[0]}" in
+  list)
+    [ "${#w[@]}" -eq 2 ] && [[ ${w[1]} =~ $SITE ]] || deny
+    kind=list; site=${w[1]} ;;
+  activate|remove)
+    [ "${#w[@]}" -eq 3 ] && [[ ${w[1]} =~ $SITE ]] && [[ ${w[2]} =~ $REL ]] || deny
+    kind=${w[0]}; site=${w[1]}; rel=${w[2]} ;;
+  rsync)
+    [ "${#w[@]}" -ge 4 ] && [ "${w[1]}" = "--server" ] || deny
+    last=${w[${#w[@]}-1]}
+    [[ $last =~ ^(ch|org)/releases/([0-9]{8}-[0-9]{6})/$ ]] || deny
+    site=${BASH_REMATCH[1]}; rel=${BASH_REMATCH[2]}
+    for x in "${w[@]:2:${#w[@]}-3}"; do
+      case "$x" in
+        .|--delete|--link-dest=../../current/|-[a-zA-Z.]*) ;;
+        *) deny ;;
+      esac
+    done
+    kind=rsync ;;
+  *) deny ;;
+esac
+
+if [ "${ROBOT_GATE_PARSE:-}" = "1" ]; then
+  echo "$kind $site${rel:+ $rel}"
+  exit 0
+fi
+
+dir="$BASE/$site"
+current=$(readlink "$dir/current" 2>/dev/null | sed 's#^releases/##' || true)
+
+case "$kind" in
+  rsync)
+    mkdir -p "$dir/releases"
+    cd "$BASE"
+    exec rsync "${w[@]:1}" ;;
+  activate)
+    d="$dir/releases/$rel"
+    [ -f "$d/index.html" ] && [ -f "$d/404.html" ] || { echo "robot-gate : version incomplète : $rel" >&2; exit 1; }
+    ln -sfn "releases/$rel" "$dir/current.tmp"
+    mv -Tf "$dir/current.tmp" "$dir/current" ;;
+  list)
+    echo "current $current"
+    ls -1 "$dir/releases" 2>/dev/null || true ;;
+  remove)
+    [ "$rel" != "$current" ] || deny
+    rm -rf -- "$dir/releases/$rel" ;;
+esac
