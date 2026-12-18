@@ -15,6 +15,7 @@
 - Un seul robot actif à tout instant : GitHub **ou** la maison, jamais les deux avec effets de bord.
 - Mode `shadow` : aucun commit, réseaux, lettre, IndexNow, Google sitemaps, YouTube, purge des salles, issue GitHub. Déploiement vers le VPS seulement.
 - Aucun port entrant à la maison ; la maison n'initie que des connexions sortantes.
+- Mini-PC branché sur le **réseau invité** de la box, isolé du reste de la maison.
 - Le VPS ne détient aucun secret du robot. La clé SSH du mini-PC y est bornée à une commande forcée (`robot-gate`).
 - Réponses du VPS identiques à Firebase : codes, `Location`, en-têtes de `firebase.json`, 404 par vitrine, `/dossier` → **301** `/dossier/`.
 - `firebase.json` reste la source ; le `Caddyfile` en est généré, jamais édité à la main.
@@ -181,7 +182,7 @@ test('le Caddyfile versionné est à jour', () => assert.equal(readFileSync('inf
 - Test: `test/robot-timers.test.mjs`
 
 - [ ] **Step 1:** Test : chaque `OnCalendar` correspond au `cron` du workflow qu'il remplace (`hourly` `*:23`, `articles` 03:00 UTC, `newsletter` lundi 05:50 UTC, `social-check` 02:17 et 14:17 UTC), avec `Persistent=true` ; `robot-watch` toutes les 5 min. Lancer → FAIL, écrire les unités → PASS.
-- [ ] **Step 2:** Nareg installe Ubuntu Server 24.04 par clé USB (guidé écran par écran), règle le BIOS sur « Power On after AC loss », active SSH et transmet l'IP locale.
+- [ ] **Step 2:** Nareg installe Ubuntu Server 24.04 par clé USB (guidé écran par écran), règle le BIOS sur « Power On after AC loss », branche le mini-PC sur le **réseau invité** de la box, active SSH et transmet l'IP locale. Vérification : depuis le mini-PC, `ping` vers le PC de Nareg échoue ; l'administration se fait par une clé SSH depuis le PC… si la box l'isole aussi dans ce sens, l'accès passe par un `tailscale`-like sortant ou un câble temporaire — à trancher avec la box réelle.
 - [ ] **Step 3:** `setup.sh` : mises à jour automatiques avec redémarrage à 04:10, Node du dépôt, Chrome stable, ffmpeg, Python, `gh`, gitleaks (crochet `pre-commit` du clone du robot), utilisateur `robot`, clé de déploiement GitHub en écriture (ajoutée par Nareg, contournement du ruleset accordé à cette clé seule), clé SSH vers le VPS, fichier de secrets `~robot/.config/robot.env` en `0600`, **rempli par Nareg**, unités systemd installées **en mode shadow**.
 - [ ] **Step 4:** `robot-watch` : si `origin/main` a bougé → `run.mjs hourly --trigger push` ; puis `requests.mjs poll` (en shadow : journalise sans exécuter).
 - [ ] **Step 5:** Nareg reconnecte Instagram et Facebook dans le profil Chrome du robot.
@@ -193,7 +194,7 @@ test('le Caddyfile versionné est à jour', () => assert.equal(readFileSync('inf
 - Create: `docs/hebergement-secours.md`
 
 - [ ] **Step 1:** Nareg crée deux comptes gratuits (une sonde de disponibilité sur les deux domaines toutes les 5 min, et un *dead man's switch* à 3 h) avec l'application sur son téléphone ; l'URL de ping va dans `robot.env` (`HC_PING_URL`).
-- [ ] **Step 2:** `docs/hebergement-secours.md` : pour chaque alerte, quoi regarder (`journalctl -u robot-hourly`, `~/robot/logs/`) ; revenir à la version précédente (`activate <site> <avant>`) ; revenir à Firebase (DNS A → `199.36.158.100`, réactiver `schedule` de `hourly.yml`).
+- [ ] **Step 2:** `docs/hebergement-secours.md` : la liste des clés à révoquer si le mini-PC est volé ; pour chaque alerte, quoi regarder (`journalctl -u robot-hourly`, `~/robot/logs/`) ; revenir à la version précédente (`activate <site> <avant>`) ; revenir à Firebase (DNS A → `199.36.158.100`, réactiver `schedule` de `hourly.yml`).
 - [ ] **Step 3:** Ombre : **3 jours consécutifs** (72 passages) sans échec non toléré, et une parité à 0 écart chaque jour. Couper le courant du mini-PC une fois : il doit repartir seul et rattraper le passage manqué (`Persistent=true`).
 - [ ] **Step 4:** Commit `docs: procédure de secours de l'hébergement`.
 

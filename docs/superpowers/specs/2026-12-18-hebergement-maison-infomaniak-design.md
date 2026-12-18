@@ -126,6 +126,11 @@ ordre d'importance :
   Chrome la mieux testée), mises à jour de sécurité automatiques, redémarrage
   automatique de nuit si un noyau l'exige.
 - BIOS : **redémarrage après coupure de courant** (réglé par Nareg).
+- **Réseau invité de la box** (décision de Nareg, 18 déc.) : le mini-PC y est
+  branché, isolé des ordinateurs et téléphones de la maison. Une dépendance npm
+  piégée ne voit ainsi que la machine du robot. Disque non chiffré (le
+  chiffrement bloquerait le redémarrage seul) : la procédure de secours liste
+  les clés à révoquer en cas de vol.
 - Un utilisateur système dédié, sans droits administrateur, fait tourner le
   robot. Les tâches sont des **minuteries systemd** (relance et journal
   intégrés), pas des crons.
