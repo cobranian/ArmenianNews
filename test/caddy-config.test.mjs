@@ -43,7 +43,13 @@ test('dossier sans slash → 301 vers le chemin + slash, requête gardée, pas 3
   // //evil.com/radio → « Location: //evil.com/radio/ » serait une redirection
   // ouverte vers un autre site : le chemin brut ne doit pas commencer par //.
   const dir = b.slice(b.indexOf('@dir {'), b.indexOf('\n\t}', b.indexOf('@dir {')))
-  assert.ok(dir.includes('not path_regexp `^//`'))
+  // Ni `//hôte`, ni `/\\hôte` (lu `//` par les navigateurs), ni `..` : seuls
+  // des segments de caractères sûrs peuvent finir dans Location.
+  const m = dir.match(/path_regexp `([^`]+)`/)
+  assert.ok(m && !dir.includes('not path_regexp'), 'liste blanche positive')
+  const re = new RegExp(m[1])
+  for (const ok of ['/radio', '/hy/events', '/breves/2026-12-18', '/play/echecs']) assert.ok(re.test(ok), ok)
+  for (const ko of ['//evil.com/radio', '/\\evil.com/radio', '/\\evil.com/../radio', '/x/../radio', '/./radio', '/a//b']) assert.ok(!re.test(ko), ko)
 })
 
 test('404 par vitrine servie avec sa page 404.html', () => {

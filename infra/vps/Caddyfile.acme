@@ -30,7 +30,7 @@ armenieinfo.ch {
 	@dir {
 		file {path}/index.html
 		not path */
-		not path_regexp `^//`
+		path_regexp `^(/[A-Za-z0-9_~%-]+)+$`
 	}
 	route {
 		header X-Content-Type-Options "nosniff"
@@ -108,7 +108,7 @@ armenianews.org {
 	@dir {
 		file {path}/index.html
 		not path */
-		not path_regexp `^//`
+		path_regexp `^(/[A-Za-z0-9_~%-]+)+$`
 	}
 	route {
 		header X-Content-Type-Options "nosniff"
