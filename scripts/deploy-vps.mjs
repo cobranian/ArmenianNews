@@ -9,9 +9,8 @@
 // sinon le site — et rien d'autre, mais autant ne pas lui laisser).
 import { spawnSync } from 'node:child_process'
 import { mkdtempSync, writeFileSync, rmSync } from 'node:fs'
-import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { deploySite } from './lib/releases.mjs'
+import { deploySite, keyDir } from './lib/releases.mjs'
 
 const i = process.argv.indexOf('--site')
 const site = i > 0 ? process.argv[i + 1] : null
@@ -21,7 +20,7 @@ if (!site || !VPS_HOST || !VPS_SSH_KEY || !VPS_KNOWN_HOSTS) {
   process.exit(2)
 }
 
-const dir = mkdtempSync(join(tmpdir(), 'deploy-vps-'))
+const dir = mkdtempSync(join(keyDir(), 'deploy-vps-'))
 try {
   const key = join(dir, 'key')
   const known = join(dir, 'known_hosts')
@@ -29,7 +28,7 @@ try {
   writeFileSync(known, VPS_KNOWN_HOSTS.trim() + '\n')
   const ssh = {
     target: `robot@${VPS_HOST}`,
-    args: ['-i', key, '-o', 'IdentitiesOnly=yes', '-o', `UserKnownHostsFile=${known}`, '-o', 'StrictHostKeyChecking=yes', '-o', 'BatchMode=yes'],
+    args: ['-i', key, '-o', 'IdentitiesOnly=yes', '-o', `UserKnownHostsFile=${known}`, '-o', 'StrictHostKeyChecking=yes', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=20', '-o', 'ServerAliveInterval=15', '-o', 'ServerAliveCountMax=4'],
   }
   const run = (cmd, args) => {
     const r = spawnSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] })

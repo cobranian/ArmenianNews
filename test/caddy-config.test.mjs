@@ -40,6 +40,10 @@ test('dossier sans slash → 301 vers le chemin + slash, requête gardée, pas 3
   const b = siteBlock(cf, 'armenieinfo.ch')
   assert.ok(b.includes('redir @dir {path}/{?query} 301'))
   assert.ok(b.includes('disable_canonical_uris'))
+  // //evil.com/radio → « Location: //evil.com/radio/ » serait une redirection
+  // ouverte vers un autre site : le chemin brut ne doit pas commencer par //.
+  const dir = b.slice(b.indexOf('@dir {'), b.indexOf('\n\t}', b.indexOf('@dir {')))
+  assert.ok(dir.includes('not path_regexp `^//`'))
 })
 
 test('404 par vitrine servie avec sa page 404.html', () => {

@@ -353,6 +353,7 @@ jobs:
         run: node scripts/indexnow.mjs --save "$RUNNER_TEMP/sitemaps-avant"
 
       - name: Deploy to Firebase Hosting
+        id: firebase
         # DEPLOY_TARGET (variable de dépôt) : `firebase` (défaut, sans
         # variable), `both` pendant l'essai du VPS et les semaines de secours,
         # `vps` une fois Firebase Hosting abandonné.
@@ -444,6 +445,7 @@ jobs:
       # seul a rsync et le chemin réseau : ne pas poser DEPLOY_TARGET tant que
       # ROBOT_RUNNER ne vaut pas `maison`.
       - name: Déployer sur le VPS
+        id: vps
         if: vars.DEPLOY_TARGET == 'both' || vars.DEPLOY_TARGET == 'vps'
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
@@ -454,6 +456,7 @@ jobs:
           node scripts/deploy-vps.mjs --site org
 
       - name: Sonder la production (404 francs, slugs jumeaux, brève, culture, de/it, jeux)
+        id: probe
         run: |
           # url, code attendu[, Location attendu tel que Firebase l'écrit —
           # relatif pour une destination relative (/agenda/), absolu sinon].
@@ -511,8 +514,11 @@ jobs:
       # le quota de soumission manuelle dans Bing Webmaster Tools est de ZÉRO.
       # Après la sonde, pour ne jamais annoncer une page encore absente du CDN.
       # Un refus n'échoue pas le job : le signe est « ✗ indexnow » au log.
+      # Dès qu'UN déploiement a publié les pages : un VPS en échec pendant
+      # l'essai (Firebase sert encore) ne doit pas faire perdre l'écart de ce
+      # passage — le suivant relirait des sitemaps qui les contiennent déjà.
       - name: IndexNow — soumettre les pages nouvelles
-        if: success()
+        if: always() && (steps.firebase.outcome == 'success' || steps.vps.outcome == 'success') && steps.probe.outcome != 'failure'
         run: node scripts/indexnow.mjs --since "$RUNNER_TEMP/sitemaps-avant"
 
       # Google ne lit pas IndexNow : on lui renvoie le sitemap de chaque
@@ -520,7 +526,7 @@ jobs:
       # — scripts/lib/gsc.mjs). Même écart, même moment qu'IndexNow. Sans le
       # secret, le pas est sauté ; un refus n'échoue pas le job (« ✗ gsc »).
       - name: Google — renvoyer les sitemaps changés
-        if: success()
+        if: always() && (steps.firebase.outcome == 'success' || steps.vps.outcome == 'success') && steps.probe.outcome != 'failure'
         env:
           GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
         run: node scripts/gsc-sitemaps.mjs --since "$RUNNER_TEMP/sitemaps-avant"
@@ -536,8 +542,11 @@ jobs:
           JOB_STATUS: ${{ job.status }}
         run: |
           [ -n "$HC_PING_URL" ] || exit 0
+          # Un passage annulé par le suivant (cancel-in-progress, plusieurs
+          # fois par jour) n'est ni vivant ni en panne : rien n'est envoyé.
+          [ "$JOB_STATUS" = "cancelled" ] && exit 0
           suffix=""
-          [ "$JOB_STATUS" = "success" ] || suffix="/fail"
+          [ "$JOB_STATUS" = "failure" ] && suffix="/fail"
           curl -fsS -m 10 --retry 3 "$HC_PING_URL$suffix" > /dev/null || true
 
   # Publication sur les réseaux (scripts/social-post.mjs). Job À PART, pour que

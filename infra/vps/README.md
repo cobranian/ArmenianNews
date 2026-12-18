@@ -29,6 +29,7 @@ Conception : `docs/superpowers/specs/2026-12-18-hebergement-maison-infomaniak-de
    gh secret set VPS_HOST --body <IP>
    ssh root@<IP> cat /root/robot-key | gh secret set VPS_SSH_KEY
    ssh-keyscan -t ed25519 <IP> | gh secret set VPS_KNOWN_HOSTS
+   ssh root@<IP> 'shred -u /root/robot-key'   # la clé privée n'a plus rien à faire sur le VPS
    ```
 4. Le jour de la bascule DNS : `ssh root@<IP> 'bash /root/vps/setup.sh acme'`.
 

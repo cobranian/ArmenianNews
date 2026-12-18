@@ -59,7 +59,9 @@ function httpsBlock(site, { host, root }, tls) {
     if (!r.regex) throw new Error(`redirection sans regex : ${JSON.stringify(r)}`)
     lines.push(`${t}@r${i} path_regexp r ${raw(r.regex)}`)
   })
-  lines.push(`${t}@dir {`, `${t}${t}file {path}/index.html`, `${t}${t}not path */`, `${t}}`, `${t}route {`)
+  // `not path_regexp ^//` : un chemin brut « //autre.site/x » donnerait
+  // « Location: //autre.site/x/ », une redirection ouverte.
+  lines.push(`${t}@dir {`, `${t}${t}file {path}/index.html`, `${t}${t}not path */`, `${t}${t}not path_regexp ${raw('^//')}`, `${t}}`, `${t}route {`)
   lines.push(...headerLines(site.headers, t + t))
   lines.push(`${t}${t}error @hidden 404`)
   site.redirects.forEach((r, i) => {

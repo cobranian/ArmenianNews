@@ -36,7 +36,7 @@ cat > /etc/systemd/system/caddy.service.d/confinement.conf <<'EOF'
 [Service]
 ProtectHome=yes
 ProtectSystem=strict
-ReadWritePaths=/var/lib/caddy /var/log/caddy
+ReadWritePaths=/var/lib/caddy -/var/log/caddy
 InaccessiblePaths=/etc/ssh /root
 NoNewPrivileges=yes
 EOF
@@ -64,20 +64,26 @@ install -m 0755 robot-gate.sh /usr/local/bin/robot-gate
 mkdir -p /srv/site/ch/releases /srv/site/org/releases
 chown -R robot:robot /srv/site
 chmod 0755 /srv /srv/site /srv/site/ch /srv/site/org
-if [ ! -f /root/robot-key ]; then
-  ssh-keygen -q -t ed25519 -N '' -C robot@armenie-info -f /root/robot-key
-fi
+# La clé n'est créée qu'une fois : relancer ce script (après le shred de la
+# clé privée, README étape 3) ne doit pas remplacer celle que GitHub détient.
 install -d -m 0700 -o robot -g robot /home/robot/.ssh
-printf 'command="/usr/local/bin/robot-gate",restrict %s\n' "$(cat /root/robot-key.pub)" > /home/robot/.ssh/authorized_keys
-chown robot:robot /home/robot/.ssh/authorized_keys
-chmod 0600 /home/robot/.ssh/authorized_keys
+if [ ! -s /home/robot/.ssh/authorized_keys ]; then
+  ssh-keygen -q -t ed25519 -N '' -C robot@armenie-info -f /root/robot-key
+  printf 'command="/usr/local/bin/robot-gate",restrict %s\n' "$(cat /root/robot-key.pub)" > /home/robot/.ssh/authorized_keys
+  chown robot:robot /home/robot/.ssh/authorized_keys
+  chmod 0600 /home/robot/.ssh/authorized_keys
+fi
 
 # Caddyfile généré (npm run caddy:gen), validé avant tout rechargement : une
 # erreur de syntaxe ne coupe jamais le site déjà servi.
 install -m 0644 "Caddyfile.$MODE" /etc/caddy/Caddyfile.new
 caddy validate --adapter caddyfile --config /etc/caddy/Caddyfile.new
 mv /etc/caddy/Caddyfile.new /etc/caddy/Caddyfile
-systemctl enable --now caddy
-systemctl reload caddy
+# restart, pas reload : le confinement (drop-in) ne s'applique qu'au
+# démarrage du service — un reload laisserait Caddy sans lui jusqu'au
+# prochain redémarrage de la machine, où une erreur couperait le site.
+systemctl enable caddy
+systemctl restart caddy
+systemctl is-active --quiet caddy || { journalctl -u caddy -n 30 --no-pager; exit 1; }
 
 echo "✓ VPS prêt (mode $MODE). Étapes suivantes : infra/vps/README.md"

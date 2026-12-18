@@ -89,3 +89,20 @@ test('signal « robot vivant » à chaque passage, échec compris', () => {
   assert.ok(s.includes('${{ secrets.HC_PING_URL }}'))
   assert.ok(s.includes('/fail'))
 })
+
+test('un passage annulé ne déclenche pas d’alerte ; seul un échec envoie /fail', () => {
+  const s = step('Signal « robot vivant »')
+  assert.ok(s.includes('cancelled'), 'cas « annulé » traité')
+  assert.match(s, /"\$JOB_STATUS" = "failure"/)
+})
+
+// Les pages nouvelles se soumettent dès qu'UN déploiement les a publiées : si
+// le VPS échoue pendant l'essai (Firebase sert encore), l'écart du passage ne
+// doit pas être perdu — le suivant relirait des sitemaps qui les contiennent.
+test('IndexNow et Google : soumis dès qu’un déploiement a réussi', () => {
+  for (const name of ['IndexNow — soumettre les pages nouvelles', 'Google — renvoyer les sitemaps changés']) {
+    assert.match(step(name), /if: always\(\) && \(steps\.firebase\.outcome == 'success' \|\| steps\.vps\.outcome == 'success'\)/, name)
+  }
+  assert.match(step('Deploy to Firebase Hosting'), /id: firebase/)
+  assert.match(step('Déployer sur le VPS'), /id: vps/)
+})
