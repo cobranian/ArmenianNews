@@ -122,28 +122,5 @@
   "agendaEvent": null,
   "overlap": 0.008,
   "model": "gemini-flash-latest",
-  "shortImages": [
-    {
-      "file": "File:AM 500 dram Ag 1995 Bagratouni b.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/AM_500_dram_Ag_1995_Bagratouni_b.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 600,
-      "height": 600,
-      "mime": "image/png",
-      "author": "Central Bank of Armenia",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:AM_500_dram_Ag_1995_Bagratouni_b.png"
-    },
-    {
-      "file": "File:The throne list of the Bagratuni dynasty (HY).png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/The_throne_list_of_the_Bagratuni_dynasty_%28HY%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 1581,
-      "height": 668,
-      "mime": "image/png",
-      "author": "Haykaz Martiros",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:The_throne_list_of_the_Bagratuni_dynasty_(HY).png"
-    }
-  ]
+  "shortImages": []
 }
