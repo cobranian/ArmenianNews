@@ -30,7 +30,7 @@ armenieinfo.ch {
 	@dir {
 		file {path}/index.html
 		not path */
-		path_regexp `^(/[A-Za-z0-9_~%-]+)+$`
+		path_regexp dir `^(/[A-Za-z0-9_~-]+)+$`
 	}
 	route {
 		header X-Content-Type-Options "nosniff"
@@ -56,7 +56,7 @@ armenieinfo.ch {
 		redir @r8 /it/giochi/{?query} 301
 		redir @r9 https://armenianews.org/es/{?query} 301
 		redir @r10 https://armenianews.org/es/{re.r.rest}{?query} 301
-		redir @dir {path}/{?query} 301
+		redir @dir {re.dir.0}/{?query} 301
 		file_server {
 			disable_canonical_uris
 		}
@@ -108,7 +108,7 @@ armenianews.org {
 	@dir {
 		file {path}/index.html
 		not path */
-		path_regexp `^(/[A-Za-z0-9_~%-]+)+$`
+		path_regexp dir `^(/[A-Za-z0-9_~-]+)+$`
 	}
 	route {
 		header X-Content-Type-Options "nosniff"
@@ -132,7 +132,7 @@ armenianews.org {
 		redir @r6 https://armenieinfo.ch/{?query} 301
 		redir @r7 https://armenieinfo.ch/{re.r.lang}/{?query} 301
 		redir @r8 https://armenieinfo.ch/{re.r.lang}/{re.r.rest}{?query} 301
-		redir @dir {path}/{?query} 301
+		redir @dir {re.dir.0}/{?query} 301
 		file_server {
 			disable_canonical_uris
 		}

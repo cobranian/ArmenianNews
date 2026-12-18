@@ -31,6 +31,12 @@ Conception : `docs/superpowers/specs/2026-12-18-hebergement-maison-infomaniak-de
    ssh-keyscan -t ed25519 <IP> | gh secret set VPS_KNOWN_HOSTS
    ssh root@<IP> 'shred -u /root/robot-key'   # la clé privée n'a plus rien à faire sur le VPS
    ```
+   Contrôle des redirections ouvertes (aucune ne doit envoyer ailleurs que sur le site) :
+   ```bash
+   for p in '//evil.com/../radio' '/%5Cevil.com/../radio' '/\\evil.com/radio'; do
+     curl -sk -o /dev/null -w "%{http_code} %{redirect_url}\n" --path-as-is --resolve armenieinfo.ch:443:<IP> "https://armenieinfo.ch$p"
+   done
+   ```
 4. Le jour de la bascule DNS : `ssh root@<IP> 'bash /root/vps/setup.sh acme'`.
 
 ## Mettre à jour la configuration

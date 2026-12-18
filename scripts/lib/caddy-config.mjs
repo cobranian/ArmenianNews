@@ -62,8 +62,10 @@ function httpsBlock(site, { host, root }, tls) {
   // Le chemin BRUT part dans Location : seuls des segments de caractères sûrs
   // sont redirigés. « //hôte », « /\\hôte » (lu « //hôte » par les
   // navigateurs) ou un « .. » feraient une redirection ouverte. Nos dossiers
-  // n'ont ni point ni barre oblique inverse.
-  lines.push(`${t}@dir {`, `${t}${t}file {path}/index.html`, `${t}${t}not path */`, `${t}${t}path_regexp ${raw('^(/[A-Za-z0-9_~%-]+)+$')}`, `${t}}`, `${t}route {`)
+  // n'ont ni point, ni barre oblique inverse, ni %. Et Location reprend la
+  // CAPTURE validée ({re.dir.0}), pas {path} : si Caddy teste le chemin
+  // nettoyé, c'est lui qui part ; s'il teste le brut, le brut est sûr.
+  lines.push(`${t}@dir {`, `${t}${t}file {path}/index.html`, `${t}${t}not path */`, `${t}${t}path_regexp dir ${raw('^(/[A-Za-z0-9_~-]+)+$')}`, `${t}}`, `${t}route {`)
   lines.push(...headerLines(site.headers, t + t))
   lines.push(`${t}${t}error @hidden 404`)
   site.redirects.forEach((r, i) => {
@@ -71,7 +73,7 @@ function httpsBlock(site, { host, root }, tls) {
     lines.push(`${t}${t}redir @r${i} ${dest}{?query} 301`)
   })
   lines.push(
-    `${t}${t}redir @dir {path}/{?query} 301`,
+    `${t}${t}redir @dir {re.dir.0}/{?query} 301`,
     `${t}${t}file_server {`,
     `${t}${t}${t}disable_canonical_uris`,
     `${t}${t}}`,
