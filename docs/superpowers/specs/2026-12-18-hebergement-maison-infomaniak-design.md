@@ -34,6 +34,39 @@ ordre d'importance :
   séances : le système doit donc se réparer seul ou alerter Nareg sur son
   téléphone, avec une procédure écrite à suivre.
 
+## Révision du 18 décembre 2026 : runner auto-hébergé (décision de Nareg)
+
+En lisant les workflows (~1 300 lignes de logique fine : reprises, registres,
+alertes, annulations), réécrire le robot hors de GitHub aurait créé une
+seconde définition vouée à diverger. **Décision : le mini-PC devient un
+runner GitHub Actions auto-hébergé**, et le dépôt passe **en privé juste
+avant** de le brancher (un runner auto-hébergé sur un dépôt public exécuterait
+le code de n'importe quelle PR venue d'une copie). Les minutes d'un runner
+auto-hébergé ne sont pas facturées, même en privé.
+
+Ce qui change par rapport aux sections ci-dessous, qui restent valables pour
+le reste :
+
+- **Plus de minuteries systemd, de pipeline en Node, de mode `shadow` ni de
+  file d'issues `robot`.** Les workflows restent les mêmes ; seul `runs-on`
+  lit une variable de dépôt (`ROBOT_RUNNER`), ce qui permet de revenir aux
+  machines de GitHub en une commande. Les workflows déclenchés par une PR ou
+  un commentaire restent sur `ubuntu-latest`.
+- **Un seul robot par construction** : GitHub confie chaque job à un seul
+  runner. Le risque de doublons sur les réseaux disparaît.
+- **Les secrets restent chiffrés chez GitHub**, transmis au runner pour la
+  durée d'un job. La clé SSH vers le VPS devient un secret de plus.
+- **Le déploiement** gagne une cible VPS à côté de Firebase, choisie par une
+  variable (`DEPLOY_TARGET` : `firebase`, `both`, `vps`). Pendant la période
+  d'essai : `both` (Firebase sert, le VPS reçoit la même chose et la parité
+  est contrôlée).
+- **Le Worker `hourly-trigger` est gardé** : le cron de GitHub saute toujours
+  des passages, qu'importe le runner.
+- **Deux runners sur le mini-PC**, pour qu'un rendu de Shorts ne bloque pas le
+  passage horaire.
+- **Ordre** : Reels sur R2 → dépôt privé → runner branché (les 2 000 minutes
+  gratuites couvrent les quelques heures d'intervalle).
+
 ## Objectifs
 
 - armenieinfo.ch et armenianews.org servis par un VPS Infomaniak en Suisse,
