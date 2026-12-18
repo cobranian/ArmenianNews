@@ -62,15 +62,15 @@
   ],
   "candidates": [
     {
-      "file": "File:Monasterio de Sevanavank, Armenia, 2016-10-02, DD 103-105 HDR.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Monasterio_de_Sevanavank%2C_Armenia%2C_2016-10-02%2C_DD_103-105_HDR.jpg/1920px-Monasterio_de_Sevanavank%2C_Armenia%2C_2016-10-02%2C_DD_103-105_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 6341,
-      "height": 4380,
-      "mime": "image/jpeg",
-      "author": "Diego Delso",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Sevanavank,_Armenia,_2016-10-02,_DD_103-105_HDR.jpg"
+      "file": "File:Ashot Medz.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ashot_Medz.png",
+      "width": 321,
+      "height": 320,
+      "mime": "image/png",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ashot_Medz.png"
     },
     {
       "file": "File:Ashot III.jpg",
@@ -108,85 +108,42 @@
   ],
   "imageChoice": 0,
   "image": {
-    "file": "File:Monasterio de Sevanavank, Armenia, 2016-10-02, DD 103-105 HDR.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Monasterio_de_Sevanavank%2C_Armenia%2C_2016-10-02%2C_DD_103-105_HDR.jpg/1920px-Monasterio_de_Sevanavank%2C_Armenia%2C_2016-10-02%2C_DD_103-105_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 1200,
-    "height": 829,
-    "mime": "image/jpeg",
-    "author": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Sevanavank,_Armenia,_2016-10-02,_DD_103-105_HDR.jpg"
+    "file": "File:Ashot Medz.png",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ashot_Medz.png",
+    "width": 321,
+    "height": 320,
+    "mime": "image/png",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ashot_Medz.png",
+    "focusY": 0.2
   },
   "agendaEvent": null,
   "overlap": 0.008,
   "model": "gemini-flash-latest",
   "shortImages": [
     {
-      "file": "File:Շիրակավանի Սուրբ Աստվածածին եկեղեցի 03.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/%D5%87%D5%AB%D6%80%D5%A1%D5%AF%D5%A1%D5%BE%D5%A1%D5%B6%D5%AB_%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D4%B1%D5%BD%D5%BF%D5%BE%D5%A1%D5%AE%D5%A1%D5%AE%D5%AB%D5%B6_%D5%A5%D5%AF%D5%A5%D5%B2%D5%A5%D6%81%D5%AB_03.jpg/1920px-%D5%87%D5%AB%D6%80%D5%A1%D5%AF%D5%A1%D5%BE%D5%A1%D5%B6%D5%AB_%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D4%B1%D5%BD%D5%BF%D5%BE%D5%A1%D5%AE%D5%A1%D5%AE%D5%AB%D5%B6_%D5%A5%D5%AF%D5%A5%D5%B2%D5%A5%D6%81%D5%AB_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 4000,
-      "height": 2250,
-      "mime": "image/jpeg",
-      "author": "Soghomon Matevosyan",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D5%87%D5%AB%D6%80%D5%A1%D5%AF%D5%A1%D5%BE%D5%A1%D5%B6%D5%AB_%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D4%B1%D5%BD%D5%BF%D5%BE%D5%A1%D5%AE%D5%A1%D5%AE%D5%AB%D5%B6_%D5%A5%D5%AF%D5%A5%D5%B2%D5%A5%D6%81%D5%AB_03.jpg"
-    },
-    {
-      "file": "File:Mashtots Hayrapetats church (khachkar), Garni (1).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mashtots_Hayrapetats_church_%28khachkar%29%2C_Garni_%281%29.jpg/1920px-Mashtots_Hayrapetats_church_%28khachkar%29%2C_Garni_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 5368,
-      "height": 7152,
-      "mime": "image/jpeg",
-      "author": "Soghomon Matevosyan",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mashtots_Hayrapetats_church_(khachkar),_Garni_(1).jpg"
-    },
-    {
-      "file": "File:Royal enthronement scene from the frontispiece of a gospel commissioned by Gagik-Abbas, ruler of Kars circa 1060.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Royal_enthronement_scene_from_the_frontispiece_of_a_gospel_commissioned_by_Gagik-Abbas%2C_ruler_of_Kars_circa_1060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 1100,
-      "height": 800,
-      "mime": "image/jpeg",
-      "author": "11th century painter",
+      "file": "File:AM 500 dram Ag 1995 Bagratouni b.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/AM_500_dram_Ag_1995_Bagratouni_b.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 600,
+      "mime": "image/png",
+      "author": "Central Bank of Armenia",
       "license": "Public domain",
       "licenseUrl": null,
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Royal_enthronement_scene_from_the_frontispiece_of_a_gospel_commissioned_by_Gagik-Abbas,_ruler_of_Kars_circa_1060.jpg"
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:AM_500_dram_Ag_1995_Bagratouni_b.png"
     },
     {
-      "file": "File:Sevanvank in late March, view from Sevan shore.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sevanvank_in_late_March%2C_view_from_Sevan_shore.JPG/1920px-Sevanvank_in_late_March%2C_view_from_Sevan_shore.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 3888,
-      "height": 2592,
-      "mime": "image/jpeg",
-      "author": "Aleksey Chalabyan",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Sevanvank_in_late_March,_view_from_Sevan_shore.JPG"
-    },
-    {
-      "file": "File:Inside Sevanavank monastery.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Inside_Sevanavank_monastery.jpg/1920px-Inside_Sevanavank_monastery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 6000,
-      "height": 4000,
-      "mime": "image/jpeg",
-      "author": "Lusnyak93",
+      "file": "File:The throne list of the Bagratuni dynasty (HY).png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/The_throne_list_of_the_Bagratuni_dynasty_%28HY%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1581,
+      "height": 668,
+      "mime": "image/png",
+      "author": "Haykaz Martiros",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Inside_Sevanavank_monastery.jpg"
-    },
-    {
-      "file": "File:AniCathedral.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/AniCathedral.JPG/1920px-AniCathedral.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 2608,
-      "height": 1952,
-      "mime": "image/jpeg",
-      "author": "User:Mustapilvi",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:AniCathedral.JPG"
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:The_throne_list_of_the_Bagratuni_dynasty_(HY).png"
     }
   ]
 }
