@@ -2,11 +2,11 @@
 //
 // Il fait foi : un Reel n'est publié que s'il y figure (reelItems,
 // social.mjs), et Facebook comme Instagram vont chercher la vidéo à
-// REEL_BASE + asset, dans la release GitHub `reels-1`. Le MP4 doit donc y être
+// REEL_BASE + asset, dans le bucket R2 (reels/, scripts/lib/r2.mjs). Le MP4 doit donc y être
 // AVANT son entrée — c'est l'ordre que suit `npm run reels:add`.
 import { readFile } from 'node:fs/promises'
 
-// Le nom du fichier dans la release : les Shorts de toutes les langues y
+// Le nom du fichier dans R2 : les Shorts de toutes les langues y
 // partagent un seul dossier, la langue entre donc dans le nom.
 export const assetName = (lang, slug) => `${lang}-${slug}.mp4`
 
@@ -39,7 +39,7 @@ export function addReels(reels, adds) {
   const added = []
   for (const { slug, lang, asset, music } of adds) {
     const want = assetName(lang, slug)
-    if (asset !== want) throw new Error(`${slug}/${lang} : asset « ${asset} », attendu « ${want} » (le nom du fichier dans la release reels-1)`)
+    if (asset !== want) throw new Error(`${slug}/${lang} : asset « ${asset} », attendu « ${want} » (le nom du fichier dans R2, reels/)`)
     if (!music) throw new Error(`${slug}/${lang} : ligne de crédit musique absente`)
     const had = next[slug]?.[lang]
     if (had?.asset === asset && had?.music === music) continue
@@ -49,7 +49,7 @@ export function addReels(reels, adds) {
   return { reels: sorted(next), added }
 }
 
-// Ce qui part dans la release : ce que le manifeste change, ou — avec
+// Ce qui part dans R2 : ce que le manifeste change, ou — avec
 // --force — tout ce qui a été trouvé (un Short re-rendu à musique inchangée
 // laisse le manifeste identique mais son MP4 a changé). `added` vient d'addReels.
 export function toUpload(found, added, force = false) {

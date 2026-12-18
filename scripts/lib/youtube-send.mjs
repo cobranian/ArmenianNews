@@ -71,7 +71,7 @@ async function accessToken(f, { clientId, clientSecret, refreshToken }) {
 // `item` : une entrée de la file ({ slug, lang, asset, title, description }).
 // Rend { id, privacyStatus }.
 export async function uploadShort(item, creds, { fetch: f = fetch, download = fetchReel } = {}) {
-  // La vidéo d'abord : une release injoignable n'ouvre aucune session.
+  // La vidéo d'abord : un bucket injoignable n'ouvre aucune session.
   let video
   try {
     video = await download(REEL_BASE + item.asset)
