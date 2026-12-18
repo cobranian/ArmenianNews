@@ -1,0 +1,35 @@
+---
+title: "Ashot I de Armenia y el renacimiento bagrátida: la renovación de la realeza armenia"
+description: "Figura destacada de la Edad Media, Ashot I de Armenia restauró la realeza armenia en el siglo IX, abriendo una era de renovación política, económica y cultural."
+date: "2026-12-17"
+sourceHash: "357021037974533a"
+model: "gemini-flash-latest"
+---
+
+En el siglo IX, Armenia atravesó uno de los periodos más decisivos de su historia medieval. Sometido desde finales del siglo VII a la autoridad de un gobernador árabe (*ostikan*) y transformado en reiteradas ocasiones en campo de batalla entre el Imperio bizantino y el califato, el país vio a sus grandes familias feudales diezmadas o dispersadas tras la dura expedición llevada a cabo en la década de 850 por el general Buga. En medio de esta agitación emergió la figura de Ashot I de Armenia, conocido con el nombre de Ashot el Grande (*Ashot Medz*). Hijo del generalísimo (*sparapet*) Smbat VIII el Confesor y de su esposa Hripsime, nacido hacia 820, Ashot restauró el trono de Armenia más de cuatro siglos después de la abolición de la monarquía arsácida por parte de los sasánidas.
+
+## De la prueba de las armas a la primacía principesca
+
+Tras la captura y el exilio de su padre a Samarra, donde este último murió en cautiverio, el joven Ashot conservó las tierras patrimoniales de su familia centradas alrededor de la fortaleza de Bagaran, en los cantones de Shirak y Arsharunik. En 856, el califa al-Mutawakkil le confirmó el cargo militar de su padre nombrándolo *sparapet*. Frente a las rivalidades que debilitaban a los emires locales y aprovechando la reanudación de las hostilidades árabo-bizantinas hacia 860, Ashot desplegó una notable habilidad política.
+
+En 862, el califa al-Musta'in le otorgó el título supremo de *ishjanats ishjan* («príncipe de príncipes»), al que correspondió el título de «arconte de arcontes» conferido por Bizancio. Ashot se convirtió así en el líder político reconocido de la nobleza armenia. Consolidó esta autoridad mediante éxitos militares y una acertada diplomacia matrimonial. En 863, junto con su hermano Abas, ganó la batalla de los Cuarenta (*Karasunk*) cerca del río Aras contra el emir de Manzikert. El mismo año, anexionó Bagrevand tras la desaparición del último dinasta mamikonio, Grigor Mamikonian. Preocupado por cimentar la unidad de las grandes casas armenias, casó a su hija Sofía con Grigor-Derenik Artsruni, príncipe de Vaspurakan, y a su hija Mariam con el príncipe Vasak IV Gabur de Syunik. Su influencia se extendió asimismo a la vecina Iberia, donde reinaba una rama aliada de los Bagratuni.
+
+## El restablecimiento de la corona real
+
+Desde mediados de la década de 870, los dinastas armenios consideraban a Ashot como su soberano de facto. Ya en 869, un gran concilio reunido bajo los auspicios del catolicós Zakaria de Tzak había expresado la voluntad unánime de la nobleza de proclamarlo rey. Tras prolongadas gestiones ante el califa al-Mutamid, en particular con el concurso de antiguos gobernadores y el consentimiento unánime de los señores del país, se le concedió oficialmente la dignidad real.
+
+Fue así como hacia 885 (en un debate entre historiadores con fechas que oscilan entre 884 y 887), Ashot recibió la corona real enviada por el califa. El emperador bizantino Basilio I se apresuró a reconocer esta elevación enviándole también presentes y saludándolo como a un hermano muy querido. En la catedral de Shirakavan (Erazgavors), o en Bagaran según otras crónicas, el catolicós Gevorg II de Garni procedió a la unción solemne de Ashot I de Armenia ante los príncipes reunidos. Esta ceremonia consagró la resurrección de la monarquía armenia. El soberano bagrátida ejerció a partir de entonces su autoridad, de forma directa o bajo la modalidad de preeminencia, sobre los principados de Armenia, imponiendo al mismo tiempo la sumisión a los emires de Karin y Manzikert.
+
+## Prosperidad material y fervor artístico
+
+El reinado de Ashot I de Armenia inauguró un periodo de paz duradera propicio para el desarrollo material. Al haber obtenido el derecho a centralizar la recaudación de impuestos, el rey vio llenarse de oro y plata las arcas públicas, reduciendo drásticamente las riquezas que antaño drenaba el poder califal. Las tierras de cultivo se rehabilitaron, la arboricultura y sobre todo los viñedos experimentaron un auge notable, mientras que las pasturas se cubrieron de manadas de caballos y rebaños de bovinos y ovinos.
+
+Esta estabilidad favoreció el renacimiento urbano, la artesanía y el comercio, tanto interno como externo. Las ciudades y aldeas devastadas por las guerras anteriores fueron reconstruidas. Ashot y los señores llevaron a cabo numerosas campañas de construcción, al tiempo que establecieron nuevas normas administrativas que garantizaban la seguridad de comerciantes, campesinos y artesanos. En el plano artístico, esta época presenció el surgimiento de un emblema patrimonial fundamental: en 879 se esculpió en Garni el *jachkar* («cruz de piedra») más antiguo fechado con precisión, dedicado a la reina Katranide, esposa de Ashot. Las iglesias fueron restauradas y beneficiadas con donaciones; el monarca entregó considerables tesoros al catolicós para sostener los templos y centros de culto.
+
+## Defensa de la Iglesia y fundación de un legado perdurable
+
+Soberano piadoso, Ashot I de Armenia brindó un apoyo incondicional a la Iglesia apostólica armenia, velando siempre por preservar su independencia dogmática. Cuando el patriarca de Constantinopla Focio I intentó en 862 comprometer a la Iglesia armenia en una unión doctrinal, Ashot y el catolicós Zakaria convocaron un concilio en Shirakavan y formularon una respuesta prudente, declinando la fusión teológica sin quebrar la alianza geopolítica con Bizancio. Más tarde, en 882, Ashot recibió una carta de Constantinopla acompañada de una reliquia de la Verdadera Cruz, confiada a su allegado Mashtots de Sevanavank. En 877, afirmó asimismo la primacía de la sede armenia en Dvin frente a las pretensiones del catolicosado de Albania caucásica.
+
+Ashot reorganizó la administración del palacio según el modelo heredado de los arsácidas y distribuyó dominios a la pequeña nobleza para asegurar su lealtad a la corona. Hasta sus últimos días recorrió su reino para consolidar las fronteras, sometiendo al príncipe de Vanand en Kars o reprimiendo revueltas en Gugark. Fue al regreso de una de estas expediciones, tras una caída y una repentina enfermedad en la localidad de Karsparan, cuando Ashot I de Armenia falleció en 890 (o a principios de 891). Trasladado a su capital de Bagaran, fue sepultado con los más altos honores en el panteón familiar de los Bagratuni por su amigo el catolicós Gevorg II.
+
+El historiador Hovhannes Draskhanakerttsi trazó de él la semblanza de un hombre fuerte y de hombros anchos, generoso con los desvalidos y animado por la convicción de «que nunca se debe dejar de actuar por el bien de la humanidad». A su muerte, legó a su hijo Smbat I un reino unificado y próspero, cuya dinastía presidiría los destinos armenios hasta mediados del siglo XI.
