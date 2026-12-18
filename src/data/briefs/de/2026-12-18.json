@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-18",
+  "lang": "de",
+  "generatedAt": "2026-12-18T03:32:53.554Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Die heutige Berichterstattung konzentriert sich auf die Annäherung zwischen Armenien und der Türkei, innenpolitische Spannungen sowie den Tod prominenter Persönlichkeiten.",
+  "topics": [
+    {
+      "title": "Normalisierung der Beziehungen zu der Türkei",
+      "text": "Ministerpräsident Paschinjan begrüsst die Anerkennung der armenischen Grenzen durch die Türkei. Er bezeichnet die Aufnahme diplomatischer Beziehungen als nächsten Schritt im Normalisierungsprozess. Paschinjan erklärte zudem, er habe in Miami erfahren, dass die Türkei die sogenannte Trump-Route-Deklaration ebenfalls unterzeichnen werde.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-salue-la-reconnaissance-par-la-turquie-des-frontieres-de-larmenie/",
+          "title": "Le Premier ministre Pachinian salue la reconnaissance par la Turquie des frontières de l’Arménie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268629",
+          "title": "Pashinyan considère l’établissement de relations diplomatiques comme la prochaine étape du processus de normalisation des relations avec la Turquie"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016043",
+          "title": "« Avant mon départ, je n'avais pas reçu de confirmation que la Turquie signerait aussi » : Pachinian à propos de la déclaration sur la « Route Trump »"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268609",
+          "title": "À Miami, Pashinyan a appris que la Turquie signerait également la déclaration sur la « voie Trump »"
+        }
+      ]
+    },
+    {
+      "title": "Erster Zementzug aus der Türkei nach Armenien",
+      "text": "Die Türkei exportiert erstmals in der Geschichte Zement per Bahn nach Armenien. Dies markiert einen konkreten Fortschritt in den wirtschaftlichen Beziehungen beider Länder. Die Lieferung erfolgt im Rahmen der schrittweisen Öffnung der Grenze.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-turquie-exporte-du-ciment-par-rail-vers-larmenie-une-premiere-historique/",
+          "title": "La Turquie exporte du ciment par rail vers l’Arménie, une première historique"
+        }
+      ]
+    },
+    {
+      "title": "Innenpolitische Auseinandersetzungen und Oppositionsvorwürfe",
+      "text": "Paschinjan wirft der Opposition vor, einen zweiten Karabach-Bewegung zu inszenieren. Ein Oppositionsvertreter warnt, Russland wünsche eine loyale Regierung in Jerewan und schliesst ein Referendum nicht aus. Eine Abgeordnete der Regierungspartei mahnt, die Beziehungen zu Moskau nüchtern und allein im Interesse Eriwans zu gestalten.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016049",
+          "title": "« Un second mouvement du Karabakh » : Pachinian s’en prend au front commun de l’opposition"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268609",
+          "title": "À Miami, Pashinyan a appris que la Turquie signerait également la déclaration sur la « voie Trump »"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/samvel-meliksetian-la-russie-veut-un-gouvernement-plus-loyal-ici-lopposition-pourrait-recourir-a-un-referendum/",
+          "title": "Samvel Meliksetian : « La Russie veut un gouvernement plus loyal ici », l’opposition pourrait recourir à un référendum"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36663/",
+          "title": "Une députée du Contrat civil appelle à aborder les relations avec Moscou avec sang-froid et selon les seuls intérêts d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Tod von Wahram Atanessian und Gary Kiossajan",
+      "text": "Der politische und intellektuelle Wahram Arzach ist verstorben. Ministerpräsident Paschinjan kondolierte auch zum Tod von Gary Kiossajan. Beide gelten als bedeutende Figuren des öffentlichen Lebens.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/disparition-de-vahram-atanessian-figure-politique-et-intellectuelle-de-lartsakh/",
+          "title": "Disparition de Vahram Atanessian, figure politique et intellectuelle de l’Artsakh"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268625",
+          "title": "Message de condoléances du Premier ministre Nikol Pashinyan à l’occasion du décès de Gary Kiossayan"
+        }
+      ]
+    },
+    {
+      "title": "Armenier Movses Abeljan als UN-Generalsekretär im Gespräch",
+      "text": "Bei der Nachfolgediskussion an der Spitze der Vereinten Nationen wird der Armenier Movses Abeljan als Kandidat gehandelt. Seine mögliche Berufung wäre ein historischer Meilenstein für das Land.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/crise-de-succession-a-lonu-larmenien-movses-abelian-pressenti-pour-prendre-la-tete-des-nations-unies/",
+          "title": "Crise de succession à l’ONU : l’Arménien Movses Abelian pressenti pour prendre la tête des Nations unies"
+        }
+      ]
+    },
+    {
+      "title": "Neues elektronisches Register für Kriegsvermisste",
+      "text": "Armenien wird ein einheitliches elektronisches Register für vermisste Kriegsteilnehmer einrichten. Die Massnahme soll die Suche und Identifizierung verbessern. Die Regierung stellt dafür Mittel bereit.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016039",
+          "title": "Disparus de guerre : l'Arménie va créer un registre électronique unique"
+        }
+      ]
+    },
+    {
+      "title": "Auszeichnung für armenischen Botschafter in Argentinien",
+      "text": "Argentiniens Präsident Javier Milei hat dem armenischen Botschafter das Grosskreuz des Ordens des Befreiers General San Martín verliehen. Die Ehrung würdigt die Verdienste um die bilateralen Beziehungen.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-argentin-javier-milei-decerne-la-grand-croix-de-lordre-du-liberateur-general-san-martin-a-lambassadeur-armenien/",
+          "title": "Le Président argentin Javier Milei décerne la Grand-Croix de l’Ordre du Libérateur Général San Martín à l’Ambassadeur arménien"
+        }
+      ]
+    }
+  ]
+}
