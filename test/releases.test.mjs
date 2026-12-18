@@ -49,7 +49,7 @@ test('succès : rsync → activate → list → remove des anciennes', () => {
   const i = (s) => calls.findIndex((c) => c.includes(s))
   assert.ok(i('rsync') < i(' activate org 20261218-050000') && i(' activate ') < i(' list org'))
   assert.ok(calls.some((c) => c.includes('rsync') && c.includes('org/releases/20261218-050000/')))
-  assert.ok(calls.some((c) => c.includes('--link-dest=../../current/')))
+  assert.ok(calls.some((c) => c.includes('--link-dest=/org/current/')))
   // list renvoie 4 versions + la nouvelle n'y est pas (faux) : élagage des plus vieilles seulement
   assert.ok(calls.some((c) => c.endsWith(' remove org 20261201-000000')))
   assert.ok(!calls.some((c) => c.endsWith(' remove org 20261204-000000')))
@@ -65,7 +65,7 @@ test('porte : formes acceptées', { skip: !hasBash }, () => {
     ['activate ch 20261218-120000', 'activate ch 20261218-120000'],
     ['remove org 20261201-000000', 'remove org 20261201-000000'],
     ['list ch', 'list ch'],
-    ['rsync --server -logDtpre.iLsfxCIvu --delete --link-dest=../../current/ . ch/releases/20261218-120000/', 'rsync ch 20261218-120000'],
+    ['rsync --server -logDtpre.iLsfxCIvu --delete --link-dest=/ch/current/ . ch/releases/20261218-120000/', 'rsync ch 20261218-120000'],
   ]) {
     const r = parse(c)
     assert.equal(r.status, 0, c + ' ' + r.stderr)
@@ -77,7 +77,7 @@ test('porte : tout le reste est refusé', { skip: !hasBash }, () => {
   for (const c of [
     'activate ch ../x', 'activate xx 20261218-120000', 'rm -rf /', 'activate ch 20261218-120000; ls',
     'activate ch 20261218-120000 extra', '', 'list', 'remove ch current',
-    'rsync --server . ch/releases/../../etc/', 'rsync --server . org/current/', 'rsync --sender . ch/releases/20261218-120000/',
+    'rsync --server . ch/releases/../../etc/', 'rsync --server . org/current/', 'rsync --server --link-dest=/org/current/ . ch/releases/20261218-120000/', 'rsync --server --link-dest=../../current/ . ch/releases/20261218-120000/', 'rsync --server --remove-source-files . ch/releases/20261218-120000/', 'rsync --sender . ch/releases/20261218-120000/',
     'rsync --server -e.LsfxC . ch/releases/20261218-120000/ ; id',
   ]) {
     assert.notEqual(parse(c).status, 0, `accepté à tort : ${c}`)

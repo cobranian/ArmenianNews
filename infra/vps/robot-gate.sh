@@ -5,7 +5,7 @@
 # La clé vit dans les secrets GitHub et sur le runner de la maison : si l'un
 # des deux est compromis, elle ne permet QUE ces quatre commandes, chacune
 # confinée à /srv/site/<ch|org>/ :
-#   rsync --server … <site>/releases/<AAAAMMJJ-HHMMSS>/   envoyer une version
+#   rsync --server … <site>/releases/<AAAAMMJJ-HHMMSS>/   envoyer une version (via rrsync)
 #   activate <site> <version>   la servir (refusé si index.html ou 404.html manque)
 #   list <site>                 « current <version> » puis toutes les versions
 #   remove <site> <version>     effacer une version (jamais celle servie)
@@ -42,7 +42,7 @@ case "${w[0]}" in
     site=${BASH_REMATCH[1]}; rel=${BASH_REMATCH[2]}
     for x in "${w[@]:2:${#w[@]}-3}"; do
       case "$x" in
-        .|--delete|--link-dest=../../current/|-[a-zA-Z.]*) ;;
+        .|--delete|"--link-dest=/$site/current/"|-[a-zA-Z.]*) ;;
         *) deny ;;
       esac
     done
@@ -60,12 +60,19 @@ current=$(readlink "$dir/current" 2>/dev/null | sed 's#^releases/##' || true)
 
 case "$kind" in
   rsync)
+    # Les options du client ne sont jamais passées telles quelles à rsync :
+    # rrsync (livré avec rsync) les refiltre, confine tout chemin sous $BASE
+    # (un --link-dest absolu y est réécrit), n'accepte que l'écriture (-wo),
+    # et -munge neutralise les liens symboliques envoyés (un lien vers
+    # /etc/shadow servi par Caddy). La garde ci-dessus n'est qu'une première
+    # porte ; rrsync est la seconde.
     mkdir -p "$dir/releases"
-    cd "$BASE"
-    exec rsync "${w[@]:1}" ;;
+    exec /usr/bin/rrsync -wo -munge "$BASE" ;;
   activate)
     d="$dir/releases/$rel"
     [ -f "$d/index.html" ] && [ -f "$d/404.html" ] || { echo "robot-gate : version incomplète : $rel" >&2; exit 1; }
+    # Aucun lien symbolique dans une version servie, même neutralisé.
+    if [ -n "$(find "$d" -type l -print -quit)" ]; then echo "robot-gate : lien symbolique dans $rel" >&2; exit 1; fi
     ln -sfn "releases/$rel" "$dir/current.tmp"
     mv -Tf "$dir/current.tmp" "$dir/current" ;;
   list)

@@ -29,7 +29,7 @@ export function deploySite({ site, run, now = new Date(), distDir = 'dist', ssh 
     return r.stdout
   }
   const sshCmd = ['ssh', ...ssh.args].join(' ')
-  const r = run('rsync', ['-a', '--delete', '--link-dest=../../current/', '-e', sshCmd, `${distDir}/${site}/`, `${ssh.target}:${site}/releases/${rel}/`])
+  const r = run('rsync', ['-a', '--delete', `--link-dest=/${site}/current/`, '-e', sshCmd, `${distDir}/${site}/`, `${ssh.target}:${site}/releases/${rel}/`])
   if (r.code !== 0) throw new Error(`rsync ${site} : code ${r.code} — version ${rel} non activée`)
   remote('activate', site, rel)
   const lines = remote('list', site).trim().split('\n')
