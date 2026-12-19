@@ -10,8 +10,10 @@
 # horaire pousse ses instantanés directement sur main et serait refusé.
 #
 # Seule une fusion humaine déclenche ce workflow : celle d'articles-publish.yml
-# se fait avec le GITHUB_TOKEN, qui ne déclenche aucun événement (et elle a
-# déjà ses traductions).
+# (GITHUB_TOKEN, ou le jeton de l'App de promotion, qui, lui, DÉCLENCHE cet
+# événement) a déjà ses traductions et lance elle-même video.yml. D'où la
+# garde `merged_by` : une fusion par un robot relancerait les vidéos une
+# seconde fois (56 requêtes TTS par sujet, sur un quota de 100 par jour).
 name: Culture — traductions après fusion
 
 on:
@@ -39,6 +41,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       github.event.pull_request.merged == true &&
+      !endsWith(github.event.pull_request.merged_by.login, '[bot]') &&
       startsWith(github.head_ref, 'culture/') &&
       !startsWith(github.head_ref, 'culture/backfill-')
     runs-on: ubuntu-latest
@@ -47,9 +50,24 @@ jobs:
       PR: ${{ github.event.pull_request.number }}
       BRANCH: ${{ github.head_ref || format('culture/{0}', inputs.slug) }}
     steps:
+      # Jeton de l'App « armenieinfo-promotion » : le seul autorisé à écrire
+      # main une fois le ruleset changé. Il ne sert qu'au clone (donc au push
+      # de main) ; les autres appels gh gardent le GITHUB_TOKEN (l'App n'a ni
+      # issues, ni statuts, ni actions). Sans PROMOTION_APP_ID : GITHUB_TOKEN,
+      # comme avant. Un push de l'App déclenche `on: push` de hourly.yml
+      # (build et déploiement) : sans conséquence, le déploiement suit.
+      - name: Jeton de l'App de promotion
+        id: app
+        if: vars.PROMOTION_APP_ID != ''
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.PROMOTION_APP_ID }}
+          private-key: ${{ secrets.PROMOTION_APP_KEY }}
+          permission-contents: write
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+          token: ${{ steps.app.outputs.token || github.token }}
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 24
@@ -92,6 +110,8 @@ jobs:
           n=0
           while read -r args; do
             n=$((n + 1))
+            # Découpage voulu : chaque ligne du plan porte plusieurs options.
+            # shellcheck disable=SC2086
             node scripts/culture-translate.mjs "$SLUG" $args --summary "$RUNNER_TEMP/summary-$n.md" < /dev/null || true
           done < "$RUNNER_TEMP/plan.txt"
           cat "$RUNNER_TEMP"/summary-*.md > "$RUNNER_TEMP/summary.md" 2>/dev/null || true
@@ -116,9 +136,10 @@ jobs:
           # ni elle ni son crédit n'ont été vus — pas de vidéo avant relecture.
           imgheld=
           if grep -q "image de la vidéo relue sur Commons à la publication" "$RUNNER_TEMP"/summary*.md 2>/dev/null; then imgheld=1; fi
-          for i in 1 2 3; do
+          for _ in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
-              # Un push par GITHUB_TOKEN ne déclenche pas le déploiement.
+              # Un push par GITHUB_TOKEN ne déclenche pas le déploiement (celui
+              # de l'App, si : deux runs, le plus récent annule l'autre).
               gh workflow run hourly.yml --ref main
               # Les traductions sont sur main : les Shorts peuvent partir —
               # sauf d'un texte de vidéo que personne n'a relu.

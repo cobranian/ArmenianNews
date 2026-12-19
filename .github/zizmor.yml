@@ -1,0 +1,12 @@
+# Configuration de zizmor (analyse des workflows, voir workflows-lint.yml).
+#
+# Deux alertes de sévérité haute sont ASSUMÉES : `issue_comment` est le
+# déclencheur des commandes Culture (/corrige, /ajoute, /rejette). Il est gardé
+# par `author_association == 'OWNER'` (et, pour les idées, par une issue écrite
+# par github-actions[bot]) ; test/culture-workflows.test.mjs garde ces
+# conditions. Ne les retirez pas d'ici sans retirer la garde.
+rules:
+  dangerous-triggers:
+    ignore:
+      - articles-revise.yml
+      - articles-ideas.yml

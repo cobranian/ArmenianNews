@@ -45,12 +45,13 @@ test('video.yml : le slug n’atteint un run: que par env', async () => {
   assert.match(y, /SLUG: \$\{\{ inputs\.slug \}\}/)
 })
 
-test('video.yml : commit sur main avec rebase (3 essais), puis déploiement ; échec signalé', async () => {
+test('video.yml : commit promu sur main avec rebase (3 essais), puis déploiement ; échec signalé', async () => {
   const y = await read('video.yml')
   assert.match(y, /git add src\/data\/reels\.json src\/data\/youtube-queue\.json/)
   assert.match(y, /data: vidéos de « \$SLUG »/)
-  assert.match(y, /for i in 1 2 3; do/)
-  assert.ok(y.indexOf('git pull --rebase origin main') < y.indexOf('git push origin HEAD:main'))
+  assert.match(y, /for _ in 1 2 3; do/)
+  assert.ok(y.indexOf('git pull --rebase origin main') < y.indexOf('node scripts/robot-push.mjs'))
+  assert.doesNotMatch(y, /git push/, 'le robot ne pousse pas main lui-même')
   assert.match(y, /gh workflow run hourly\.yml --ref main/)
   const last = y.slice(y.lastIndexOf('      - name:'))
   assert.match(last, /if: failure\(\)/)
@@ -123,10 +124,10 @@ test('articles-merged.yml : seuls les passages du plan sont traduits, rattrapage
 // on rejoue l'inscription seule, sans renvoyer les MP4.
 test('video.yml : push refusé → reset sur origin/main, inscription rejouée sans envoi', async () => {
   const y = await read('video.yml')
-  const loop = y.slice(y.indexOf('for i in 1 2 3; do'), y.indexOf('done', y.indexOf('for i in 1 2 3; do')))
+  const loop = y.slice(y.indexOf('for _ in 1 2 3; do'), y.indexOf('done', y.indexOf('for _ in 1 2 3; do')))
   const steps = ['git rebase --abort', 'git fetch origin main', 'git reset --hard origin/main', 'video-publish.mjs "$SLUG" --dir video/out --register-only', 'git add src/data/reels.json src/data/youtube-queue.json', 'git commit -m "data: vidéos de « $SLUG »"']
   const pos = steps.map((s) => loop.indexOf(s))
-  for (const [i, p] of pos.entries()) assert.ok(p > loop.indexOf('git push origin HEAD:main'), steps[i])
+  for (const [i, p] of pos.entries()) assert.ok(p > loop.indexOf('node scripts/robot-push.mjs'), steps[i])
   assert.deepEqual([...pos].sort((a, b) => a - b), pos, 'ordre de la reprise')
 })
 

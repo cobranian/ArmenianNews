@@ -1,0 +1,36 @@
+# La suite de tests à chaque PR, sous Linux, chez GitHub. Sans elle, le
+# premier passage Linux d'un test serait le job horaire de PRODUCTION
+# (`npm test` y précède le scrape) : un test qui ne tient que sous Windows y
+# gèlerait le robot. Une PR est le code d'autrui : ubuntu-latest, jamais la
+# maison ; lecture seule, aucun secret.
+name: Tests
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # La version du job horaire, qui lance la même suite avant le scrape.
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      # Comme dans hourly.yml : AUCUNE identité git globale. Les tests à
+      # dépôts temporaires (robot-push, robot-promote) posent la leur ; en
+      # poser une ici masquerait un test qui casserait le job horaire.
+      - name: Tests
+        run: npm test
