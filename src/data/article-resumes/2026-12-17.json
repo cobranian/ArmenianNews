@@ -32,7 +32,7 @@
     "lastCallAt": "2026-12-17T17:30:50.306Z"
   },
   "https://armenianweekly.com/2026/12/17/axe-murderer-nato-program-director/": {
-    "attempts": 4,
+    "attempts": 5,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/17/axe-murderer-nato-program-director/",
     "lang": "en",
@@ -41,7 +41,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/ramil-safarov-man-of-letters-2026-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-17T12:59:12.000Z",
-    "checkedAt": "2026-12-18T08:30:38.308Z"
+    "checkedAt": "2026-12-19T06:31:37.898Z"
   },
   "https://armenianweekly.com/2026/12/17/joint-statement-on-passport-rights-for-displaced-artsakh-armenians/": {
     "attempts": 1,
@@ -4441,7 +4441,7 @@
     "checkedAt": "2026-12-17T19:32:26.271Z"
   },
   "https://civilnet.am/ru/news/1016037": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://civilnet.am/ru/news/1016037",
     "lang": "ru",
@@ -4450,9 +4450,9 @@
     "image": "https://civilnet.am/storage/media/26/12/17/sEJLdHEL5tthHIFl.webp",
     "rubric": "politique",
     "date": "2026-12-17T07:29:53.000Z",
-    "checkedAt": "2026-12-18T07:30:48.760Z",
+    "checkedAt": "2026-12-19T06:31:37.898Z",
     "hash": "50383def4a29",
-    "lastCallAt": "2026-12-18T07:30:48.760Z"
+    "lastCallAt": "2026-12-19T06:31:37.898Z"
   },
   "https://courrier.am/jeux-de-la-francophonie-2027-les-preparatifs-entrent-dans-une-nouvelle-phase": {
     "attempts": 1,
@@ -5405,7 +5405,7 @@
     "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://med.news.am/en/news/43402": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://med.news.am/en/news/43402",
     "lang": "en",
@@ -5414,9 +5414,9 @@
     "image": "https://med.news.am/static/news/b/2026/10/42215.jpg",
     "rubric": "societe",
     "date": "2026-12-17T18:51:00.000Z",
-    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "checkedAt": "2026-12-19T06:31:37.898Z",
     "hash": "2aeff9383778",
-    "lastCallAt": "2026-12-19T03:33:10.456Z"
+    "lastCallAt": "2026-12-19T06:31:37.898Z"
   },
   "https://med.news.am/hy/news/43394": {
     "attempts": 1,
@@ -6677,8 +6677,10 @@
     "lastCallAt": "2026-12-17T08:31:23.921Z"
   },
   "https://news.am/hy/news/1081908": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "hy": "Հայ և թուրք երիտասարդները Կարսում մասնակցել են «Կամրջելով պատմությունը. երիտասարդական երկխոսություն՝ մշակութային ժառանգության միջոցով» նախաձեռնության 1-ին փուլին, որը իրականացվում է Եվրասիական գործընկերության հիմնադրամի և «Anadolu Kültür» կազմակերպության աջակցությամբ։ Նրանք այցելել են Կարսի պատմամշակութային հուշարձանները, այդ թվում Կարսի ամրոց, 10-րդ դարի Սուրբ Առաքելոց վանք և Վարդանի կամուրջ, ինչպես նաև Եղիշե Չարենցի քանդված տան մոտակայքը, որտեղ կարդացել են բանաստեղծու «Տաղ անձնական» ստեղծագործությունը։ Երիտասարդները այցելել են ՅՈՒՆԵՍԿՕ-ի Համաշխարհային ժառանգության ցանկում ընդգրկված Անիի հնավայրը, որտեղ մասնակցել թեմատիկ դասընթացների և դաշտային աշխատանքների, ձեռք բերելով մշակութային ժառանգության ուսումնասիրման գործնական հմտություններ։ Ծրագրի հաջորդ փուլը մի քանի ամիս հետո կանցկացվի Գյումրիում, որտեղ մասնակիցները կշարունակեն համատեղ աշխատանքը՝ ուսումնասիրելով տեղական պատմամշակութային հուշարձանները։"
+    },
     "url": "https://news.am/hy/news/1081908",
     "lang": "hy",
     "source": "newsam",
@@ -6686,9 +6688,9 @@
     "image": "https://news.am/storage/media/26/12/17/RVwvKQ3Tfud6AzQf.webp",
     "rubric": "culture",
     "date": "2026-12-17T07:40:00.000Z",
-    "checkedAt": "2026-12-18T07:30:48.760Z",
+    "checkedAt": "2026-12-19T06:31:37.898Z",
     "hash": "9b840d9a8ab7",
-    "lastCallAt": "2026-12-18T07:30:48.760Z"
+    "lastCallAt": "2026-12-19T06:31:37.898Z"
   },
   "https://news.am/hy/news/1081909": {
     "attempts": 1,
