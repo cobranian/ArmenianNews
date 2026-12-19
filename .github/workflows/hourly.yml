@@ -35,7 +35,12 @@ permissions:
 #    youtube suivent : ils attendent un snapshot réussi.
 jobs:
   snapshot:
-    if: github.ref == 'refs/heads/main' && (github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'robot: '))
+    # Bloc `>-` et non une ligne : « 'robot: ' » contient « : », qu'un
+    # scalaire YAML nu prendrait pour une clé — le workflow entier serait
+    # invalide (test/runner-config.test.mjs le garde).
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'robot: '))
     runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     concurrency:
       group: deploy

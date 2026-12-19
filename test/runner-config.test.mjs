@@ -244,3 +244,22 @@ test('PROMOTION_APP_KEY n’apparaît que dans les workflows sur ubuntu-latest',
   }
   assert.ok(vus >= 5, `${vus} workflows`)
 })
+
+// Un « : » suivi d'une espace dans un scalaire YAML nu (sans guillemets ni
+// bloc `>-` / `|`) le coupe en clé : le workflow ENTIER devient invalide, et
+// rien ne le dit avant que GitHub refuse de le lancer. Payé pendant ce
+// chantier : `startsWith(…, 'robot: ')` sur la ligne `if:` de hourly.yml.
+test('aucun scalaire YAML nu ne contient « : »', () => {
+  for (const f of files) {
+    read(f)
+      .split('\n')
+      .forEach((l, i) => {
+        if (/^\s*#/.test(l)) return
+        const m = l.match(/^\s*(?:- )?[A-Za-z0-9_-]+: (.+)$/)
+        if (!m) return
+        const v = m[1].replace(/\s+#\s.*$/, '')
+        if (/^["'>|{[&*!]/.test(v)) return
+        assert.doesNotMatch(v, /: |:$/, `${f}:${i + 1} : ${l.trim()}`)
+      })
+  }
+})
