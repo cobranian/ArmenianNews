@@ -5,7 +5,9 @@
 // garde la branche pour le passage suivant ; un seul passage traite toutes les
 // branches en attente, de la plus ancienne à la plus récente ; tout ajout ou
 // modification dont le mode n'est pas 100644 (lien symbolique, sous-module,
-// exécutable) est refusé.
+// exécutable) est refusé ; une branche supprimée ou déplacée par le robot
+// pendant la fusion n'entre pas dans main ; un clone tronqué (fetch-depth)
+// fusionne, et une branche sans base de fusion donne `error`, pas un plantage.
 // Dépôts git temporaires, un dépôt nu en guise de remote, aucun réseau.
 import { test, after } from 'node:test'
 import assert from 'node:assert/strict'
@@ -13,6 +15,7 @@ import { execFileSync } from 'node:child_process'
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
+import { pathToFileURL } from 'node:url'
 import { promote } from '../scripts/robot-promote.mjs'
 
 const racines = []
@@ -270,4 +273,77 @@ test('main avancé pendant le passage : le push rejeté est retenté, merged', a
   assert.deepEqual(res, [{ branch: 'robot-data/a', result: 'merged' }])
   assert.equal(git(ctx.dir, ['--git-dir', ctx.remote, 'show', 'main:README.md']), 'hello v3')
   assert.equal(git(ctx.dir, ['--git-dir', ctx.remote, 'show', 'main:src/data/b.json']), '{"b":1}')
+})
+
+test('le robot supprime sa branche pendant la fusion : rien n’entre dans main', async () => {
+  const ctx = monter()
+  brancheRobot(ctx, 'abandon', { 'src/data/b.json': '{"b":1}\n' }, dateDe(1))
+  brancheRobot(ctx, 'suivante', { 'src/data/c.json': '{"c":1}\n' }, dateDe(2))
+  const avant = mainDistant(ctx)
+  const res = await promote({
+    cwd: ctx.promoteur,
+    avantPush: ({ branch }) => {
+      if (branch === 'robot-data/abandon') git(ctx.dir, ['--git-dir', ctx.remote, 'update-ref', '-d', 'refs/heads/robot-data/abandon'])
+    },
+  })
+  assert.deepEqual(res, [{ branch: 'robot-data/suivante', result: 'merged' }])
+  assert.notEqual(mainDistant(ctx), avant)
+  assert.throws(() => git(ctx.dir, ['--git-dir', ctx.remote, 'cat-file', '-e', 'main:src/data/b.json']))
+  assert.equal(git(ctx.promoteur, ['status', '--porcelain']), '')
+})
+
+test('une branche déplacée pendant la fusion n’est pas fusionnée (reprise au passage suivant)', async () => {
+  const ctx = monter()
+  const premier = brancheRobot(ctx, 'bouge', { 'src/data/b.json': '{"b":1}\n' }, dateDe(1))
+  const avant = mainDistant(ctx)
+  let fait = false
+  const res = await promote({
+    cwd: ctx.promoteur,
+    avantPush: () => {
+      if (fait) return
+      fait = true
+      ecrire(ctx.robot, 'src/data/b.json', '{"b":2}\n')
+      git(ctx.robot, ['add', '-A'])
+      git(ctx.robot, ['commit', '-m', 'autre'])
+      git(ctx.robot, ['push', 'origin', 'robot-data/bouge'])
+    },
+  })
+  assert.deepEqual(res, [])
+  assert.equal(mainDistant(ctx), avant)
+  assert.notEqual(refDistante(ctx, 'refs/heads/robot-data/bouge'), premier)
+})
+
+test('clone tronqué (--depth) : la branche est fusionnée', async () => {
+  const ctx = monter()
+  for (let i = 0; i < 5; i++) {
+    ecrire(ctx.robot, 'README.md', `hello ${i}\n`)
+    git(ctx.robot, ['add', '-A'])
+    git(ctx.robot, ['commit', '-m', `humain ${i}`])
+  }
+  git(ctx.robot, ['push', 'origin', 'HEAD:refs/heads/main'])
+  const court = join(ctx.dir, 'court')
+  git(ctx.dir, ['clone', '--depth', '2', pathToFileURL(ctx.remote).href, court])
+  configurer(court)
+  brancheRobot(ctx, 'a', { 'src/data/b.json': '{"b":1}\n' }, dateDe(1))
+  const res = await promote({ cwd: court })
+  assert.deepEqual(res, [{ branch: 'robot-data/a', result: 'merged' }])
+  assert.equal(git(ctx.dir, ['--git-dir', ctx.remote, 'show', 'main:src/data/b.json']), '{"b":1}')
+})
+
+test('sans base de fusion : error, branche gardée, la suivante promue', async () => {
+  const ctx = monter()
+  // Branche orpheline : aucune base commune avec main (comme un historique tronqué trop court).
+  git(ctx.robot, ['checkout', '--orphan', 'robot-data/orpheline'])
+  git(ctx.robot, ['rm', '-rfq', '.'])
+  ecrire(ctx.robot, 'src/data/o.json', '{"o":1}\n')
+  git(ctx.robot, ['add', '-A'])
+  git(ctx.robot, ['commit', '-m', 'orpheline'], { GIT_AUTHOR_DATE: dateDe(1), GIT_COMMITTER_DATE: dateDe(1) })
+  git(ctx.robot, ['push', 'origin', 'robot-data/orpheline'])
+  brancheRobot(ctx, 'suivante', { 'src/data/q.json': '{"q":1}\n' }, dateDe(2))
+  const res = await promote({ cwd: ctx.promoteur })
+  assert.equal(res[0].branch, 'robot-data/orpheline')
+  assert.equal(res[0].result, 'error')
+  assert.match(res[0].error, /aucune base de fusion/)
+  assert.deepEqual(res[1], { branch: 'robot-data/suivante', result: 'merged' })
+  assert.notEqual(refDistante(ctx, 'refs/heads/robot-data/orpheline'), '')
 })

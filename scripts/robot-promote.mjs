@@ -5,6 +5,15 @@
 // de robot-paths.mjs + mode 100644 exigé), puis on valide et pousse, ou on
 // refuse (étiquette robot-refuse/…, rendue dans `tag`, branche supprimée).
 // Jamais de --force.
+//
+// Le clone peut être TRONQUÉ (robot-promote.yml : fetch-depth 200) : une
+// branche sans base de fusion connue donne `error` (jamais un plantage du
+// passage, jamais un faux `conflict` qui la garderait indéfiniment).
+//
+// Juste avant de pousser main, la branche est relue sur le remote : si le
+// robot l'a supprimée entre-temps (il abandonne sur timeout,
+// robot-push.mjs) ou si elle a bougé, on ne fusionne PAS — la branche est
+// passée sans résultat, comme une branche déjà disparue.
 import { execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 import { checkPaths } from './lib/robot-paths.mjs'
@@ -76,6 +85,19 @@ function branchesEnAttente(cwd, remote, prefix) {
     .sort((a, b) => a.date - b.date || (a.branch < b.branch ? -1 : 1))
 }
 
+// main et les branches du robot SEULEMENT, refspecs explicites : un clone
+// tronqué (--depth) ne suit que main, et rapatrier les autres branches du
+// dépôt (culture/*, dependabot/*) avec tout leur historique coûterait cher.
+function rafraichir(cwd, remote, main, prefix) {
+  git(cwd, [
+    'fetch',
+    '--prune',
+    remote,
+    `+refs/heads/${main}:refs/remotes/${remote}/${main}`,
+    `+refs/heads/${prefix}*:refs/remotes/${remote}/${prefix}*`,
+  ])
+}
+
 function supprimerBranche(cwd, remote, branch) {
   git(cwd, ['push', remote, '--delete', branch])
 }
@@ -103,6 +125,10 @@ function tenter(cwd, { remote, main, prefix }, { ref, branch }, avantPush) {
     supprimerBranche(cwd, remote, branch)
     return { branch, result: 'merged' }
   }
+  // Sans base de fusion (historique tronqué, ou branche orpheline) : erreur.
+  if (!essayer(cwd, ['merge-base', `${remote}/${main}`, sha]).ok) {
+    throw new Error(`aucune base de fusion entre ${main} et ${branch} (historique tronqué ?)`)
+  }
   const fusion = essayer(cwd, ['merge', '--no-ff', '--no-commit', ref])
   if (!fusion.ok) {
     essayer(cwd, ['merge', '--abort'])
@@ -120,6 +146,12 @@ function tenter(cwd, { remote, main, prefix }, { ref, branch }, avantPush) {
   }
   git(cwd, ['commit', '-m', `robot: ${branch}`])
   if (avantPush) avantPush({ cwd, branch })
+  // Le robot a pu abandonner (et supprimer sa branche) pendant la fusion.
+  const encore = git(cwd, ['ls-remote', '--heads', remote, `refs/heads/${branch}`]).trim()
+  if (encore.split(/\s+/)[0] !== sha) {
+    git(cwd, ['reset', '--hard', `${remote}/${main}`])
+    return null
+  }
   if (!essayer(cwd, ['push', remote, `HEAD:${main}`]).ok) return 'rejete'
   supprimerBranche(cwd, remote, branch)
   return { branch, result: 'merged' }
@@ -127,12 +159,12 @@ function tenter(cwd, { remote, main, prefix }, { ref, branch }, avantPush) {
 
 // null = la branche n'existe plus (le robot l'a supprimée) : on passe.
 function traiter(cwd, opts, b, avantPush) {
-  const { remote, main } = opts
+  const { remote, main, prefix } = opts
   for (let i = 1; i <= TENTATIVES; i++) {
-    git(cwd, ['fetch', '--prune', remote])
+    rafraichir(cwd, remote, main, prefix)
     if (!essayer(cwd, ['rev-parse', '--verify', '--quiet', b.ref]).ok) return null
     const r = tenter(cwd, opts, b, avantPush)
-    if (r !== 'rejete') return r
+    if (r !== 'rejete') return r // null : branche abandonnée par le robot
     git(cwd, ['reset', '--hard', `${remote}/${main}`])
   }
   return { branch: b.branch, result: 'conflict' }
@@ -140,7 +172,7 @@ function traiter(cwd, opts, b, avantPush) {
 
 // avantBranche et avantPush : crochets réservés aux tests.
 export async function promote({ cwd, remote = 'origin', main = 'main', prefix = 'robot-data/', avantBranche, avantPush }) {
-  git(cwd, ['fetch', '--prune', remote])
+  rafraichir(cwd, remote, main, prefix)
   const resultats = []
   for (const b of branchesEnAttente(cwd, remote, prefix)) {
     try {
