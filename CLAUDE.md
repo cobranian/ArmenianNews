@@ -582,9 +582,14 @@ dispatch manuel et sur push vers `main` :
 - **Planifié / manuel** → scrape + commit des données + build + déploiement (un
   snapshot par heure).
 - **Push vers `main`** → build + déploiement seulement (**le scrape est sauté**),
-  pour qu'un changement de code ou de docs parte en prod vite, sans passer 3-4 min
-  à re-scraper ni créer un snapshot en trop. Pour un snapshot frais à la demande,
-  lancez le run manuel `workflow_dispatch`.
+  pour qu'un code ou une doc parte vite. Snapshot frais : `workflow_dispatch`.
+
+**Le robot ne pousse plus `main`** : il pousse `robot-data/*`
+(`scripts/robot-push.mjs`) et `robot-promote.yml`, chez GitHub, fusionne ce
+que la liste blanche permet. Instantanés figés sur `main` → runs
+`robot-promote` et issues `[robot-refus]`. Le préfixe `robot: ` des commits
+de fusion est **porteur** : c'est lui qui empêche le `on: push` de hourly de
+tout relancer. `PROMOTION_APP_ID` vide = repli sur le `GITHUB_TOKEN`.
 
 **« Toutes les heures » n'est PAS tenu par GitHub** : son cron saute des
 passages sous charge — 5 à 6 par jour, même décalé à `:23` (mesuré du 14 au
