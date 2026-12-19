@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:23:41.358Z",
+  "generatedAt": "2026-12-19T12:23:48.017Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -331,17 +331,17 @@
           "rubric": "culture"
         },
         {
-          "title": "Cinq films français pour changer notre regard sur la biodiversité",
-          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
-          "rubric": "monde"
-        },
-        {
           "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
           "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
+          "rubric": "monde"
+        },
+        {
+          "title": "Cinq films français pour changer notre regard sur la biodiversité",
+          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
           "rubric": "monde"
         }
       ]
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Մեկնարկել են Բազել–Երևան ուղիղ չվերթերը",
+            "url": "https://hy.armradio.am/archives/777969",
+            "date": "2026-12-19T11:51:20.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3932.png",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Արփինե Սարգսյանը Բրյուսելում քննարկել է Հայաստան–ԵՄ վիզաների ազատականացման գործընթացն ու համագործակցության խորացումը",
             "url": "https://hy.armradio.am/archives/777962",
             "date": "2026-12-19T09:40:04.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/777867",
             "date": "2026-12-18T17:30:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3928-768x476.png",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Արագությունից ավելի կարևոր՝ վստահությունը․ երկրի ամենահին լրատվամիջոցը՝ «Արմենպրեսը», կառուցում է իր վաղը թվային դարում",
-            "url": "https://hy.armradio.am/archives/777864",
-            "date": "2026-12-18T16:12:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/sr3DV7513e0xmerIbaBbvRPXQFfTLVvmOAkq81Tg-768x433.png",
             "category": "Կարևոր"
           }
         ]
@@ -3147,6 +3147,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Le Premier ministre Pachinian évoque la question des prisonniers arméniens en Azerbaïdjan lors du sommet du G20",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-evoque-la-question-des-prisonniers-armeniens-en-azerbaidjan-lors-du-sommet-du-g20/",
+          "date": "2026-12-19T11:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797568317-2302.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Pachinian confirme la signature de la Turquie aux Accords de la Route de la Paix et de la Prospérité",
           "url": "https://armenieinfo.tv/pachinian-confirme-la-signature-de-la-turquie-aux-accords-de-la-route-de-la-paix-et-de-la-prosperite/",
           "date": "2026-12-19T10:30:00.000Z",
@@ -3207,13 +3214,6 @@
           "url": "https://armenieinfo.tv/donald-trump-recoit-lordre-de-la-gloire-de-larmenie/",
           "date": "2026-12-18T07:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797494526-9264.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Le Premier ministre Pachinian appelle à une délimitation rapide de la frontière avec l’Azerbaïdjan en Syunik",
-          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-appelle-a-une-delimitation-rapide-de-la-frontiere-avec-lazerbaidjan-en-syunik/",
-          "date": "2026-12-18T06:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797512567-6880.jpg",
           "rubric": "politique"
         }
       ]
@@ -3702,6 +3702,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Armenpress continues to receive congratulations from various organisations on its 108th anniversary",
+            "url": "https://armenpress.am/en/article/1268760",
+            "date": "2026-12-19T12:01:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/uEwZeR3HjjHFBx3VxEloMr2NEviTSXomaKhg1QzF.webp"
+          },
+          {
+            "title": "UN Fund for responding to Loss and Damage awards Armenia US$6.4 million grant",
+            "url": "https://armenpress.am/en/article/1268754",
+            "date": "2026-12-19T11:58:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/OnQ1gtIVCL09tD5M2lPZc6vmWz17Udd7uebdAoM4.webp"
+          },
+          {
+            "title": "Two suspected members of criminal subculture group arrested in Yerevan",
+            "url": "https://armenpress.am/en/article/1268753",
+            "date": "2026-12-19T11:54:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/mJw9aGYPddiJvvpkU8ED5FBEUVMQAwWJWm2HhosU.webp"
+          },
+          {
             "title": "Armenia and Georgia discuss cooperation in identifying, recovering and confiscating proceeds of crime",
             "url": "https://armenpress.am/en/article/1268752",
             "date": "2026-12-19T08:52:00.000Z",
@@ -3742,24 +3760,6 @@
             "url": "https://armenpress.am/en/article/1268722",
             "date": "2026-12-18T12:37:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/Ln3rNRxCPkNfm1Bjn9f8kQXHTLfsmr9jMeHZmttW.webp"
-          },
-          {
-            "title": "Armenpress at 108: More felicitations pour in",
-            "url": "https://armenpress.am/en/article/1268714",
-            "date": "2026-12-18T12:19:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/6R5SPcJmoHgxwBsvK1nPESDqXGDLILRQSjYiZKT3.webp"
-          },
-          {
-            "title": "Minister Andreasyan congratulates Armenpress on 108th anniversary of founding",
-            "url": "https://armenpress.am/en/article/1268711",
-            "date": "2026-12-18T12:02:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/Y9IzpaXO6TaUU84ByhijaIUrEopI2lXpVgFE6aJN.webp"
-          },
-          {
-            "title": "MyAmeria - for buying and selling cars",
-            "url": "https://armenpress.am/en/article/1268710",
-            "date": "2026-12-18T11:51:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/yUBebUH2VX2sAIXyoWebeSDOMeDOR7I9oKo2mBHd.webp"
           }
         ]
       },
@@ -4179,6 +4179,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Բազմամյա անխախտ բարեկամություն․ սփյուռքի գործընկերները շնորհավորել են «Արմենպրես»-ին",
+            "url": "https://armenpress.am/hy/article/1268768",
+            "date": "2026-12-19T12:25:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/PlQpw6ZmVWXyc9rKQzlcn4VI0f0zRXtKBZOP8ZgX.webp"
+          },
+          {
             "title": "ՀՀ ՆԳ նախարարն ամփոփել է Բրյուսել կատարած աշխատանքային այցը",
             "url": "https://armenpress.am/hy/article/1268762",
             "date": "2026-12-19T10:43:00.000Z",
@@ -4231,12 +4237,6 @@
             "url": "https://armenpress.am/hy/article/1268746",
             "date": "2026-12-18T18:07:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/dCCfeYjz1Cbf3U1a5UMSDoJX9Re4SDZdeSn46mqS.webp"
-          },
-          {
-            "title": "Արարատ Միրզոյանը շնորհավորել է «Արմենպրես»-ին հիմնադրման 108-ամյակի առթիվ",
-            "url": "https://armenpress.am/hy/article/1268745",
-            "date": "2026-12-18T17:34:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/YxXBUfHtO9OmcDSgyWe5RKPyKIaL53anrvoNsbzH.webp"
           }
         ]
       },
@@ -4309,6 +4309,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Ռուսաստանն ու Ադրբեջանը ստորագրել են 2027-2029 թվականների համագործակցության ճանապարհային քարտեզը",
+            "url": "https://armenpress.am/hy/article/1268766",
+            "date": "2026-12-19T12:11:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/367V2853e9NN35o7mh7X55zcUoFXY1CiqrBHYrGg.webp"
+          },
+          {
             "title": "Ֆրանսիայում հրդեհ է բռնկվել Safran SA ավիատիեզերական և պաշտպանական ընկերության գործարանում",
             "url": "https://armenpress.am/hy/article/1268764",
             "date": "2026-12-19T11:20:00.000Z",
@@ -4361,12 +4367,6 @@
             "url": "https://armenpress.am/hy/article/1268738",
             "date": "2026-12-18T14:42:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/n0n9wrRy8efYmC4XAyYoFKH5X8JWrfrkPb6LGCje.webp"
-          },
-          {
-            "title": "Դանիան և Ֆրանսիան պլանավորում են զարգացնել համագործակցությունը հակաօդային պաշտպանության ոլորտում",
-            "url": "https://armenpress.am/hy/article/1268733",
-            "date": "2026-12-18T13:18:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/tTN702AGfCfUPxRv3ksTe4xC4T3d64BIbyiWe5M9.webp"
           }
         ]
       },
@@ -4786,6 +4786,18 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "На заводе аэрокосмической и оборонной компании Safran SA во Франции вспыхнул пожар",
+            "url": "https://armenpress.am/ru/article/1268764",
+            "date": "2026-12-19T11:52:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/b29spWlPgTFeNlTgnr9uj3BHTvtR9L6XKfxfs1qy.webp"
+          },
+          {
+            "title": "Белый дом планирует продать Израилю оружие на сумму 7 миллиардов долларов без одобрения Конгресса: СМИ",
+            "url": "https://armenpress.am/ru/article/1268763",
+            "date": "2026-12-19T11:38:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/WH3ytsqF73BhnflUlIasuHQojiLlfgpj3Cp30l7F.webp"
+          },
+          {
             "title": "Иран сообщает о взрывах двух танкеров вблизи Ормузского пролива",
             "url": "https://armenpress.am/ru/article/1268758",
             "date": "2026-12-19T09:48:00.000Z",
@@ -4832,18 +4844,6 @@
             "url": "https://armenpress.am/ru/article/1268681",
             "date": "2026-12-18T08:56:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/ZBUAS42pfFWu17y5ZYoZEQhmddX02RfSVZlBjbLf.webp"
-          },
-          {
-            "title": "Швеция направит Украине пакет зимней помощи на $51 миллион",
-            "url": "https://armenpress.am/ru/article/1268679",
-            "date": "2026-12-18T08:36:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/7rNxoesV5pj2VJaQlxZjB6QEpbW7eOahkTm0NuYG.webp"
-          },
-          {
-            "title": "Новый министр иностранных дел Израиля совершил свой первый зарубежный визит в ОАЭ",
-            "url": "https://armenpress.am/ru/article/1268674",
-            "date": "2026-12-18T08:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/z8dNVCDnlDlDgi4yTGwaYxNJtqyhpYYLwhMODSS4.webp"
           }
         ]
       },
@@ -6885,6 +6885,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Comisión parlamentaria de Armenia celebra su segunda sesión sobre la Iglesia y convoca a Gevorg Saroyan",
+          "url": "https://soyarmenio.com/comision-parlamentaria-armenia-sesion-iglesia/",
+          "date": "2026-12-19T12:22:06.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Gevorg-Saroyan-767x511.jpg",
+          "rubric": "societe"
+        },
+        {
           "title": "Detectan vínculos políticos en 36 de 63 medios de Armenia y 90% en televisión",
           "url": "https://soyarmenio.com/armenia-2026-vinculos-politicos-medios-2026/",
           "date": "2026-12-18T21:05:00.000Z",
@@ -6946,13 +6953,6 @@
           "date": "2026-12-18T06:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2024/11/electrico-vehiculo_w_h.jpeg",
           "rubric": "economie"
-        },
-        {
-          "title": "Amistad Kurdo-Armenia respalda iniciativa en el Parlamento de Armenia para reconocer el genocidio kurdo",
-          "url": "https://soyarmenio.com/reconocer-genocidio-kurdo-parlamento-armenia/",
-          "date": "2026-12-18T03:01:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/genocidio-kurdo-parlamento-armenia.jpg",
-          "rubric": "politique"
         }
       ]
     },
@@ -6960,6 +6960,12 @@
       "categoryKey": "politica",
       "label": "Política",
       "articles": [
+        {
+          "title": "Comisión parlamentaria de Armenia celebra su segunda sesión sobre la Iglesia y convoca a Gevorg Saroyan",
+          "url": "https://soyarmenio.com/comision-parlamentaria-armenia-sesion-iglesia/",
+          "date": "2026-12-19T12:22:06.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Gevorg-Saroyan-767x511.jpg"
+        },
         {
           "title": "Nikol Pashinyan anuncia una hoja de ruta con Turquía para abrir la frontera y confirma gestiones por detenidos en Miami",
           "url": "https://soyarmenio.com/pashinyan-armenia-turquia-hoja-ruta-apertura-frontera/",
@@ -7013,12 +7019,6 @@
           "url": "https://soyarmenio.com/pashinyan-macron-reunion-miami-tripp/",
           "date": "2026-12-16T13:16:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-macron-miami-767x511.jpg"
-        },
-        {
-          "title": "La Declaración de Miami presiona la reapertura de la frontera entre Armenia y Turquía tras tres décadas de bloqueo",
-          "url": "https://soyarmenio.com/miami-reapertura-frontera-armenia-turquia-tripp/",
-          "date": "2026-12-16T12:52:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Seis-paises-TRIPP-768x512.jpg"
         }
       ]
     },
@@ -9556,6 +9556,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "ԵԱՀԿ ԺՀՄԻԳ-ը քննադատում է ԿԸՀ-ի որոշումը, որից հետո ԲՀԿ-ն դուրս մնաց խորհրդարանից",
+            "url": "https://civilnet.am/hy/news/1016092",
+            "date": "2026-12-19T12:12:17.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/19/k394Nm1r5hyV3Nrk.webp"
+          },
+          {
             "title": "ԵԱՏՄ առաջնորդները դեկտեմբերի 22-ին կքննարկեն միությանը Հայաստանի մասնակցության հեռանկարները",
             "url": "https://civilnet.am/hy/news/1016084",
             "date": "2026-12-19T06:42:35.000Z",
@@ -9608,12 +9614,6 @@
             "url": "https://civilnet.am/hy/news/1016043",
             "date": "2026-12-17T09:52:38.000Z",
             "image": "https://civilnet.am/storage/media/26/12/17/M86DdL35myH4d08A.jfif"
-          },
-          {
-            "title": "Ընդդիմությունն ազդարարեց երկրորդ Ղարաբաղյան շարժման մեկնարկի մասին․ Փաշինյան",
-            "url": "https://civilnet.am/hy/news/1016042",
-            "date": "2026-12-17T09:34:37.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/17/up9CmAIhrxX7PbSm.webp"
           }
         ]
       },
@@ -10836,6 +10836,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "U.S. life expectancy hits record high after pandemic decline",
+            "url": "https://med.news.am/en/news/43414",
+            "date": "2026-12-19T12:27:00.000Z",
+            "image": "https://med.news.am/storage/media/26/11/17/rITLRxNOxAjAjbsl.webp"
+          },
+          {
             "title": "Researchers find that speech can improve even decades after a stroke",
             "url": "https://med.news.am/en/news/43413",
             "date": "2026-12-19T10:39:00.000Z",
@@ -10888,12 +10894,6 @@
             "url": "https://med.news.am/en/news/43403",
             "date": "2026-12-18T04:39:00.000Z",
             "image": "https://med.news.am/static/news/b/2019/02/21113.jpg"
-          },
-          {
-            "title": "Neurology: One in Six Deaths in Canada Is Linked to Neurological Conditions",
-            "url": "https://med.news.am/en/news/43402",
-            "date": "2026-12-17T18:51:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/10/42215.jpg"
           }
         ]
       },
@@ -11102,6 +11102,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Էստոնիայում բանտարկյալը Ռուսաստանի հետ սահմանը փակելու համար պահանջել է 1 մլրդ եվրո",
+            "url": "https://news.am/hy/news/1082364",
+            "date": "2026-12-19T12:10:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/q6hONGMYWOYZqiES.webp"
+          },
+          {
+            "title": "Լեհաստանի նախկին վարչապետը չի բացառել, որ մի շարք երկրներ դուրս գան ԵՄ-ից՝ նոր միություն ստեղծելու համար",
+            "url": "https://news.am/hy/news/1082362",
+            "date": "2026-12-19T11:39:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/42Ja39Z89ugSYANY.webp"
+          },
+          {
             "title": "ԱՄՆ դատարանը Թրամփի վարչակազմին պարտավորեցրել է վերականգնել Կալիֆոռնիայի համալսարանի 1,2 մլրդ դոլարի դրամաշնորհները",
             "url": "https://news.am/hy/news/1082350",
             "date": "2026-12-19T10:23:00.000Z",
@@ -11148,18 +11160,6 @@
             "url": "https://news.am/hy/news/1082342",
             "date": "2026-12-19T07:39:49.000Z",
             "image": "https://news.am/storage/media/26/12/19/TNylmU57z4Rk3lNh.webp"
-          },
-          {
-            "title": "Թրամփի վարչակազմը թույլատրել է սկսել հազարավոր սոմալիցիների արտաքսումը",
-            "url": "https://news.am/hy/news/1082323",
-            "date": "2026-12-19T07:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/nmswnytbHC7ZJhKd.webp"
-          },
-          {
-            "title": "Չեռնոգորիայի պատմության մեջ առաջին անգամ գործող նախարար է ձերբակալվել",
-            "url": "https://news.am/hy/news/1082319",
-            "date": "2026-12-19T06:34:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/3Z1SDmG4SpiZOvPZ.webp"
           }
         ]
       },
@@ -11300,6 +11300,18 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Իրանը գազային ճգնաժամի պատճառով կարող է փակել դպրոցներն ու պետական հիմնարկները",
+            "url": "https://news.am/hy/news/1082360",
+            "date": "2026-12-19T12:25:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/kAtxcDToJX65P3Yi.webp"
+          },
+          {
+            "title": "Լեհաստանի նախկին վարչապետը չի բացառել, որ մի շարք երկրներ դուրս գան ԵՄ-ից՝ նոր միություն ստեղծելու համար",
+            "url": "https://news.am/hy/news/1082362",
+            "date": "2026-12-19T11:39:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/42Ja39Z89ugSYANY.webp"
+          },
+          {
             "title": "Ադրբեջանն ու Ռուսաստանը ստորագրել են 2027–2029 թվականների համագործակցության ծրագիրը. բանակցություններում քննարկվել է Կասպից ծովի ջրի մակարդակի իջեցումը",
             "url": "https://news.am/hy/news/1082346",
             "date": "2026-12-19T08:14:54.000Z",
@@ -11346,18 +11358,6 @@
             "url": "https://news.am/hy/news/1082297",
             "date": "2026-12-19T03:55:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/qzvQg87mS8IjMPxo.webp"
-          },
-          {
-            "title": "Zara-ի սեփականատերը շուկայական արժեքով առաջ է անցել Louis Vuitton-ի արտադրողից",
-            "url": "https://news.am/hy/news/1082241",
-            "date": "2026-12-18T19:25:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/Nf4WKEz8nWOnwHlO.webp"
-          },
-          {
-            "title": "ԵՄ-ն Սերբիային 60 միլիոն եվրո կհատկացնի գործարանում 14 մարդու կյանք խլած պայթյուններից հետո",
-            "url": "https://news.am/hy/news/1082242",
-            "date": "2026-12-18T19:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/2PZWeZB8OHh5N8il.webp"
           }
         ]
       },
@@ -11498,6 +11498,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Գիտնականները պարզել են, թե ինչպես կարելի է վերականգնել խոսքը կաթվածից նույնիսկ տասնամյակներ անց",
+            "url": "https://med.news.am/hy/news/43413",
+            "date": "2026-12-19T10:39:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/10/42082.jpg"
+          },
+          {
             "title": "Ստեղծվել է միկրոասեղներով խելացի սպեղանի, որը վերքի վարակի վերացումից հետո փոխում է գույնը",
             "url": "https://med.news.am/hy/news/43412",
             "date": "2026-12-19T08:46:00.000Z",
@@ -11550,12 +11556,6 @@
             "url": "https://med.news.am/hy/news/43404",
             "date": "2026-12-18T10:03:41.000Z",
             "image": "https://img.youtube.com/vi/ShLDRVA_6bI/maxresdefault.jpg"
-          },
-          {
-            "title": "Ծխելը և բուժման հասանելիությունը․ զեկույցը բացահայտել է ԱՄՆ-ում ուռուցքաբանական օգնության առանձնահատկությունները",
-            "url": "https://med.news.am/hy/news/43403",
-            "date": "2026-12-18T04:39:00.000Z",
-            "image": "https://med.news.am/static/news/b/2019/02/21113.jpg"
           }
         ]
       },
@@ -11563,6 +11563,30 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Հրդեհի պահին «Butler» ռեստորանում ՌԲԿ-ի բրանչն է եղել. ներսում փոքր երեխաներով ընտանիքներ են եղել",
+            "url": "https://news.am/hy/news/1082379",
+            "date": "2026-12-19T12:13:13.000Z",
+            "image": "https://news.am/storage/media/26/12/19/F9Aqh8i5fbwWTsAF.webp"
+          },
+          {
+            "title": "Մոսկվայի Butler ռեստորանում բռնկված հրդեհի հետևանքով մեկ մարդ է զոհվել․ այնտեղ 66 երեխա կար",
+            "url": "https://news.am/hy/news/1082376",
+            "date": "2026-12-19T11:45:20.000Z",
+            "image": "https://news.am/storage/media/26/12/19/48hxngtNWSQeM00u.webp"
+          },
+          {
+            "title": "Մոսկվայի Butler ռեստորանի հրդեհին բարդության երրորդ աստիճան է տրվել",
+            "url": "https://news.am/hy/news/1082374",
+            "date": "2026-12-19T11:33:07.000Z",
+            "image": "https://news.am/storage/media/26/12/19/hQjnKOrMrpvhQOaE.webp"
+          },
+          {
+            "title": "Հրդեհ Մոսկվայի Butler ռեստորանում․ ներսում հավանաբար երեխաներ կան",
+            "url": "https://news.am/hy/news/1082373",
+            "date": "2026-12-19T11:25:17.000Z",
+            "image": "https://news.am/storage/media/26/12/19/F9Aqh8i5fbwWTsAF.webp"
+          },
           {
             "title": "Ֆրանսիայում խոշոր հրդեհ է բռնկվել Safran-ի ավիացիոն գործարանում",
             "url": "https://news.am/hy/news/1082366",
@@ -11598,30 +11622,6 @@
             "url": "https://news.am/hy/news/1082334",
             "date": "2026-12-19T08:21:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/dRJDLUCwRpst0Xbd.webp"
-          },
-          {
-            "title": "Լոս Անջելեսի օդանավակայանում ռադարի խափանման պատճառով ժամանակավորապես սահմանափակվել են թռիչքները",
-            "url": "https://news.am/hy/news/1082327",
-            "date": "2026-12-19T07:35:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/wL7tOc398879JZkx.webp"
-          },
-          {
-            "title": "ԵՄ-ն Սերբիային 60 միլիոն եվրո կհատկացնի գործարանում 14 մարդու կյանք խլած պայթյուններից հետո",
-            "url": "https://news.am/hy/news/1082242",
-            "date": "2026-12-18T19:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/2PZWeZB8OHh5N8il.webp"
-          },
-          {
-            "title": "Ռումինիան հայտարարել է, որ Ռուսաստանից համակարգվող մի շարք դիվերսիաներ է կանխել",
-            "url": "https://news.am/hy/news/1082259",
-            "date": "2026-12-18T16:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/2VLBMoqc7FuwkhrD.webp"
-          },
-          {
-            "title": "Իրանում հրաձգության հետևանքով զոհվել է երկու մարդ, ևս 12-ը վիրավորվել է",
-            "url": "https://news.am/hy/news/1082223",
-            "date": "2026-12-18T13:25:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/sGsWZUPblf1CSlaE.webp"
           }
         ]
       },
@@ -11764,6 +11764,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "В Эстонии заключённый потребовал €1 млрд за закрытие границы с Россией",
+            "url": "https://news.am/ru/news/1082364",
+            "date": "2026-12-19T12:10:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/q6hONGMYWOYZqiES.webp"
+          },
+          {
+            "title": "Экс-премьер Польши допустил выход ряда стран из ЕС ради создания нового объединения",
+            "url": "https://news.am/ru/news/1082362",
+            "date": "2026-12-19T11:39:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/42Ja39Z89ugSYANY.webp"
+          },
+          {
             "title": "Суд США обязал администрацию Трампа восстановить гранты Калифорнийскому университету на $1,2 млрд",
             "url": "https://news.am/ru/news/1082350",
             "date": "2026-12-19T10:23:00.000Z",
@@ -11810,18 +11822,6 @@
             "url": "https://news.am/ru/news/1082342",
             "date": "2026-12-19T07:39:49.000Z",
             "image": "https://news.am/storage/media/26/12/19/TNylmU57z4Rk3lNh.webp"
-          },
-          {
-            "title": "Администрация Трампа разрешила начать депортацию тысяч сомалийцев",
-            "url": "https://news.am/ru/news/1082323",
-            "date": "2026-12-19T07:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/nmswnytbHC7ZJhKd.webp"
-          },
-          {
-            "title": "В Черногории впервые в истории задержали действующего министра",
-            "url": "https://news.am/ru/news/1082319",
-            "date": "2026-12-19T06:34:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/3Z1SDmG4SpiZOvPZ.webp"
           }
         ]
       },
@@ -11962,6 +11962,18 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Иран может закрыть школы и госучреждения из-за газового кризиса",
+            "url": "https://news.am/ru/news/1082360",
+            "date": "2026-12-19T12:25:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/kAtxcDToJX65P3Yi.webp"
+          },
+          {
+            "title": "Экс-премьер Польши допустил выход ряда стран из ЕС ради создания нового объединения",
+            "url": "https://news.am/ru/news/1082362",
+            "date": "2026-12-19T11:39:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/42Ja39Z89ugSYANY.webp"
+          },
+          {
             "title": "Азербайджан и Россия подписали план сотрудничества на 2027–2029 годы: на переговорах обсудили обмеление Каспия",
             "url": "https://news.am/ru/news/1082346",
             "date": "2026-12-19T08:14:54.000Z",
@@ -12008,18 +12020,6 @@
             "url": "https://news.am/ru/news/1082242",
             "date": "2026-12-18T19:00:00.000Z",
             "image": "https://news.am/storage/media/26/12/14/2PZWeZB8OHh5N8il.webp"
-          },
-          {
-            "title": "ЕС призывает Украину «не сбавлять темп» реформ в преддверии получения нового финансирования",
-            "url": "https://news.am/ru/news/1082245",
-            "date": "2026-12-18T18:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/17/CqW62f3xiEsFuVAJ.webp"
-          },
-          {
-            "title": "Банк России третий раз подряд не стал менять ключевую ставку",
-            "url": "https://news.am/ru/news/1082248",
-            "date": "2026-12-18T16:34:00.000Z",
-            "image": "https://news.am/storage/media/26/09/11/CI17cpNePMyi4js3.webp"
           }
         ]
       },
@@ -12160,6 +12160,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Продолжительность жизни в США достигла рекорда после спада в пандемию",
+            "url": "https://med.news.am/ru/news/43414",
+            "date": "2026-12-19T12:27:00.000Z",
+            "image": "https://med.news.am/storage/media/26/11/17/rITLRxNOxAjAjbsl.webp"
+          },
+          {
             "title": "Учёные выяснили, как восстановить речь после инсульта даже спустя десятилетия",
             "url": "https://med.news.am/ru/news/43413",
             "date": "2026-12-19T10:39:00.000Z",
@@ -12212,12 +12218,6 @@
             "url": "https://med.news.am/ru/news/43405",
             "date": "2026-12-18T10:44:54.000Z",
             "image": "https://med.news.am/storage/media/26/12/18/5Y7pncQcIHLgqTJ7.webp"
-          },
-          {
-            "title": "Курение и доступность лечения: отчет раскрыл особенности онкологической помощи в США",
-            "url": "https://med.news.am/ru/news/43403",
-            "date": "2026-12-18T04:39:00.000Z",
-            "image": "https://med.news.am/static/news/b/2019/02/21113.jpg"
           }
         ]
       },
@@ -12225,6 +12225,30 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "Сгоревший ресторан Butler в центре Москвы несколько лет был предметом спора двух бизнесменов",
+            "url": "https://news.am/ru/news/1082381",
+            "date": "2026-12-19T12:26:38.000Z",
+            "image": "https://news.am/storage/media/26/12/19/wAg3c3OsJJGg15Fh.webp"
+          },
+          {
+            "title": "В ресторане Butler в центре Москвы во время пожара проходил бранч РБК, куда пришли семьи с маленькими детьми",
+            "url": "https://news.am/ru/news/1082379",
+            "date": "2026-12-19T12:13:13.000Z",
+            "image": "https://news.am/storage/media/26/12/19/F9Aqh8i5fbwWTsAF.webp"
+          },
+          {
+            "title": "Один человек погиб при пожаре в ресторане Butler в Москве, где находились 66 детей",
+            "url": "https://news.am/ru/news/1082376",
+            "date": "2026-12-19T11:45:20.000Z",
+            "image": "https://news.am/storage/media/26/12/19/48hxngtNWSQeM00u.webp"
+          },
+          {
+            "title": "Пожару в ресторане Butler в Москве присвоили третий ранг сложности",
+            "url": "https://news.am/ru/news/1082374",
+            "date": "2026-12-19T11:33:07.000Z",
+            "image": "https://news.am/storage/media/26/12/19/hQjnKOrMrpvhQOaE.webp"
+          },
           {
             "title": "В центре Москвы загорелся ресторан Butler: внутри, вероятно, есть дети",
             "url": "https://news.am/ru/news/1082373",
@@ -12260,30 +12284,6 @@
             "url": "https://news.am/ru/news/1082353",
             "date": "2026-12-19T08:52:58.000Z",
             "image": "https://news.am/storage/media/26/12/19/DjaV53S90Gj3m4oq.webp"
-          },
-          {
-            "title": "В Германии два человека погибли при столкновении скоростного поезда с автомобилем",
-            "url": "https://news.am/ru/news/1082334",
-            "date": "2026-12-19T08:21:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/dRJDLUCwRpst0Xbd.webp"
-          },
-          {
-            "title": "В аэропорту Лос-Анджелеса ограничивали полёты из-за сбоя радара",
-            "url": "https://news.am/ru/news/1082327",
-            "date": "2026-12-19T07:35:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/wL7tOc398879JZkx.webp"
-          },
-          {
-            "title": "ЕС выделит Сербии 60 млн евро после взрывов на заводе, унёсших жизни 14 человек",
-            "url": "https://news.am/ru/news/1082242",
-            "date": "2026-12-18T19:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/2PZWeZB8OHh5N8il.webp"
-          },
-          {
-            "title": "Румыния заявила о предотвращении серии диверсий, координируемых из России",
-            "url": "https://news.am/ru/news/1082259",
-            "date": "2026-12-18T16:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/2VLBMoqc7FuwkhrD.webp"
           }
         ]
       },
