@@ -7,7 +7,9 @@
 import { test, after } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, mkdirSync, renameSync, rmSync, writeFileSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { robotPush, branchName } from '../scripts/robot-push.mjs'
@@ -60,12 +62,29 @@ function commiter(cwd, chemin, contenu) {
   git(cwd, ['commit', '-m', `données ${chemin}`])
 }
 
-// Promoteur simulé : un passage de promote() à intervalle régulier.
+// Promoteur simulé : un passage de promote() à la fois, puis une pause.
+// Jamais deux passages ensemble (l'un réinitialiserait le dépôt de l'autre),
+// et une erreur fait ÉCHOUER le test au lieu d'être avalée : `npm test` passe
+// avant le scrape dans hourly.yml, un test instable gèlerait le robot.
 function demarrerPromoteur(cwd, ms = 40) {
-  const id = setInterval(() => {
-    promote({ cwd }).catch(() => {})
-  }, ms)
-  return () => clearInterval(id)
+  let actif = true
+  let erreur = null
+  const boucle = (async () => {
+    while (actif) {
+      try {
+        await promote({ cwd })
+      } catch (e) {
+        erreur = e
+        return
+      }
+      await new Promise((r) => setTimeout(r, ms))
+    }
+  })()
+  return async () => {
+    actif = false
+    await boucle
+    if (erreur) throw erreur
+  }
 }
 
 after(() => {
@@ -80,7 +99,7 @@ test('promoted quand la promotion fusionne', async () => {
     const r = await robotPush({ cwd: ctx.robot, branch: 'robot-data/t1', timeoutMs: 10000, pollMs: 50 })
     assert.equal(r, 'promoted')
   } finally {
-    arret()
+    await arret()
   }
   git(ctx.promoteur, ['fetch', 'origin'])
   assert.equal(git(ctx.promoteur, ['show', 'origin/main:src/data/b.json']), '{"b":1}')
@@ -94,7 +113,7 @@ test('refused quand la branche disparaît sans que le commit soit sur main', asy
     const r = await robotPush({ cwd: ctx.robot, branch: 'robot-data/t2', timeoutMs: 10000, pollMs: 50 })
     assert.equal(r, 'refused')
   } finally {
-    arret()
+    await arret()
   }
 })
 
@@ -118,7 +137,7 @@ test('deux branches poussées ensemble arrivent toutes deux sur main', async () 
     assert.equal(a, 'promoted')
     assert.equal(b, 'promoted')
   } finally {
-    arret()
+    await arret()
   }
   git(ctx.promoteur, ['fetch', 'origin'])
   assert.equal(git(ctx.promoteur, ['show', 'origin/main:src/data/d1.json']), '{"d":1}')
@@ -134,4 +153,86 @@ test('branchName hors Actions : valeurs `local`, nom valide', () => {
   const n = branchName({})
   assert.match(n, /^robot-data\/local-local-local-\d+$/)
   git(process.cwd(), ['check-ref-format', `refs/heads/${n}`])
+})
+
+test('la promotion est lancée juste après le push, la branche déjà sur le remote', async () => {
+  const ctx = monter()
+  commiter(ctx.robot, 'src/data/e.json', '{"e":1}\n')
+  const vus = []
+  const arret = demarrerPromoteur(ctx.promoteur)
+  try {
+    const r = await robotPush({
+      cwd: ctx.robot,
+      branch: 'robot-data/t5',
+      timeoutMs: 10000,
+      pollMs: 50,
+      dispatch: () => vus.push(git(ctx.robot, ['ls-remote', '--heads', 'origin', 'refs/heads/robot-data/t5']) !== ''),
+    })
+    assert.equal(r, 'promoted')
+  } finally {
+    await arret()
+  }
+  assert.deepEqual(vus, [true])
+})
+
+test('un lancement de promotion en échec n’arrête pas l’attente', async () => {
+  const ctx = monter()
+  commiter(ctx.robot, 'src/data/f.json', '{"f":1}\n')
+  const lignes = []
+  const arret = demarrerPromoteur(ctx.promoteur)
+  try {
+    const r = await robotPush({
+      cwd: ctx.robot,
+      branch: 'robot-data/t6',
+      timeoutMs: 10000,
+      pollMs: 50,
+      dispatch: () => {
+        throw new Error('gh: HTTP 403')
+      },
+      log: (l) => lignes.push(l),
+    })
+    assert.equal(r, 'promoted')
+  } finally {
+    await arret()
+  }
+  assert.ok(lignes.some((l) => l.startsWith('✗ robot-push: dispatch')), lignes.join('\n'))
+})
+
+// Un fetch ou un ls-remote en échec pendant l'attente (réseau, GitHub) est
+// retenté au tour suivant : il ne tue pas le job, et ne passe pas pour un refus.
+test('remote injoignable pendant l’attente : retenté, puis promoted', async () => {
+  const ctx = monter()
+  commiter(ctx.robot, 'src/data/g.json', '{"g":1}\n')
+  const ailleurs = `${ctx.remote}.ailleurs`
+  let arret = async () => {}
+  const lignes = []
+  try {
+    const r = await robotPush({
+      cwd: ctx.robot,
+      branch: 'robot-data/t7',
+      timeoutMs: 10000,
+      pollMs: 50,
+      dispatch: () => {
+        renameSync(ctx.remote, ailleurs)
+        setTimeout(() => {
+          renameSync(ailleurs, ctx.remote)
+          arret = demarrerPromoteur(ctx.promoteur)
+        }, 400)
+      },
+      log: (l) => lignes.push(l),
+    })
+    assert.equal(r, 'promoted')
+  } finally {
+    await arret()
+  }
+  assert.ok(lignes.some((l) => l.startsWith('✗ robot-push: attente')), lignes.join('\n'))
+})
+
+test('CLI : une erreur sort en 1 avec « ✗ robot-push: error: »', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'robot-push-cli-'))
+  racines.push(dir)
+  const cli = fileURLToPath(new URL('../scripts/robot-push.mjs', import.meta.url))
+  const r = spawnSync(process.execPath, [cli], { cwd: dir, encoding: 'utf8', env: { ...process.env, GIT_CEILING_DIRECTORIES: dirname(dir) } })
+  assert.equal(r.status, 1)
+  assert.match(r.stderr, /^✗ robot-push: error: /m)
 })

@@ -3,7 +3,8 @@
 // est authentifié. Pour chaque branche, de la plus ancienne à la plus récente :
 // on fusionne sans valider, on juge le RÉSULTAT comparé à main (liste blanche
 // de robot-paths.mjs + mode 100644 exigé), puis on valide et pousse, ou on
-// refuse (étiquette robot-refuse/…, branche supprimée). Jamais de --force.
+// refuse (étiquette robot-refuse/…, rendue dans `tag`, branche supprimée).
+// Jamais de --force.
 import { execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 import { checkPaths } from './lib/robot-paths.mjs'
@@ -87,6 +88,7 @@ function etiqueter(cwd, remote, branch, prefix, sha) {
   }
   git(cwd, ['tag', '-f', nom, sha])
   git(cwd, ['push', remote, `refs/tags/${nom}`])
+  return nom
 }
 
 const TENTATIVES = 3
@@ -112,9 +114,9 @@ function tenter(cwd, { remote, main, prefix }, { ref, branch }, avantPush) {
   if (refused.length > 0) {
     essayer(cwd, ['merge', '--abort'])
     git(cwd, ['reset', '--hard', `${remote}/${main}`])
-    etiqueter(cwd, remote, branch, prefix, sha)
+    const tag = etiqueter(cwd, remote, branch, prefix, sha)
     supprimerBranche(cwd, remote, branch)
-    return { branch, result: 'refused', refused }
+    return { branch, result: 'refused', refused, tag }
   }
   git(cwd, ['commit', '-m', `robot: ${branch}`])
   if (avantPush) avantPush({ cwd, branch })

@@ -31,19 +31,58 @@ export function branchName(env = process.env) {
   return `robot-data/${sain(env.GITHUB_RUN_ID)}-${sain(env.GITHUB_RUN_ATTEMPT)}-${sain(env.GITHUB_JOB)}-${Date.now()}`
 }
 
-export async function robotPush({ cwd, remote = 'origin', main = 'main', branch, timeoutMs = 300000, pollMs = 5000 }) {
+// Appel git qui peut échouer pendant l'attente (réseau, GitHub) : null, et
+// le tour suivant réessaie — un incident passager ne tue pas le job.
+function tenter(cwd, args, log) {
+  try {
+    return git(cwd, args)
+  } catch (e) {
+    log(`✗ robot-push: attente: git ${args[0]} : ${String(e.stderr || e.message).trim().split('\n')[0]}`)
+    return null
+  }
+}
+
+// La promotion n'est pas déclenchée par le push : un push fait avec le
+// GITHUB_TOKEN ne lance aucun workflow. On la lance donc nous-mêmes
+// (workflow_dispatch, permis à ce jeton avec `actions: write`).
+export function lancerPromotion() {
+  execFileSync('gh', ['workflow', 'run', 'robot-promote.yml', '--ref', 'main'], {
+    stdio: ['ignore', 'pipe', 'pipe'],
+    encoding: 'utf8',
+  })
+}
+
+const journal = (l) => process.stderr.write(l + '\n')
+
+// dispatch : appelé une fois, juste après le push ; une erreur n'arrête pas
+// l'attente (un autre passage de la promotion peut fusionner la branche).
+export async function robotPush({
+  cwd,
+  remote = 'origin',
+  main = 'main',
+  branch,
+  timeoutMs = 300000,
+  pollMs = 5000,
+  dispatch = () => {},
+  log = journal,
+}) {
   const sha = git(cwd, ['rev-parse', 'HEAD']).trim()
   git(cwd, ['push', remote, `HEAD:refs/heads/${branch}`])
+  try {
+    await dispatch()
+  } catch (e) {
+    log(`✗ robot-push: dispatch: ${String(e.stderr || e.message).trim().split('\n')[0]}`)
+  }
   const limite = Date.now() + timeoutMs
   for (;;) {
-    git(cwd, ['fetch', remote, main])
     // Ancêtre d'abord : le promoteur a pu fusionner puis supprimer la branche.
-    if (estAncetre(cwd, sha, `${remote}/${main}`)) return 'promoted'
-    const presente = git(cwd, ['ls-remote', '--heads', remote, branch]).trim() !== ''
-    if (!presente) {
+    if (tenter(cwd, ['fetch', remote, main], log) !== null && estAncetre(cwd, sha, `${remote}/${main}`)) return 'promoted'
+    const heads = tenter(cwd, ['ls-remote', '--heads', remote, `refs/heads/${branch}`], log)
+    if (heads !== null && heads.trim() === '') {
       // Dernier contrôle après un fetch frais, contre la course fusion/suppression.
-      git(cwd, ['fetch', remote, main])
-      return estAncetre(cwd, sha, `${remote}/${main}`) ? 'promoted' : 'refused'
+      if (tenter(cwd, ['fetch', remote, main], log) !== null) {
+        return estAncetre(cwd, sha, `${remote}/${main}`) ? 'promoted' : 'refused'
+      }
     }
     if (Date.now() >= limite) return 'timeout'
     await dormir(pollMs)
@@ -51,7 +90,12 @@ export async function robotPush({ cwd, remote = 'origin', main = 'main', branch,
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const resultat = await robotPush({ cwd: process.cwd(), branch: branchName() })
+  let resultat
+  try {
+    resultat = await robotPush({ cwd: process.cwd(), branch: branchName(), dispatch: lancerPromotion })
+  } catch (e) {
+    resultat = `error: ${String(e.stderr || e.message).trim().split('\n')[0]}`
+  }
   if (resultat !== 'promoted') {
     process.stderr.write(`✗ robot-push: ${resultat}\n`)
     process.exit(1)

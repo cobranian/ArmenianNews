@@ -120,7 +120,7 @@ test('une branche qui touche scripts/ est refusée', async () => {
   const avant = mainDistant(ctx)
   const tete = brancheRobot(ctx, 'mauvaise', { 'scripts/x.mjs': 'export const x = 2\n' }, dateDe(1))
   const res = await promote({ cwd: ctx.promoteur })
-  assert.deepEqual(res, [{ branch: 'robot-data/mauvaise', result: 'refused', refused: ['scripts/x.mjs'] }])
+  assert.deepEqual(res, [{ branch: 'robot-data/mauvaise', result: 'refused', refused: ['scripts/x.mjs'], tag: 'robot-refuse/mauvaise' }])
   assert.equal(mainDistant(ctx), avant)
   assert.equal(refDistante(ctx, 'refs/heads/robot-data/mauvaise'), '')
   assert.equal(refDistante(ctx, 'refs/tags/robot-refuse/mauvaise'), tete)
@@ -151,7 +151,7 @@ test('fusion qui altère un script refusée', async () => {
   git(ctx.robot, ['push', 'origin', 'robot-data/piege'])
   const avant = mainDistant(ctx)
   const res = await promote({ cwd: ctx.promoteur })
-  assert.deepEqual(res, [{ branch: 'robot-data/piege', result: 'refused', refused: ['scripts/x.mjs'] }])
+  assert.deepEqual(res, [{ branch: 'robot-data/piege', result: 'refused', refused: ['scripts/x.mjs'], tag: 'robot-refuse/piege' }])
   assert.equal(mainDistant(ctx), avant)
 })
 
