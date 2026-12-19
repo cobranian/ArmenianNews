@@ -79,7 +79,7 @@ const socialJob = hourly.slice(hourly.indexOf('\n  social:'))
 test('hourly.yml : le report repart de main et REFAIT settle, avec le plan', () => {
   assert.match(socialJob, /git reset -q --hard origin\/main\s*\n\s*node scripts\/social-post\.mjs settle --results "\$RUNNER_TEMP\/social-results\.jsonl" --plan "\$RUNNER_TEMP\/social-plan\.json"/)
   const snapshot = hourly.slice(hourly.indexOf('\n  snapshot:'), hourly.indexOf('\n  social:'))
-  assert.match(snapshot, /git pull --rebase && git push && break/, 'le snapshot se remet à jour avant de pousser')
+  assert.match(snapshot, /git pull --rebase origin main && node scripts\/robot-push\.mjs && break/, 'le snapshot se remet à jour avant de pousser')
 })
 
 // --- Clés

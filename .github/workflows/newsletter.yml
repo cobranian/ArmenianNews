@@ -28,12 +28,14 @@ concurrency:
 
 jobs:
   send:
-    if: github.event_name == 'workflow_dispatch' || vars.NEWSLETTER_ENABLED == 'true'
+    # Le code de main seulement : jamais un `--ref` d'une autre branche.
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.NEWSLETTER_ENABLED == 'true')
     runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     environment: newsletter
     permissions:
-      contents: write # pousser le registre src/data/newsletter-sent.json
+      contents: write # pousser le registre src/data/newsletter-sent.json (branche robot-data/…)
       issues: write # ouvrir/refermer l'alerte [newsletter-down]
+      actions: write # lancer robot-promote.yml (scripts/robot-push.mjs)
     env:
       NEWSLETTER_STATUS: ${{ vars.NEWSLETTER_STATUS }}
       BUTTONDOWN_API_KEY_CH: ${{ secrets.BUTTONDOWN_API_KEY_CH }}
@@ -62,8 +64,11 @@ jobs:
 
       # AVANT l'envoi : un run annulé ensuite perd au pire un numéro, il n'en
       # double jamais. Un push refusé fait échouer l'étape, donc rien ne part —
-      # le passage suivant recalculera le plan.
+      # le passage suivant recalculera le plan. robot-push ne rend la main
+      # qu'une fois le registre promu sur main.
       - name: Enregistrer le registre avant l'envoi
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -72,8 +77,8 @@ jobs:
             echo "Registre inchangé."
           else
             git commit -m "newsletter: registre $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git pull --rebase
-            git push
+            git pull --rebase origin main
+            node scripts/robot-push.mjs
           fi
 
       - name: Envoyer
@@ -85,14 +90,16 @@ jobs:
       # mercredi). Payé le 2 nov. 2026 : sept refus restés inscrits à W45.
       - name: Rendre au registre les numéros refusés
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add src/data/newsletter-sent.json
           if git diff --cached --quiet; then
             echo "Aucun numéro rendu."
           else
             git commit -m "newsletter: numéros refusés rendus au registre $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git pull --rebase
-            git push
+            git pull --rebase origin main
+            node scripts/robot-push.mjs
           fi
 
       # Un 2xx à la création ne prouve pas la livraison.

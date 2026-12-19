@@ -16,16 +16,26 @@ on:
     branches: [main]
 
 permissions:
-  contents: write # commit refreshed data
+  contents: write # pousser l'instantané sur une branche robot-data/…
   issues: write # ouvrir/refermer les alertes [sources-down] et [prerender-down]
+  actions: write # lancer robot-promote.yml (scripts/robot-push.mjs)
 
 # Les groupes sont posés PAR JOB, pas sur le workflow : posé ici, un run plus
 # récent annulait aussi le job social, parfois ENTRE l'écriture du registre et
 # l'envoi — tout était marqué « parti », rien n'était envoyé (revue du
 # 2 nov. 2026). Le snapshot garde l'annulation (le plus récent gagne) ; le job
 # social, lui, n'est jamais annulé.
+#
+# Deux gardes sur chaque job :
+#  · `refs/heads/main` : le robot ne tourne que sur le code de main — un
+#    `gh workflow run hourly.yml --ref <autre>` ne l'exécute pas ;
+#  · un commit de promotion (`robot: robot-data/…`, robot-promote.yml) poussé
+#    avec le jeton de l'App DÉCLENCHE `on: push` : sans la seconde garde,
+#    chaque promotion relancerait build et déploiement. Les jobs social et
+#    youtube suivent : ils attendent un snapshot réussi.
 jobs:
   snapshot:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'robot: '))
     runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     concurrency:
       group: deploy
@@ -75,6 +85,8 @@ jobs:
 
       - name: Commit refreshed data
         if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -94,8 +106,10 @@ jobs:
             # Le job social d'un run précédent peut pousser son registre
             # pendant ce scrape (il n'est plus annulé) : on se remet à jour.
             # Il ne touche que social-posted.json, donc aucun conflit possible.
+            # robot-push pousse une branche robot-data/… et rend la main une
+            # fois l'instantané sur main (robot-promote.yml, chez GitHub).
             for i in 1 2 3; do
-              git pull --rebase && git push && break
+              git pull --rebase origin main && node scripts/robot-push.mjs && break
               git rebase --abort 2>/dev/null || true
               [ "$i" = 3 ] && exit 1
               sleep 5
@@ -560,7 +574,7 @@ jobs:
   # Un échec d'envoi rend CE job rouge, jamais le déploiement.
   social:
     needs: snapshot
-    if: needs.snapshot.result == 'success'
+    if: github.ref == 'refs/heads/main' && needs.snapshot.result == 'success'
     runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     environment: social
     # Jamais annulé : un seul envoi à la fois, les suivants attendent (GitHub
@@ -569,8 +583,8 @@ jobs:
       group: social
       cancel-in-progress: false
     permissions:
-      contents: write # pousser le registre src/data/social-posted.json
-      actions: write # relancer le tableau de bord après un échec
+      contents: write # pousser le registre src/data/social-posted.json (branche robot-data/…)
+      actions: write # relancer le tableau de bord après un échec ; lancer robot-promote.yml
     env:
       SOCIAL_LIVE: ${{ vars.SOCIAL_LIVE }}
       SOCIAL_KINDS: ${{ vars.SOCIAL_KINDS }}
@@ -655,9 +669,12 @@ jobs:
 
       # AVANT l'envoi : un run annulé ensuite perd au pire une publication, il
       # n'en double jamais. Un push refusé fait échouer l'étape, donc rien ne
-      # part — le prochain run recalculera le plan.
+      # part — le prochain run recalculera le plan. robot-push ne rend la main
+      # qu'une fois le registre ARRIVÉ sur main (promu), jamais avant.
       - name: Enregistrer le registre avant l'envoi
         if: env.SOCIAL_LIVE == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -666,7 +683,7 @@ jobs:
             echo "Registre inchangé."
           else
             git commit -m "social: registre $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            if ! { git pull --rebase && git push; }; then
+            if ! { git pull --rebase origin main && node scripts/robot-push.mjs; }; then
               git rebase --abort 2>/dev/null || true
               exit 1
             fi
@@ -684,6 +701,8 @@ jobs:
       # dépôt à mi-rebase), on repart de main et on REFAIT le report.
       - name: Reporter les résultats au registre
         if: always() && env.SOCIAL_LIVE == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           for i in 1 2 3 4; do
             git fetch -q origin main
@@ -695,7 +714,7 @@ jobs:
               exit 0
             fi
             git commit -q -m "social: résultats $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push -q origin HEAD:main && exit 0
+            node scripts/robot-push.mjs && exit 0
             sleep 5
           done
           exit 1
@@ -720,14 +739,14 @@ jobs:
   # dédoublonne pas.
   youtube:
     needs: [snapshot, social]
-    if: always() && needs.snapshot.result == 'success'
+    if: always() && github.ref == 'refs/heads/main' && needs.snapshot.result == 'success'
     runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     concurrency:
       group: youtube
       cancel-in-progress: false
     permissions:
-      contents: write # registre, file et culture-videos.json
-      actions: write # relancer le tableau de bord après un échec
+      contents: write # registre, file et culture-videos.json (branche robot-data/…)
+      actions: write # relancer le tableau de bord après un échec ; lancer robot-promote.yml
     env:
       YOUTUBE_AUTO: ${{ vars.YOUTUBE_AUTO }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -754,8 +773,11 @@ jobs:
 
       # AVANT l'envoi : un run coupé ensuite perd au pire un envoi, il n'en
       # double jamais. Un push refusé fait échouer l'étape, donc rien ne part.
+      # robot-push ne rend la main qu'une fois le registre promu sur main.
       - name: Enregistrer le registre avant l'envoi
         if: env.YOUTUBE_AUTO == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -764,7 +786,7 @@ jobs:
             echo "Registre inchangé."
           else
             git commit -m "youtube: registre $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            if ! { git pull --rebase && git push; }; then
+            if ! { git pull --rebase origin main && node scripts/robot-push.mjs; }; then
               git rebase --abort 2>/dev/null || true
               exit 1
             fi
@@ -781,6 +803,8 @@ jobs:
       # (registre, file, culture-videos.json), sans rebase.
       - name: Reporter les résultats
         if: always() && env.YOUTUBE_AUTO == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -794,7 +818,7 @@ jobs:
               exit 0
             fi
             git commit -q -m "youtube: résultats $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push -q origin HEAD:main && exit 0
+            node scripts/robot-push.mjs && exit 0
             sleep 5
           done
           exit 1

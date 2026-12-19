@@ -25,6 +25,8 @@ concurrency:
 
 jobs:
   draft:
+    # Le code de main seulement : jamais un `--ref` d'une autre branche.
+    if: github.ref == 'refs/heads/main'
     runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     env:
       GH_TOKEN: ${{ github.token }}

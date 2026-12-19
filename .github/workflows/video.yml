@@ -21,6 +21,7 @@ on:
         type: string
         required: true
 
+# actions: write lance aussi robot-promote.yml (scripts/robot-push.mjs).
 permissions:
   contents: write
   actions: write
@@ -33,6 +34,8 @@ concurrency:
 
 jobs:
   video:
+    # Le code de main seulement : jamais un `--ref` d'une autre branche.
+    if: github.ref == 'refs/heads/main'
     runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 90
     env:
@@ -124,8 +127,9 @@ jobs:
           # rebase refuserait de partir d'un arbre modifié.
           git checkout -- .
           for i in 1 2 3; do
-            if git pull --rebase origin main && git push origin HEAD:main; then
-              # Un push par GITHUB_TOKEN ne déclenche pas le déploiement.
+            # robot-push : branche robot-data/…, rendue une fois promue sur main.
+            if git pull --rebase origin main && node scripts/robot-push.mjs; then
+              # La promotion ne déclenche pas le déploiement.
               gh workflow run hourly.yml --ref main
               exit 0
             fi

@@ -36,6 +36,8 @@ const runsOn = (y) => [...y.matchAll(/^\s+runs-on:\s*(.+)$/gm)].map((m) => m[1].
 const UNTRUSTED = ['pull_request', 'pull_request_target', 'issue_comment']
 const ROBOT = ['hourly.yml', 'video.yml', 'articles.yml', 'articles-backfill.yml', 'newsletter.yml', 'social-check.yml', 'social-test.yml', 'diag.yml']
 const EXPR = "${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}"
+// Chez GitHub sans être déclenchés par autrui : ils portent les droits sur main.
+const GITHUB = ['robot-promote.yml']
 
 test('PR et commentaires : jamais sur la maison', () => {
   for (const f of files) {
@@ -59,8 +61,9 @@ test('tout workflow est classé : robot ou GitHub', () => {
   for (const f of files) {
     const y = read(f)
     const untrusted = triggers(y).some((t) => UNTRUSTED.includes(t))
-    assert.ok(untrusted || ROBOT.includes(f), `${f} : ni déclenché par une PR/un commentaire, ni dans ROBOT`)
+    assert.ok(untrusted || ROBOT.includes(f) || GITHUB.includes(f), `${f} : ni déclenché par une PR/un commentaire, ni dans ROBOT, ni dans GITHUB`)
   }
+  for (const f of GITHUB) for (const r of runsOn(read(f))) assert.equal(r, 'ubuntu-latest', `${f} : ${r}`)
 })
 
 const hourly = read('hourly.yml')
@@ -105,4 +108,139 @@ test('IndexNow et Google : soumis dès qu’un déploiement a réussi', () => {
   }
   assert.match(step('Deploy to Firebase Hosting'), /id: firebase/)
   assert.match(step('Déployer sur le VPS'), /id: vps/)
+})
+
+// --- Le robot ne pousse plus main : il pousse une branche robot-data/… que
+// robot-promote.yml (chez GitHub, code de main) vérifie et fusionne.
+
+// Les jobs d'un workflow : nom → texte, du titre du job au suivant.
+function jobs(y) {
+  const debut = y.indexOf('\njobs:\n')
+  assert.ok(debut >= 0, 'bloc jobs:')
+  const corps = y.slice(debut + 7)
+  const out = {}
+  const re = /^ {2}([A-Za-z0-9_-]+):\s*$/gm
+  const marques = [...corps.matchAll(re)]
+  marques.forEach((m, i) => {
+    out[m[1]] = corps.slice(m.index, i + 1 < marques.length ? marques[i + 1].index : undefined)
+  })
+  return out
+}
+// L'en-tête d'un job : ce qui précède `steps:` (if, runs-on, permissions, env).
+const entete = (job) => job.slice(0, job.indexOf('\n    steps:'))
+// La condition du job, sur une ligne ou en bloc `>-`.
+function jobIf(job) {
+  const h = entete(job)
+  const m = h.match(/^ {4}if: (.*)$((?:\n {6,}.*)*)/m)
+  return m ? (m[1] + m[2]).replace(/\s+/g, ' ') : ''
+}
+// Les permissions effectives d'un job : les siennes, sinon celles du workflow.
+function permissions(y, job) {
+  const bloc = (txt, indent) => {
+    const m = txt.match(new RegExp(`^ {${indent}}permissions:\\s*\\n((?: {${indent + 2}}.*\\n?)+)`, 'm'))
+    return m ? m[1] : null
+  }
+  return bloc(entete(job), 4) ?? bloc(y.slice(0, y.indexOf('\njobs:\n') + 1), 0) ?? ''
+}
+// Les étapes d'un job, chacune du « - » au suivant.
+const etapes = (job) => job.slice(job.indexOf('\n    steps:')).split(/\n {6}- /).slice(1)
+
+test('les jobs du robot ne tournent que depuis main', () => {
+  for (const f of files) {
+    const y = read(f)
+    for (const [nom, job] of Object.entries(jobs(y))) {
+      const r = entete(job).match(/^ {4}runs-on:\s*(.+)$/m)
+      if (!r || r[1].trim() !== EXPR) continue
+      assert.ok(jobIf(job).includes("github.ref == 'refs/heads/main'"), `${f} / ${nom} : ${jobIf(job) || '(aucun if)'}`)
+    }
+  }
+})
+
+test('le robot ne pousse jamais main lui-même', () => {
+  for (const f of ROBOT) {
+    for (const l of read(f).split('\n')) {
+      if (!/\bgit push\b/.test(l)) continue
+      // Seules les branches de relecture Culture (PR ouvertes par le robot).
+      assert.match(l, /^\s*git push (?:-u )?origin (?:--delete )?"culture\/\$SLUG"(?: \|\| true)?$|^\s*git push -u origin "\$BRANCH"$/, `${f} : ${l.trim()}`)
+      assert.doesNotMatch(l, /main/, `${f} : ${l.trim()}`)
+    }
+    assert.doesNotMatch(read(f), /gh pr merge|git\/refs\/heads\/main/, f)
+  }
+  for (const f of ['hourly.yml', 'video.yml', 'newsletter.yml']) assert.ok(read(f).includes('node scripts/robot-push.mjs'), f)
+})
+
+test('robot-push lance la promotion : actions: write et GH_TOKEN partout où il est appelé', () => {
+  let n = 0
+  for (const f of files) {
+    const y = read(f)
+    for (const [nom, job] of Object.entries(jobs(y))) {
+      if (!job.includes('scripts/robot-push.mjs')) continue
+      assert.match(permissions(y, job), /^\s*actions: write\b/m, `${f} / ${nom} : actions: write`)
+      const jobEnv = /^ {4}env:\s*\n(?: {6}.*\n)*? {6}GH_TOKEN: /m.test(entete(job) + '\n')
+      for (const s of etapes(job).filter((e) => e.includes('scripts/robot-push.mjs'))) {
+        n++
+        assert.ok(jobEnv || /^ {10}GH_TOKEN: \$\{\{ (github\.token|secrets\.GITHUB_TOKEN) \}\}$/m.test(s), `${f} / ${nom} : GH_TOKEN pour « ${s.split('\n')[0]} »`)
+      }
+    }
+  }
+  assert.ok(n >= 8, `${n} étapes appellent robot-push`)
+})
+
+// Un push fait avec le jeton de l'App DÉCLENCHE `on: push` : sans cette garde,
+// chaque promotion relancerait build et déploiement.
+test('hourly : un commit de promotion (« robot: ») ne relance rien', () => {
+  const j = jobs(hourly)
+  const skip = "(github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'robot: '))"
+  assert.ok(jobIf(j.snapshot).includes(skip), jobIf(j.snapshot))
+  for (const n of ['social', 'youtube']) assert.ok(jobIf(j[n]).includes("needs.snapshot.result == 'success'"), n)
+  assert.ok(read('../../scripts/robot-promote.mjs').includes("'-m', `robot: ${branch}`"), 'message du commit de promotion')
+})
+
+const promoteYml = () => read('robot-promote.yml')
+
+test('la promotion tourne chez GitHub et exécute le code de main', () => {
+  const y = promoteYml()
+  assert.deepEqual(runsOn(y), ['ubuntu-latest'])
+  assert.deepEqual(triggers(y).sort(), ['push', 'workflow_dispatch'])
+  assert.match(y, /^ {2}push:\n {4}branches: \['robot-data\/\*\*'\]$/m)
+  const co = y.slice(y.indexOf('actions/checkout@'), y.indexOf('\n      - ', y.indexOf('actions/checkout@')))
+  assert.match(co, /ref: main\b/)
+  assert.match(co, /fetch-depth: 0/)
+  assert.match(co, /token: \$\{\{ steps\.app\.outputs\.token \|\| github\.token \}\}/)
+  assert.match(y, /uses: actions\/create-github-app-token@[0-9a-f]{40} # v\d+\.\d+\.\d+/)
+  assert.match(y, /^concurrency:\n {2}group: robot-promote\n {2}cancel-in-progress: false$/m)
+  assert.ok(y.includes('node scripts/robot-promote.mjs > "$RUNNER_TEMP/promo.json"'))
+})
+
+test('promotion : refus et erreurs alertent par une issue [robot-refus] assignée, sans recopier l’erreur brute', () => {
+  const y = promoteYml()
+  assert.ok(y.includes('[robot-refus]'))
+  assert.ok(y.includes('--assignee cobranian'))
+  assert.match(y, /select\(\.result == "refused" or \.result == "error"\)/)
+  assert.match(y, /--author app\/github-actions/, 'dédoublonnée sur les issues du robot seul')
+  assert.doesNotMatch(y, /\.error\b/, 'le texte brut de l’erreur reste au log')
+  assert.match(y, /\.result == "conflict"/)
+})
+
+// Sans l'App, le jeton GITHUB_TOKEN fait le travail d'aujourd'hui (R2).
+test('jeton de l’App : facultatif tant que PROMOTION_APP_ID est vide', () => {
+  for (const f of files) {
+    const y = read(f)
+    for (const m of y.matchAll(/- name: [^\n]*\n {8}id: app\n {8}if: ([^\n]+)\n {8}uses: actions\/create-github-app-token@/g)) {
+      assert.match(m[1], /vars\.PROMOTION_APP_ID != ''/, f)
+    }
+    if (y.includes('create-github-app-token')) assert.ok(/id: app\n {8}if: [^\n]*vars\.PROMOTION_APP_ID != ''/.test(y), f)
+    for (const m of y.matchAll(/steps\.app\.outputs\.token(.{0,20})/g)) assert.match(m[1], /^ \|\| github\.token/, `${f} : repli GITHUB_TOKEN`)
+  }
+})
+
+test('PROMOTION_APP_KEY n’apparaît que dans les workflows sur ubuntu-latest', () => {
+  let vus = 0
+  for (const f of files) {
+    const y = read(f)
+    if (!y.includes('PROMOTION_APP_KEY')) continue
+    vus++
+    for (const r of runsOn(y)) assert.equal(r, 'ubuntu-latest', `${f} : ${r}`)
+  }
+  assert.ok(vus >= 5, `${vus} workflows`)
 })

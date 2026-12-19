@@ -1,0 +1,135 @@
+# Promotion des données du robot : les jobs du robot (hourly, video,
+# newsletter) ne poussent plus main ; ils poussent une branche jetable
+# `robot-data/…` (scripts/robot-push.mjs) puis attendent ici. Ce workflow
+# tourne CHEZ GITHUB, sur le code de main — jamais sur le runner de la maison,
+# jamais sur le code de la branche qu'il juge. Pour chaque branche en attente,
+# de la plus ancienne à la plus récente (scripts/robot-promote.mjs) : fusion
+# sans valider, jugement du RÉSULTAT comparé à main (src/data/, public/cc/,
+# public/da/ et leurs extensions, mode 100644), puis commit `robot: <branche>`
+# poussé sur main, ou refus (étiquette robot-refuse/…, branche supprimée).
+#
+# Déclencheurs : un push fait avec le GITHUB_TOKEN ne lance AUCUN workflow,
+# donc `push` ne sert qu'aux poussées faites avec une autre identité (clé de
+# déploiement, plus tard) ; le robot lance lui-même ce workflow
+# (`gh workflow run robot-promote.yml --ref main`, scripts/robot-push.mjs).
+#
+# GitHub ne garde qu'UN run en attente par groupe : un run écarté ne laisse
+# pas de branche orpheline, puisque chaque passage traite TOUTES les branches.
+name: Robot — promotion des données
+
+on:
+  push:
+    branches: ['robot-data/**']
+  workflow_dispatch: {}
+
+# contents: write — le REPLI tant que l'App « armenieinfo-promotion » n'existe
+# pas (variable PROMOTION_APP_ID vide) : le GITHUB_TOKEN pousse alors main,
+# comme aujourd'hui. Une fois l'App posée et main fermé aux autres (tâche 8),
+# repasser à `contents: read`.
+permissions:
+  contents: write
+  issues: write # alerte [robot-refus]
+
+concurrency:
+  group: robot-promote
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Le seul jeton autorisé à écrire main une fois le ruleset changé. Il ne
+      # sert qu'au clone (donc aux poussées de git) : les issues passent par le
+      # GITHUB_TOKEN, l'App n'a pas ce droit.
+      - name: Jeton de l'App de promotion
+        id: app
+        if: vars.PROMOTION_APP_ID != ''
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.PROMOTION_APP_ID }}
+          private-key: ${{ secrets.PROMOTION_APP_KEY }}
+          permission-contents: write
+
+      # Le code de MAIN, quel que soit le déclencheur : `ref: main` exprès,
+      # pour qu'une branche robot-data/* ne fournisse jamais le juge.
+      # Toute l'histoire (fusion), mais les fichiers à la demande : le dépôt
+      # pèse ~900 Mo, et la fusion n'a besoin que des fichiers qui changent.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          token: ${{ steps.app.outputs.token || github.token }}
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      # Le JSON (une entrée par branche : merged, refused, conflict, error)
+      # est imprimé au log en entier — c'est là, et seulement là, qu'on lit
+      # le texte brut d'une erreur.
+      - name: Promouvoir les branches en attente
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/robot-promote.mjs > "$RUNNER_TEMP/promo.json"
+          cat "$RUNNER_TEMP/promo.json"
+
+      # Un conflit n'est pas une alerte : la branche reste, le passage suivant
+      # la reprend. Un refus ou une erreur, si : issue [robot-refus], assignée
+      # (un assigné est toujours notifié), dédoublonnée comme [prerender-down]
+      # — une issue ouverte reçoit un commentaire au lieu d'une sœur.
+      # Le corps nomme la branche, les chemins refusés et l'étiquette ; jamais
+      # le texte brut d'une erreur git (il peut citer des URL ou des sorties).
+      - name: Alerter (issue [robot-refus])
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          f="$RUNNER_TEMP/promo.json"
+          if [ ! -s "$f" ]; then
+            echo "::error::La promotion n'a rien rendu (voir l'étape précédente)."
+            exit 1
+          fi
+          jq -r '.[] | select(.result == "conflict") | .branch' "$f" | while read -r b; do
+            echo "::warning::Conflit avec main : $b reste en attente, reprise au passage suivant."
+          done
+          # Noms de branche et chemins viennent du robot : nettoyés (ni accent
+          # grave, ni saut de ligne) et cités en code, jamais évalués.
+          jq -r '
+            def net: tostring | gsub("[`\r\n]"; "?");
+            .[] | select(.result == "refused" or .result == "error")
+            | "- branche `\(.branch | net)` : "
+              + (if .result == "refused"
+                 then "chemins refusés " + ([.refused[] | "`\(net)`"] | join(", "))
+                      + " — étiquette `\(.tag // "?" | net)`"
+                 else "erreur (texte au log de l’exécution)" end)
+          ' "$f" > "$RUNNER_TEMP/alertes.md"
+          if [ ! -s "$RUNNER_TEMP/alertes.md" ]; then
+            echo "Aucun refus."
+            exit 0
+          fi
+          {
+            echo "La promotion a écarté des données poussées par le robot : rien de ceci n'est entré dans \`main\`."
+            echo
+            cat "$RUNNER_TEMP/alertes.md"
+            echo
+            echo "Exécution : $RUN_URL"
+            echo
+            echo "Un refus veut dire que le robot a poussé un fichier hors de \`src/data/\`, \`public/cc/\`, \`public/da/\` (ou d'une extension non permise) : à traiter comme un runner possiblement compromis. Le commit refusé reste lisible sous l'étiquette (\`git fetch origin 'refs/tags/robot-refuse/*:refs/tags/robot-refuse/*'\`)."
+          } > "$RUNNER_TEMP/body.md"
+          # Seules les issues du robot comptent : une issue au même titre
+          # ouverte par un tiers ferait sinon taire l'alerte.
+          ouverte=$(gh issue list --state open --author app/github-actions --search 'in:title "[robot-refus]"' \
+            --limit 100 --json number,title \
+            --jq '[.[] | select(.title | contains("[robot-refus]"))] | .[0].number // empty')
+          if [ -n "$ouverte" ]; then
+            gh issue comment "$ouverte" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh issue create \
+              --title "[robot-refus] Des données du robot ont été refusées" \
+              --assignee cobranian \
+              --body-file "$RUNNER_TEMP/body.md"
+          fi
