@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:24:01.597Z",
+  "generatedAt": "2026-12-19T20:23:54.799Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -2735,6 +2735,12 @@
       "categoryKey": "armenie",
       "articles": [
         {
+          "title": "Hommage de Haroutioun Kalaïdjian à Vahram Atanessian, « homme d’État » décédé",
+          "url": "https://armenieinfo.tv/mer-oughin-36743/",
+          "date": "2026-12-19T19:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36743.jpg"
+        },
+        {
           "title": "Sondage IRI : la confiance dans le Parlement tombe à 23 %, selon l’anthropologue Aghasi Tadevossian",
           "url": "https://armenieinfo.tv/mer-oughin-36706/",
           "date": "2026-12-19T09:30:00.000Z",
@@ -2787,12 +2793,6 @@
           "url": "https://armenieinfo.tv/mer-oughin-36645/",
           "date": "2026-12-16T18:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36645.jpg"
-        },
-        {
-          "title": "Le diplomate David Hakobian appelle Erevan à plus de souplesse sur TRIPP et envers Moscou",
-          "url": "https://armenieinfo.tv/mer-oughin-36608/",
-          "date": "2026-12-15T11:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36608.jpg"
         }
       ]
     },
@@ -3089,10 +3089,10 @@
       "categoryKey": "politique",
       "articles": [
         {
-          "title": "Le politologue Bardoukh Galstian juge l’opposition arménienne manipulée et appelle à une politique souple face à Moscou",
-          "url": "https://armenieinfo.tv/mer-oughin-36637/",
-          "date": "2026-12-15T10:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36637.jpg"
+          "title": "Le diplomate David Hakobian appelle Erevan à plus de souplesse sur TRIPP et envers Moscou",
+          "url": "https://armenieinfo.tv/mer-oughin-36608/",
+          "date": "2026-12-15T11:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36608.jpg"
         }
       ]
     },
@@ -11102,6 +11102,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "ԱՄՆ-ում առնվազն երեք հայց է ներկայացվել՝ Էփշտեյնի գործի մնացած նյութերը հրապարակելու պահանջով",
+            "url": "https://news.am/hy/news/1082419",
+            "date": "2026-12-19T20:11:00.000Z",
+            "image": "https://news.am/storage/media/26/08/25/NlXHO1kLGUspjQG0.webp"
+          },
+          {
+            "title": "BBC. Մեծ Բրիտանիայի մշակույթի նախարարը ֆուտբոլի աշխարհի առաջնությանը բիզնես դասով մեկնելու համար պետբյուջեից ծախսել է 25,5 հազար ֆունտ սթեռլինգ",
+            "url": "https://news.am/hy/news/1082418",
+            "date": "2026-12-19T19:55:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/NjO6wai2fOMSQ36B.webp"
+          },
+          {
             "title": "Չեխիայի խորհրդարանի նախագահն առաջարկել է արգելել բնակարանների վաճառքն ուկրաինացիներին և ԵՄ անդամ չհանդիսացող այլ երկրների քաղաքացիներին",
             "url": "https://news.am/hy/news/1082414",
             "date": "2026-12-19T18:54:00.000Z",
@@ -11148,18 +11160,6 @@
             "url": "https://news.am/hy/news/1082396",
             "date": "2026-12-19T16:22:00.000Z",
             "image": "https://news.am/storage/media/26/05/27/a62jJykzwWD5Z6Fu.webp"
-          },
-          {
-            "title": "ԱՄՆ Սենատում Nvidia-ից պահանջել են պարզաբանել Թրամփի դերն ընկերության ղեկավարի վերադարձի հարցում",
-            "url": "https://news.am/hy/news/1082395",
-            "date": "2026-12-19T16:07:00.000Z",
-            "image": "https://news.am/storage/media/26/11/13/Ls1tBLffRCWdP9WH.webp"
-          },
-          {
-            "title": "Փողոցային ցույցերն ընդգրկել են Ֆրանսիայի քաղաքները․ տեղի են ունեցել բախումներ",
-            "url": "https://news.am/hy/news/1082404",
-            "date": "2026-12-19T15:37:32.000Z",
-            "image": "https://news.am/storage/media/26/12/19/UkWFUeuVjOxKVloB.webp"
           }
         ]
       },
@@ -11564,6 +11564,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Կեղծ բուժաշխատողները Գերմանիայում տարիներ շարունակ կանչերի են մեկնել առկայծող ազդանշաններով, աղբավայրերից բերված սարքավորումներով և անզգայացնող դեղամիջոցներով",
+            "url": "https://news.am/hy/news/1082417",
+            "date": "2026-12-19T19:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/M2X0Sn91BZ6L5KRD.webp"
+          },
+          {
             "title": "Գերմանիայում արագընթաց գնացքի ռեստորանում մալուխ է բռնկվել․ տուժել է 7 մարդ",
             "url": "https://news.am/hy/news/1082415",
             "date": "2026-12-19T19:10:00.000Z",
@@ -11616,12 +11622,6 @@
             "url": "https://news.am/hy/news/1082387",
             "date": "2026-12-19T12:54:28.000Z",
             "image": "https://news.am/storage/media/26/12/19/eo2u7pqMuVdGZvS7.webp"
-          },
-          {
-            "title": "Վոլգոգրադի զինվորական հոսպիտալում բռնկված հրդեհի հետևանքով յոթ զինծառայող է զոհվել",
-            "url": "https://news.am/hy/news/1082383",
-            "date": "2026-12-19T12:33:26.000Z",
-            "image": "https://news.am/storage/media/26/12/19/yoZcBFGBz9Yd2hks.webp"
           }
         ]
       },
@@ -11764,6 +11764,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "В США подали не менее трёх исков с требованием раскрыть оставшиеся материалы дела Эпштейна",
+            "url": "https://news.am/ru/news/1082419",
+            "date": "2026-12-19T20:11:00.000Z",
+            "image": "https://news.am/storage/media/26/08/25/NlXHO1kLGUspjQG0.webp"
+          },
+          {
+            "title": "ВВС: Министр культуры Британии потратила £25,5 тыс. из госбюджета на поездку бизнес-классом на ЧМ по футболу",
+            "url": "https://news.am/ru/news/1082418",
+            "date": "2026-12-19T19:55:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/NjO6wai2fOMSQ36B.webp"
+          },
+          {
             "title": "Спикер парламента Чехии предложил запретить продажу квартир украинцам и гражданам других стран, не входящих в ЕС",
             "url": "https://news.am/ru/news/1082414",
             "date": "2026-12-19T18:54:00.000Z",
@@ -11810,18 +11822,6 @@
             "url": "https://news.am/ru/news/1082396",
             "date": "2026-12-19T16:22:00.000Z",
             "image": "https://news.am/storage/media/26/05/27/a62jJykzwWD5Z6Fu.webp"
-          },
-          {
-            "title": "В Сенате США потребовали от Nvidia объяснить роль Трампа в возвращении главы компании",
-            "url": "https://news.am/ru/news/1082395",
-            "date": "2026-12-19T16:07:00.000Z",
-            "image": "https://news.am/storage/media/26/11/13/Ls1tBLffRCWdP9WH.webp"
-          },
-          {
-            "title": "Уличные протесты охватили города Франции: произошли столкновения",
-            "url": "https://news.am/ru/news/1082404",
-            "date": "2026-12-19T15:37:32.000Z",
-            "image": "https://news.am/storage/media/26/12/19/UkWFUeuVjOxKVloB.webp"
           }
         ]
       },
@@ -11896,6 +11896,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Поражение дортмундской «Боруссии» (видео)",
+            "url": "https://sport.news.am/rus/news/171026/",
+            "date": "2026-12-19T19:28:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171026.jpg"
+          },
+          {
+            "title": "«Ливерпуль» оказался сильнее «Тоттенхэма» (видео)",
+            "url": "https://sport.news.am/rus/news/171025/",
+            "date": "2026-12-19T19:23:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171025.jpg"
+          },
+          {
             "title": "«Милан» и «Комо» не выявили победителя (видео)",
             "url": "https://sport.news.am/rus/news/171024/",
             "date": "2026-12-19T18:56:00.000Z",
@@ -11942,18 +11954,6 @@
             "url": "https://sport.news.am/rus/news/171007/",
             "date": "2026-12-18T18:38:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171007.jpg"
-          },
-          {
-            "title": "Нарек Григорян - автор гола и голевой передачи в Румынии (видео)",
-            "url": "https://sport.news.am/rus/news/171006/",
-            "date": "2026-12-18T18:19:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171006.jpg"
-          },
-          {
-            "title": "Forbes: Топ-10 самых высокооплачиваемых спортсменок года",
-            "url": "https://sport.news.am/rus/news/171004/",
-            "date": "2026-12-18T17:34:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171004.jpg"
           }
         ]
       },
@@ -12226,6 +12226,18 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "NYT: Разведка США заподозрила ГРУ России в масштабной диверсии на сербском заводе",
+            "url": "https://news.am/ru/news/1082425",
+            "date": "2026-12-19T19:53:44.000Z",
+            "image": "https://news.am/storage/media/26/12/13/Hc5gQfkcNbSmqsf4.webp"
+          },
+          {
+            "title": "Лжемедики с мигалками, оборудованием со свалок и препаратами для наркоза годами выезжали на вызовы в Германии",
+            "url": "https://news.am/ru/news/1082417",
+            "date": "2026-12-19T19:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/M2X0Sn91BZ6L5KRD.webp"
+          },
+          {
             "title": "В Германии загорелся кабель в ресторане скоростного поезда: пострадали 7 человек",
             "url": "https://news.am/ru/news/1082415",
             "date": "2026-12-19T19:10:00.000Z",
@@ -12272,18 +12284,6 @@
             "url": "https://news.am/ru/news/1082370",
             "date": "2026-12-19T13:11:00.000Z",
             "image": "https://news.am/storage/media/26/11/27/CRbFdipzQ8H49vSs.webp"
-          },
-          {
-            "title": "МЧС не подтвердило данные о погибших при пожаре в ресторане Butler в Москве",
-            "url": "https://news.am/ru/news/1082387",
-            "date": "2026-12-19T12:54:28.000Z",
-            "image": "https://news.am/storage/media/26/12/19/eo2u7pqMuVdGZvS7.webp"
-          },
-          {
-            "title": "Семь военнослужащих погибли при пожаре в военном госпитале в Волгограде",
-            "url": "https://news.am/ru/news/1082383",
-            "date": "2026-12-19T12:33:26.000Z",
-            "image": "https://news.am/storage/media/26/12/19/yoZcBFGBz9Yd2hks.webp"
           }
         ]
       },
