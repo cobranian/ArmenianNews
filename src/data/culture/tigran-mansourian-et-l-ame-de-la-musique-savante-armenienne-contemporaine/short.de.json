@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Tigran Mansurjan",
+      "title": "Die Farbe des Granatapfels",
+      "text": "1968 komponierte er die berühmte Filmmusik für das Meisterwerk von Sergei Paradschanow.",
+      "spoken": "1968 schrieb er die Musik für das Meisterwerk von Sergei Paradschanow.",
+      "big": false
+    },
+    {
+      "eyebrow": "Vom Libanon nach Schirak",
+      "title": "1947",
+      "text": "Geboren 1939 in Beirut, verliess er 1947 mit seiner Familie den Libanon, um nach Armenien zu ziehen.",
+      "spoken": "In Beirut geboren, liess er sich 1947 mit seiner Familie in Armenien nieder.",
+      "big": true
+    },
+    {
+      "eyebrow": "Konservatorium Jerewan",
+      "title": "Pionier der Avantgarde",
+      "text": "Er führte als Erster Neoklassizismus, Zwölftontechnik und Webernismus in Armenien ein.",
+      "spoken": "Er führte als Erster die Zwölftontechnik in die armenische Musik ein.",
+      "big": false
+    },
+    {
+      "eyebrow": "Musikalische Wurzeln",
+      "title": "Der Geist von Komitas",
+      "text": "Seine moderne Suche wurzelt tief im Werk von Komitas und verbindet Ernsthaftigkeit mit Licht.",
+      "spoken": "Seine Musik wurzelt tief im Denken und Erbe von Komitas.",
+      "big": false
+    },
+    {
+      "eyebrow": "Poesie und Liturgie",
+      "title": "Stimmen des Sakralen",
+      "text": "Er vertonte Texte des heiligen Mesrop Maschtoz, von Nerses Schnorhali und Gregor von Narek.",
+      "spoken": "Er vertont den heiligen Mesrop Maschtoz und den heiligen Gregor von Narek.",
+      "big": false
+    },
+    {
+      "eyebrow": "Weltweite Anerkennung",
+      "title": "Zwei Nominierungen",
+      "text": "Sein den Opfern des Völkermords gewidmetes Requiem brachte ihm zwei Nominierungen für die Grammy Awards ein.",
+      "spoken": "Sein Requiem für die Völkermordopfer erhielt zwei Grammy-Nominierungen.",
+      "big": false
+    },
+    {
+      "eyebrow": "Jerewan · 2024",
+      "title": "85. Geburtstag",
+      "text": "Am 27. Januar 2024 ehrte ein Festkonzert im Aram-Chatschaturjan-Saal seinen 85. Geburtstag.",
+      "spoken": "Am 27. Januar 2024 feierte Jerewan seinen 85. Geburtstag mit einem Festkonzert.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Tigran Mansurjan",
+  "ytTitle": "Tigran Mansurjan, die grosse Stimme zeitgenössischer armenischer Musik",
+  "ytLead": "Geboren in Beirut und Meister der armenischen Musik: Tigran Mansurjan verbindet Avantgarde mit sakraler Tradition. Von Paradschanows Filmmusik bis zum berühmten Requiem – ein Blick auf sein Werk.",
+  "sourceHash": "501b55e655a5167dfbc4718154159206fc82c81147948f14e5341527890153cf",
+  "model": "gemini-flash-latest"
+}

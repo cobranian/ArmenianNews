@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Tigran Mansurian",
+      "title": "The Color of Pomegranates",
+      "text": "In 1968, he composed the famous score for Sergei Parajanov's cinematic masterpiece.",
+      "spoken": "In 1968, he composed the iconic score for Sergei Parajanov's masterpiece.",
+      "big": false
+    },
+    {
+      "eyebrow": "From Lebanon to Shirak",
+      "title": "1947",
+      "text": "Born in Beirut in 1939, he left Lebanon with his family in 1947 to settle in Armenia.",
+      "spoken": "Born in Beirut, he moved to Armenia in 1947 during the great repatriation.",
+      "big": true
+    },
+    {
+      "eyebrow": "Yerevan Conservatory",
+      "title": "Avant-Garde Pioneer",
+      "text": "He was the first to introduce dodecaphony, Webernism, and neoclassicism to Armenia.",
+      "spoken": "He was the first to bring dodecaphony to Armenian music.",
+      "big": false
+    },
+    {
+      "eyebrow": "Musical Roots",
+      "title": "The Spirit of Komitas",
+      "text": "His modern search is deeply rooted in the work of Komitas, blending gravity and light.",
+      "spoken": "His music is deeply rooted in the thought and heritage of Komitas.",
+      "big": false
+    },
+    {
+      "eyebrow": "Poetry and Liturgy",
+      "title": "Voices of the Sacred",
+      "text": "He set to music Saint Mesrop Mashtots, Nerses Shnorhali, and Saint Gregory of Narek.",
+      "spoken": "He set Saint Mesrop Mashtots and Saint Gregory of Narek to music.",
+      "big": false
+    },
+    {
+      "eyebrow": "World Acclaim",
+      "title": "Two Nominations",
+      "text": "His Requiem for the victims of the Armenian Genocide earned two Grammy Award nominations.",
+      "spoken": "His Requiem for the genocide victims earned two Grammy Award nominations.",
+      "big": false
+    },
+    {
+      "eyebrow": "Yerevan · 2024",
+      "title": "85th Birthday",
+      "text": "On January 27, 2024, a tribute concert celebrated his 85th birthday at Aram Khachaturian Concert Hall.",
+      "spoken": "On January 27, 2024, Yerevan celebrated his 85th birthday with a tribute concert.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Tigran Mansurian",
+  "ytTitle": "Tigran Mansurian, a Singular Voice in Contemporary Armenian Music",
+  "ytLead": "Born in Beirut and a master of Armenian music, Tigran Mansurian blends avant-garde with sacred tradition. From his score for Parajanov to his famous Requiem, explore his masterly body of work.",
+  "sourceHash": "501b55e655a5167dfbc4718154159206fc82c81147948f14e5341527890153cf",
+  "model": "gemini-flash-latest"
+}
