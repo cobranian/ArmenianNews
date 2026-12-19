@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:23:58.697Z",
+  "generatedAt": "2026-12-19T10:23:43.474Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -277,7 +277,7 @@
         {
           "title": "Jeux de la Francophonie 2027 : le compte à rebours est lancé à Erevan, la mascotte dévoilée",
           "url": "https://courrier.am/jeux-de-la-francophonie-2027-le-compte-rebours-est-lance-erevan-la-mascotte-devoilee",
-          "date": "2026-12-19T05:43:00.000Z",
+          "date": "2026-12-19T07:08:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_10.png.avif?itok=Ug657dV1",
           "rubric": "sports"
         },
@@ -319,7 +319,7 @@
         {
           "title": "L'Arménie, un acteur à part entière de la Francophonie",
           "url": "https://courrier.am/larmenie-un-acteur-part-entiere-de-la-francophonie",
-          "date": "2026-11-15T13:04:00.000Z",
+          "date": "2026-12-19T05:47:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/HUrbNy5WYAADEBk.jpeg.avif?itok=EAOz_cKn",
           "rubric": "politique"
         },
@@ -1075,6 +1075,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "1996-ի սովորական արտահայտությունից մինչև ՄԱԿ․ «Արևմտյան Ադրբեջանի» թեզի կառուցման անատոմիան",
+            "url": "https://hy.armradio.am/archives/777958",
+            "date": "2026-12-19T10:15:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/961-0__2026-12-14-13-16-34-768x402.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Դեկտեմբերի 22-ին ԵԱՏՄ բարձրագույն խորհրդի նիստում կքննարկվի Հայաստանի մասնակցության հարցը․ Գալուզին",
             "url": "https://hy.armradio.am/archives/777905",
             "date": "2026-12-18T17:01:00.000Z",
@@ -1136,19 +1143,19 @@
             "date": "2026-12-17T15:40:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/MHM0167770-1-768x512.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Մհեր Գրիգորյանը Մագդալենա Գրոնոյի հետ հանդիպմանը կարևորել է «Թրամփի ուղի» համաձայնության հռչակագիրը",
-            "url": "https://hy.armradio.am/archives/777659",
-            "date": "2026-12-17T15:01:23.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/FogIkztWYAdU8A4g-768x512.webp",
-            "category": "Կարևոր"
           }
         ]
       },
       {
         "categoryKey": "society",
         "articles": [
+          {
+            "title": "Արփինե Սարգսյանը Բրյուսելում քննարկել է Հայաստան–ԵՄ վիզաների ազատականացման գործընթացն ու համագործակցության խորացումը",
+            "url": "https://hy.armradio.am/archives/777962",
+            "date": "2026-12-19T09:40:04.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3929-768x390.png",
+            "category": "Կարևոր"
+          },
           {
             "title": "Փրկարարները կանխել են հնարավոր պատահարները․ Երևանում հեռացվել են վտանգավոր սառցալեզվակները",
             "url": "https://hy.armradio.am/archives/777953",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/777864",
             "date": "2026-12-18T16:12:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/sr3DV7513e0xmerIbaBbvRPXQFfTLVvmOAkq81Tg-768x433.png",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "«Ռադիոլուր»-ի լրագրողը՝ միգրացիայի խնդիրներին նվիրված «Ճամպրուկ 2026» մրցույթի մրցանակակիր",
-            "url": "https://hy.armradio.am/archives/777846",
-            "date": "2026-12-18T15:01:32.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/%D0%96%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D1%8B-%D1%81-%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D0%BE%D0%B9-%D0%BD%D0%B0-%D1%86%D0%B5%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D0%B8%D0%B8-2026-768x576.png",
             "category": "Կարևոր"
           }
         ]
@@ -2735,6 +2735,12 @@
       "categoryKey": "armenie",
       "articles": [
         {
+          "title": "Sondage IRI : la confiance dans le Parlement tombe à 23 %, selon l’anthropologue Aghasi Tadevossian",
+          "url": "https://armenieinfo.tv/mer-oughin-36706/",
+          "date": "2026-12-19T09:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36706.jpg"
+        },
+        {
           "title": "G20 de Miami : selon l’expert D. Stepanian, un pas de plus vers le désenclavement de l’Arménie",
           "url": "https://armenieinfo.tv/mer-oughin-36701/",
           "date": "2026-12-19T06:30:00.000Z",
@@ -2787,12 +2793,6 @@
           "url": "https://armenieinfo.tv/mer-oughin-36608/",
           "date": "2026-12-15T11:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36608.jpg"
-        },
-        {
-          "title": "Le politologue Bardoukh Galstian juge l’opposition arménienne manipulée et appelle à une politique souple face à Moscou",
-          "url": "https://armenieinfo.tv/mer-oughin-36637/",
-          "date": "2026-12-15T10:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36637.jpg"
         }
       ]
     },
@@ -3089,10 +3089,10 @@
       "categoryKey": "politique",
       "articles": [
         {
-          "title": "Selon Youri Avaguian, Moscou reste sur une logique du « tout ou rien » face à Erevan",
-          "url": "https://armenieinfo.tv/mer-oughin-36650/",
-          "date": "2026-12-15T09:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36650.jpg"
+          "title": "Le politologue Bardoukh Galstian juge l’opposition arménienne manipulée et appelle à une politique souple face à Moscou",
+          "url": "https://armenieinfo.tv/mer-oughin-36637/",
+          "date": "2026-12-15T10:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36637.jpg"
         }
       ]
     },
@@ -4179,6 +4179,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "108-ամյա «Արմենպրես»-ը շարունակում է շնորհավորանքներ ստանալ տարբեր կառույցներից",
+            "url": "https://armenpress.am/hy/article/1268760",
+            "date": "2026-12-19T10:10:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/uEwZeR3HjjHFBx3VxEloMr2NEviTSXomaKhg1QzF.webp"
+          },
+          {
             "title": "Հայաստանի տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ․ Լարսը բաց է",
             "url": "https://armenpress.am/hy/article/1268757",
             "date": "2026-12-19T09:18:00.000Z",
@@ -4231,12 +4237,6 @@
             "url": "https://armenpress.am/hy/article/1268737",
             "date": "2026-12-18T14:20:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/1qHCQZKi27kFYaRJLRUFpVme4z9eAM9WCMWHVCPB.webp"
-          },
-          {
-            "title": "«Արմենպրես»-ը հայոց պետականության ձայնն է. Ստամբուլի հայկական «Ժամանակ» օրաթերթի գլխավոր խմբագրի շնորհավորանքը",
-            "url": "https://armenpress.am/hy/article/1268735",
-            "date": "2026-12-18T13:25:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/WMu129RVI4Qo3OLEsIdirlWXMgswPj9FIrkLpKGN.webp"
           }
         ]
       },
@@ -4309,6 +4309,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Իրանը հայտնել է Հորմուզի նեղուցի մոտ երկու լցանավերի պայթելու մասին",
+            "url": "https://armenpress.am/hy/article/1268758",
+            "date": "2026-12-19T09:32:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/IJTIYaWNcsIl4i1DSMnG7riGpHdPhKLnEk4JxhVZ.webp"
+          },
+          {
             "title": "Մերձմոսկվայում 30 երեխա տեղափոխող ավտոբուսը բախվել է բեռնատարին",
             "url": "https://armenpress.am/hy/article/1268743",
             "date": "2026-12-18T17:00:01.000Z",
@@ -4361,12 +4367,6 @@
             "url": "https://armenpress.am/hy/article/1268723",
             "date": "2026-12-18T12:32:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/OKkIc4arBvkMx59HodHG0tcZ5IrRarSj2mrucZ3Z.webp"
-          },
-          {
-            "title": "ԵՄ-ն Լեհաստանին 625 մլն եվրո է հատկացրել պաշտպանական կարիքների համար",
-            "url": "https://armenpress.am/hy/article/1268721",
-            "date": "2026-12-18T12:27:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/M56KjyRgnfNySkQMRgp4l1YFd8T5HJArugfS7zHL.webp"
           }
         ]
       },
@@ -4656,6 +4656,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "В Армении есть закрытые и непроходимые дороги. Ларс открыт",
+            "url": "https://armenpress.am/ru/article/1268757",
+            "date": "2026-12-19T09:36:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/14/ontCav1VEKN3QFd4S16IK8sRnsAyKIbFXDFVij4q.webp"
+          },
+          {
             "title": "Фонд ООН для реагирования на потери и ущерб выделил Армении грант в размере 6,4 млн долларов США",
             "url": "https://armenpress.am/ru/article/1268754",
             "date": "2026-12-19T09:13:00.000Z",
@@ -4708,12 +4714,6 @@
             "url": "https://armenpress.am/ru/article/1268724",
             "date": "2026-12-18T12:41:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/bRubjfX5sWqI4NTdPgDrgdNQBUJvf4oBnPq5cZKv.webp"
-          },
-          {
-            "title": "Продолжают поступать поздравления по случаю 108-й годовщины основания “Арменпресс”",
-            "url": "https://armenpress.am/ru/article/1268714",
-            "date": "2026-12-18T12:15:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/6R5SPcJmoHgxwBsvK1nPESDqXGDLILRQSjYiZKT3.webp"
           }
         ]
       },
@@ -4786,6 +4786,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Иран сообщает о взрывах двух танкеров вблизи Ормузского пролива",
+            "url": "https://armenpress.am/ru/article/1268758",
+            "date": "2026-12-19T09:48:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/IJTIYaWNcsIl4i1DSMnG7riGpHdPhKLnEk4JxhVZ.webp"
+          },
+          {
             "title": "Макрон созвал заседание Совета национальной безопасности перед массовыми акциями протеста",
             "url": "https://armenpress.am/ru/article/1268712",
             "date": "2026-12-18T12:07:00.000Z",
@@ -4838,12 +4844,6 @@
             "url": "https://armenpress.am/ru/article/1268674",
             "date": "2026-12-18T08:20:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/z8dNVCDnlDlDgi4yTGwaYxNJtqyhpYYLwhMODSS4.webp"
-          },
-          {
-            "title": "Айзенкот отметил важность военного сотрудничества с США для безопасности в регионе",
-            "url": "https://armenpress.am/ru/article/1268672",
-            "date": "2026-12-18T08:03:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/sLC4JigPIPo9G0lA8uhWrgWwniWS90zQ0MsSbYwh.webp"
           }
         ]
       },
@@ -9072,6 +9072,12 @@
         "label": "Economy",
         "articles": [
           {
+            "title": "Georgia to raise truck transit fees by 43%, Armenian freight company chief says",
+            "url": "https://civilnet.am/en/news/1016089",
+            "date": "2026-12-19T10:22:39.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/19/UQFMGMornpnLnnRN.webp"
+          },
+          {
             "title": "Two Central Asian countries to invest $350 mn each in ‘Trump Route’",
             "url": "https://civilnet.am/en/news/1016023",
             "date": "2026-12-16T17:05:00.000Z",
@@ -9124,12 +9130,6 @@
             "url": "https://civilnet.am/en/news/1015800",
             "date": "2026-12-05T15:05:00.000Z",
             "image": "https://civilnet.am/storage/media/26/12/04/TOg3cGs3Tggpbyoi.webp"
-          },
-          {
-            "title": "On Uncertain Tracks: Armenia's Russian Rail Concession and Its Transit Future",
-            "url": "https://civilnet.am/en/news/1015798",
-            "date": "2026-12-04T13:14:02.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/04/yR68CEb7vhcfeL32.webp"
           }
         ]
       },
@@ -11102,6 +11102,24 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "ԱՄՆ դատարանը Թրամփի վարչակազմին պարտավորեցրել է վերականգնել Կալիֆոռնիայի համալսարանի 1,2 մլրդ դոլարի դրամաշնորհները",
+            "url": "https://news.am/hy/news/1082350",
+            "date": "2026-12-19T10:23:00.000Z",
+            "image": "https://images.unsplash.com/photo-1593115057322-e94b77572f20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxfHwlRDElODElRDElODMlRDAlQjR8ZW58MHx8fHwxNzg4NTg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=1080"
+          },
+          {
+            "title": "Իսրայելի վարչապետը համաձայնել է զորքերը դուրս բերել Լիբանանից «Հեզբոլլահի» զինաթափման դիմաց․ ԶԼՄ",
+            "url": "https://news.am/hy/news/1082349",
+            "date": "2026-12-19T10:08:00.000Z",
+            "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp"
+          },
+          {
+            "title": "Սպիտակ տունը չի բացառում, որ Կուբայի պարագայում կարող է կրկնվել Մադուրոյի ձերբակալման սցենարը",
+            "url": "https://news.am/hy/news/1082345",
+            "date": "2026-12-19T09:37:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/z0QLl61yncowzMrZ.webp"
+          },
+          {
             "title": "Պենտագոնն առաջարկել է ռազմական քոլեջներին ուսումնասիրել Թրամփի քննադատների գործողությունները․ ԶԼՄ",
             "url": "https://news.am/hy/news/1082340",
             "date": "2026-12-19T09:07:00.000Z",
@@ -11142,24 +11160,6 @@
             "url": "https://news.am/hy/news/1082319",
             "date": "2026-12-19T06:34:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/3Z1SDmG4SpiZOvPZ.webp"
-          },
-          {
-            "title": "Թրամփն առաջ է մղում Իսրայելին շուրջ 7 մլրդ դոլարի զենքի մատակարարման ծրագիրը․ NYT",
-            "url": "https://news.am/hy/news/1082318",
-            "date": "2026-12-19T06:19:00.000Z",
-            "image": "https://news.am/storage/media/26/12/04/lQugTbZcdBq0B7dz.webp"
-          },
-          {
-            "title": "Գերմանիայի չորս կուսակցությունները նախագահի պաշտոնում պաշտոնապես առաջադրել են Իլզե Այգների թեկնածությունը",
-            "url": "https://news.am/hy/news/1082315",
-            "date": "2026-12-19T05:48:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/jjHg4lUbiEUF00gl.webp"
-          },
-          {
-            "title": "CEPA. Հայաստանը ձգտում է Ռուսաստանի հետ քաղաքակիրթ բաժանման",
-            "url": "https://news.am/hy/news/1082314",
-            "date": "2026-12-19T05:33:00.000Z",
-            "image": "https://news.am/storage/media/26/06/12/eXEg4NhBsTX3KSXN.webp"
           }
         ]
       },
@@ -11498,6 +11498,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Ստեղծվել է միկրոասեղներով խելացի սպեղանի, որը վերքի վարակի վերացումից հետո փոխում է գույնը",
+            "url": "https://med.news.am/hy/news/43412",
+            "date": "2026-12-19T08:46:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/18/wz3aexh1w4HKkKYT.webp"
+          },
+          {
             "title": "Արյան մեջ շաքարի բարձր մակարդակը կարող է խանգարել ատամների հյուսվածքների ապաքինմանը. հետազոտություն",
             "url": "https://med.news.am/hy/news/43410",
             "date": "2026-12-19T04:07:00.000Z",
@@ -11550,12 +11556,6 @@
             "url": "https://med.news.am/hy/news/43403",
             "date": "2026-12-18T04:39:00.000Z",
             "image": "https://med.news.am/static/news/b/2019/02/21113.jpg"
-          },
-          {
-            "title": "Կանադայում մահվան յուրաքանչյուր վեցերորդ դեպքը կապված է նյարդաբանական հիվանդությունների հետ. Neurology",
-            "url": "https://med.news.am/hy/news/43402",
-            "date": "2026-12-17T18:51:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/10/42215.jpg"
           }
         ]
       },
@@ -11563,6 +11563,18 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Հրդեհ ավազի հանքի մոտակայքում. հրշեջ-փրկարարները կանխել են հրդեհի տարածումը դեպի արտադրական և բնակելի տարածքներ",
+            "url": "https://news.am/hy/news/1082368",
+            "date": "2026-12-19T10:25:38.000Z",
+            "image": "https://news.am/storage/media/26/12/19/pgckcNrXX6slNUPJ.webp"
+          },
+          {
+            "title": "Հորմուզի նեղուցում հզոր պայթյուններից հետո երկու լցանավ է բռնկվել․ Իրանի ԻՀՊԿ",
+            "url": "https://news.am/hy/news/1082359",
+            "date": "2026-12-19T09:23:43.000Z",
+            "image": "https://news.am/storage/media/26/11/14/wlxh0RoKXjZ8oUSL.webp"
+          },
           {
             "title": "Ջրատարի վթարի հետևանքով Բրուքլինում գետնի մեջ մեծ փոս է առաջացել․ տարհանվել է 30 մարդ",
             "url": "https://news.am/hy/news/1082344",
@@ -11610,18 +11622,6 @@
             "url": "https://news.am/hy/news/1082222",
             "date": "2026-12-18T13:10:00.000Z",
             "image": "https://news.am/storage/media/26/12/18/gOhVPh7fO279lJgY.webp"
-          },
-          {
-            "title": "Կոսովոյի մայրաքաղաքում նախկին վարչապետ Հարադինայի ձերբակալությունից հետո տեղի ունեցած բախումների հետևանքով տուժել է 18 մարդ",
-            "url": "https://news.am/hy/news/1082206",
-            "date": "2026-12-18T12:16:36.000Z",
-            "image": "https://news.am/storage/media/26/12/18/dT84xiqqrCTl80Vy.webp"
-          },
-          {
-            "title": "Բացահայտվել են ստվերային շրջանառվող ծխախոտային արտադրանքների և ալկոհոլային խմիչքների դեպքեր. ՊԵԿ (վիդեո)",
-            "url": "https://news.am/hy/news/1082193",
-            "date": "2026-12-18T11:25:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/Q101cBTj9DxF3YZx.webp"
           }
         ]
       },
@@ -11764,6 +11764,24 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Суд США обязал администрацию Трампа восстановить гранты Калифорнийскому университету на $1,2 млрд",
+            "url": "https://news.am/ru/news/1082350",
+            "date": "2026-12-19T10:23:00.000Z",
+            "image": "https://images.unsplash.com/photo-1593115057322-e94b77572f20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxfHwlRDElODElRDElODMlRDAlQjR8ZW58MHx8fHwxNzg4NTg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=1080"
+          },
+          {
+            "title": "СМИ: Премьер Израиля согласился вывести войска из Ливана в обмен на разоружение «Хезболлы»",
+            "url": "https://news.am/ru/news/1082349",
+            "date": "2026-12-19T10:08:00.000Z",
+            "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp"
+          },
+          {
+            "title": "В Белом доме допустили операцию против Кубы по сценарию захвата Мадуро",
+            "url": "https://news.am/ru/news/1082345",
+            "date": "2026-12-19T09:37:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/z0QLl61yncowzMrZ.webp"
+          },
+          {
             "title": "СМИ: Пентагон предложил военным колледжам изучать критиков Трампа",
             "url": "https://news.am/ru/news/1082340",
             "date": "2026-12-19T09:07:00.000Z",
@@ -11804,24 +11822,6 @@
             "url": "https://news.am/ru/news/1082319",
             "date": "2026-12-19T06:34:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/3Z1SDmG4SpiZOvPZ.webp"
-          },
-          {
-            "title": "NYT: Трамп продвигает поставки Израилю оружия почти на $7 млрд вопреки возражениям демократов",
-            "url": "https://news.am/ru/news/1082318",
-            "date": "2026-12-19T06:19:00.000Z",
-            "image": "https://news.am/storage/media/26/12/04/lQugTbZcdBq0B7dz.webp"
-          },
-          {
-            "title": "Четыре партии Германии официально выдвинули Ильзе Айгнер на пост президента",
-            "url": "https://news.am/ru/news/1082315",
-            "date": "2026-12-19T05:48:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/jjHg4lUbiEUF00gl.webp"
-          },
-          {
-            "title": "СЕРА: Армения добивается цивилизованного развода с Россией",
-            "url": "https://news.am/ru/news/1082314",
-            "date": "2026-12-19T05:33:00.000Z",
-            "image": "https://news.am/storage/media/26/06/12/eXEg4NhBsTX3KSXN.webp"
           }
         ]
       },
