@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:23:58.840Z",
+  "generatedAt": "2026-12-19T08:24:02.431Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -331,17 +331,17 @@
           "rubric": "culture"
         },
         {
-          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
-          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
-          "rubric": "monde"
-        },
-        {
           "title": "Cinq films français pour changer notre regard sur la biodiversité",
           "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
+          "rubric": "monde"
+        },
+        {
+          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
+          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
           "rubric": "monde"
         }
       ]
@@ -439,16 +439,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
-          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
-          "date": "2026-11-12T06:46:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
-        },
-        {
           "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
           "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
           "date": "2026-11-12T07:03:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
+        },
+        {
+          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
+          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
+          "date": "2026-11-12T06:46:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Սպասվում է առանց տեղումների եղանակ․ օդի ջերմաստիճանը կնվազի",
+            "url": "https://hy.armradio.am/archives/777940",
+            "date": "2026-12-19T07:36:45.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/938056930_29922934430665599_5989777352821177346_n-768x628.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Փրկարարներն արգելափակումից դուրս են բերել 64 տրանսպորտային միջոց և օգնություն ցուցաբերել 97 քաղաքացու",
             "url": "https://hy.armradio.am/archives/777937",
             "date": "2026-12-19T07:03:17.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/777856",
             "date": "2026-12-18T14:45:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/4G3A9411-768x512.webp",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Ավելի քան 33 հազար թույլտվություն՝ 6 տարում․ ո՞վ և ինչպե՞ս է ձեռք բերում օրինական զենք",
-            "url": "https://hy.armradio.am/archives/777813",
-            "date": "2026-12-18T14:25:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/e1660558508197-768x572.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Եվրոպացի դիվանագետները Զելենսկուն հորդորում են զսպվածություն ցուցաբերել Թրամփի հասցեին արվող հայտարարություններում․ Telegraph",
+            "url": "https://hy.armradio.am/archives/777943",
+            "date": "2026-12-19T08:17:23.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/2ed4f2e3f2eadb78deeefdc64efcf3151727448891extralarge-768x363.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Բրիտանիայի վարչապետը մտադիր է Լորդերի պալատը փոխարինել ընտրովի Սենատով",
             "url": "https://hy.armradio.am/archives/777911",
             "date": "2026-12-18T18:59:33.000Z",
@@ -1435,13 +1442,6 @@
             "url": "https://hy.armradio.am/archives/777711",
             "date": "2026-12-18T04:12:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/BymNsgxYhaU-768x511.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Էփշտեյնի գործով Թրամփի վետոն հաղթահարեց նաեւ Սենատը",
-            "url": "https://hy.armradio.am/archives/777709",
-            "date": "2026-12-18T04:00:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2013/09/senate.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -3147,6 +3147,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Pour une Kaluga prospère : Rubinyan",
+          "url": "https://armenieinfo.tv/pour-une-kaluga-prospere-rubinyan/",
+          "date": "2026-12-19T07:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797481950-2122.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "L’opposition arménienne signe une déclaration promettant de ne pas voter pour le référendum constitutionnel",
           "url": "https://armenieinfo.tv/lopposition-armenienne-signe-une-declaration-promettant-de-ne-pas-voter-pour-le-referendum-constitutionnel/",
           "date": "2026-12-18T19:30:00.000Z",
@@ -3207,13 +3214,6 @@
           "url": "https://armenieinfo.tv/disparition-de-vahram-atanessian-figure-politique-et-intellectuelle-de-lartsakh/",
           "date": "2026-12-17T20:30:21.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visual-atanessian-disparition.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Le Premier ministre Pachinian salue la reconnaissance par la Turquie des frontières de l’Arménie",
-          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-salue-la-reconnaissance-par-la-turquie-des-frontieres-de-larmenie/",
-          "date": "2026-12-17T19:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797512560-2981.jpg",
           "rubric": "politique"
         }
       ]
@@ -3781,13 +3781,13 @@
           {
             "title": "NYMEX: Precious Metals Prices - 18-12-26",
             "url": "https://armenpress.am/en/article/1268748",
-            "date": "2026-12-19T07:18:00.000Z",
+            "date": "2026-12-19T07:10:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/11/28/c7KGzq8pCQ9Ifbtqy8Ni1zUrb9ozNqxOhCyameq1.webp"
           },
           {
             "title": "Oil Prices - 18-12-26",
             "url": "https://armenpress.am/en/article/1268747",
-            "date": "2026-12-19T07:16:00.000Z",
+            "date": "2026-12-19T07:05:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/07/08/nZl1l7uRbHdyjjQxS7UQKgA93TjDZdD097Kr6krS.webp"
           },
           {
@@ -4179,6 +4179,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Երևանում քրեական ենթամշակույթ կրող խմբավորման մասնակիցներ են ձերբակալվել",
+            "url": "https://armenpress.am/hy/article/1268753",
+            "date": "2026-12-19T08:15:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/mJw9aGYPddiJvvpkU8ED5FBEUVMQAwWJWm2HhosU.webp"
+          },
+          {
+            "title": "Հայաստանն ու Վրաստանը քննարկել են հանցավոր ճանապարհով ձեռք բերված ակտիվների հայտնաբերման, վերադարձի և բռնագանձման ուղղություններով համագործակցության հնարավորությունը",
+            "url": "https://armenpress.am/hy/article/1268752",
+            "date": "2026-12-19T07:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/e3OOGM5F38Ed0rzMXcoddjMQPfKTdZlERwjLarok.webp"
+          },
+          {
+            "title": "Փրկարարներն արգելափակումից դուրս են բերել 64 տրանսպորտային միջոց և օգնություն ցուցաբերել 97 քաղաքացու",
+            "url": "https://armenpress.am/hy/article/1268751",
+            "date": "2026-12-19T07:30:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/9ZY2NXNTQiI37SIFt6aoRzWVi1mTS39PxO4eAU3q.webp"
+          },
+          {
             "title": "Տիգրան Մկրտչյանը հանդիպումներ է ունեցել Ալբանիանի խորհդարանի փոխխոսնակի և նախկին ԱԳ նախարարի հետ",
             "url": "https://armenpress.am/hy/article/1268746",
             "date": "2026-12-18T18:07:00.000Z",
@@ -4219,24 +4237,6 @@
             "url": "https://armenpress.am/hy/article/1268732",
             "date": "2026-12-18T13:16:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/eT5ZanjifJ1ZiFtBhJygaFcHPLkWXYxeVJeZsxCp.webp"
-          },
-          {
-            "title": "«Մեհր» մեդիա խմբի գործադիր տնօրենը շնորհավորել է «Արմենպրես»-ին հիմնադրման 108-ամյակի առթիվ",
-            "url": "https://armenpress.am/hy/article/1268729",
-            "date": "2026-12-18T12:58:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/pHZbPPmgQZlRH04FWZD3Cyg2zvjzSszFysm3ZgzZ.webp"
-          },
-          {
-            "title": "ՀՀ վարչապետի գլխավորությամբ կայացել է Հանրային ներդրումային կոմիտեի նիստ",
-            "url": "https://armenpress.am/hy/article/1268724",
-            "date": "2026-12-18T12:34:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/bRubjfX5sWqI4NTdPgDrgdNQBUJvf4oBnPq5cZKv.webp"
-          },
-          {
-            "title": "Լրավճար՝ աշխատանքի արդյունավետության հիման վրա. ԱԺ հանձնաժողովը հավանություն է տվել առաջարկվող օրինագծին",
-            "url": "https://armenpress.am/hy/article/1268722",
-            "date": "2026-12-18T12:31:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/Ln3rNRxCPkNfm1Bjn9f8kQXHTLfsmr9jMeHZmttW.webp"
           }
         ]
       },
@@ -4258,7 +4258,7 @@
           {
             "title": "NYMEX. Թանկարժեք մետաղների գներ - 18/12/26",
             "url": "https://armenpress.am/hy/article/1268748",
-            "date": "2026-12-19T07:18:38.000Z",
+            "date": "2026-12-19T07:10:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/11/28/c7KGzq8pCQ9Ifbtqy8Ni1zUrb9ozNqxOhCyameq1.webp"
           },
           {
@@ -4656,6 +4656,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Спасатели высвободили из заторов 64 автомобиля и оказали помощь 97 гражданам",
+            "url": "https://armenpress.am/ru/article/1268751",
+            "date": "2026-12-19T07:51:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/9ZY2NXNTQiI37SIFt6aoRzWVi1mTS39PxO4eAU3q.webp"
+          },
+          {
             "title": "Глава МИД Армении Арарат Мирзоян поздравил «Арменпресс» со 108-летием со дня основания",
             "url": "https://armenpress.am/ru/article/1268745",
             "date": "2026-12-18T17:47:00.000Z",
@@ -4708,12 +4714,6 @@
             "url": "https://armenpress.am/ru/article/1268707",
             "date": "2026-12-18T11:42:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/co2aUxCZCLpe06rd1sHXHXfMw6TLJjt1EWOyTgdB.webp"
-          },
-          {
-            "title": "Юрий Костанян признан лучшим актером на международном театральном фестивале",
-            "url": "https://armenpress.am/ru/article/1268702",
-            "date": "2026-12-18T11:19:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/tASyjpVI8WoESCodDLvLWFIgJPQAQcvBcoZ6VGzD.webp"
           }
         ]
       },
@@ -4735,13 +4735,13 @@
           {
             "title": "Цены на драгоценные металлы - 18-12-26",
             "url": "https://armenpress.am/ru/article/1268748",
-            "date": "2026-12-19T07:18:00.000Z",
+            "date": "2026-12-19T07:10:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/11/28/c7KGzq8pCQ9Ifbtqy8Ni1zUrb9ozNqxOhCyameq1.webp"
           },
           {
             "title": "Цены на нефть - 18-12-26",
             "url": "https://armenpress.am/ru/article/1268747",
-            "date": "2026-12-19T07:16:00.000Z",
+            "date": "2026-12-19T07:05:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/07/08/nZl1l7uRbHdyjjQxS7UQKgA93TjDZdD097Kr6krS.webp"
           },
           {
@@ -11102,6 +11102,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Պառակտում «Բարոյական արժեքներ» կուսակցությունում",
+            "url": "https://news.am/hy/news/1082347",
+            "date": "2026-12-19T08:15:52.000Z",
+            "image": "https://news.am/storage/media/26/12/19/MbTrGQ7VKaf9O6VQ.webp"
+          },
+          {
+            "title": "Ալիևի հատուկ ներկայացուցիչը ՄԱԿ-ի գլխավոր քարտուղարի տեղակալի օգնականի հետ քննարկել է TRIPP-ը և Հայաստանի հետ խաղաղության հարցը",
+            "url": "https://news.am/hy/news/1082342",
+            "date": "2026-12-19T07:39:49.000Z",
+            "image": "https://news.am/storage/media/26/12/19/TNylmU57z4Rk3lNh.webp"
+          },
+          {
             "title": "Թրամփի վարչակազմը թույլատրել է սկսել հազարավոր սոմալիցիների արտաքսումը",
             "url": "https://news.am/hy/news/1082323",
             "date": "2026-12-19T07:20:00.000Z",
@@ -11148,18 +11160,6 @@
             "url": "https://news.am/hy/news/1082312",
             "date": "2026-12-19T04:58:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/LGon4QVkjlJW4GYv.webp"
-          },
-          {
-            "title": "«Հրապարակ»․ Ով է գործուղել կառավարություն",
-            "url": "https://news.am/hy/news/1082308",
-            "date": "2026-12-19T04:48:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/aIYJKz8SormnpwxW.webp"
-          },
-          {
-            "title": "ԵՄ-ն արգելել է Շենգենյան վիզաների տրամադրումը մարտական գործողությունների ռուսաստանցի մասնակիցներին",
-            "url": "https://news.am/hy/news/1082309",
-            "date": "2026-12-19T04:47:00.000Z",
-            "image": "https://news.am/storage/media/26/11/09/6vzCh3RAqFdLRVAw.webp"
           }
         ]
       },
@@ -11564,6 +11564,18 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Գերմանիայում արագընթաց գնացքի և ավտոմեքենայի բախման հետևանքով երկու մարդ է զոհվել",
+            "url": "https://news.am/hy/news/1082334",
+            "date": "2026-12-19T08:21:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/dRJDLUCwRpst0Xbd.webp"
+          },
+          {
+            "title": "Լոս Անջելեսի օդանավակայանում ռադարի խափանման պատճառով ժամանակավորապես սահմանափակվել են թռիչքները",
+            "url": "https://news.am/hy/news/1082327",
+            "date": "2026-12-19T07:35:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/wL7tOc398879JZkx.webp"
+          },
+          {
             "title": "ԵՄ-ն Սերբիային 60 միլիոն եվրո կհատկացնի գործարանում 14 մարդու կյանք խլած պայթյուններից հետո",
             "url": "https://news.am/hy/news/1082242",
             "date": "2026-12-18T19:00:00.000Z",
@@ -11610,18 +11622,6 @@
             "url": "https://news.am/hy/news/1082103",
             "date": "2026-12-18T05:19:00.000Z",
             "image": "https://news.am/storage/media/26/12/18/kTzcLWQO2kIbvQX4.webp"
-          },
-          {
-            "title": "ԱՄՆ զինված ուժերը հայտնել են Կարիբյան ծովում թմրանյութեր տեղափոխող նավին հարված հասցնելու մասին",
-            "url": "https://news.am/hy/news/1082093",
-            "date": "2026-12-18T04:07:42.000Z",
-            "image": "https://news.am/storage/media/26/12/18/vULZGBo0EkZElIdm.webp"
-          },
-          {
-            "title": "ԱՄՆ պետքարտուղարությունը հնարավոր կիբերհարձակումից հետո անջատել է համակարգերի մի մասը. Reuters",
-            "url": "https://news.am/hy/news/1082077",
-            "date": "2026-12-17T19:54:00.000Z",
-            "image": "https://news.am/storage/media/26/07/13/RZe8ApXfodHChNXs.webp"
           }
         ]
       },
@@ -11764,6 +11764,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Спецпредставитель Алиева обсудил с помощником замгенсека ООН TRIPP и мир с Арменией",
+            "url": "https://news.am/ru/news/1082342",
+            "date": "2026-12-19T07:39:49.000Z",
+            "image": "https://news.am/storage/media/26/12/19/TNylmU57z4Rk3lNh.webp"
+          },
+          {
             "title": "Администрация Трампа разрешила начать депортацию тысяч сомалийцев",
             "url": "https://news.am/ru/news/1082323",
             "date": "2026-12-19T07:20:00.000Z",
@@ -11816,12 +11822,6 @@
             "url": "https://news.am/ru/news/1082308",
             "date": "2026-12-19T04:48:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/aIYJKz8SormnpwxW.webp"
-          },
-          {
-            "title": "ЕС запретил выдавать шенгенские визы российским участникам боевых действий",
-            "url": "https://news.am/ru/news/1082309",
-            "date": "2026-12-19T04:47:00.000Z",
-            "image": "https://news.am/storage/media/26/11/09/6vzCh3RAqFdLRVAw.webp"
           }
         ]
       },
@@ -11962,6 +11962,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Азербайджан и Россия подписали план сотрудничества на 2027–2029 годы: на переговорах обсудили обмеление Каспия",
+            "url": "https://news.am/ru/news/1082346",
+            "date": "2026-12-19T08:14:54.000Z",
+            "image": "https://news.am/storage/media/26/10/23/ujOPYj6KXK8gXb6b.webp"
+          },
+          {
             "title": "Отъезд сирийцев на родину грозит Турции нехваткой рабочих рук",
             "url": "https://news.am/ru/news/1082320",
             "date": "2026-12-19T06:49:00.000Z",
@@ -12014,12 +12020,6 @@
             "url": "https://news.am/ru/news/1082248",
             "date": "2026-12-18T16:34:00.000Z",
             "image": "https://news.am/storage/media/26/09/11/CI17cpNePMyi4js3.webp"
-          },
-          {
-            "title": "Алиев обсудил с Оверчуком транспортно-логистические вопросы",
-            "url": "https://news.am/ru/news/1082276",
-            "date": "2026-12-18T16:19:59.000Z",
-            "image": "https://news.am/storage/media/26/12/18/z9DwWsv3osn0yWt2.webp"
           }
         ]
       },
@@ -12226,6 +12226,18 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "В Германии два человека погибли при столкновении скоростного поезда с автомобилем",
+            "url": "https://news.am/ru/news/1082334",
+            "date": "2026-12-19T08:21:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/dRJDLUCwRpst0Xbd.webp"
+          },
+          {
+            "title": "В аэропорту Лос-Анджелеса ограничивали полёты из-за сбоя радара",
+            "url": "https://news.am/ru/news/1082327",
+            "date": "2026-12-19T07:35:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/wL7tOc398879JZkx.webp"
+          },
+          {
             "title": "ЕС выделит Сербии 60 млн евро после взрывов на заводе, унёсших жизни 14 человек",
             "url": "https://news.am/ru/news/1082242",
             "date": "2026-12-18T19:00:00.000Z",
@@ -12272,18 +12284,6 @@
             "url": "https://news.am/ru/news/1082103",
             "date": "2026-12-18T05:19:00.000Z",
             "image": "https://news.am/storage/media/26/12/18/kTzcLWQO2kIbvQX4.webp"
-          },
-          {
-            "title": "ВС США сообщили об ударе по судну с наркотиками в Карибском море",
-            "url": "https://news.am/ru/news/1082093",
-            "date": "2026-12-18T04:07:42.000Z",
-            "image": "https://news.am/storage/media/26/12/18/vULZGBo0EkZElIdm.webp"
-          },
-          {
-            "title": "Reuters: Госдеп США отключил часть систем после потенциальной кибератаки",
-            "url": "https://news.am/ru/news/1082077",
-            "date": "2026-12-17T19:54:00.000Z",
-            "image": "https://news.am/storage/media/26/07/13/RZe8ApXfodHChNXs.webp"
           }
         ]
       },
