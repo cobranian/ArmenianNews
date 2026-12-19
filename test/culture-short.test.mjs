@@ -9,7 +9,7 @@ import assert from 'node:assert/strict'
 import { readFile, readdir } from 'node:fs/promises'
 import {
   SHORT_MAX_TEXT, SHORT_MAX_SPOKEN, SPOKEN_SINCE, spokenRequired, needSpoken,TRACK_IDS, HASHTAG, shortHash, validateShort, parseShortJson,
-  shortReference, shortReferenceOf, frShortAtPublish,
+  shortReference, shortReferenceOf, frShortAtPublish, QUESTION_MAX, QUESTION_FALLBACK, shortQuestion,
 } from '../scripts/lib/culture-short.mjs'
 
 const CULTURE = new URL('../src/data/culture/', import.meta.url)
@@ -247,4 +247,41 @@ test('frShortAtPublish : un article daté de SPOKEN_SINCE exige le spoken du Sho
   const raw = JSON.stringify(short())
   assert.deepEqual(frShortAtPublish({ raw, reference: ref, frDate: '2026-10-17' }).problems, [])
   assert.match(frShortAtPublish({ raw, reference: ref, frDate: SPOKEN_SINCE }).problems.join(), /spoken manquant/)
+})
+
+test('shortQuestion : la question du Short, sinon la fixe de la langue', () => {
+  assert.equal(QUESTION_MAX, 150)
+  assert.equal(shortQuestion({ ytQuestion: ' Quel chant ? ' }, 'fr'), 'Quel chant ?')
+  for (const v of [undefined, null, {}, { ytQuestion: '' }, { ytQuestion: '   ' }]) assert.equal(shortQuestion(v, 'hy'), QUESTION_FALLBACK.hy)
+  assert.deepEqual(Object.keys(QUESTION_FALLBACK).sort(), Object.keys(HASHTAG).sort())
+  assert.equal(QUESTION_FALLBACK.fr, 'Connaissiez-vous cette histoire ? Dites-le-nous en commentaire.')
+  assert.equal(QUESTION_FALLBACK.hy, 'Գիտեի՞ք այս պատմությունը։ Գրեք մեկնաբանություններում։')
+})
+
+// Valeur calculée AVANT l'ajout de ytQuestion : sans elle, toute traduction
+// existante serait déclarée périmée.
+const HASH_AVANT = '346fbe49ae7a9e6714503c78b1e1df32830094a178903f8ba624eb275642544a'
+test('shortHash : inchangé sans ytQuestion, différent avec', () => {
+  const s = short()
+  assert.equal(shortHash({ ...s }), shortHash(s))
+  assert.equal(shortHash(s), HASH_AVANT)
+  assert.equal(shortHash({ ...s, ytQuestion: '  ' }), HASH_AVANT)
+  assert.notEqual(shortHash({ ...s, ytQuestion: 'Et vous ?' }), shortHash(s))
+})
+
+test('shortHash : les vrais fichiers Komitas gardent leur empreinte', async () => {
+  const fr = JSON.parse(await read('komitas', 'short.fr.json'))
+  for (const lang of ['de', 'en', 'es', 'hy', 'it', 'ru']) {
+    const t = JSON.parse(await read('komitas', `short.${lang}.json`))
+    assert.equal(t.sourceHash, shortHash(fr), lang)
+  }
+})
+
+test('validateShort : ytQuestion facultatif, contrôlé s’il est là', () => {
+  assert.deepEqual(check(short()), [])
+  assert.deepEqual(check(short({ ytQuestion: 'Et vous, quel chant ?' })), [])
+  assert.match(check(short({ ytQuestion: 'x'.repeat(151) })).join(), /ytQuestion de 151 caractères/)
+  assert.match(check(short({ ytQuestion: 'Voir www.x.ch ?' })).join(), /URL interdite/)
+  assert.match(check(short({ ytQuestion: 'Et en 1234 ?' })).join(), /nombres absents.*1234/)
+  assert.match(check(short({ ytQuestion: 42 })).join(), /ytQuestion doit être un texte/)
 })

@@ -1,6 +1,7 @@
 // Le texte d'un Short, rangé à côté de son article :
 // src/data/culture/<slug>/short.<lang>.json =
 //   { facts: [{ eyebrow, title, text, big, spoken? }] × 7, outroTitle, ytTitle, ytLead,
+//     ytQuestion? (facultative : la question posée en tête de description),
 //     music (fr seul), sourceHash (hors fr : shortHash du short fr), model? }
 //
 // Module pur : aucun accès disque ni réseau. Le rendu (video/scripts/sync.mjs)
@@ -38,6 +39,21 @@ export const YT_TITLE_MAX = 100
 export const TRACK_IDS = ['mazia', 'sergo', 'otar', 'atlas', 'medina', 'echoes', 'whispers', 'folk', 'elegy']
 // Repris de video/scripts/describe.mjs (title = `${ytTitle} ${HASH[lang]}`).
 export const HASHTAG = { fr: '#Arménie', en: '#Armenia', hy: '#Հայաստան', ru: '#Армения', de: '#Armenien', it: '#Armenia', es: '#Armenia' }
+// La question qui ouvre la description YouTube : celle du Short (ytQuestion,
+// facultative), sinon la fixe de la langue. Pas de « ? » exigé : l'arménien
+// met ՞ dans le mot.
+export const QUESTION_MAX = 150
+export const QUESTION_FALLBACK = {
+  fr: 'Connaissiez-vous cette histoire ? Dites-le-nous en commentaire.',
+  en: 'Did you know this story? Tell us in the comments.',
+  de: 'Kannten Sie diese Geschichte? Schreiben Sie es uns in die Kommentare.',
+  it: 'Conoscevi questa storia? Raccontacelo nei commenti.',
+  es: '¿Conocías esta historia? Cuéntanoslo en los comentarios.',
+  ru: 'Вы знали эту историю? Напишите нам в комментариях.',
+  hy: 'Գիտեի՞ք այս պատմությունը։ Գրեք մեկնաբանություններում։',
+}
+export const shortQuestion = (short, lang) =>
+  typeof short?.ytQuestion === 'string' && short.ytQuestion.trim() !== '' ? short.ytQuestion.trim() : QUESTION_FALLBACK[lang]
 
 const FACT_KEYS = ['eyebrow', 'title', 'text', 'big', 'spoken']
 const STRING_FIELDS = ['outroTitle', 'ytTitle', 'ytLead']
@@ -54,6 +70,9 @@ export function shortHash(shortFr) {
     ytTitle: s.ytTitle,
     ytLead: s.ytLead,
     music: s.music,
+    // Seulement s'il est là : un Short sans question garde l'empreinte
+    // d'avant, et ses traductions ne sont pas déclarées périmées.
+    ...(isText(s.ytQuestion) ? { ytQuestion: s.ytQuestion } : {}),
   }
   return createHash('sha256').update(JSON.stringify(canon)).digest('hex')
 }
@@ -99,6 +118,13 @@ export function validateShort(short, { lang, articleText, requireSpoken = false 
 
   for (const k of STRING_FIELDS) if (!isText(short[k])) errors.push(`${k} manquant`)
 
+  // ytQuestion : facultative ; absente ou vide = rien à dire.
+  const q = short.ytQuestion
+  if (q !== undefined && q !== null) {
+    if (typeof q !== 'string') errors.push('ytQuestion doit être un texte')
+    else if (q.length > QUESTION_MAX) errors.push(`ytQuestion de ${q.length} caractères (max ${QUESTION_MAX})`)
+  }
+
   const tag = HASHTAG[lang]
   if (!tag) errors.push(`langue inconnue : ${lang}`)
   else if (isText(short.ytTitle)) {
@@ -116,6 +142,7 @@ export function validateShort(short, { lang, articleText, requireSpoken = false 
     ...(Array.isArray(facts) ? facts : []).flatMap((f) => (f && typeof f === 'object' ? [f.eyebrow, f.title, f.text, f.spoken] : [])),
     short.ytTitle,
     short.ytLead,
+    short.ytQuestion,
   ]
   const missing = [...new Set(texts.flatMap(numbersOf))].filter((d) => !known.has(d))
   if (missing.length) errors.push(`nombres absents de l’article : ${missing.join(', ')}`)
