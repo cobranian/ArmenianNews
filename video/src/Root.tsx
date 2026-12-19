@@ -4,6 +4,8 @@ import { FPS, GarniShort, garniDuration } from "./garni/GarniShort";
 import { Banner } from "./channel/Banner";
 import { SHORTS } from "./shorts/all";
 import { ShortVideo, shortDuration } from "./shorts/ShortVideo";
+import { ActuVideo, actuDuration } from "./actu/ActuVideo";
+import { VoiceCheck, voiceCheckDuration } from "./actu/VoiceCheck";
 
 // Shorts : 1080×1920, 30 i/s. Une composition par langue — le .ch publie en
 // français, allemand et italien, le .org en anglais, arménien, russe et espagnol.
@@ -62,6 +64,14 @@ export const RemotionRoot: React.FC = () => (
           />
         )),
       )}
+    </Folder>
+    {/* ESSAI « L'actualité en vidéo » (jetable). */}
+    <Folder name="Actu">
+      <Composition id="ActuIllustre" component={ActuVideo} defaultProps={{ variant: "illustre" as const }} durationInFrames={actuDuration()} fps={FPS} width={1080} height={1920} />
+      <Composition id="ActuPresentatrice" component={ActuVideo} defaultProps={{ variant: "presentateur" as const }} durationInFrames={actuDuration()} fps={FPS} width={1080} height={1920} />
+      <Composition id="VoixHy" component={VoiceCheck} defaultProps={{ lang: "hy" as const, mode: "phrase" as const }} durationInFrames={voiceCheckDuration("hy")} fps={FPS} width={1080} height={1920} />
+      <Composition id="VoixRu" component={VoiceCheck} defaultProps={{ lang: "ru" as const, mode: "mot" as const }} durationInFrames={voiceCheckDuration("ru")} fps={FPS} width={1080} height={1920} />
+      <Composition id="ActuReel" component={ActuVideo} defaultProps={{ variant: "reel" as const }} durationInFrames={actuDuration()} fps={FPS} width={1080} height={1920} />
     </Folder>
     <Folder name="Chaine">
       <Still

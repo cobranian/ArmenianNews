@@ -1,0 +1,9 @@
+SELECT ?item ?hy ?fr ?en ?coord ?prov ?provLabel ?img WHERE {
+  VALUES ?hy { "Սևան"@hy "Նոյեմբերյան"@hy "Սպիտակ"@hy "Կապան"@hy "Աշոցք"@hy "Ամասիա"@hy "Աշտարակ"@hy "Ապարան"@hy "Բաղրամյան"@hy "Մեծամոր"@hy "Արևուտ"@hy "Մեծաձոր"@hy }
+  ?item rdfs:label ?hy ; wdt:P17 wd:Q399 ; wdt:P625 ?coord .
+  OPTIONAL { ?item wdt:P131 ?prov . }
+  OPTIONAL { ?item wdt:P18 ?img . }
+  OPTIONAL { ?item rdfs:label ?fr FILTER(lang(?fr)="fr") }
+  OPTIONAL { ?item rdfs:label ?en FILTER(lang(?en)="en") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
