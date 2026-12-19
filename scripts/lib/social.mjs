@@ -526,7 +526,7 @@ export function compose(platform, item) {
     case 'facebook':
       if (reel) {
         const tail = [credit(item, s), item.video.music].filter(Boolean).join('\n')
-        return { videoUrl: item.video.url, description: [head, reel ? item.question : null, item.url, tail].filter(Boolean).join('\n\n') }
+        return { videoUrl: item.video.url, description: [head, item.question, item.url, tail].filter(Boolean).join('\n\n') }
       }
       return { message: head, link: item.url }
     case 'linkedin':

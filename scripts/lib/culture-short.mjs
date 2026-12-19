@@ -122,6 +122,7 @@ export function validateShort(short, { lang, articleText, requireSpoken = false 
   const q = short.ytQuestion
   if (q !== undefined && q !== null) {
     if (typeof q !== 'string') errors.push('ytQuestion doit être un texte')
+    else if (/[\r\n]/.test(q)) errors.push('ytQuestion : une seule ligne')
     else if (q.length > QUESTION_MAX) errors.push(`ytQuestion de ${q.length} caractères (max ${QUESTION_MAX})`)
   }
 

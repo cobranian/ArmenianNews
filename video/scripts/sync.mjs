@@ -35,11 +35,12 @@ const slugs = (await readdir(culture, { withFileTypes: true }))
 
 // Un fait par ligne, comme les fichiers écrits à la main avant la migration :
 // le diff d'un texte reste lisible.
+const isText = (v) => typeof v === 'string' && v.trim() !== ''
 const json = (v) => JSON.stringify(v)
 const factLine = (f) => `{ ${Object.entries(f).map(([k, v]) => `${json(k)}: ${json(v)}`).join(', ')} }`
 const langBlock = (s) =>
   `{\n    "facts": [\n${s.facts.map((f) => `      ${factLine(f)}`).join(',\n')}\n    ],\n` +
-  ['outroTitle', 'ytTitle', 'ytLead'].map((k) => `    ${json(k)}: ${json(s[k])}`).join(',\n') +
+  ['outroTitle', 'ytTitle', 'ytLead', ...(isText(s.ytQuestion) ? ['ytQuestion'] : [])].map((k) => `    ${json(k)}: ${json(s[k])}`).join(',\n') +
   '\n  }'
 
 // de/it/es sont facultatives (une simple note pour culture-check) : un Short
@@ -47,7 +48,6 @@ const langBlock = (s) =>
 // au lieu de casser le rendu de TOUS les articles. Root.tsx ne déclare que les
 // langues présentes. fr/en/hy/ru, elles, restent bloquantes.
 const OPTIONAL = new Set(['de', 'it', 'es'])
-const isText = (v) => typeof v === 'string' && v.length > 0
 async function readShort(file, lang) {
   let short
   try {

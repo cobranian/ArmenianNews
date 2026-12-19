@@ -10,6 +10,7 @@ export type ShortLangData = {
   outroTitle: string
   ytTitle: string
   ytLead: string
+  ytQuestion?: string // description YouTube seulement ; Remotion ne l'affiche pas
   voice?: ShortVoice
 }
 

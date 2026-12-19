@@ -20,7 +20,7 @@ const culture = path.join(root, 'src/data/culture')
 const { BY_SLUG } = JSON.parse(await readFile(path.join(root, 'video/src/shorts/music.json'), 'utf8'))
 const LANGS = ['fr', 'en', 'hy', 'ru', 'de', 'it', 'es']
 
-const pick = ({ facts, outroTitle, ytTitle, ytLead, ytQuestion }) => ({ facts, outroTitle, ytTitle, ytLead, ...(ytQuestion === undefined ? {} : { ytQuestion }) })
+const pick = ({ facts, outroTitle, ytTitle, ytLead, ytQuestion }) => ({ facts, outroTitle, ytTitle, ytLead, ...(typeof ytQuestion === 'string' && ytQuestion.trim() !== '' ? { ytQuestion } : {}) })
 
 let n = 0
 for (const file of (await readdir(src)).filter((f) => f.endsWith('.json')).sort()) {

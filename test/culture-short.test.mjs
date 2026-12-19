@@ -283,5 +283,6 @@ test('validateShort : ytQuestion facultatif, contrôlé s’il est là', () => {
   assert.match(check(short({ ytQuestion: 'x'.repeat(151) })).join(), /ytQuestion de 151 caractères/)
   assert.match(check(short({ ytQuestion: 'Voir www.x.ch ?' })).join(), /URL interdite/)
   assert.match(check(short({ ytQuestion: 'Et en 1234 ?' })).join(), /nombres absents.*1234/)
+  assert.match(check(short({ ytQuestion: 'Et vous ?\nOui ?' })).join(), /ytQuestion : une seule ligne/)
   assert.match(check(short({ ytQuestion: 42 })).join(), /ytQuestion doit être un texte/)
 })

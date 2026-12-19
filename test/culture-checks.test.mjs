@@ -187,3 +187,9 @@ test('reviseShort : spoken conservé ; rendu sans spoken refusé, ancien sans sp
   assert.equal(k.action, 'kept')
   assert.deepEqual(k.short, vieux)
 })
+
+test('draftShort : une ytQuestion null du modèle n’est pas écrite dans le Short', async () => {
+  const r = await draftShort({ ...args, chat: async () => reply(goodShort({ ytQuestion: null })) })
+  assert.ok(r.short)
+  assert.equal('ytQuestion' in r.short, false)
+})
