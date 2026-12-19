@@ -2,6 +2,8 @@
 
 Date : 18 décembre 2026 · Statut : conception, à approuver par Nareg
 
+> **Révisée le 19 déc. 2026** par `2026-12-19-hebergement-securite-design.md` : VPS chez OVHcloud (VPS-1) au lieu d'Infomaniak, sécurité à chaque étape, VM jetables pour le robot, branche de données vérifiée.
+
 ## Intention
 
 Nareg veut quitter Firebase Hosting et GitHub Actions pour quatre raisons, par
