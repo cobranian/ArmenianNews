@@ -18,7 +18,6 @@ on:
 permissions:
   contents: write # pousser l'instantané sur une branche robot-data/…
   issues: write # ouvrir/refermer les alertes [sources-down] et [prerender-down]
-  actions: write # lancer robot-promote.yml (scripts/robot-push.mjs)
 
 # Les groupes sont posés PAR JOB, pas sur le workflow : posé ici, un run plus
 # récent annulait aussi le job social, parfois ENTRE l'écriture du registre et
@@ -42,6 +41,13 @@ jobs:
       github.ref == 'refs/heads/main' &&
       (github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'robot: '))
     runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
+    # Celles du workflow, plus `actions: write` pour lancer robot-promote.yml
+    # (scripts/robot-push.mjs) — au job, pas au workflow : seuls les jobs
+    # qui poussent en ont besoin.
+    permissions:
+      contents: write # pousser l'instantané sur une branche robot-data/…
+      issues: write # ouvrir/refermer les alertes [sources-down] et [prerender-down]
+      actions: write # lancer robot-promote.yml
     concurrency:
       group: deploy
       cancel-in-progress: true

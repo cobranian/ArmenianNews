@@ -104,7 +104,7 @@ jobs:
             {
               echo "🛑 **Pas de fusion automatique** : cette PR touche des fichiers hors de \`src/data/culture/\` :"
               echo
-              head -20 "$RUNNER_TEMP/hors-culture.txt" | tr -d '\`' | sed 's/^/- `/; s/$/`/'
+              head -20 "$RUNNER_TEMP/hors-culture.txt" | sed 's/[`]//g; s/^/- `/; s/$/`/'
               echo
               echo "Une PR Culture ne fusionne d'elle-même que si elle reste sous \`src/data/culture/\`. Lisez ces fichiers, puis fusionnez à la main si tout est voulu."
             } > "$RUNNER_TEMP/hors-culture.md"

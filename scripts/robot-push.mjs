@@ -52,6 +52,15 @@ export function lancerPromotion() {
   })
 }
 
+// Délai d'attente de la CLI : ROBOT_PUSH_TIMEOUT_MS s'il est un entier
+// strictement positif (chiffres seuls), sinon le défaut de robotPush.
+export function timeoutFromEnv(env = process.env) {
+  const v = env.ROBOT_PUSH_TIMEOUT_MS
+  if (typeof v !== 'string' || !/^[0-9]+$/.test(v.trim())) return undefined
+  const n = Number(v.trim())
+  return Number.isSafeInteger(n) && n > 0 ? n : undefined
+}
+
 const journal = (l) => process.stderr.write(l + '\n')
 
 // dispatch : appelé une fois, juste après le push ; une erreur n'arrête pas
@@ -61,7 +70,7 @@ export async function robotPush({
   remote = 'origin',
   main = 'main',
   branch,
-  timeoutMs = 300000,
+  timeoutMs = 600000,
   pollMs = 5000,
   dispatch = () => {},
   log = journal,
@@ -92,7 +101,13 @@ export async function robotPush({
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   let resultat
   try {
-    resultat = await robotPush({ cwd: process.cwd(), branch: branchName(), dispatch: lancerPromotion })
+    const timeoutMs = timeoutFromEnv()
+    resultat = await robotPush({
+      cwd: process.cwd(),
+      branch: branchName(),
+      dispatch: lancerPromotion,
+      ...(timeoutMs ? { timeoutMs } : {}),
+    })
   } catch (e) {
     resultat = `error: ${String(e.stderr || e.message).trim().split('\n')[0]}`
   }

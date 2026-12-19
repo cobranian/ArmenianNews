@@ -170,12 +170,22 @@ test('le robot ne pousse jamais main lui-même', () => {
 })
 
 test('robot-push lance la promotion : actions: write et GH_TOKEN partout où il est appelé', () => {
+  assert.doesNotMatch(hourly.slice(0, hourly.indexOf('\njobs:\n')), /actions: write/, 'hourly : pas au niveau du workflow')
   let n = 0
   for (const f of files) {
     const y = read(f)
     for (const [nom, job] of Object.entries(jobs(y))) {
       if (!job.includes('scripts/robot-push.mjs')) continue
-      assert.match(permissions(y, job), /^\s*actions: write\b/m, `${f} / ${nom} : actions: write`)
+      // Dans un workflow à plusieurs jobs : au JOB, pas hérité du workflow —
+      // seuls les jobs qui poussent l'ont. Un workflow à un seul job peut le
+      // poser au niveau du workflow (c'est le même périmètre).
+      if (Object.keys(jobs(y)).length > 1) {
+        const propres = entete(job).match(/^ {4}permissions:\s*\n((?: {6}.*\n?)+)/m)
+        assert.ok(propres, `${f} / ${nom} : permissions posées au job`)
+        assert.match(propres[1], /^ {6}actions: write\b/m, `${f} / ${nom} : actions: write`)
+      } else {
+        assert.match(permissions(y, job), /^\s*actions: write\b/m, `${f} / ${nom} : actions: write`)
+      }
       const jobEnv = /^ {4}env:\s*\n(?: {6}.*\n)*? {6}GH_TOKEN: /m.test(entete(job) + '\n')
       for (const s of etapes(job).filter((e) => e.includes('scripts/robot-push.mjs'))) {
         n++
@@ -201,8 +211,12 @@ const promoteYml = () => read('robot-promote.yml')
 test('la promotion tourne chez GitHub et exécute le code de main', () => {
   const y = promoteYml()
   assert.deepEqual(runsOn(y), ['ubuntu-latest'])
-  assert.deepEqual(triggers(y).sort(), ['push', 'workflow_dispatch'])
-  assert.match(y, /^ {2}push:\n {4}branches: \['robot-data\/\*\*'\]$/m)
+  // Lancée seulement à la main/par le robot, jamais par un push : un run
+  // déclenché depuis robot-data/** exécuterait la copie du fichier portée
+  // par cette branche, avec PROMOTION_APP_KEY.
+  assert.deepEqual(triggers(y), ['workflow_dispatch'])
+  assert.doesNotMatch(y, /^ {2}push:/m)
+  assert.ok(jobIf(jobs(y).promote).includes("github.ref == 'refs/heads/main'"), 'garde main')
   const co = y.slice(y.indexOf('actions/checkout@'), y.indexOf('\n      - ', y.indexOf('actions/checkout@')))
   assert.match(co, /ref: main\b/)
   assert.match(co, /fetch-depth: 0/)
@@ -220,6 +234,11 @@ test('promotion : refus et erreurs alertent par une issue [robot-refus] assigné
   assert.match(y, /--author app\/github-actions/, 'dédoublonnée sur les issues du robot seul')
   assert.doesNotMatch(y, /\.error\b/, 'le texte brut de l’erreur reste au log')
   assert.match(y, /\.result == "conflict"/)
+  // La promotion elle-même en échec alerte aussi, puis laisse le run rouge.
+  assert.match(y, /PROMO: \$\{\{ steps\.promo\.outcome \}\}/)
+  assert.ok(y.includes('promotion en échec (voir le log)') || y.includes('Promotion en échec (voir le log)'))
+  assert.match(y, /if: always\(\) && !cancelled\(\)/)
+  assert.match(y, /\[ -z "\$echec" \]\s*$/)
 })
 
 // Sans l'App, le jeton GITHUB_TOKEN fait le travail d'aujourd'hui (R2).

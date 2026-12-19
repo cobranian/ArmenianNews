@@ -12,7 +12,7 @@ import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
-import { robotPush, branchName } from '../scripts/robot-push.mjs'
+import { robotPush, branchName, timeoutFromEnv } from '../scripts/robot-push.mjs'
 import { promote } from '../scripts/robot-promote.mjs'
 
 const racines = []
@@ -235,4 +235,17 @@ test('CLI : une erreur sort en 1 avec « ✗ robot-push: error: »', () => {
   const r = spawnSync(process.execPath, [cli], { cwd: dir, encoding: 'utf8', env: { ...process.env, GIT_CEILING_DIRECTORIES: dirname(dir) } })
   assert.equal(r.status, 1)
   assert.match(r.stderr, /^✗ robot-push: error: /m)
+})
+
+test('ROBOT_PUSH_TIMEOUT_MS : entier strictement positif, sinon ignoré', () => {
+  assert.equal(timeoutFromEnv({ ROBOT_PUSH_TIMEOUT_MS: '900000' }), 900000)
+  assert.equal(timeoutFromEnv({ ROBOT_PUSH_TIMEOUT_MS: ' 1200 ' }), 1200)
+  for (const v of [undefined, '', '0', '-5', '1.5', '1e6', 'abc', '600000ms', '99999999999999999999']) {
+    assert.equal(timeoutFromEnv({ ROBOT_PUSH_TIMEOUT_MS: v }), undefined, String(v))
+  }
+})
+
+test('délai par défaut : 10 minutes', async () => {
+  const src = (await import('node:fs')).readFileSync(new URL('../scripts/robot-push.mjs', import.meta.url), 'utf8')
+  assert.match(src, /timeoutMs = 600000,/)
 })

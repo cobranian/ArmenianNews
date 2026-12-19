@@ -8,18 +8,21 @@
 # public/da/ et leurs extensions, mode 100644), puis commit `robot: <branche>`
 # poussé sur main, ou refus (étiquette robot-refuse/…, branche supprimée).
 #
-# Déclencheurs : un push fait avec le GITHUB_TOKEN ne lance AUCUN workflow,
-# donc `push` ne sert qu'aux poussées faites avec une autre identité (clé de
-# déploiement, plus tard) ; le robot lance lui-même ce workflow
-# (`gh workflow run robot-promote.yml --ref main`, scripts/robot-push.mjs).
+# Déclencheur : `workflow_dispatch` SEUL, et le job ne tourne que sur
+# `refs/heads/main`. Le robot lance lui-même ce workflow juste après son push
+# (`gh workflow run robot-promote.yml --ref main`, scripts/robot-push.mjs) :
+# un push fait avec le GITHUB_TOKEN ne déclencherait de toute façon aucun
+# workflow. PAS de déclencheur `push` sur robot-data/** : un run lancé depuis
+# une branche robot-data exécuterait LA COPIE de ce fichier portée par cette
+# branche — écrite par le robot — avec le secret PROMOTION_APP_KEY. Donner au
+# robot une autre identité que le GITHUB_TOKEN (clé de déploiement, jeton
+# personnel) pour qu'un tel déclencheur serve rouvrirait ce trou.
 #
 # GitHub ne garde qu'UN run en attente par groupe : un run écarté ne laisse
 # pas de branche orpheline, puisque chaque passage traite TOUTES les branches.
 name: Robot — promotion des données
 
 on:
-  push:
-    branches: ['robot-data/**']
   workflow_dispatch: {}
 
 # contents: write — le REPLI tant que l'App « armenieinfo-promotion » n'existe
@@ -36,6 +39,8 @@ concurrency:
 
 jobs:
   promote:
+    # Le code de main seulement : un `--ref robot-data/…` ne lance rien.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -70,6 +75,7 @@ jobs:
       # est imprimé au log en entier — c'est là, et seulement là, qu'on lit
       # le texte brut d'une erreur.
       - name: Promouvoir les branches en attente
+        id: promo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -82,44 +88,59 @@ jobs:
       # — une issue ouverte reçoit un commentaire au lieu d'une sœur.
       # Le corps nomme la branche, les chemins refusés et l'étiquette ; jamais
       # le texte brut d'une erreur git (il peut citer des URL ou des sorties).
+      # La promotion elle-même en échec (sortie non nulle, JSON invalide, ou
+      # étape jamais lancée) alerte aussi : sinon le robot attendrait en
+      # silence, et le site se figerait.
       - name: Alerter (issue [robot-refus])
-        if: always()
+        if: always() && !cancelled()
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          PROMO: ${{ steps.promo.outcome }}
         run: |
           f="$RUNNER_TEMP/promo.json"
-          if [ ! -s "$f" ]; then
-            echo "::error::La promotion n'a rien rendu (voir l'étape précédente)."
-            exit 1
+          echec=
+          if [ "$PROMO" != success ] || ! jq -e 'type == "array"' "$f" > /dev/null 2>&1; then
+            echo "::error::La promotion a échoué (voir le log de l'étape précédente)."
+            echec=1
+            echo "- promotion en échec (voir le log)" > "$RUNNER_TEMP/alertes.md"
+          else
+            jq -r '.[] | select(.result == "conflict") | .branch' "$f" | while read -r b; do
+              echo "::warning::Conflit avec main : $b reste en attente, reprise au passage suivant."
+            done
+            # Noms de branche et chemins viennent du robot : nettoyés (ni accent
+            # grave, ni saut de ligne) et cités en code, jamais évalués.
+            jq -r '
+              def net: tostring | gsub("[`\r\n]"; "?");
+              .[] | select(.result == "refused" or .result == "error")
+              | "- branche `\(.branch | net)` : "
+                + (if .result == "refused"
+                   then "chemins refusés " + ([.refused[] | "`\(net)`"] | join(", "))
+                        + " — étiquette `\(.tag // "?" | net)`"
+                   else "erreur (texte au log de l’exécution)" end)
+            ' "$f" > "$RUNNER_TEMP/alertes.md"
           fi
-          jq -r '.[] | select(.result == "conflict") | .branch' "$f" | while read -r b; do
-            echo "::warning::Conflit avec main : $b reste en attente, reprise au passage suivant."
-          done
-          # Noms de branche et chemins viennent du robot : nettoyés (ni accent
-          # grave, ni saut de ligne) et cités en code, jamais évalués.
-          jq -r '
-            def net: tostring | gsub("[`\r\n]"; "?");
-            .[] | select(.result == "refused" or .result == "error")
-            | "- branche `\(.branch | net)` : "
-              + (if .result == "refused"
-                 then "chemins refusés " + ([.refused[] | "`\(net)`"] | join(", "))
-                      + " — étiquette `\(.tag // "?" | net)`"
-                 else "erreur (texte au log de l’exécution)" end)
-          ' "$f" > "$RUNNER_TEMP/alertes.md"
           if [ ! -s "$RUNNER_TEMP/alertes.md" ]; then
             echo "Aucun refus."
             exit 0
           fi
-          {
-            echo "La promotion a écarté des données poussées par le robot : rien de ceci n'est entré dans \`main\`."
-            echo
-            cat "$RUNNER_TEMP/alertes.md"
-            echo
-            echo "Exécution : $RUN_URL"
-            echo
-            echo "Un refus veut dire que le robot a poussé un fichier hors de \`src/data/\`, \`public/cc/\`, \`public/da/\` (ou d'une extension non permise) : à traiter comme un runner possiblement compromis. Le commit refusé reste lisible sous l'étiquette (\`git fetch origin 'refs/tags/robot-refuse/*:refs/tags/robot-refuse/*'\`)."
-          } > "$RUNNER_TEMP/body.md"
+          if [ -n "$echec" ]; then
+            {
+              echo "Promotion en échec (voir le log) : les branches robot-data/… attendent, et le robot avec elles."
+              echo
+              echo "Exécution : $RUN_URL"
+            } > "$RUNNER_TEMP/body.md"
+          else
+            {
+              echo "La promotion a écarté des données poussées par le robot : rien de ceci n'est entré dans \`main\`."
+              echo
+              cat "$RUNNER_TEMP/alertes.md"
+              echo
+              echo "Exécution : $RUN_URL"
+              echo
+              echo "Un refus veut dire que le robot a poussé un fichier hors de \`src/data/\`, \`public/cc/\`, \`public/da/\` (ou d'une extension non permise) : à traiter comme un runner possiblement compromis. Le commit refusé reste lisible sous l'étiquette (\`git fetch origin 'refs/tags/robot-refuse/*:refs/tags/robot-refuse/*'\`)."
+            } > "$RUNNER_TEMP/body.md"
+          fi
           # Seules les issues du robot comptent : une issue au même titre
           # ouverte par un tiers ferait sinon taire l'alerte.
           ouverte=$(gh issue list --state open --author app/github-actions --search 'in:title "[robot-refus]"' \
@@ -133,3 +154,5 @@ jobs:
               --assignee cobranian \
               --body-file "$RUNNER_TEMP/body.md"
           fi
+          # L'échec de la promotion reste un échec du run, alerte posée ou non.
+          [ -z "$echec" ]
