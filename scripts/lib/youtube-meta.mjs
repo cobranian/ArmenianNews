@@ -11,7 +11,7 @@
 // n'imposent que la mention de l'auteur.
 import { readFileSync } from 'node:fs'
 import { cultureUrl } from '../../sites.config.js'
-import { HASHTAG, YT_TITLE_MAX } from './culture-short.mjs'
+import { HASHTAG, YT_TITLE_MAX, shortQuestion } from './culture-short.mjs'
 import { cleanCredit } from './culture-short-credits.mjs'
 
 // Les pistes : la même table que lit Remotion (video/src/shorts/music.json).
@@ -125,6 +125,8 @@ export function youtubeMeta({ slug, lang, short, credit, music }) {
     return [...(i ? [''] : []), ...photoLines(lang, c, here ? same : null)]
   })
   const description = [
+    shortQuestion(short, lang),
+    '',
     short.ytLead,
     '',
     `${FULL[lang]} ${url}`,
