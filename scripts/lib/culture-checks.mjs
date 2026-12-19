@@ -70,6 +70,7 @@ const pickShort = (s) => ({
   outroTitle: s.outroTitle,
   ytTitle: s.ytTitle,
   ytLead: s.ytLead,
+  ...(typeof s.ytQuestion === 'string' && s.ytQuestion.trim() !== '' ? { ytQuestion: s.ytQuestion } : {}),
   music: s.music,
 })
 

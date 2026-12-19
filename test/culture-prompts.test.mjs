@@ -1,8 +1,8 @@
 import { test } from 'node:test'
-import { validateShort, SHORT_MAX_SPOKEN } from '../scripts/lib/culture-short.mjs'
+import { validateShort, SHORT_MAX_SPOKEN, QUESTION_MAX } from '../scripts/lib/culture-short.mjs'
 import assert from 'node:assert/strict'
 import {
-  buildDraftMessages, buildClaimsMessages, buildTranslateMessages, buildIdeasMessages, buildReviseMessages, buildShortMessages, buildShortTranslateMessages, plainName,
+  buildDraftMessages, buildClaimsMessages, buildTranslateMessages, buildIdeasMessages, buildReviseMessages, buildShortMessages, SHORT_EXAMPLE, buildShortTranslateMessages, plainName,
   parseArticleJson, parseClaims, parseIdeas, findUnsupported, eventFacts, MAX_EXTRACT,
 } from '../scripts/lib/culture-prompts.mjs'
 
@@ -292,4 +292,18 @@ test('buildShortTranslateMessages : article traduit, mêmes 7 faits, noms de l�
   assert.match(user.content, /Die Duduk, seit 2005 Welterbe\./)
   assert.match(user.content, /"outroTitle": "Le duduk"/)
   assert.doesNotMatch(user.content, /otar/)
+})
+
+test('ytQuestion : demandée au brouillon (règle, forme, exemple), traduite seulement si le fr en a une', () => {
+  const [sys] = buildShortMessages({ title: 'T', description: 'D', body: 'B' })
+  assert.match(sys.content, /ytQuestion/)
+  assert.match(sys.content, new RegExp(`${QUESTION_MAX} caractères`))
+  assert.equal(SHORT_EXAMPLE.ytQuestion, 'Avez-vous déjà entendu un duduk en concert ? Racontez-nous en commentaire.')
+  const base = { facts: [{ eyebrow: 'E', title: 'T', text: 'X', big: true }], outroTitle: 'O', ytTitle: 'Y', ytLead: 'L', music: 'otar' }
+  const [withSys, withUser] = buildShortTranslateMessages({ lang: 'en', short: { ...base, ytQuestion: 'Et vous ?' }, articleText: 'A.' })
+  assert.match(withUser.content, /Et vous \?/)
+  assert.match(withSys.content, /"ytQuestion": "…"/)
+  const [noSys, noUser] = buildShortTranslateMessages({ lang: 'en', short: base, articleText: 'A.' })
+  assert.doesNotMatch(noUser.content, /ytQuestion/)
+  assert.doesNotMatch(noSys.content, /ytQuestion/)
 })

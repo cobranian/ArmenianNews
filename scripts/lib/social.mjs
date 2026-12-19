@@ -27,6 +27,7 @@ import { BRIEF_STRINGS } from '../../src/briefStrings.js'
 import { longDate } from './brief-links.mjs'
 import { createHmac, randomBytes } from 'node:crypto'
 import { creditedShortImages, cleanCredit } from './culture-short-credits.mjs'
+import { shortQuestion } from './culture-short.mjs'
 import { ACTU_VIDEO_HOST } from './actu-videos.mjs'
 
 // Un canal = un compte sur une plateforme, pour UNE langue. Les noms sont ceux
@@ -194,6 +195,7 @@ export const REEL_BASE = `${ACTU_VIDEO_HOST}/reels/`
 
 export function reelItems(articles, reels) {
   const metaOf = new Map(articles.map((a) => [a.slug, a.meta]))
+  const shortsOf = new Map(articles.map((a) => [a.slug, a.shorts]))
   return cultureItems(articles).flatMap((it) => {
     const slug = it.id.slice('culture:'.length)
     const r = reels?.[slug]?.[it.lang]
@@ -201,7 +203,7 @@ export function reelItems(articles, reels) {
     // Les autres photos de la vidéo (une par fait) : celles que l'écran
     // crédite (culture-short-credits.mjs). Absentes : la légende d'avant.
     const more = creditedShortImages(metaOf.get(slug)).map(({ author, license }) => ({ author: author ?? null, license: license ?? null }))
-    return [{ ...it, id: `reel:${slug}`, kind: 'reel', video: { url: REEL_BASE + r.asset, music: r.music }, ...(more.length ? { moreImages: more } : {}) }]
+    return [{ ...it, id: `reel:${slug}`, kind: 'reel', question: shortQuestion(shortsOf.get(slug)?.[it.lang], it.lang), video: { url: REEL_BASE + r.asset, music: r.music }, ...(more.length ? { moreImages: more } : {}) }]
   }).concat(variantReels(articles, reels))
 }
 
@@ -222,6 +224,7 @@ function variantReels(articles, reels) {
         ...it,
         id: `reel:${key}`,
         kind: 'reel',
+        question: shortQuestion(null, lang),
         date: r.date ?? it.date,
         title: r.title ?? it.title,
         description: r.description ?? it.description,
@@ -523,7 +526,7 @@ export function compose(platform, item) {
     case 'facebook':
       if (reel) {
         const tail = [credit(item, s), item.video.music].filter(Boolean).join('\n')
-        return { videoUrl: item.video.url, description: [head, item.url, tail].filter(Boolean).join('\n\n') }
+        return { videoUrl: item.video.url, description: [head, item.question, item.url, tail].filter(Boolean).join('\n\n') }
       }
       return { message: head, link: item.url }
     case 'linkedin':
@@ -554,8 +557,15 @@ export function compose(platform, item) {
       return { text: `${head}\n\n${item.url}` }
     case 'instagram': {
       const link = `${item.cta ?? s.read}${s.colon}${item.url.replace(/^https:\/\//, '')} (${s.bio})`
-      const parts = [head, link, credit(item, s), reel ? item.video.music : null, s.tags].filter(Boolean)
-      const caption = truncate(parts.join('\n\n'), 2200)
+      const rest = [reel ? item.question : null, link, credit(item, s), reel ? item.video.music : null, s.tags].filter(Boolean)
+      let caption = [head, ...rest].join('\n\n')
+      if (reel && graphemes(caption).length > 2200) {
+        // La question doit survivre : on raccourcit la description de tête,
+        // jamais la fin de la légende.
+        const room = 2200 - graphemes([`${item.title}\n\n`, ...rest.map((x) => `\n\n${x}`)].join('')).length
+        caption = [`${item.title}\n\n${truncate(item.description, Math.max(room, 1))}`, ...rest].join('\n\n')
+      }
+      caption = truncate(caption, 2200)
       return reel ? { videoUrl: item.video.url, caption } : { imageUrl: item.image.url, caption }
     }
     default:

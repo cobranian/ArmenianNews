@@ -4,6 +4,7 @@
 import { OVERLAP_THRESHOLD } from './culture-overlap.mjs'
 import { AUTO_START, AUTO_END, FACTS_CHECKED, factsChecked } from './culture-checkbox.mjs'
 import { contentProblems } from './culture-markdown.mjs'
+import { QUESTION_FALLBACK } from './culture-short.mjs'
 
 const pct = (x) => `${(x * 100).toFixed(1)} %`
 
@@ -58,6 +59,7 @@ export function shortLines(short) {
     `Titre de fin : ${mdEscape(short.outroTitle)}`,
     `Titre YouTube : ${mdEscape(short.ytTitle)}`,
     `Description YouTube : ${mdEscape(short.ytLead)}`,
+    short.ytQuestion ? `Question au spectateur : ${mdEscape(short.ytQuestion)}` : `Question au spectateur : (question fixe) ${QUESTION_FALLBACK.fr}`,
     '',
   ]
 }
