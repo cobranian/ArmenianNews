@@ -221,3 +221,53 @@ for (const [titre, mode, nom] of [
     assert.equal(refDistante(ctx, 'refs/heads/robot-data/' + nom), '')
   })
 }
+
+test('une branche supprimée entre-temps est ignorée et la suivante est promue', async () => {
+  const ctx = monter()
+  brancheRobot(ctx, 'a-ancienne', { 'src/data/p.json': '{"p":1}\n' }, dateDe(1))
+  brancheRobot(ctx, 'b-valide', { 'src/data/q.json': '{"q":1}\n' }, dateDe(2))
+  const res = await promote({
+    cwd: ctx.promoteur,
+    avantBranche: ({ branch }) => {
+      if (branch === 'robot-data/a-ancienne') git(ctx.dir, ['--git-dir', ctx.remote, 'update-ref', '-d', 'refs/heads/robot-data/a-ancienne'])
+    },
+  })
+  assert.deepEqual(res, [{ branch: 'robot-data/b-valide', result: 'merged' }])
+  assert.equal(git(ctx.dir, ['--git-dir', ctx.remote, 'show', 'main:src/data/q.json']), '{"q":1}')
+})
+
+test('une branche en échec donne error sans arrêter le passage', async () => {
+  const ctx = monter()
+  brancheRobot(ctx, 'a-ancienne', { 'src/data/p.json': '{"p":1}\n' }, dateDe(1))
+  brancheRobot(ctx, 'b-valide', { 'src/data/q.json': '{"q":1}\n' }, dateDe(2))
+  const res = await promote({
+    cwd: ctx.promoteur,
+    avantPush: ({ branch }) => {
+      if (branch === 'robot-data/a-ancienne') throw new Error('panne simulée')
+    },
+  })
+  assert.equal(res[0].result, 'error')
+  assert.match(res[0].error, /panne simulée/)
+  assert.deepEqual(res[1], { branch: 'robot-data/b-valide', result: 'merged' })
+})
+
+test('main avancé pendant le passage : le push rejeté est retenté, merged', async () => {
+  const ctx = monter()
+  brancheRobot(ctx, 'a', { 'src/data/b.json': '{"b":1}\n' }, dateDe(1))
+  let fait = false
+  const res = await promote({
+    cwd: ctx.promoteur,
+    avantPush: () => {
+      if (fait) return
+      fait = true
+      git(ctx.robot, ['checkout', '-B', 'main', 'origin/main'])
+      ecrire(ctx.robot, 'README.md', 'hello v3\n')
+      git(ctx.robot, ['add', '-A'])
+      git(ctx.robot, ['commit', '-m', 'humain'])
+      git(ctx.robot, ['push', 'origin', 'HEAD:refs/heads/main'])
+    },
+  })
+  assert.deepEqual(res, [{ branch: 'robot-data/a', result: 'merged' }])
+  assert.equal(git(ctx.dir, ['--git-dir', ctx.remote, 'show', 'main:README.md']), 'hello v3')
+  assert.equal(git(ctx.dir, ['--git-dir', ctx.remote, 'show', 'main:src/data/b.json']), '{"b":1}')
+})

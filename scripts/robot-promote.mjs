@@ -89,7 +89,10 @@ function etiqueter(cwd, remote, branch, prefix, sha) {
   git(cwd, ['push', remote, `refs/tags/${nom}`])
 }
 
-function traiter(cwd, { remote, main, prefix }, { ref, branch }) {
+const TENTATIVES = 3
+
+// Une tentative : 'rejete' si le push de main est refusé (main a bougé).
+function tenter(cwd, { remote, main, prefix }, { ref, branch }, avantPush) {
   git(cwd, ['checkout', '-f', '-B', main, `${remote}/${main}`])
   git(cwd, ['clean', '-fdq'])
   const sha = git(cwd, ['rev-parse', ref]).trim()
@@ -114,23 +117,39 @@ function traiter(cwd, { remote, main, prefix }, { ref, branch }) {
     return { branch, result: 'refused', refused }
   }
   git(cwd, ['commit', '-m', `robot: ${branch}`])
-  const poussee = essayer(cwd, ['push', remote, `HEAD:${main}`])
-  if (!poussee.ok) {
-    // main a bougé pendant le passage : la branche est gardée pour le suivant.
-    git(cwd, ['reset', '--hard', `${remote}/${main}`])
-    return { branch, result: 'conflict' }
-  }
+  if (avantPush) avantPush({ cwd, branch })
+  if (!essayer(cwd, ['push', remote, `HEAD:${main}`]).ok) return 'rejete'
   supprimerBranche(cwd, remote, branch)
   return { branch, result: 'merged' }
 }
 
-export async function promote({ cwd, remote = 'origin', main = 'main', prefix = 'robot-data/' }) {
+// null = la branche n'existe plus (le robot l'a supprimée) : on passe.
+function traiter(cwd, opts, b, avantPush) {
+  const { remote, main } = opts
+  for (let i = 1; i <= TENTATIVES; i++) {
+    git(cwd, ['fetch', '--prune', remote])
+    if (!essayer(cwd, ['rev-parse', '--verify', '--quiet', b.ref]).ok) return null
+    const r = tenter(cwd, opts, b, avantPush)
+    if (r !== 'rejete') return r
+    git(cwd, ['reset', '--hard', `${remote}/${main}`])
+  }
+  return { branch: b.branch, result: 'conflict' }
+}
+
+// avantBranche et avantPush : crochets réservés aux tests.
+export async function promote({ cwd, remote = 'origin', main = 'main', prefix = 'robot-data/', avantBranche, avantPush }) {
   git(cwd, ['fetch', '--prune', remote])
   const resultats = []
   for (const b of branchesEnAttente(cwd, remote, prefix)) {
-    resultats.push(traiter(cwd, { remote, main, prefix }, b))
-    // Après une fusion poussée, remote/main doit refléter le push.
-    git(cwd, ['fetch', '--prune', remote])
+    try {
+      if (avantBranche) avantBranche({ cwd, branch: b.branch })
+      const r = traiter(cwd, { remote, main, prefix }, b, avantPush)
+      if (r) resultats.push(r)
+    } catch (e) {
+      essayer(cwd, ['merge', '--abort'])
+      essayer(cwd, ['reset', '--hard', `${remote}/${main}`])
+      resultats.push({ branch: b.branch, result: 'error', error: String(e.stderr || e.message).trim() })
+    }
   }
   return resultats
 }
