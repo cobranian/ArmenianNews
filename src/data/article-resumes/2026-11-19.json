@@ -43,35 +43,6 @@
     "checkedAt": "2026-12-02T01:37:27.680Z",
     "stub": true
   },
-  "https://civilnet.am/fr/news/1015461": {
-    "attempts": 1,
-    "resumes": {
-      "fr": "Le 19 novembre, le gouvernement arménien a approuvé la création d'une plateforme numérique centralisée pour enregistrer et contrôler les agents immobiliers et les transactions. Élaborée par le Comité du cadastre et soumise par le ministère de l'Administration territoriale, elle vise à lutter contre la fraude, les annonces doubles et l'intermédiation non déclarée. Le système offrira un accès public aux annonces vérifiées et s'interfacera avec les sites existants. Un budget d'environ 116 500 dollars a été alloué, mais la date de mise en service n'est pas précisée.",
-      "de": "Am 19. November billigte die armenische Regierung eine digitale Plattform zur Registrierung und Kontrolle von Immobilienmaklern und Transaktionen. Entwickelt vom Katasterkomitee und vorgelegt vom Ministerium für territoriale Verwaltung, soll sie Betrug, doppelte Inserate und nicht deklarierte Vermittlung bekämpfen. Das System bietet öffentlichen Zugang zu verifizierten Anzeigen und verknüpft bestehende Portale. Etwa 116.500 Dollar wurden bewilligt; ein Starttermin steht noch nicht fest.",
-      "it": "Il 19 novembre il governo armeno ha approvato una piattaforma digitale centralizzata per registrare e controllare agenti immobiliari e transazioni. Elaborata dal Comitato del catasto e proposta dal Ministero dell'Amministrazione territoriale, mira a contrastare frodi, annunci duplicati e intermediazione non dichiarata. Il sistema darà accesso pubblico ad annunci verificati e si integrerà con i portali esistenti. Stanziati circa 116.500 dollari; la data di avvio non è stata definita."
-    },
-    "url": "https://civilnet.am/fr/news/1015461",
-    "lang": "fr",
-    "source": "civilnet",
-    "title": "L’Arménie renforce le contrôle des agents immobiliers pour lutter contre les fraudes",
-    "image": "https://civilnet.am/storage/media/26/11/18/P4hmFvJnGGICHSYs.webp",
-    "rubric": "economie",
-    "date": "2026-11-19T10:36:50.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "hash": "b3a6dabd031c",
-    "lastCallAt": "2026-12-02T09:30:09.668Z"
-  },
-  "https://civilnet.am/hy/news/1015511": {
-    "url": "https://civilnet.am/hy/news/1015511",
-    "lang": "hy",
-    "source": "civilnet",
-    "title": "«Մենք իսկապես պատմություն ենք կերտում»․ավարտվել է երեք գերտերությունների առաջնորդների հանդիպումը",
-    "image": "https://civilnet.am/storage/media/26/11/19/U1cI2KXI9COGjhXO.webp",
-    "rubric": "monde",
-    "date": "2026-11-19T11:06:11.000Z",
-    "checkedAt": "2026-12-02T01:37:27.680Z",
-    "stub": true
-  },
   "https://civilnet.am/hy/news/1015518": {
     "url": "https://civilnet.am/hy/news/1015518",
     "lang": "hy",
@@ -194,7 +165,7 @@
     "stub": true
   },
   "https://www.thecaliforniacourier.com/les-ennemis-de-larmenie-ne-seront-jamais-satisfaits-ils-continueront-dexiger-davantage-de-concessions/": {
-    "attempts": 222,
+    "attempts": 223,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/les-ennemis-de-larmenie-ne-seront-jamais-satisfaits-ils-continueront-dexiger-davantage-de-concessions/",
     "lang": "fr",
@@ -203,6 +174,6 @@
     "image": "/cc/c34c1dbb3ec26623.webp",
     "rubric": "opinion",
     "date": "2026-11-19T22:44:25.000Z",
-    "checkedAt": "2026-12-19T10:30:20.526Z"
+    "checkedAt": "2026-12-19T11:31:53.706Z"
   }
 }
