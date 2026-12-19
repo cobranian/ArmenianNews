@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:23:59.691Z",
+  "generatedAt": "2026-12-19T16:23:57.153Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1075,6 +1075,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Շաբաթը՝ TRIPP-ից մինչև ներքաղաքական ստորագրություններ․ ի՞նչ զարգացումներ եղան Հայաստանում",
+            "url": "https://hy.armradio.am/archives/777974",
+            "date": "2026-12-19T15:01:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/photo-2026-12-19-10-18-43-1090x727-quality90-768x512.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "«Ուժեղ Հայաստանի» հետ կոալիցիան հարցականի տա՞կ․ Սպիտակում՝ հնարավոր քաղաքական ճնշումների մասին",
             "url": "https://hy.armradio.am/archives/777999",
             "date": "2026-12-19T14:37:00.000Z",
@@ -1136,19 +1143,19 @@
             "date": "2026-12-18T11:32:38.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/937698622_1484610710428186_5291507422222713426_n-768x512.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Նոր Սահմանադրության տեքստի կարեւոր ուղերձներից է պետության հարատեւության գաղափարը. Փաշինյան",
-            "url": "https://hy.armradio.am/archives/777757",
-            "date": "2026-12-18T08:31:52.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/09/nikol-pashinyan-1536x1024-1-768x512.jpg",
-            "category": "Կարևոր"
           }
         ]
       },
       {
         "categoryKey": "society",
         "articles": [
+          {
+            "title": "Եզդիների սուրբ տոնը․ հաշտության ու ինքնամաքրման ուրբաթը՝ Ռյա Թազայում",
+            "url": "https://hy.armradio.am/archives/777984",
+            "date": "2026-12-19T14:54:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3935-768x439.png",
+            "category": "Կարևոր"
+          },
           {
             "title": "Հունվարի 1-ից ուժի մեջ կմտնեն մեկանգամյա օգտագործման պլաստիկի սահմանափակումները․ ՇՄՆ-ն իրազեկման ակցիա է իրականացրել",
             "url": "https://hy.armradio.am/archives/777990",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/777928",
             "date": "2026-12-19T06:43:11.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/939709610_1482593240714628_4310305219153793078_n-1-768x432.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Հայաստանի և Վրաստանի գլխավոր դատախազները քննարկել են երկկողմ համագործակցության զարգացման հեռանկարները",
-            "url": "https://hy.armradio.am/archives/777924",
-            "date": "2026-12-19T06:07:38.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/1-3-768x512.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -4710,10 +4710,10 @@
             "image": "https://armenpress.am/storage/images/articles/2026/12/19/9ZY2NXNTQiI37SIFt6aoRzWVi1mTS39PxO4eAU3q.webp"
           },
           {
-            "title": "Глава МИД Армении Арарат Мирзоян поздравил «Арменпресс» со 108-летием со дня основания",
-            "url": "https://armenpress.am/ru/article/1268745",
-            "date": "2026-12-18T17:47:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/18/YxXBUfHtO9OmcDSgyWe5RKPyKIaL53anrvoNsbzH.webp"
+            "title": "ROQ Capital исключила из новых договоров ROQ Markets пункт о предварительном согласии на использование клиентских активов",
+            "url": "https://armenpress.am/ru/article/1268778",
+            "date": "2026-12-19T07:00:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/19/LRy1qaZbOIb0Lo0U0vFUBsXnSeCEuZutVSB0l9lN.webp"
           }
         ]
       },
@@ -6885,6 +6885,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Armenia organizará el 25.º Festival de Eurovisión Junior en Ereván",
+          "url": "https://soyarmenio.com/armenia-sede-25-festival-eurovision-junior-erevan-2027/",
+          "date": "2026-12-19T15:30:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-eurovision-junior-768x512.jpg",
+          "rubric": "sports"
+        },
+        {
           "title": "Armenia aprueba construir una prisión para 1.200 reclusos y cerrará Nubarashen",
           "url": "https://soyarmenio.com/armenia-nueva-prision-nubarashen-2031/",
           "date": "2026-12-19T15:00:00.000Z",
@@ -6946,13 +6953,6 @@
           "date": "2026-12-18T17:05:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/mekhitar-de-sebaste-vaticano-768x460.jpg",
           "rubric": "diaspora"
-        },
-        {
-          "title": "Nikol Pashinyan anuncia una hoja de ruta con Turquía para abrir la frontera y confirma gestiones por detenidos en Miami",
-          "url": "https://soyarmenio.com/pashinyan-armenia-turquia-hoja-ruta-apertura-frontera/",
-          "date": "2026-12-18T15:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Pashinyan-Press-12-17-b-768x430.jpg",
-          "rubric": "politique"
         }
       ]
     },
@@ -9754,6 +9754,12 @@
         "label": "Իրավունք",
         "articles": [
           {
+            "title": "ՄԻՊ ներկայացուցիչներն այցելել են կալանավորված Քոչարյանին, ծանոթացել նրա առողջական խնդիրներին",
+            "url": "https://civilnet.am/hy/news/1016093",
+            "date": "2026-12-19T15:34:41.000Z",
+            "image": "https://civilnet.am/storage/media/26/08/25/81CjbPZ6ZWZx2Y2L.webp"
+          },
+          {
             "title": "Ոսկով և պղնձով առատ, բայց աղքատ․ Բելուջիստանի պարադոքսը",
             "url": "https://civilnet.am/hy/news/1016073",
             "date": "2026-12-18T12:42:39.000Z",
@@ -9806,12 +9812,6 @@
             "url": "https://civilnet.am/hy/news/1015772",
             "date": "2026-12-03T07:37:54.000Z",
             "image": "https://civilnet.am/storage/media/26/12/03/EgDkZJikRatI2xGY.webp"
-          },
-          {
-            "title": "Ո՞ւմ և ի՞նչ հիմքերով կարող են զրկել քաղաքացիությունից․ Հայաստանի առաջարկն ու միջազգային փորձը",
-            "url": "https://civilnet.am/hy/news/1015726",
-            "date": "2026-11-30T12:45:29.000Z",
-            "image": "https://civilnet.am/storage/media/26/11/30/Z1XcKSHpyQNkg8Jw.webp"
           }
         ]
       },
@@ -10572,6 +10572,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Vancouver wins MLS Cup for the first time; Thomas Muller secures 36th title (video)",
+            "url": "https://sport.news.am/eng/news/171018/",
+            "date": "2026-12-19T15:52:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171018.jpg"
+          },
+          {
             "title": "Inter beat Lecce (video)",
             "url": "https://sport.news.am/eng/news/171011/",
             "date": "2026-12-18T21:40:00.000Z",
@@ -10624,12 +10630,6 @@
             "url": "https://sport.news.am/eng/news/170990/",
             "date": "2026-12-18T07:24:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170990.jpg"
-          },
-          {
-            "title": "Conference League: Best goals of the day (video)",
-            "url": "https://sport.news.am/eng/news/170991/",
-            "date": "2026-12-18T06:50:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170991.jpg"
           }
         ]
       },
@@ -11102,6 +11102,24 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "ԱՄՆ-ը հավանություն է տվել Վրաստանին 11,7 մլն դոլարի զենք վաճառելուն՝ չնայած Սենատի առարկություններին",
+            "url": "https://news.am/hy/news/1082396",
+            "date": "2026-12-19T16:22:00.000Z",
+            "image": "https://news.am/storage/media/26/05/27/a62jJykzwWD5Z6Fu.webp"
+          },
+          {
+            "title": "ԱՄՆ Սենատում Nvidia-ից պահանջել են պարզաբանել Թրամփի դերն ընկերության ղեկավարի վերադարձի հարցում",
+            "url": "https://news.am/hy/news/1082395",
+            "date": "2026-12-19T16:07:00.000Z",
+            "image": "https://news.am/storage/media/26/11/13/Ls1tBLffRCWdP9WH.webp"
+          },
+          {
+            "title": "Փողոցային ցույցերն ընդգրկել են Ֆրանսիայի քաղաքները․ տեղի են ունեցել բախումներ",
+            "url": "https://news.am/hy/news/1082404",
+            "date": "2026-12-19T15:37:32.000Z",
+            "image": "https://news.am/storage/media/26/12/19/UkWFUeuVjOxKVloB.webp"
+          },
+          {
             "title": "Reuters. ԱՄՆ Սենատը մտադիր է պարզել, թե ով է համոզել Թրամփին պատերազմ սկսել Իրանի դեմ",
             "url": "https://news.am/hy/news/1082386",
             "date": "2026-12-19T15:06:00.000Z",
@@ -11142,24 +11160,6 @@
             "url": "https://news.am/hy/news/1082362",
             "date": "2026-12-19T11:39:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/42Ja39Z89ugSYANY.webp"
-          },
-          {
-            "title": "ԱՄՆ դատարանը Թրամփի վարչակազմին պարտավորեցրել է վերականգնել Կալիֆոռնիայի համալսարանի 1,2 մլրդ դոլարի դրամաշնորհները",
-            "url": "https://news.am/hy/news/1082350",
-            "date": "2026-12-19T10:23:00.000Z",
-            "image": "https://images.unsplash.com/photo-1593115057322-e94b77572f20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxfHwlRDElODElRDElODMlRDAlQjR8ZW58MHx8fHwxNzg4NTg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=1080"
-          },
-          {
-            "title": "Իսրայելի վարչապետը համաձայնել է զորքերը դուրս բերել Լիբանանից «Հեզբոլլահի» զինաթափման դիմաց․ ԶԼՄ",
-            "url": "https://news.am/hy/news/1082349",
-            "date": "2026-12-19T10:08:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp"
-          },
-          {
-            "title": "Սպիտակ տունը չի բացառում, որ Կուբայի պարագայում կարող է կրկնվել Մադուրոյի ձերբակալման սցենարը",
-            "url": "https://news.am/hy/news/1082345",
-            "date": "2026-12-19T09:37:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/z0QLl61yncowzMrZ.webp"
           }
         ]
       },
@@ -11234,6 +11234,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Վանկուվերն» առաջին անգամ նվաճեց ՄԼՍ-ի գավաթը, Թոմաս Մյուլերը՝ 36-րդ տիտղոսը (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/171018/",
+            "date": "2026-12-19T15:52:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171018.jpg"
+          },
+          {
             "title": "Գևորգ Ղազարյանն այցելել է Վանաձորի ֆուտբոլի ակադեմիա (ֆոտո)",
             "url": "https://sport.news.am/arm/news/171017/",
             "date": "2026-12-19T15:21:00.000Z",
@@ -11286,12 +11292,6 @@
             "url": "https://sport.news.am/arm/news/171009/",
             "date": "2026-12-18T21:13:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171009.jpg"
-          },
-          {
-            "title": "«Լացիոյի» տպավորիչ հաղթանակը՝ 6:2",
-            "url": "https://sport.news.am/arm/news/171008/",
-            "date": "2026-12-18T19:25:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171008.jpg"
           }
         ]
       },
@@ -11564,6 +11564,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Գերմանիայում վարորդը Volkswagen Passat-ով մոտ մեկ կիլոմետր անցել է մետրոյի թունելով",
+            "url": "https://news.am/hy/news/1082390",
+            "date": "2026-12-19T15:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/O1we8fTOqxYkDGm6.webp"
+          },
+          {
             "title": "Բեռլինում սիրիացու են ձերբակալել Սուրբ Ծննդյան տոնավաճառում ահաբեկչություն նախապատրաստելու կասկածանքով",
             "url": "https://news.am/hy/news/1082380",
             "date": "2026-12-19T14:35:00.000Z",
@@ -11616,12 +11622,6 @@
             "url": "https://news.am/hy/news/1082376",
             "date": "2026-12-19T11:45:20.000Z",
             "image": "https://news.am/storage/media/26/12/19/48hxngtNWSQeM00u.webp"
-          },
-          {
-            "title": "Մոսկվայի Butler ռեստորանի հրդեհին բարդության երրորդ աստիճան է տրվել",
-            "url": "https://news.am/hy/news/1082374",
-            "date": "2026-12-19T11:33:07.000Z",
-            "image": "https://news.am/storage/media/26/12/19/hQjnKOrMrpvhQOaE.webp"
           }
         ]
       },
@@ -11629,6 +11629,12 @@
         "categoryKey": "society",
         "label": "Հասարակություն",
         "articles": [
+          {
+            "title": "Անհիմն հայցերով խաթարվում է ԶԼՄ-ների բնականոն աշխատանքը․ սա խիստ մտահոգիչ է․ հայտարարություն",
+            "url": "https://news.am/hy/news/1082410",
+            "date": "2026-12-19T16:18:06.000Z",
+            "image": "https://news.am/storage/media/26/12/19/RK7SHZDxUA69aaCL.webp"
+          },
           {
             "title": "«Փաստ». Որքա՞ն ժամանակով կերկարաձգվի անհայտ կորած զինծառայողների ընտանիքներին տրվող սոցիալական աջակցությունը",
             "url": "https://news.am/hy/news/1082311",
@@ -11682,12 +11688,6 @@
             "url": "https://news.am/hy/news/1082090",
             "date": "2026-12-18T04:38:00.000Z",
             "image": "https://news.am/storage/media/26/12/18/VelRrLZpIaPNQn51.webp"
-          },
-          {
-            "title": "«Հրապարակ»․ Պադավատները՝ խցանումների պատճառ",
-            "url": "https://news.am/hy/news/1082095",
-            "date": "2026-12-18T04:32:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/onEz1XM1Rp99bwWx.webp"
           }
         ]
       },
@@ -11764,6 +11764,24 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "США одобрили продажу Грузии оружия на $11,7 млн вопреки возражениям в Сенате",
+            "url": "https://news.am/ru/news/1082396",
+            "date": "2026-12-19T16:22:00.000Z",
+            "image": "https://news.am/storage/media/26/05/27/a62jJykzwWD5Z6Fu.webp"
+          },
+          {
+            "title": "В Сенате США потребовали от Nvidia объяснить роль Трампа в возвращении главы компании",
+            "url": "https://news.am/ru/news/1082395",
+            "date": "2026-12-19T16:07:00.000Z",
+            "image": "https://news.am/storage/media/26/11/13/Ls1tBLffRCWdP9WH.webp"
+          },
+          {
+            "title": "Уличные протесты охватили города Франции: произошли столкновения",
+            "url": "https://news.am/ru/news/1082404",
+            "date": "2026-12-19T15:37:32.000Z",
+            "image": "https://news.am/storage/media/26/12/19/UkWFUeuVjOxKVloB.webp"
+          },
+          {
             "title": "Reuters: Сенат США намерен расследовать, кто убедил Трампа начать войну с Ираном",
             "url": "https://news.am/ru/news/1082386",
             "date": "2026-12-19T15:06:00.000Z",
@@ -11804,24 +11822,6 @@
             "url": "https://news.am/ru/news/1082362",
             "date": "2026-12-19T11:39:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/42Ja39Z89ugSYANY.webp"
-          },
-          {
-            "title": "Суд США обязал администрацию Трампа восстановить гранты Калифорнийскому университету на $1,2 млрд",
-            "url": "https://news.am/ru/news/1082350",
-            "date": "2026-12-19T10:23:00.000Z",
-            "image": "https://images.unsplash.com/photo-1593115057322-e94b77572f20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxfHwlRDElODElRDElODMlRDAlQjR8ZW58MHx8fHwxNzg4NTg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=1080"
-          },
-          {
-            "title": "СМИ: Премьер Израиля согласился вывести войска из Ливана в обмен на разоружение «Хезболлы»",
-            "url": "https://news.am/ru/news/1082349",
-            "date": "2026-12-19T10:08:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp"
-          },
-          {
-            "title": "В Белом доме допустили операцию против Кубы по сценарию захвата Мадуро",
-            "url": "https://news.am/ru/news/1082345",
-            "date": "2026-12-19T09:37:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/z0QLl61yncowzMrZ.webp"
           }
         ]
       },
@@ -11896,6 +11896,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Ванкувер» впервые стал победителем МЛС, Томас Мюллер выиграл 36-й титул (видео)",
+            "url": "https://sport.news.am/rus/news/171018/",
+            "date": "2026-12-19T15:52:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171018.jpg"
+          },
+          {
             "title": "«Интер» оказался сильнее «Лечче» (видео)",
             "url": "https://sport.news.am/rus/news/171011/",
             "date": "2026-12-18T21:40:00.000Z",
@@ -11948,12 +11954,6 @@
             "url": "https://sport.news.am/rus/news/171000/",
             "date": "2026-12-18T14:05:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171000.jpg"
-          },
-          {
-            "title": "Эрлинг Холанд в образе Санты порадовал детей (видео)",
-            "url": "https://sport.news.am/rus/news/170998/",
-            "date": "2026-12-18T13:01:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170998.jpg"
           }
         ]
       },
@@ -11961,6 +11961,12 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "Азербайджан направит более $5,1 млрд на военные расходы в 2027 году",
+            "url": "https://news.am/ru/news/1082413",
+            "date": "2026-12-19T16:24:50.000Z",
+            "image": "https://news.am/storage/media/26/12/19/NySLBjirGuYeAk7H.webp"
+          },
           {
             "title": "22 декабря состоится форум Армянской Ассоциации Агентств Недвижимости",
             "url": "https://news.am/ru/news/1082392",
@@ -12014,12 +12020,6 @@
             "url": "https://news.am/ru/news/1082307",
             "date": "2026-12-19T04:43:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/wfwIIK5iIMczyC1J.webp"
-          },
-          {
-            "title": "Экономическое прикрытие политической расправы: о чём свидетельствует дело Царукяна? - «Паст»",
-            "url": "https://news.am/ru/news/1082304",
-            "date": "2026-12-19T04:38:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/wtiTeJD45d6pX79S.webp"
           }
         ]
       },
@@ -12226,6 +12226,12 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "В Германии водитель проехал около километра по тоннелю метро на Volkswagen Passat",
+            "url": "https://news.am/ru/news/1082390",
+            "date": "2026-12-19T15:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/19/O1we8fTOqxYkDGm6.webp"
+          },
+          {
             "title": "В Берлине задержали сирийца по подозрению в подготовке теракта на рождественской ярмарке",
             "url": "https://news.am/ru/news/1082380",
             "date": "2026-12-19T14:35:00.000Z",
@@ -12278,12 +12284,6 @@
             "url": "https://news.am/ru/news/1082376",
             "date": "2026-12-19T11:45:20.000Z",
             "image": "https://news.am/storage/media/26/12/19/48hxngtNWSQeM00u.webp"
-          },
-          {
-            "title": "Пожару в ресторане Butler в Москве присвоили третий ранг сложности",
-            "url": "https://news.am/ru/news/1082374",
-            "date": "2026-12-19T11:33:07.000Z",
-            "image": "https://news.am/storage/media/26/12/19/hQjnKOrMrpvhQOaE.webp"
           }
         ]
       },
@@ -12291,6 +12291,12 @@
         "categoryKey": "society",
         "label": "Общество",
         "articles": [
+          {
+            "title": "Заявление: Необоснованные иски нарушают нормальную работу СМИ, и это вызывает серьёзную обеспокоенность",
+            "url": "https://news.am/ru/news/1082410",
+            "date": "2026-12-19T16:18:06.000Z",
+            "image": "https://news.am/storage/media/26/12/19/RK7SHZDxUA69aaCL.webp"
+          },
           {
             "title": "«Паст»: На какой срок продлят социальную поддержку семей пропавших без вести военнослужащих",
             "url": "https://news.am/ru/news/1082311",
@@ -12344,12 +12350,6 @@
             "url": "https://news.am/ru/news/1081972",
             "date": "2026-12-17T11:08:45.000Z",
             "image": "https://news.am/storage/media/26/12/17/pglltTXkunGAvS00.webp"
-          },
-          {
-            "title": "В Армении расширили перечень форм ухода за пожилыми людьми",
-            "url": "https://news.am/ru/news/1081903",
-            "date": "2026-12-17T07:30:52.000Z",
-            "image": "https://news.am/storage/media/26/12/17/TsGNAZ3RO6VwG0f8.webp"
           }
         ]
       },
