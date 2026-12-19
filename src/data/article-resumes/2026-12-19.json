@@ -879,6 +879,22 @@
     "lastCallAt": "2026-12-19T18:31:20.369Z",
     "geminiAt": "2026-12-19T18:31:20.369Z"
   },
+  "https://armenpress.am/hy/article/1268780": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբերի 20-ին, ժամը 01:36-ին (Գրինվիչի ժամանակով՝ դեկտեմբերի 19-ին ժամը 21:36-ին) ՀՀ ՆԳՆ Սեյսմիկ պաշտպանության տարածքային ծառայության սեյսմոլոգիական ցանցի կողմից գրանցվել է հյուսիսային լայնության 38.92⁰ և արևելյան երկայնության 43.73⁰ աշխարհագրական կոորդինատներով Թուրքիա՝ Վան քաղաքից 56 կմ հյուսիս-արևելք, օջախի 10 կմ խորությամբ 5.7 մագնիտուդով երկրաշարժ։ Այս մասին տեղեկություն տվեց ՀՀ ՆԳՆ փրկարար ծառայությունը։ Երկրաշարժը զգացվել է Երևան քաղաքում 3-4 բալ, Կոտայքի մարզում 3-4 բալ, Արարատի մարզում 3 բալ և Արմավիրի, Վայոց Ձոր և Սյունիքի մարզերում 3 բալ ուժգնությամբ։"
+    },
+    "url": "https://armenpress.am/hy/article/1268780",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Թուրքիայում տեղի ունեցած երկրաշարժը զգացվել է նաև Հայաստանի տարածքում",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/20/ZnYRm4NnpfVEn2EacsOqatSHXqeF7mFJA6caBEJY.webp",
+    "rubric": "armenie",
+    "date": "2026-12-19T22:08:00.000Z",
+    "checkedAt": "2026-12-19T22:32:05.954Z",
+    "hash": "0da45be403d1",
+    "lastCallAt": "2026-12-19T22:32:05.954Z"
+  },
   "https://armenpress.am/ru/article/1268747": {
     "attempts": 1,
     "resumes": {
@@ -5591,6 +5607,23 @@
     "lastCallAt": "2026-12-19T21:56:22.110Z",
     "geminiAt": "2026-12-19T21:56:22.110Z"
   },
+  "https://sport.news.am/arm/news/171029/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Իսպանիայի Լա Լիգայի առաջնության 17-րդ տուրում չեմպիոն «Բարսելոնան» ընդունել է «Ռեալ Սոսիեդադին» եւ պարտության մատնել 3:0 հաշվով։ Առաջին 5 րոպեում դուբլի հեղինակ է դարձել բրազիլացի հարձակվող Ռաֆինյան, իսկ նրա գոլային փոխանցումից հետո աչքի է ընկել պորտուգալացի պաշտպան Ժոաու Կանսելուն։ Հանդիպման 38-րդ րոպեին կարմիր քարտ է ստացել իսպանացի պաշտպան Խերարդ Մարտինը։ «Բարսելոնան» 51 միավորով գլխավորում է մրցաշարային աղյուսակը, իսկ «Ռեալ Սոսիեդադը» 25 միավորով 7-րդն է։"
+    },
+    "url": "https://sport.news.am/arm/news/171029/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ռաֆինյայի դուբլը նպաստեց «Բարսելոնայի» հաղթանակին (տեսանյութ)",
+    "image": "https://sport.news.am/static/news/b/2026/12/171029.jpg",
+    "rubric": "sports",
+    "date": "2026-12-19T22:01:00.000Z",
+    "checkedAt": "2026-12-19T22:32:05.954Z",
+    "hash": "e6e3aba23fbd",
+    "lastCallAt": "2026-12-19T22:32:05.954Z",
+    "geminiAt": "2026-12-19T22:32:05.954Z"
+  },
   "https://sport.news.am/eng/news/171018/": {
     "attempts": 1,
     "resumes": {
@@ -5622,6 +5655,22 @@
     "checkedAt": "2026-12-19T21:56:22.110Z",
     "hash": "cd3c3ca413c2",
     "lastCallAt": "2026-12-19T21:56:22.110Z"
+  },
+  "https://sport.news.am/eng/news/171029/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "In a La Liga matchday 17 fixture, Barcelona defeated Real Sociedad 3–0 at home. Brazilian forward Raphinha scored a brace, and Portuguese defender Joao Cancelo added a goal. Barcelona leads the league table with 51 points, while Real Sociedad sits in 7th place with 25 points."
+    },
+    "url": "https://sport.news.am/eng/news/171029/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Barcelona thrash Real Sociedad (video)",
+    "image": "https://sport.news.am/static/news/b/2026/12/171029.jpg",
+    "rubric": "sports",
+    "date": "2026-12-19T22:01:00.000Z",
+    "checkedAt": "2026-12-19T22:32:05.954Z",
+    "hash": "7b7b2f9b82ea",
+    "lastCallAt": "2026-12-19T22:32:05.954Z"
   },
   "https://sport.news.am/rus/news/171018/": {
     "attempts": 2,
@@ -5737,6 +5786,22 @@
     "checkedAt": "2026-12-19T21:56:22.110Z",
     "hash": "f2987a35a1d5",
     "lastCallAt": "2026-12-19T21:56:22.110Z"
+  },
+  "https://sport.news.am/rus/news/171029/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В матче 17-го тура испанской Ла Лиги чемпион «Барселона» дома обыграл «Реал Сосьедад» со счетом 3:0. За каталонский клуб дубль оформил бразильский форвард Рафинья, один раз отличился португальский защитник Жоау Канселу. «Барселона» возглавляет турнирную таблицу, имея в активе 51 очко, а «Реал Сосьедад» (25 очков) занимает 7-е место."
+    },
+    "url": "https://sport.news.am/rus/news/171029/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Дубль Рафиньи поспособствовал победе «Барселоны» (видео)",
+    "image": "https://sport.news.am/static/news/b/2026/12/171029.jpg",
+    "rubric": "sports",
+    "date": "2026-12-19T22:01:00.000Z",
+    "checkedAt": "2026-12-19T22:32:05.954Z",
+    "hash": "7917aca9e4d3",
+    "lastCallAt": "2026-12-19T22:32:05.954Z"
   },
   "https://www.oragark.com/hy/35-years-without-vardan-but-with-vardan-memorial-evening-for-vardan-bakhshyan/": {
     "attempts": 2,
