@@ -1,0 +1,43 @@
+# Analyse des workflows à chaque PR qui en touche un : ce sont eux qui portent
+# les secrets, une injection ou une permission trop large s'y glisse sans qu'un
+# test métier le voie. Chez GitHub (ubuntu-latest), jamais sur la maison : une
+# PR est le code d'autrui. Lecture seule, aucun secret.
+#
+# Outils épinglés : actionlint par version ET empreinte SHA-256 du binaire
+# (releases de rhysd/actionlint, fichier checksums), zizmor par version.
+# zizmor tourne hors ligne (déterministe, sans jeton) et ne bloque que les
+# alertes de sévérité haute ; les assumées sont dans .github/zizmor.yml.
+name: Workflows — analyse
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+      - '.github/zizmor.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    env:
+      ACTIONLINT_VERSION: 1.7.12
+      ACTIONLINT_SHA256: 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: actionlint (binaire vérifié par empreinte)
+        run: |
+          set -euo pipefail
+          archive="actionlint_${ACTIONLINT_VERSION}_linux_amd64.tar.gz"
+          curl -fsSL -o "$RUNNER_TEMP/$archive" \
+            "https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT_VERSION}/$archive"
+          echo "${ACTIONLINT_SHA256}  $RUNNER_TEMP/$archive" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP" actionlint
+          "$RUNNER_TEMP/actionlint" -color
+
+      - name: zizmor (alertes de sévérité haute)
+        run: pipx run zizmor==1.33.1 --offline --no-progress --min-severity high .github/workflows

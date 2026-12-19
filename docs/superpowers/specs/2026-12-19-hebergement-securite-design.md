@@ -216,19 +216,32 @@ dépôt privé gratuit) et une simple alerte (détection après coup).
 
 - Le robot **ne peut plus écrire sur `main`** : il n'est dans aucune liste de
   contournement du ruleset. Il pousse ses commits sur une branche dédiée
-  (`robot-data`).
-- Un workflow sur **`ubuntu-latest`** (jamais sur `maison`), déclenché par ce
-  push, vérifie que le diff avec `main` ne touche **que** `src/data/`,
-  `public/cc/` et `public/da/`, puis porte ces commits sur `main`. Tout autre
+  (`robot-data/<…>`).
+- Un workflow sur **`ubuntu-latest`** (jamais sur `maison`), `robot-promote.yml`,
+  vérifie que le diff avec `main` ne touche **que** `src/data/`, `public/cc/` et
+  `public/da/` (et par extension), puis porte ces commits sur `main`. Tout autre
   chemin → refus, rien n'est fusionné, alerte téléphone et issue.
+- **Décisions prises à l'implémentation.** (1) Un push fait avec `GITHUB_TOKEN`
+  ne déclenche aucun workflow : ce n'est donc pas le push qui lance la
+  promotion, c'est `scripts/robot-push.mjs` qui la **lance lui-même** par
+  `workflow_dispatch` (déclencheur unique de `robot-promote.yml`, gardé sur
+  `main` : un run lancé depuis `robot-data/**` exécuterait le YAML de cette
+  branche). (2) Il attend la fin de la promotion **600 s par défaut**
+  (`ROBOT_PUSH_TIMEOUT_MS`), pour que le registre social soit sur `main` avant
+  l'envoi. (3) Toute identité du robot **autre que `GITHUB_TOKEN`** rouvrirait
+  le trou « YAML venu d'une branche du robot » : un push fait avec un autre
+  jeton déclencherait les workflows de cette branche. Seule la promotion, qui
+  exécute le code de `main`, peut utiliser l'App « armenieinfo-promotion »
+  (facultative tant qu'elle n'existe pas : repli sur `GITHUB_TOKEN`).
 - Conséquences : la recette des VM (`infra/home/`), les workflows et les
-  scripts ne changent que par une PR de Nareg. Le déclencheur `push` de
-  `hourly.yml` peut rester tel quel : un push fait avec `GITHUB_TOKEN` ne
-  relance aucun workflow, donc pas de boucle (la « minuterie de 5 min » du 18
-  n'a plus lieu d'être).
-- Coût : ~300–400 min d'Actions par mois sur les 2 000 du dépôt privé ;
-  `main` reçoit l'instantané ~1 min après le déploiement (le passage déploie
-  depuis sa propre copie, comme aujourd'hui).
+  scripts ne changent que par une PR de Nareg. `hourly.yml` ignore les commits
+  de promotion (`robot: …`) pour ne pas se relancer en boucle.
+- Coût : la branche de données coûte **un run de promotion par poussée du
+  robot**, arrondi à la minute par GitHub : **~1 000 min/mois** (et non 300–400).
+  Total estimé du dépôt privé : **~1 300–1 500 min sur 2 000**. À mesurer le
+  premier mois (déjà prévu par la conception du 18) ; `main` reçoit
+  l'instantané ~1 min après le déploiement (le passage déploie depuis sa propre
+  copie, comme aujourd'hui).
 - **Laissé au constructeur, à vérifier** : quelle identité porte les commits
   sur `main` malgré le ruleset (GitHub Actions ou une GitHub App en
   contournement, la seule) ; comment porter les commits quand `main` a avancé

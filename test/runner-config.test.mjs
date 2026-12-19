@@ -282,3 +282,21 @@ test('aucun scalaire YAML nu ne contient « : »', () => {
       })
   }
 })
+
+// Les workflows sont du code qui porte les secrets : une PR qui en modifie un
+// est analysée chez GitHub (jamais sur la maison) par actionlint et zizmor,
+// dont les versions — et l'empreinte du binaire — sont épinglées.
+test('workflows-lint tourne sur les PR, chez GitHub, outils épinglés', () => {
+  const y = read('workflows-lint.yml')
+  assert.deepEqual(triggers(y), ['pull_request'])
+  assert.match(y, /^ {4}paths:\n {6}- '\.github\/workflows\/\*\*'$/m)
+  assert.deepEqual(runsOn(y), ['ubuntu-latest'])
+  assert.match(y, /^permissions:\n {2}contents: read$/m, 'lecture seule')
+  assert.match(y, /uses: actions\/checkout@[0-9a-f]{40} # v\d+\.\d+\.\d+/)
+  assert.match(y, /ACTIONLINT_VERSION: \d+\.\d+\.\d+/)
+  assert.match(y, /ACTIONLINT_SHA256: [0-9a-f]{64}/)
+  assert.ok(y.includes('sha256sum -c'), 'empreinte du binaire vérifiée')
+  assert.match(y, /zizmor==\d+\.\d+\.\d+/)
+  assert.match(y, /\bactionlint\b/)
+  assert.doesNotMatch(y, /zizmor(?!==)\s+\.github|releases\/latest|@latest/, 'ni dernière version, ni zizmor non épinglé')
+})
