@@ -80,7 +80,7 @@ export async function loadCulture(dir, log = console) {
   for (const name of await invalidDirs(dir)) log.warn(`  ⚠ ${invalidDirMessage(name)}`)
   for (const slug of await articleSlugs(dir)) {
     const raw = await readArticle(dir, slug)
-    const { errors, notes, langs } = validateArticle({ ...raw, videos })
+    const { errors, notes, langs, shorts } = validateArticle({ ...raw, videos })
     for (const e of errors) log.warn(`  ⚠ culture/${slug} : ${e}`)
     // Une de/it absente est le cas normal (deux lignes par article et par
     // heure) ; une de/it périmée ou invalide quitte une URL déjà en ligne.
@@ -93,6 +93,7 @@ export async function loadCulture(dir, log = console) {
       image: raw.meta.image ?? null,
       sources: raw.meta.sources.filter((s) => typeof s?.url === 'string' && s.url.startsWith('https://')),
       langs,
+      shorts,
     })
   }
   return out.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))

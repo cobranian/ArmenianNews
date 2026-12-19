@@ -221,3 +221,25 @@ test('(v) variante hors file : sa propre clé, URL et image de l’article, titr
   assert.deepEqual(reelItems([], reels), [])
   assert.deepEqual(reelItems([a], { v: { en: { asset: 'en-v.mp4', music: '♪', article: 'erebouni' } } }), [])
 })
+
+test('(q) question au spectateur dans les légendes des Reels', async () => {
+  const { QUESTION_FALLBACK } = await import('../scripts/lib/culture-short.mjs')
+  const manifest = { duduk: { fr: { asset: 'fr-duduk.mp4', music: '♪ x' } } }
+  const a = { ...article('duduk'), shorts: { fr: { ytQuestion: 'Et vous ?' } } }
+  const [r] = reelItems([a], manifest)
+  assert.equal(r.question, 'Et vous ?')
+  assert.equal(reelItems([article('duduk')], manifest)[0].question, QUESTION_FALLBACK.fr)
+  const v = reelItems([article('duduk')], { 'duduk-b': { fr: { asset: 'x.mp4', music: 'm', article: 'duduk' } } })[0]
+  assert.equal(v.question, QUESTION_FALLBACK.fr)
+  assert.equal(compose('facebook', r).description.split('\n\n')[2], 'Et vous ?')
+  const ig = compose('instagram', r).caption.split('\n\n')
+  assert.equal(ig[2], 'Et vous ?')
+  const long = { ...r, description: 'x'.repeat(3000) }
+  const cap = compose('instagram', long).caption
+  assert.ok(cap.includes('Et vous ?'))
+  assert.ok([...cap].length <= 2200)
+  assert.ok(cap.includes('armenieinfo.ch/culture/duduk/'))
+  const [c] = cultureItems([a])
+  assert.ok(!compose('facebook', c).message.includes('Et vous ?'))
+  assert.ok(!compose('instagram', { ...c, image: { url: 'u' } }).caption.includes('Et vous ?'))
+})
