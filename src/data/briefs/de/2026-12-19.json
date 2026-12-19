@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-19",
+  "lang": "de",
+  "generatedAt": "2026-12-19T03:30:43.091Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten über innenpolitische Spannungen, Grenzfragen mit Aserbaidschan und diplomatische Aktivitäten der Regierung Paschinjan.",
+  "topics": [
+    {
+      "title": "Opposition lehnt Verfassungsreferendum ab",
+      "text": "Die armenische Opposition hat eine Erklärung unterzeichnet, in der sie verspricht, nicht für das geplante Verfassungsreferendum zu stimmen. Dies zeigt die anhaltenden politischen Spannungen im Land.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lopposition-armenienne-signe-une-declaration-promettant-de-ne-pas-voter-pour-le-referendum-constitutionnel/",
+          "title": "L’opposition arménienne signe une déclaration promettant de ne pas voter pour le référendum constitutionnel"
+        }
+      ]
+    },
+    {
+      "title": "Staatsanwaltschaft fordert Vermögensbeschlagnahmung bei Karen Vanetsyan",
+      "text": "Die Staatsanwaltschaft beantragt die Konfiszierung von sechs Immobilien und 183 Milliarden Dram von Karen Vanetsyan. Das Verfahren deutet auf eine Fortsetzung der Korruptionsbekämpfung hin.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-parquet-demande-la-confiscation-de-6-biens-immobiliers-et-183-milliards-de-drams-a-karen-vanetsyan/",
+          "title": "Le parquet demande la confiscation de 6 biens immobiliers et 183 milliards de drams à Karen Vanetsyan"
+        }
+      ]
+    },
+    {
+      "title": "Paschinjan drängt auf schnelle Grenzabgrenzung in Sjunik",
+      "text": "Premierminister Paschinjan fordert eine rasche Abgrenzung der Grenze zu Aserbaidschan in der Region Sjunik. Auch die Türkei-Armenien-Gespräche scheinen laut Paschinjan eine Einigung über eine Grenzöffnung erzielt zu haben.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-appelle-a-une-delimitation-rapide-de-la-frontiere-avec-lazerbaidjan-en-syunik/",
+          "title": "Le Premier ministre Pachinian appelle à une délimitation rapide de la frontière avec l’Azerbaïdjan en Syunik"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-turquie-la-feuille-de-route-pour-louverture-de-la-frontiere-aurait-deja-ete-convenue-affirme",
+          "title": "Arménie-Turquie : la feuille de route pour l’ouverture de la frontière aurait déjà été convenue, affirme Pashinyan"
+        }
+      ]
+    },
+    {
+      "title": "Aserbaidschans Präsident Aliyev sieht Frieden durch TRIPP-Route als unumkehrbar",
+      "text": "Ilham Aliyev erklärte, die geplante TRIPP-Transportroute mache den Frieden mit Armenien unumkehrbar. Dies unterstreicht die Bedeutung von Infrastrukturprojekten für die regionale Stabilität.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-azerbaidjanais-aliyev-affirme-que-la-route-tripp-rend-la-paix-avec-larmenie-irreversible/",
+          "title": "Le président azerbaïdjanais Aliyev affirme que la route TRIPP rend la paix avec l’Arménie irréversible"
+        }
+      ]
+    },
+    {
+      "title": "Umweltwarnung vor Goldminenprojekt bei Wanadsor",
+      "text": "Umweltgruppen warnen vor einem Goldminenprojekt in der Nähe von Wanadsor. Sie befürchten negative ökologische Auswirkungen auf die Region.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-groupe-environnemental-alerte-sur-un-projet-de-mine-dor-pres-de-vanadzor/",
+          "title": "Un groupe environnemental alerte sur un projet de mine d’or près de Vanadzor"
+        }
+      ]
+    },
+    {
+      "title": "Stadtumbauprojekt in Jerewan mit französischer Expertise",
+      "text": "Der Bürgermeister von Jerewan und der französische Architekt Jean-Michel Wilmotte besprechen ein Stadtumbauprojekt. Ziel ist eine Neugestaltung des städtischen Raums.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268665",
+          "title": "Le maire d’Erevan et l’architecte français Jean-Michel Wilmotte évoquent un projet de réaménagement urbain"
+        }
+      ]
+    },
+    {
+      "title": "Armenpress feiert 108-jähriges Jubiläum",
+      "text": "Armenpress feiert sein 108-jähriges Bestehen und erhält Glückwünsche von hohen Staatsvertretern. Die Nachrichtenagentur gilt als wichtige Institution der armenischen Medienlandschaft.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268698",
+          "title": "L’agence de presse Armenpress continue de recevoir des messages de félicitations à l’occasion du 108e anniversaire de sa fondation"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268647",
+          "title": "Armenpress célèbre son 108e anniversaire, salué par les félicitations de hauts responsables de l’État"
+        }
+      ]
+    }
+  ]
+}

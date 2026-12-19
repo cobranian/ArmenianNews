@@ -66,7 +66,7 @@
     "geminiAt": "2026-12-18T11:30:52.678Z"
   },
   "https://armenianweekly.com/2026/12/18/un-agreement-opens-door-to-saving-armenian-monastery-in-cyprus/": {
-    "attempts": 13,
+    "attempts": 14,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/18/un-agreement-opens-door-to-saving-armenian-monastery-in-cyprus/",
     "lang": "en",
@@ -75,7 +75,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/sourp-magar-feature-768x512.jpg",
     "rubric": "opinion",
     "date": "2026-12-18T17:41:48.000Z",
-    "checkedAt": "2026-12-19T02:30:26.107Z"
+    "checkedAt": "2026-12-19T03:33:10.456Z"
   },
   "https://armenieinfo.tv/donald-trump-recoit-lordre-de-la-gloire-de-larmenie/": {
     "attempts": 1,
@@ -820,6 +820,8 @@
     "geminiAt": "2026-12-18T08:30:38.308Z"
   },
   "https://armenpress.am/es/article/1268680": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/es/article/1268680",
     "lang": "es",
     "source": "armenpress",
@@ -827,8 +829,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/18/O1kpgXSQX0QezUYyNvaa4ghOVZ6I3KLqeTP8mwqu.webp",
     "rubric": "armenie",
     "date": "2026-12-18T10:11:00.000Z",
-    "checkedAt": "2026-12-18T10:31:27.651Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "63035cd4a891",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://armenpress.am/es/article/1268682": {
     "attempts": 1,
@@ -1460,26 +1463,36 @@
     "lastCallAt": "2026-12-18T09:30:59.360Z"
   },
   "https://armenpress.am/hy/article/1268690": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իդրամ և IDBank-ը հայտարարել են 2026 թվականի դեկտեմբերի 18-ից 2027 թվականի հունվարի 14-ը ներառյալ վճարող արշավ։ Իդրամ QR վճարումներ կատարելիս 5000 ՀՀ դրամ և ավելի գումարով յուրաքանչյուր հաճախորդ կստանա 3% ակնթարթային idcoin։ Արշավի ընթացքում մեկ հաճախորդի առավելագույն վարձատրությունը կազմելու է 10 000 idcoin հարկումից հետո։ Վճարումները հնարավոր են ավելի քան 27 000 վաճառակետում Idram&IDBank հավելվածով։"
+    },
     "url": "https://armenpress.am/hy/article/1268690",
     "lang": "hy",
     "source": "armenpress",
     "title": "3% idcoin՝ յուրաքանչյուր 5000 ՀՀ դրամ ավելի QR վճարումից. Idram&IDBank",
     "image": "https://armenpress.am/storage/images/articles/2026/12/18/oCLevMOqL7Lrv62Zi28KbKG4bB5Bs0Un1m7rpRLF.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-18T09:25:00.000Z",
-    "checkedAt": "2026-12-18T10:31:27.651Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "5497090fc303",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://armenpress.am/hy/article/1268691": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Team Telecom Armenia-ն՝ Apple-ի պաշտոնական գործընկեր, ամանորյա առաջարկով է ներկայացնում iPhone 16, iPhone 17 կամ iPhone Air ձեռք բերելիս անվճար AirPods 5 ականջակալներ։ Առաջարկը ներառում է նաև հատուկ հեռախոսահամար և ապառիկ վաճառք 0% կանխավճարով, 0% սպասարկման և միջնորդավճարով առաջին 6 ամիսների համար։ Ակցիան գործող է դեկտեմբերի 31-ը ներառյալ՝ Team-ի բոլոր վաճառքի կենտրոններում և առցանց խանութում։"
+    },
     "url": "https://armenpress.am/hy/article/1268691",
     "lang": "hy",
     "source": "armenpress",
     "title": "Գնի՛ր iPhone, ստացի՛ր AirPods 5. Team-ը ներկայանում է ամանորյա բացառիկ առաջարկով",
     "image": "https://armenpress.am/storage/images/articles/2026/12/18/XfLT8XfZ1H5ZIHWt1alcHwckb7CnMTmtZPvXz9D5.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-18T09:28:00.000Z",
-    "checkedAt": "2026-12-18T10:31:27.651Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "b0e42cc4a7b3",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://armenpress.am/hy/article/1268692": {
     "url": "https://armenpress.am/hy/article/1268692",
@@ -1493,15 +1506,20 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1268694": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայկական «Զեմֆո» ֆիլմը, որի հեղինակներն են Արեն Մալաքյանը և Վահագն Խաչատրյանը, ընդգրկվել է Ռոտերդամի 56-րդ միջազգային կինոփառատոնի (IFFR) մրցութային ծրագրում։ Ֆիլմի անդրանիկ ցուցադրությունը կկայանա 2027 թվականի փետրվարի 1-ին Նիդեռլանդների Ռոտերդամ քաղաքում։ «Զեմֆոն» պատմում է պատերազմական ժամանակաշրջանում ծնված Զեմֆո անունով հորթի ճակատագրի մասին, որը ձեռքից ձեռք անցնելով հայտնվում է Իրանում և Իրաքյան Քրդստանում։ Ֆիլմը ստեղծվել է վեց տարվա ընթացքում Հայաստանում, Իրանում և Իրաքյան Քրդստանում, իսկ արտադրողն է Oolik Production-ը։"
+    },
     "url": "https://armenpress.am/hy/article/1268694",
     "lang": "hy",
     "source": "armenpress",
     "title": "Հայկական «Զեմֆո» ֆիլմն ընդգրկվել է Ռոտերդամի միջազգային կինոփառատոնի մրցութային ծրագրում",
     "image": "https://armenpress.am/storage/images/articles/2026/12/18/GroreacgAOgHwBrlTmqLwAwDKSoB5xwtdvS0EJWq.webp",
-    "rubric": "armenie",
+    "rubric": "culture",
     "date": "2026-12-18T10:04:00.000Z",
-    "checkedAt": "2026-12-18T10:31:27.651Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "0ca520ec86ad",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://armenpress.am/hy/article/1268695": {
     "attempts": 1,
@@ -2483,6 +2501,10 @@
     "lastCallAt": "2026-12-18T09:30:59.360Z"
   },
   "https://armenpress.am/ru/article/1268687": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Британский журнал The Economist назвал Венгрию страной года 2026. Решение связано с изменениями после парламентских выборов в апреле, когда у власти сменился Виктор Орбан, правивший 16 лет. К власти пришел лидер партии «Тиса» Петер Мадьяр, чье правительство приняло меры против коррупции, повысило прозрачность госзакупок и восстановило сотрудничество с ЕС, что позволило вернуть замороженные фонды. Журнал отмечает, что демократия в стране начинает восстанавливаться, хотя до совершенства еще далеко."
+    },
     "url": "https://armenpress.am/ru/article/1268687",
     "lang": "ru",
     "source": "armenpress",
@@ -2490,19 +2512,25 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/18/tGrSWMbLZeEyfjsFWyMO506vwJ7SGJpxDcU6U1TO.webp",
     "rubric": "monde",
     "date": "2026-12-18T09:38:00.000Z",
-    "checkedAt": "2026-12-18T10:31:27.651Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "892d7a68cac9",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://armenpress.am/ru/article/1268690": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "С 18 декабря 2026 по 14 января 2027 года Idram и IDBank проводят акцию: при оплате по Idram QR на сумму от 5000 драмов начисляется 3% idcoin. Платежи можно совершать более чем в 27 000 торговых точках через приложение Idram&IDBank. Максимальный кэшбэк за период акции составляет 10 000 idcoin после налогообложения. idcoin предоставляется IDBank и облагается налогом в соответствии с законом."
+    },
     "url": "https://armenpress.am/ru/article/1268690",
     "lang": "ru",
     "source": "armenpress",
     "title": "3% idcoin за каждый QR-платёж на сумму от 5 000 драмов РА: Idram&IDBank",
     "image": "https://armenpress.am/storage/images/articles/2026/12/18/oCLevMOqL7Lrv62Zi28KbKG4bB5Bs0Un1m7rpRLF.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-18T09:41:00.000Z",
-    "checkedAt": "2026-12-18T10:31:27.651Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "6c9efcfd19e5",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://armenpress.am/ru/article/1268692": {
     "attempts": 1,
@@ -2947,23 +2975,31 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/18142016/1219Galuzin.jpg",
     "rubric": "armenie",
     "date": "2026-12-18T23:29:52.000Z",
-    "checkedAt": "2026-12-19T00:31:58.903Z"
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "641bda2606c9",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://asbarez.am/archives/514794": {
     "attempts": 1,
-    "resumes": {},
+    "resumes": {
+      "hy": "Իրավապաշտպան Սիրանուշ Սահակեանն ասաց, որ Ռուբեն Վարդանյանն վերջերս հանդիպում է ունեցել Ադրբեջանի մարդու իրավունքների պաշտպան Սապինա Ալիևայի հետ։ Հանդիպման ժամանակ քննարկվել է բոլոր հայ գերիների ընտանիքներին իրենց հարազատներին ծանրոցներ ուղարկելու հնարավորությունը՝ Ամանորի և Սուրբ Ծննդեան առթիվ։ Ալիևան հաստատեց, որ գրասենյակը պատրաստ է ընդունել և փոխանցել ծանրոցները։ Սահակեան հույս հայտնեց, որ Ալեն Սիմոնյանը կօգնի ծանրոցները հասցնել Ալիևայի գրասենյակ։ Նա նաև ողջունեց 1254 աջակցության նամակների փոխանցումը, որոնք հաւաքվել էին Վերոնիքա Զոնապենտի կոչով և հանձնվել Հայաստանի կառավարությանը։ Սահակեան շնորհակալություն հայտնեց Արտակ Բեգլարեանին և Ալեն Սիմոնեանին:n"
+    },
     "url": "https://asbarez.am/archives/514794",
     "lang": "hy",
     "source": "asbarez",
     "title": "Ռուբէն Վարդանեան Վերջերս Հանդիպում Ունեցած Է Ատրպէյճանի Մարդու Իրաւունքներու Պաշտպանին Հետ",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/18142335/1218Siranoush.jpg",
     "rubric": "armenie",
-    "date": "2026-12-18T22:25:22.000Z",
-    "checkedAt": "2026-12-18T22:30:57.881Z"
+    "date": "2026-12-18T23:31:34.000Z",
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "2d4fa64517fb",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://asbarez.am/archives/514798": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "Վարչապետ Նիկոլ Փաշինեանը լրագրողների հետ զրույցի ժամանակ հայտարարեց, որ Պաքուում անազատության մեջ պահված անձերի հարցերը քննարկվել են Մայամիում, առանց մանրամասներ տալու։ Նրա խոսքով՝ «Այդ հարցերը, բնականաբար, քննարկվում են, և այո, Մայամիում էլ են քննարկվել»։ Ադրբեջանի բանտերում ներկայիս 19 հայ գերիներ պահվում են անօրինական կերպով, որոնք դատապարտված են 15 տարից մինչև կյանքի տևողություն բանտարկության։ Դատավարությունները տեղի են ունեցել փակ՝ միջազգային դիտորդների և լրատվամիջոցների բացակայությամբ, մարդու իրավունքների խախտումներով։"
+    },
     "url": "https://asbarez.am/archives/514798",
     "lang": "hy",
     "source": "asbarez",
@@ -2971,7 +3007,9 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/18142719/1219Artzakh.jpg",
     "rubric": "armenie",
     "date": "2026-12-18T23:32:31.000Z",
-    "checkedAt": "2026-12-19T00:31:58.903Z"
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "4d55787c487b",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://asbarez.am/archives/514801": {
     "attempts": 1,
@@ -2986,8 +3024,10 @@
     "checkedAt": "2026-12-18T22:45:54.749Z"
   },
   "https://asbarez.am/archives/514806": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "Վիճակագրական կոմիտեի «Աղքատութեան պատկերը Հայաստանում 2025» զեկոյցը ցույց է տալիս, որ ընդհանուր աղքատությունը նվազել է 21.7%-ից 17.3%-ի, սակայն բազմաչափ աղքատությունը աճել է 13.2%-ից 16.5%-ի։ Այսինքն, ավելի քիչ մարդիկ են ծախսում աղքատության սահմանից քիչ, բայց ավելի շատեր են զրկված պատշաճ բնակարան, ջուր, կրթություն և առողջապահություն։ Շիրակում աղքատների տոկոսը 42.4% է, Տավուշում 40.7%, Երևանում 14.6%։ Բնակչության գրեթե 80%-ը չունի հնարավորություն շաբաթով մեկ տունից հեռու հանգստանալ, 76%-ը՝ այցելել մշակութային միջոցառումներ, կեսը՝ ամսվա մեկ անգամ ճաշկերոյթի մասնակցել։"
+    },
     "url": "https://asbarez.am/archives/514806",
     "lang": "hy",
     "source": "asbarez",
@@ -2995,7 +3035,9 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/18143426/1219poor.jpg",
     "rubric": "armenie",
     "date": "2026-12-18T22:46:51.000Z",
-    "checkedAt": "2026-12-18T23:34:59.880Z"
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "eec3a084add7",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://asbarez.com/ucla-forum-explores-how-armenias-education-system-can-serve-as-a-global-blueprint/": {
     "attempts": 2,
@@ -3143,6 +3185,10 @@
     "lastCallAt": "2026-12-18T08:30:38.308Z"
   },
   "https://civilnet.am/hy/news/1016068": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Վարչապետ Նիկոլ Փաշինյանը հայտարարել է, որ նոր Սահմանադրության կարևորագույն ուղերձներից մեկը պետության հարատևության գաղափարն է, որն ուղղված է ապագա սերունդների համար պետություն պահպանելուն։ Նա ընդգծել է, որ Սահմանադրությունը ընդունվում է հանուն Հայաստանի միշտ գոյություն ունենալու որպես պետություն, իսկ հղում կատարելով հին պատմությանը, նշել է, որ անհրաժեշտ է դարերի ընթացքում պետություն ունենալու դրական ձևակերպումը։ Փաշինյանը ասել է, որ նոր Սահմանադրության օգտին քվեարկելով՝ յուրաքանչյուր քաղաքացի տեր է կանգնում հարատև պետություն ունենալու տեսլականին։ Արդարադատության նախարարությունը նոյեմբերի 23-ին հրապարակել է նախագիծը, որի նախաբանումում հղում չկա Անկախության հռչակագրին, ինչը Ադրբեջանը համարում է խաղաղության պայման, իսկ Երևանը՝ ներքին հարց։ Դեկտեմբերի 16-ին ընդդիմության 41 պատգամավորները հռչակագիր ստորագրեցին՝ պարտավորվելով չքվեարկել հանրաքվեի մասին, իսկ Փաշինյանը դեկտեմբերի 17-ին նշել է, որ դա բարդություններ է ստեղծում, բայց ծրագրերը էապես չի փոխում։"
+    },
     "url": "https://civilnet.am/hy/news/1016068",
     "lang": "hy",
     "source": "civilnet",
@@ -3150,8 +3196,9 @@
     "image": "https://civilnet.am/storage/media/26/12/18/JipdPFeFP3YXonB8.webp",
     "rubric": "politique",
     "date": "2026-12-18T10:59:34.000Z",
-    "checkedAt": "2026-12-18T11:30:52.678Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "268af8ec511f",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://civilnet.am/hy/news/1016069": {
     "attempts": 1,
@@ -3976,6 +4023,10 @@
     "lastCallAt": "2026-12-18T19:12:01.748Z"
   },
   "https://med.news.am/en/news/43403": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The American College of Surgeons' annual report, published in the Journal of the American College of Surgeons, analyzed nearly 24 million adult cancer cases from 2004 to 2023. In 2023, 49.2% of patients had a history of tobacco use and 15.3% were current smokers, with the highest rates in small cell lung cancer (50.8%) and floor of mouth cancer (48.7%). Rural patients traveled farther for care, averaging 86 km for thyroid cancer versus 67 km for urban patients, while only 8% of rural hospitals hold ACS accreditation. Stage I non-small cell lung cancer diagnoses rose from 18.6% to 40.6%, and five-year survival for papillary thyroid cancer was 96% compared to 13.8% for anaplastic thyroid cancer."
+    },
     "url": "https://med.news.am/en/news/43403",
     "lang": "en",
     "source": "newsam",
@@ -3983,10 +4034,13 @@
     "image": "https://med.news.am/static/news/b/2019/02/21113.jpg",
     "rubric": "societe",
     "date": "2026-12-18T04:39:00.000Z",
-    "checkedAt": "2026-12-18T16:30:44.863Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "e62490be3d6d",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://med.news.am/en/news/43405": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://med.news.am/en/news/43405",
     "lang": "en",
     "source": "newsam",
@@ -3994,8 +4048,9 @@
     "image": "https://med.news.am/storage/media/26/12/18/5Y7pncQcIHLgqTJ7.webp",
     "rubric": "societe",
     "date": "2026-12-18T10:44:54.000Z",
-    "checkedAt": "2026-12-18T16:30:44.863Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "e71a627dbd3d",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://med.news.am/en/news/43406": {
     "attempts": 1,
@@ -4078,6 +4133,8 @@
     "lastCallAt": "2026-12-18T10:31:27.651Z"
   },
   "https://med.news.am/hy/news/43405": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://med.news.am/hy/news/43405",
     "lang": "hy",
     "source": "newsam",
@@ -4085,8 +4142,9 @@
     "image": "https://med.news.am/storage/media/26/12/18/5Y7pncQcIHLgqTJ7.webp",
     "rubric": "societe",
     "date": "2026-12-18T10:44:54.000Z",
-    "checkedAt": "2026-12-18T11:30:52.678Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "e23c27b90f42",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://med.news.am/hy/news/43406": {
     "attempts": 1,
@@ -4186,6 +4244,10 @@
     "lastCallAt": "2026-12-18T05:30:43.771Z"
   },
   "https://med.news.am/ru/news/43405": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В 2026 году несколько научных групп представили результаты по созданию вакцин против ВИЧ, выработывающих широко нейтрализующие антитела. В опытах на 24 макаках-резусах у 44% животных зафиксировали активность антител в сыворотке, а у одного — нейтрализацию 52% вирусных вариантов. В клинических испытаниях I фазы в США, ЮАР и Руанде (78 добровольцев) у всех 17 участников, получивших полную схему, выявили целевой иммунный ответ. В препринте за октябрь 2026 года (12 человек) изолировали три моноклональных антитела, нейтрализующих 18–31% вариантов из панели 119 вирусов. Ученые отмечают ограничения: отличия иммунного репертуара приматов и людей, сложные схемы до семи введений, малые выборки и отсутствие доказательной профилактической эффективности."
+    },
     "url": "https://med.news.am/ru/news/43405",
     "lang": "ru",
     "source": "newsam",
@@ -4193,8 +4255,9 @@
     "image": "https://med.news.am/storage/media/26/12/18/5Y7pncQcIHLgqTJ7.webp",
     "rubric": "societe",
     "date": "2026-12-18T10:44:54.000Z",
-    "checkedAt": "2026-12-18T11:30:52.678Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "9c67408a6a57",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://med.news.am/ru/news/43406": {
     "attempts": 1,
@@ -4389,6 +4452,10 @@
     "lastCallAt": "2026-12-18T09:30:59.360Z"
   },
   "https://news.am/en/news/1082155": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Interdepartmental Commission for the Armenia–EU Comprehensive and Enhanced Partnership Agreement (CEPA) held a regular meeting in the Armenian government chaired by Deputy Prime Minister Mher Grigoryan. Representatives of legislative and executive bodies participated in the session. The meeting discussed progress on the CEPA implementation roadmap, with officials presenting reports on completed and planned work. The role of Armenia’s National Assembly in the implementation process was also addressed, after which the deputy premier issued instructions based on the meeting results."
+    },
     "url": "https://news.am/en/news/1082155",
     "lang": "en",
     "source": "newsam",
@@ -4396,8 +4463,9 @@
     "image": "https://news.am/storage/media/26/12/18/5LB0IvbAblJ3b4HU.webp",
     "rubric": "politique",
     "date": "2026-12-18T08:51:00.000Z",
-    "checkedAt": "2026-12-18T10:31:27.651Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "58d3aed01e54",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://news.am/en/news/1082168": {
     "attempts": 1,
@@ -4416,6 +4484,10 @@
     "lastCallAt": "2026-12-18T11:30:52.678Z"
   },
   "https://news.am/en/news/1082178": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Opposition MP Levon Kocharyan stated on Friday at the courthouse that the criminal case against his father, former President Robert Kocharyan, lacks legal basis and aims to isolate government critics. He claimed the detention occurred on Prime Minister Nikol Pashinyan's instructions at the demand of Azerbaijani President Ilham Aliyev, noting three former Artsakh presidents are held in Baku. Levon Kocharyan said his father was arrested two weeks post-surgery despite medical contraindications, worsening his health. He also contrasted the detention conditions with those of an Azerbaijani soldier held for attacking civilians in Shaki village."
+    },
     "url": "https://news.am/en/news/1082178",
     "lang": "en",
     "source": "newsam",
@@ -4423,10 +4495,15 @@
     "image": "https://news.am/storage/media/26/12/18/BAR62rVfdamnqYbx.webp",
     "rubric": "politique",
     "date": "2026-12-18T10:20:00.000Z",
-    "checkedAt": "2026-12-18T12:30:41.689Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "6180f3028225",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://news.am/en/news/1082182": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A preliminary hearing in a new criminal case against former President Robert Kocharyan and his son Sedrak Kocharyan began Friday at the Anti-Corruption Court. The hearing is being held behind closed doors. Robert Kocharyan was absent, and a medical certificate from his detention facility was submitted. The defense requested closed proceedings to maintain medical confidentiality, and the court announced a technical recess before continuing behind closed doors."
+    },
     "url": "https://news.am/en/news/1082182",
     "lang": "en",
     "source": "newsam",
@@ -4434,8 +4511,9 @@
     "image": "https://news.am/storage/media/26/12/18/gQRGlq7569tOA5gy.webp",
     "rubric": "politique",
     "date": "2026-12-18T10:42:00.000Z",
-    "checkedAt": "2026-12-18T12:30:41.689Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "d7d6efa8fb84",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://news.am/en/news/1082187": {
     "attempts": 1,
@@ -6753,6 +6831,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1082157": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Представитель ЮНИСЕФ в Армении Гассан Халиль встретился с председателем Национального собрания РА Рубеном Рубиняном. Стороны обсудили законодательные реформы, защиту прав детей и возможность проведения консультаций по правам ребенка в 2027 году. Халиль представил инициативы по созданию центров прав ребенка в вузах и углублению сотрудничества с областями и бизнесом. Также обсуждалась подготовка к первому в Армении многоиндикаторному кластерному обследованию (MICS), полевой этап которого начнется в 2027 году."
+    },
     "url": "https://news.am/ru/news/1082157",
     "lang": "ru",
     "source": "newsam",
@@ -6760,8 +6842,9 @@
     "image": "https://news.am/storage/media/26/12/18/pMkXy9wi6X27YyXi.webp",
     "rubric": "societe",
     "date": "2026-12-18T08:53:00.000Z",
-    "checkedAt": "2026-12-18T11:30:52.678Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "b9b919cc2efe",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://news.am/ru/news/1082160": {
     "url": "https://news.am/ru/news/1082160",
@@ -6775,6 +6858,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1082162": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Панихида по пианисту и композитору Гари Кесаяну пройдет 20 декабря в 18:00 в церкви «Сурб Мариам Аствацацин» в районе Малатия, а похороны — 21 декабря. Известный представитель армянского джаза скончался накануне на 80-м году жизни. Кесаян родился в 1947 году в Ереване, окончил консерваторию имени Комитаса и начинал карьеру в 1970-х годах. В 1980 году он основал джаз-клуб во Дворце молодежи, позже работал в Лос-Анджелесе, а в 2003 году вернулся в Ереван. Автор более ста композиций, он также писал музыку к фильму «Симфония молчания» и спектаклю «Сорок дней Муса-Дага»."
+    },
     "url": "https://news.am/ru/news/1082162",
     "lang": "ru",
     "source": "newsam",
@@ -6782,8 +6869,9 @@
     "image": "https://news.am/storage/media/26/12/18/IOwcrt4mys51XCLB.webp",
     "rubric": "culture",
     "date": "2026-12-18T09:13:00.000Z",
-    "checkedAt": "2026-12-18T11:30:52.678Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "422b0b7e4a3b",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://news.am/ru/news/1082164": {
     "url": "https://news.am/ru/news/1082164",
@@ -7711,6 +7799,10 @@
     "lastCallAt": "2026-12-18T07:30:48.760Z"
   },
   "https://ru.armradio.am/2026/12/18/%d0%b3%d0%bb%d0%b0%d0%b2%d0%b0-%d0%bc%d0%b2%d0%b4-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b2%d0%be%d0%b7%d0%b2%d1%80%d0%b0%d1%82-%d0%ba-%d1%81%d1%82%d0%b0%d1%80%d0%be%d0%b9-%d1%81%d0%b8%d1%81/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Министр внутренних дел Армении Арпине Саркисян на заседании парламентской комиссии по обороне и безопасности заявила, что возврат к старой системе выдачи паспортов невозможен. По её словам, создан сертифицированный центр обработки данных, реализованы все запланированные процессы, а государство гарантирует эксплуатацию системы частным партнёром в течение 10 лет. С 1 ноября 2026 года действует новая система выдачи биометрических паспортов и ID‑карт: паспорт стоит 28 650 драмов, ID‑карта — 5 950 драмов, срок изготовления — 14 рабочих дней, подача заявления требует предварительной записи на HayPass.am."
+    },
     "url": "https://ru.armradio.am/2026/12/18/%d0%b3%d0%bb%d0%b0%d0%b2%d0%b0-%d0%bc%d0%b2%d0%b4-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b2%d0%be%d0%b7%d0%b2%d1%80%d0%b0%d1%82-%d0%ba-%d1%81%d1%82%d0%b0%d1%80%d0%be%d0%b9-%d1%81%d0%b8%d1%81/",
     "lang": "ru",
     "source": "armradio",
@@ -7718,8 +7810,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/yxcof158d1lssr2xab879roaz30jl091-768x527.webp",
     "rubric": "societe",
     "date": "2026-12-18T10:31:00.000Z",
-    "checkedAt": "2026-12-18T11:30:52.678Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "978706a4dcc6",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://ru.armradio.am/2026/12/18/%d0%ba%d0%b0%d0%ba-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b8%d1%82%d1%81%d1%8f-%d0%ba-%d0%bd%d0%be%d0%b2%d0%be%d0%bc%d1%83-%d0%b3%d0%be%d0%b4%d1%83-%d0%b3%d0%bb/": {
     "attempts": 1,
@@ -8556,6 +8649,10 @@
     "lastCallAt": "2026-12-18T09:30:59.360Z"
   },
   "https://sport.news.am/eng/news/170994/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "World Boxing published its world rankings featuring three Armenian national team boxers. Super heavyweight Davit Chaloyan ranks 8th with 700 points, rising from 11th after successful World Cup performances. Rudolf Garboyan is 17th in the under 50 kg category with 300 points, while women's team leader Elida Kocharyan holds 18th place. The Armenian Boxing Federation's press service reported the updated standings."
+    },
     "url": "https://sport.news.am/eng/news/170994/",
     "lang": "en",
     "source": "newsam",
@@ -8563,8 +8660,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/170994.jpg",
     "rubric": "sports",
     "date": "2026-12-18T09:10:00.000Z",
-    "checkedAt": "2026-12-18T10:31:27.651Z",
-    "stub": true
+    "checkedAt": "2026-12-19T03:33:10.456Z",
+    "hash": "4297318d9c7b",
+    "lastCallAt": "2026-12-19T03:33:10.456Z"
   },
   "https://sport.news.am/eng/news/170995/": {
     "attempts": 1,

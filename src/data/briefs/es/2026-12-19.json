@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-19",
+  "lang": "es",
+  "generatedAt": "2026-12-19T03:30:43.091Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa destaca la agenda diplomática de Armenia con Turquía, la situación de derechos humanos en Azerbaiyán, la influencia política en los medios armenios y temas económicos y culturales relevantes para la diáspora.",
+  "topics": [
+    {
+      "title": "Hoja de ruta con Turquía y detenciones en Miami",
+      "text": "Nikol Pashinyan anunció una hoja de ruta con Turquía para la apertura de la frontera y confirmó gestiones relacionadas con detenidos armenios en Miami. El primer ministro armenio señaló avances en el proceso de normalización bilateral.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-armenia-turquia-hoja-ruta-apertura-frontera/",
+          "title": "Nikol Pashinyan anuncia una hoja de ruta con Turquía para abrir la frontera y confirma gestiones por detenidos en Miami"
+        }
+      ]
+    },
+    {
+      "title": "Historiador talish condenado a 15 años en Azerbaiyán",
+      "text": "El historiador talish Zahireddin Ibrahimov recibió una condena de 15 años de prisión en Azerbaiyán por cargos vinculados a Armenia. Organismos de derechos humanos denuncian la persecución de minorías y voces críticas en el país.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/condena-zahireddin-ibrahimov-azerbaiyan-talish/",
+          "title": "El historiador talish Zahireddin Ibrahimov recibe 15 años de prisión en Azerbaiyán por cargos ligados a Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Tribunal alemán concede asilo a mujer de Artsaj",
+      "text": "Un tribunal alemán frenó la deportación a Azerbaiyán de una mujer originaria de Artsaj y ordenó otorgarle asilo. La decisión judicial reconoce los riesgos de persecución que enfrentaría al ser devuelta.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tribunal-aleman-prohibe-deportacion-mujer-artsaj/",
+          "title": "Tribunal alemán frena la deportación a Azerbaiyán de una mujer de Artsaj y ordena darle asilo"
+        }
+      ]
+    },
+    {
+      "title": "Vínculos políticos en la mayoría de medios armenios",
+      "text": "Un estudio detectó vínculos políticos en 36 de 63 medios de Armenia y en el 90% de los canales de televisión. El informe alerta sobre la independencia editorial y la concentración de la propiedad mediática.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-2026-vinculos-politicos-medios-2026/",
+          "title": "Detectan vínculos políticos en 36 de 63 medios de Armenia y 90% en televisión"
+        }
+      ]
+    },
+    {
+      "title": "Presión rusa y tasa georgiana afectan mercado de gas licuado",
+      "text": "La prohibición rusa y la nueva tasa georgiana presionan el mercado de gas licuado de Armenia, generando incertidumbre en el suministro y los precios internos. El gobierno evalúa medidas para mitigar el impacto.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/prohibicion-rusa-mercado-gas-licuado-armenia/",
+          "title": "Prohibición rusa y tasa georgiana presionan el mercado de gas licuado de Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Película armenia \"Zemfo\" compite en Festival de Róterdam",
+      "text": "La película armenia \"Zemfo\", dirigida por Aren Malakyan y Vahagn Khachatryan, entró en competencia oficial en el Festival Internacional de Cine de Róterdam. La producción representa a Armenia en uno de los certámenes más prestigiosos de Europa.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/zemfo-pelicula-armenia-festival-cine-rotterdam/",
+          "title": "«Zemfo», película armenia dirigida por Aren Malakyan y Vahagn Khachatryan, entra en competencia en el Festival de Róterdam"
+        }
+      ]
+    },
+    {
+      "title": "Sello conjunto Vaticano-Armenia por 350 años de Mekhitar de Sebaste",
+      "text": "El Vaticano y Armenia presentaron en Roma un sello postal conjunto conmemorativo por los 350 años del nacimiento de Mekhitar de Sebaste, fundador de la congregación mekhitarista. La emisión destaca la herencia cultural y espiritual armenia.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/sello-mekhitar-de-sebaste-vaticano-haypost/",
+          "title": "Vaticano y Armenia presentan en Roma un sello conjunto por los 350 años de Mekhitar de Sebaste"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-19",
+  "lang": "fr",
+  "generatedAt": "2026-12-19T03:30:43.091Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "L'actualité arménienne est marquée par les tensions politiques internes autour du référendum constitutionnel et des affaires judiciaires, ainsi que par les développements diplomatiques concernant la frontière avec l'Azerbaïdjan et la normalisation avec la Turquie.",
+  "topics": [
+    {
+      "title": "L'opposition refuse de participer au référendum constitutionnel",
+      "text": "L'opposition arménienne a signé une déclaration s'engageant à ne pas voter lors du référendum constitutionnel à venir. Ce boycott annoncé souligne les divisions politiques profondes autour de ce scrutin.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lopposition-armenienne-signe-une-declaration-promettant-de-ne-pas-voter-pour-le-referendum-constitutionnel/",
+          "title": "L’opposition arménienne signe une déclaration promettant de ne pas voter pour le référendum constitutionnel"
+        }
+      ]
+    },
+    {
+      "title": "Procédure judiciaire contre Karen Vanetsyan",
+      "text": "Le parquet a demandé la confiscation de six biens immobiliers et de 183 milliards de drams appartenant à Karen Vanetsyan. Cette demande s'inscrit dans le cadre d'une enquête judiciaire en cours.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-parquet-demande-la-confiscation-de-6-biens-immobiliers-et-183-milliards-de-drams-a-karen-vanetsyan/",
+          "title": "Le parquet demande la confiscation de 6 biens immobiliers et 183 milliards de drams à Karen Vanetsyan"
+        }
+      ]
+    },
+    {
+      "title": "Pachinian appelle à une délimitation rapide de la frontière en Syunik",
+      "text": "Le Premier ministre Nikol Pachinian a exhorté à accélérer le processus de délimitation de la frontière avec l'Azerbaïdjan dans la région du Syunik. Parallèlement, le président azerbaïdjanais Ilham Aliyev a estimé que le projet de route TRIPP rendait la paix irréversible.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-azerbaidjanais-aliyev-affirme-que-la-route-tripp-rend-la-paix-avec-larmenie-irreversible/",
+          "title": "Le président azerbaïdjanais Aliyev affirme que la route TRIPP rend la paix avec l’Arménie irréversible"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-appelle-a-une-delimitation-rapide-de-la-frontiere-avec-lazerbaidjan-en-syunik/",
+          "title": "Le Premier ministre Pachinian appelle à une délimitation rapide de la frontière avec l’Azerbaïdjan en Syunik"
+        }
+      ]
+    },
+    {
+      "title": "Feuille de route convenue pour l'ouverture de la frontière arméno-turque",
+      "text": "Selon le Premier ministre Pachinian, une feuille de route pour l'ouverture de la frontière entre l'Arménie et la Turquie aurait déjà été convenue entre les deux pays. Cette annonce marque une étape potentielle dans le processus de normalisation.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-turquie-la-feuille-de-route-pour-louverture-de-la-frontiere-aurait-deja-ete-convenue-affirme",
+          "title": "Arménie-Turquie : la feuille de route pour l’ouverture de la frontière aurait déjà été convenue, affirme Pashinyan"
+        }
+      ]
+    },
+    {
+      "title": "Alerte environnementale sur un projet minier près de Vanadzor",
+      "text": "Un groupe environnemental a lancé une alerte concernant un projet de mine d'or prévu à proximité de la ville de Vanadzor. L'organisation met en garde contre les risques écologiques potentiels de ce projet.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-groupe-environnemental-alerte-sur-un-projet-de-mine-dor-pres-de-vanadzor/",
+          "title": "Un groupe environnemental alerte sur un projet de mine d’or près de Vanadzor"
+        }
+      ]
+    },
+    {
+      "title": "Projet de réaménagement urbain à Erevan avec Jean-Michel Wilmotte",
+      "text": "Le maire d'Erevan a rencontré l'architecte français Jean-Michel Wilmotte pour évoquer un projet de réaménagement urbain de la capitale. Cette collaboration vise à repenser l'aménagement de la ville.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268665",
+          "title": "Le maire d’Erevan et l’architecte français Jean-Michel Wilmotte évoquent un projet de réaménagement urbain"
+        }
+      ]
+    },
+    {
+      "title": "Enquête en Abkhazie sur un livre d'histoire concernant les Arméniens",
+      "text": "Les autorités d'Abkhazie ont ouvert une enquête criminelle suite à la publication d'un livre d'histoire traitant des Arméniens de la région. Les motifs précis de cette procédure judiciaire ne sont pas détaillés dans les titres.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/labkhazie-ouvre-une-enquete-criminelle-sur-un-livre-dhistoire-concernant-les-armeniens-de-la-region/",
+          "title": "L’Abkhazie ouvre une enquête criminelle sur un livre d’histoire concernant les Arméniens de la région"
+        }
+      ]
+    }
+  ]
+}
