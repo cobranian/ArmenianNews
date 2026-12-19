@@ -5563,6 +5563,34 @@
     "lastCallAt": "2026-12-19T19:29:56.935Z",
     "geminiAt": "2026-12-19T19:29:56.935Z"
   },
+  "https://sport.news.am/arm/news/171027/": {
+    "url": "https://sport.news.am/arm/news/171027/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Յուվենտուսը» պարտության մատնեց «Ռոմային»",
+    "image": "https://sport.news.am/static/news/b/2026/12/171027.jpg",
+    "rubric": "sports",
+    "date": "2026-12-19T21:39:00.000Z",
+    "checkedAt": "2026-12-19T21:56:22.110Z",
+    "stub": true
+  },
+  "https://sport.news.am/arm/news/171028/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ֆրանսիայի չեմպիոն եւ Չեմպիոնների լիգայի գավաթակիր ՊՍԺ-ն դուրս է եկել Ֆրանսիայի գավաթի խաղարկության 1/16 եզրափակիչ։ Իսպանացի Լուիս Էնրիկեի գլխավորած թիմը 6:0 հաշվով հաղթել է «Սեն Պիեր դե Միլիզակին»։ Հանդիպման ընթացքում երկու գոլ է խփել Մագնես Ակլիուշը, իսկ մեկական գնդակ՝ Կենտեն Նջանտուն, Ֆերան Տորեսը, Յունես Իդերը եւ Սենի Մայուլուն։"
+    },
+    "url": "https://sport.news.am/arm/news/171028/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՊՍԺ-ի հաղթանակը՝ 6:0",
+    "image": "https://sport.news.am/static/news/b/2026/12/171028.jpg",
+    "rubric": "sports",
+    "date": "2026-12-19T21:52:00.000Z",
+    "checkedAt": "2026-12-19T21:56:22.110Z",
+    "hash": "0f7b612035a9",
+    "lastCallAt": "2026-12-19T21:56:22.110Z",
+    "geminiAt": "2026-12-19T21:56:22.110Z"
+  },
   "https://sport.news.am/eng/news/171018/": {
     "attempts": 1,
     "resumes": {
@@ -5578,6 +5606,22 @@
     "checkedAt": "2026-12-19T16:30:14.029Z",
     "hash": "659b9f3de406",
     "lastCallAt": "2026-12-19T16:30:14.029Z"
+  },
+  "https://sport.news.am/eng/news/171021/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "In the 16th round of the English Premier League, Manchester City defeated Hull City 2-1 at home. Norwegian forward Erling Haaland scored both goals for Manchester City in the 42nd and 76th minutes. Manchester City, with 31 points, sit in second place, while Hull City, with 24 points, hold 8th position."
+    },
+    "url": "https://sport.news.am/eng/news/171021/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Manchester City beat Hull City (video)",
+    "image": "https://sport.news.am/static/news/b/2026/12/171021.jpg",
+    "rubric": "sports",
+    "date": "2026-12-19T17:00:00.000Z",
+    "checkedAt": "2026-12-19T21:56:22.110Z",
+    "hash": "cd3c3ca413c2",
+    "lastCallAt": "2026-12-19T21:56:22.110Z"
   },
   "https://sport.news.am/rus/news/171018/": {
     "attempts": 2,
@@ -5666,6 +5710,33 @@
     "checkedAt": "2026-12-19T20:31:00.095Z",
     "hash": "7507598dd868",
     "lastCallAt": "2026-12-19T20:31:00.095Z"
+  },
+  "https://sport.news.am/rus/news/171027/": {
+    "url": "https://sport.news.am/rus/news/171027/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Ювентус» разгромил «Рому»",
+    "image": "https://sport.news.am/static/news/b/2026/12/171027.jpg",
+    "rubric": "sports",
+    "date": "2026-12-19T21:39:00.000Z",
+    "checkedAt": "2026-12-19T21:56:22.110Z",
+    "stub": true
+  },
+  "https://sport.news.am/rus/news/171028/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В 1/32 финала Кубка Франции ПСЖ обыграл «Сен-Пьер де Милизак» со счетом 6:0. Встреча прошла 20 декабря. В составе победителей голы забили Магнес Аклиуш (15-й), Кентен Нджанту (36-й), Ферран Торрес (82-й), Юнес Иддер (86-й) и Сенни Маюлу (89-й)."
+    },
+    "url": "https://sport.news.am/rus/news/171028/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Победа ПСЖ - 6:0",
+    "image": "https://sport.news.am/static/news/b/2026/12/171028.jpg",
+    "rubric": "sports",
+    "date": "2026-12-19T21:52:00.000Z",
+    "checkedAt": "2026-12-19T21:56:22.110Z",
+    "hash": "f2987a35a1d5",
+    "lastCallAt": "2026-12-19T21:56:22.110Z"
   },
   "https://www.oragark.com/hy/35-years-without-vardan-but-with-vardan-memorial-evening-for-vardan-bakhshyan/": {
     "attempts": 2,
