@@ -58,12 +58,15 @@ jobs:
 
       # Le code de MAIN, quel que soit le déclencheur : `ref: main` exprès,
       # pour qu'une branche robot-data/* ne fournisse jamais le juge.
-      # Toute l'histoire (fusion), mais les fichiers à la demande : le dépôt
-      # pèse ~900 Mo, et la fusion n'a besoin que des fichiers qui changent.
+      # 200 commits d'histoire (2 à 5 passages par heure : un clone complet
+      # du dépôt de ~900 Mo serait lent et coûteux), les fichiers à la
+      # demande. Les branches du robot partent d'un main récent ; une branche
+      # sans base de fusion dans ces 200 commits donne `error` (alerte), pas
+      # un plantage (scripts/robot-promote.mjs, refspecs explicites).
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 200
           filter: blob:none
           token: ${{ steps.app.outputs.token || github.token }}
 
@@ -90,9 +93,10 @@ jobs:
       # le texte brut d'une erreur git (il peut citer des URL ou des sorties).
       # La promotion elle-même en échec (sortie non nulle, JSON invalide, ou
       # étape jamais lancée) alerte aussi : sinon le robot attendrait en
-      # silence, et le site se figerait.
+      # silence, et le site se figerait. `always()` seul : un job arrivé à
+      # timeout-minutes compte comme ANNULÉ, et doit alerter lui aussi.
       - name: Alerter (issue [robot-refus])
-        if: always() && !cancelled()
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -110,6 +114,8 @@ jobs:
             done
             # Noms de branche et chemins viennent du robot : nettoyés (ni accent
             # grave, ni saut de ligne) et cités en code, jamais évalués.
+            # Le « ’ » est du texte du programme jq, pas un guillemet du shell.
+            # shellcheck disable=SC1112
             jq -r '
               def net: tostring | gsub("[`\r\n]"; "?");
               .[] | select(.result == "refused" or .result == "error")

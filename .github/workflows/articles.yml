@@ -63,6 +63,8 @@ jobs:
           ARTICLES_MODEL: ${{ vars.ARTICLES_MODEL }}
           IDEAS_FLAG: ${{ steps.open-ideas.outputs.flag }}
         run: |
+          # Découpage voulu : IDEAS_FLAG porte zéro ou plusieurs options.
+          # shellcheck disable=SC2086
           node scripts/culture-draft.mjs --open-branches "$RUNNER_TEMP/open.json" --out-body "$RUNNER_TEMP/body.md" --out-ideas "$RUNNER_TEMP/ideas.md" $IDEAS_FLAG
 
       - name: Ouvrir la PR de relecture

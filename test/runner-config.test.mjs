@@ -187,7 +187,8 @@ test('robot-push lance la promotion : actions: write et GH_TOKEN partout où il 
         assert.match(permissions(y, job), /^\s*actions: write\b/m, `${f} / ${nom} : actions: write`)
       }
       const jobEnv = /^ {4}env:\s*\n(?: {6}.*\n)*? {6}GH_TOKEN: /m.test(entete(job) + '\n')
-      for (const s of etapes(job).filter((e) => e.includes('scripts/robot-push.mjs'))) {
+      // --attendre ne lance pas la promotion : pas de jeton, moindre privilège.
+      for (const s of etapes(job).filter((e) => e.includes('scripts/robot-push.mjs') && !e.includes('robot-push.mjs --attendre'))) {
         n++
         assert.ok(jobEnv || /^ {10}GH_TOKEN: \$\{\{ (github\.token|secrets\.GITHUB_TOKEN) \}\}$/m.test(s), `${f} / ${nom} : GH_TOKEN pour « ${s.split('\n')[0]} »`)
       }
@@ -219,7 +220,9 @@ test('la promotion tourne chez GitHub et exécute le code de main', () => {
   assert.ok(jobIf(jobs(y).promote).includes("github.ref == 'refs/heads/main'"), 'garde main')
   const co = y.slice(y.indexOf('actions/checkout@'), y.indexOf('\n      - ', y.indexOf('actions/checkout@')))
   assert.match(co, /ref: main\b/)
-  assert.match(co, /fetch-depth: 0/)
+  // Historique tronqué (R16) : un clone complet, 2 à 5 fois par heure, serait lent.
+  assert.match(co, /fetch-depth: 200\b/)
+  assert.match(co, /filter: blob:none/)
   assert.match(co, /token: \$\{\{ steps\.app\.outputs\.token \|\| github\.token \}\}/)
   assert.match(y, /uses: actions\/create-github-app-token@[0-9a-f]{40} # v\d+\.\d+\.\d+/)
   assert.match(y, /^concurrency:\n {2}group: robot-promote\n {2}cancel-in-progress: false$/m)
@@ -237,7 +240,8 @@ test('promotion : refus et erreurs alertent par une issue [robot-refus] assigné
   // La promotion elle-même en échec alerte aussi, puis laisse le run rouge.
   assert.match(y, /PROMO: \$\{\{ steps\.promo\.outcome \}\}/)
   assert.ok(y.includes('promotion en échec (voir le log)') || y.includes('Promotion en échec (voir le log)'))
-  assert.match(y, /if: always\(\) && !cancelled\(\)/)
+  // always() seul : un job arrivé à timeout-minutes compte comme annulé.
+  assert.match(y, /- name: Alerter \(issue \[robot-refus\]\)\n {8}if: always\(\)\n/)
   assert.match(y, /\[ -z "\$echec" \]\s*$/)
 })
 
@@ -296,7 +300,64 @@ test('workflows-lint tourne sur les PR, chez GitHub, outils épinglés', () => {
   assert.match(y, /ACTIONLINT_VERSION: \d+\.\d+\.\d+/)
   assert.match(y, /ACTIONLINT_SHA256: [0-9a-f]{64}/)
   assert.ok(y.includes('sha256sum -c'), 'empreinte du binaire vérifiée')
+  // shellcheck épinglé lui aussi (pas celui de l'image), et branché sur actionlint.
+  assert.match(y, /SHELLCHECK_VERSION: \d+\.\d+\.\d+/)
+  assert.match(y, /SHELLCHECK_SHA256: [0-9a-f]{64}/)
+  assert.equal((y.match(/sha256sum -c -/g) || []).length, 2, 'deux empreintes vérifiées')
+  assert.match(y, /actionlint" -color -shellcheck="\$RUNNER_TEMP\/shellcheck-v\$\{SHELLCHECK_VERSION\}\/shellcheck"/)
+  assert.doesNotMatch(y, /-shellcheck=(?:"")?(?:\s|$)|-ignore\b/, 'ni shellcheck coupé, ni exclusion globale')
   assert.match(y, /zizmor==\d+\.\d+\.\d+/)
   assert.match(y, /\bactionlint\b/)
   assert.doesNotMatch(y, /zizmor(?!==)\s+\.github|releases\/latest|@latest/, 'ni dernière version, ni zizmor non épinglé')
+})
+
+// Le déploiement n'attend plus la promotion : le snapshot pousse sans attendre,
+// déploie, puis vérifie l'arrivée sur main à la fin (R15).
+test('hourly : le snapshot pousse sans attendre et attend l’arrivée sur main en dernier', () => {
+  const j = jobs(hourly).snapshot
+  const commit = step('Commit refreshed data')
+  assert.match(commit, /id: commit\b/)
+  assert.ok(commit.includes('node scripts/robot-push.mjs --sans-attendre'), commit)
+  assert.doesNotMatch(commit, /pull --rebase|for i in/, 'ni rebase ni boucle de reprise')
+  const attente = step("Attendre l'arrivée de l'instantané sur main")
+  assert.match(attente, /if: steps\.commit\.outputs\.branch != ''/)
+  assert.match(attente, /timeout-minutes: 15\b/)
+  assert.ok(attente.includes('node scripts/robot-push.mjs --attendre "$BRANCH" "$SHA"'))
+  assert.match(attente, /BRANCH: \$\{\{ steps\.commit\.outputs\.branch \}\}/)
+  // Après tout le travail (déploiement, sonde, IndexNow…), juste avant le signal.
+  const noms = etapes(j).map((e) => (e.match(/^name: (.+)$/m) || [])[1]).filter(Boolean)
+  assert.equal(noms.at(-1), 'Signal « robot vivant »')
+  assert.equal(noms.at(-2), "Attendre l'arrivée de l'instantané sur main")
+  assert.ok(noms.indexOf('Build') < noms.indexOf('Deploy to Firebase Hosting'))
+  assert.ok(noms.indexOf('Deploy to Firebase Hosting') < noms.indexOf("Attendre l'arrivée de l'instantané sur main"))
+})
+
+// Un refus (code 2) se répéterait à l'identique : seuls conflit/timeout reprennent.
+test('aucune reprise de robot-push sur un refus', () => {
+  for (const f of ['hourly.yml', 'video.yml']) {
+    const y = read(f)
+    for (const m of y.matchAll(/for [i_] in [^\n]*; do\n([\s\S]*?)\n\s*done/g)) {
+      if (!m[1].includes('robot-push.mjs')) continue
+      assert.match(m[1], /if node scripts\/robot-push\.mjs; then[\s\S]*?else\s+rc=\$\?/, `${f} : code de sortie lu`)
+      assert.match(m[1], /"\$rc" = 2 \]/, `${f} : sortie sur refus`)
+    }
+  }
+  assert.ok(read('../../scripts/robot-push.mjs').includes('const CODES = { promoted: 0, refused: 2, timeout: 3 }'))
+})
+
+// La suite de tests tourne sous Linux à chaque PR : sinon le premier passage
+// Linux d'un test serait le job horaire de production (R13).
+test('tests.yml : npm test sur chaque PR vers main, chez GitHub, en lecture seule', () => {
+  const y = read('tests.yml')
+  assert.deepEqual(triggers(y), ['pull_request'])
+  assert.match(y, /^ {2}pull_request:\n {4}branches: \[main\]$/m)
+  assert.deepEqual(runsOn(y), ['ubuntu-latest'])
+  assert.match(y, /^permissions:\n {2}contents: read$/m)
+  assert.match(y, /uses: actions\/checkout@[0-9a-f]{40} # v\d+\.\d+\.\d+\n {8}with:\n {10}persist-credentials: false/)
+  assert.match(y, /uses: actions\/setup-node@[0-9a-f]{40} # v\d+\.\d+\.\d+/)
+  const nodeHoraire = hourly.match(/node-version: (\d+)/)[1]
+  assert.match(y, new RegExp(`node-version: ${nodeHoraire}\\b`), 'même Node que le job horaire')
+  assert.match(y, /- run: npm ci\n/)
+  assert.match(y, /run: npm test\n?$/m)
+  assert.doesNotMatch(y, /secrets\.|git config --global/, 'ni secret, ni identité git qui masquerait le job horaire')
 })

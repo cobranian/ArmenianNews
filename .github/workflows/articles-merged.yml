@@ -110,6 +110,8 @@ jobs:
           n=0
           while read -r args; do
             n=$((n + 1))
+            # Découpage voulu : chaque ligne du plan porte plusieurs options.
+            # shellcheck disable=SC2086
             node scripts/culture-translate.mjs "$SLUG" $args --summary "$RUNNER_TEMP/summary-$n.md" < /dev/null || true
           done < "$RUNNER_TEMP/plan.txt"
           cat "$RUNNER_TEMP"/summary-*.md > "$RUNNER_TEMP/summary.md" 2>/dev/null || true
@@ -134,7 +136,7 @@ jobs:
           # ni elle ni son crédit n'ont été vus — pas de vidéo avant relecture.
           imgheld=
           if grep -q "image de la vidéo relue sur Commons à la publication" "$RUNNER_TEMP"/summary*.md 2>/dev/null; then imgheld=1; fi
-          for i in 1 2 3; do
+          for _ in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               # Un push par GITHUB_TOKEN ne déclenche pas le déploiement (celui
               # de l'App, si : deux runs, le plus récent annule l'autre).

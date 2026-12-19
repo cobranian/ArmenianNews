@@ -96,6 +96,8 @@ jobs:
           node video/scripts/sync.mjs
           FAILED=""
           for l in ${LANGS//,/ }; do
+            # Voulu : la langue est sautée si la voix OU le rendu échoue.
+            # shellcheck disable=SC2015
             node video/scripts/voice.mjs --slug "$SLUG" --lang "$l" && node video/scripts/render-all.mjs --slug "$SLUG" --lang "$l" || { echo "::warning::$SLUG/$l : voix ou rendu en échec, langue sautée"; FAILED="$FAILED $l"; }
           done
           # Le job ne tombe pas ici : les langues rendues sont déposées et
@@ -126,14 +128,25 @@ jobs:
           # sync.mjs a réécrit video/src/shorts/music.json : sans ce ménage, le
           # rebase refuserait de partir d'un arbre modifié.
           git checkout -- .
-          for i in 1 2 3; do
+          for _ in 1 2 3; do
+            rc=
             # robot-push : branche robot-data/…, rendue une fois promue sur main.
-            if git pull --rebase origin main && node scripts/robot-push.mjs; then
-              # La promotion ne déclenche pas le déploiement.
-              gh workflow run hourly.yml --ref main
-              exit 0
+            if git pull --rebase origin main; then
+              if node scripts/robot-push.mjs; then
+                # La promotion ne déclenche pas le déploiement.
+                gh workflow run hourly.yml --ref main
+                exit 0
+              else
+                rc=$?
+              fi
             fi
-            # Refusé (le settle horaire a réécrit la file entre-temps : trois
+            # Refus de la promotion (code 2) : il se répéterait à l'identique.
+            if [ "$rc" = 2 ]; then
+              echo "::error::Inscription refusée par la promotion (issue [robot-refus]) : les MP4 sont dans R2."
+              exit 1
+            fi
+            # Conflit (rebase en échec, ou promotion en attente jusqu'au
+            # timeout : le settle horaire a réécrit la file entre-temps — trois
             # rebases identiques échoueraient pareil). On repart de main et on
             # refait l'inscription, sans renvoyer les MP4 — déjà dans R2.
             git rebase --abort 2>/dev/null || true
