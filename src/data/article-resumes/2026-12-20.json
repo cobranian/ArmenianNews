@@ -54,7 +54,7 @@
     "lastCallAt": "2026-12-20T08:34:16.648Z"
   },
   "https://armenpress.am/hy/article/1268782": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1268782",
     "lang": "hy",
@@ -63,9 +63,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/20/3VxecADncSg1VeJD0fznUWUrLCQNnR1u6sxVJFGb.webp",
     "rubric": "armenie",
     "date": "2026-12-20T07:37:45.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "05af7684d58f",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://armenpress.am/hy/article/1268783": {
     "attempts": 2,
@@ -83,6 +83,23 @@
     "hash": "acd9d6f178be",
     "lastCallAt": "2026-12-20T08:34:16.648Z",
     "geminiAt": "2026-12-20T08:34:16.648Z"
+  },
+  "https://armenpress.am/hy/article/1268784": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Հայաստանի ֆուտբոլի ֆեդերացիայի նախագահի թեկնածու Գևորգ Ղազարյանը դեկտեմբերի 20-ին այցելել է «Անդրանիկ» ֆուտբոլային ակումբ և հանդիպել ակումբի ղեկավարության հետ: Այդ մասին նա հայտնել է «Ֆեյսբուք»-ի իր էջում կատարած գրառման միջոցով: Հանդիպման ընթացքում Գևորգ Ղազարյանը ներկայացրել է հայկական ֆուտբոլի զարգացման իր տեսլականն ու ծրագրային առաջնահերթությունները: Կողմերը քննարկել են ոլորտում առկա մարտահրավերները, ինչպես նաև ակումբային ֆուտբոլի զարգացման հեռանկարներն ու հնարավորությունները։"
+    },
+    "url": "https://armenpress.am/hy/article/1268784",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Գևորգ Ղազարյանը հանդիպել է «Անդրանիկ» ֆուտբոլային ակումբի ղեկավարության հետ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/20/rQtDWMoa2DVHIPXdzEU02Ykyw2OCTpocd5WfIvOP.webp",
+    "rubric": "sports",
+    "date": "2026-12-20T09:27:07.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "6ca51172201e",
+    "lastCallAt": "2026-12-20T09:39:36.192Z",
+    "geminiAt": "2026-12-20T09:39:36.192Z"
   },
   "https://armenpress.am/ru/article/1268774": {
     "attempts": 1,
@@ -133,8 +150,10 @@
     "lastCallAt": "2026-12-20T08:34:16.648Z"
   },
   "https://civilnet.am/hy/news/1016096": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Տել Ավիվում դեկտեմբերի 19-ի երեկոյան հազարավոր մարդիկ բողոքի ցույց են անցկացրել Իսրայելի նոր կառավարության դեմ։ Ցույցն ուղեկցվել է ոստիկանության հետ բախումներով։ Ձերբակալվել է 45 մարդ, տուժել է 43 ոստիկան. ցուցարարներ փակել են Այալոն մայրուղին, խարույկներ վառել ու քարեր նետել ոստիկանների ուղղությամբ, ոստիկանությունը ջրցան մեքենաներ է կիրառել։ Նեթանյահուի կոչով ցուցադրվողները դեմ են Գադի Այզենկոտի գլխավորած կառավարությանը, որը ձևավորվել է արաբ պատգամավորների աջակցությամբ։}"
+    },
     "url": "https://civilnet.am/hy/news/1016096",
     "lang": "hy",
     "source": "civilnet",
@@ -142,9 +161,9 @@
     "image": "https://civilnet.am/storage/media/26/12/20/NS9WI4jlpGRDNugA.webp",
     "rubric": "politique",
     "date": "2026-12-20T07:11:57.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "24f715b950ee",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
     "attempts": 1,
@@ -985,12 +1004,12 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6668-768x512.jpeg",
     "rubric": "monde",
     "date": "2026-12-20T06:04:00.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "4cf82b47d559",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://hy.armradio.am/archives/778015": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/778015",
     "lang": "hy",
@@ -999,9 +1018,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6669-768x432.jpeg",
     "rubric": "monde",
     "date": "2026-12-20T06:45:00.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "c32e597d7573",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://hy.armradio.am/archives/778020": {
     "attempts": 1,
@@ -1035,6 +1054,37 @@
     "hash": "20f623c32f63",
     "lastCallAt": "2026-12-20T08:34:16.648Z",
     "geminiAt": "2026-12-20T08:34:16.648Z"
+  },
+  "https://hy.armradio.am/archives/778032": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "ՄԱԿ-ի Անվտանգության խորհուրդը դեկտեմբերի 22-ին կհանդիպի՝ կազմակերպության ժամանակավոր ղեկավարի թեկնածությունը հաստատելու համար, քանի որ գործող գլխավոր քարտուղար Անտոնիու Գուտերեշի լիազորություններն ավարտվում են դեկտեմբերի 31-ին, իսկ իրավահաջորդի հարցում համաձայնություն չկա: Պանամայի մշտական ներկայացուցիչ Էլոյ Ալֆարո դե Ալբայի փոխանցմամբ՝ ժամանակավոր ղեկավարը պաշտոնավարելու է երկու ամիս՝ ժամկետի հնարավոր երկարաձգմամբ: Այդ պաշտոնում քննարկվում է 1989 թվականից կազմակերպությունում աշխատող և Գայանան ներկայացնող Քեթրին Փոլարդի թեկնածությունը:"
+    },
+    "url": "https://hy.armradio.am/archives/778032",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "ՄԱԿ-ը ժամանակավոր գլխավոր քարտուղար կունենա",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6671-768x512.webp",
+    "rubric": "monde",
+    "date": "2026-12-20T08:51:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "554b1d4b982f",
+    "lastCallAt": "2026-12-20T09:39:36.192Z",
+    "geminiAt": "2026-12-20T09:39:36.192Z"
+  },
+  "https://hy.armradio.am/archives/778037": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/778037",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "«Pfizer»-ի COVID-19-ի դեմ պատվաստանյութի կողմնակի ազդեցությունների վերաբերյալ տարածվող տեղեկատվությունն ապակողմնորոշիչ է. ՀՎԿԱԿ",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6672-768x432.jpeg",
+    "rubric": "societe",
+    "date": "2026-12-20T09:01:17.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "97d8eefb4925",
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://med.news.am/en/news/43418": {
     "attempts": 1,
@@ -1083,6 +1133,22 @@
     "checkedAt": "2026-12-20T06:50:02.259Z",
     "hash": "ceba0b27e60f",
     "lastCallAt": "2026-12-20T06:50:02.259Z"
+  },
+  "https://med.news.am/en/news/43421": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Researchers at MD Anderson Cancer Center analyzed records of 41,152 colorectal cancer patients diagnosed between 1990 and 2025. After lowering the screening age to 45, the proportion of cases detected through routine screening among Americans aged 45–49 rose from 3.5% to 17.7% by 2023–2024. However, 94.5% of patients under 50 were diagnosed after symptoms appeared or during emergency care, compared to 84.6% of those over 50. The most common warning signs reported by younger patients were bleeding (49.2%) and abdominal or rectal pain (44.6%)."
+    },
+    "url": "https://med.news.am/en/news/43421",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Colorectal cancer before age 50: Nearly 95% of patients are diagnosed after symptoms appear",
+    "image": "https://med.news.am/static/news/b/2019/12/24717.jpg",
+    "rubric": "societe",
+    "date": "2026-12-20T08:37:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "1cea3110a5d9",
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://med.news.am/hy/news/43418": {
     "attempts": 2,
@@ -1135,6 +1201,20 @@
     "lastCallAt": "2026-12-20T06:50:02.259Z",
     "geminiAt": "2026-12-20T06:50:02.259Z"
   },
+  "https://med.news.am/hy/news/43421": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43421",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Աղիների քաղցկեղը մինչև 50 տարեկանը․ պացիենտների գրեթե 95 տոկոսը հիվանդության մասին իմանում է ախտանշանների ի հայտ գալուց հետո",
+    "image": "https://med.news.am/static/news/b/2019/12/24717.jpg",
+    "rubric": "societe",
+    "date": "2026-12-20T08:37:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "1d508010a45b",
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
+  },
   "https://med.news.am/ru/news/43418": {
     "attempts": 2,
     "resumes": {
@@ -1184,6 +1264,22 @@
     "hash": "625a77eb6f73",
     "lastCallAt": "2026-12-20T06:50:02.259Z"
   },
+  "https://med.news.am/ru/news/43421": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Исследователи онкологического центра MD Anderson проанализировали медицинские карты 41 152 пациентов с диагностированным колоректальным раком за период с 1990 по 2025 год. После снижения рекомендуемого возраста скрининга с 50 до 45 лет доля случаев, выявленных при плановом обследовании, среди американцев 45–49 лет выросла с 3,5% до 16,4%, а к 2023–2024 годам достигла 17,7%. При этом у 94,5% пациентов младше 50 лет заболевание обнаружили после появления симптомов или в экстренной ситуации, тогда как среди старшей группы этот показатель составил 84,6%. Наиболее частыми симптомами у молодых больных стали кровотечения (49,2%), боли в животе или прямой кишке (44,6%) и изменения привычки стула."
+    },
+    "url": "https://med.news.am/ru/news/43421",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Рак кишечника до 50 лет: почти 95% пациентов узнают о болезни после появления симптомов",
+    "image": "https://med.news.am/static/news/b/2019/12/24717.jpg",
+    "rubric": "societe",
+    "date": "2026-12-20T08:37:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "8cf05788964a",
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
+  },
   "https://news.am/hy/news/1082428": {
     "attempts": 2,
     "resumes": {
@@ -1216,7 +1312,7 @@
     "lastCallAt": "2026-12-20T07:30:26.920Z"
   },
   "https://news.am/hy/news/1082431": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1082431",
     "lang": "hy",
@@ -1225,9 +1321,9 @@
     "image": "https://news.am/storage/media/26/12/20/cyOROWuRHBg1MfUv.webp",
     "rubric": "societe",
     "date": "2026-12-20T06:03:00.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "708d0ff51484",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/hy/news/1082432": {
     "attempts": 2,
@@ -1256,12 +1352,12 @@
     "image": "https://news.am/storage/media/26/12/20/9YzLtGAhjhW0P2fs.webp",
     "rubric": "societe",
     "date": "2026-12-20T06:33:00.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "9ecb18818d35",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/hy/news/1082434": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/hy/news/1082434",
     "lang": "hy",
@@ -1270,9 +1366,9 @@
     "image": "https://news.am/storage/media/26/11/13/112CVIe6Sf81TZ7b.webp",
     "rubric": "politique",
     "date": "2026-12-20T06:48:00.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "7753c76a7827",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/hy/news/1082436": {
     "attempts": 2,
@@ -1318,13 +1414,15 @@
     "image": "https://i.ytimg.com/vi/ZH29mnugUGU/maxresdefault.jpg",
     "rubric": "politique",
     "date": "2026-12-20T06:47:44.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "3bae051700bf",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/hy/news/1082442": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "ԱՄՆ առաջին տիկին Մելանյա Թրամփը հանրապետական կոնգրեսական Թոմաս Մասիին մեղադրել է «անհիմն ստեր» տարածելու մեջ այն բանից հետո, երբ կոնգրեսականը ենթադրել է, թե Ջեֆրի Էփշտեյնի գործի նյութերը նրա մասին վարկաբեկող տեղեկություններ են պարունակում։ Շաբաթ օրը սոցիալական ցանցերում հրապարակած գրառման մեջ նա Մասիից պահանջել է «ասել ճշմարտությունը», շտկել իր հայտարարությունները և ներողություն խնդրել։ Մելանյա Թրամփը կոնգրեսականին առաջարկել է փաստաթղթերից բերել գոնե մեկ հատված, որը կհաստատի նրա պնդումները։"
+    },
     "url": "https://news.am/hy/news/1082442",
     "lang": "hy",
     "source": "newsam",
@@ -1332,9 +1430,9 @@
     "image": "https://news.am/storage/media/26/11/04/5ppyamX3ulS4FRT2.webp",
     "rubric": "politique",
     "date": "2026-12-20T07:49:00.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "6575ab785f5d",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/hy/news/1082443": {
     "attempts": 2,
@@ -1354,7 +1452,7 @@
     "geminiAt": "2026-12-20T08:34:16.648Z"
   },
   "https://news.am/hy/news/1082444": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1082444",
     "lang": "hy",
@@ -1363,9 +1461,9 @@
     "image": "https://news.am/storage/media/26/12/15/0F3UB2TjuU7ecPIc.webp",
     "rubric": "societe",
     "date": "2026-12-20T07:03:19.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "c923fb93f73e",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/hy/news/1082445": {
     "attempts": 1,
@@ -1384,8 +1482,42 @@
     "lastCallAt": "2026-12-20T08:34:16.648Z",
     "geminiAt": "2026-12-20T08:34:16.648Z"
   },
+  "https://news.am/hy/news/1082447": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ ներգաղթի և մաքսային ոստիկանությունը սկսել է նախապատրաստվել օրինական հիմքով երկիր մուտք գործած, սակայն մշտական կացության իրավունք չստացած հազարավոր սոմալիացի փախստականների ձերբակալմանն ու արտաքսմանը։ Այս գործողությունները հաջորդել են ԱՄՆ պետքարտուղար Մարկո Ռուբիոյի՝ ուրբաթ օրը ստորագրած կարգադրությանը։ Գործընթացը կարող է վերաբերել գրին քարտ չունեցող մոտ 4,4 հազար սոմալիացիների և ժամանակավոր պաշտպանված կարգավիճակը կորցրած մոտ հազար մարդու։ Ներքին անվտանգության նախարար Մարքվեյն Մալինը հայտարարել է, որ գերատեսչությունն անհապաղ կանցնի այդ կարգադրության կատարմանը։"
+    },
+    "url": "https://news.am/hy/news/1082447",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "CBS News․ ԱՄՆ-ում պատրաստվում են ձերբակալել օրինական հիմքով երկիր մուտք գործած հազարավոր սոմալիացի փախստականների",
+    "image": "https://news.am/storage/media/26/08/12/QqGIFCotZZOjojux.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T08:50:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "cdcebae4d871",
+    "lastCallAt": "2026-12-20T09:39:36.192Z",
+    "geminiAt": "2026-12-20T09:39:36.192Z"
+  },
+  "https://news.am/hy/news/1082448": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Սերբիայի իշխանությունները որոշել են միջազգային մասնագետների ներգրավել Բարիչի Prva Iskra գործարանում դեկտեմբերի 12-ի գիշերը տեղի ունեցած պայթյունների քննության մեջ։ Այս մասին հայտարարել է երկրի նախագահի պաշտոնակատար և խորհրդարանի նախագահ Ալեքսանդար Չուպիչը՝ հավելելով, որ աջակցության առաջարկներ են ստացվել Մեծ Բրիտանիայից և ԱՄՆ-ից։ Գործը փոխանցվել է Կազմակերպված հանցավորության դեմ պայքարի դատախազությանը (JTOK): Գործարանի տարածքում քննչական գործողությունները սկսվել են դեկտեմբերի 17-ին, և արդեն իրականացվել է ավելի քան երկու հազար քննչական գործողություն։"
+    },
+    "url": "https://news.am/hy/news/1082448",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սերբիան միջազգային փորձագետների կներգրավի Prva Iskra գործարանում տեղի ունեցած պայթյունների քննության մեջ",
+    "image": "https://news.am/storage/media/26/12/12/JTc0Yiw6Q5heLK2h.webp",
+    "rubric": "societe",
+    "date": "2026-12-20T09:06:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "8b926cc08f6e",
+    "lastCallAt": "2026-12-20T09:39:36.192Z",
+    "geminiAt": "2026-12-20T09:39:36.192Z"
+  },
   "https://news.am/hy/news/1082453": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/hy/news/1082453",
     "lang": "hy",
@@ -1394,12 +1526,12 @@
     "image": "https://news.am/storage/media/26/06/10/Kz831N7JW9lFFcud.webp",
     "rubric": "societe",
     "date": "2026-12-20T07:45:37.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "ef357eed881d",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/hy/news/1082458": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1082458",
     "lang": "hy",
@@ -1408,9 +1540,9 @@
     "image": "https://news.am/storage/media/26/12/20/Cw1YxTwdzPbZ0AmY.webp",
     "rubric": "societe",
     "date": "2026-12-20T08:14:15.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "93dbb9896afc",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/ru/news/1082428": {
     "attempts": 1,
@@ -1557,8 +1689,10 @@
     "lastCallAt": "2026-12-20T07:30:26.920Z"
   },
   "https://news.am/ru/news/1082442": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "Первая леди США Мелания Трамп обвинила конгрессмена Томаса Масси в распространении безосновательной лжи из-за его предположений о наличии компрометирующей информации о ней в делах Джеффри Эпштейна. В субботу она потребовала от Масса «говорить правду», исправить заявления и привести хотя бы один фрагмент документов, подтверждающих его слова. Конфликт разгорелся на фоне борьбы за публикацию материалов по делу Эпштейн, где Масси был инициатором законопроекта, преодолевшего вето президента."
+    },
     "url": "https://news.am/ru/news/1082442",
     "lang": "ru",
     "source": "newsam",
@@ -1566,9 +1700,9 @@
     "image": "https://news.am/storage/media/26/11/04/5ppyamX3ulS4FRT2.webp",
     "rubric": "politique",
     "date": "2026-12-20T07:49:00.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "34db2e9c9c0d",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/ru/news/1082443": {
     "attempts": 1,
@@ -1587,8 +1721,10 @@
     "lastCallAt": "2026-12-20T08:34:16.648Z"
   },
   "https://news.am/ru/news/1082444": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "В ответ на заявление ЗАО «Электрические сети Армении» мэрия Еревана сообщила, что работы по ремонту Егвардского шоссе ведутся по согласованному проекту через систему URBAN. Мэрия утверждает, что опора освещения, поврежденная 17 декабря, была установлена 10 декабря, и опровергает причинение ущерба небрежностью подрядчиков. ЭСА ранее заявляла, что авария метро вызвана повреждением воздушных линий электропередачи при установке опор освещения."
+    },
     "url": "https://news.am/ru/news/1082444",
     "lang": "ru",
     "source": "newsam",
@@ -1596,9 +1732,9 @@
     "image": "https://news.am/storage/media/26/12/15/0F3UB2TjuU7ecPIc.webp",
     "rubric": "societe",
     "date": "2026-12-20T07:03:19.000Z",
-    "checkedAt": "2026-12-20T08:34:16.648Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
     "hash": "a6bd3db9eb61",
-    "lastCallAt": "2026-12-20T08:34:16.648Z"
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/ru/news/1082445": {
     "attempts": 1,
@@ -1616,6 +1752,38 @@
     "hash": "67d9fbdeb7b1",
     "lastCallAt": "2026-12-20T08:34:16.648Z"
   },
+  "https://news.am/ru/news/1082447": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Иммиграционная и таможенная полиция США (ICE) готовится к задержанию и депортации тысяч сомалийцев, въехавших в страну на законных основаниях как беженцы. По данным CBS News, запрос списка мигрантов был направлен Службе гражданства и иммиграции после распоряжения госсекретаря Марко Рубио. Под потенциальную депортацию могут попасть около 4,4 тысячи человек без постоянного вида на жительство и около тысячи, утративших временный защищённый статус (TPS)."
+    },
+    "url": "https://news.am/ru/news/1082447",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "CBS News: В США готовятся к задержаниям тысяч сомалийских беженцев, легально въехавших в страну",
+    "image": "https://news.am/storage/media/26/08/12/QqGIFCotZZOjojux.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T08:50:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "dc273a5297f2",
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
+  },
+  "https://news.am/ru/news/1082448": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Власти Сербии привлекут международных экспертов к расследованию взрывов на заводе Prva Iskra в Бариче, произошедших 12 декабря. Об этом заявил исполняющий обязанности президента Александар Чупич после заседания Совета национальной безопасности. Решение об интернационализации расследования принято по требованию прокуратуры, а предложения о содействии уже поступили от Великобритании и США."
+    },
+    "url": "https://news.am/ru/news/1082448",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Сербия привлечёт международных экспертов к расследованию взрывов на заводе Prva Iskra",
+    "image": "https://news.am/storage/media/26/12/12/JTc0Yiw6Q5heLK2h.webp",
+    "rubric": "societe",
+    "date": "2026-12-20T09:06:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "d3c81172196d",
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
+  },
   "https://news.am/ru/news/1082453": {
     "attempts": 1,
     "resumes": {
@@ -1631,6 +1799,22 @@
     "checkedAt": "2026-12-20T08:34:16.648Z",
     "hash": "f31f7bcaa49e",
     "lastCallAt": "2026-12-20T08:34:16.648Z"
+  },
+  "https://news.am/ru/news/1082458": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В Ереване 20 декабря около 10:40 произошло ДТП на перекрёстке проспекта Мясникяна и улицы Царав Агбюр рядом с Ботаническим садом. Автомобили Infiniti и Kia Optima столкнулись, после чего Kia врезалась в каменную ограду сада. Водители с травмами доставлены в медицинский центр «Святой Григорий Просветитель», возбуждено уголовное производство."
+    },
+    "url": "https://news.am/ru/news/1082458",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "У Ботанического сада в Ереване столкнулись Infiniti и Kia Optima: есть пострадавшие",
+    "image": "https://news.am/storage/media/26/12/20/Cw1YxTwdzPbZ0AmY.webp",
+    "rubric": "societe",
+    "date": "2026-12-20T08:14:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "2a6fd8476160",
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://sport.news.am/arm/news/171030/": {
     "attempts": 2,
@@ -1665,6 +1849,20 @@
     "hash": "78aca96034f2",
     "lastCallAt": "2026-12-20T08:34:16.648Z",
     "geminiAt": "2026-12-20T08:34:16.648Z"
+  },
+  "https://sport.news.am/arm/news/171032/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/171032/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Հայք» ՖԱ․ Տարակուսելի է, որ Ջորկաեֆը մեր ակումբի հասցեին նման հրապարակային մեղադրանքներ է հնչեցնում",
+    "image": "https://sport.news.am/static/news/b/2026/12/171032.jpg",
+    "rubric": "sports",
+    "date": "2026-12-20T08:41:00.000Z",
+    "checkedAt": "2026-12-20T09:39:36.192Z",
+    "hash": "fda5e335bb26",
+    "lastCallAt": "2026-12-20T09:39:36.192Z"
   },
   "https://www.diarioarmenia.org.ar/mas-de-300-personas-acompanaron-el-festival-de-fin-de-ano-del-colegio-nersesian-de-montevideo/": {
     "attempts": 1,
