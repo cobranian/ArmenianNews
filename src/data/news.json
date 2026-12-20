@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:23:57.658Z",
+  "generatedAt": "2026-12-20T09:23:55.549Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-15T12:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-15T12:24:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -331,17 +331,17 @@
           "rubric": "culture"
         },
         {
-          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
-          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
-          "rubric": "monde"
-        },
-        {
           "title": "Cinq films français pour changer notre regard sur la biodiversité",
           "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
+          "rubric": "monde"
+        },
+        {
+          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
+          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
           "rubric": "monde"
         }
       ]
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "«Pfizer»-ի COVID-19-ի դեմ պատվաստանյութի կողմնակի ազդեցությունների վերաբերյալ տարածվող տեղեկատվությունն ապակողմնորոշիչ է. ՀՎԿԱԿ",
+            "url": "https://hy.armradio.am/archives/778037",
+            "date": "2026-12-20T09:01:17.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6672-768x432.jpeg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Երևանի քաղաքապետարանը հերքում է Եղվարդի խճուղու վթարի համար կապալառուի աշխատակիցների անփութության մասին պնդումները",
             "url": "https://hy.armradio.am/archives/778020",
             "date": "2026-12-20T07:05:00.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/777948",
             "date": "2026-12-19T08:48:39.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ww8wsweg0w0l7zzlbxcdo72rj8tmkpo7-768x527.webp",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Սպասվում է առանց տեղումների եղանակ․ օդի ջերմաստիճանը կնվազի",
-            "url": "https://hy.armradio.am/archives/777940",
-            "date": "2026-12-19T07:36:45.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/938056930_29922934430665599_5989777352821177346_n-768x628.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "ՄԱԿ-ը ժամանակավոր գլխավոր քարտուղար կունենա",
+            "url": "https://hy.armradio.am/archives/778032",
+            "date": "2026-12-20T08:51:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6671-768x512.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Ֆրանսիայում շարունակվում են կյանքի թանկացման դեմ բողոքի ցույցերը․ ձերբակալվել է 662 մարդ",
             "url": "https://hy.armradio.am/archives/778026",
             "date": "2026-12-20T07:38:00.000Z",
@@ -1435,13 +1442,6 @@
             "url": "https://hy.armradio.am/archives/777806",
             "date": "2026-12-18T14:00:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/1x-1-768x511.webp",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Կոնգրեսը մերժեց Թրամփի «ոչ»-ը. Էփշտեյնի գործի շուրջ պայքարը տեղափոխվում է դատարան",
-            "url": "https://hy.armradio.am/archives/777800",
-            "date": "2026-12-18T13:00:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/thumbnail-540-768x432.webp",
             "category": "Կարևոր"
           }
         ]
@@ -4439,6 +4439,12 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "Գևորգ Ղազարյանը հանդիպել է «Անդրանիկ» ֆուտբոլային ակումբի ղեկավարության հետ",
+            "url": "https://armenpress.am/hy/article/1268784",
+            "date": "2026-12-20T09:27:07.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/20/rQtDWMoa2DVHIPXdzEU02Ykyw2OCTpocd5WfIvOP.webp"
+          },
+          {
             "title": "«Նոա»-ն ՀՖՖ նախագահի ընտրություններում չի աջակցում Գևորգ Ղազարյանին",
             "url": "https://armenpress.am/hy/article/1268736",
             "date": "2026-12-18T13:52:00.000Z",
@@ -4491,12 +4497,6 @@
             "url": "https://armenpress.am/hy/article/1268582",
             "date": "2026-12-17T08:39:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/17/6PWkBhdqk8ZFUVidcyo0e3qvgpzYDa5uSxgUsa0e.webp"
-          },
-          {
-            "title": "ՀՖՖ բողոքարկման կոմիտեն մերժել է Դենիս Ջորկաեֆի գրանցումը չեղարկելու վերաբերյալ Գևորգ Ղազարյանի բողոքը",
-            "url": "https://armenpress.am/hy/article/1268540",
-            "date": "2026-12-16T17:24:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/16/6OaOF9FWQ5a68nim2FCCAshLowkIvJQCdEqkEriO.webp"
           }
         ]
       },
@@ -10836,6 +10836,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Colorectal cancer before age 50: Nearly 95% of patients are diagnosed after symptoms appear",
+            "url": "https://med.news.am/en/news/43421",
+            "date": "2026-12-20T08:37:00.000Z",
+            "image": "https://med.news.am/static/news/b/2019/12/24717.jpg"
+          },
+          {
             "title": "Not all mutations are alike: Researchers clarify how bile duct cancer develops",
             "url": "https://med.news.am/en/news/43420",
             "date": "2026-12-20T06:43:00.000Z",
@@ -10888,12 +10894,6 @@
             "url": "https://med.news.am/en/news/43412",
             "date": "2026-12-19T08:46:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/18/wz3aexh1w4HKkKYT.webp"
-          },
-          {
-            "title": "Scientists Discover an Unusual Phenomenon in the Human Body",
-            "url": "https://med.news.am/en/news/43409",
-            "date": "2026-12-19T06:30:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/18/4tYHsrKFivQEHrsw.webp"
           }
         ]
       },
@@ -11102,6 +11102,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "CBS News․ ԱՄՆ-ում պատրաստվում են ձերբակալել օրինական հիմքով երկիր մուտք գործած հազարավոր սոմալիացի փախստականների",
+            "url": "https://news.am/hy/news/1082447",
+            "date": "2026-12-20T08:50:00.000Z",
+            "image": "https://news.am/storage/media/26/08/12/QqGIFCotZZOjojux.webp"
+          },
+          {
             "title": "FT․ Զելենսկին չի կարողանում գտնել մեկին, որը կցանկանար դառնալ ԱՄՆ-ում Ուկրաինայի դեսպան",
             "url": "https://news.am/hy/news/1082443",
             "date": "2026-12-20T08:05:00.000Z",
@@ -11154,12 +11160,6 @@
             "url": "https://news.am/hy/news/1082422",
             "date": "2026-12-19T20:41:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/ku4rtV2L44dZC4qr.webp"
-          },
-          {
-            "title": "ԱՄՆ-ում առնվազն երեք հայց է ներկայացվել՝ Էփշտեյնի գործի մնացած նյութերը հրապարակելու պահանջով",
-            "url": "https://news.am/hy/news/1082419",
-            "date": "2026-12-19T20:11:00.000Z",
-            "image": "https://news.am/storage/media/26/08/25/NlXHO1kLGUspjQG0.webp"
           }
         ]
       },
@@ -11234,6 +11234,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Հայք» ՖԱ․ Տարակուսելի է, որ Ջորկաեֆը մեր ակումբի հասցեին նման հրապարակային մեղադրանքներ է հնչեցնում",
+            "url": "https://sport.news.am/arm/news/171032/",
+            "date": "2026-12-20T08:41:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171032.jpg"
+          },
+          {
             "title": "«Բարսելոնայի» դարպասապահը քթի կոտրվածք է ստացել (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/171031/",
             "date": "2026-12-20T07:41:00.000Z",
@@ -11286,12 +11292,6 @@
             "url": "https://sport.news.am/arm/news/171023/",
             "date": "2026-12-19T18:02:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171023.jpg"
-          },
-          {
-            "title": "Էրլինգ Հոլանդի դուբլը հաղթանակ բերեց «Մանչեսթեր Սիթիին» (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/171022/",
-            "date": "2026-12-19T17:02:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171022.jpg"
           }
         ]
       },
@@ -11498,6 +11498,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Աղիների քաղցկեղը մինչև 50 տարեկանը․ պացիենտների գրեթե 95 տոկոսը հիվանդության մասին իմանում է ախտանշանների ի հայտ գալուց հետո",
+            "url": "https://med.news.am/hy/news/43421",
+            "date": "2026-12-20T08:37:00.000Z",
+            "image": "https://med.news.am/static/news/b/2019/12/24717.jpg"
+          },
+          {
             "title": "Ոչ բոլոր մուտացիաներն են նույնը․ գիտնականները հստակեցրել են լեղածորանների քաղցկեղի առաջացման մեխանիզմները",
             "url": "https://med.news.am/hy/news/43420",
             "date": "2026-12-20T06:43:00.000Z",
@@ -11550,12 +11556,6 @@
             "url": "https://med.news.am/hy/news/43413",
             "date": "2026-12-19T10:39:00.000Z",
             "image": "https://med.news.am/static/news/b/2026/10/42082.jpg"
-          },
-          {
-            "title": "Ստեղծվել է միկրոասեղներով խելացի սպեղանի, որը վերքի վարակի վերացումից հետո փոխում է գույնը",
-            "url": "https://med.news.am/hy/news/43412",
-            "date": "2026-12-19T08:46:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/18/wz3aexh1w4HKkKYT.webp"
           }
         ]
       },
@@ -11563,6 +11563,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Սերբիան միջազգային փորձագետների կներգրավի Prva Iskra գործարանում տեղի ունեցած պայթյունների քննության մեջ",
+            "url": "https://news.am/hy/news/1082448",
+            "date": "2026-12-20T09:06:00.000Z",
+            "image": "https://news.am/storage/media/26/12/12/JTc0Yiw6Q5heLK2h.webp"
+          },
           {
             "title": "Կիբեռհարձակումների շարքից տուժել են Ավստրալիայի ներքին գործերի նախարարության առցանց ծառայությունները",
             "url": "https://news.am/hy/news/1082445",
@@ -11616,12 +11622,6 @@
             "url": "https://news.am/hy/news/1082417",
             "date": "2026-12-19T19:40:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/M2X0Sn91BZ6L5KRD.webp"
-          },
-          {
-            "title": "Գերմանիայում արագընթաց գնացքի ռեստորանում մալուխ է բռնկվել․ տուժել է 7 մարդ",
-            "url": "https://news.am/hy/news/1082415",
-            "date": "2026-12-19T19:10:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/261OSVTZ4sXZl65a.webp"
           }
         ]
       },
@@ -11764,6 +11764,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "CBS News: В США готовятся к задержаниям тысяч сомалийских беженцев, легально въехавших в страну",
+            "url": "https://news.am/ru/news/1082447",
+            "date": "2026-12-20T08:50:00.000Z",
+            "image": "https://news.am/storage/media/26/08/12/QqGIFCotZZOjojux.webp"
+          },
+          {
             "title": "FT: Зеленский не может найти желающего стать послом Украины в США",
             "url": "https://news.am/ru/news/1082443",
             "date": "2026-12-20T08:05:00.000Z",
@@ -11816,12 +11822,6 @@
             "url": "https://news.am/ru/news/1082422",
             "date": "2026-12-19T20:41:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/ku4rtV2L44dZC4qr.webp"
-          },
-          {
-            "title": "В США подали не менее трёх исков с требованием раскрыть оставшиеся материалы дела Эпштейна",
-            "url": "https://news.am/ru/news/1082419",
-            "date": "2026-12-19T20:11:00.000Z",
-            "image": "https://news.am/storage/media/26/08/25/NlXHO1kLGUspjQG0.webp"
           }
         ]
       },
@@ -12160,6 +12160,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Рак кишечника до 50 лет: почти 95% пациентов узнают о болезни после появления симптомов",
+            "url": "https://med.news.am/ru/news/43421",
+            "date": "2026-12-20T08:37:00.000Z",
+            "image": "https://med.news.am/static/news/b/2019/12/24717.jpg"
+          },
+          {
             "title": "Не все мутации одинаковы: ученые уточнили механизмы развития рака желчных протоков",
             "url": "https://med.news.am/ru/news/43420",
             "date": "2026-12-20T06:43:00.000Z",
@@ -12212,12 +12218,6 @@
             "url": "https://med.news.am/ru/news/43412",
             "date": "2026-12-19T08:46:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/18/wz3aexh1w4HKkKYT.webp"
-          },
-          {
-            "title": "Учёные выявили необычное явление в организме человека",
-            "url": "https://med.news.am/ru/news/43409",
-            "date": "2026-12-19T06:30:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/18/4tYHsrKFivQEHrsw.webp"
           }
         ]
       },
@@ -12226,10 +12226,22 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "Сербия привлечёт международных экспертов к расследованию взрывов на заводе Prva Iskra",
+            "url": "https://news.am/ru/news/1082448",
+            "date": "2026-12-20T09:06:00.000Z",
+            "image": "https://news.am/storage/media/26/12/12/JTc0Yiw6Q5heLK2h.webp"
+          },
+          {
             "title": "Кибератака затронула онлайн-сервисы МВД Австралии на фоне серии взломов",
             "url": "https://news.am/ru/news/1082445",
             "date": "2026-12-20T08:20:00.000Z",
             "image": "https://news.am/storage/media/26/11/02/sdeWgqeslTYh9n0a.webp"
+          },
+          {
+            "title": "У Ботанического сада в Ереване столкнулись Infiniti и Kia Optima: есть пострадавшие",
+            "url": "https://news.am/ru/news/1082458",
+            "date": "2026-12-20T08:14:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/Cw1YxTwdzPbZ0AmY.webp"
           },
           {
             "title": "Румыния обвинила Россию в атаках на три торговых судна и сбила беспилотник",
@@ -12272,18 +12284,6 @@
             "url": "https://news.am/ru/news/1082417",
             "date": "2026-12-19T19:40:00.000Z",
             "image": "https://news.am/storage/media/26/12/19/M2X0Sn91BZ6L5KRD.webp"
-          },
-          {
-            "title": "В Германии загорелся кабель в ресторане скоростного поезда: пострадали 7 человек",
-            "url": "https://news.am/ru/news/1082415",
-            "date": "2026-12-19T19:10:00.000Z",
-            "image": "https://news.am/storage/media/26/12/19/261OSVTZ4sXZl65a.webp"
-          },
-          {
-            "title": "В Индии 50 человек погибли при взрыве на угольной шахте",
-            "url": "https://news.am/ru/news/1082421",
-            "date": "2026-12-19T18:09:53.000Z",
-            "image": "https://news.am/storage/media/26/12/19/kaiflB287oJ520ms.webp"
           }
         ]
       },
