@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-20",
+  "lang": "es",
+  "generatedAt": "2026-12-20T03:30:33.419Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las principales noticias de hoy incluyen la celebración de un festival en Uruguay, decisiones políticas y económicas en Armenia, y eventos deportivos internacionales.",
+  "topics": [
+    {
+      "title": "Festival de fin de año en Montevideo",
+      "text": "Más de 300 personas acompañaron el festival de fin de año del Colegio Nersesian de Montevideo, organizado por la comunidad armenia en Uruguay.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/mas-de-300-personas-acompanaron-el-festival-de-fin-de-ano-del-colegio-nersesian-de-montevideo/",
+          "title": "Más de 300 personas acompañaron el festival de fin de año del Colegio Nersesian de Montevideo"
+        }
+      ]
+    },
+    {
+      "title": "Armenia acogerá el Festival de Eurovisión Junior",
+      "text": "Armenia organizará el 25.º Festival de Eurovisión Junior en Ereván, consolidando su apuesta por el evento cultural internacional.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-sede-25-festival-eurovision-junior-erevan-2027/",
+          "title": "Armenia organizará el 25.º Festival de Eurovisión Junior en Ereván"
+        }
+      ]
+    },
+    {
+      "title": "Construcción de nueva prisión y cierre de Nubarashen",
+      "text": "El gobierno de Armenia aprobó construir una prisión para 1.200 reclusos y cerrará la instalación actual de Nubarashen para modernizar el sistema penitenciario.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-nueva-prision-nubarashen-2031/",
+          "title": "Armenia aprueba construir una prisión para 1.200 reclusos y cerrará Nubarashen"
+        }
+      ]
+    },
+    {
+      "title": "Restricciones a firmas ligadas a funcionarios",
+      "text": "Desde 2027, Armenia restringe la participación de firmas ligadas a funcionarios en las compras estatales, buscando transparencia en el gasto público.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-restringe-funcionarios-compras-estatales-2027/",
+          "title": "Armenia restringe desde 2027 a firmas ligadas a funcionarios en compras estatales"
+        }
+      ]
+    },
+    {
+      "title": "Brecha geográfica entre Turquía y Armenia",
+      "text": "Una brecha de 85 mm frena el paso directo entre Turquía y Armenia, manteniendo cerrada la frontera terrestre entre ambos países.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/brecha-85-mm-frena-trenes-turquia-armenia/",
+          "title": "Brecha de 85 mm frena el paso directo entre Turquía y Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Elecciones en el Comité Olímpico de Armenia",
+      "text": "El COI exige la designación de un presidente interino y la celebración de elecciones en el Comité Olímpico de Armenia tras una revisión institucional.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/coi-elecciones-comite-olimpico-armenia/",
+          "title": "COI exige presidente interino y elecciones en el Comité Olímpico de Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Comisión parlamentaria sobre la Iglesia",
+      "text": "La comisión parlamentaria de Armenia celebró su segunda sesión sobre el tema de la Iglesia y convocó a Gevorg Saroyan para escuchar sus declaraciones.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/comision-parlamentaria-armenia-sesion-iglesia/",
+          "title": "Comisión parlamentaria de Armenia celebra su segunda sesión sobre la Iglesia y convoca a Gevorg Saroyan"
+        }
+      ]
+    }
+  ]
+}

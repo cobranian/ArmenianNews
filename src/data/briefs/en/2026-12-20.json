@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-20",
+  "lang": "en",
+  "generatedAt": "2026-12-20T03:30:33.419Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Daily roundup of Armenian and international news.",
+  "topics": [
+    {
+      "title": "Armenpress celebrates 108th anniversary",
+      "text": "Armenpress received congratulations from various organisations and the Armenian Interior Minister on the occasion of its 108th anniversary.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268768",
+          "title": "An enduring friendship spanning many years – diaspora partners congratulate Armenpress"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43414",
+          "title": "U.S. life expectancy hits record high after pandemic decline"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268760",
+          "title": "Armenpress continues to receive congratulations from various organisations on its 108th anniversary"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268745",
+          "title": "Ararat Mirzoyan congratulates Armenpress on its 108th anniversary"
+        }
+      ]
+    },
+    {
+      "title": "Russia-Azerbaijan cooperation roadmap",
+      "text": "Russia and Azerbaijan have signed a cooperation roadmap for the period 2027–2029.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268766",
+          "title": "Russia and Azerbaijan sign cooperation roadmap for 2027–2029"
+        }
+      ]
+    },
+    {
+      "title": "Armenia and Georgia discuss crime cooperation",
+      "text": "Armenia and Georgia discussed cooperation in identifying, recovering and confiscating proceeds of crime.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1268752",
+          "title": "Armenia and Georgia discuss cooperation in identifying, recovering and confiscating proceeds of crime"
+        }
+      ]
+    },
+    {
+      "title": "OSCE report on election commission",
+      "text": "The OSCE report criticises the election commission's decision that left the Prosperous Armenia party out of parliament.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016092",
+          "title": "OSCE report criticizes election commission's decision that left Prosperous Armenia out of parliament"
+        }
+      ]
+    },
+    {
+      "title": "Armenian solar power firm bankruptcy",
+      "text": "An Armenian solar power firm has been declared bankrupt despite a power boom, as highlighted in this week's business roundup.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016070",
+          "title": "Armenian solar power firm declared bankrupt, despite power boom: THIS WEEK IN BUSINESS"
+        }
+      ]
+    },
+    {
+      "title": "Yerevan ends free parking for electric cars",
+      "text": "Yerevan is moving to end free parking for electric cars.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016087",
+          "title": "Yerevan moves to end free parking for electric cars"
+        }
+      ]
+    },
+    {
+      "title": "TRIPP economic benefits limited",
+      "text": "The economic benefits for Armenia from TRIPP will be limited unless other transport routes reopen, according to a freight executive.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016090",
+          "title": "TRIPP’s economic benefits for Armenia will be limited unless other transport routes reopen, freight executive says"
+        }
+      ]
+    }
+  ]
+}
