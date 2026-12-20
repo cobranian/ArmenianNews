@@ -589,7 +589,8 @@ dispatch manuel et sur push vers `main` :
 que la liste blanche permet. Instantanés figés sur `main` → runs
 `robot-promote` et issues `[robot-refus]`. Le préfixe `robot: ` des commits
 de fusion est **porteur** : c'est lui qui empêche le `on: push` de hourly de
-tout relancer. `PROMOTION_APP_ID` vide = repli sur le `GITHUB_TOKEN`.
+tout relancer. `main` est fermé par ruleset (20 déc. 2026) : seuls l'App de promotion et
+une fusion de PR y écrivent, un push direct est refusé (GH013).
 
 **« Toutes les heures » n'est PAS tenu par GitHub** : son cron saute des
 passages sous charge — 5 à 6 par jour, même décalé à `:23` (mesuré du 14 au

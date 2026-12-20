@@ -25,12 +25,11 @@ name: Robot — promotion des données
 on:
   workflow_dispatch: {}
 
-# contents: write — le REPLI tant que l'App « armenieinfo-promotion » n'existe
-# pas (variable PROMOTION_APP_ID vide) : le GITHUB_TOKEN pousse alors main,
-# comme aujourd'hui. Une fois l'App posée et main fermé aux autres (tâche 8),
-# repasser à `contents: read`.
+# contents: read — main est fermé par le ruleset « Protéger main » (règle
+# « Restrict updates », 20 déc. 2026) : seule l'App « armenieinfo-promotion »
+# y pousse, par le jeton du clone. Le GITHUB_TOKEN ne sert plus qu'aux issues.
 permissions:
-  contents: write
+  contents: read
   issues: write # alerte [robot-refus]
 
 concurrency:
