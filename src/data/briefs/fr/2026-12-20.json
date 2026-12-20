@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-20",
+  "lang": "fr",
+  "generatedAt": "2026-12-20T03:30:33.419Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Voici les faits marquants de la journée en Arménie, sélectionnés parmi les titres parus.",
+  "topics": [
+    {
+      "title": "Accords américano-arméniens : création de la société TRIPP",
+      "text": "L’Arménie a officiellement approuvé la création d’une société de développement conjointe avec les États-Unis, nommée TRIPP, marquant une nouvelle étape dans la coopération économique bilatérale.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-approuve-officiellement-la-societe-de-developpement-conjointe-americano-armenienne-tripp/",
+          "title": "L’Arménie approuve officiellement la société de développement conjointe américano-arménienne TRIPP"
+        }
+      ]
+    },
+    {
+      "title": "Décès de Vahram Atanessian",
+      "text": "L’hommage a été rendu à Vahram Atanessian, qualifié d’« homme d’État », par Haroutioun Kalaïdjian, soulignant son rôle dans la vie politique arménienne.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36743/",
+          "title": "Hommage de Haroutioun Kalaïdjian à Vahram Atanessian, « homme d’État » décédé"
+        }
+      ]
+    },
+    {
+      "title": "Rencontre entre l’Arménie et l’Union européenne",
+      "text": "La ministre arménienne de l’Intérieur s’est rendue à Bruxelles pour rencontrer la commissaire européenne, dans le cadre de la coopération sur les questions intérieures et sécuritaires.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-ministre-armenienne-de-linterieur-rencontre-la-commissaire-europeenne-a-bruxelles/",
+          "title": "La ministre arménienne de l’Intérieur rencontre la commissaire européenne à Bruxelles"
+        }
+      ]
+    },
+    {
+      "title": "Condamnation d’Ara Toranian",
+      "text": "Ara Toranian, coprésident du CCAF, a été condamné en première instance pour diffamation, une décision qui intervient dans un contexte judiciaire sensible.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ara-toranian-copresident-du-ccaf-condamne-en-premiere-instance-pour-diffamation/",
+          "title": "Ara Toranian, coprésident du CCAF, condamné en première instance pour diffamation"
+        }
+      ]
+    },
+    {
+      "title": "Sommet du G20 et question des prisonniers",
+      "text": "Le Premier ministre Nikol Pachinian a évoqué la question des prisonniers arméniens détenus en Azerbaïdjan lors du sommet du G20, soulignant un point sensible des relations bilatérales.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-evoque-la-question-des-prisonniers-armeniens-en-azerbaidjan-lors-du-sommet-du-g20/",
+          "title": "Le Premier ministre Pachinian évoque la question des prisonniers arméniens en Azerbaïdjan lors du sommet du G20"
+        }
+      ]
+    },
+    {
+      "title": "Transit régional et accords de Miami",
+      "text": "Nikol Pachinian a présenté le déploiement du transit régional et les changements liés à la défense, faisant suite aux accords conclus à Miami, dans le but de renforcer la connectivité du pays.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-presente-le-deploiement-du-transit-regional-et-le-changement-de-defense-suite-aux-accords-de-miami/",
+          "title": "Pachinian Présente le Déploiement du Transit Régional et le Changement de Défense Suite aux Accords de Miami"
+        }
+      ]
+    },
+    {
+      "title": "Confirmer la signature turque aux accords de paix",
+      "text": "Nikol Pachinian a confirmé la signature de la Turquie aux Accords de la Route de la Paix et de la Prospérité, élargissant ainsi le cadre diplomatique régional.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-confirme-la-signature-de-la-turquie-aux-accords-de-la-route-de-la-paix-et-de-la-prosperite/",
+          "title": "Pachinian confirme la signature de la Turquie aux Accords de la Route de la Paix et de la Prospérité"
+        }
+      ]
+    }
+  ]
+}
