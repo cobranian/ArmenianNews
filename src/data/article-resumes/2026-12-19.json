@@ -756,7 +756,7 @@
     "lastCallAt": "2026-12-19T13:30:25.001Z"
   },
   "https://armenpress.am/hy/article/1268771": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1268771",
     "lang": "hy",
@@ -765,9 +765,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/19/610FyE9czWLQH15i9tfAqd4cyjzwDauRCgLZ02dQ.webp",
     "rubric": "armenie",
     "date": "2026-12-19T13:33:00.000Z",
-    "checkedAt": "2026-12-20T04:32:17.728Z",
+    "checkedAt": "2026-12-20T05:31:26.165Z",
     "hash": "b814f9a55cfe",
-    "lastCallAt": "2026-12-20T04:32:17.728Z"
+    "lastCallAt": "2026-12-20T05:31:26.165Z"
   },
   "https://armenpress.am/hy/article/1268772": {
     "attempts": 1,
@@ -1456,7 +1456,7 @@
     "lastCallAt": "2026-12-19T07:30:46.359Z"
   },
   "https://hy.armradio.am/archives/777940": {
-    "attempts": 10,
+    "attempts": 11,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/777940",
     "lang": "hy",
@@ -1465,7 +1465,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/938056930_29922934430665599_5989777352821177346_n-768x628.jpg",
     "rubric": "societe",
     "date": "2026-12-19T07:36:45.000Z",
-    "checkedAt": "2026-12-20T04:32:17.728Z"
+    "checkedAt": "2026-12-20T05:31:26.165Z"
   },
   "https://hy.armradio.am/archives/777943": {
     "attempts": 1,
@@ -1858,7 +1858,7 @@
     "lastCallAt": "2026-12-19T10:30:20.526Z"
   },
   "https://med.news.am/hy/news/43413": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43413",
     "lang": "hy",
@@ -1867,13 +1867,15 @@
     "image": "https://med.news.am/static/news/b/2026/10/42082.jpg",
     "rubric": "societe",
     "date": "2026-12-19T10:39:00.000Z",
-    "checkedAt": "2026-12-20T04:32:17.728Z",
+    "checkedAt": "2026-12-20T05:31:26.165Z",
     "hash": "f44b15b4a7ac",
-    "lastCallAt": "2026-12-20T04:32:17.728Z"
+    "lastCallAt": "2026-12-20T05:31:26.165Z"
   },
   "https://med.news.am/hy/news/43414": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "hy": "2025թ.թ. ԱՄՆ-ում կյանքի սպասվող տևողությունը ռեկորդային 79 տարի 3 ամսվա հասեց. CDC-ի տվյալներով,증을 աճեց, քանի որ նվազել է սրտի հիվանդությունների, քաղցկեղի և թմրամիջոցների գերդոզմանցից մահացությունը. 2025թ.թ. ամերիկացի կանանց կյանքի սպասվող տևողությունը 81 տարվա 10 ամսվա, տղամարդկանց՝ 76 տարվա 10 ամսվա հասեց."
+    },
     "url": "https://med.news.am/hy/news/43414",
     "lang": "hy",
     "source": "newsam",
@@ -1881,9 +1883,9 @@
     "image": "https://med.news.am/storage/media/26/11/17/rITLRxNOxAjAjbsl.webp",
     "rubric": "societe",
     "date": "2026-12-19T12:27:00.000Z",
-    "checkedAt": "2026-12-20T04:32:17.728Z",
+    "checkedAt": "2026-12-20T05:31:26.165Z",
     "hash": "a525d2428260",
-    "lastCallAt": "2026-12-20T04:32:17.728Z"
+    "lastCallAt": "2026-12-20T05:31:26.165Z"
   },
   "https://med.news.am/hy/news/43415": {
     "attempts": 1,
@@ -1945,9 +1947,9 @@
     "image": "https://img.youtube.com/vi/YSLdJ2-1yhM/maxresdefault.jpg",
     "rubric": "societe",
     "date": "2026-12-19T13:00:33.000Z",
-    "checkedAt": "2026-12-20T04:32:17.728Z",
+    "checkedAt": "2026-12-20T05:31:26.165Z",
     "hash": "ca81bbd5e5cf",
-    "lastCallAt": "2026-12-20T04:32:17.728Z"
+    "lastCallAt": "2026-12-20T05:31:26.165Z"
   },
   "https://med.news.am/ru/news/43409": {
     "attempts": 1,
