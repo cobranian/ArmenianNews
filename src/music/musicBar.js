@@ -16,7 +16,7 @@
 // visite.
 import { YT_ORIGIN } from '../ytBridge.js'
 import { engine } from '../radio/engine.js'
-import { readNow, writeNow, ytOf, nextPlayable, consented } from './musicNow.js'
+import { readNow, writeNow, ytOf, nextPlayable, consented, withReprise, readReprise, queueFrom } from './musicNow.js'
 
 const SAVE_MS = 5000
 const BLOCKED_MS = 4000
@@ -153,6 +153,28 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
   // est récente. Une file en pause n'est pas relancée d'office.
   function resume() {
     if (state.active) return true
+    // Arrivée depuis l'autre vitrine avec la chanson dans l'adresse : on la
+    // retire de l'adresse, on reconstitue la file, puis on reprend.
+    const rep = readReprise(win.location.search)
+    if (rep) {
+      const q = new URLSearchParams(win.location.search)
+      q.delete('reprise')
+      q.delete('t')
+      const rest = q.toString()
+      win.history.replaceState(win.history.state, '', win.location.pathname + (rest ? `?${rest}` : '') + win.location.hash)
+      if (!consented()) return false
+      win
+        .fetch(`/musique-app/music/artists/${rep.slug}.json`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((a) => {
+          const queue = queueFrom(a, rep)
+          if (!queue || state.active) return
+          writeNow(queue)
+          resume()
+        })
+        .catch(() => {})
+      return false
+    }
     if (!consented()) return false
     const now = readNow()
     if (!now) return false
@@ -191,6 +213,8 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
       return () => subs.delete(f)
     },
     resume,
+    // Un lien vers l'autre vitrine, avec la chanson en cours dans l'adresse.
+    link: (url) => (state.active ? withReprise(url, song(), pos, win.location.origin) : url),
     toggle,
     next: () => step(1),
     prev: () => step(-1),

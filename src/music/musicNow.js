@@ -48,6 +48,39 @@ export function consented({ store } = {}) {
   }
 }
 
+// Changement de langue vers l'AUTRE vitrine : autre domaine, donc autre
+// localStorage. La chanson en cours part alors dans l'adresse
+// (?reprise=<artiste>/<rang>&t=<secondes>), comme le fait la page Musique.
+const REPRISE = /^([a-z0-9-]+)\/(\d+)$/
+export function withReprise(url, song, pos, origin) {
+  if (!song || !REPRISE.test(song.key ?? '')) return url
+  let u
+  try {
+    u = new URL(url, origin)
+  } catch {
+    return url
+  }
+  if (u.origin === origin) return url
+  u.searchParams.set('reprise', song.key)
+  u.searchParams.set('t', String(Math.max(0, Math.floor(pos) || 0)))
+  return u.href
+}
+export function readReprise(search) {
+  const q = new URLSearchParams(search)
+  const m = REPRISE.exec(q.get('reprise') ?? '')
+  return m ? { slug: m[1], k: Number(m[2]), pos: Math.max(0, parseInt(q.get('t'), 10) || 0) } : null
+}
+// La file à reprendre, depuis le fichier de l'artiste du catalogue : la
+// chanson demandée et les 49 suivantes, au format de la page Musique.
+export function queueFrom(artist, rep) {
+  if (!artist || !Array.isArray(artist.songs) || !artist.songs[rep.k]) return null
+  const songs = artist.songs.slice(rep.k, rep.k + 50).map((s, j) => ({
+    key: `${artist.slug}/${rep.k + j}`, id: s.id, title: s.t, artist: artist.name, slug: artist.slug,
+    year: s.y, released: s.re, album: s.al, genre: s.g, dur: s.d, cover: s.c, links: s.l ?? {},
+  }))
+  return { name: artist.name, i: 0, pos: rep.pos, playing: true, songs }
+}
+
 // Un identifiant de vidéo YouTube, et rien d'autre : il part dans une adresse.
 const YT_ID = /^[\w-]{11}$/
 export const ytOf = (song) => (song && YT_ID.test(song.links?.youtube ?? '') ? song.links.youtube : null)

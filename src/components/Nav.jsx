@@ -1,3 +1,4 @@
+import { musicBar } from '../music/musicBar.js'
 import { useEffect, useRef, useState } from 'react'
 import { useI18n, LANGS } from '../i18n.jsx'
 import { orderedLangs, SITE_ID } from '../site.js'
@@ -190,6 +191,8 @@ export function Nav({ view = 'home' }) {
                     onClick={(e) => {
                       const a = e.currentTarget
                       if (location.hash) a.href = a.href.split('#')[0] + location.hash
+                      // La musique de la barre suit vers l'autre vitrine.
+                      a.href = musicBar.link(a.href)
                     }}
                     hrefLang={l.code}
                     lang={l.code}
