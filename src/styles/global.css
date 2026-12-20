@@ -6281,3 +6281,145 @@ a.vcard:hover {
     display: flex;
   }
 }
+
+/* ============================================================
+   Renvois vers la Musique (20 déc. 2026) : bloc « À écouter » de l'accueil
+   (MusicUne.jsx), lien « Écouter cet artiste » (articles, agenda) et barre
+   musicale (MusicRow.jsx, src/music/musicBar.js).
+   ============================================================ */
+.mune {
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+.mune__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 14px 22px;
+}
+.mune__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: border-color 0.18s var(--ease);
+}
+.mune__item:hover {
+  border-color: var(--line-apricot);
+}
+.mune__item img,
+.mune__motif {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.mune__motif {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--line);
+  color: var(--apricot);
+  font-size: 1.4rem;
+}
+.mune__text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.mune__tag {
+  font-family: var(--font-mono);
+  font-size-adjust: var(--fsa-util);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--apricot);
+}
+.mune__name {
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+}
+/* toute la case mène à l'artiste, comme les cases Culture */
+.mune__name::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.mune__sub {
+  font-size: 0.86rem;
+  color: var(--text-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.music-link,
+.lb__listen {
+  color: var(--apricot);
+  text-decoration: none;
+  font-weight: 600;
+}
+.music-link:hover,
+.lb__listen:hover {
+  text-decoration: underline;
+}
+.article__listen {
+  margin: 18px 0 0;
+}
+.lb__listen {
+  flex: none;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+/* Le lecteur YouTube de la barre musicale : visible, au-dessus de la barre
+   (YouTube interdit un lecteur caché ; 200 px de côté au moins). */
+.mbar-player {
+  position: fixed;
+  right: 12px;
+  bottom: calc(var(--rbar-h) + env(safe-area-inset-bottom) + 12px);
+  z-index: 91;
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 14px 34px -12px rgba(0, 0, 0, 0.7);
+}
+.mbar-player iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.mbar__title {
+  color: inherit;
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mbar__title:hover {
+  text-decoration: underline;
+}
+.mbar__open {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.mbar__close svg {
+  width: 12px;
+  height: 12px;
+}
+@media (max-width: 560px) {
+  .mbar__open {
+    display: none;
+  }
+}

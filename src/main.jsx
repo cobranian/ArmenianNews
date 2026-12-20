@@ -12,6 +12,7 @@ import { startShowMore } from './showMore.js'
 import { startFigureError } from './figureError.js'
 import { startRubricBarScroll } from './rubricBarScroll.js'
 import { mountVideoIslands } from './videoIsland.js'
+import { mountMusicLinks } from './music/musicLinks.js'
 import './styles/global.css'
 
 // La COQUE de toutes les pages qui portent html[data-softnav] — les vues React
@@ -98,7 +99,14 @@ if (PRERENDERING) {
   // coque entière (data-softnav ET #radio-bar). Elle (dé)monte aussi les îlots
   // vidéo des pages statiques à chaque échange ; sans elle, ils sont montés
   // une fois, ici.
-  const islands = () => mountVideoIslands(document)
+  const islands = () => {
+    const videos = mountVideoIslands(document)
+    const music = mountMusicLinks(document)
+    return () => {
+      videos()
+      music()
+    }
+  }
   if (bar && barUi && document.documentElement.hasAttribute('data-softnav')) {
     startSoftnav({
       app,

@@ -182,6 +182,8 @@ export function Agenda({ more = true, fromHash = true, head = true }) {
           title: ev.title,
           sub: [placeLabel(ev.location, lang), day, when].filter(Boolean).join(' · '),
           href: ev.url,
+          // « Écouter cet artiste », si le titre en cite un du catalogue musical.
+          music: ev.title,
           // Un événement ajouté à la main peut mener ailleurs qu'armenopole :
           // le bouton nomme alors le vrai domaine (les sept libellés
           // contiennent « armenopole » tel quel, d'où le simple remplacement).

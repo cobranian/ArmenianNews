@@ -4,6 +4,7 @@ import { useI18n } from '../i18n.jsx'
 import { Motif } from './motifs.jsx'
 import { ShareBar } from './ShareBar.jsx'
 import { ZoomView } from './ZoomView.jsx'
+import { MusicLink } from './MusicUne.jsx'
 import { axisLock, swipeStep, closeStep, dragOpacity } from '../swipe.js'
 
 // Glissement : la scène sort de son côté, puis la suivante entre de l'autre.
@@ -456,6 +457,7 @@ export function Lightbox({ items, startIndex = 0, onClose }) {
               épinglée de Don Narek, qui est le portrait du mur et non une
               publication à aller lire (voir Social.jsx). La légende reste seule
               — .lb__meta est un flex, elle occupe simplement toute la ligne. */}
+          {item.music && <MusicLink title={item.music} className="lb__listen" />}
           {item.href && (
             <a className="lb__out" href={item.href} rel="noopener noreferrer" draggable={false}>
               {item.cta} <span aria-hidden="true">→</span>

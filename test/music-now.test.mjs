@@ -1,0 +1,76 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { KEY, FRESH_MS, readNow, writeNow, ytOf, nextPlayable, coverOf, consented } from '../src/music/musicNow.js'
+import { fold, findArtist, pickDays } from '../src/music/musicUne.js'
+import { MUSIC_STRINGS } from '../src/music/musicStrings.js'
+
+const memory = () => {
+  const m = new Map()
+  return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, v), removeItem: (k) => m.delete(k) }
+}
+const song = (key, yt) => ({ key, title: key, artist: 'A', slug: 'a', cover: 'yt', links: yt ? { youtube: yt } : { spotify: 'x' } })
+
+test('music-now : écrit puis relu, périmé au-delà de FRESH_MS', () => {
+  const store = memory()
+  writeNow({ name: 'File', i: 1, pos: 42, playing: true, songs: [song('a/0', 'aaaaaaaaaaa'), song('a/1', 'bbbbbbbbbbb')] }, { store, now: 1000 })
+  const s = readNow({ store, now: 2000 })
+  assert.equal(s.i, 1)
+  assert.equal(s.pos, 42)
+  assert.equal(readNow({ store, now: 1000 + FRESH_MS + 1 }), null)
+  writeNow(null, { store })
+  assert.equal(store.getItem(KEY), null)
+  assert.equal(consented({ store }), false)
+  store.setItem('music-embeds', 'yes')
+  assert.equal(consented({ store }), true)
+})
+
+test('music-now : un contenu abîmé ou étranger est refusé', () => {
+  const store = memory()
+  for (const bad of ['{', '{"v":2}', JSON.stringify({ v: 1, at: 5, i: 3, songs: [] }), JSON.stringify({ v: 1, at: 5, i: 0, songs: [{ key: 1 }] })]) {
+    store.setItem(KEY, bad)
+    assert.equal(readNow({ store, now: 6 }), null)
+  }
+})
+
+test('music-now : seules les chansons à vidéo YouTube valide sont jouables', () => {
+  assert.equal(ytOf(song('k', 'dQw4w9WgXcQ')), 'dQw4w9WgXcQ')
+  assert.equal(ytOf(song('k', 'x"onload=')), null)
+  assert.equal(ytOf(song('k', null)), null)
+  const songs = [song('0', null), song('1', 'aaaaaaaaaaa'), song('2', null), song('3', 'bbbbbbbbbbb')]
+  assert.equal(nextPlayable(songs, 0), 1)
+  assert.equal(nextPlayable(songs, 2), 3)
+  assert.equal(nextPlayable(songs, 4), -1)
+  assert.equal(nextPlayable(songs, 2, -1), 1)
+  assert.equal(coverOf(songs[1]), 'https://i.ytimg.com/vi/aaaaaaaaaaa/mqdefault.jpg')
+  assert.equal(coverOf({ cover: 'javascript:alert(1)', links: {} }), null)
+})
+
+test('music-une : un artiste n\'est reconnu que cité en entier, le nom le plus long gagne', () => {
+  const names = [['Djivan Gasparyan', 'djivan-gasparyan'], ['Djivan Gasparyan Jr', 'djivan-gasparyan-jr'], ['Sirusho', 'sirusho']]
+  assert.equal(fold('Érévan : l\'été'), ' erevan l ete ')
+  assert.equal(findArtist('Concert de Djivan Gasparyan à Genève', names).slug, 'djivan-gasparyan')
+  assert.equal(findArtist('Djivan Gasparyan Jr. en tournée', names).slug, 'djivan-gasparyan-jr')
+  assert.equal(findArtist('Les Gasparyan de Lyon', names), null)
+  assert.equal(findArtist('Djivan Gasparyants', names), null)
+})
+
+test('music-une : ce jour-là, sinon la semaine', () => {
+  const artists = { a: ['A', 'https://x/a.jpg'], b: ['B', ''] }
+  const jour = { '12-20': [['a', 'b', 1950]], '12-23': [['b', 'd', 2000]], '12-24': [['inconnu', 'b', 1900]] }
+  const today = pickDays(jour, artists, new Date(2026, 11, 20))
+  assert.deepEqual(today.map((x) => [x.slug, x.today, x.ago]), [['a', true, 76]])
+  const week = pickDays(jour, artists, new Date(2026, 11, 21))
+  assert.deepEqual(week.map((x) => [x.slug, x.today, x.kind]), [['b', false, 'd']])
+  assert.deepEqual(pickDays(jour, artists, new Date(2026, 5, 1)), [])
+})
+
+test('music-strings : les sept langues, mêmes clés, mêmes gabarits', () => {
+  const keys = Object.keys(MUSIC_STRINGS.fr).sort()
+  for (const lang of ['fr', 'de', 'it', 'en', 'es', 'hy', 'ru']) {
+    assert.deepEqual(Object.keys(MUSIC_STRINGS[lang] ?? {}).sort(), keys, lang)
+    for (const k of keys) {
+      const marks = (s) => (s.match(/\{\w+\}/g) ?? []).sort()
+      assert.deepEqual(marks(MUSIC_STRINGS[lang][k]), marks(MUSIC_STRINGS.fr[k]), `${lang}.${k}`)
+    }
+  }
+})

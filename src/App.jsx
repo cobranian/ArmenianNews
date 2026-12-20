@@ -17,6 +17,7 @@ import { CultureCases } from './components/CultureCases.jsx'
 import { CULTURE_STRIP, pickCultureCases } from './cultureCases.js'
 import { VideoStrip } from './components/VideoStrip.jsx'
 import { Agenda } from './components/Agenda.jsx'
+import { MusicUne } from './components/MusicUne.jsx'
 import { SocialSection } from './components/SocialSection.jsx'
 import { RadioPage } from './components/RadioPage.jsx'
 import { AgendaPage } from './components/AgendaPage.jsx'
@@ -81,6 +82,7 @@ export default function App() {
               les nouvelles, séparées de la Culture (décision de Nareg, 3 déc.). */}
           <VideoStrip id="actu-videos" titleKey="actu.videoTitle" videos={ACTU[lang] ?? []} />
           <VideoStrip videos={(VIDEOS[lang] ?? []).slice(0, CULTURE_STRIP)} />
+          <MusicUne />
           <Agenda />
           <SocialSection />
           <CultureCases items={pickCultureCases(TEASER[lang] ?? [], VIDEOS[lang] ?? [])} />
