@@ -756,7 +756,7 @@
     "lastCallAt": "2026-12-19T13:30:25.001Z"
   },
   "https://armenpress.am/hy/article/1268771": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1268771",
     "lang": "hy",
@@ -765,9 +765,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/19/610FyE9czWLQH15i9tfAqd4cyjzwDauRCgLZ02dQ.webp",
     "rubric": "armenie",
     "date": "2026-12-19T13:33:00.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z",
+    "checkedAt": "2026-12-20T04:32:17.728Z",
     "hash": "b814f9a55cfe",
-    "lastCallAt": "2026-12-20T03:31:27.653Z"
+    "lastCallAt": "2026-12-20T04:32:17.728Z"
   },
   "https://armenpress.am/hy/article/1268772": {
     "attempts": 1,
@@ -1200,8 +1200,10 @@
     "lastCallAt": "2026-12-19T15:30:30.401Z"
   },
   "https://armenpress.am/ru/article/1268778": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "С 18 декабря 2026 года вступает в силу новая редакция договора брокерского обслуживания ROQ Markets. ROQ Capital исключила из договора пункт о предварительном согласии клиента на использование его активов американским брокером. Изменение введено в ответ на вопросы клиентов; при запуске приложения условие было включено для возможного запуска программ дополнительного дохода, но компания не запускала их и не использовала согласие клиентов."
+    },
     "url": "https://armenpress.am/ru/article/1268778",
     "lang": "ru",
     "source": "armenpress",
@@ -1209,9 +1211,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/19/LRy1qaZbOIb0Lo0U0vFUBsXnSeCEuZutVSB0l9lN.webp",
     "rubric": "armenie",
     "date": "2026-12-19T07:00:00.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z",
+    "checkedAt": "2026-12-20T04:32:17.728Z",
     "hash": "3d99e0b85f49",
-    "lastCallAt": "2026-12-20T03:31:27.653Z"
+    "lastCallAt": "2026-12-20T04:32:17.728Z"
   },
   "https://civilnet.am/en/news/1016070": {
     "attempts": 1,
@@ -1342,7 +1344,7 @@
     "lastCallAt": "2026-12-20T02:31:30.913Z"
   },
   "https://civilnet.am/hy/news/1016094": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://civilnet.am/hy/news/1016094",
     "lang": "hy",
@@ -1351,9 +1353,9 @@
     "image": "https://civilnet.am/storage/media/26/12/19/0MrzzJRG7JIhtAT1.webp",
     "rubric": "politique",
     "date": "2026-12-19T18:30:01.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z",
+    "checkedAt": "2026-12-20T04:32:17.728Z",
     "hash": "392f7efe2108",
-    "lastCallAt": "2026-12-20T03:31:27.653Z"
+    "lastCallAt": "2026-12-20T04:32:17.728Z"
   },
   "https://civilnet.am/ru/news/1016080": {
     "attempts": 1,
@@ -1454,7 +1456,7 @@
     "lastCallAt": "2026-12-19T07:30:46.359Z"
   },
   "https://hy.armradio.am/archives/777940": {
-    "attempts": 9,
+    "attempts": 10,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/777940",
     "lang": "hy",
@@ -1463,7 +1465,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/938056930_29922934430665599_5989777352821177346_n-768x628.jpg",
     "rubric": "societe",
     "date": "2026-12-19T07:36:45.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z"
+    "checkedAt": "2026-12-20T04:32:17.728Z"
   },
   "https://hy.armradio.am/archives/777943": {
     "attempts": 1,
@@ -1604,7 +1606,7 @@
     "lastCallAt": "2026-12-20T02:31:30.913Z"
   },
   "https://hy.armradio.am/archives/777984": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/777984",
     "lang": "hy",
@@ -1613,9 +1615,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3935-768x439.png",
     "rubric": "societe",
     "date": "2026-12-19T14:54:00.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z",
+    "checkedAt": "2026-12-20T04:32:17.728Z",
     "hash": "6bcbb08ceb9e",
-    "lastCallAt": "2026-12-20T03:31:27.653Z"
+    "lastCallAt": "2026-12-20T04:32:17.728Z"
   },
   "https://hy.armradio.am/archives/777987": {
     "attempts": 1,
@@ -1856,7 +1858,7 @@
     "lastCallAt": "2026-12-19T10:30:20.526Z"
   },
   "https://med.news.am/hy/news/43413": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43413",
     "lang": "hy",
@@ -1865,12 +1867,12 @@
     "image": "https://med.news.am/static/news/b/2026/10/42082.jpg",
     "rubric": "societe",
     "date": "2026-12-19T10:39:00.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z",
+    "checkedAt": "2026-12-20T04:32:17.728Z",
     "hash": "f44b15b4a7ac",
-    "lastCallAt": "2026-12-20T03:31:27.653Z"
+    "lastCallAt": "2026-12-20T04:32:17.728Z"
   },
   "https://med.news.am/hy/news/43414": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43414",
     "lang": "hy",
@@ -1879,9 +1881,9 @@
     "image": "https://med.news.am/storage/media/26/11/17/rITLRxNOxAjAjbsl.webp",
     "rubric": "societe",
     "date": "2026-12-19T12:27:00.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z",
+    "checkedAt": "2026-12-20T04:32:17.728Z",
     "hash": "a525d2428260",
-    "lastCallAt": "2026-12-20T03:31:27.653Z"
+    "lastCallAt": "2026-12-20T04:32:17.728Z"
   },
   "https://med.news.am/hy/news/43415": {
     "attempts": 1,
@@ -1943,9 +1945,9 @@
     "image": "https://img.youtube.com/vi/YSLdJ2-1yhM/maxresdefault.jpg",
     "rubric": "societe",
     "date": "2026-12-19T13:00:33.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z",
+    "checkedAt": "2026-12-20T04:32:17.728Z",
     "hash": "ca81bbd5e5cf",
-    "lastCallAt": "2026-12-20T03:31:27.653Z"
+    "lastCallAt": "2026-12-20T04:32:17.728Z"
   },
   "https://med.news.am/ru/news/43409": {
     "attempts": 1,
@@ -3289,7 +3291,7 @@
     "geminiAt": "2026-12-19T20:31:00.095Z"
   },
   "https://news.am/hy/news/1082418": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1082418",
     "lang": "hy",
@@ -3298,9 +3300,9 @@
     "image": "https://news.am/storage/media/26/12/19/NjO6wai2fOMSQ36B.webp",
     "rubric": "politique",
     "date": "2026-12-19T19:55:00.000Z",
-    "checkedAt": "2026-12-20T03:31:27.653Z",
+    "checkedAt": "2026-12-20T04:32:17.728Z",
     "hash": "52c2da2279ae",
-    "lastCallAt": "2026-12-20T03:31:27.653Z"
+    "lastCallAt": "2026-12-20T04:32:17.728Z"
   },
   "https://news.am/hy/news/1082419": {
     "attempts": 2,
