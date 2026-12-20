@@ -4,19 +4,23 @@
 // l'autre — son lecteur vit dans #radio-bar, que la navigation sans
 // rechargement ne touche jamais (src/softnav.js).
 //
-// Le lecteur est celui de YouTube (youtube-nocookie), VISIBLE : les conditions
-// de YouTube interdisent un lecteur caché ou réduit au son. On lui parle par
-// postMessage, comme src/ytBridge.js, sans le script `iframe_api` que la CSP
-// refuse. Les chansons sans vidéo YouTube sont sautées ; la page Musique, elle,
-// sait jouer les autres services.
+// Le lecteur est le mini-lecteur de la page Musique, /musique-app/barre.html
+// (armenianmusicapp : maquette/src/barre.jsx), affiché dans un cadre du MÊME
+// site : il joue le service choisi par le visiteur (YouTube, Spotify,
+// SoundCloud, Apple Music, Deezer) avec les replis de la page Musique, sans que
+// la CSP des pages d'actualités s'ouvre à ces services — elle n'autorise que ce
+// cadre (`frame-src 'self'`), et seule barre.html accepte d'être encadrée. Il
+// reste VISIBLE : YouTube interdit un lecteur caché. On lui parle par
+// postMessage, origine vérifiée dans les deux sens :
+//   → { type: 'mbar-cmd', cmd: 'toggle' | 'pause' | 'next' | 'prev' }
+//   ← { type: 'mbar-state', i, pos, playing }
+// C'est lui qui tient `music-now` à jour pendant la lecture.
 //
 // Après un rechargement de page, le navigateur peut refuser le démarrage avec
 // le son (aucun geste du visiteur sur cette page) : `blocked` le signale, et
-// un appui sur ▶ — de la barre ou du lecteur — suffit ensuite pour toute la
-// visite.
-import { YT_ORIGIN } from '../ytBridge.js'
+// un appui sur ▶ dans le lecteur suffit ensuite.
 import { engine } from '../radio/engine.js'
-import { readNow, writeNow, ytOf, nextPlayable, consented, withReprise, readReprise, queueFrom, allow, keepService, fromSister, onTestHost } from './musicNow.js'
+import { readNow, writeNow, consented, withReprise, readReprise, queueFrom, allow, keepService, fromSister, onTestHost } from './musicNow.js'
 import { SITES } from '../../sites.config.js'
 
 // Les deux vitrines en ligne, et leurs canaux d'essai quand le site est bâti
@@ -26,14 +30,14 @@ const PROD = { ch: clean(SITES.ch.host), org: clean(SITES.org.host) }
 const TEST = { ch: clean(import.meta.env?.VITE_HOST_CH), org: clean(import.meta.env?.VITE_HOST_ORG) }
 const SISTERS = [...Object.values(PROD), ...Object.values(TEST)].filter(Boolean)
 
-const SAVE_MS = 5000
-const BLOCKED_MS = 4000
+const PLAYER = '/musique-app/barre.html'
+const BLOCKED_MS = 6000
+const LANG = /^[a-z]{2}$/
 
 export function createMusicBar({ win = window, doc = document, host = null, radio = null } = {}) {
   let state = { active: false, songs: [], i: 0, name: '', playing: false, blocked: false }
   let pos = 0
   let iframe = null
-  let saveTimer = null
   let blockedTimer = null
   let radioOff = null
   const subs = new Set()
@@ -43,26 +47,12 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     for (const f of subs) f(state)
   }
   const song = () => state.songs[state.i] ?? null
-  const save = () => {
-    if (state.active) writeNow({ name: state.name, i: state.i, pos: Math.floor(pos), playing: state.playing, songs: state.songs })
-  }
-  const send = (func, args = []) => {
+  const send = (cmd) => {
     try {
-      iframe?.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args }), YT_ORIGIN)
+      iframe?.contentWindow?.postMessage({ type: 'mbar-cmd', cmd }, win.location.origin)
     } catch {
-      // Fenêtre détruite : rien à commander.
+      // Cadre détruit : rien à commander.
     }
-  }
-  const announce = () => {
-    try {
-      iframe?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), YT_ORIGIN)
-    } catch {
-      // idem
-    }
-    // Les erreurs ne sont postées qu'à qui les demande (ce que fait le script
-    // officiel) : sans cela, une vidéo refusée laisse la barre muette.
-    send('addEventListener', ['onError'])
-    send('addEventListener', ['onStateChange'])
   }
   const watchBlocked = () => {
     win.clearTimeout(blockedTimer)
@@ -72,81 +62,39 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
   }
 
   function onMessage(e) {
-    if (!iframe || e.origin !== YT_ORIGIN || e.source !== iframe.contentWindow) return
-    let msg = e.data
-    if (typeof msg === 'string') {
-      try {
-        msg = JSON.parse(msg)
-      } catch {
-        return
-      }
-    }
-    if (!msg || typeof msg !== 'object') return
-    const info = msg.info
-    // Vidéo retirée, ou lecture hors de YouTube interdite par son propriétaire
-    // (erreurs 100, 101, 150) : la suivante.
-    if (msg.event === 'onError') return step(1, true)
-    if (msg.event === 'infoDelivery' && info && typeof info.currentTime === 'number') pos = info.currentTime
-    const st = msg.event === 'onStateChange' && typeof info === 'number' ? info : msg.event === 'infoDelivery' && typeof info?.playerState === 'number' ? info.playerState : null
-    if (st == null) return
-    if (st === 1) {
+    if (!iframe || e.origin !== win.location.origin || e.source !== iframe.contentWindow) return
+    const m = e.data
+    if (!m || m.type !== 'mbar-state') return
+    if (typeof m.pos === 'number' && m.pos >= 0) pos = m.pos
+    const patch = {}
+    if (Number.isInteger(m.i) && m.i !== state.i && state.songs[m.i]) patch.i = m.i
+    const playing = m.playing === true
+    if (playing !== state.playing) patch.playing = playing
+    if (playing) {
       win.clearTimeout(blockedTimer)
-      radio?.pause() // un seul son à la fois
-      if (!state.playing || state.blocked) set({ playing: true, blocked: false })
-    } else if (st === 2) {
-      if (state.playing) set({ playing: false })
-      save()
-    } else if (st === 0) {
-      step(1, true)
+      if (state.blocked) patch.blocked = false
+      if (!state.playing) radio?.pause() // un seul son à la fois
     }
+    if (Object.keys(patch).length) set(patch)
   }
 
-  function load(start = 0) {
-    const id = ytOf(song())
-    if (!id) return
-    pos = start
-    if (!iframe) {
-      const box = doc.createElement('div')
-      box.id = 'music-bar-player'
-      box.className = 'mbar-player'
-      iframe = doc.createElement('iframe')
-      iframe.title = 'YouTube'
-      iframe.allow = 'autoplay; encrypted-media; picture-in-picture'
-      iframe.referrerPolicy = 'strict-origin-when-cross-origin'
-      iframe.addEventListener('load', () => {
-        announce()
-        // le lecteur peut ne pas être prêt au `load` : on répète l'annonce
-        let n = 0
-        const t = win.setInterval(() => {
-          announce()
-          if (++n >= 10) win.clearInterval(t)
-        }, 400)
-      })
-      iframe.src = `${YT_ORIGIN}/embed/${id}?autoplay=1&playsinline=1&enablejsapi=1&rel=0${start > 5 ? `&start=${Math.floor(start)}` : ''}&origin=${encodeURIComponent(win.location.origin)}`
-      box.appendChild(iframe)
-      ;(host ?? doc.getElementById('radio-bar'))?.appendChild(box)
-      win.addEventListener('message', onMessage)
-    } else {
-      send('loadVideoById', [{ videoId: id, startSeconds: start > 5 ? Math.floor(start) : 0 }])
-    }
+  function load() {
+    if (iframe) return
+    const box = doc.createElement('div')
+    box.id = 'music-bar-player'
+    box.className = 'mbar-player'
+    iframe = doc.createElement('iframe')
+    iframe.title = 'Musique'
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture'
+    const lang = doc.documentElement.lang?.slice(0, 2) ?? ''
+    iframe.src = `${PLAYER}?l=${LANG.test(lang) ? lang : 'fr'}`
+    box.appendChild(iframe)
+    ;(host ?? doc.getElementById('radio-bar'))?.appendChild(box)
+    win.addEventListener('message', onMessage)
     watchBlocked()
   }
 
-  // La chanson suivante (ou précédente) que la barre sait jouer. En bout de
-  // file (`auto` : la chanson vient de finir), la barre reste, en pause.
-  function step(d, auto = false) {
-    const k = nextPlayable(state.songs, state.i + d, d)
-    if (k < 0) {
-      if (auto) set({ playing: false })
-      return
-    }
-    set({ i: k, playing: false })
-    load(0)
-    save()
-  }
-
   function close() {
-    win.clearInterval(saveTimer)
     win.clearTimeout(blockedTimer)
     win.removeEventListener('message', onMessage)
     radioOff?.()
@@ -166,8 +114,7 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     const rep = readReprise(win.location.search)
     if (rep) {
       const q = new URLSearchParams(win.location.search)
-      q.delete('reprise')
-      for (const k of ['t', 'id', 's']) q.delete(k)
+      for (const k of ['reprise', 't', 'id', 's']) q.delete(k)
       const rest = q.toString()
       win.history.replaceState(win.history.state, '', win.location.pathname + (rest ? `?${rest}` : '') + win.location.hash)
       const sister = fromSister(doc.referrer, win.location.origin, SISTERS)
@@ -188,34 +135,23 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     }
     if (!consented()) return false
     const now = readNow()
-    if (!now) return false
-    const k = nextPlayable(now.songs, now.i, 1)
-    if (k < 0) return false
-    set({ active: true, songs: now.songs, i: k, name: now.name ?? '', playing: false, blocked: false })
-    // seulement si la chanson joue : un onglet en pause n'écrase pas celui qui joue
-    saveTimer = win.setInterval(() => state.playing && save(), SAVE_MS)
-    win.addEventListener('pagehide', save)
+    if (!now || !now.songs[now.i]) return false
+    pos = now.pos || 0
+    set({ active: true, songs: now.songs, i: now.i, name: now.name ?? '', playing: false, blocked: false })
     // la radio lancée par le visiteur fait taire la musique
     radioOff = radio?.subscribe(() => {
-      if (radio.getState().playing && state.playing) send('pauseVideo')
+      if (radio.getState().playing && state.playing) send('pause')
     }) ?? null
-    if (now.playing === false) {
-      pos = k === now.i ? now.pos || 0 : 0
-      set({ blocked: true }) // rien ne joue : la barre attend un appui sur ▶
-    } else {
-      load(k === now.i ? now.pos || 0 : 0)
-    }
+    if (now.playing === false) set({ blocked: true }) // rien ne joue : la barre attend un appui sur ▶
+    else load()
     return true
   }
 
   function toggle() {
     if (!state.active) return
-    if (!iframe) return load(pos)
-    if (state.playing) send('pauseVideo')
-    else {
-      send('playVideo')
-      watchBlocked()
-    }
+    if (!iframe) return load() // file reprise en pause : le lecteur démarre à la seconde notée
+    send('toggle')
+    if (!state.playing) watchBlocked()
   }
 
   return {
@@ -231,8 +167,8 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
       return state.active && state.playing ? withReprise(to, song(), pos, win.location.origin, SISTERS) : to
     },
     toggle,
-    next: () => step(1),
-    prev: () => step(-1),
+    next: () => (iframe ? send('next') : undefined),
+    prev: () => (iframe ? send('prev') : undefined),
     close,
     song,
   }

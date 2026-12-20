@@ -92,7 +92,7 @@ test('CSP : les deux vitrines ouvrent youtube-nocookie en frame-src, et rien d‚Ä
   assert.equal(csps.length, 2)
   for (const csp of csps) {
     const frame = csp.split(';').map((d) => d.trim()).find((d) => d.startsWith('frame-src'))
-    assert.equal(frame, 'frame-src https://www.youtube-nocookie.com')
+    assert.equal(frame, "frame-src 'self' https://www.youtube-nocookie.com")
     assert.ok(csp.includes("frame-ancestors 'none'"), 'frame-ancestors doit rester ferm√©')
   }
 })
