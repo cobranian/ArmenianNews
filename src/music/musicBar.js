@@ -16,7 +16,7 @@
 // visite.
 import { YT_ORIGIN } from '../ytBridge.js'
 import { engine } from '../radio/engine.js'
-import { readNow, writeNow, ytOf, nextPlayable, consented, withReprise, readReprise, queueFrom, allow, fromSister, onTestHost } from './musicNow.js'
+import { readNow, writeNow, ytOf, nextPlayable, consented, withReprise, readReprise, queueFrom, allow, keepService, fromSister, onTestHost } from './musicNow.js'
 import { SITES } from '../../sites.config.js'
 
 // Les deux vitrines en ligne, et leurs canaux d'essai quand le site est bâti
@@ -167,10 +167,12 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     if (rep) {
       const q = new URLSearchParams(win.location.search)
       q.delete('reprise')
-      q.delete('t')
+      for (const k of ['t', 'id', 's']) q.delete(k)
       const rest = q.toString()
       win.history.replaceState(win.history.state, '', win.location.pathname + (rest ? `?${rest}` : '') + win.location.hash)
-      if (!consented() && fromSister(doc.referrer, win.location.origin, SISTERS)) allow()
+      const sister = fromSister(doc.referrer, win.location.origin, SISTERS)
+      if (sister) keepService(rep.service)
+      if (!consented() && sister) allow()
       if (!consented()) return false
       win
         .fetch(`/musique-app/music/artists/${rep.slug}.json`)

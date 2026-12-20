@@ -50,6 +50,15 @@ export function consented({ store } = {}) {
 
 // L'accord donné sur l'autre vitrine vaut ici quand le visiteur en arrive avec
 // sa musique en cours (voir `fromSister`).
+// Le service choisi sur l'autre vitrine, repris ici pour la page Musique.
+export function keepService(service, { store } = {}) {
+  if (!SERVICE.test(service ?? '')) return
+  try {
+    storeOf(store)?.setItem('music-service', service)
+  } catch {
+    // Stockage indisponible.
+  }
+}
 export function allow({ store } = {}) {
   try {
     storeOf(store)?.setItem('music-embeds', 'yes')
@@ -82,9 +91,14 @@ export function onTestHost(url, here, prod, test) {
 // localStorage. La chanson en cours part alors dans l'adresse
 // (?reprise=<artiste>/<rang>&t=<secondes>), comme le fait la page Musique.
 const REPRISE = /^([a-z0-9-]+)\/(\d+)$/
+const ID = /^[\w:.-]{1,80}$/
+const SERVICE = /^(youtube|soundcloud|spotify|apple|deezer)$/ // les services de « Mon service » (page Musique)
 // `sisters` : les origines de nos vitrines. Aucun autre site ne reçoit la
 // chanson écoutée (les liens vers les sources des articles restent intacts).
-export function withReprise(url, song, pos, origin, sisters) {
+// Partent aussi l'identifiant de la chanson (son rang peut changer quand le
+// catalogue est refait) et le service choisi dans la page Musique (noté par
+// vitrine, clé `music-service`).
+export function withReprise(url, song, pos, origin, sisters, { store } = {}) {
   if (!song || !REPRISE.test(song.key ?? '')) return url
   let u
   try {
@@ -95,24 +109,39 @@ export function withReprise(url, song, pos, origin, sisters) {
   if (u.origin === origin || !sisters.includes(u.origin)) return url
   u.searchParams.set('reprise', song.key)
   u.searchParams.set('t', String(Math.max(0, Math.floor(pos) || 0)))
+  if (ID.test(song.id ?? '')) u.searchParams.set('id', song.id)
+  let service = ''
+  try {
+    service = storeOf(store)?.getItem('music-service') ?? ''
+  } catch {
+    // Stockage indisponible : le service par défaut de l'autre vitrine.
+  }
+  if (SERVICE.test(service)) u.searchParams.set('s', service)
   return u.href
 }
 export function readReprise(search) {
   const q = new URLSearchParams(search)
   const m = REPRISE.exec(q.get('reprise') ?? '')
-  return m ? { slug: m[1], k: Number(m[2]), pos: Math.max(0, parseInt(q.get('t'), 10) || 0) } : null
+  if (!m) return null
+  const id = q.get('id') ?? ''
+  const s = q.get('s') ?? ''
+  return { slug: m[1], k: Number(m[2]), pos: Math.max(0, parseInt(q.get('t'), 10) || 0), id: ID.test(id) ? id : '', service: SERVICE.test(s) ? s : '' }
 }
 // La file à reprendre, depuis le fichier de l'artiste du catalogue : la
 // chanson demandée, les 5 d'avant (pour « précédente ») et les suivantes,
 // 50 en tout, au format de la page Musique.
 export function queueFrom(artist, rep) {
-  if (!artist || !Array.isArray(artist.songs) || !artist.songs[rep.k]) return null
-  const from = Math.max(0, rep.k - 5)
+  if (!artist || !Array.isArray(artist.songs)) return null
+  // par son identifiant d'abord, le rang en secours
+  const byId = rep.id ? artist.songs.findIndex((s) => s.id === rep.id) : -1
+  const k = byId >= 0 ? byId : rep.k
+  if (!artist.songs[k]) return null
+  const from = Math.max(0, k - 5)
   const songs = artist.songs.slice(from, from + 50).map((s, j) => ({
     key: `${artist.slug}/${from + j}`, id: s.id, title: s.t, artist: artist.name, slug: artist.slug,
     year: s.y, released: s.re, album: s.al, genre: s.g, dur: s.d, cover: s.c, links: s.l ?? {},
   }))
-  return { name: artist.name, i: rep.k - from, pos: rep.pos, playing: true, songs }
+  return { name: artist.name, i: k - from, pos: byId >= 0 || !rep.id ? rep.pos : 0, playing: true, songs }
 }
 
 // Un identifiant de vidéo YouTube, et rien d'autre : il part dans une adresse.

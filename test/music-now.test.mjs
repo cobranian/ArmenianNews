@@ -83,7 +83,7 @@ test('reprise : la chanson passe dans l adresse vers l autre vitrine seulement',
   assert.equal(withReprise('https://a.example/de/', song, 12, here, sis), 'https://a.example/de/')
   const out = withReprise('https://b.example/news/?_gl=1#agenda', song, 12.7, here, sis)
   assert.equal(out, 'https://b.example/news/?_gl=1&reprise=ruben-matevosyan%2F2&t=12#agenda')
-  assert.deepEqual(readReprise(new URL(out).search), { slug: 'ruben-matevosyan', k: 2, pos: 12 })
+  assert.deepEqual(readReprise(new URL(out).search), { slug: 'ruben-matevosyan', k: 2, pos: 12, id: '', service: '' })
   assert.equal(withReprise('https://b.example/', { key: '../x' }, 1, here, sis), 'https://b.example/')
   assert.equal(readReprise('?reprise=../../x/1'), null)
   const q = queueFrom({ slug: 'x', name: 'X', songs: [{ t: 'a', l: {} }, { t: 'b', l: { youtube: 'abcdefghijk' } }] }, { slug: 'x', k: 1, pos: 9 })
@@ -110,4 +110,23 @@ test('autre vitrine : accord repris seulement en venant d elle, liens ramenés s
 test('la barre partagée expose bien link (le clic sur une langue l appelle)', async () => {
   const src = await (await import('node:fs/promises')).readFile(new URL('../src/music/musicBar.js', import.meta.url), 'utf8')
   assert.match(src, /'song', 'link'\]/)
+})
+
+test('reprise : identifiant stable et service choisi voyagent, le rang ne sert que de secours', () => {
+  const store = { v: { 'music-service': 'spotify' }, getItem(k) { return this.v[k] ?? null }, setItem(k, x) { this.v[k] = x } }
+  const sis = ['https://a.example', 'https://b.example']
+  const out = withReprise('https://b.example/news/', { key: 'x/1', id: 'yt:abcdefghijk' }, 30, 'https://a.example', sis, { store })
+  const rep = readReprise(new URL(out).search)
+  assert.deepEqual(rep, { slug: 'x', k: 1, pos: 30, id: 'yt:abcdefghijk', service: 'spotify' })
+  // le catalogue a été refait : la chanson est passée du rang 1 au rang 2
+  const artist = { slug: 'x', name: 'X', songs: [{ id: 'a', t: 'a' }, { id: 'new', t: 'n' }, { id: 'yt:abcdefghijk', t: 'b' }] }
+  const q = queueFrom(artist, rep)
+  assert.equal(q.songs[q.i].title, 'b')
+  assert.equal(q.pos, 30)
+  // identifiant disparu : le rang, mais depuis le début
+  const q2 = queueFrom({ ...artist, songs: artist.songs.slice(0, 2) }, rep)
+  assert.equal(q2.songs[q2.i].title, 'n')
+  assert.equal(q2.pos, 0)
+  assert.equal(readReprise('?reprise=x/1&s=evil&id=<x>').service, '')
+  assert.equal(readReprise('?reprise=x/1&s=evil&id=<x>').id, '')
 })
