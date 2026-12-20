@@ -61,8 +61,10 @@
     "geminiAt": "2026-12-04T16:31:41.788Z"
   },
   "https://armenianweekly.com/2026/12/04/who-gets-to-be-a-king/": {
-    "attempts": 43,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "In spring 2025, a New York collector named Davit Torosyan contacted an artist on Instagram to design a custom deck of playing cards. Torosyan, who owns over 1,000 decks, sought an Armenian-themed deck with distinct character after seeing the artist's paintings featured in The Armenian Weekly. The collaboration was initiated following the artist's feature in Lizzy Vartanian's article."
+    },
     "url": "https://armenianweekly.com/2026/12/04/who-gets-to-be-a-king/",
     "lang": "en",
     "source": "armenianweekly",
@@ -70,7 +72,9 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/masha-keryan-studio-feature-768x512.jpg",
     "rubric": "culture",
     "date": "2026-12-04T17:15:27.000Z",
-    "checkedAt": "2026-12-14T05:57:04.224Z"
+    "checkedAt": "2026-12-20T05:31:26.165Z",
+    "hash": "9b5d0a776f6e",
+    "lastCallAt": "2026-12-20T05:31:26.165Z"
   },
   "https://armenianweekly.com/2026/12/04/yerevan-accommodates-bakus-demands-and-moscows-expectations/": {
     "attempts": 1,
