@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:24:03.010Z",
+  "generatedAt": "2026-12-20T17:23:53.238Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -3100,6 +3100,12 @@
       "categoryKey": "un-autre-regard",
       "articles": [
         {
+          "title": "Grandir ensemble, c’est majeur !",
+          "url": "https://armenieinfo.tv/grandir-ensemble-cest-majeur/",
+          "date": "2026-12-20T17:00:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/Sans-titre-2.png"
+        },
+        {
           "title": "Après la condamnation, il reste une vie",
           "url": "https://armenieinfo.tv/apres-la-condamnation-il-reste-une-vie/",
           "date": "2026-10-02T17:00:00.000Z",
@@ -3134,18 +3140,19 @@
           "url": "https://armenieinfo.tv/en-armenie-la-demographie-entre-dans-le-corps-des-femmes/",
           "date": "2026-08-31T17:00:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/08/armenie_demographie_cover_bons_logos_1080x1350.png"
-        },
-        {
-          "title": "L’Arménie à hauteur d’enfant",
-          "url": "https://armenieinfo.tv/larmenie-a-hauteur-denfant/",
-          "date": "2026-08-30T17:00:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/08/ChatGPT-Image-23-aout-2026-18_55_40.png"
         }
       ]
     },
     {
       "categoryKey": "non-classe",
       "articles": [
+        {
+          "title": "Un législateur américain promet son soutien pour protéger le quartier arménien de Jérusalem",
+          "url": "https://armenieinfo.tv/un-legislateur-americain-promet-son-soutien-pour-proteger-le-quartier-armenien-de-jerusalem/",
+          "date": "2026-12-20T16:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797667346-9061.jpg",
+          "rubric": "politique"
+        },
         {
           "title": "Le « blogueur lifestyle » au G20 : comment la visite de l’hôtel de Nikol Pachinian à Miami a divisé l’opinion publique et suscité la moquerie mondiale",
           "url": "https://armenieinfo.tv/le-blogueur-lifestyle-au-g20-comment-la-visite-de-lhotel-de-nikol-pachinian-a-miami-a-divise-lopinion-publique-et-suscite-la-moquerie-mondiale/",
@@ -3207,13 +3214,6 @@
           "url": "https://armenieinfo.tv/pachinian-presente-le-deploiement-du-transit-regional-et-le-changement-de-defense-suite-aux-accords-de-miami/",
           "date": "2026-12-19T16:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797580934-3367.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Le Premier ministre Pachinian évoque la question des prisonniers arméniens en Azerbaïdjan lors du sommet du G20",
-          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-evoque-la-question-des-prisonniers-armeniens-en-azerbaidjan-lors-du-sommet-du-g20/",
-          "date": "2026-12-19T11:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797568317-2302.jpg",
           "rubric": "politique"
         }
       ]
@@ -7567,6 +7567,12 @@
       "label": "Cultura",
       "articles": [
         {
+          "title": "La Promesa, la superproducción sobre el Genocidio Armenio, ya se puede ver y compartir en YouTube",
+          "url": "https://www.diarioarmenia.org.ar/la-promesa-la-superproduccion-sobre-el-genocidio-armenio-ya-se-puede-ver-y-compartir-en-youtube/",
+          "date": "2026-12-20T16:42:30.000Z",
+          "image": "/da/b24391f8f0cf980f.webp"
+        },
+        {
           "title": "Geopolítica, Genocidio Armenio y Artsaj en el balance anual de la Biblioteca Artekis de Jujuy",
           "url": "https://www.diarioarmenia.org.ar/geopolitica-genocidio-armenio-y-artsaj-en-el-balance-anual-de-la-biblioteca-artekis-de-jujuy/",
           "date": "2026-12-20T15:53:38.000Z",
@@ -7619,12 +7625,6 @@
           "url": "https://www.diarioarmenia.org.ar/la-soprano-asmik-grigorian-se-presentara-en-el-teatro-colon-8-12/",
           "date": "2026-11-10T18:23:43.000Z",
           "image": "/da/6dc57644389babd9.webp"
-        },
-        {
-          "title": "La reedición de \"Los cuarenta días del Musa Dagh\": dos lecturas sobre la literatura y la resistencia armenia",
-          "url": "https://www.diarioarmenia.org.ar/la-reedicion-de-los-cuarenta-dias-del-musa-dagh-dos-lecturas-sobre-la-literatura-y-la-resistencia-armenia/",
-          "date": "2026-10-28T22:44:36.000Z",
-          "image": "/da/3e1dee20e962a49e.webp"
         }
       ]
     },
@@ -9562,7 +9562,7 @@
             "image": "https://civilnet.am/storage/media/26/08/26/yRHF3sicddpWAzX0.webp"
           },
           {
-            "title": "Թել Ավիվում բողոքի ցույց է տեղի ունեցել ընդդեմ Իսրայելի նոր կառավարության",
+            "title": "Թել Ավիվում բողոքի ցույց է տեղի ունեցել՝ ընդդեմ Իսրայելի նոր կառավարության",
             "url": "https://civilnet.am/hy/news/1016096",
             "date": "2026-12-20T07:11:57.000Z",
             "image": "https://civilnet.am/storage/media/26/12/20/NS9WI4jlpGRDNugA.webp"
@@ -10440,64 +10440,64 @@
         "label": "Politics",
         "articles": [
           {
-            "title": "Russia MFA spox reports on Armenia FM's upcoming visit to Moscow",
-            "url": "https://news.am/en/news/1082253",
-            "date": "2026-12-18T14:00:00.000Z",
-            "image": "https://news.am/storage/media/26/06/04/Mq3BROPpq24VouFa.webp"
+            "title": "AfD-led government drops checks on whether civil service applicants belong to anti-constitutional groups",
+            "url": "https://news.am/en/news/1082510",
+            "date": "2026-12-20T16:51:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/V6GQcn6WjmG09KEK.webp"
           },
           {
-            "title": "Armenia 2nd President Robert Kocharyan’s not appearing in court was unexpected, his attorney says",
-            "url": "https://news.am/en/news/1082229",
-            "date": "2026-12-18T13:18:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/gkxWYy79GUz0Ni2j.webp"
+            "title": "Lilit Galstyan: Robert Kocharyan Taken to Hospital in Critical Condition",
+            "url": "https://news.am/en/news/1082527",
+            "date": "2026-12-20T16:39:08.000Z",
+            "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp"
           },
           {
-            "title": "Armenia’s Pashinyan to attend CIS counterparts’ meeting in Russia",
-            "url": "https://news.am/en/news/1082219",
-            "date": "2026-12-18T12:36:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/WzPFBiwNY5ypwxDK.webp"
+            "title": "Bangladesh deploys thousands of security personnel after deadly clashes",
+            "url": "https://news.am/en/news/1082509",
+            "date": "2026-12-20T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/H8zWKdAzw2NrIBoK.webp"
           },
           {
-            "title": "Armenia opposition MP Levon Kocharyan on health condition of his father, former President Robert Kocharyan: There is certain problem, they were unable to bring him to court",
-            "url": "https://news.am/en/news/1082190",
-            "date": "2026-12-18T11:31:00.000Z",
-            "image": "https://i.ytimg.com/vi/3KEAazgKgS4/maxresdefault.jpg"
+            "title": "Swiss government accused of inaction over the return of more than 100,000 Armenians to Karabakh",
+            "url": "https://news.am/en/news/1082526",
+            "date": "2026-12-20T16:35:12.000Z",
+            "image": "https://news.am/storage/media/26/12/20/zRkiMjkCIkN0LRmh.webp"
           },
           {
-            "title": "Armenia premier to Qatar’s emir: I note with satisfaction the growing dynamics of cooperation between the two countries",
-            "url": "https://news.am/en/news/1082192",
-            "date": "2026-12-18T11:18:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/pLMaNBSgijpkTYJI.webp"
+            "title": "Aliyev and Pezeshkian discuss North–South corridor and Agbend–Kalaleh bridge opening by phone",
+            "url": "https://news.am/en/news/1082521",
+            "date": "2026-12-20T16:08:55.000Z",
+            "image": "https://news.am/storage/media/26/05/27/oMMTx3VXpbgVSFEB.webp"
           },
           {
-            "title": "Armenia-EU relations’ agenda matters conferred on",
-            "url": "https://news.am/en/news/1082187",
-            "date": "2026-12-18T11:15:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/Q05iWD8Hy9sY4J6z.webp"
+            "title": "NATO sees no signs Russia is preparing for an imminent attack",
+            "url": "https://news.am/en/news/1082506",
+            "date": "2026-12-20T16:06:00.000Z",
+            "image": "https://news.am/storage/media/26/10/22/OvRrhdyuLiq3DGpm.webp"
           },
           {
-            "title": "Court hearing on alleged abuse of power by Armenia former President Robert Kocharyan being held behind closed doors (VIDEO)",
-            "url": "https://news.am/en/news/1082182",
-            "date": "2026-12-18T10:42:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/gQRGlq7569tOA5gy.webp"
+            "title": "Five Human Rights Defenders: Treatment of Kocharyan Amounts to Torture",
+            "url": "https://news.am/en/news/1082516",
+            "date": "2026-12-20T15:41:16.000Z",
+            "image": "https://news.am/storage/media/26/12/20/Pdqlj86g21rqEnNn.webp"
           },
           {
-            "title": "Japan government to not revise its 3 non-nuclear principles",
-            "url": "https://news.am/en/news/1082168",
-            "date": "2026-12-18T10:21:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/xwPEPApi7peot56n.webp"
+            "title": "Slovak prime minister accuses Ukrainian politicians of obstructing peace",
+            "url": "https://news.am/en/news/1082502",
+            "date": "2026-12-20T15:35:00.000Z",
+            "image": "https://news.am/storage/media/26/05/01/2jTv5sIPlPQpnLC9.webp"
           },
           {
-            "title": "Armenia ex-President Robert Kocharyan arrested on PM’s instructions, at Azerbaijan leader’s demand, Kocharyan’s son – opposition MP – Levon Kocharyan says",
-            "url": "https://news.am/en/news/1082178",
-            "date": "2026-12-18T10:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/BAR62rVfdamnqYbx.webp"
+            "title": "US Senate approves extension of controversial foreign surveillance program",
+            "url": "https://news.am/en/news/1082499",
+            "date": "2026-12-20T15:20:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/4X8x2CFRsssgb72j.webp"
           },
           {
-            "title": "Armenia-EU Comprehensive and Enhanced Partnership Agreement interdepartmental commission meeting held",
-            "url": "https://news.am/en/news/1082155",
-            "date": "2026-12-18T08:51:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/5LB0IvbAblJ3b4HU.webp"
+            "title": "Trump vows to declassify report on election fraud",
+            "url": "https://news.am/en/news/1082511",
+            "date": "2026-12-20T15:11:52.000Z",
+            "image": "https://news.am/storage/media/26/06/19/gwdC5ts57quV3O2J.webp"
           }
         ]
       },
@@ -10638,6 +10638,30 @@
         "label": "Economics",
         "articles": [
           {
+            "title": "China forecasts record GDP in 2026",
+            "url": "https://news.am/en/news/1082507",
+            "date": "2026-12-20T16:21:00.000Z",
+            "image": "https://news.am/storage/media/26/09/10/12bGiEsciWCJnYZe.webp"
+          },
+          {
+            "title": "Egypt is building a trade corridor to link Europe with Jordan, Iraq and Syria",
+            "url": "https://news.am/en/news/1082495",
+            "date": "2026-12-20T14:56:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/xLLNv064esVeqx1M.webp"
+          },
+          {
+            "title": "Trenin: Armenia’s move toward leaving the EAEU and its de facto exit from the CSTO are a troubling trend for us",
+            "url": "https://news.am/en/news/1082501",
+            "date": "2026-12-20T14:02:01.000Z",
+            "image": "https://news.am/storage/media/26/12/20/s2WcgieM69ZrHP6E.webp"
+          },
+          {
+            "title": "Turkey secures 2027 road freight permits for shipments to Russia",
+            "url": "https://news.am/en/news/1082485",
+            "date": "2026-12-20T13:55:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/35nIhyFbYQRjZkQ4.webp"
+          },
+          {
             "title": "Armenian Association of Real Estate Agencies to Host Its Annual Forum on December 22",
             "url": "https://news.am/en/news/1082392",
             "date": "2026-12-19T14:00:00.000Z",
@@ -10672,30 +10696,6 @@
             "url": "https://news.am/en/news/1081971",
             "date": "2026-12-17T10:55:00.000Z",
             "image": "https://news.am/storage/media/26/12/17/U77YA9xTiCxBVSiO.webp"
-          },
-          {
-            "title": "Armenia government to reimburse utility costs for border settlements’ residents",
-            "url": "https://news.am/en/news/1081962",
-            "date": "2026-12-17T10:08:00.000Z",
-            "image": "https://news.am/storage/media/26/12/17/kzUfRjHTEjPPgUyg.webp"
-          },
-          {
-            "title": "Premier: Armenia held preliminary talks with Kazakhstan on investing in Armenian segment of TRIPP project",
-            "url": "https://news.am/en/news/1081957",
-            "date": "2026-12-17T10:03:00.000Z",
-            "image": "https://news.am/storage/media/26/12/17/Y91u5fZufNDnf2Ci.webp"
-          },
-          {
-            "title": "Azerbaijan says nearly $190,000 worth of goods imported from Armenia in 2026",
-            "url": "https://news.am/en/news/1081939",
-            "date": "2026-12-17T09:26:00.000Z",
-            "image": "https://news.am/storage/media/26/10/19/fKWL1KUJzPz3MHjT.webp"
-          },
-          {
-            "title": "PM: Number of people returning to Armenia will increase",
-            "url": "https://news.am/en/news/1081933",
-            "date": "2026-12-17T09:13:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/EKRurvFR2LXnCqvD.webp"
           }
         ]
       },
@@ -10836,6 +10836,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "US approves weight-loss injection that suppresses appetite in two ways",
+            "url": "https://med.news.am/en/news/43426",
+            "date": "2026-12-20T16:38:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/07/41463.jpg"
+          },
+          {
             "title": "Scientists find a way to boost the effects of radiotherapy against cancer with immunotherapy",
             "url": "https://med.news.am/en/news/43425",
             "date": "2026-12-20T14:46:00.000Z",
@@ -10888,12 +10894,6 @@
             "url": "https://med.news.am/en/news/43416",
             "date": "2026-12-19T16:41:00.000Z",
             "image": "https://med.news.am/static/news/b/2025/12/40223.jpg"
-          },
-          {
-            "title": "Which side is better to sleep on? Doctors explain how sleep position affects your health",
-            "url": "https://med.news.am/en/news/43415",
-            "date": "2026-12-19T14:34:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/10/eFEr2jz3P1xt9rzj.webp"
           }
         ]
       },
@@ -10902,64 +10902,64 @@
         "label": "Incidents",
         "articles": [
           {
+            "title": "Bangladesh deploys thousands of security personnel after deadly clashes",
+            "url": "https://news.am/en/news/1082509",
+            "date": "2026-12-20T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/H8zWKdAzw2NrIBoK.webp"
+          },
+          {
+            "title": "Tech company specialist and his driver killed in car explosion near Tehran",
+            "url": "https://news.am/en/news/1082497",
+            "date": "2026-12-20T13:21:18.000Z",
+            "image": "https://news.am/storage/media/26/12/20/GdA4RsWnhLYyelPI.webp"
+          },
+          {
+            "title": "Fire at furniture warehouse in India kills 9, injures 11",
+            "url": "https://news.am/en/news/1082492",
+            "date": "2026-12-20T12:47:28.000Z",
+            "image": "https://news.am/storage/media/26/12/20/ysk1ktI66fWM8hNc.webp"
+          },
+          {
+            "title": "Serbia to bring in international experts to investigate explosions at Prva Iskra plant",
+            "url": "https://news.am/en/news/1082448",
+            "date": "2026-12-20T09:06:00.000Z",
+            "image": "https://news.am/storage/media/26/12/12/JTc0Yiw6Q5heLK2h.webp"
+          },
+          {
+            "title": "Cyberattack disrupts Australian Home Affairs online services amid wave of hacks",
+            "url": "https://news.am/en/news/1082445",
+            "date": "2026-12-20T08:20:00.000Z",
+            "image": "https://news.am/storage/media/26/11/02/sdeWgqeslTYh9n0a.webp"
+          },
+          {
+            "title": "Romania accuses Russia of attacking three merchant ships and shoots down a drone",
+            "url": "https://news.am/en/news/1082453",
+            "date": "2026-12-20T07:45:37.000Z",
+            "image": "https://news.am/storage/media/26/06/10/Kz831N7JW9lFFcud.webp"
+          },
+          {
+            "title": "US strikes on boats in the Caribbean and Pacific kill seven",
+            "url": "https://news.am/en/news/1082436",
+            "date": "2026-12-20T07:04:00.000Z",
+            "image": "https://news.am/storage/media/26/11/17/PPCuFPyR8VFdQTBR.webp"
+          },
+          {
+            "title": "Moscow Metro seeks compensation from employee over 2023 train collision",
+            "url": "https://news.am/en/news/1082433",
+            "date": "2026-12-20T06:33:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/9YzLtGAhjhW0P2fs.webp"
+          },
+          {
+            "title": "French gendarmerie vehicle fatally strikes pedestrian after dropping off Macron at Versailles residence",
+            "url": "https://news.am/en/news/1082429",
+            "date": "2026-12-20T05:37:33.000Z",
+            "image": "https://news.am/storage/media/26/11/12/yIZzKxEKp2lw58VR.webp"
+          },
+          {
             "title": "Tragedy in US: Armenian man, 42, commits suicide – with son, 4",
             "url": "https://news.am/en/news/1081963",
             "date": "2026-12-17T10:04:00.000Z",
             "image": "https://news.am/storage/media/26/12/17/3nd8HCApo6ZDZ2hC.webp"
-          },
-          {
-            "title": "Clashes occur as Berlin police carry out raid to evict illegal residents of notorious squat",
-            "url": "https://news.am/en/news/1081505",
-            "date": "2026-12-15T13:40:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/33yt8zLgfldhcmnE.webp"
-          },
-          {
-            "title": "AP: Social media influencer shot dead during livestream in Mexico",
-            "url": "https://news.am/en/news/1081494",
-            "date": "2026-12-15T12:56:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/sCwgxjAoXHF7KGko.webp"
-          },
-          {
-            "title": "CNN: Three injured after two planes collide in US",
-            "url": "https://news.am/en/news/1081419",
-            "date": "2026-12-15T11:14:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/kBfJnvYYuAbL1mlG.webp"
-          },
-          {
-            "title": "23 injured in Jerusalem apartment building fire",
-            "url": "https://news.am/en/news/1081372",
-            "date": "2026-12-15T08:56:00.000Z",
-            "image": "https://news.am/storage/media/26/12/15/IfjYL6CV7xB0vsC9.webp"
-          },
-          {
-            "title": "Drones attack Turkish cargo ships in Black Sea, 3 Azerbaijan nationals injured",
-            "url": "https://news.am/en/news/1081242",
-            "date": "2026-12-14T12:43:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/5hl4ukoVqHmO4PEZ.webp"
-          },
-          {
-            "title": "4 oil tankers hit sea mines in Strait of Hormuz in one day, Iran says",
-            "url": "https://news.am/en/news/1081226",
-            "date": "2026-12-14T12:28:00.000Z",
-            "image": "https://news.am/storage/media/26/08/31/cVNGFLLCK6EhUDlD.webp"
-          },
-          {
-            "title": "Armenia Prosecutor's Office processes premier's wife’s report on assassination attempt against her",
-            "url": "https://news.am/en/news/1081202",
-            "date": "2026-12-14T10:17:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/YAMkHxHW8JsDrfsD.webp"
-          },
-          {
-            "title": "Armenia PM’s wife: Assassination attempt was made on me in 2021 (VIDEO)",
-            "url": "https://news.am/en/news/1081192",
-            "date": "2026-12-14T09:30:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/iIlpY91xV3aoMYJs.webp"
-          },
-          {
-            "title": "Meta service outage: Instagram, WhatsApp, Facebook inaccessible virtually worldwide",
-            "url": "https://news.am/en/news/1081144",
-            "date": "2026-12-14T06:38:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/m7Q6MlwmacsYE0A5.webp"
           }
         ]
       },
@@ -10967,6 +10967,36 @@
         "categoryKey": "society",
         "label": "Society",
         "articles": [
+          {
+            "title": "Thailand opens Queen Mother Sirikit’s royal crematorium to the public",
+            "url": "https://news.am/en/news/1082475",
+            "date": "2026-12-20T12:39:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/hXqUqTHTXvqszdMZ.webp"
+          },
+          {
+            "title": "U.S. Senate formally bans senators from having sexual relationships with staff",
+            "url": "https://news.am/en/news/1082474",
+            "date": "2026-12-20T12:24:00.000Z",
+            "image": "https://news.am/storage/media/26/11/04/RBUpShUbjoOlL88A.webp"
+          },
+          {
+            "title": "Poll: 80% of Germany's residents say 2026 was a bad year for the country",
+            "url": "https://news.am/en/news/1082472",
+            "date": "2026-12-20T11:53:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/bE8FXmUt5prXVqHf.webp"
+          },
+          {
+            "title": "Norwegian crown princess’s son, convicted of rape, allowed to spend Christmas Eve with family",
+            "url": "https://news.am/en/news/1082457",
+            "date": "2026-12-20T09:51:00.000Z",
+            "image": "https://news.am/storage/media/26/11/04/IR2qouOlDj3Co3vj.webp"
+          },
+          {
+            "title": "Cambridge University chancellor faces removal over kiss with student",
+            "url": "https://news.am/en/news/1082431",
+            "date": "2026-12-20T06:03:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/cyOROWuRHBg1MfUv.webp"
+          },
           {
             "title": "European Commission fines TikTok a record €1.91 billion for addictive design",
             "url": "https://news.am/en/news/1082149",
@@ -10996,36 +11026,6 @@
             "url": "https://news.am/en/news/1081505",
             "date": "2026-12-15T13:40:00.000Z",
             "image": "https://news.am/storage/media/26/12/15/33yt8zLgfldhcmnE.webp"
-          },
-          {
-            "title": "IRI survey: Armenian church, army remain institutions with highest public trust",
-            "url": "https://news.am/en/news/1081216",
-            "date": "2026-12-14T11:10:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/1NKBkiBDu1jq8h4z.webp"
-          },
-          {
-            "title": "Artsakh Union files complaint with Armenia Prosecutor General’s Office over Tatul Asilyan’s hate speech against Karabakh Armenians",
-            "url": "https://news.am/en/news/1081143",
-            "date": "2026-12-14T06:35:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/4bOx0VbcaGAnm0LS.webp"
-          },
-          {
-            "title": "India hospital director sells newborn whose parents failed to pay for treatment",
-            "url": "https://news.am/en/news/1080718",
-            "date": "2026-12-11T12:42:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/nvkucuuwoSTn7dOy.webp"
-          },
-          {
-            "title": "Newspaper: Number of people without means to buy food, clothing triples in Armenia",
-            "url": "https://news.am/en/news/1080589",
-            "date": "2026-12-11T04:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/11/hvXBsbYebPOO7BRp.webp"
-          },
-          {
-            "title": "Premier: Armenia government considering options to support families of casualties of fuel station explosion near Karabakh capital Stepanakert in September 2023",
-            "url": "https://news.am/en/news/1080183",
-            "date": "2026-12-09T14:04:38.000Z",
-            "image": "https://news.am/storage/media/26/12/09/7k2VhPyDwbSHO8Yv.webp"
           }
         ]
       },
@@ -11102,6 +11102,48 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Իրանի շուրջ տարաձայնությունների պատճառով ԱՄՆ Սենատում տապալվել է 1,15 տրլն դոլարի պաշտպանական բյուջեի քվեարկությունը",
+            "url": "https://news.am/hy/news/1082513",
+            "date": "2026-12-20T17:22:00.000Z",
+            "image": "https://news.am/storage/media/26/05/07/JsHiFJ2nB4g3RRjS.webp"
+          },
+          {
+            "title": "Երուսաղեմ այցելած Ֆրանսիայի արտգործնախարարը Իսրայելին կոչ է արել դուրս գալ Լիբանանից և Նեթանյահուին մեղադրել Իսրայելի անվտանգությունը խաթարելու մեջ",
+            "url": "https://news.am/hy/news/1082512",
+            "date": "2026-12-20T17:07:00.000Z",
+            "image": "https://news.am/storage/media/26/06/07/wvnyXxqDBmadlTQo.webp"
+          },
+          {
+            "title": "Ռոբերտ Քոչարյանի առողջական վիճակի շուրջ ստեղծված իրավիճակը դուրս է եկել իրավական գործընթացից և մարդկային նորմերի շրջանակներից. «Ուժեղ Հայաստան»",
+            "url": "https://news.am/hy/news/1082528",
+            "date": "2026-12-20T16:55:51.000Z",
+            "image": "https://news.am/storage/media/26/12/20/xF8fbtH2GwJxtta0.webp"
+          },
+          {
+            "title": "«Այլընտրանք Գերմանիայի համար» կուսակցության կառավարությունը չեղարկել է թեկնածուների՝ հակասահմանադրական կազմակերպություններին անդամակցելու ստուգումը",
+            "url": "https://news.am/hy/news/1082510",
+            "date": "2026-12-20T16:51:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/V6GQcn6WjmG09KEK.webp"
+          },
+          {
+            "title": "Ռոբերտ Քոչարյանին հիվանդանոց են տեղափոխել կրիտիկական վիճակում. Լիլիթ Գալստյան",
+            "url": "https://news.am/hy/news/1082527",
+            "date": "2026-12-20T16:39:08.000Z",
+            "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp"
+          },
+          {
+            "title": "Բանգլադեշում մահաբեր բախումներից հետո անվտանգության ուժերի հազարավոր աշխատակիցներ են տեղակայվել",
+            "url": "https://news.am/hy/news/1082509",
+            "date": "2026-12-20T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/H8zWKdAzw2NrIBoK.webp"
+          },
+          {
+            "title": "Շվեյցարիայում կառավարությանը մեղադրել են ավելի քան 100 հազար հայերի՝ Ղարաբաղ վերադարձնելու հարցում անգործության մեջ",
+            "url": "https://news.am/hy/news/1082526",
+            "date": "2026-12-20T16:35:12.000Z",
+            "image": "https://news.am/storage/media/26/12/20/zRkiMjkCIkN0LRmh.webp"
+          },
+          {
             "title": "Ալիևն ու Փեզեշքիանը հեռախոսով քննարկել են «Հյուսիս–Հարավ» միջանցքն ու Աղբենդ–Քելալե կամրջի բացումը",
             "url": "https://news.am/hy/news/1082521",
             "date": "2026-12-20T16:08:55.000Z",
@@ -11118,48 +11160,6 @@
             "url": "https://news.am/hy/news/1082516",
             "date": "2026-12-20T15:41:16.000Z",
             "image": "https://news.am/storage/media/26/12/20/Pdqlj86g21rqEnNn.webp"
-          },
-          {
-            "title": "Սլովակիայի վարչապետն ուկրաինացի քաղաքական գործիչներին մեղադրել է խաղաղությանը խոչընդոտելու մեջ",
-            "url": "https://news.am/hy/news/1082502",
-            "date": "2026-12-20T15:35:00.000Z",
-            "image": "https://news.am/storage/media/26/05/01/2jTv5sIPlPQpnLC9.webp"
-          },
-          {
-            "title": "ԱՄՆ Սենատը հավանություն է տվել օտարերկրացիների գաղտնի հսկողության վիճահարույց ծրագրի երկարաձգմանը",
-            "url": "https://news.am/hy/news/1082499",
-            "date": "2026-12-20T15:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/20/4X8x2CFRsssgb72j.webp"
-          },
-          {
-            "title": "Թրամփը խոստացել է գաղտնազերծել ընտրակեղծիքների մասին զեկույցը",
-            "url": "https://news.am/hy/news/1082511",
-            "date": "2026-12-20T15:11:52.000Z",
-            "image": "https://news.am/storage/media/26/06/19/gwdC5ts57quV3O2J.webp"
-          },
-          {
-            "title": "Լեհաստանը 14 տարվա ընդմիջումից հետո վերսկսել է Դամասկոսում իր դեսպանության աշխատանքը",
-            "url": "https://news.am/hy/news/1082498",
-            "date": "2026-12-20T15:05:00.000Z",
-            "image": "https://news.am/storage/media/26/11/13/M0wRJ9ecP9U01NWW.webp"
-          },
-          {
-            "title": "Նախագահը պետք է անհապաղ ազատ արձակվի, սթափվե՛ք, եթե դեռ ունակ եք սթափվելու. Միկոյան",
-            "url": "https://news.am/hy/news/1082508",
-            "date": "2026-12-20T14:44:23.000Z",
-            "image": "https://news.am/storage/media/26/12/20/mCvy6QH4kmgYTtee.webp"
-          },
-          {
-            "title": "«Չընտրվող միապետ». Չարլզ III-ի հասցեին անանուն քննադատությունը սկանդալ է առաջացրել Բրիտանիայում",
-            "url": "https://news.am/hy/news/1082493",
-            "date": "2026-12-20T14:41:00.000Z",
-            "image": "https://news.am/storage/media/26/09/17/w29fjKrdEuNFHfFf.webp"
-          },
-          {
-            "title": "Ակնկալում ենք՝ դատարանը կառաջնորդվի օրենքի և մարդասիրության սկզբունքներով՝ վերացնելով Ռոբերտ Քոչարյանի կյանքն ու առողջությունը վտանգող ապօրինի կալանքը. «Հայաստան» դաշինք",
-            "url": "https://news.am/hy/news/1082505",
-            "date": "2026-12-20T14:29:50.000Z",
-            "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp"
           }
         ]
       },
@@ -11234,6 +11234,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Մադրիդի «Աթլետիկոն» ուժեղ էր «Սելտայից» (տեսանյութ)",
+            "url": "https://sport.news.am/arm/news/171036/",
+            "date": "2026-12-20T17:21:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171036.jpg"
+          },
+          {
             "title": "«Բրայթոնը» հաղթեց 4:0 եւ երրորդն է (տեսանյութ)",
             "url": "https://sport.news.am/arm/news/171035/",
             "date": "2026-12-20T15:57:00.000Z",
@@ -11286,12 +11292,6 @@
             "url": "https://sport.news.am/arm/news/171027/",
             "date": "2026-12-19T21:39:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171027.jpg"
-          },
-          {
-            "title": "Դորտմունդի «Բորուսիան» պարտվեց «ՌԲ Լայպցիգին» (տեսանյութ)",
-            "url": "https://sport.news.am/arm/news/171026/",
-            "date": "2026-12-19T19:28:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171026.jpg"
           }
         ]
       },
@@ -11498,6 +11498,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "ԱՄՆ-ում հաստատել են քաշի նվազեցման ներարկային դեղամիջոց, որը համատեղում է ախորժակը ճնշելու երկու մեխանիզմ",
+            "url": "https://med.news.am/hy/news/43426",
+            "date": "2026-12-20T16:38:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/07/41463.jpg"
+          },
+          {
             "title": "Գիտնականները գտել են իմունաթերապիայի միջոցով քաղցկեղի դեմ ճառագայթային բուժման ազդեցությունն ուժեղացնելու եղանակ",
             "url": "https://med.news.am/hy/news/43425",
             "date": "2026-12-20T14:46:00.000Z",
@@ -11550,12 +11556,6 @@
             "url": "https://med.news.am/hy/news/43416",
             "date": "2026-12-19T16:41:00.000Z",
             "image": "https://med.news.am/static/news/b/2025/12/40223.jpg"
-          },
-          {
-            "title": "Ո՞ր կողքի վրա է ավելի լավ քնել․ բժիշկները բացատրել են, թե ինչպես է մարմնի դիրքն ազդում առողջության վրա",
-            "url": "https://med.news.am/hy/news/43415",
-            "date": "2026-12-19T14:34:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/10/eFEr2jz3P1xt9rzj.webp"
           }
         ]
       },
@@ -11563,6 +11563,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Բանգլադեշում մահաբեր բախումներից հետո անվտանգության ուժերի հազարավոր աշխատակիցներ են տեղակայվել",
+            "url": "https://news.am/hy/news/1082509",
+            "date": "2026-12-20T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/H8zWKdAzw2NrIBoK.webp"
+          },
           {
             "title": "Կառուցվող շենքի 19-րդ հարկից ընկած և մահացած 20-ամյա երիտասարդի ձերբակալված եղբայրն ազատ արձակվեց",
             "url": "https://news.am/hy/news/1082503",
@@ -11616,12 +11622,6 @@
             "url": "https://news.am/hy/news/1082444",
             "date": "2026-12-20T07:03:19.000Z",
             "image": "https://news.am/storage/media/26/12/15/0F3UB2TjuU7ecPIc.webp"
-          },
-          {
-            "title": "Մոսկվայի մետրոպոլիտենն աշխատակցից փոխհատուցում է պահանջել 2023 թվականին գնացքների բախման համար",
-            "url": "https://news.am/hy/news/1082433",
-            "date": "2026-12-20T06:33:00.000Z",
-            "image": "https://news.am/storage/media/26/12/20/9YzLtGAhjhW0P2fs.webp"
           }
         ]
       },
@@ -11764,6 +11764,48 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Сенат США провалил голосование по оборонному бюджету на $1,15 трлн. из-за разногласий по Ирану",
+            "url": "https://news.am/ru/news/1082513",
+            "date": "2026-12-20T17:22:00.000Z",
+            "image": "https://news.am/storage/media/26/05/07/JsHiFJ2nB4g3RRjS.webp"
+          },
+          {
+            "title": "Посетивший Иерусалим глава МИД Франции призвал Израиль покинуть Ливан и обвинил Нетаньяху в подрыве безопасности страны",
+            "url": "https://news.am/ru/news/1082512",
+            "date": "2026-12-20T17:07:00.000Z",
+            "image": "https://news.am/storage/media/26/06/07/wvnyXxqDBmadlTQo.webp"
+          },
+          {
+            "title": "«Сильная Армения»: Ситуация со здоровьем Роберта Кочаряна вышла за рамки правового процесса и норм человечности",
+            "url": "https://news.am/ru/news/1082528",
+            "date": "2026-12-20T16:55:51.000Z",
+            "image": "https://news.am/storage/media/26/12/20/xF8fbtH2GwJxtta0.webp"
+          },
+          {
+            "title": "Правительство АдГ отменило проверку членства кандидатов в антиконституционных организациях",
+            "url": "https://news.am/ru/news/1082510",
+            "date": "2026-12-20T16:51:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/V6GQcn6WjmG09KEK.webp"
+          },
+          {
+            "title": "Лилит Галстян: Роберта Кочаряна доставили в больницу в критическом состоянии",
+            "url": "https://news.am/ru/news/1082527",
+            "date": "2026-12-20T16:39:08.000Z",
+            "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp"
+          },
+          {
+            "title": "В Бангладеш направили тысячи силовиков после смертельных столкновений",
+            "url": "https://news.am/ru/news/1082509",
+            "date": "2026-12-20T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/H8zWKdAzw2NrIBoK.webp"
+          },
+          {
+            "title": "В Швейцарии правительство страны обвинили в бездействии по вопросу возвращения более 100 тыс. армян в Карабах",
+            "url": "https://news.am/ru/news/1082526",
+            "date": "2026-12-20T16:35:12.000Z",
+            "image": "https://news.am/storage/media/26/12/20/zRkiMjkCIkN0LRmh.webp"
+          },
+          {
             "title": "Алиев и Пезешкиан обсудили по телефону коридор «Север — Юг» и открытие моста Агбенд — Келале",
             "url": "https://news.am/ru/news/1082521",
             "date": "2026-12-20T16:08:55.000Z",
@@ -11780,48 +11822,6 @@
             "url": "https://news.am/ru/news/1082516",
             "date": "2026-12-20T15:41:16.000Z",
             "image": "https://news.am/storage/media/26/12/20/Pdqlj86g21rqEnNn.webp"
-          },
-          {
-            "title": "Премьер-министр Словакии обвинил украинских политиков в препятствовании миру",
-            "url": "https://news.am/ru/news/1082502",
-            "date": "2026-12-20T15:35:00.000Z",
-            "image": "https://news.am/storage/media/26/05/01/2jTv5sIPlPQpnLC9.webp"
-          },
-          {
-            "title": "Сенат США одобрил продление спорной программы слежки за иностранцами",
-            "url": "https://news.am/ru/news/1082499",
-            "date": "2026-12-20T15:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/20/4X8x2CFRsssgb72j.webp"
-          },
-          {
-            "title": "Трамп пообещал рассекретить доклад о фальсификациях на выборах",
-            "url": "https://news.am/ru/news/1082511",
-            "date": "2026-12-20T15:11:52.000Z",
-            "image": "https://news.am/storage/media/26/06/19/gwdC5ts57quV3O2J.webp"
-          },
-          {
-            "title": "Польша возобновила работу посольства в Дамаске после 14-летнего перерыва",
-            "url": "https://news.am/ru/news/1082498",
-            "date": "2026-12-20T15:05:00.000Z",
-            "image": "https://news.am/storage/media/26/11/13/M0wRJ9ecP9U01NWW.webp"
-          },
-          {
-            "title": "Президента нужно немедленно освободить: одумайтесь, если ещё способны одуматься — Микоян",
-            "url": "https://news.am/ru/news/1082508",
-            "date": "2026-12-20T14:44:23.000Z",
-            "image": "https://news.am/storage/media/26/12/20/mCvy6QH4kmgYTtee.webp"
-          },
-          {
-            "title": "«Неизбираемый монарх»: анонимная критика Карла III вызвала скандал в Британии",
-            "url": "https://news.am/ru/news/1082493",
-            "date": "2026-12-20T14:41:00.000Z",
-            "image": "https://news.am/storage/media/26/09/17/w29fjKrdEuNFHfFf.webp"
-          },
-          {
-            "title": "Блок «Армения»: Ожидаем, что суд будет руководствоваться законом и принципами гуманности и отменит незаконный арест, угрожающий жизни и здоровью Роберта Кочаряна",
-            "url": "https://news.am/ru/news/1082505",
-            "date": "2026-12-20T14:29:50.000Z",
-            "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp"
           }
         ]
       },
@@ -12160,6 +12160,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "В США одобрили инъекцию для похудения, объединяющую два механизма подавления аппетита",
+            "url": "https://med.news.am/ru/news/43426",
+            "date": "2026-12-20T16:38:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/07/41463.jpg"
+          },
+          {
             "title": "Учёные нашли способ усилить действие лучевой терапии против рака с помощью иммунотерапии",
             "url": "https://med.news.am/ru/news/43425",
             "date": "2026-12-20T14:46:00.000Z",
@@ -12212,12 +12218,6 @@
             "url": "https://med.news.am/ru/news/43416",
             "date": "2026-12-19T16:41:00.000Z",
             "image": "https://med.news.am/static/news/b/2025/12/40223.jpg"
-          },
-          {
-            "title": "На каком боку лучше спать: врачи объяснили, как положение тела влияет на здоровье",
-            "url": "https://med.news.am/ru/news/43415",
-            "date": "2026-12-19T14:34:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/10/eFEr2jz3P1xt9rzj.webp"
           }
         ]
       },
@@ -12225,6 +12225,12 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "В Бангладеш направили тысячи силовиков после смертельных столкновений",
+            "url": "https://news.am/ru/news/1082509",
+            "date": "2026-12-20T16:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/H8zWKdAzw2NrIBoK.webp"
+          },
           {
             "title": "Задержанного брата 20-летнего молодого человека, погибшего при падении с 19-го этажа строящегося здания, отпустили",
             "url": "https://news.am/ru/news/1082503",
@@ -12278,12 +12284,6 @@
             "url": "https://news.am/ru/news/1082444",
             "date": "2026-12-20T07:03:19.000Z",
             "image": "https://news.am/storage/media/26/12/15/0F3UB2TjuU7ecPIc.webp"
-          },
-          {
-            "title": "Московский метрополитен потребовал от сотрудника компенсацию за столкновение поездов в 2023 году",
-            "url": "https://news.am/ru/news/1082433",
-            "date": "2026-12-20T06:33:00.000Z",
-            "image": "https://news.am/storage/media/26/12/20/9YzLtGAhjhW0P2fs.webp"
           }
         ]
       },
