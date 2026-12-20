@@ -78,11 +78,13 @@ test('music-strings : les sept langues, mêmes clés, mêmes gabarits', () => {
 test('reprise : la chanson passe dans l adresse vers l autre vitrine seulement', () => {
   const song = { key: 'ruben-matevosyan/2' }
   const here = 'https://a.example'
-  assert.equal(withReprise('https://a.example/de/', song, 12, here), 'https://a.example/de/')
-  const out = withReprise('https://b.example/news/?_gl=1#agenda', song, 12.7, here)
+  const sis = ['https://a.example', 'https://b.example']
+  assert.equal(withReprise('https://tiers.example/article', song, 12, here, sis), 'https://tiers.example/article')
+  assert.equal(withReprise('https://a.example/de/', song, 12, here, sis), 'https://a.example/de/')
+  const out = withReprise('https://b.example/news/?_gl=1#agenda', song, 12.7, here, sis)
   assert.equal(out, 'https://b.example/news/?_gl=1&reprise=ruben-matevosyan%2F2&t=12#agenda')
   assert.deepEqual(readReprise(new URL(out).search), { slug: 'ruben-matevosyan', k: 2, pos: 12 })
-  assert.equal(withReprise('https://b.example/', { key: '../x' }, 1, here), 'https://b.example/')
+  assert.equal(withReprise('https://b.example/', { key: '../x' }, 1, here, sis), 'https://b.example/')
   assert.equal(readReprise('?reprise=../../x/1'), null)
   const q = queueFrom({ slug: 'x', name: 'X', songs: [{ t: 'a', l: {} }, { t: 'b', l: { youtube: 'abcdefghijk' } }] }, { slug: 'x', k: 1, pos: 9 })
   assert.equal(q.songs.length, 2)

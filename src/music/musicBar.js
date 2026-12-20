@@ -190,7 +190,8 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     const k = nextPlayable(now.songs, now.i, 1)
     if (k < 0) return false
     set({ active: true, songs: now.songs, i: k, name: now.name ?? '', playing: false, blocked: false })
-    saveTimer = win.setInterval(save, SAVE_MS)
+    // seulement si la chanson joue : un onglet en pause n'écrase pas celui qui joue
+    saveTimer = win.setInterval(() => state.playing && save(), SAVE_MS)
     win.addEventListener('pagehide', save)
     // la radio lancée par le visiteur fait taire la musique
     radioOff = radio?.subscribe(() => {
@@ -225,7 +226,7 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     // Un lien vers l'autre vitrine, avec la chanson en cours dans l'adresse.
     link(url) {
       const to = onTestHost(url, win.location.origin, PROD, TEST)
-      return state.active ? withReprise(to, song(), pos, win.location.origin) : to
+      return state.active && state.playing ? withReprise(to, song(), pos, win.location.origin, SISTERS) : to
     },
     toggle,
     next: () => step(1),
@@ -250,10 +251,18 @@ export function followLinks(doc = document) {
   doc.addEventListener(
     'click',
     (e) => {
+      // Un clic ordinaire seulement : pas un nouvel onglet (deux sons joueraient).
+      if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return
       const a = e.target?.closest?.('a[href]')
-      if (!a || !/^https?:$/.test(a.protocol)) return
-      const to = get().link(a.href)
-      if (to !== a.href) a.href = to
+      if (!a || !/^https?:$/.test(a.protocol) || (a.target && a.target !== '_self')) return
+      const back = a.href
+      const to = get().link(back)
+      if (to === back) return
+      // L'adresse de reprise ne sert qu'à ce clic : le lien retrouve la sienne.
+      a.href = to
+      setTimeout(() => {
+        a.href = back
+      }, 0)
     },
     true,
   )

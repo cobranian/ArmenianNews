@@ -82,7 +82,9 @@ export function onTestHost(url, here, prod, test) {
 // localStorage. La chanson en cours part alors dans l'adresse
 // (?reprise=<artiste>/<rang>&t=<secondes>), comme le fait la page Musique.
 const REPRISE = /^([a-z0-9-]+)\/(\d+)$/
-export function withReprise(url, song, pos, origin) {
+// `sisters` : les origines de nos vitrines. Aucun autre site ne reçoit la
+// chanson écoutée (les liens vers les sources des articles restent intacts).
+export function withReprise(url, song, pos, origin, sisters) {
   if (!song || !REPRISE.test(song.key ?? '')) return url
   let u
   try {
@@ -90,7 +92,7 @@ export function withReprise(url, song, pos, origin) {
   } catch {
     return url
   }
-  if (u.origin === origin) return url
+  if (u.origin === origin || !sisters.includes(u.origin)) return url
   u.searchParams.set('reprise', song.key)
   u.searchParams.set('t', String(Math.max(0, Math.floor(pos) || 0)))
   return u.href
