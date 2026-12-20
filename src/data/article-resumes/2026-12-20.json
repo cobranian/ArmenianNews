@@ -862,6 +862,22 @@
     "hash": "ae78e4fa8e60",
     "lastCallAt": "2026-12-20T05:31:26.165Z"
   },
+  "https://med.news.am/en/news/43419": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Researchers at the University of New South Wales and Flinders University in Australia published a review in Reproduction, Fertility and Development suggesting gut bacteria influence female fertility, egg quality, and pregnancy. Experiments in mice showed that the absence of gut microbes accelerated ovarian reserve depletion and that introducing bacteria after birth preserved fertility. Studies in women found links between gut microbiome imbalances and longer time to live birth, as well as lower IVF success rates and higher early pregnancy loss risk. However, researchers have not yet established whether dietary changes can directly improve fertility, emphasizing the need for clinical trials."
+    },
+    "url": "https://med.news.am/en/news/43419",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Reproduction, Fertility and Development: Gut bacteria may influence female fertility",
+    "image": "https://med.news.am/static/news/b/2026/06/41319.jpg",
+    "rubric": "societe",
+    "date": "2026-12-20T06:29:00.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "ca59a529b403",
+    "lastCallAt": "2026-12-20T06:30:45.479Z"
+  },
   "https://med.news.am/hy/news/43418": {
     "attempts": 2,
     "resumes": {
@@ -879,6 +895,23 @@
     "lastCallAt": "2026-12-20T05:31:26.165Z",
     "geminiAt": "2026-12-20T05:31:26.165Z"
   },
+  "https://med.news.am/hy/news/43419": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ավստրալիայի Նոր Հարավային Ուելսի համալսարանի և Ֆլինդերսի համալսարանի հետազոտողները Reproduction, Fertility and Development ամսագրում հայտնել են, որ աղիքային բակտերիաները կարող են ազդել կանանց պտղաբերության և հղիության վրա։ Մկների վրա փորձերում մանրէների բացակայությունն արագացրել է ձվաբջիջների սպառումը, իսկ մանրաթելերի ավելացումը բարելավել է դրանց որակը։ Միկրոբիոմի խանգարումները կանանց մոտ կապվել են արտամարմնային բեղմնավորման դեպքում հղիության ցածր հավանականության և վաղ կորստի հետ։ Հեղինակների խոսքով՝ սննդակարգի ազդեցությունը հաստատելու համար դեռ անհրաժեշտ են կլինիկական փորձարկումներ։"
+    },
+    "url": "https://med.news.am/hy/news/43419",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Reproduction, Fertility and Development. Աղիքային բակտերիաները կարող են ազդել կանանց պտղաբերության վրա",
+    "image": "https://med.news.am/static/news/b/2026/06/41319.jpg",
+    "rubric": "societe",
+    "date": "2026-12-20T06:29:00.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "3258f33edf1e",
+    "lastCallAt": "2026-12-20T06:30:45.479Z",
+    "geminiAt": "2026-12-20T06:30:45.479Z"
+  },
   "https://med.news.am/ru/news/43418": {
     "attempts": 2,
     "resumes": {
@@ -895,6 +928,117 @@
     "hash": "85a834b623f0",
     "lastCallAt": "2026-12-20T05:31:26.165Z",
     "geminiAt": "2026-12-20T05:31:26.165Z"
+  },
+  "https://med.news.am/ru/news/43419": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Кишечные бактерии могут влиять на женскую фертильность, качество яйцеклеток и течение беременности от имплантации эмбриона до развития плаценты. Ученые из Университета Нового Южного Уэльса и Университета Флиндерса в Австралии утверждают, что питание меняет состав микробиома кишечника, играя важную роль в этих процессах. Эксперименты на мышах показали, что отсутствие кишечных микробов ускоряет потерянный запас яйцеклеток, а введение бактерий после рождения помогает сохранить его. У женщин нарушения состава кишечной микрофлоры связаны с более длительным временем до рождения ребенка и сниженной вероятностью наступления беременности при ЭКО."
+    },
+    "url": "https://med.news.am/ru/news/43419",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Reproduction, Fertility and Development: Кишечные бактерии могут влиять на женскую фертильность",
+    "image": "https://med.news.am/static/news/b/2026/06/41319.jpg",
+    "rubric": "societe",
+    "date": "2026-12-20T06:29:00.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "339d4a1cb7ea",
+    "lastCallAt": "2026-12-20T06:30:45.479Z"
+  },
+  "https://news.am/hy/news/1082428": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "ԱՄՆ պետքարտուղար Մարկո Ռուբիոն Fox News-ին տված հարցազրույցում կարծիք է հայտնել, որ Ռուսաստանն ու Ուկրաինան դեռ պատրաստ չեն հակամարտության կարգավորման համաձայնագիր կնքել: Միևնույն ժամանակ նա դրական է գնահատել Մոսկվայի ու Կիևի միջև փոխանակումների շրջանակում 3 հազար գերիների ազատ արձակումը: Դեկտեմբերի 15-ին և 16-ին կողմերը փոխանակել են 1002-ական ռազմագերու, իսկ մինչև տարեվերջ նախատեսում են փոխանակել ևս 700-ական մարդու:"
+    },
+    "url": "https://news.am/hy/news/1082428",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ռուբիոն կասկած է հայտնել, որ Ռուսաստանն ու Ուկրաինան պատրաստ են խաղաղության համաձայնագիր կնքել",
+    "image": "https://news.am/storage/media/26/12/03/ps8Fugy5hH4OP7et.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T05:32:21.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "3e75f479ad67",
+    "lastCallAt": "2026-12-20T06:30:45.479Z",
+    "geminiAt": "2026-12-20T06:30:45.479Z"
+  },
+  "https://news.am/hy/news/1082429": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1082429",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Մակրոնին Վերսալի նստավայր հասցրած ժանդարմերիայի մեքենան վրաերթի է ենթարկել հետիոտնին, որը մահացել է",
+    "image": "https://news.am/storage/media/26/11/12/yIZzKxEKp2lw58VR.webp",
+    "rubric": "societe",
+    "date": "2026-12-20T05:37:33.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "d1fb4c88a4a2",
+    "lastCallAt": "2026-12-20T06:30:45.479Z"
+  },
+  "https://news.am/ru/news/1082428": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Госсекретарь США Марко Рубио считает, что Россия и Украина пока не готовы заключить соглашение об урегулировании конфликта. Обмен военнопленными 15 и 16 декабря, в ходе которого каждая сторона вернула по 1002 человека, назван хорошей новостью. Рубио также отметил, что до конца года стороны планируют обменять ещё по 700 пленных."
+    },
+    "url": "https://news.am/ru/news/1082428",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Рубио усомнился в готовности России и Украины заключить мирную сделку",
+    "image": "https://news.am/storage/media/26/12/03/ps8Fugy5hH4OP7et.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T05:32:21.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "68a9513ba61c",
+    "lastCallAt": "2026-12-20T06:30:45.479Z"
+  },
+  "https://news.am/ru/news/1082429": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Во Франции служебный автомобиль жандармерии насмерть сбил 49-летнего мужчины в Версале. Авария произошла 22:30 пятницы на перекрестке аллеи Матло и дороги Сен-Сир. Пешеход, предположительно, выбежал на переходе на красный сигнал светофора. Мужчина, родившийся в Марокко в 1977 году, скончался около полуночи. Водитель, сотрудник GIGN, прошел проверку на алкоголь и наркотики с отрицательным результатом."
+    },
+    "url": "https://news.am/ru/news/1082429",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Во Франции автомобиль жандармерии, доставивший Макрона в резиденцию в Версале, насмерть сбил пешехода",
+    "image": "https://news.am/storage/media/26/11/12/yIZzKxEKp2lw58VR.webp",
+    "rubric": "societe",
+    "date": "2026-12-20T05:37:33.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "dce371f18ff2",
+    "lastCallAt": "2026-12-20T06:30:45.479Z"
+  },
+  "https://news.am/ru/news/1082431": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Канцлер Кембриджского университета Крис Смит временно отстранился от части обязанностей после расследования, установившего, что он поцеловал студента без согласия в 2018 году. Смит, 75 лет, отрицает неправомерность действий и утверждает, что поцелуй был взаимным, заявляя об ошибке в суждениях. Расследование также сочло его приглашения студентов на поездки скалолазанием неосмотрительными, а фактом поцелуя на встрече выпускников 2023 года — подтвержденным."
+    },
+    "url": "https://news.am/ru/news/1082431",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Главе Кембриджского университета угрожает отставка из-за поцелуя со студентом",
+    "image": "https://news.am/storage/media/26/12/20/cyOROWuRHBg1MfUv.webp",
+    "rubric": "societe",
+    "date": "2026-12-20T06:03:00.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "fdd64614520e",
+    "lastCallAt": "2026-12-20T06:30:45.479Z"
+  },
+  "https://news.am/ru/news/1082432": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Вице-президент США Джей Ди Вэнс подвергся освистыванию и выкрикам на ежегодном съезде Turning Point USA 19 декабря. Он назвал критиков мелкими задиристыми шавками и призвал республиканцев не подчиняться крупному бизнесу. Вэнс также критиковал курс президента Трампа и выступал против легализации нелегальных мигрантов, пытаясь выстроить свой политический образ."
+    },
+    "url": "https://news.am/ru/news/1082432",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Вице-президента США освистали на съезде молодых консерваторов",
+    "image": "https://news.am/storage/media/26/12/08/DYt1P90sVzKB7U80.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T06:18:00.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "945ffee99205",
+    "lastCallAt": "2026-12-20T06:30:45.479Z"
   },
   "https://sport.news.am/arm/news/171030/": {
     "attempts": 2,
@@ -928,5 +1072,21 @@
     "checkedAt": "2026-12-20T03:31:27.653Z",
     "hash": "a08b2723a1db",
     "lastCallAt": "2026-12-20T03:31:27.653Z"
+  },
+  "https://www.diarioarmenia.org.ar/tripp-el-proyecto-panturanico-avanza-con-la-firma-de-armenia/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El proyecto TRIPP amplió su declaración el 15 de diciembre en Miami con la firma de Armenia, uniéndose a Turquía, Azerbaiyán, Kazajistán y Uzbekistán. La cumbre de la Organización de Estados Túrquicos, celebrada el 30 de octubre en Ankara bajo el lema “El siglo túrquico”, impulsó el corredor de Zangezur como clave estratégica para conectar China con Europa. Armenia firmó el acuerdo sin confirmación previa de la participación turca, que se conoció recién en Miami, mientras el primer ministro Pashinyan lo presentó como un hito diplomático que reconocería la soberanía armenia, aunque sin garantías adicionales ni el compromiso de abrir fronteras ni retirar fuerzas extranjeras."
+    },
+    "url": "https://www.diarioarmenia.org.ar/tripp-el-proyecto-panturanico-avanza-con-la-firma-de-armenia/",
+    "lang": "es",
+    "source": "diarioarmenia",
+    "title": "TRIPP: el proyecto panturánico avanza con la firma de Armenia",
+    "image": "/da/6d609a00f34c186f.webp",
+    "rubric": "opinion",
+    "date": "2026-12-20T05:38:17.000Z",
+    "checkedAt": "2026-12-20T06:30:45.479Z",
+    "hash": "2d8aaee44174",
+    "lastCallAt": "2026-12-20T06:30:45.479Z"
   }
 }
