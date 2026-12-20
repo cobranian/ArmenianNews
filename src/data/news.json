@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:24:12.713Z",
+  "generatedAt": "2026-12-20T18:40:20.648Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
-          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
-          "date": "2026-12-11T13:50:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
-        },
-        {
           "title": "Le dram arménien atteint un niveau historique face à l’euro",
           "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
           "date": "2026-12-15T12:24:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
+        },
+        {
+          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
+          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
+          "date": "2026-12-11T13:50:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -331,17 +331,17 @@
           "rubric": "culture"
         },
         {
-          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
-          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
-          "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
-          "rubric": "monde"
-        },
-        {
           "title": "Cinq films français pour changer notre regard sur la biodiversité",
           "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
           "date": "2026-10-29T06:19:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
+          "rubric": "monde"
+        },
+        {
+          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
+          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
+          "date": "2026-10-29T06:19:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
           "rubric": "monde"
         }
       ]
@@ -2735,6 +2735,12 @@
       "categoryKey": "armenie",
       "articles": [
         {
+          "title": "Déclaration d’indépendance : le journaliste Vahram Atanessian conteste sa « défense » par le Conseil suprême",
+          "url": "https://armenieinfo.tv/mer-oughin-36729/",
+          "date": "2026-12-20T18:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36729.jpg"
+        },
+        {
           "title": "Selon Vigen Hovsepian, la déclaration de Miami ouvre des perspectives stratégiques à l’Arménie",
           "url": "https://armenieinfo.tv/mer-oughin-36750/",
           "date": "2026-12-20T17:30:00.000Z",
@@ -2787,12 +2793,6 @@
           "url": "https://armenieinfo.tv/mer-oughin-36663/",
           "date": "2026-12-17T09:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36663.jpg"
-        },
-        {
-          "title": "Dix ans après un débat à Saint-Pétersbourg, l’auteur relit les prédictions de Poutine, Renzi et Nazarbaïev",
-          "url": "https://armenieinfo.tv/mer-oughin-36625/",
-          "date": "2026-12-17T07:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36625.jpg"
         }
       ]
     },
@@ -3089,10 +3089,10 @@
       "categoryKey": "politique",
       "articles": [
         {
-          "title": "Israël : le gouvernement minoritaire de Gadi Eizenkot obtient la confiance avec 58 voix",
-          "url": "https://armenieinfo.tv/mer-oughin-36616/",
-          "date": "2026-12-17T06:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36616.jpg"
+          "title": "Dix ans après un débat à Saint-Pétersbourg, l’auteur relit les prédictions de Poutine, Renzi et Nazarbaïev",
+          "url": "https://armenieinfo.tv/mer-oughin-36625/",
+          "date": "2026-12-17T07:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36625.jpg"
         }
       ]
     },
@@ -7359,6 +7359,20 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "La OSCE documentó presiones sobre los votantes, falta de equidad electoral y un sesgo de la televisión pública a favor del partido de Pashinyan en las elecciones de Armenia",
+          "url": "https://www.diarioarmenia.org.ar/la-osce-documento-presiones-sobre-los-votantes-falta-de-equidad-electoral-y-un-sesgo-de-la-television-publica-a-favor-del-partido-de-pashinyan-en-las-elecciones-de-armenia/",
+          "date": "2026-12-20T18:31:34.000Z",
+          "image": "/da/dd03dbacd7b02c9d.webp",
+          "rubric": "politique"
+        },
+        {
+          "title": "El expresidente de Armenia Robert Kocharyan fue trasladado de urgencia a un hospital tras el deterioro de su salud en prisión",
+          "url": "https://www.diarioarmenia.org.ar/el-expresidente-de-armenia-robert-kocharyan-fue-trasladado-de-urgencia-a-un-hospital-tras-el-deterioro-de-su-salud-en-prision/",
+          "date": "2026-12-20T18:30:18.000Z",
+          "image": "/da/3d446493b14dc46a.webp",
+          "rubric": "societe"
+        },
+        {
           "title": "Ereván encendió el árbol de Navidad de la Plaza de la República",
           "url": "https://www.diarioarmenia.org.ar/erevan-encendio-el-arbol-de-navidad-de-la-plaza-de-la-republica/",
           "date": "2026-12-18T01:35:03.000Z",
@@ -7412,20 +7426,6 @@
           "url": "https://www.diarioarmenia.org.ar/tras-reunirse-con-putin-pashinyan-propuso-celebrar-los-referendums-sobre-la-union-europea-y-la-nueva-constitucion-el-mismo-dia-la-fra-rechazo-la-propuesta/",
           "date": "2026-12-03T12:58:34.000Z",
           "image": "/da/19e1e656fa46cc2c.webp",
-          "rubric": "politique"
-        },
-        {
-          "title": "La soprano Asmik Grigorian, antes de cantar en el Teatro Colón: “Mi Armenia es un sentimiento”",
-          "url": "https://www.diarioarmenia.org.ar/la-soprano-asmik-grigorian-antes-de-cantar-en-el-teatro-colon-mi-armenia-es-un-sentimiento/",
-          "date": "2026-11-26T04:41:51.000Z",
-          "image": "/da/a993ec17a2a6b36f.webp",
-          "rubric": "culture"
-        },
-        {
-          "title": "Nikol Pashinyan y Donald Trump anunciaron el inicio del proyecto TRIPP en Armenia: Estados Unidos tendrá el 74% de la empresa que administrará la ruta",
-          "url": "https://www.diarioarmenia.org.ar/nikol-pashinyan-y-donald-trump-anunciaron-el-inicio-del-proyecto-tripp-en-armenia-estados-unidos-tendra-el-74-de-la-empresa-que-administrara-la-ruta/",
-          "date": "2026-11-25T03:36:04.000Z",
-          "image": "/da/ec687d68b3a68de8.webp",
           "rubric": "politique"
         }
       ]
@@ -10572,6 +10572,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Manchester United lost to Arsenal (video)",
+            "url": "https://sport.news.am/eng/news/171038/",
+            "date": "2026-12-20T18:26:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171038.jpg"
+          },
+          {
             "title": "Barcelona thrash Real Sociedad (video)",
             "url": "https://sport.news.am/eng/news/171029/",
             "date": "2026-12-19T22:01:00.000Z",
@@ -10624,12 +10630,6 @@
             "url": "https://sport.news.am/eng/news/170995/",
             "date": "2026-12-18T10:15:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/170995.jpg"
-          },
-          {
-            "title": "World Boxing: 3 Armenian boxers featured in world rankings",
-            "url": "https://sport.news.am/eng/news/170994/",
-            "date": "2026-12-18T09:10:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/170994.jpg"
           }
         ]
       },
@@ -11102,6 +11102,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Հարցում․ Հարիսը դիտարկում է ԱՄՆ նախագահ դառնալու երրորդ փորձը, սակայն դեմոկրատների դիմադրությանն է բախվել",
+            "url": "https://news.am/hy/news/1082524",
+            "date": "2026-12-20T18:38:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/njpXZEMBsN7fqryS.webp"
+          },
+          {
             "title": "Մահացել է Հունաստանի արտաքին գործերի փոխնախարար Յանիս Լովերդոսը",
             "url": "https://news.am/hy/news/1082523",
             "date": "2026-12-20T18:23:00.000Z",
@@ -11154,12 +11160,6 @@
             "url": "https://news.am/hy/news/1082510",
             "date": "2026-12-20T16:51:00.000Z",
             "image": "https://news.am/storage/media/26/12/20/V6GQcn6WjmG09KEK.webp"
-          },
-          {
-            "title": "Ռոբերտ Քոչարյանին հիվանդանոց են տեղափոխել կրիտիկական վիճակում. Լիլիթ Գալստյան",
-            "url": "https://news.am/hy/news/1082527",
-            "date": "2026-12-20T16:39:08.000Z",
-            "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp"
           }
         ]
       },
@@ -11764,6 +11764,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Опрос: Харрис задумалась о третьей попытке стать президентом США, но встретила сопротивление демократов",
+            "url": "https://news.am/ru/news/1082524",
+            "date": "2026-12-20T18:38:00.000Z",
+            "image": "https://news.am/storage/media/26/12/20/njpXZEMBsN7fqryS.webp"
+          },
+          {
             "title": "Умер замглавы МИД Греции Яннис Ловердос",
             "url": "https://news.am/ru/news/1082523",
             "date": "2026-12-20T18:23:00.000Z",
@@ -11816,12 +11822,6 @@
             "url": "https://news.am/ru/news/1082510",
             "date": "2026-12-20T16:51:00.000Z",
             "image": "https://news.am/storage/media/26/12/20/V6GQcn6WjmG09KEK.webp"
-          },
-          {
-            "title": "Лилит Галстян: Роберта Кочаряна доставили в больницу в критическом состоянии",
-            "url": "https://news.am/ru/news/1082527",
-            "date": "2026-12-20T16:39:08.000Z",
-            "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp"
           }
         ]
       },
@@ -11896,6 +11896,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "«Манчестер Юнайтед» проиграл «Арсеналу» и занимает последнее место (видео)",
+            "url": "https://sport.news.am/rus/news/171038/",
+            "date": "2026-12-20T18:26:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171038.jpg"
+          },
+          {
             "title": "«Атлетико» оказался сильнее «Сельты» (видео)",
             "url": "https://sport.news.am/rus/news/171036/",
             "date": "2026-12-20T17:21:00.000Z",
@@ -11948,12 +11954,6 @@
             "url": "https://sport.news.am/rus/news/171019/",
             "date": "2026-12-19T16:48:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171019.jpg"
-          },
-          {
-            "title": "«Ванкувер» впервые стал победителем МЛС, Томас Мюллер выиграл 36-й титул (видео)",
-            "url": "https://sport.news.am/rus/news/171018/",
-            "date": "2026-12-19T15:52:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171018.jpg"
           }
         ]
       },
