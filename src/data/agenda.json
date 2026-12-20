@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:23:52.063Z",
+  "generatedAt": "2026-12-20T01:24:11.034Z",
   "switzerland": [
     {
       "title": "Sainte Liturgie à l'occasion des Fêtes de fin d'année à Neuchâtel",
@@ -1569,7 +1569,14 @@
       "rawDate": "DÉC 31 20:00",
       "image": "https://armenopole.com/images/events/new-year-s-eve-celebration-usa-2026-12-31.jpg?v=169402",
       "country": "usa",
-      "resumeLangs": []
+      "resumeLangs": [
+        "fr",
+        "de",
+        "it",
+        "en",
+        "es",
+        "ru"
+      ]
     },
     {
       "title": "New Year's Eve Party",
@@ -2020,7 +2027,8 @@
         "fr",
         "de",
         "it",
-        "en"
+        "en",
+        "es"
       ]
     },
     {
@@ -2134,6 +2142,7 @@
       "resumeLangs": [
         "fr",
         "de",
+        "it",
         "es"
       ]
     },
