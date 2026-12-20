@@ -224,7 +224,7 @@
     "geminiAt": "2026-12-20T11:31:28.746Z"
   },
   "https://armenpress.am/hy/article/1268790": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1268790",
     "lang": "hy",
@@ -233,7 +233,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/20/m0oifiMVUCmBQFTjlFONZdohOXWEjL0djturBkn7.webp",
     "rubric": "armenie",
     "date": "2026-12-20T12:46:00.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z"
+    "checkedAt": "2026-12-20T14:33:54.623Z"
   },
   "https://armenpress.am/hy/article/1268791": {
     "attempts": 2,
@@ -398,6 +398,50 @@
     "checkedAt": "2026-12-20T13:32:36.509Z",
     "hash": "39bdfcb2c309",
     "lastCallAt": "2026-12-20T13:32:36.509Z"
+  },
+  "https://armenpress.am/ru/article/1268790": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/ru/article/1268790",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "В ближайшие дни в Армении ожидается погода без осадков, температура воздуха существенно не изменится",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/20/m0oifiMVUCmBQFTjlFONZdohOXWEjL0djturBkn7.webp",
+    "rubric": "armenie",
+    "date": "2026-12-20T13:46:00.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://armenpress.am/ru/article/1268791": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Переизбранный глава общины Ахурян Завен Манукян принес присягу 20 декабря, обещая посвятить все силы развитию общины и благополучию жителей. В своем заявлении он пообещал оставаться верным Конституции и законам Республики Армения, руководствоваться принципом законности и добросовестно исполнять обязанности. На церемонии присутствовали руководители структур, гости и жители, а Манукян подчеркнул, что объем работы в ближайшие годы превзойдет предыдущие периоды и будет продолжен новыми программами."
+    },
+    "url": "https://armenpress.am/ru/article/1268791",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Завен Манукян принес присягу,вступив в должность главы общины Ахурян",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/20/gaH0BsbcEMY9z6wyY4R6QI5p6tHJ4yHFfFg8N0ry.webp",
+    "rubric": "armenie",
+    "date": "2026-12-20T13:48:00.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "1d1e35c38ec7",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://armenpress.am/ru/article/1268792": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Папа Римский 20 декабря приветствовал соглашение о прекращении огня между Россией и Украиной на праздники, выразив надежду, что это приведет к постоянному миру. Он обращался к верующим после воскресной молитвы на площади Святого Петра, призвав стороны выполнить обязательства и не использовать оружие во время праздников. Папа также молится, чтобы это прекращение огня стало началом диалога и справедливого мира."
+    },
+    "url": "https://armenpress.am/ru/article/1268792",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Папа Римский надеется, что рождественское перемирие между Россией и Украиной приведет к прочному миру",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/20/Dt3VglYhdSQXI51Km7Z0YA4sskEYVAH5PYZ4jWKj.webp",
+    "rubric": "monde",
+    "date": "2026-12-20T13:50:00.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "1ce2a990a8f4",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://civilnet.am/hy/news/1016096": {
     "attempts": 2,
@@ -1363,9 +1407,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6673.jpeg",
     "rubric": "monde",
     "date": "2026-12-20T10:24:12.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "33182b361427",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://hy.armradio.am/archives/778053": {
     "attempts": 2,
@@ -1394,9 +1438,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6686-768x513.jpeg",
     "rubric": "societe",
     "date": "2026-12-20T11:21:33.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "a0a52eddd522",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://hy.armradio.am/archives/778059": {
     "attempts": 1,
@@ -1424,9 +1468,26 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/01/03ffe5f5-67df-4a25-b586-56a5c8b71a7e-1-768x512.jpg",
     "rubric": "societe",
     "date": "2026-12-20T12:49:12.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "4e2ad5dc9681",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://hy.armradio.am/archives/778067": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Դեկտեմբերի 12-ին Բելգրադի մերձակա Բարիչ գյուղի «Պրվա Իսկրա-Նամենսկա» պայթուցիկ նյութերի գործարանում տեղի ունեցած պայթյունների հետևանքով զոհվել է 16 մարդ, իսկ ավելի քան 1800-ը՝ վիրավորվել: Սերբիայի իշխանությունները որոշել են միջադեպի հանգամանքները հետաքննել միջազգային փորձագետների ներգրավմամբ: Նախագահի պաշտոնակատար Ալեքսանդր Չուպիչը հայտնել է, որ դատախազության խնդրանքով օտարերկրյա օգնություն կխնդրվի, և որոշ առաջարկներ արդեն ստացվել են: Հետաքննությանն աջակցելու պատրաստակամություն են հայտնել Եվրաջասթը, ԱՄՆ-ն և Մեծ Բրիտանիան:"
+    },
+    "url": "https://hy.armradio.am/archives/778067",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Սերբիան միջազգային աջակցություն է խնդրում պայթյունների պատճառները պարզելու համար",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/80206928_605-768x432.jpg",
+    "rubric": "monde",
+    "date": "2026-12-20T13:58:16.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "ac3d7517e2c8",
+    "lastCallAt": "2026-12-20T14:33:54.623Z",
+    "geminiAt": "2026-12-20T14:33:54.623Z"
   },
   "https://med.news.am/en/news/43418": {
     "attempts": 1,
@@ -1599,9 +1660,9 @@
     "image": "https://med.news.am/static/news/b/2021/10/29950.jpg",
     "rubric": "societe",
     "date": "2026-12-20T10:51:00.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "8b0e98a40b56",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://med.news.am/hy/news/43424": {
     "attempts": 1,
@@ -1991,7 +2052,7 @@
     "image": "https://news.am/storage/media/26/11/04/IR2qouOlDj3Co3vj.webp",
     "rubric": "societe",
     "date": "2026-12-20T09:51:00.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "273d5f099be7",
     "lastCallAt": "2026-12-20T13:44:12.597Z"
   },
@@ -2067,9 +2128,9 @@
     "image": "https://news.am/storage/media/26/12/20/bE8FXmUt5prXVqHf.webp",
     "rubric": "societe",
     "date": "2026-12-20T11:53:00.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "34671f1f9c25",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://news.am/hy/news/1082474": {
     "attempts": 2,
@@ -2097,9 +2158,9 @@
     "image": "https://news.am/storage/media/26/12/20/hXqUqTHTXvqszdMZ.webp",
     "rubric": "societe",
     "date": "2026-12-20T12:39:00.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "d9dbed07f8d6",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://news.am/hy/news/1082479": {
     "attempts": 2,
@@ -2162,9 +2223,26 @@
     "image": "https://news.am/storage/media/26/11/28/vEgO2qRaK3tatw8l.webp",
     "rubric": "politique",
     "date": "2026-12-20T11:51:46.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "a94c58fd25e5",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://news.am/hy/news/1082485": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Թուրքիան ստացել է 2027 թվականին Ռուսաստան ավտոմոբիլային բեռնափոխադրումներ իրականացնելու թույլտվությունները: Թուրքիայի տրանսպորտի և ենթակառուցվածքների նախարար Աբդուլքադիր Ուրալօղլուն հայտնել է, որ թուրք փոխադրողները կկարողանան օգտվել դրանցից հունվարի 1-ի կեսգիշերից: Նախարարի խոսքով՝ 2026 թվականի 40 հազար թույլտվությունների քվոտան սպառվել էր, ինչի հետևանքով խափանումներ էին առաջացել մրգերի և բանջարեղենի մատակարարման հարցում: Բացի այդ, Սև ծովում նավագնացության ռիսկերի պատճառով դադարեցվել էին նաև ծովային փոխադրումները:"
+    },
+    "url": "https://news.am/hy/news/1082485",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թուրքիան ստացել է 2027 թվականին Ռուսաստան բեռնափոխադրումներ իրականացնելու թույլտվությունները",
+    "image": "https://news.am/storage/media/26/12/20/35nIhyFbYQRjZkQ4.webp",
+    "rubric": "economie",
+    "date": "2026-12-20T13:55:00.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "3707b5f17789",
+    "lastCallAt": "2026-12-20T14:33:54.623Z",
+    "geminiAt": "2026-12-20T14:33:54.623Z"
   },
   "https://news.am/hy/news/1082487": {
     "attempts": 2,
@@ -2176,9 +2254,9 @@
     "image": "https://news.am/storage/media/26/06/16/HOjxGEGcfVi3lciB.webp",
     "rubric": "politique",
     "date": "2026-12-20T12:10:48.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "1059a694bba4",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://news.am/hy/news/1082489": {
     "attempts": 2,
@@ -2197,6 +2275,20 @@
     "lastCallAt": "2026-12-20T12:32:24.776Z",
     "geminiAt": "2026-12-20T12:32:24.776Z"
   },
+  "https://news.am/hy/news/1082490": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1082490",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ Սենատը խոչընդոտել է Հաշվեքննիչ պալատի ղեկավարի պաշտոնում Թրամփի թեկնածուի նշանակմանը",
+    "image": "https://news.am/storage/media/26/12/20/K608PQjLkINCKXTE.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T14:26:00.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "8522d26ec818",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
   "https://news.am/hy/news/1082491": {
     "attempts": 1,
     "resumes": {},
@@ -2207,9 +2299,9 @@
     "image": "https://news.am/storage/media/26/12/20/8ogzb5tzhiVVNxZn.webp",
     "rubric": "politique",
     "date": "2026-12-20T12:46:54.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "b5b1007f4b07",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://news.am/hy/news/1082492": {
     "attempts": 1,
@@ -2221,9 +2313,9 @@
     "image": "https://news.am/storage/media/26/12/20/ysk1ktI66fWM8hNc.webp",
     "rubric": "societe",
     "date": "2026-12-20T12:47:28.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "f24ffa3d7ac8",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://news.am/hy/news/1082497": {
     "attempts": 1,
@@ -2241,6 +2333,64 @@
     "hash": "f73f427ea935",
     "lastCallAt": "2026-12-20T13:32:36.509Z",
     "geminiAt": "2026-12-20T13:32:36.509Z"
+  },
+  "https://news.am/hy/news/1082500": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1082500",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բեյրութում հարյուր հազարավոր մարդիկ մասնակցել են «Հեզբոլլահին» աջակցող հանրահավաքին",
+    "image": "https://news.am/storage/media/26/12/20/ew8A3y6rl7C9EW1u.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T13:52:08.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "2bb06f90cd08",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://news.am/hy/news/1082501": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1082501",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Տրենին. Մեզ համար տհաճ միտում է, որ Հայաստանը շարժվում է ԵԱՏՄ-ից դուրս գալու ուղղությամբ, իսկ ՀԱՊԿ-ից փաստացի արդեն դուրս է եկել",
+    "image": "https://news.am/storage/media/26/12/20/s2WcgieM69ZrHP6E.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T14:02:01.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "e8dba72b8478",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://news.am/hy/news/1082503": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Երևանում շինարարական աշխատանքների ընթացքում 19-րդ հարկից ընկած և մահացած 20-ամյա երիտասարդի եղբայրն ազատ արձակվեց. Վլադիմիրն առաջին ազատ արձակվեց, նրա ձերբակալման իրավաչափությունը դատական կարգով վարկած է։ Ողբերգությունը տեղի ունեցավ դեկտեմբերի 18-ին «Մոնթե» բնակելի համալիրի շինհրապարակում։"
+    },
+    "url": "https://news.am/hy/news/1082503",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Կառուցվող շենքի 19-րդ հարկից ընկած և մահացած 20-ամյա երիտասարդի ձերբակալված եղբայրն ազատ արձակվեց",
+    "image": "https://news.am/storage/media/26/12/20/DNj9LxGKF3MPfZR9.webp",
+    "rubric": "societe",
+    "date": "2026-12-20T14:14:05.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "4b15ec505030",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://news.am/hy/news/1082505": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1082505",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՀՀ-ում մեկ անձի քմահաճույքով քաղաքացիները ոչ միայն ապօրինի ազատազրկվում են, այլև զրկվում են պատշաճ բժշկական օգնություն ստանալու իրենց սահմանադրական իրավունքից. «Հայաստան» դաշինք",
+    "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T14:29:50.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "629fc78f5fe8",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://news.am/ru/news/1082428": {
     "attempts": 1,
@@ -2705,6 +2855,22 @@
     "hash": "8cdc34bba9d3",
     "lastCallAt": "2026-12-20T12:32:24.776Z"
   },
+  "https://news.am/ru/news/1082485": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Турция получила разрешения на автомобильные грузоперевозки в Россию на 2027 год. Турецкие перевозчики смогут пользоваться ими с полуночи 1 января. Разрешения выданы в рамках двусторонних договоренностей и помогут восстановить поставки между странами."
+    },
+    "url": "https://news.am/ru/news/1082485",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Турция получила разрешения на грузоперевозки в Россию на 2027 год",
+    "image": "https://news.am/storage/media/26/12/20/35nIhyFbYQRjZkQ4.webp",
+    "rubric": "economie",
+    "date": "2026-12-20T13:55:00.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "744d8638f775",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
   "https://news.am/ru/news/1082487": {
     "attempts": 1,
     "resumes": {
@@ -2731,9 +2897,25 @@
     "image": "https://news.am/storage/media/26/11/10/HETL0onYWkGEqr9M.webp",
     "rubric": "politique",
     "date": "2026-12-20T12:27:37.000Z",
-    "checkedAt": "2026-12-20T13:44:12.597Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
     "hash": "1169c4f4b63f",
-    "lastCallAt": "2026-12-20T13:44:12.597Z"
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://news.am/ru/news/1082490": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Сенат США не вынес на голосование кандидатуру Эрика Уланда, выдвинутого президентом Дональдом Трампом на пост главы Счётной палаты США (GAO). Его назначение не удалось провести в последние дни работы Сената под контролем республиканцев перед переходом большинства к демократам в январе. Демократы и уходящий сенатор Том Тиллис выступили против кандидатуры, считая, что она подорвет независимость ведомства."
+    },
+    "url": "https://news.am/ru/news/1082490",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Сенат США заблокировал назначение кандидата Трампа главой Счётной палаты",
+    "image": "https://news.am/storage/media/26/12/20/K608PQjLkINCKXTE.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T14:26:00.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "f9948c569dd6",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://news.am/ru/news/1082491": {
     "attempts": 1,
@@ -2782,6 +2964,36 @@
     "checkedAt": "2026-12-20T13:32:36.509Z",
     "hash": "810afc69feda",
     "lastCallAt": "2026-12-20T13:32:36.509Z"
+  },
+  "https://news.am/ru/news/1082500": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1082500",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Сотни тысяч человек вышли на митинг в поддержку «Хезболлы» в Бейруте",
+    "image": "https://news.am/storage/media/26/12/20/ew8A3y6rl7C9EW1u.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T13:52:08.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "7fe5ac4793ad",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
+  },
+  "https://news.am/ru/news/1082501": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Дмитрий Тренин заявил, что Армения фактически вышла из Организации Договора о коллективной безопасности (ОДКБ) и демонстрирует признаки движения к выходу из Евразийского экономического союза (ЕАЭС). По его словам, это связано с ухудшением двусторонних отношений между Москвой и Ереваном. Эксперт отметил, что отношения России со странами ближнего зарубежья становятся одним из важных и сложных направлений внешней политики."
+    },
+    "url": "https://news.am/ru/news/1082501",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Тренин: Неприятная для нас тенденция — наметившийся выход Армении из ЕАЭС и фактически состоявшийся выход из ОДКБ",
+    "image": "https://news.am/storage/media/26/12/20/s2WcgieM69ZrHP6E.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T14:02:01.000Z",
+    "checkedAt": "2026-12-20T14:33:54.623Z",
+    "hash": "bb808e0677a1",
+    "lastCallAt": "2026-12-20T14:33:54.623Z"
   },
   "https://sport.news.am/arm/news/171030/": {
     "attempts": 2,
