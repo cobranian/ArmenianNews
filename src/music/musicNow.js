@@ -101,14 +101,16 @@ export function readReprise(search) {
   return m ? { slug: m[1], k: Number(m[2]), pos: Math.max(0, parseInt(q.get('t'), 10) || 0) } : null
 }
 // La file à reprendre, depuis le fichier de l'artiste du catalogue : la
-// chanson demandée et les 49 suivantes, au format de la page Musique.
+// chanson demandée, les 5 d'avant (pour « précédente ») et les suivantes,
+// 50 en tout, au format de la page Musique.
 export function queueFrom(artist, rep) {
   if (!artist || !Array.isArray(artist.songs) || !artist.songs[rep.k]) return null
-  const songs = artist.songs.slice(rep.k, rep.k + 50).map((s, j) => ({
-    key: `${artist.slug}/${rep.k + j}`, id: s.id, title: s.t, artist: artist.name, slug: artist.slug,
+  const from = Math.max(0, rep.k - 5)
+  const songs = artist.songs.slice(from, from + 50).map((s, j) => ({
+    key: `${artist.slug}/${from + j}`, id: s.id, title: s.t, artist: artist.name, slug: artist.slug,
     year: s.y, released: s.re, album: s.al, genre: s.g, dur: s.d, cover: s.c, links: s.l ?? {},
   }))
-  return { name: artist.name, i: 0, pos: rep.pos, playing: true, songs }
+  return { name: artist.name, i: rep.k - from, pos: rep.pos, playing: true, songs }
 }
 
 // Un identifiant de vidéo YouTube, et rien d'autre : il part dans une adresse.

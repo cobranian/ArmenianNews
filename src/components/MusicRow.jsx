@@ -37,6 +37,12 @@ export function MusicRow({ music }) {
           </span>
         </div>
 
+        <button type="button" className="rbar__next mbar__prev" aria-label={s.prev} onClick={() => musicBar.prev()}>
+          <svg viewBox="0 0 20 18" aria-hidden="true" focusable="false">
+            <path d="M17 0L4 9l13 9zM0 0h3v18H0z" />
+          </svg>
+        </button>
+
         <button type="button" className="rbar__next" aria-label={s.next} onClick={() => musicBar.next()}>
           <svg viewBox="0 0 20 18" aria-hidden="true" focusable="false">
             <path d="M3 0l13 9-13 9zM17 0h3v18h-3z" />

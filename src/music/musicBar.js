@@ -239,4 +239,23 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
 // sur la radio : un seul des deux sonne.
 let real = null
 const get = () => (real ??= createMusicBar({ radio: engine }))
+// Tout lien vers une de nos vitrines, sur n'importe quelle page (le sélecteur
+// de langue des pages React comme celui des pages fixes : Culture, articles) :
+// la chanson en cours part avec lui vers l'autre vitrine. Posé une fois, en
+// phase de capture, donc avant la navigation.
+let linked = false
+export function followLinks(doc = document) {
+  if (linked) return
+  linked = true
+  doc.addEventListener(
+    'click',
+    (e) => {
+      const a = e.target?.closest?.('a[href]')
+      if (!a || !/^https?:$/.test(a.protocol)) return
+      const to = get().link(a.href)
+      if (to !== a.href) a.href = to
+    },
+    true,
+  )
+}
 export const musicBar = Object.fromEntries(['getState', 'subscribe', 'resume', 'toggle', 'next', 'prev', 'close', 'song', 'link'].map((k) => [k, (...a) => get()[k](...a)]))

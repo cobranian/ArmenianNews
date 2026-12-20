@@ -7,7 +7,7 @@ import { useRadio, useSpectrum } from '../radio/useRadio.js'
 import { StationChips } from './Radio.jsx'
 import { MusicRow } from './MusicRow.jsx'
 import { useMusicBar } from '../music/useMusicBar.js'
-import { musicBar } from '../music/musicBar.js'
+import { musicBar, followLinks } from '../music/musicBar.js'
 
 // La barre radio permanente (spec 2026-11-28, § 7) : fixée en bas de chaque
 // page, présente même radio éteinte, repliée par défaut. ▶/⏸, la station,
@@ -36,6 +36,7 @@ export function RadioBar() {
   // barre survit ensuite à la navigation sans rechargement).
   const music = useMusicBar()
   useEffect(() => {
+    followLinks()
     musicBar.resume()
   }, [])
 
