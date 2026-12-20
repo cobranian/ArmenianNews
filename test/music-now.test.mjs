@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { KEY, FRESH_MS, readNow, writeNow, ytOf, nextPlayable, coverOf, consented, withReprise, readReprise, queueFrom } from '../src/music/musicNow.js'
+import { KEY, FRESH_MS, readNow, writeNow, ytOf, nextPlayable, coverOf, consented, withReprise, readReprise, queueFrom, fromSister, onTestHost } from '../src/music/musicNow.js'
 import { fold, findArtist, pickDays } from '../src/music/musicUne.js'
 import { MUSIC_STRINGS } from '../src/music/musicStrings.js'
 
@@ -89,4 +89,22 @@ test('reprise : la chanson passe dans l adresse vers l autre vitrine seulement',
   assert.equal(q.songs[0].key, 'x/1')
   assert.equal(q.pos, 9)
   assert.equal(queueFrom({ slug: 'x', songs: [] }, { k: 3 }), null)
+})
+
+test('autre vitrine : accord repris seulement en venant d elle, liens ramenés sur le canal d essai', () => {
+  const sisters = ['https://a.example', 'https://b.example']
+  assert.equal(fromSister('https://b.example/news/', 'https://a.example', sisters), true)
+  assert.equal(fromSister('https://a.example/de/', 'https://a.example', sisters), false)
+  assert.equal(fromSister('https://evil.example/', 'https://a.example', sisters), false)
+  assert.equal(fromSister('', 'https://a.example', sisters), false)
+  const prod = { ch: 'https://ch.example', org: 'https://org.example' }
+  const t = { ch: 'https://ch--essai.example', org: 'https://org--essai.example' }
+  assert.equal(onTestHost('https://org.example/news/', t.ch, prod, t), 'https://org--essai.example/news/')
+  assert.equal(onTestHost('https://ch.example/de/', t.ch, prod, t), 'https://ch--essai.example/de/')
+  assert.equal(onTestHost('https://org.example/news/', prod.ch, prod, t), 'https://org.example/news/')
+  assert.equal(onTestHost('https://org.example/news/', t.ch, prod, { ch: '', org: '' }), 'https://org.example/news/')
+})
+test('la barre partagée expose bien link (le clic sur une langue l appelle)', async () => {
+  const src = await (await import('node:fs/promises')).readFile(new URL('../src/music/musicBar.js', import.meta.url), 'utf8')
+  assert.match(src, /'song', 'link'\]/)
 })

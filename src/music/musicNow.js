@@ -48,6 +48,36 @@ export function consented({ store } = {}) {
   }
 }
 
+// L'accord donné sur l'autre vitrine vaut ici quand le visiteur en arrive avec
+// sa musique en cours (voir `fromSister`).
+export function allow({ store } = {}) {
+  try {
+    storeOf(store)?.setItem('music-embeds', 'yes')
+  } catch {
+    // Stockage indisponible : pas de reprise.
+  }
+}
+// La page d'où l'on vient est-elle une de nos vitrines, autre que celle-ci ?
+// Un lien fabriqué ailleurs ne peut donc pas faire charger YouTube.
+export function fromSister(referrer, here, sisters) {
+  let o
+  try {
+    o = new URL(referrer).origin
+  } catch {
+    return false
+  }
+  return o !== here && sisters.includes(o)
+}
+// Sur un canal d'essai, les liens de langue visent les vitrines en ligne :
+// on les ramène sur le canal d'essai correspondant.
+export function onTestHost(url, here, prod, test) {
+  if (!Object.values(test).includes(here)) return url
+  for (const id of Object.keys(prod)) {
+    if (test[id] && (url === prod[id] || url.startsWith(prod[id] + '/'))) return test[id] + url.slice(prod[id].length)
+  }
+  return url
+}
+
 // Changement de langue vers l'AUTRE vitrine : autre domaine, donc autre
 // localStorage. La chanson en cours part alors dans l'adresse
 // (?reprise=<artiste>/<rang>&t=<secondes>), comme le fait la page Musique.

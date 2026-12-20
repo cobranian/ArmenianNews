@@ -16,7 +16,15 @@
 // visite.
 import { YT_ORIGIN } from '../ytBridge.js'
 import { engine } from '../radio/engine.js'
-import { readNow, writeNow, ytOf, nextPlayable, consented, withReprise, readReprise, queueFrom } from './musicNow.js'
+import { readNow, writeNow, ytOf, nextPlayable, consented, withReprise, readReprise, queueFrom, allow, fromSister, onTestHost } from './musicNow.js'
+import { SITES } from '../../sites.config.js'
+
+// Les deux vitrines en ligne, et leurs canaux d'essai quand le site est bâti
+// pour eux (VITE_HOST_CH, VITE_HOST_ORG : les mêmes variables que la Musique).
+const clean = (h) => (h ? String(h).replace(/\/$/, '') : '')
+const PROD = { ch: clean(SITES.ch.host), org: clean(SITES.org.host) }
+const TEST = { ch: clean(import.meta.env?.VITE_HOST_CH), org: clean(import.meta.env?.VITE_HOST_ORG) }
+const SISTERS = [...Object.values(PROD), ...Object.values(TEST)].filter(Boolean)
 
 const SAVE_MS = 5000
 const BLOCKED_MS = 4000
@@ -162,6 +170,7 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
       q.delete('t')
       const rest = q.toString()
       win.history.replaceState(win.history.state, '', win.location.pathname + (rest ? `?${rest}` : '') + win.location.hash)
+      if (!consented() && fromSister(doc.referrer, win.location.origin, SISTERS)) allow()
       if (!consented()) return false
       win
         .fetch(`/musique-app/music/artists/${rep.slug}.json`)
@@ -214,7 +223,10 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     },
     resume,
     // Un lien vers l'autre vitrine, avec la chanson en cours dans l'adresse.
-    link: (url) => (state.active ? withReprise(url, song(), pos, win.location.origin) : url),
+    link(url) {
+      const to = onTestHost(url, win.location.origin, PROD, TEST)
+      return state.active ? withReprise(to, song(), pos, win.location.origin) : to
+    },
     toggle,
     next: () => step(1),
     prev: () => step(-1),
@@ -227,4 +239,4 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
 // sur la radio : un seul des deux sonne.
 let real = null
 const get = () => (real ??= createMusicBar({ radio: engine }))
-export const musicBar = Object.fromEntries(['getState', 'subscribe', 'resume', 'toggle', 'next', 'prev', 'close', 'song'].map((k) => [k, (...a) => get()[k](...a)]))
+export const musicBar = Object.fromEntries(['getState', 'subscribe', 'resume', 'toggle', 'next', 'prev', 'close', 'song', 'link'].map((k) => [k, (...a) => get()[k](...a)]))
