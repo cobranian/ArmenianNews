@@ -1,0 +1,143 @@
+{
+  "slug": "minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne",
+  "qid": "Q1971520",
+  "rubrique": "arts",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Minas Avétissian",
+      "url": "https://fr.wikipedia.org/wiki/Minas_Av%C3%A9tissian",
+      "revision": 241398143,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Minas Avetisyan",
+      "url": "https://en.wikipedia.org/wiki/Minas_Avetisyan",
+      "revision": 1380742002,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Մինաս Ավետիսյան",
+      "url": "https://hy.wikipedia.org/wiki/%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6",
+      "revision": 10806068,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Аветисян, Минас Карапетович",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%B5%D1%82%D0%B8%D1%81%D1%8F%D0%BD%2C_%D0%9C%D0%B8%D0%BD%D0%B0%D1%81_%D0%9A%D0%B0%D1%80%D0%B0%D0%BF%D0%B5%D1%82%D0%BE%D0%B2%D0%B8%D1%87",
+      "revision": 156514188,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "de",
+      "title": "Minas Awetissjan",
+      "url": "https://de.wikipedia.org/wiki/Minas_Awetissjan",
+      "revision": 247125453,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Մինաս Ավետիսյան.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 540,
+      "height": 600,
+      "mime": "image/jpeg",
+      "author": "Vahan Kochar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Մինաս Ավետիսյան.jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 540,
+    "height": 600,
+    "mime": "image/jpeg",
+    "author": "Vahan Kochar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6.jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0.005,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Armenia mural in Vahramaberd Culture House.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Armenia_mural_in_Vahramaberd_Culture_House.jpg/1920px-Armenia_mural_in_Vahramaberd_Culture_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "mime": "image/jpeg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenia_mural_in_Vahramaberd_Culture_House.jpg"
+    },
+    {
+      "file": "File:Minas Avetisyan bust.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Minas_Avetisyan_bust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1488,
+      "height": 2068,
+      "mime": "image/jpeg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Minas_Avetisyan_bust.jpg"
+    },
+    {
+      "file": "File:Armenian artists.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Armenian_artists.jpg/1920px-Armenian_artists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2800,
+      "height": 2000,
+      "mime": "image/jpeg",
+      "author": "GAK wiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenian_artists.jpg"
+    },
+    {
+      "file": "File:Minas Avetisyan, memorial stone.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Minas_Avetisyan%2C_memorial_stone.JPG/1920px-Minas_Avetisyan%2C_memorial_stone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3648,
+      "height": 2736,
+      "mime": "image/jpeg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Minas_Avetisyan,_memorial_stone.JPG"
+    },
+    {
+      "file": "File:Copy (2) of p 008.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Copy_%282%29_of_p_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1287,
+      "height": 927,
+      "mime": "image/jpeg",
+      "author": "Mika Vardparonyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Copy_(2)_of_p_008.jpg"
+    },
+    {
+      "file": "File:Minas Avetisyan Spinning Needles, Zvartnots (3).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Minas_Avetisyan_Spinning_Needles%2C_Zvartnots_%283%29.jpg/1920px-Minas_Avetisyan_Spinning_Needles%2C_Zvartnots_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "mime": "image/jpeg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Minas_Avetisyan_Spinning_Needles,_Zvartnots_(3).jpg"
+    }
+  ]
+}
