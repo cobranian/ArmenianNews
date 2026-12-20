@@ -199,7 +199,7 @@
     "lastCallAt": "2026-12-20T15:32:05.655Z"
   },
   "https://armenpress.am/hy/article/1268782": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1268782",
     "lang": "hy",
@@ -208,9 +208,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/20/mN4QPMHNb2VtzMhCKrjJtOxEY3xJoqidP8J0ZFFN.webp",
     "rubric": "armenie",
     "date": "2026-12-20T07:37:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "69a7ca18660c",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://armenpress.am/hy/article/1268783": {
     "attempts": 2,
@@ -1499,7 +1499,7 @@
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
   "https://hy.armradio.am/archives/778011": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/778011",
     "lang": "hy",
@@ -1508,9 +1508,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6668-768x512.jpeg",
     "rubric": "monde",
     "date": "2026-12-20T06:04:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "4cf82b47d559",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://hy.armradio.am/archives/778015": {
     "attempts": 3,
@@ -1600,9 +1600,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6673.jpeg",
     "rubric": "monde",
     "date": "2026-12-20T10:24:12.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "33182b361427",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://hy.armradio.am/archives/778053": {
     "attempts": 2,
@@ -1936,7 +1936,7 @@
     "geminiAt": "2026-12-20T06:50:02.259Z"
   },
   "https://med.news.am/hy/news/43421": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43421",
     "lang": "hy",
@@ -1945,9 +1945,9 @@
     "image": "https://med.news.am/static/news/b/2019/12/24717.jpg",
     "rubric": "societe",
     "date": "2026-12-20T08:37:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "1d508010a45b",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://med.news.am/hy/news/43423": {
     "attempts": 0,
@@ -1959,9 +1959,9 @@
     "image": "https://med.news.am/static/news/b/2021/10/29950.jpg",
     "rubric": "societe",
     "date": "2026-12-20T10:51:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "8b0e98a40b56",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://med.news.am/hy/news/43424": {
     "attempts": 1,
@@ -2018,9 +2018,9 @@
     "image": "https://med.news.am/static/news/b/2026/10/42202.jpg",
     "rubric": "societe",
     "date": "2026-12-20T18:54:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "65c04ce11a40",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://med.news.am/ru/news/43418": {
     "attempts": 2,
@@ -2168,8 +2168,10 @@
     "lastCallAt": "2026-12-20T19:36:31.979Z"
   },
   "https://news.am/en/news/1082429": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "A French gendarmerie vehicle fatally struck a 49-year-old man after dropping off President Emmanuel Macron at La Lanterne in Versailles. The collision occurred at around 10:30 p.m. local time on Friday at the intersection of Allée des Matelots and Route de Saint-Cyr. The pedestrian, born in Morocco in 1977, died at around midnight after reportedly running onto the crosswalk while the signal was red."
+    },
     "url": "https://news.am/en/news/1082429",
     "lang": "en",
     "source": "newsam",
@@ -2177,13 +2179,15 @@
     "image": "https://news.am/storage/media/26/11/12/yIZzKxEKp2lw58VR.webp",
     "rubric": "societe",
     "date": "2026-12-20T05:37:33.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "22b7e3d04304",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/en/news/1082431": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Cambridge University Chancellor Chris Smith has temporarily stepped back from some duties following an investigation that found he kissed a student without consent in 2018 while Master of Pembroke College. Smith, 75, disputes the findings and says the kiss was mutual, though the independent report by barrister Fiona Scolding concluded it was non-consensual. A second alleged kiss at an alumni reunion in 2023 was found by the investigation to most likely have occurred, which Smith denies."
+    },
     "url": "https://news.am/en/news/1082431",
     "lang": "en",
     "source": "newsam",
@@ -2191,12 +2195,12 @@
     "image": "https://news.am/storage/media/26/12/20/cyOROWuRHBg1MfUv.webp",
     "rubric": "societe",
     "date": "2026-12-20T06:03:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "2c6dac6003b8",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/en/news/1082433": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/en/news/1082433",
     "lang": "en",
@@ -2205,13 +2209,15 @@
     "image": "https://news.am/storage/media/26/12/20/9YzLtGAhjhW0P2fs.webp",
     "rubric": "societe",
     "date": "2026-12-20T06:33:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "007212c85fac",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/en/news/1082436": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "The US military reported four deaths in a Caribbean Sea boat strike on Saturday and three deaths in an eastern Pacific Ocean strike on Friday. Both operations targeted vessels on known drug trafficking routes as part of President Donald Trump's campaign against suspected drug traffickers in Latin America. Three survivors were rescued from the Pacific strike by the Polar Chile and transferred to the US Coast Guard cutter Spencer."
+    },
     "url": "https://news.am/en/news/1082436",
     "lang": "en",
     "source": "newsam",
@@ -2219,9 +2225,9 @@
     "image": "https://news.am/storage/media/26/11/17/PPCuFPyR8VFdQTBR.webp",
     "rubric": "societe",
     "date": "2026-12-20T07:04:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "2413962ea577",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/en/news/1082445": {
     "attempts": 1,
@@ -2828,7 +2834,7 @@
     "geminiAt": "2026-12-20T09:39:36.192Z"
   },
   "https://news.am/hy/news/1082453": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1082453",
     "lang": "hy",
@@ -2837,9 +2843,9 @@
     "image": "https://news.am/storage/media/26/06/10/Kz831N7JW9lFFcud.webp",
     "rubric": "societe",
     "date": "2026-12-20T07:45:37.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "ef357eed881d",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/hy/news/1082454": {
     "attempts": 0,
@@ -2856,7 +2862,7 @@
     "lastCallAt": "2026-12-20T13:44:12.597Z"
   },
   "https://news.am/hy/news/1082457": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1082457",
     "lang": "hy",
@@ -2865,9 +2871,9 @@
     "image": "https://news.am/storage/media/26/11/04/IR2qouOlDj3Co3vj.webp",
     "rubric": "societe",
     "date": "2026-12-20T09:51:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "273d5f099be7",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/hy/news/1082458": {
     "attempts": 3,
@@ -2962,7 +2968,7 @@
     "lastCallAt": "2026-12-20T13:32:36.509Z"
   },
   "https://news.am/hy/news/1082475": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1082475",
     "lang": "hy",
@@ -2971,9 +2977,9 @@
     "image": "https://news.am/storage/media/26/12/20/hXqUqTHTXvqszdMZ.webp",
     "rubric": "societe",
     "date": "2026-12-20T12:39:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "d9dbed07f8d6",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/hy/news/1082479": {
     "attempts": 2,
@@ -3616,7 +3622,7 @@
     "lastCallAt": "2026-12-20T19:36:31.979Z"
   },
   "https://news.am/hy/news/1082541": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1082541",
     "lang": "hy",
@@ -3625,12 +3631,12 @@
     "image": "https://news.am/storage/media/26/12/09/MOQJY4k1kX6g4iG4.webp",
     "rubric": "politique",
     "date": "2026-12-20T20:25:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "f735211e05ff",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/hy/news/1082543": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1082543",
     "lang": "hy",
@@ -3639,9 +3645,9 @@
     "image": "https://news.am/storage/media/26/11/13/JUBlSWgX40aVLcSs.webp",
     "rubric": "politique",
     "date": "2026-12-20T20:55:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "91be9b726324",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/hy/news/1082546": {
     "attempts": 3,
@@ -3690,7 +3696,7 @@
     "lastCallAt": "2026-12-20T22:33:27.990Z"
   },
   "https://news.am/hy/news/1082551": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1082551",
     "lang": "hy",
@@ -3699,9 +3705,9 @@
     "image": "https://news.am/storage/media/26/11/18/wMSweIcDAc6IkSIF.webp",
     "rubric": "politique",
     "date": "2026-12-20T21:23:35.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "9980091d9d5d",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://news.am/ru/news/1082428": {
     "attempts": 1,
@@ -4909,7 +4915,7 @@
     "geminiAt": "2026-12-20T08:34:16.648Z"
   },
   "https://sport.news.am/arm/news/171032/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171032/",
     "lang": "hy",
@@ -4918,9 +4924,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171032.jpg",
     "rubric": "sports",
     "date": "2026-12-20T08:41:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "69fdba9bee44",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://sport.news.am/arm/news/171033/": {
     "attempts": 2,
@@ -5026,7 +5032,7 @@
     "lastCallAt": "2026-12-20T21:35:53.715Z"
   },
   "https://sport.news.am/arm/news/171045/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171045/",
     "lang": "hy",
@@ -5035,12 +5041,12 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171045.jpg",
     "rubric": "sports",
     "date": "2026-12-20T21:42:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "c81431908abc",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://sport.news.am/arm/news/171046/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171046/",
     "lang": "hy",
@@ -5049,9 +5055,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171046.jpg",
     "rubric": "sports",
     "date": "2026-12-20T21:51:00.000Z",
-    "checkedAt": "2026-12-20T22:33:27.990Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
     "hash": "53d8daaa5826",
-    "lastCallAt": "2026-12-20T22:33:27.990Z"
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://sport.news.am/eng/news/171038/": {
     "attempts": 1,
@@ -5132,6 +5138,20 @@
     "checkedAt": "2026-12-20T22:33:27.990Z",
     "hash": "feb5d5af4e03",
     "lastCallAt": "2026-12-20T22:33:27.990Z"
+  },
+  "https://www.diarioarmenia.org.ar/ahmet-altan-el-escritor-turco-que-narra-el-genocidio-armenio-y-quiere-ser-leido-por-los-armenios/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://www.diarioarmenia.org.ar/ahmet-altan-el-escritor-turco-que-narra-el-genocidio-armenio-y-quiere-ser-leido-por-los-armenios/",
+    "lang": "es",
+    "source": "diarioarmenia",
+    "title": "Ahmet Altan, el escritor turco que narra el Genocidio Armenio y quiere ser leído por los armenios",
+    "image": "/da/b500c9bbec19eecd.webp",
+    "rubric": "culture",
+    "date": "2026-12-20T22:54:11.000Z",
+    "checkedAt": "2026-12-20T23:30:58.709Z",
+    "hash": "1e24f39b632d",
+    "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://www.diarioarmenia.org.ar/el-expresidente-de-armenia-robert-kocharyan-fue-trasladado-de-urgencia-a-un-hospital-tras-el-deterioro-de-su-salud-en-prision/": {
     "attempts": 1,
