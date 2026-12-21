@@ -846,6 +846,23 @@
     "hash": "54de7d45d2dc",
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
+  "https://news.am/hy/news/1081968": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "1991 թվականի դեկտեմբերի 21-ին Ալմա-Աթայում նախկին միութենական հանրապետությունների ղեկավարները ստորագրեցին Ալմա-Աթայի հռչակագիրը, որով վերջ դրվեց ԽՍՀՄ գոյությանը և ստեղծվեց ԱՊՀ-ն։ Փաստաթղթով կողմերը ճանաչեցին միմյանց տարածքային ամբողջականությունն ու գոյություն ունեցող սահմանների անխախտելիությունը, թեև նախկին միութենական սահմանների մասին հստակ նշում չկար։ Ադրբեջանը հռչակագրին միացավ 1993 թվականի սեպտեմբերի 24-ին Մոսկվայում՝ իրեն հռչակելով 1918-1920 թվականների հանրապետության իրավահաջորդ։"
+    },
+    "url": "https://news.am/hy/news/1081968",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ալմա-Աթայի հռչակագիր. Պանդորայի ա՞րկղ, թե՞ ոսկե հրովարտակ",
+    "image": "https://news.am/storage/media/26/12/17/jt2Kc7r2Dzp46ppS.webp",
+    "rubric": "politique",
+    "date": "2026-12-21T03:30:00.000Z",
+    "checkedAt": "2026-12-21T03:35:12.252Z",
+    "hash": "c7dd91a838ce",
+    "lastCallAt": "2026-12-21T03:35:12.252Z",
+    "geminiAt": "2026-12-21T03:35:12.252Z"
+  },
   "https://news.am/hy/news/1082466": {
     "attempts": 1,
     "resumes": {
@@ -862,6 +879,22 @@
     "hash": "bda03078cf6c",
     "lastCallAt": "2026-12-21T02:21:02.648Z",
     "geminiAt": "2026-12-21T02:21:02.648Z"
+  },
+  "https://news.am/ru/news/1081968": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "21 декабря 1991 года в Алма-Ате главные лица бывших союзных республик подписали Алма-Атинскую Декларацию, положив конец существованию СССР и провозгласив Содружество независимых государств. 8 декабря в Минске были подписаны соглашения о создании СНГ руководителями РСФСР, Беларуси и Украины. Декларация и Соглашение содержат одинаковые формулировки о признании территориальной целостности и неприкосновенности существующих границ независимых государств, при этом ни в одном документе нет отсылки на границы союзных республик. Азербайджан присоединился к Декларации 24 сентября 1993 года в Москве через и.о. президента Гейдара Алиева."
+    },
+    "url": "https://news.am/ru/news/1081968",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "35 лет Алма-Атинской Декларации: Ящик Пандоры или Золотая грамота?",
+    "image": "https://news.am/storage/media/26/12/17/jt2Kc7r2Dzp46ppS.webp",
+    "rubric": "politique",
+    "date": "2026-12-21T03:30:00.000Z",
+    "checkedAt": "2026-12-21T03:35:12.252Z",
+    "hash": "4f6d358207b2",
+    "lastCallAt": "2026-12-21T03:35:12.252Z"
   },
   "https://news.am/ru/news/1082466": {
     "attempts": 1,
@@ -897,8 +930,10 @@
     "lastCallAt": "2026-12-21T02:21:02.648Z"
   },
   "https://www.oragark.com/anca-renews-call-to-expel-cuellar-as-ethics-panel-recommends-censure/": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "ANCA renewed its call for Rep. Henry Cuellar's expulsion after a House Ethics subcommittee documented over $600,000 in impermissible gifts from Azerbaijan's state oil company and a Mexican bank. The panel found the payments gave Azerbaijani interests unique access to influence legislation benefiting Azerbaijan, recommending censure and a fine exceeding $600,000. Cuellar was indicted in May 2024 on bribery and money laundering charges; President Trump pardoned him and his wife in December 2025, after which he was appointed chief deputy whip for the 120th Congress."
+    },
     "url": "https://www.oragark.com/anca-renews-call-to-expel-cuellar-as-ethics-panel-recommends-censure/",
     "lang": "en",
     "source": "oragark",
@@ -906,9 +941,9 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/12/2-ANCA-Expel-Cuellar-Ethics-Panel-image-768x397.jpg",
     "rubric": "opinion",
     "date": "2026-12-21T01:30:06.000Z",
-    "checkedAt": "2026-12-21T02:21:02.648Z",
+    "checkedAt": "2026-12-21T03:35:12.252Z",
     "hash": "0d436b75027b",
-    "lastCallAt": "2026-12-21T02:21:02.648Z"
+    "lastCallAt": "2026-12-21T03:35:12.252Z"
   },
   "https://www.oragark.com/arf-bureau-representative-armen-rustamyan-a-strong-and-viable-state-is-the-key-to-our-survival/": {
     "attempts": 1,
@@ -961,8 +996,10 @@
     "lastCallAt": "2026-12-21T02:21:02.648Z"
   },
   "https://www.oragark.com/turks-rush-to-defend-sinanyan-after-arf-declares-him-an-unwelcome-person/": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Zareh Sinanyan, Armenia's High Commissioner for Diaspora Affairs, visited Los Angeles for eight days at significant cost to taxpayers. The Armenian Revolutionary Federation (ARF) Western United States Central Committee declared him \"persona non grata,\" calling him a traitor to the Armenian Diaspora and the national cause. Turkish analyst Selenay Erva Yalcin published a report praising Sinanyan and criticizing Diaspora opposition to his appointment."
+    },
     "url": "https://www.oragark.com/turks-rush-to-defend-sinanyan-after-arf-declares-him-an-unwelcome-person/",
     "lang": "en",
     "source": "oragark",
@@ -970,8 +1007,8 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/12/1-Sassounian-Sinanyan-ARF-image-768x510.jpg",
     "rubric": "politique",
     "date": "2026-12-21T01:29:17.000Z",
-    "checkedAt": "2026-12-21T02:21:02.648Z",
+    "checkedAt": "2026-12-21T03:35:12.252Z",
     "hash": "37f88f1ab88a",
-    "lastCallAt": "2026-12-21T02:21:02.648Z"
+    "lastCallAt": "2026-12-21T03:35:12.252Z"
   }
 }
