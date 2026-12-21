@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import {
   chat, chatDraft, chatResilient, isUnavailable, isKeyRefused, explain, llmConfig, DEFAULT_BASE_URL, DEFAULT_MODEL,
-  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL,
+  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState,
 } from '../scripts/lib/culture-llm.mjs'
 
 const fake = (status, body, seen = {}) => async (url, init) => {
@@ -246,4 +246,103 @@ test('chatDraft : Gemini rend une réponse vide → repli OpenRouter', async () 
 test('culture-translate n’importe pas chatDraft (traduction : Gemini seul)', async () => {
   const src = await readFile(new URL('../scripts/culture-translate.mjs', import.meta.url), 'utf-8')
   assert.doesNotMatch(src, /chatDraft/)
+})
+
+// --- Clé Gemini gratuite d'abord, payante en débordement (spec du 21 déc. 2026).
+// `byKey` : un faux serveur qui répond selon la clé reçue. Une valeur est un
+// statut, ou un corps complet pour un 200.
+const OK = { model: 'm', choices: [{ message: { content: 'ok' } }] }
+const byKey = (table, calls = []) => async (url, init) => {
+  const auth = init.headers.Authorization
+  calls.push({ url, auth, body: init.body })
+  const r = table[auth.replace('Bearer ', '')]
+  const status = typeof r === 'number' ? r : (r.status ?? 200)
+  return { ok: status === 200, status, json: async () => (typeof r === 'number' ? {} : (r.body ?? r)), text: async () => r.raw ?? '' }
+}
+const two = { messages, baseUrl: DEFAULT_BASE_URL, model: 'm', apiKey: 'FREE_K', paidKey: 'PAID_K' }
+
+test('llmConfig : clé gratuite d’abord, payante en paidKey', () => {
+  assert.deepEqual(llmConfig({ GEMINI_FREE_API_KEY: 'f', GEMINI_API_KEY: 'g' }),
+    { baseUrl: DEFAULT_BASE_URL, model: DEFAULT_MODEL, apiKey: 'f', paidKey: 'g' })
+  assert.deepEqual(llmConfig({ GEMINI_FREE_API_KEY: 'f' }), { baseUrl: DEFAULT_BASE_URL, model: DEFAULT_MODEL, apiKey: 'f' })
+})
+
+test('llmConfig : hors Gemini ou clé dédiée, jamais de clé gratuite ni de paidKey', () => {
+  const env = { GEMINI_FREE_API_KEY: 'f', GEMINI_API_KEY: 'g', OPENROUTER_API_KEY: 'o' }
+  for (const extra of [{ ARTICLES_BASE_URL: 'https://openrouter.ai/api/v1' }, { ARTICLES_BASE_URL: 'https://tiers.example/v1' }, { ARTICLES_API_KEY: 'a' }]) {
+    const c = llmConfig({ ...env, ...extra })
+    assert.ok(!('paidKey' in c) && c.apiKey !== 'f', JSON.stringify(extra))
+  }
+})
+
+test('chat : gratuite 429 → un essai payant, même requête, key: paid', async () => {
+  resetFreeKeyState()
+  const calls = []
+  const r = await chat({ ...two, fetchImpl: byKey({ FREE_K: 429, PAID_K: OK }, calls) })
+  assert.deepEqual(r, { text: 'ok', model: 'm', key: 'paid' })
+  assert.deepEqual(calls.map((c) => c.auth), ['Bearer FREE_K', 'Bearer PAID_K'])
+  assert.equal(calls[0].body, calls[1].body)
+  assert.equal(calls[0].url, calls[1].url)
+})
+
+test('chat : gratuite refusée (401, 403, API_KEY_INVALID) → payante', async () => {
+  for (const refus of [401, 403, { status: 400, raw: 'API_KEY_INVALID' }]) {
+    resetFreeKeyState()
+    const r = await chat({ ...two, fetchImpl: byKey({ FREE_K: refus, PAID_K: OK }) })
+    assert.equal(r.key, 'paid', JSON.stringify(refus))
+  }
+})
+
+test('chat : après un refus, les appels suivants vont droit à la payante', async () => {
+  resetFreeKeyState()
+  const calls = []
+  const fetchImpl = byKey({ FREE_K: 429, PAID_K: OK }, calls)
+  await chat({ ...two, fetchImpl })
+  calls.length = 0
+  const r = await chat({ ...two, fetchImpl })
+  assert.equal(r.key, 'paid')
+  assert.deepEqual(calls.map((c) => c.auth), ['Bearer PAID_K'])
+})
+
+test('chat : gratuite OK → key: free, un seul appel', async () => {
+  resetFreeKeyState()
+  const calls = []
+  const r = await chat({ ...two, fetchImpl: byKey({ FREE_K: OK, PAID_K: 500 }, calls) })
+  assert.deepEqual(r, { text: 'ok', model: 'm', key: 'free' })
+  assert.equal(calls.length, 1)
+})
+
+test('chat : gratuite 429 puis payante 429 → erreur status 429, sans aucune clé dans le message', async () => {
+  resetFreeKeyState()
+  await assert.rejects(chat({ ...two, fetchImpl: byKey({ FREE_K: 403, PAID_K: 429 }) }),
+    (e) => e.status === 429 && !/FREE_K|PAID_K/.test(e.message))
+})
+
+test('chat : réponse vide sur la gratuite → empty, pas d’essai payant', async () => {
+  resetFreeKeyState()
+  const calls = []
+  await assert.rejects(chat({ ...two, fetchImpl: byKey({ FREE_K: { choices: [{ message: { content: ' ' } }] }, PAID_K: OK }, calls) }), (e) => e.empty === true)
+  assert.equal(calls.length, 1)
+})
+
+test('chat : gratuite 500 (panne du service, pas de la clé) → pas d’essai payant', async () => {
+  resetFreeKeyState()
+  const calls = []
+  await assert.rejects(chat({ ...two, fetchImpl: byKey({ FREE_K: 500, PAID_K: OK }, calls) }), (e) => e.status === 500)
+  assert.equal(calls.length, 1)
+  // … et la gratuite reste essayée au prochain appel.
+  const r = await chat({ ...two, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }) })
+  assert.equal(r.key, 'free')
+})
+
+test('chatResilient : gratuite 429 + payante 429 → repli OpenRouter', async () => {
+  resetFreeKeyState()
+  const calls = []
+  const r = await chatResilient({
+    messages, env: { GEMINI_FREE_API_KEY: 'FREE_K', GEMINI_API_KEY: 'PAID_K', OPENROUTER_API_KEY: 'OR_K' },
+    fetchImpl: byKey({ FREE_K: 429, PAID_K: 429, OR_K: OK }, calls),
+  })
+  assert.equal(r.fellBack, true)
+  assert.equal(r.primaryError.status, 429)
+  assert.deepEqual(calls.map((c) => c.auth), ['Bearer FREE_K', 'Bearer PAID_K', 'Bearer OR_K'])
 })

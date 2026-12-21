@@ -30,18 +30,49 @@ function providerOf(baseUrl) {
   return null
 }
 
+//
+// DEUX clés Gemini (21 déc. 2026) : GEMINI_FREE_API_KEY vient d'un projet
+// Google SANS facturation (offre gratuite, même modèle), GEMINI_API_KEY du
+// projet payant. La gratuite est essayée d'abord ; `paidKey` n'existe que
+// lorsque les deux sont là, et `chat` s'en sert si la gratuite est refusée.
+// Le piège : quota gratuit épuisé, rien ne casse — la facture remonte.
 export function llmConfig(env = process.env) {
   const baseUrl = env.ARTICLES_BASE_URL || DEFAULT_BASE_URL
   const provider = providerOf(baseUrl)
+  const gemini = provider === 'gemini' && !env.ARTICLES_API_KEY
+  const free = gemini ? env.GEMINI_FREE_API_KEY : ''
   const providerKey = provider === 'openrouter' ? env.OPENROUTER_API_KEY : provider === 'gemini' ? env.GEMINI_API_KEY : ''
   return {
     baseUrl,
     model: env.ARTICLES_MODEL || DEFAULT_MODEL,
-    apiKey: env.ARTICLES_API_KEY || providerKey || '',
+    apiKey: env.ARTICLES_API_KEY || free || providerKey || '',
+    ...(free && providerKey ? { paidKey: providerKey } : {}),
   }
 }
 
-export async function chat({
+// La clé gratuite a été refusée dans ce processus (quota du jour atteint, clé
+// révoquée) : les appels suivants vont droit à la payante, sans aller-retour
+// perdu. Un processus = un passage ; le suivant réessaie la gratuite.
+let freeRefused = false
+export const resetFreeKeyState = () => { freeRefused = false }
+
+export async function chat({ paidKey, ...opts }) {
+  if (!paidKey) return chatOnce(opts)
+  if (!freeRefused) {
+    try {
+      return { ...(await chatOnce(opts)), key: 'free' }
+    } catch (e) {
+      // Seul un refus de la CLÉ change de clé : une panne ou une réponse vide
+      // seraient les mêmes sur la payante (même modèle, mêmes filtres).
+      if (!(e?.status === 429 || isKeyRefused(e))) throw e
+      freeRefused = true
+      console.warn(`gemini : clé gratuite refusée (HTTP ${e.status}) → clé payante`)
+    }
+  }
+  return { ...(await chatOnce({ ...opts, apiKey: paidKey })), key: 'paid' }
+}
+
+async function chatOnce({
   messages, baseUrl, model, apiKey, fetchImpl = fetch, timeoutMs = LLM_TIMEOUT_MS, temperature = 0.4,
 }) {
   if (!apiKey) throw new Error('clé API absente (GEMINI_API_KEY ou OPENROUTER_API_KEY selon ARTICLES_BASE_URL, ARTICLES_API_KEY pour tout autre point d’accès)')
