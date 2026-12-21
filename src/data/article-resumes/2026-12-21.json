@@ -3135,15 +3135,16 @@
     "lastCallAt": "2026-12-21T19:44:54.620Z"
   },
   "https://asbarez.am/archives/514836": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514836",
     "lang": "hy",
     "source": "asbarez",
     "title": "Առաջնորդ Գեղամ Արք. Խաչերեան Նախագահեց Ազգային Վարժարաններու Խնամակալ Մարմինի Կազմակերպած Տօնական Ճաշկերոյթին",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21113315/1221BOARD-OF-REGENTS-1.jpg",
     "rubric": "armenie",
-    "date": "2026-12-21T19:42:57.000Z",
-    "checkedAt": "2026-12-21T20:41:18.113Z",
-    "stub": true
+    "date": "2026-12-21T23:06:44.000Z",
+    "checkedAt": "2026-12-21T23:31:13.973Z"
   },
   "https://asbarez.am/archives/514851": {
     "attempts": 1,
@@ -3217,7 +3218,7 @@
     "checkedAt": "2026-12-21T22:31:14.298Z"
   },
   "https://asbarez.am/archives/514898": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/514898",
     "lang": "hy",
@@ -3226,7 +3227,51 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21141629/1221isra.jpg",
     "rubric": "politique",
     "date": "2026-12-21T22:17:31.000Z",
-    "checkedAt": "2026-12-21T22:31:14.298Z"
+    "checkedAt": "2026-12-21T23:31:13.973Z"
+  },
+  "https://asbarez.am/archives/514910": {
+    "url": "https://asbarez.am/archives/514910",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Ռուսիոյ Արտաքին Հետախուզական Ծառայութեան Ղեկավարին Համաձայն՝ Արեւմուտքը Կ՛ուզէ Հայաստանը Վերածել Ուքրանիոյ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21144815/1222Sergey.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-21T22:48:33.000Z",
+    "checkedAt": "2026-12-21T23:31:13.973Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514914": {
+    "url": "https://asbarez.am/archives/514914",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "«Հայաստան» Դաշինք. «Քոչարեանի Առողջական Վիճակը Անհամատեղելի Է Կալանքի Հետ»",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21145034/1222Robert-2.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-21T22:51:44.000Z",
+    "checkedAt": "2026-12-21T23:31:13.973Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514919": {
+    "url": "https://asbarez.am/archives/514919",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Ըստ Պաքուի՝ «Զանգեզուրի միջանցք»ին Կապուած Երկաթուղիները Շահագործման Պիտի Յանձնուին Մինչեւ 2030",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21145658/1222ZANK.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-21T23:04:47.000Z",
+    "checkedAt": "2026-12-21T23:31:13.973Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514923": {
+    "url": "https://asbarez.am/archives/514923",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Իրանի Դեսպանին Հետ Քննարկուեցան Ճանապարհաշինութեան, Ուժանիւթի Եւ Երթեւեկի Վերաբերող Հարցեր",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21145813/1222Tavit.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-21T22:58:39.000Z",
+    "checkedAt": "2026-12-21T23:31:13.973Z",
+    "stub": true
   },
   "https://asbarez.com/293637-2/": {
     "attempts": 1,
@@ -3334,6 +3379,22 @@
     "checkedAt": "2026-12-21T22:31:14.298Z",
     "hash": "70e05b9a95e8",
     "lastCallAt": "2026-12-21T22:31:14.298Z"
+  },
+  "https://asbarez.com/rise-in-multidimensional-poverty-in-armenia-overshadows-government-claims-of-declining-trends/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The proportion of Armenians living in multidimensional poverty increased from 13.2 percent in 2024 to 16.5 percent in 2025, despite a decline in the traditional poverty rate from 21.7 to 17.3 percent. The Statistical Committee reported that 27.7 percent of the population lacked access to centralized water supply last year, up from 23.4 percent in 2024. The official poverty rate in Yerevan stands at 14.6 percent, compared to 42.4 percent in the Shirak province. The government reported 7.2 percent economic growth in 2025."
+    },
+    "url": "https://asbarez.com/rise-in-multidimensional-poverty-in-armenia-overshadows-government-claims-of-declining-trends/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Rise in ‘Multidimensional’ Poverty in Armenia Overshadows Government Claims of Declining Trends",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/21133752/PovertyinArmenia.jpg",
+    "rubric": "politique",
+    "date": "2026-12-21T21:39:08.000Z",
+    "checkedAt": "2026-12-21T23:31:13.973Z",
+    "hash": "5833005c0c4d",
+    "lastCallAt": "2026-12-21T23:31:13.973Z"
   },
   "https://asbarez.com/rise-multidimensional-poverty-in-armenia-overshadows-government-claims-of-declining-trends/": {
     "attempts": 1,
@@ -7291,7 +7352,7 @@
     "stub": true
   },
   "https://news.am/hy/news/1082772": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1082772",
     "lang": "hy",
@@ -7300,9 +7361,9 @@
     "image": "https://news.am/storage/media/26/12/21/O73TNzGOUxrMAzDP.webp",
     "rubric": "culture",
     "date": "2026-12-21T20:56:00.000Z",
-    "checkedAt": "2026-12-21T22:31:14.298Z",
+    "checkedAt": "2026-12-21T23:31:13.973Z",
     "hash": "5a4b2c482223",
-    "lastCallAt": "2026-12-21T22:31:14.298Z"
+    "lastCallAt": "2026-12-21T23:31:13.973Z"
   },
   "https://news.am/hy/news/1082773": {
     "attempts": 1,
@@ -9630,7 +9691,7 @@
     "lastCallAt": "2026-12-21T21:31:12.476Z"
   },
   "https://sport.news.am/arm/news/171068/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171068/",
     "lang": "hy",
@@ -9639,9 +9700,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171068.jpg",
     "rubric": "sports",
     "date": "2026-12-21T21:59:00.000Z",
-    "checkedAt": "2026-12-21T22:31:14.298Z",
+    "checkedAt": "2026-12-21T23:31:13.973Z",
     "hash": "e77bffc9496c",
-    "lastCallAt": "2026-12-21T22:31:14.298Z"
+    "lastCallAt": "2026-12-21T23:31:13.973Z"
   },
   "https://sport.news.am/eng/news/171039/": {
     "attempts": 1,
