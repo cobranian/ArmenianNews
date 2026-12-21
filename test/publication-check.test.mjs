@@ -404,7 +404,7 @@ const vivant = { primary: { label: 'Gemini', model: 'g', ok: true }, fallbacks: 
 
 test('clé gratuite qui répond : ligne ok', () => {
   const row = checkModels({ ...vivant, free: { ok: true } }).find((r) => r.key === 'llm-free')
-  assert.deepEqual(row, { key: 'llm-free', level: 'ok', text: 'Gemini gratuit répond — le texte ne coûte rien' })
+  assert.deepEqual(row, { key: 'llm-free', level: 'ok', text: 'Gemini gratuit répond — la part payante se lit au log : « gemini : N appels gratuits, M payants »' })
 })
 
 test('clé gratuite en 429 : à faire, la clé payante paie', () => {
@@ -427,4 +427,10 @@ test('clé gratuite refusée (401/403) : à faire, vérifier GEMINI_FREE_API_KEY
 test('sans clé gratuite : aucune ligne de plus', () => {
   assert.deepEqual(checkModels({ ...vivant, free: undefined }), checkModels(vivant))
   assert.ok(!checkModels(vivant).some((r) => r.key.startsWith('llm-free')))
+})
+
+test('clé gratuite injoignable (délai, sans statut) : info, sans annoncer un repli payant qui n’a pas lieu', () => {
+  const row = checkModels({ ...vivant, free: { ok: false, explain: 'Gemini gratuit : injoignable (délai dépassé)' } }).find((r) => r.key.startsWith('llm-free'))
+  assert.equal(row.level, 'info')
+  assert.doesNotMatch(row.text, /clé payante/)
 })

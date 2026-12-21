@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import {
   chat, chatDraft, chatResilient, isUnavailable, isKeyRefused, explain, llmConfig, DEFAULT_BASE_URL, DEFAULT_MODEL,
-  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState,
+  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState, geminiKeyCounts,
 } from '../scripts/lib/culture-llm.mjs'
 
 const fake = (status, body, seen = {}) => async (url, init) => {
@@ -362,4 +362,60 @@ test('tout workflow de texte qui porte GEMINI_API_KEY porte aussi GEMINI_FREE_AP
     seen += paid
   }
   assert.ok(seen >= 8, 'les workflows de texte ont disparu ?')
+})
+
+// --- Relecture du 21 déc. 2026 : trois défauts corrigés.
+test('chat : un 429 gratuit n’écarte la clé gratuite que 60 s (quota à la minute)', async () => {
+  resetFreeKeyState()
+  let t = 1_000_000
+  const now = () => t
+  const calls = []
+  await chat({ ...two, now, fetchImpl: byKey({ FREE_K: 429, PAID_K: OK }) })
+  t += 59_000
+  assert.equal((await chat({ ...two, now, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }, calls) })).key, 'paid')
+  t += 2_000
+  assert.equal((await chat({ ...two, now, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }, calls) })).key, 'free')
+})
+
+test('chat : une clé gratuite refusée (401) reste écartée tout le processus', async () => {
+  resetFreeKeyState()
+  let t = 0
+  const now = () => t
+  await chat({ ...two, now, fetchImpl: byKey({ FREE_K: 401, PAID_K: OK }) })
+  t += 3_600_000
+  const calls = []
+  assert.equal((await chat({ ...two, now, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }, calls) })).key, 'paid')
+  assert.equal(calls.length, 1)
+})
+
+// Google peut refuser un projet sans facturation par un 400 qui n'est pas
+// « clé invalide » (FAILED_PRECONDITION, région). La payante tranche.
+test('chat : gratuite 400 et payante OK → payante, et la gratuite est écartée', async () => {
+  resetFreeKeyState()
+  const calls = []
+  const fetchImpl = byKey({ FREE_K: { status: 400, raw: 'FAILED_PRECONDITION' }, PAID_K: OK }, calls)
+  assert.equal((await chat({ ...two, fetchImpl })).key, 'paid')
+  calls.length = 0
+  await chat({ ...two, fetchImpl })
+  assert.deepEqual(calls.map((c) => c.auth), ['Bearer PAID_K'])
+})
+
+test('chat : gratuite 400 et payante 400 (requête fautive) → erreur 400, la gratuite reste essayée', async () => {
+  resetFreeKeyState()
+  await assert.rejects(chat({ ...two, fetchImpl: byKey({ FREE_K: 400, PAID_K: 400 }) }), (e) => e.status === 400)
+  assert.equal((await chat({ ...two, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }) })).key, 'free')
+})
+
+test('llmConfig : une clé collée avec un saut de ligne est nettoyée', () => {
+  const c = llmConfig({ GEMINI_FREE_API_KEY: ' f\n', GEMINI_API_KEY: 'g\r\n' })
+  assert.equal(c.apiKey, 'f')
+  assert.equal(c.paidKey, 'g')
+})
+
+test('geminiKeyCounts : compte les appels servis par chaque clé', async () => {
+  resetFreeKeyState()
+  await chat({ ...two, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }) })
+  await chat({ ...two, fetchImpl: byKey({ FREE_K: 429, PAID_K: OK }) })
+  await chat({ ...two, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }) })
+  assert.deepEqual(geminiKeyCounts(), { free: 1, paid: 2 })
 })

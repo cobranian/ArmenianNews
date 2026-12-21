@@ -40,8 +40,10 @@ export function llmConfig(env = process.env) {
   const baseUrl = env.ARTICLES_BASE_URL || DEFAULT_BASE_URL
   const provider = providerOf(baseUrl)
   const gemini = provider === 'gemini' && !env.ARTICLES_API_KEY
-  const free = gemini ? env.GEMINI_FREE_API_KEY : ''
-  const providerKey = provider === 'openrouter' ? env.OPENROUTER_API_KEY : provider === 'gemini' ? env.GEMINI_API_KEY : ''
+  // trim : un secret collé avec un saut de ligne fait lever fetch (en-tête
+  // invalide) AVANT tout appel — la clé gratuite aurait coupé tout le texte.
+  const free = gemini ? (env.GEMINI_FREE_API_KEY ?? '').trim() : ''
+  const providerKey = (provider === 'openrouter' ? env.OPENROUTER_API_KEY : provider === 'gemini' ? env.GEMINI_API_KEY : '')?.trim()
   return {
     baseUrl,
     model: env.ARTICLES_MODEL || DEFAULT_MODEL,
@@ -50,26 +52,49 @@ export function llmConfig(env = process.env) {
   }
 }
 
-// La clé gratuite a été refusée dans ce processus (quota du jour atteint, clé
-// révoquée) : les appels suivants vont droit à la payante, sans aller-retour
-// perdu. Un processus = un passage ; le suivant réessaie la gratuite.
-let freeRefused = false
-export const resetFreeKeyState = () => { freeRefused = false }
+// La clé gratuite écartée, et jusqu'à quand. Un 429 peut n'être qu'un quota
+// À LA MINUTE : 60 s, puis on la réessaie — l'écarter pour tout le passage
+// ferait payer un scrape entier pour une rafale. Une clé REFUSÉE (401, 403, ou
+// tout 4xx que la payante, elle, n'a pas rendu) l'est pour le processus.
+export const FREE_COOLDOWN_MS = 60_000
+let freeOffUntil = 0
+const counts = { free: 0, paid: 0 }
+let warned = false
+export const resetFreeKeyState = () => { freeOffUntil = 0; counts.free = 0; counts.paid = 0; warned = false }
+export const geminiKeyCounts = () => ({ ...counts })
+// La part payante, une ligne par processus : c'est elle qu'on lit au log pour
+// savoir si le quota gratuit tient (gh run view <id> --log | grep "gemini :").
+process.on('exit', () => {
+  if (counts.free + counts.paid) console.warn(`gemini : ${counts.free} appels gratuits, ${counts.paid} payants`)
+})
 
-export async function chat({ paidKey, ...opts }) {
+export async function chat({ paidKey, now = Date.now, ...opts }) {
   if (!paidKey) return chatOnce(opts)
-  if (!freeRefused) {
+  let refusal = null
+  if (now() >= freeOffUntil) {
     try {
-      return { ...(await chatOnce(opts)), key: 'free' }
+      const r = await chatOnce(opts)
+      counts.free++
+      return { ...r, key: 'free' }
     } catch (e) {
-      // Seul un refus de la CLÉ change de clé : une panne ou une réponse vide
-      // seraient les mêmes sur la payante (même modèle, mêmes filtres).
-      if (!(e?.status === 429 || isKeyRefused(e))) throw e
-      freeRefused = true
-      console.warn(`gemini : clé gratuite refusée (HTTP ${e.status}) → clé payante`)
+      // Seul un 4xx change de clé : une panne (5xx, délai) ou une réponse vide
+      // seraient les mêmes sur la payante (même modèle, mêmes filtres). Un 400
+      // en fait partie : Google refuse parfois ainsi un projet sans
+      // facturation (FAILED_PRECONDITION) — c'est la payante qui tranche.
+      if (!(e?.status >= 400 && e.status < 500)) throw e
+      refusal = e
+      if (e.status === 429) freeOffUntil = now() + FREE_COOLDOWN_MS
+      else if (isKeyRefused(e)) freeOffUntil = Infinity
+      if (!warned) console.warn(`gemini : clé gratuite refusée (HTTP ${e.status}) → clé payante`)
+      warned = true
     }
   }
-  return { ...(await chatOnce({ ...opts, apiKey: paidKey })), key: 'paid' }
+  const r = await chatOnce({ ...opts, apiKey: paidKey })
+  // La payante répond là où la gratuite rendait un 4xx : la requête était
+  // bonne, c'est la clé gratuite qui est refusée.
+  if (refusal && refusal.status !== 429) freeOffUntil = Infinity
+  counts.paid++
+  return { ...r, key: 'paid' }
 }
 
 async function chatOnce({

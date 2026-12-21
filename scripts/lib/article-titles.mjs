@@ -113,7 +113,7 @@ export async function translateTitles({
     return next
   }
   if (!config.apiKey) {
-    log.warn(`  ✗ titre: GEMINI_API_KEY absente — ${todo.length} titres non traduits`)
+    log.warn(`  ✗ titre: clé Gemini absente — ${todo.length} titres non traduits`)
     return next
   }
   const start = Date.now()

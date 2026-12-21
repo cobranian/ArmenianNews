@@ -47,7 +47,11 @@ const days = (a, b) => Math.floor((a - b) / 86_400_000)
 export function checkModels({ primary, fallbacks, free }) {
   const out = []
   const anyFallback = fallbacks.some((f) => f.ok)
-  if (free?.ok) out.push({ key: 'llm-free', level: 'ok', text: 'Gemini gratuit répond — le texte ne coûte rien' })
+  // La sonde ne voit qu'un instant : un quota épuisé entre deux passages lui
+  // échappe, d'où le renvoi au compte que chaque run écrit à son log.
+  if (free?.ok) out.push({ key: 'llm-free', level: 'ok', text: 'Gemini gratuit répond — la part payante se lit au log : « gemini : N appels gratuits, M payants »' })
+  // Sans statut (délai, réseau) : aucun changement de clé n'a lieu, panne passagère.
+  else if (free && !free.status) out.push({ key: 'llm-free-ko', level: 'info', text: `${free.explain} — passager, le texte attend` })
   else if (free)
     out.push({
       key: `llm-free-${free.status ?? 'ko'}`,
