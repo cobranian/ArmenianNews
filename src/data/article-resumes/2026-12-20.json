@@ -753,9 +753,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6673.jpeg",
     "rubric": "monde",
     "date": "2026-12-20T10:24:12.000Z",
-    "checkedAt": "2026-12-21T04:33:24.312Z",
+    "checkedAt": "2026-12-21T05:34:27.992Z",
     "hash": "33182b361427",
-    "lastCallAt": "2026-12-21T04:33:24.312Z"
+    "lastCallAt": "2026-12-21T05:34:27.992Z"
   },
   "https://hy.armradio.am/archives/778053": {
     "attempts": 2,
@@ -1103,7 +1103,7 @@
     "lastCallAt": "2026-12-20T23:30:58.709Z"
   },
   "https://med.news.am/hy/news/43423": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43423",
     "lang": "hy",
@@ -1112,9 +1112,9 @@
     "image": "https://med.news.am/static/news/b/2021/10/29950.jpg",
     "rubric": "societe",
     "date": "2026-12-20T10:51:00.000Z",
-    "checkedAt": "2026-12-21T04:33:24.312Z",
+    "checkedAt": "2026-12-21T05:34:27.992Z",
     "hash": "8b0e98a40b56",
-    "lastCallAt": "2026-12-21T04:33:24.312Z"
+    "lastCallAt": "2026-12-21T05:34:27.992Z"
   },
   "https://med.news.am/hy/news/43424": {
     "attempts": 1,
@@ -1751,6 +1751,22 @@
     "checkedAt": "2026-12-20T17:33:57.325Z",
     "hash": "e1e926a87fae",
     "lastCallAt": "2026-12-20T17:33:57.325Z"
+  },
+  "https://news.am/en/news/1082546": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Lawyer Tatevik Soghoyan stated that what is happening to former President Robert Kocharyan is direct intentional torture. She published a chronology of applications to the Penitentiary Medical Center starting November 10, 2026, noting a life-threatening risk was known by December 4. Robert Kocharyan remains in the intensive care unit of Yerevan's Erebouni Medical Center with a severe health condition."
+    },
+    "url": "https://news.am/en/news/1082546",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Lawyer: What is happening to Armenia ex-President Robert Kocharyan is direct intentional torture",
+    "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T19:01:00.000Z",
+    "checkedAt": "2026-12-21T05:34:27.992Z",
+    "hash": "f7ffe1315bd2",
+    "lastCallAt": "2026-12-21T05:34:27.992Z"
   },
   "https://news.am/hy/news/1082428": {
     "attempts": 2,
