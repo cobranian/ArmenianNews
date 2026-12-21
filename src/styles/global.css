@@ -6410,10 +6410,15 @@ a.vcard:hover {
     border-radius: 10px;
     transition: opacity 0.15s ease;
   }
-  .mbar-player--strip {
+  .mbar-player--strip,
+  .mbar-player--band {
     left: 8px;
     width: auto;
     height: 80px;
+  }
+  /* SoundCloud : à 100 px, pochette, titre et onde tiennent dans le bandeau */
+  .mbar-player--band {
+    height: 100px;
   }
   body:has(.nav__links.is-open) .mbar-player {
     opacity: 0;

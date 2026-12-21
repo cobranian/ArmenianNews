@@ -66,8 +66,10 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     const m = e.data
     if (!m || m.type !== 'mbar-state') return
     if (typeof m.pos === 'number' && m.pos >= 0) pos = m.pos
-    // Spotify est un bandeau : sur téléphone sa boîte est large et basse (global.css)
+    // Spotify et SoundCloud sont des bandeaux : sur téléphone leur boîte est
+    // large et basse (global.css), 80 px pour l'un, 100 px pour l'autre
     iframe.parentNode?.classList.toggle('mbar-player--strip', m.shape === 'strip')
+    iframe.parentNode?.classList.toggle('mbar-player--band', m.shape === 'band')
     const patch = {}
     if (Number.isInteger(m.i) && m.i !== state.i && state.songs[m.i]) patch.i = m.i
     const playing = m.playing === true
