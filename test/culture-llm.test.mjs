@@ -346,3 +346,20 @@ test('chatResilient : gratuite 429 + payante 429 → repli OpenRouter', async ()
   assert.equal(r.primaryError.status, 429)
   assert.deepEqual(calls.map((c) => c.auth), ['Bearer FREE_K', 'Bearer PAID_K', 'Bearer OR_K'])
 })
+
+// Un workflow qui porterait la clé payante sans la gratuite paierait tout,
+// en silence. video.yml (voix, TTS) reste sur la seule clé payante.
+test('tout workflow de texte qui porte GEMINI_API_KEY porte aussi GEMINI_FREE_API_KEY', async () => {
+  const { readdir } = await import('node:fs/promises')
+  const dir = new URL('../.github/workflows/', import.meta.url)
+  const files = (await readdir(dir)).filter((f) => f.endsWith('.yml') && f !== 'video.yml')
+  let seen = 0
+  for (const f of files) {
+    const yml = await readFile(new URL(f, dir), 'utf8')
+    const paid = yml.split('GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}').length - 1
+    const free = yml.split('GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}').length - 1
+    assert.equal(free, paid, f)
+    seen += paid
+  }
+  assert.ok(seen >= 8, 'les workflows de texte ont disparu ?')
+})
