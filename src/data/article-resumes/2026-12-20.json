@@ -753,9 +753,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6673.jpeg",
     "rubric": "monde",
     "date": "2026-12-20T10:24:12.000Z",
-    "checkedAt": "2026-12-21T05:34:27.992Z",
+    "checkedAt": "2026-12-21T06:33:10.223Z",
     "hash": "33182b361427",
-    "lastCallAt": "2026-12-21T05:34:27.992Z"
+    "lastCallAt": "2026-12-21T06:33:10.223Z"
   },
   "https://hy.armradio.am/archives/778053": {
     "attempts": 2,
@@ -1112,9 +1112,9 @@
     "image": "https://med.news.am/static/news/b/2021/10/29950.jpg",
     "rubric": "societe",
     "date": "2026-12-20T10:51:00.000Z",
-    "checkedAt": "2026-12-21T05:34:27.992Z",
+    "checkedAt": "2026-12-21T06:33:10.223Z",
     "hash": "8b0e98a40b56",
-    "lastCallAt": "2026-12-21T05:34:27.992Z"
+    "lastCallAt": "2026-12-21T06:33:10.223Z"
   },
   "https://med.news.am/hy/news/43424": {
     "attempts": 1,
@@ -1767,6 +1767,48 @@
     "checkedAt": "2026-12-21T05:34:27.992Z",
     "hash": "f7ffe1315bd2",
     "lastCallAt": "2026-12-21T05:34:27.992Z"
+  },
+  "https://news.am/en/news/1082548": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/en/news/1082548",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Opposition MP Levon Kocharyan on health condition of his father, Armenia 2nd President Robert Kocharyan: What is happening is torture",
+    "image": "https://i.ytimg.com/vi/U13hEZJcicc/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-20T19:59:00.000Z",
+    "checkedAt": "2026-12-21T06:33:10.223Z",
+    "hash": "00aa92d27a64",
+    "lastCallAt": "2026-12-21T06:33:10.223Z"
+  },
+  "https://news.am/en/news/1082549": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/en/news/1082549",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Head of opposition \"Armenia\" parliamentary faction: Doctors trying to stabilize former President Robert Kocharyan’s health condition",
+    "image": "https://i.ytimg.com/vi/RIyOzJKWGfs/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-20T20:10:00.000Z",
+    "checkedAt": "2026-12-21T06:33:10.223Z",
+    "hash": "a9b6590bd505",
+    "lastCallAt": "2026-12-21T06:33:10.223Z"
+  },
+  "https://news.am/en/news/1082551": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/en/news/1082551",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Russia's Putin to hold informal meeting with CIS leaders on Monday, EAEU summit to be held Tuesday",
+    "image": "https://news.am/storage/media/26/11/18/wMSweIcDAc6IkSIF.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T21:23:00.000Z",
+    "checkedAt": "2026-12-21T06:33:10.223Z",
+    "hash": "19f34de8aea4",
+    "lastCallAt": "2026-12-21T06:33:10.223Z"
   },
   "https://news.am/hy/news/1082428": {
     "attempts": 2,
@@ -4034,6 +4076,20 @@
     "checkedAt": "2026-12-20T20:09:20.286Z",
     "hash": "1ea246f7087b",
     "lastCallAt": "2026-12-20T20:09:20.286Z"
+  },
+  "https://news.am/ru/news/1082550": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1082550",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Совет по защите Царукяна и политзаключенных призывает изменить меру пресечения в отношении Роберта Кочаряна",
+    "image": "https://news.am/storage/media/26/12/21/36edtlR2LZfpvLqs.webp",
+    "rubric": "politique",
+    "date": "2026-12-20T20:15:08.000Z",
+    "checkedAt": "2026-12-21T06:33:10.223Z",
+    "hash": "279178b194c3",
+    "lastCallAt": "2026-12-21T06:33:10.223Z"
   },
   "https://news.am/ru/news/1082551": {
     "attempts": 1,
