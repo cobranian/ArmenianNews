@@ -325,14 +325,32 @@ test('chat : réponse vide sur la gratuite → empty, pas d’essai payant', asy
   assert.equal(calls.length, 1)
 })
 
-test('chat : gratuite 500 (panne du service, pas de la clé) → pas d’essai payant', async () => {
+// Mesuré le 21 déc. 2026 : la clé gratuite rend 503 « high demand » sur
+// Gemini 3.8 Flash à CHAQUE essai (12 sur 12) pendant que la payante répond.
+// L'offre gratuite passe après les clients payants : un 5xx gratuit n'est pas
+// une panne du service.
+test('chat : gratuite 503 → payante, et la gratuite est écartée 60 s', async () => {
+  resetFreeKeyState()
+  let t = 0
+  const now = () => t
+  const calls = []
+  const fetchImpl = byKey({ FREE_K: 503, PAID_K: OK }, calls)
+  assert.equal((await chat({ ...two, now, fetchImpl })).key, 'paid')
+  assert.equal((await chat({ ...two, now, fetchImpl })).key, 'paid')
+  assert.deepEqual(calls.map((c) => c.auth), ['Bearer FREE_K', 'Bearer PAID_K', 'Bearer PAID_K'])
+  t += 61_000
+  assert.equal((await chat({ ...two, now, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }) })).key, 'free')
+})
+
+test('chat : gratuite hors délai (sans statut) → pas d’essai payant, le budget de l’appelant n’est pas doublé', async () => {
   resetFreeKeyState()
   const calls = []
-  await assert.rejects(chat({ ...two, fetchImpl: byKey({ FREE_K: 500, PAID_K: OK }, calls) }), (e) => e.status === 500)
+  const fetchImpl = async (url, init) => {
+    calls.push(init.headers.Authorization)
+    throw Object.assign(new Error('délai'), { name: 'TimeoutError' })
+  }
+  await assert.rejects(chat({ ...two, fetchImpl }), (e) => e.name === 'TimeoutError')
   assert.equal(calls.length, 1)
-  // … et la gratuite reste essayée au prochain appel.
-  const r = await chat({ ...two, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }) })
-  assert.equal(r.key, 'free')
 })
 
 test('chatResilient : gratuite 429 + payante 429 → repli OpenRouter', async () => {

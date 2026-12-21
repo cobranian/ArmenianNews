@@ -77,13 +77,16 @@ export async function chat({ paidKey, now = Date.now, ...opts }) {
       counts.free++
       return { ...r, key: 'free' }
     } catch (e) {
-      // Seul un 4xx change de clé : une panne (5xx, délai) ou une réponse vide
-      // seraient les mêmes sur la payante (même modèle, mêmes filtres). Un 400
-      // en fait partie : Google refuse parfois ainsi un projet sans
-      // facturation (FAILED_PRECONDITION) — c'est la payante qui tranche.
-      if (!(e?.status >= 400 && e.status < 500)) throw e
+      // Tout statut HTTP change de clé ; un délai ou une réponse vide, non
+      // (ils seraient les mêmes sur la payante, et le délai doublerait le
+      // budget de l'appelant). Un 400 : Google refuse parfois ainsi un projet
+      // sans facturation — c'est la payante qui tranche. Un 5xx : l'offre
+      // gratuite passe après les clients payants ; le 21 déc. 2026 elle a
+      // rendu 503 « high demand » 12 fois sur 12 pendant que la payante
+      // répondait.
+      if (typeof e?.status !== 'number') throw e
       refusal = e
-      if (e.status === 429) freeOffUntil = now() + FREE_COOLDOWN_MS
+      if (e.status === 429 || e.status >= 500) freeOffUntil = now() + FREE_COOLDOWN_MS
       else if (isKeyRefused(e)) freeOffUntil = Infinity
       if (!warned) console.warn(`gemini : clé gratuite refusée (HTTP ${e.status}) → clé payante`)
       warned = true
@@ -92,7 +95,7 @@ export async function chat({ paidKey, now = Date.now, ...opts }) {
   const r = await chatOnce({ ...opts, apiKey: paidKey })
   // La payante répond là où la gratuite rendait un 4xx : la requête était
   // bonne, c'est la clé gratuite qui est refusée.
-  if (refusal && refusal.status !== 429) freeOffUntil = Infinity
+  if (refusal && refusal.status !== 429 && refusal.status < 500) freeOffUntil = Infinity
   counts.paid++
   return { ...r, key: 'paid' }
 }
