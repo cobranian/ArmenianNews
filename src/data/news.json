@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:23:59.027Z",
+  "generatedAt": "2026-12-21T11:23:55.758Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-15T12:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-15T12:24:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -338,11 +338,11 @@
           "rubric": "culture"
         },
         {
-          "title": "SunChild : le cinéma au service de la biodiversité en marge de la COP17",
-          "url": "https://courrier.am/sunchild-le-cinema-au-service-de-la-biodiversite-en-marge-de-la-cop17",
+          "title": "Cinq films français pour changer notre regard sur la biodiversité",
+          "url": "https://courrier.am/cinq-films-francais-pour-changer-notre-regard-sur-la-biodiversite",
           "date": "2026-10-29T06:19:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image1_1.jpg.avif?itok=VN86Ode8",
-          "rubric": "monde"
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-10/Image2.jpg.avif?itok=9Ctx20AP",
+          "rubric": "culture"
         }
       ]
     },
@@ -548,6 +548,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Armenian Prime Minister travels to Russia for CIS and EAEU Summits",
+            "url": "https://en.armradio.am/2026/12/21/armenian-prime-minister-travels-to-russia-for-cis-and-eaeu-summits/",
+            "date": "2026-12-21T10:25:35.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2025/10/Nikol-Pashinyan-CIS-10-768x512.jpg",
+            "category": "Politics"
+          },
+          {
             "title": "Armenian PM meets with Georgian Prosecutor General",
             "url": "https://en.armradio.am/2026/12/21/armenian-pm-meets-with-georgian-prosecutor-general/",
             "date": "2026-12-21T09:52:41.000Z",
@@ -609,19 +616,19 @@
             "date": "2026-12-17T12:05:12.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2026/12/MHM0167757-768x523.jpg",
             "category": "Politics"
-          },
-          {
-            "title": "Greek President meets Armenian Ambassador Tigran Mkrtchyan as his mission in Athens ends",
-            "url": "https://en.armradio.am/2026/12/17/greek-president-meets-armenian-ambassador-tigran-mkrtchyan-as-his-mission-in-athens-ends/",
-            "date": "2026-12-17T11:14:22.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/12/972103470_1320053890294944_7972702179617232463_n-768x512.jpg",
-            "category": "Politics"
           }
         ]
       },
       {
         "categoryKey": "society",
         "articles": [
+          {
+            "title": "New Zvartnots terminal to combine Armenian architectural heritage with modern design",
+            "url": "https://en.armradio.am/2026/12/21/new-zvartnots-terminal-to-combine-armenian-architectural-heritage-with-modern-design/",
+            "date": "2026-12-21T11:02:23.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2026/12/937566942_1497318309211834_7177425773554031419_n-768x432.jpg",
+            "category": "Society"
+          },
           {
             "title": "US Chargé d’Affaires visits Firebird AI factory",
             "url": "https://en.armradio.am/2026/12/21/us-charge-daffaires-visits-firebird-ai-factory/",
@@ -683,13 +690,6 @@
             "url": "https://en.armradio.am/2026/12/11/187-growth-and-21-young-women-the-two-golden-goals-explained/",
             "date": "2026-12-11T15:13:00.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2026/10/Khachkar-Studio-768x548.jpeg",
-            "category": "Society"
-          },
-          {
-            "title": "Dilijan Included among the world’s Top 100 Sustainable Tourism Stories",
-            "url": "https://en.armradio.am/2026/12/11/dilijan-included-among-the-worlds-top-100-sustainable-tourism-stories/",
-            "date": "2026-12-11T09:13:31.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/12/DJI_20260430133853_0039_D-1536x922-1-768x461.jpg",
             "category": "Society"
           }
         ]
@@ -998,6 +998,13 @@
         "categoryKey": "sport",
         "articles": [
           {
+            "title": "Dennis Jorkaeff elected President of Football Federation of Armenia",
+            "url": "https://en.armradio.am/2026/12/21/dennis-jorkaeff-elected-president-of-football-federation-of-armenia/",
+            "date": "2026-12-21T11:15:19.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2026/12/933165753_4813693478903632_127418720086167489_n-768x512.jpg",
+            "category": "Sport"
+          },
+          {
             "title": "Armenia Football Federation holds elections for new President",
             "url": "https://en.armradio.am/2026/12/21/armenia-football-federation-holds-elections-for-new-president/",
             "date": "2026-12-21T09:57:13.000Z",
@@ -1058,13 +1065,6 @@
             "url": "https://en.armradio.am/2026/11/24/armenia-to-host-two-fiba-european-basketball-championships-in-2027-and-2028/",
             "date": "2026-11-24T09:51:24.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2026/11/921349073_1481785887237047_5051049387199771830_n-768x384.jpg",
-            "category": "Sport"
-          },
-          {
-            "title": "Gyumri’s Shirak nominates former national team player Gevorg Ghazaryan for FFA president",
-            "url": "https://en.armradio.am/2026/11/20/gyumris-shirak-nominates-former-national-team-player-gevorg-ghazaryan-for-ffa-president/",
-            "date": "2026-11-20T06:54:51.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/11/Gevorg-Ghazaryan.jpg",
             "category": "Sport"
           }
         ]
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Լեհաստանում կանխվել է Ուկրաինայի համար նախատեսված ապրանքներով պահեստը հրկիզելու փորձը",
+            "url": "https://hy.armradio.am/archives/778211",
+            "date": "2026-12-21T10:55:06.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6722-768x432.jpeg",
+            "category": "Միջազգային"
+          },
+          {
             "title": "Չինաստանում MERS-ի երեք դեպք է հաստատվել, մեկ մարդ մահացել է",
             "url": "https://hy.armradio.am/archives/778178",
             "date": "2026-12-21T08:38:35.000Z",
@@ -1435,13 +1442,6 @@
             "url": "https://hy.armradio.am/archives/778041",
             "date": "2026-12-20T10:24:12.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6673.jpeg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "ՄԱԿ-ը ժամանակավոր գլխավոր քարտուղար կունենա",
-            "url": "https://hy.armradio.am/archives/778032",
-            "date": "2026-12-20T08:51:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6671-768x512.webp",
             "category": "Կարևոր"
           }
         ]
@@ -1525,6 +1525,20 @@
         "categoryKey": "sport",
         "articles": [
           {
+            "title": "Դենիս Ջորկաեֆը՝ ՀՖՖ նախագահ",
+            "url": "https://hy.armradio.am/archives/778231",
+            "date": "2026-12-21T10:40:56.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6725.jpeg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "Գևորգ Ղազարյանը լքել է ՀՖՖ գրասենյակը",
+            "url": "https://hy.armradio.am/archives/778219",
+            "date": "2026-12-21T10:22:42.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6724.jpeg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "2026-ի «Սպորտի ոլորտում տարվա լավագույնների ընտրություն» մրցույթը՝ դեկտեմբերի 22-ին",
             "url": "https://hy.armradio.am/archives/778190",
             "date": "2026-12-21T09:04:12.000Z",
@@ -1579,20 +1593,6 @@
             "date": "2026-12-11T04:10:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/80101209_605-768x432.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Այսօր մրցահարթակ դուրս կգա Գոռ Սահակյանը",
-            "url": "https://hy.armradio.am/archives/775880",
-            "date": "2026-12-10T07:59:01.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/10/gor-e1796889522811.jpg",
-            "category": "Սպորտ"
-          },
-          {
-            "title": "Գուկեշ Դոմարաջուն առաջին հաղթանակն է տոնել 2026 թ. աշխարհի առաջնությունում",
-            "url": "https://hy.armradio.am/archives/775323",
-            "date": "2026-12-08T04:47:57.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/935784154_1834785445319276_5519778098029193636_n-768x512.jpg",
-            "category": "Կարևոր"
           }
         ]
       }
@@ -1601,6 +1601,13 @@
       {
         "categoryKey": "politics",
         "articles": [
+          {
+            "title": "Премьер-министр Армении отправился в Россию с рабочим визитом",
+            "url": "https://ru.armradio.am/2026/12/21/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%be%d1%82%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb%d1%81%d1%8f-%d0%b2/",
+            "date": "2026-12-21T10:44:21.000Z",
+            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/AlWLAFxlmgkjWNy1JDJIHtugxnf0XfDaNSsfh2zC-768x512.jpg",
+            "category": "Все новости"
+          },
           {
             "title": "Премьер-министр Армении принял генерального прокурора Грузии",
             "url": "https://ru.armradio.am/2026/12/21/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bf%d1%80%d0%b8%d0%bd%d1%8f%d0%bb-%d0%b3%d0%b5%d0%bd%d0%b5%d1%80-2/",
@@ -1662,13 +1669,6 @@
             "url": "https://ru.armradio.am/2026/12/17/%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%b4%d0%be%d1%80%d0%be%d0%b6%d0%bd%d0%b0%d1%8f-%d0%ba%d0%b0%d1%80%d1%82%d0%b0-%d0%bf%d0%be-%d0%be%d1%82%d0%ba%d1%80%d1%8b%d1%82%d0%b8%d1%8e-%d0%b0%d1%80/",
             "date": "2026-12-17T12:12:00.000Z",
             "image": "https://ru.armradio.am/wp-content/uploads/2026/12/large_armeniya_i_turtsiya_rzhd-768x414.jpg",
-            "category": "Все новости"
-          },
-          {
-            "title": "Пашинян: демаркация границы в Сюнике — необходимое условие для старта строительства TRIPP",
-            "url": "https://ru.armradio.am/2026/12/17/%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%b4%d0%b5%d0%bc%d0%b0%d1%80%d0%ba%d0%b0%d1%86%d0%b8%d1%8f-%d0%b3%d1%80%d0%b0%d0%bd%d0%b8%d1%86%d1%8b-%d0%b2-%d1%81%d1%8e%d0%bd%d0%b8%d0%ba%d0%b5/",
-            "date": "2026-12-17T11:47:00.000Z",
-            "image": "https://ru.armradio.am/wp-content/uploads/2026/11/y0oxezqobg9b13ufwqqy46w26fb1ena8-768x527.jpg",
             "category": "Все новости"
           }
         ]
@@ -2052,6 +2052,13 @@
         "categoryKey": "sport",
         "articles": [
           {
+            "title": "Денис Джоркаефф избран президентом Федерации футбола Армении",
+            "url": "https://ru.armradio.am/2026/12/21/%d0%b4%d0%b5%d0%bd%d0%b8%d1%81-%d0%b4%d0%b6%d0%be%d1%80%d0%ba%d0%b0%d0%b5%d1%84%d1%84-%d0%b8%d0%b7%d0%b1%d1%80%d0%b0%d0%bd-%d0%bf%d1%80%d0%b5%d0%b7%d0%b8%d0%b4%d0%b5%d0%bd%d1%82%d0%be%d0%bc-%d1%84/",
+            "date": "2026-12-21T11:17:09.000Z",
+            "image": "https://ru.armradio.am/wp-content/uploads/2026/12/4h8ng0g816o185xs8enjrsd152wxvfly-768x527.webp",
+            "category": "Все новости"
+          },
+          {
             "title": "На чемпионате мира по быстрым и блиц-шахматам от Армении выступят 8 участников",
             "url": "https://ru.armradio.am/2026/12/21/%d0%bd%d0%b0-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82%d0%b5-%d0%bc%d0%b8%d1%80%d0%b0-%d0%bf%d0%be-%d0%b1%d1%8b%d1%81%d1%82%d1%80%d1%8b%d0%bc-%d0%b8-%d0%b1%d0%bb%d0%b8%d1%86-%d1%88%d0%b0/",
             "date": "2026-12-21T06:57:00.000Z",
@@ -2112,13 +2119,6 @@
             "url": "https://ru.armradio.am/2026/12/01/%d1%84%d0%b8%d0%b4%d0%b5-%d0%bf%d1%80%d0%b8%d1%81%d0%b2%d0%be%d0%b8%d0%bb%d0%b0-%d1%88%d0%b0%d1%85%d0%bc%d0%b0%d1%82%d0%b8%d1%81%d1%82%d0%ba%d0%b5-%d0%bc%d0%b0%d1%80%d0%b8%d0%b0%d0%bc-%d0%bc%d0%ba/",
             "date": "2026-12-01T11:15:00.000Z",
             "image": "https://ru.armradio.am/wp-content/uploads/2026/12/ScreenShot-3967.jpg",
-            "category": "Главная"
-          },
-          {
-            "title": "Паралимпийцы Армении завоевали золотую и серебряную медали на чемпионате мира по тяжелой атлетике",
-            "url": "https://ru.armradio.am/2026/11/30/%d0%bf%d0%b0%d1%80%d0%b0%d0%bb%d0%b8%d0%bc%d0%bf%d0%b8%d0%b9%d1%86%d1%8b-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b7%d0%b0%d0%b2%d0%be%d0%b5%d0%b2%d0%b0%d0%bb%d0%b8-%d0%b7%d0%be%d0%bb%d0%be/",
-            "date": "2026-11-30T09:51:00.000Z",
-            "image": "https://ru.armradio.am/wp-content/uploads/2026/11/C4MhJT7zMpdr3QbVNcTOcWEVdvIy6JgBe2Ud6C2n.jpg",
             "category": "Главная"
           }
         ]
@@ -3147,6 +3147,20 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Denis Djorkaeff élu président de la Fédération arménienne de football",
+          "url": "https://armenieinfo.tv/denis-djorkaeff-elu-president-de-la-federation-armenienne-de-football/",
+          "date": "2026-12-21T10:33:19.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visual-djorkaeff-president-fff-1.jpg",
+          "rubric": "sports"
+        },
+        {
+          "title": "Le ministre de l’Économie arménien moqué pour une offre d’emploi à 775 $ par mois",
+          "url": "https://armenieinfo.tv/le-ministre-de-leconomie-armenien-moque-pour-une-offre-demploi-a-775-par-mois/",
+          "date": "2026-12-21T10:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797741140-4080.jpg",
+          "rubric": "economie"
+        },
+        {
           "title": "Culture arménienne — 20 décembre 1981 : la station Place de la République ouvre au métro d’Erevan",
           "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-20/",
           "date": "2026-12-21T08:30:00.000Z",
@@ -3201,20 +3215,6 @@
           "date": "2026-12-19T20:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797654738-5957.jpg",
           "rubric": "economie"
-        },
-        {
-          "title": "La ministre arménienne de l’Intérieur rencontre la commissaire européenne à Bruxelles",
-          "url": "https://armenieinfo.tv/la-ministre-armenienne-de-linterieur-rencontre-la-commissaire-europeenne-a-bruxelles/",
-          "date": "2026-12-19T18:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797598933-6727.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Ara Toranian, coprésident du CCAF, condamné en première instance pour diffamation",
-          "url": "https://armenieinfo.tv/ara-toranian-copresident-du-ccaf-condamne-en-premiere-instance-pour-diffamation/",
-          "date": "2026-12-19T17:41:26.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visual-toranian-diffamation-v5.jpg",
-          "rubric": "politique"
         }
       ]
     }
@@ -3702,6 +3702,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Djorkaeff scores 27-6 against Ghazaryan and takes FFA presidency",
+            "url": "https://armenpress.am/en/article/1268853",
+            "date": "2026-12-21T10:47:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/QonftwC2dHiBopXn4Yt1C2qKtxKW7CaBnB1aBF20.webp"
+          },
+          {
+            "title": "Armenia announces nominees for 2026 Athletes of the Year awards",
+            "url": "https://armenpress.am/en/article/1268852",
+            "date": "2026-12-21T10:40:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/xn4U5molTO88X11Ql9lmrXOR3GRMmpAh3zlThybL.webp"
+          },
+          {
+            "title": "Food Safety Inspection Body chief denies business involvement allegations, plans lawsuit",
+            "url": "https://armenpress.am/en/article/1268851",
+            "date": "2026-12-21T10:27:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/EFx1KHeiXRkzmkZKebC616cLrOTHKEQ0iqNhXvBb.webp"
+          },
+          {
             "title": "Pashinyan visits Russia",
             "url": "https://armenpress.am/en/article/1268850",
             "date": "2026-12-21T10:16:00.000Z",
@@ -3742,24 +3760,6 @@
             "url": "https://armenpress.am/en/article/1268831",
             "date": "2026-12-21T08:21:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/21/AVF2YqYD0Cyrt1gBLvvFFm17pOYKpV2jWQhf1R3h.webp"
-          },
-          {
-            "title": "Ameriabank’s holding company Lion Finance Group to acquire Citadele, a leading pan-Baltic bank",
-            "url": "https://armenpress.am/en/article/1268830",
-            "date": "2026-12-21T08:10:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/dgWdrWhvsKBve5TchubdOtDIBT5QO5JvwHy8YF22.webp"
-          },
-          {
-            "title": "Yerevan Traffic Management Center director named",
-            "url": "https://armenpress.am/en/article/1268825",
-            "date": "2026-12-21T07:51:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/ybmu8Pe6ePj1lfJQFq4R4o7oNyQ7BLnAAOmRfpeM.webp"
-          },
-          {
-            "title": "Foreign citizens with residence status in Armenia eligible for various social benefits",
-            "url": "https://armenpress.am/en/article/1268822",
-            "date": "2026-12-21T07:31:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/tikfQL8uixjYthBuAuzwGblJzvV4pK8A63ZNZCKK.webp"
           }
         ]
       },
@@ -3962,6 +3962,18 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "Djorkaeff scores 27-6 against Ghazaryan and takes FFA presidency",
+            "url": "https://armenpress.am/en/article/1268853",
+            "date": "2026-12-21T10:47:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/QonftwC2dHiBopXn4Yt1C2qKtxKW7CaBnB1aBF20.webp"
+          },
+          {
+            "title": "Armenia announces nominees for 2026 Athletes of the Year awards",
+            "url": "https://armenpress.am/en/article/1268852",
+            "date": "2026-12-21T10:40:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/xn4U5molTO88X11Ql9lmrXOR3GRMmpAh3zlThybL.webp"
+          },
+          {
             "title": "Armenia to have eight chess players in World Rapid and Blitz Championships",
             "url": "https://armenpress.am/en/article/1268806",
             "date": "2026-12-21T06:16:00.000Z",
@@ -4008,18 +4020,6 @@
             "url": "https://armenpress.am/en/article/1268391",
             "date": "2026-12-15T12:15:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/15/bAyY9lqvoK2r2OI9xpOnfi4kjyI8dtqd62krt3bU.webp"
-          },
-          {
-            "title": "Ghazaryan challenges D. Djorkaeff’s registration as FFA presidential candidate",
-            "url": "https://armenpress.am/en/article/1268350",
-            "date": "2026-12-15T07:52:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/15/fs2QuPcoYtnEKqqb63S9CD7dUB8J7qK4aS8d6hYe.webp"
-          },
-          {
-            "title": "FFA presidential candidate Gevorg Ghazaryan appeals to Pashinyan ahead of election",
-            "url": "https://armenpress.am/en/article/1268293",
-            "date": "2026-12-14T15:27:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/14/r551c0GJXXonBMDnJtPQM3qXXN26XtZcKi3nZX9q.webp"
           }
         ]
       },
@@ -4179,6 +4179,30 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Աննա Վարդապետյանը Գլխավոր դատախազությունում հյուրընկալել է Վրաստանի գլխավոր դատախազին",
+            "url": "https://armenpress.am/hy/article/1268858",
+            "date": "2026-12-21T11:20:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/qnt3oyBEPUT5Cy9DsOct4oIu6ASgTEspONtnbgpb.webp"
+          },
+          {
+            "title": "«Հայաստան» խմբակցությունը դեմ է քաղաքական պաշտոններ զբաղեցնող անձանց աշխատավարձերի բարձրացմանը",
+            "url": "https://armenpress.am/hy/article/1268854",
+            "date": "2026-12-21T10:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/7ACpUSw51xqU4Rjl489iRctFGYRyVxuLzTL9jRFO.webp"
+          },
+          {
+            "title": "Հայաստանի ֆուտբոլի ֆեդերացիայի նախագահ ընտրվեց Դենիս Ջորկաեֆը",
+            "url": "https://armenpress.am/hy/article/1268853",
+            "date": "2026-12-21T10:34:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/R8Esx210N89zN4VJIuYDz76tAcGhG9eeEBrLyurg.webp"
+          },
+          {
+            "title": "Հայտնի են սպորտի ոլորտում տարվա լավագույնների հավակնորդները",
+            "url": "https://armenpress.am/hy/article/1268852",
+            "date": "2026-12-21T10:26:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/xn4U5molTO88X11Ql9lmrXOR3GRMmpAh3zlThybL.webp"
+          },
+          {
             "title": "ՍԱՏՄ ղեկավարը հերքում է ծխախոտի արտահանմամբ զբաղվելու մասին տեղեկությունները և դիմելու է դատարան",
             "url": "https://armenpress.am/hy/article/1268851",
             "date": "2026-12-21T10:21:00.000Z",
@@ -4213,30 +4237,6 @@
             "url": "https://armenpress.am/hy/article/1268843",
             "date": "2026-12-21T09:16:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/21/AUCo1p3JreHi07AVN8kTUp4zB184kWV46eAlezAa.webp"
-          },
-          {
-            "title": "Երևանի 49-րդ մանկապարտեզում բռնության դեպքի առնչությամբ աշխատանքից ազատվել են դաստիարակն ու տնօրենը",
-            "url": "https://armenpress.am/hy/article/1268842",
-            "date": "2026-12-21T09:06:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/L8Ztwiti7JTooTbvvx9nc7HnhZzJknUhPGZtZhgT.webp"
-          },
-          {
-            "title": "Հակակոռուպցիոն կոմիտեն մանրամասներ է հայտնում Սամվել Բալասանյանի նկատմամբ հարուցված քրեական վարույթի նախաքննությունից",
-            "url": "https://armenpress.am/hy/article/1268841",
-            "date": "2026-12-21T08:57:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/1sQmQQW8DqG8gDm9mk458XkkAnolULdfkQfW221e.webp"
-          },
-          {
-            "title": "Սևան համայնքում սուբվենցիոն ծրագրերով հիմնանորոգվել է 4513 գծամետր ներհամայնքային նշանակության ճանապարհ",
-            "url": "https://armenpress.am/hy/article/1268840",
-            "date": "2026-12-21T08:55:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/Comx7616pGy79WwN5xc9cuPIAXOPitU3fK3x0560.webp"
-          },
-          {
-            "title": "Ամանորը կապում է մեզ. հատուկ առաջարկներ՝ Ucom-ից",
-            "url": "https://armenpress.am/hy/article/1268838",
-            "date": "2026-12-21T08:46:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/jQZyJmV7crD4W5GvY7uJMopmqUPkT6LYX76DkwB4.webp"
           }
         ]
       },
@@ -4309,6 +4309,18 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Ֆրանսիայի ԱԳ նախարարը կարճ ժամանակով մուտք է գործել Գազայի հատված՝ հումանիտար օգնություն մատակարարելու",
+            "url": "https://armenpress.am/hy/article/1268856",
+            "date": "2026-12-21T11:17:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/yaN7SkbMHAV0skOJXNHgeIz1Ct5i63ocEBfuHFfx.webp"
+          },
+          {
+            "title": "Էկվադորում հորդառատ անձրևների առաջացրած սողանքի զոհ է դարձել 19 մարդ",
+            "url": "https://armenpress.am/hy/article/1268855",
+            "date": "2026-12-21T10:45:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/YG778KYyaCZBJ4eJZwZz1lpBIZ9Q8I6hfrFNtY8X.webp"
+          },
+          {
             "title": "Հունգարիան դարձել է Եվրոպայի ամենալավատես երկիրն՝ ըստ Ipsos-ի հարցման",
             "url": "https://armenpress.am/hy/article/1268849",
             "date": "2026-12-21T10:15:00.000Z",
@@ -4355,18 +4367,6 @@
             "url": "https://armenpress.am/hy/article/1268813",
             "date": "2026-12-21T06:50:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/14/yQnrNkS7FPQwX8vzEeoycQRWfDeLAd63dLHQDjzV.webp"
-          },
-          {
-            "title": "Սերբիայում պաշտպանական գործարանում տեղի ունեցած պայթյունների հետևանքով 2000-ից ավելի տուն է վնասվել",
-            "url": "https://armenpress.am/hy/article/1268810",
-            "date": "2026-12-21T06:42:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/4aSzd7zX5D1vInKoDXebpIoaw04K86wVoayE4Hdx.webp"
-          },
-          {
-            "title": "Փեզեշքիանը և Ալիևը կարևորել են Իրանի և Ադրբեջանի միջև հարաբերությունների ամրապնդումը",
-            "url": "https://armenpress.am/hy/article/1268808",
-            "date": "2026-12-21T06:23:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/3Z9BWl1U8adDKYiHwXb6IGwBbSNTt0sY5NUiwbjG.webp"
           }
         ]
       },
@@ -4439,6 +4439,18 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "Հայաստանի ֆուտբոլի ֆեդերացիայի նախագահ ընտրվեց Դենիս Ջորկաեֆը",
+            "url": "https://armenpress.am/hy/article/1268853",
+            "date": "2026-12-21T10:34:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/R8Esx210N89zN4VJIuYDz76tAcGhG9eeEBrLyurg.webp"
+          },
+          {
+            "title": "Հայտնի են սպորտի ոլորտում տարվա լավագույնների հավակնորդները",
+            "url": "https://armenpress.am/hy/article/1268852",
+            "date": "2026-12-21T10:26:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/xn4U5molTO88X11Ql9lmrXOR3GRMmpAh3zlThybL.webp"
+          },
+          {
             "title": "Արագ և կայծակնային շախմատի աշխարհի առաջնությունում Հայաստանն ունի 8 մասնակից",
             "url": "https://armenpress.am/hy/article/1268806",
             "date": "2026-12-21T06:11:00.000Z",
@@ -4485,18 +4497,6 @@
             "url": "https://armenpress.am/hy/article/1268686",
             "date": "2026-12-18T09:12:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/18/8fiOpCxQSYsOpBkdzIKsaK7okbrxirvlIT3CPEuu.webp"
-          },
-          {
-            "title": "ՀՖՖ նախագահի թեկնածու Գևորգ Ղազարյանը հանդիպել է «Նոա»-ի սեփականատիրոջ հետ",
-            "url": "https://armenpress.am/hy/article/1268611",
-            "date": "2026-12-17T10:47:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/17/h8TcsNU4HOnVHldmkJpDIFmnOyMoCfRviVNdngRZ.webp"
-          },
-          {
-            "title": "Փաշինյանը ՀՖՖ նախագահի ընտրության առնչությամբ անդրադարձել է սփյուռքի մասնագետների ներգրավմանը",
-            "url": "https://armenpress.am/hy/article/1268608",
-            "date": "2026-12-17T10:41:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/17/mA4N0lMQmVM5kZ2k2CYm30EjbXu1otEzbbiGhRQJ.webp"
           }
         ]
       },
@@ -4656,6 +4656,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Денис Джоркаефф избран президентом Футбольной федерации Армении",
+            "url": "https://armenpress.am/ru/article/1268853",
+            "date": "2026-12-21T10:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/QonftwC2dHiBopXn4Yt1C2qKtxKW7CaBnB1aBF20.webp"
+          },
+          {
             "title": "Премьер-министр Армении отправился в Россию с рабочим визитом",
             "url": "https://armenpress.am/ru/article/1268850",
             "date": "2026-12-21T10:17:00.000Z",
@@ -4708,12 +4714,6 @@
             "url": "https://armenpress.am/ru/article/1268803",
             "date": "2026-12-21T05:55:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/21/l5qqAFLnVigzJvh2GHDDaH5OBWrO5ysawdjKf3ve.webp"
-          },
-          {
-            "title": "В Музее Библии в Вашингтоне открывается постоянная экспозиция армянского духовного и исторического наследия",
-            "url": "https://armenpress.am/ru/article/1268800",
-            "date": "2026-12-21T05:28:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/21/rGmSor9wFunXcqhZUwUEvaf13Z4O75TIYl1Al96j.webp"
           }
         ]
       },
@@ -4916,6 +4916,12 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "Денис Джоркаефф избран президентом Футбольной федерации Армении",
+            "url": "https://armenpress.am/ru/article/1268853",
+            "date": "2026-12-21T10:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/21/QonftwC2dHiBopXn4Yt1C2qKtxKW7CaBnB1aBF20.webp"
+          },
+          {
             "title": "На чемпионате мира по быстрым и блиц-шахматам от Армении выступят 8 участников",
             "url": "https://armenpress.am/ru/article/1268806",
             "date": "2026-12-21T06:18:00.000Z",
@@ -4968,12 +4974,6 @@
             "url": "https://armenpress.am/ru/article/1268134",
             "date": "2026-12-11T14:38:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/11/W89Innnh3UgSCDcWNSgD3wfuJ36KmYMvSF63mwrD.webp"
-          },
-          {
-            "title": "“Реал” победил, “Интер” проиграл: и другие результаты Лиги чемпионов",
-            "url": "https://armenpress.am/ru/article/1267931",
-            "date": "2026-12-10T06:17:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/10/j1r1wqlgxAdVcTAdpsAbvE5c8g4Svf9BMsgFsiGo.webp"
           }
         ]
       },
@@ -6885,6 +6885,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Zvartnots presenta su nueva terminal en Armenia con diseño de Herzog & de Meuron",
+          "url": "https://soyarmenio.com/zvartnots-nueva-terminal-armenia-herzog-de-meuron/",
+          "date": "2026-12-21T11:20:34.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Zvartnots-terminal-Armenia-768x437.jpg",
+          "rubric": "monde"
+        },
+        {
           "title": "Armenia organizará el 25.º Festival de Eurovisión Junior en Ereván",
           "url": "https://soyarmenio.com/armenia-sede-25-festival-eurovision-junior-erevan-2027/",
           "date": "2026-12-19T15:30:00.000Z",
@@ -6946,13 +6953,6 @@
           "date": "2026-12-18T18:05:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-familia-wildberries-768x512.jpg",
           "rubric": "economie"
-        },
-        {
-          "title": "Vaticano y Armenia presentan en Roma un sello conjunto por los 350 años de Mekhitar de Sebaste",
-          "url": "https://soyarmenio.com/sello-mekhitar-de-sebaste-vaticano-haypost/",
-          "date": "2026-12-18T17:05:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/mekhitar-de-sebaste-vaticano-768x460.jpg",
-          "rubric": "diaspora"
         }
       ]
     },
@@ -7159,6 +7159,12 @@
       "label": "Economía",
       "articles": [
         {
+          "title": "Zvartnots presenta su nueva terminal en Armenia con diseño de Herzog & de Meuron",
+          "url": "https://soyarmenio.com/zvartnots-nueva-terminal-armenia-herzog-de-meuron/",
+          "date": "2026-12-21T11:20:34.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Zvartnots-terminal-Armenia-768x437.jpg"
+        },
+        {
           "title": "Brecha de 85 mm frena el paso directo entre Turquía y Armenia",
           "url": "https://soyarmenio.com/brecha-85-mm-frena-trenes-turquia-armenia/",
           "date": "2026-12-19T13:20:00.000Z",
@@ -7211,12 +7217,6 @@
           "url": "https://soyarmenio.com/armenia-amplia-lazos-economicos-lorestan-iran/",
           "date": "2026-12-15T16:40:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-lorestan-iran-768x512.jpg"
-        },
-        {
-          "title": "Banco Central de Armenia reporta inflación subyacente del 4,5% y general del 4,3% en el 4.º trimestre de 2026",
-          "url": "https://soyarmenio.com/banco-central-armenia-inflacion-cuarto-trimestre-2026/",
-          "date": "2026-12-15T15:50:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2024/11/inflasion_w_h.jpeg"
         }
       ]
     },
@@ -10440,6 +10440,12 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "Russia Foreign Intelligence Service chief: The West wants Armenia to repeat Ukraine’s fate",
+            "url": "https://news.am/en/news/1082665",
+            "date": "2026-12-21T10:29:00.000Z",
+            "image": "https://news.am/storage/media/26/12/21/4GVrwkPjK5zMTsBJ.webp"
+          },
+          {
             "title": "Armenia’s Pashinyan leaves for Russia on 2-day working visit",
             "url": "https://news.am/en/news/1082653",
             "date": "2026-12-21T09:50:00.000Z",
@@ -10492,12 +10498,6 @@
             "url": "https://news.am/en/news/1082546",
             "date": "2026-12-20T19:01:00.000Z",
             "image": "https://news.am/storage/media/26/12/11/u4bGNoOIWbcftEMb.webp"
-          },
-          {
-            "title": "AfD-led government drops checks on whether civil service applicants belong to anti-constitutional groups",
-            "url": "https://news.am/en/news/1082510",
-            "date": "2026-12-20T16:51:00.000Z",
-            "image": "https://news.am/storage/media/26/12/20/V6GQcn6WjmG09KEK.webp"
           }
         ]
       },
@@ -10572,6 +10572,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Pochettino sets unwanted record at Manchester United",
+            "url": "https://sport.news.am/eng/news/171039/",
+            "date": "2026-12-21T11:03:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171039.jpg"
+          },
+          {
+            "title": "Denis Djorkaeff elected president of the FFA",
+            "url": "https://sport.news.am/eng/news/171054/",
+            "date": "2026-12-21T10:25:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171054.jpg"
+          },
+          {
             "title": "Gevorg Ghazaryan: I will not take part in this charade or so-called election (video)",
             "url": "https://sport.news.am/eng/news/171053/",
             "date": "2026-12-21T09:31:00.000Z",
@@ -10618,18 +10630,6 @@
             "url": "https://sport.news.am/eng/news/171038/",
             "date": "2026-12-20T18:26:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171038.jpg"
-          },
-          {
-            "title": "Barcelona thrash Real Sociedad (video)",
-            "url": "https://sport.news.am/eng/news/171029/",
-            "date": "2026-12-19T22:01:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171029.jpg"
-          },
-          {
-            "title": "Manchester City beat Hull City (video)",
-            "url": "https://sport.news.am/eng/news/171021/",
-            "date": "2026-12-19T17:00:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171021.jpg"
           }
         ]
       },
@@ -10637,6 +10637,12 @@
         "categoryKey": "economics",
         "label": "Economics",
         "articles": [
+          {
+            "title": "Eurasian Development Bank comments on Armenia's decision to raise refinancing rate",
+            "url": "https://news.am/en/news/1082573",
+            "date": "2026-12-21T10:32:00.000Z",
+            "image": "https://news.am/storage/media/26/12/21/OJWa2X1mit9t4hC7.webp"
+          },
           {
             "title": "EU plans to introduce new fee for goods ordered from foreign online stores",
             "url": "https://news.am/en/news/1082577",
@@ -10690,12 +10696,6 @@
             "url": "https://news.am/en/news/1082210",
             "date": "2026-12-18T12:22:00.000Z",
             "image": "https://news.am/storage/media/26/12/18/UmQQJ6WCqXOrT7uT.webp"
-          },
-          {
-            "title": "US dollar exchange rate falls, euro rises slightly in Armenia",
-            "url": "https://news.am/en/news/1082203",
-            "date": "2026-12-18T12:02:00.000Z",
-            "image": "https://news.am/storage/media/26/12/18/ne7BTQR1A3zORzZY.webp"
           }
         ]
       },
@@ -11102,64 +11102,64 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Քոչարյանը հակված չէր անհիմն գանգատներ ներկայացնելու․ Արման Թաթոյան",
+            "url": "https://news.am/hy/news/1082679",
+            "date": "2026-12-21T11:05:00.000Z",
+            "image": "https://news.am/storage/media/26/12/21/GVykZ3v2lTFb2ibQ.webp"
+          },
+          {
+            "title": "Ճապոնիան հաստատել է 410 մլրդ դոլարի պաշտպանության ծրագիրը",
+            "url": "https://news.am/hy/news/1082570",
+            "date": "2026-12-21T11:01:00.000Z",
+            "image": "https://news.am/storage/media/26/09/18/cmtpg2yZ21erFWYe.webp"
+          },
+          {
+            "title": "Ռոբերտ Քոչարյանի հետ կատարվածը մահափորձի դրսեւորում է. Իշխան Սաղաթելյան",
+            "url": "https://news.am/hy/news/1082674",
+            "date": "2026-12-21T10:50:25.000Z",
+            "image": "https://i.ytimg.com/vi/Avt8yUiT3pg/maxresdefault.jpg"
+          },
+          {
+            "title": "Մենք կորոշենք՝ երբ կլինեն հանրաքվեները. Մենք շատ բան կարանք անենք. Վահագն Ալեքսանյանը՝ ՌԴ ԱԳ փոխնախարարին",
+            "url": "https://news.am/hy/news/1082672",
+            "date": "2026-12-21T10:44:00.000Z",
+            "image": "https://news.am/storage/media/26/12/21/mqkDgC8dwkHLBukT.webp"
+          },
+          {
+            "title": "Բաքվի բանտում ընդդիմադիր լրագրող է մահացել",
+            "url": "https://news.am/hy/news/1082668",
+            "date": "2026-12-21T10:43:55.000Z",
+            "image": "https://news.am/storage/media/26/12/21/xgJnLziCSspTcDxb.webp"
+          },
+          {
+            "title": "Ռոբերտ Քոչարյանի կողմից ենթադրյալ չարաշահման գործով դատական նիստը սկսվել է ընդմիջումով",
+            "url": "https://news.am/hy/news/1082667",
+            "date": "2026-12-21T10:33:02.000Z",
+            "image": "https://news.am/storage/media/26/12/21/XMgENBLyZ6zc5XMC.webp"
+          },
+          {
+            "title": "Արևմուտքը ցանկանում է, որ Հայաստանը կրկնի Ուկրաինայի ճակատագիրը․ Նարիշկին",
+            "url": "https://news.am/hy/news/1082665",
+            "date": "2026-12-21T10:29:31.000Z",
+            "image": "https://news.am/storage/media/26/12/21/4GVrwkPjK5zMTsBJ.webp"
+          },
+          {
+            "title": "Ընդդիմության արածն այս պահին կարևոր չէ, մենք քննարկման ենք դրել սահմանադրությունը, իսկ այդ 6 ձայնը կստանանք. Վահագն Ալեքսանյան",
+            "url": "https://news.am/hy/news/1082670",
+            "date": "2026-12-21T10:26:00.000Z",
+            "image": "https://news.am/storage/media/26/12/21/6vA8MIBkg51MNMb7.webp"
+          },
+          {
+            "title": "Ռոբերտ Քոչարյանին կալանավորելը և սարսափելի պայմաններում պահելը նպատակ ունեն վատթարացնել նրա առողջական վիճակը. Լևոն Քոչարյան",
+            "url": "https://news.am/hy/news/1082663",
+            "date": "2026-12-21T10:21:22.000Z",
+            "image": "https://news.am/storage/media/26/12/21/okGsr2l4szKy42gj.webp"
+          },
+          {
             "title": "ԵԱՏՄ-ի մասով վարչապետի հայտարարությունները եղել են ՌԴ առաջին դեմքի հանդիպումից հետո, եկեք սպասենք. Ալեքսանյան",
             "url": "https://news.am/hy/news/1082664",
             "date": "2026-12-21T10:17:00.000Z",
             "image": "https://news.am/storage/media/26/12/21/kOWCj5HhSIcCenUx.webp"
-          },
-          {
-            "title": "Զելենսկին կարող է Պուտինի հետ հանդիպել միայն Մոսկվայում, այլ տարբերակներ չկան․ ՌԴ ԱԳՆ",
-            "url": "https://news.am/hy/news/1082655",
-            "date": "2026-12-21T10:07:42.000Z",
-            "image": "https://news.am/storage/media/26/09/25/oIPHid8V46WVayL5.webp"
-          },
-          {
-            "title": "Եվրախորհրդարանն իր զեկույցում չի բացառել մինչև 2040 թվականը ներկայիս ԵՄ-ի վերացումը",
-            "url": "https://news.am/hy/news/1082576",
-            "date": "2026-12-21T10:03:00.000Z",
-            "image": "https://news.am/storage/media/26/09/22/tYd74o9BFcATGl5N.webp"
-          },
-          {
-            "title": "Ամփոփվել են դեկտեմբերի 13-ին 4 համայնքներում ՏԻՄ ընտրությունների արդյունքները",
-            "url": "https://news.am/hy/news/1082654",
-            "date": "2026-12-21T09:53:00.000Z",
-            "image": "https://news.am/storage/media/26/12/21/mZ0Ps2r1PSYAS90t.webp"
-          },
-          {
-            "title": "Փաշինյանը երկօրյա աշխատանքային այցով մեկնել է ՌԴ",
-            "url": "https://news.am/hy/news/1082653",
-            "date": "2026-12-21T09:50:00.000Z",
-            "image": "https://news.am/storage/media/26/12/21/JA4Gf5hTkAn3h01c.webp"
-          },
-          {
-            "title": "Ֆրանսիայի արտգործնախարարն այցելել է Գազա և հայտարարել, որ անկլավի շրջափակումը վերացվել է",
-            "url": "https://news.am/hy/news/1082650",
-            "date": "2026-12-21T09:44:33.000Z",
-            "image": "https://news.am/storage/media/26/08/18/6hmdqzNqZVdHXJeb.webp"
-          },
-          {
-            "title": "Աշխատավարձերի վերաբերյալ ՊԵԿ-ի ուշացած պատասխանը չի գոհացրել Արթուր Խաչատրյանին",
-            "url": "https://news.am/hy/news/1082647",
-            "date": "2026-12-21T09:31:19.000Z",
-            "image": "https://news.am/storage/media/26/12/21/BgNcMWMAdhw0pXQt.webp"
-          },
-          {
-            "title": "Ձերբակալվել է Սերբիայի նախկին վարչապետը",
-            "url": "https://news.am/hy/news/1082644",
-            "date": "2026-12-21T09:25:25.000Z",
-            "image": "https://news.am/storage/media/26/12/21/1ZAgYEqFyTDOYgzQ.webp"
-          },
-          {
-            "title": "Զալուժնին հրաժարականի դիմում է ներկայացրել․ Ուկրաինայի արտգործնախարար",
-            "url": "https://news.am/hy/news/1082638",
-            "date": "2026-12-21T09:15:35.000Z",
-            "image": "https://news.am/storage/media/26/08/11/xbcK9bvAIOAuKChg.webp"
-          },
-          {
-            "title": "Մեր երկրները բոլոր ուղղություններով ունեն ամուր փոխգործակցություն. Փաշինյանը՝ Վրաստանի գլխավոր դատախազին",
-            "url": "https://news.am/hy/news/1082642",
-            "date": "2026-12-21T09:14:00.000Z",
-            "image": "https://news.am/storage/media/26/12/21/3B43Ut7C498zhmth.webp"
           }
         ]
       },
@@ -11234,6 +11234,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Պոչետինոյի հակառեկորդը «Մանչեսթեր Յունայթեդում»",
+            "url": "https://sport.news.am/arm/news/171039/",
+            "date": "2026-12-21T11:03:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171039.jpg"
+          },
+          {
             "title": "Դենիս Ջորկաեֆն ընտրվեց ՀՖՖ նախագահ",
             "url": "https://sport.news.am/arm/news/171054/",
             "date": "2026-12-21T10:25:00.000Z",
@@ -11286,12 +11292,6 @@
             "url": "https://sport.news.am/arm/news/171042/",
             "date": "2026-12-21T06:05:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171042.jpg"
-          },
-          {
-            "title": "Ֆրանսիայի գավաթ․ 1/16 եզրափակիչի զույգերը",
-            "url": "https://sport.news.am/arm/news/171044/",
-            "date": "2026-12-21T05:27:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171044.jpg"
           }
         ]
       },
@@ -11300,10 +11300,22 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Փարիզի «Շառլ դը Գոլ» օդանավակայան ժամանող չվերթների համար նոր հարկ է սահմանվում",
+            "url": "https://news.am/hy/news/1082562",
+            "date": "2026-12-21T11:30:00.000Z",
+            "image": "https://news.am/storage/media/26/12/21/bfSRv9HlTYA4OtYe.webp"
+          },
+          {
             "title": "Եվրասիական զարգացման բանկում մեկնաբանել են վերաֆինանսավորման տոկոսադրույքը բարձրացնելու Հայաստանի որոշումը",
             "url": "https://news.am/hy/news/1082573",
             "date": "2026-12-21T10:32:00.000Z",
             "image": "https://news.am/storage/media/26/12/21/OJWa2X1mit9t4hC7.webp"
+          },
+          {
+            "title": "Չինաստանն արձագանքել է միկրոսխեմաների արտահանման նկատմամբ վերահսկողություն սահմանելու ԱՄՆ-ի մտադրությանը",
+            "url": "https://news.am/hy/news/1082662",
+            "date": "2026-12-21T10:20:04.000Z",
+            "image": "https://news.am/storage/media/26/06/12/TTHf03GRSg2lEmgx.webp"
           },
           {
             "title": "ԵՄ-ն նախատեսում է նոր վճար սահմանել արտասահմանյան առցանց խանութներից պատվիրված ապրանքների համար",
@@ -11346,18 +11358,6 @@
             "url": "https://news.am/hy/news/1082553",
             "date": "2026-12-21T04:11:00.000Z",
             "image": "https://news.am/storage/media/26/12/21/Ei76WxAiASO1h3iO.webp"
-          },
-          {
-            "title": "Չինաստանում 2026 թվականի արդյունքներով ռեկորդային ՀՆԱ են կանխատեսում",
-            "url": "https://news.am/hy/news/1082507",
-            "date": "2026-12-20T16:21:00.000Z",
-            "image": "https://news.am/storage/media/26/09/10/12bGiEsciWCJnYZe.webp"
-          },
-          {
-            "title": "Եգիպտոսն առևտրային միջանցք է կառուցում, որը Եվրոպան կկապի Հորդանանի, Իրաքի և Սիրիայի հետ",
-            "url": "https://news.am/hy/news/1082495",
-            "date": "2026-12-20T14:56:00.000Z",
-            "image": "https://news.am/storage/media/26/12/20/xLLNv064esVeqx1M.webp"
           }
         ]
       },
@@ -11696,6 +11696,12 @@
         "label": "Մշակույթ",
         "articles": [
           {
+            "title": "500 տարի առաջ մենք ունեցել ենք ճիշտ բոված սուրճ խմելու մշակույթ. Կարապետ Խաժակյան",
+            "url": "https://news.am/hy/news/1082677",
+            "date": "2026-12-21T11:27:38.000Z",
+            "image": "https://img.youtube.com/vi/V01VWT280vQ/maxresdefault.jpg"
+          },
+          {
             "title": "Մարզահամերգային համալիրի կառավարումը կհանձնվի ԿԳՄՍ նախարարությանը",
             "url": "https://news.am/hy/news/1082641",
             "date": "2026-12-21T09:12:00.000Z",
@@ -11748,12 +11754,6 @@
             "url": "https://news.am/hy/news/1082162",
             "date": "2026-12-18T09:13:00.000Z",
             "image": "https://news.am/storage/media/26/12/18/IOwcrt4mys51XCLB.webp"
-          },
-          {
-            "title": "Ժանտախտ, փակ թատրոններ, հսկայական պարտքեր և դատական վեճեր. բացահայտվել է Շեքսպիրի կյանքի անհայտ ճգնաժամային շրջանը",
-            "url": "https://news.am/hy/news/1081936",
-            "date": "2026-12-18T00:35:00.000Z",
-            "image": "https://news.am/storage/media/26/12/17/tXijOcRJHIL2Ec20.webp"
           }
         ]
       }
@@ -11763,6 +11763,24 @@
         "categoryKey": "politics",
         "label": "Политика",
         "articles": [
+          {
+            "title": "Япония утвердила оборонный план на 410 млрд долларов",
+            "url": "https://news.am/ru/news/1082570",
+            "date": "2026-12-21T11:01:00.000Z",
+            "image": "https://news.am/storage/media/26/09/18/cmtpg2yZ21erFWYe.webp"
+          },
+          {
+            "title": "Россия заявила, что некоторые советские республики подписались под своим самоуничтожением",
+            "url": "https://news.am/ru/news/1082669",
+            "date": "2026-12-21T10:48:01.000Z",
+            "image": "https://news.am/storage/media/26/06/15/afRie57q8KCIvSYi.webp"
+          },
+          {
+            "title": "В бакинской тюрьме скончался оппозиционный журналист",
+            "url": "https://news.am/ru/news/1082668",
+            "date": "2026-12-21T10:43:55.000Z",
+            "image": "https://news.am/storage/media/26/12/21/xgJnLziCSspTcDxb.webp"
+          },
           {
             "title": "Заседание суда по делу о предполагаемом злоупотреблении со стороны второго президента страны началось с перерыва",
             "url": "https://news.am/ru/news/1082667",
@@ -11804,24 +11822,6 @@
             "url": "https://news.am/ru/news/1082653",
             "date": "2026-12-21T09:50:00.000Z",
             "image": "https://news.am/storage/media/26/12/21/JA4Gf5hTkAn3h01c.webp"
-          },
-          {
-            "title": "Глава МИД Франции посетил Газу и заявил, что блокада анклава снята",
-            "url": "https://news.am/ru/news/1082650",
-            "date": "2026-12-21T09:44:33.000Z",
-            "image": "https://news.am/storage/media/26/08/18/6hmdqzNqZVdHXJeb.webp"
-          },
-          {
-            "title": "Депутата от оппозиции не устроил запоздалый ответ Комитета госдоходов Армении о заработной плате по стране",
-            "url": "https://news.am/ru/news/1082647",
-            "date": "2026-12-21T09:31:19.000Z",
-            "image": "https://news.am/storage/media/26/12/21/BgNcMWMAdhw0pXQt.webp"
-          },
-          {
-            "title": "Арестован бывший премьер-министр Сербии",
-            "url": "https://news.am/ru/news/1082644",
-            "date": "2026-12-21T09:25:25.000Z",
-            "image": "https://news.am/storage/media/26/12/21/1ZAgYEqFyTDOYgzQ.webp"
           }
         ]
       },
@@ -11896,6 +11896,18 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Почеттино установил антирекорд в «Манчестер Юнайтед»",
+            "url": "https://sport.news.am/rus/news/171039/",
+            "date": "2026-12-21T11:03:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171039.jpg"
+          },
+          {
+            "title": "Денис Джоркаефф избран президентом ФФА",
+            "url": "https://sport.news.am/rus/news/171054/",
+            "date": "2026-12-21T10:25:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171054.jpg"
+          },
+          {
             "title": "Геворг Казарян: Я не буду участвовать в этом спектакле или в так называемых выборах (видео)",
             "url": "https://sport.news.am/rus/news/171053/",
             "date": "2026-12-21T09:31:00.000Z",
@@ -11942,18 +11954,6 @@
             "url": "https://sport.news.am/rus/news/171046/",
             "date": "2026-12-20T21:51:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171046.jpg"
-          },
-          {
-            "title": "«Манчестер Юнайтед» проиграл «Арсеналу» и занимает последнее место (видео)",
-            "url": "https://sport.news.am/rus/news/171038/",
-            "date": "2026-12-20T18:26:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171038.jpg"
-          },
-          {
-            "title": "«Атлетико» оказался сильнее «Сельты» (видео)",
-            "url": "https://sport.news.am/rus/news/171036/",
-            "date": "2026-12-20T17:21:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171036.jpg"
           }
         ]
       },
@@ -11961,6 +11961,12 @@
         "categoryKey": "economics",
         "label": "Экономика",
         "articles": [
+          {
+            "title": "Вводится новый налог на рейсы в парижский аэропорт «Шарль-де-Голль»",
+            "url": "https://news.am/ru/news/1082562",
+            "date": "2026-12-21T11:30:00.000Z",
+            "image": "https://news.am/storage/media/26/12/21/bfSRv9HlTYA4OtYe.webp"
+          },
           {
             "title": "В Евразийском банке развития прокомментировали решение Армении повысить ставку рефинансирования",
             "url": "https://news.am/ru/news/1082573",
@@ -12014,12 +12020,6 @@
             "url": "https://news.am/ru/news/1082507",
             "date": "2026-12-20T16:21:00.000Z",
             "image": "https://news.am/storage/media/26/09/10/12bGiEsciWCJnYZe.webp"
-          },
-          {
-            "title": "Египет строит торговый коридор, который свяжет Европу с Иорданией, Ираком и Сирией",
-            "url": "https://news.am/ru/news/1082495",
-            "date": "2026-12-20T14:56:00.000Z",
-            "image": "https://news.am/storage/media/26/12/20/xLLNv064esVeqx1M.webp"
           }
         ]
       },
