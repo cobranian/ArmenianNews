@@ -1,5 +1,5 @@
 // Les titres des articles que /de/ et /it/ lisent (fil français, Armenpress
-// anglais), traduits par lots par Gemini (GEMINI_API_KEY). Pas de
+// anglais), traduits par lots par Gemini (GEMINI_FREE_API_KEY, puis GEMINI_API_KEY). Pas de
 // repli :free : sa version légère changeait les faits (« rapport d'ONG » → « UNO-
 // Bericht », 1er déc. 2026). Gemini absent = titre d'origine. Cache
 // src/data/article-titles.json : { url: { src, de, it, n } } — `src` est le titre
