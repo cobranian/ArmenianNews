@@ -93,6 +93,7 @@ jobs:
           # Sans elle, ils restent dans leur langue et le log porte « ✗ titre ».
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: npm run scrape
 
       # Le passage DÉPLOIE depuis sa propre copie : il pousse sa branche

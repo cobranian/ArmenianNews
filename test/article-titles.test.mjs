@@ -6,7 +6,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { pendingTitles, vetTitle, translateTitles, pruneTitles, withTitles, withArchiveTitles, titleArticles, BATCH, MAX_CALLS, TITLE_FREE_MODEL, titleFreeConfig } from '../scripts/lib/article-titles.mjs'
-import { OPENROUTER_BASE_URL } from '../scripts/lib/culture-llm.mjs'
+import { OPENROUTER_BASE_URL, CLAUDE_BASE_URL, CLAUDE_TITLE_MODEL, claudeConfig } from '../scripts/lib/culture-llm.mjs'
 import { newsArticles } from '../src/newsFeed.js'
 import { pageArticles, articlePagesFor } from '../scripts/lib/article-pages.mjs'
 import { articleId } from '../src/articleId.js'
@@ -47,14 +47,14 @@ test('vetTitle : français resté, lien, balise, chiffre inventé ou perdu, long
 test('translateTitles : un appel par lot et par langue, titres vérifiés un à un', async () => {
   let n = 0
   const f = (u, o) => reply(/into German/.test(o.body) ? { 1: DE.replace('ss', 'ß'), 2: 'Ein Konzert in Jerewan' } : { 1: IT, 2: B.title })()
-  const out = await translateTitles({ articles: [A, B], cache: {}, config: CFG, freeConfig: null, log: quiet, fetchImpl: (...a) => (n++, f(...a)) })
+  const out = await translateTitles({ articles: [A, B], cache: {}, config: CFG, freeConfig: null, claudeConfig: null, log: quiet, fetchImpl: (...a) => (n++, f(...a)) })
   assert.equal(n, 2)
   assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
   assert.deepEqual(out[B.url], { src: B.title, de: 'Ein Konzert in Jerewan', n: 1 })
 })
 
 test('translateTitles : 429, réponse illisible, réseau coupé, sans clé — jamais d’exception', async () => {
-  const base = { articles: [A], cache: {}, config: CFG, freeConfig: null, log: quiet }
+  const base = { articles: [A], cache: {}, config: CFG, freeConfig: null, claudeConfig: null, log: quiet }
   assert.deepEqual(await translateTitles({ ...base, fetchImpl: async () => new Response('{}', { status: 429 }) }), {})
   assert.deepEqual(await translateTitles({ ...base, fetchImpl: async () => { throw new Error('x') } }), {})
   assert.deepEqual(await translateTitles({ ...base, config: { ...CFG, apiKey: '' }, fetchImpl: async () => assert.fail() }), {})
@@ -65,7 +65,7 @@ test('translateTitles : 429, réponse illisible, réseau coupé, sans clé — j
 test('translateTitles : MAX_CALLS lots par passage', async () => {
   let n = 0
   const many = Array.from({ length: BATCH * (MAX_CALLS + 2) }, (_, i) => ({ ...B, url: `u${i}` }))
-  await translateTitles({ articles: many, cache: {}, config: CFG, freeConfig: null, log: quiet, fetchImpl: (...a) => (n++, reply({})(...a)) })
+  await translateTitles({ articles: many, cache: {}, config: CFG, freeConfig: null, claudeConfig: null, log: quiet, fetchImpl: (...a) => (n++, reply({})(...a)) })
   assert.equal(n, MAX_CALLS)
 })
 
@@ -130,7 +130,7 @@ test('titleFreeConfig : OpenRouter et son modèle gratuit, rien sans clé', () =
 test('translateTitles : le modèle gratuit d’abord, Gemini n’est pas appelé', async () => {
   const hosts = []
   const fetchImpl = async (u, o) => (hosts.push(new URL(u).host), ok(answer(o)))
-  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, log: quiet, fetchImpl })
+  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, claudeConfig: null, log: quiet, fetchImpl })
   assert.deepEqual(hosts, ['or.test', 'or.test'])
   assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
 })
@@ -141,7 +141,7 @@ test('translateTitles : gratuit saturé → Gemini pour ce lot ET les suivants d
     hosts.push(new URL(u).host)
     return new URL(u).host === 'or.test' ? new Response('{}', { status: 429 }) : ok(answer(o))
   }
-  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, log: quiet, fetchImpl })
+  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, claudeConfig: null, log: quiet, fetchImpl })
   assert.deepEqual(hosts, ['or.test', 'x.test', 'x.test'])
   assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
 })
@@ -151,13 +151,48 @@ test('translateTitles : gratuit hors délai → Gemini aussi', async () => {
     if (new URL(u).host === 'or.test') throw Object.assign(new Error('délai'), { name: 'TimeoutError' })
     return ok(answer(o))
   }
-  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, log: quiet, fetchImpl })
+  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, claudeConfig: null, log: quiet, fetchImpl })
   assert.equal(out[A.url].de, DE)
 })
 
 test('translateTitles : sans clé Gemini, le gratuit seul traduit ; les deux absents, rien', async () => {
   const none = { ...CFG, apiKey: '' }
-  const out = await translateTitles({ articles: [A], cache: {}, config: none, freeConfig: FREE, log: quiet, fetchImpl: async (u, o) => ok(answer(o)) })
+  const out = await translateTitles({ articles: [A], cache: {}, config: none, freeConfig: FREE, claudeConfig: null, log: quiet, fetchImpl: async (u, o) => ok(answer(o)) })
   assert.equal(out[A.url].it, IT)
-  assert.deepEqual(await translateTitles({ articles: [A], cache: {}, config: none, freeConfig: null, log: quiet, fetchImpl: async () => assert.fail() }), {})
+  assert.deepEqual(await translateTitles({ articles: [A], cache: {}, config: none, freeConfig: null, claudeConfig: null, log: quiet, fetchImpl: async () => assert.fail() }), {})
+})
+
+// Banc du 21 déc. 2026 : Claude Haiku 5.5 tient les titres de/it au niveau de
+// Gemini Flash, et il est payé par le crédit API de l'abonnement Max. Il relève
+// donc le modèle gratuit AVANT Gemini. Jamais pour hy/ru : il y mêle les alphabets.
+const CLAUDE = { apiKey: 'c', model: CLAUDE_TITLE_MODEL, baseUrl: 'https://cl.test/v1/' }
+const hostOf = (u) => new URL(u).host
+
+test('claudeConfig : Haiku sur l’API Claude, rien sans clé', () => {
+  assert.deepEqual(claudeConfig({ ANTHROPIC_API_KEY: ' c \n' }), { apiKey: 'c', model: CLAUDE_TITLE_MODEL, baseUrl: CLAUDE_BASE_URL })
+  assert.equal(claudeConfig({}), null)
+})
+
+test('translateTitles : gratuit saturé → Claude, Gemini n’est pas appelé', async () => {
+  const hosts = []
+  const fetchImpl = async (u, o) => (hosts.push(hostOf(u)), hostOf(u) === 'or.test' ? new Response('{}', { status: 429 }) : ok(answer(o)))
+  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, claudeConfig: CLAUDE, log: quiet, fetchImpl })
+  assert.deepEqual(hosts, ['or.test', 'cl.test', 'cl.test'])
+  assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
+})
+
+test('translateTitles : clé Claude expirée (401) → Gemini reprend, sans perdre le lot', async () => {
+  const hosts = []
+  const fetchImpl = async (u, o) => (hosts.push(hostOf(u)), hostOf(u) === 'x.test' ? ok(answer(o)) : new Response('{}', { status: hostOf(u) === 'cl.test' ? 401 : 429 }))
+  const warns = []
+  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, claudeConfig: CLAUDE, log: { log: () => {}, warn: (m) => warns.push(m) }, fetchImpl })
+  assert.deepEqual(hosts, ['or.test', 'cl.test', 'x.test', 'x.test'])
+  assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
+  assert.ok(warns.some((w) => w.includes('✗ titre (claude)')), 'le signe au log')
+})
+
+test('translateTitles : le compte des lots par fournisseur est au log', async () => {
+  const logs = []
+  await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: null, claudeConfig: CLAUDE, log: { log: (m) => logs.push(m), warn: () => {} }, fetchImpl: async (u, o) => ok(answer(o)) })
+  assert.match(logs.at(-1), /0 lots gratuits, 2 claude, 0 gemini/)
 })

@@ -1,6 +1,7 @@
 // Les titres des articles que /de/ et /it/ lisent (fil français, Armenpress
 // anglais), traduits par lots : TITLE_FREE_MODEL (OpenRouter, gratuit) d'abord,
-// Gemini (llmConfig, payant) dès qu'il flanche. Le modèle gratuit se CHOISIT
+// puis Claude Haiku (claudeConfig, crédit de l'abonnement Max), puis Gemini
+// (llmConfig, payant). Celui qui flanche est écarté pour le reste du passage. Le modèle gratuit se CHOISIT
 // au banc d'essai, pas au hasard des replis : la version légère d'un autre
 // changeait les faits (« rapport d'ONG » → « UNO-Bericht », 1er déc. 2026), et
 // Gemini Flash-Lite invente des mots allemands (« Schachenschen », 21 déc.).
@@ -11,7 +12,7 @@
 // Un titre absent, périmé ou écarté retombe sur l'original, marqué dans sa langue
 // (titleLang). Le build seul applique le cache (withTitles) : news.json ne change pas.
 import { strayWords, allowedWords, frenchWords } from './brief-script.mjs'
-import { chat, llmConfig, explain, OPENROUTER_BASE_URL } from './culture-llm.mjs'
+import { chat, llmConfig, claudeConfig as defaultClaudeConfig, explain, OPENROUTER_BASE_URL } from './culture-llm.mjs'
 import { newsArticles } from '../../src/newsFeed.js'
 import { ARCHIVE_DAYS } from './article-resumes.mjs'
 import { EXTRA_FEEDS } from '../../src/newsLangs.js'
@@ -114,7 +115,7 @@ export function parseTitleReply(content) {
 
 // L'étape du scrape. Ne lève jamais ; signe de panne : « ✗ titre » au log.
 export async function translateTitles({
-  articles, cache, config = llmConfig(), freeConfig = titleFreeConfig(), fetchImpl = fetch,
+  articles, cache, config = llmConfig(), freeConfig = titleFreeConfig(), claudeConfig = defaultClaudeConfig(), fetchImpl = fetch,
   maxCalls = MAX_CALLS, budgetMs = BUDGET_MS, timeoutMs = 60000, log = console,
 }) {
   const next = { ...(cache ?? {}) }
@@ -123,16 +124,30 @@ export async function translateTitles({
     log.log('  titres: rien à traduire')
     return next
   }
-  if (!config.apiKey && !freeConfig) {
-    log.warn(`  ✗ titre: aucune clé (OpenRouter, Gemini) — ${todo.length} titres non traduits`)
+  // Dans l'ordre : le moins cher d'abord.
+  const chain = [['gratuit', freeConfig], ['claude', claudeConfig], ['gemini', config]].filter(([, c]) => c?.apiKey)
+  if (!chain.length) {
+    log.warn(`  ✗ titre: aucune clé (OpenRouter, Claude, Gemini) — ${todo.length} titres non traduits`)
     return next
   }
   const start = Date.now()
   let done = 0
-  let free = freeConfig
-  const via = { free: 0, paid: 0 }
-  const ask = async (cfg, lang, batch) =>
-    (await chat({ ...cfg, fetchImpl, timeoutMs, temperature: 0.2, messages: buildTitleMessages(batch, lang) })).text
+  const via = { gratuit: 0, claude: 0, gemini: 0 }
+  // Saturé, retiré, lent ou clé expirée : écarté, le suivant reprend ce lot.
+  const ask = async (lang, batch) => {
+    while (chain.length) {
+      const [name, cfg] = chain[0]
+      try {
+        const { text } = await chat({ ...cfg, fetchImpl, timeoutMs, temperature: 0.2, messages: buildTitleMessages(batch, lang) })
+        via[name]++
+        return text
+      } catch (err) {
+        log.warn(`  ✗ titre (${name}): ${name === 'gemini' ? explain(err) ?? err.message : err.message}`)
+        chain.shift()
+      }
+    }
+    return undefined
+  }
   // Un article qui manque dans les deux langues est dans les deux lots ; l'essai
   // n'est compté qu'une fois par passage.
   const tried = new Set()
@@ -142,42 +157,21 @@ export async function translateTitles({
     for (const [l, q] of queues) if (q.length > k * BATCH) jobs.push([l, q.slice(k * BATCH, (k + 1) * BATCH)])
   for (const [lang, batch] of jobs.slice(0, maxCalls)) {
     if (Date.now() - start >= budgetMs) break
-    try {
-      let text
-      if (free) {
-        try {
-          text = await ask(free, lang, batch)
-          via.free++
-        } catch (err) {
-          // Saturé, retiré ou lent : le reste du passage va à Gemini.
-          log.warn(`  ✗ titre (gratuit): ${err.message}`)
-          free = null
-          if (!config.apiKey) break
-        }
+    const text = await ask(lang, batch)
+    if (text === undefined) break
+    const reply = parseTitleReply(text)
+    batch.forEach((a, k) => {
+      const entry = { ...(fresh(next[a.url], a) ?? { src: a.title }) }
+      if (!tried.has(a.url)) entry.n = (entry.n ?? 0) + 1
+      tried.add(a.url)
+      if (vetTitle(reply[k + 1], lang, a.title)) {
+        entry[lang] = swiss(reply[k + 1].trim(), lang)
+        done++
       }
-      if (text === undefined) {
-        if (!config.apiKey) break
-        text = await ask(config, lang, batch)
-        via.paid++
-      }
-      const reply = parseTitleReply(text)
-      batch.forEach((a, k) => {
-        const entry = { ...(fresh(next[a.url], a) ?? { src: a.title }) }
-        if (!tried.has(a.url)) entry.n = (entry.n ?? 0) + 1
-        tried.add(a.url)
-        if (vetTitle(reply[k + 1], lang, a.title)) {
-          entry[lang] = swiss(reply[k + 1].trim(), lang)
-          done++
-        }
-        next[a.url] = entry
-      })
-    } catch (err) {
-      log.warn(`  ✗ titre: ${explain(err) ?? err.message}`)
-      // Quota, crédit ou clé : les lots suivants échoueraient pareil.
-      if (err.status) break
-    }
-  }
-  log.log(`  ✓ titres: ${done} traduits (de/it), ${pendingTitles(articles, next).length} articles restants — ${via.free} lots gratuits, ${via.paid} payants`)
+      next[a.url] = entry
+    })
+}
+  log.log(`  ✓ titres: ${done} traduits (de/it), ${pendingTitles(articles, next).length} articles restants — ${via.gratuit} lots gratuits, ${via.claude} claude, ${via.gemini} gemini`)
   return next
 }
 
