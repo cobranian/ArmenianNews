@@ -1,14 +1,17 @@
 // Les titres des articles que /de/ et /it/ lisent (fil français, Armenpress
-// anglais), traduits par lots par Gemini (GEMINI_FREE_API_KEY, puis GEMINI_API_KEY). Pas de
-// repli :free : sa version légère changeait les faits (« rapport d'ONG » → « UNO-
-// Bericht », 1er déc. 2026). Gemini absent = titre d'origine. Cache
+// anglais), traduits par lots : TITLE_FREE_MODEL (OpenRouter, gratuit) d'abord,
+// Gemini (llmConfig, payant) dès qu'il flanche. Le modèle gratuit se CHOISIT
+// au banc d'essai, pas au hasard des replis : la version légère d'un autre
+// changeait les faits (« rapport d'ONG » → « UNO-Bericht », 1er déc. 2026), et
+// Gemini Flash-Lite invente des mots allemands (« Schachenschen », 21 déc.).
+// Les deux absents = titre d'origine. Cache
 // src/data/article-titles.json : { url: { src, de, it, n } } — `src` est le titre
 // traduit (changé, il est retraduit), `n` le nombre d'essais.
 //
 // Un titre absent, périmé ou écarté retombe sur l'original, marqué dans sa langue
 // (titleLang). Le build seul applique le cache (withTitles) : news.json ne change pas.
 import { strayWords, allowedWords, frenchWords } from './brief-script.mjs'
-import { chat, llmConfig, explain } from './culture-llm.mjs'
+import { chat, llmConfig, explain, OPENROUTER_BASE_URL } from './culture-llm.mjs'
 import { newsArticles } from '../../src/newsFeed.js'
 import { ARCHIVE_DAYS } from './article-resumes.mjs'
 import { EXTRA_FEEDS } from '../../src/newsLangs.js'
@@ -19,6 +22,14 @@ export const MAX_CALLS = 6
 export const MAX_ATTEMPTS = 3
 export const BUDGET_MS = 120000
 const MAX_LEN = 260
+// Banc du 21 déc. 2026, 40 titres : aucun mot inventé, noms propres gardés,
+// 18 à 22 s par lot. S'il est retiré (404), Gemini reprend sans bruit : le
+// signe est « ✗ titre (gratuit) » au log de chaque passage.
+export const TITLE_FREE_MODEL = 'nvidia/nemotron-3.5-super-vl:free'
+export function titleFreeConfig(env = process.env) {
+  const apiKey = (env.OPENROUTER_API_KEY ?? '').trim()
+  return apiKey ? { apiKey, model: TITLE_FREE_MODEL, baseUrl: OPENROUTER_BASE_URL } : null
+}
 
 // Les articles dont /de/ ou /it/ montre le titre : le fil, puis l'archive de
 // moins de 30 jours des mêmes éditions (pageArticles décidera des pages).
@@ -103,7 +114,7 @@ export function parseTitleReply(content) {
 
 // L'étape du scrape. Ne lève jamais ; signe de panne : « ✗ titre » au log.
 export async function translateTitles({
-  articles, cache, config = llmConfig(), fetchImpl = fetch,
+  articles, cache, config = llmConfig(), freeConfig = titleFreeConfig(), fetchImpl = fetch,
   maxCalls = MAX_CALLS, budgetMs = BUDGET_MS, timeoutMs = 60000, log = console,
 }) {
   const next = { ...(cache ?? {}) }
@@ -112,12 +123,16 @@ export async function translateTitles({
     log.log('  titres: rien à traduire')
     return next
   }
-  if (!config.apiKey) {
-    log.warn(`  ✗ titre: clé Gemini absente — ${todo.length} titres non traduits`)
+  if (!config.apiKey && !freeConfig) {
+    log.warn(`  ✗ titre: aucune clé (OpenRouter, Gemini) — ${todo.length} titres non traduits`)
     return next
   }
   const start = Date.now()
   let done = 0
+  let free = freeConfig
+  const via = { free: 0, paid: 0 }
+  const ask = async (cfg, lang, batch) =>
+    (await chat({ ...cfg, fetchImpl, timeoutMs, temperature: 0.2, messages: buildTitleMessages(batch, lang) })).text
   // Un article qui manque dans les deux langues est dans les deux lots ; l'essai
   // n'est compté qu'une fois par passage.
   const tried = new Set()
@@ -128,7 +143,23 @@ export async function translateTitles({
   for (const [lang, batch] of jobs.slice(0, maxCalls)) {
     if (Date.now() - start >= budgetMs) break
     try {
-      const { text } = await chat({ ...config, fetchImpl, timeoutMs, temperature: 0.2, messages: buildTitleMessages(batch, lang) })
+      let text
+      if (free) {
+        try {
+          text = await ask(free, lang, batch)
+          via.free++
+        } catch (err) {
+          // Saturé, retiré ou lent : le reste du passage va à Gemini.
+          log.warn(`  ✗ titre (gratuit): ${err.message}`)
+          free = null
+          if (!config.apiKey) break
+        }
+      }
+      if (text === undefined) {
+        if (!config.apiKey) break
+        text = await ask(config, lang, batch)
+        via.paid++
+      }
       const reply = parseTitleReply(text)
       batch.forEach((a, k) => {
         const entry = { ...(fresh(next[a.url], a) ?? { src: a.title }) }
@@ -146,7 +177,7 @@ export async function translateTitles({
       if (err.status) break
     }
   }
-  log.log(`  ✓ titres: ${done} traduits (de/it), ${pendingTitles(articles, next).length} articles restants`)
+  log.log(`  ✓ titres: ${done} traduits (de/it), ${pendingTitles(articles, next).length} articles restants — ${via.free} lots gratuits, ${via.paid} payants`)
   return next
 }
 

@@ -717,6 +717,9 @@ de production servent toujours depuis la racine de leur domaine.
 - **Deux clés Gemini pour le texte** (`llmConfig`, `scripts/lib/culture-llm.mjs`) : `GEMINI_FREE_API_KEY` (projet sans
   facturation) d'abord, `GEMINI_API_KEY` si elle est refusée. Quota gratuit épuisé : rien ne casse, la facture remonte ;
   signe : `gemini : N appels gratuits, M payants` au log de chaque passage (la sonde du tableau de bord ne voit qu'un instant). Voix et images : clé payante seule.
+- **Titres de/it : un modèle gratuit d'abord** (`TITLE_FREE_MODEL`, `scripts/lib/article-titles.mjs`, OpenRouter), Gemini payant en relève. Il se choisit
+  au banc d'essai (21 déc. 2026 : Flash-Lite invente des mots allemands ; la clé Gemini gratuite rend 503 sur Flash et n'offre que 20 requêtes/jour).
+  Retiré ou saturé, rien ne casse et la facture remonte ; signe : `✗ titre (gratuit)` et « N lots gratuits, M payants » au log.
 - **Résumés d'articles** (`scripts/lib/article-resumes.mjs`) : passent en DERNIER sur le quota `:free` ;
   `src/data/article-resumes` doit rester dans le `git add` de `hourly.yml` (sinon refaits chaque heure) ;
   signe de panne `✗ résumé-article`.
