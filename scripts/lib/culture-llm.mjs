@@ -6,6 +6,17 @@
 export const DEFAULT_BASE_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/'
 export const DEFAULT_MODEL = 'gemini-flash-latest'
 export const LLM_TIMEOUT_MS = 180000
+// L'API Claude, par son point d'accès compatible OpenAI. Payée par le crédit
+// API de l'abonnement Max (100 $/mois, perdu s'il n'est pas dépensé) : aucun
+// moyen de paiement n'est enregistré, un crédit épuisé REFUSE, il ne facture pas.
+// Haiku : titres de/it seulement — en hy/ru il mêle les alphabets
+// (« կosmopolitism », « Чанаghчи », banc du 21 déc. 2026).
+export const CLAUDE_BASE_URL = 'https://api.anthropic.com/v1/'
+export const CLAUDE_TITLE_MODEL = 'claude-haiku-5-5'
+export function claudeConfig(env = process.env) {
+  const apiKey = (env.ANTHROPIC_API_KEY ?? '').trim()
+  return apiKey ? { apiKey, model: CLAUDE_TITLE_MODEL, baseUrl: CLAUDE_BASE_URL } : null
+}
 
 // La clé suit le point d'accès : pointé sur OpenRouter (ARTICLES_BASE_URL), le
 // job prend OPENROUTER_API_KEY, le secret que la brève utilise déjà — sinon
@@ -111,7 +122,13 @@ async function chatOnce({
     // Sur OpenRouter, le raisonnement est coupé comme pour la brève et le
     // classement : allumé, nemotron-3-ultra dépassait le délai de 180 s même
     // sur un paragraphe (mesuré le 2 nov. 2026). Gemini ne reçoit rien de plus.
-    body: JSON.stringify({ model, temperature, messages, ...(/openrouter\.ai/.test(baseUrl) ? { reasoning: { enabled: false } } : {}) }),
+    // L'API Claude refuse `temperature` (HTTP 400, « deprecated for this model »).
+    body: JSON.stringify({
+      model,
+      ...(/api\.anthropic\.com/.test(baseUrl) ? {} : { temperature }),
+      messages,
+      ...(/openrouter\.ai/.test(baseUrl) ? { reasoning: { enabled: false } } : {}),
+    }),
     signal: AbortSignal.timeout(timeoutMs),
   })
   if (!res.ok) {

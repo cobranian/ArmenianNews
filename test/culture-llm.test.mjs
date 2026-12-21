@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import {
   chat, chatDraft, chatResilient, isUnavailable, isKeyRefused, explain, llmConfig, DEFAULT_BASE_URL, DEFAULT_MODEL,
-  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState, geminiKeyCounts,
+  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState, geminiKeyCounts, CLAUDE_BASE_URL,
 } from '../scripts/lib/culture-llm.mjs'
 
 const fake = (status, body, seen = {}) => async (url, init) => {
@@ -436,4 +436,19 @@ test('geminiKeyCounts : compte les appels servis par chaque clé', async () => {
   await chat({ ...two, fetchImpl: byKey({ FREE_K: 429, PAID_K: OK }) })
   await chat({ ...two, fetchImpl: byKey({ FREE_K: OK, PAID_K: OK }) })
   assert.deepEqual(geminiKeyCounts(), { free: 1, paid: 2 })
+})
+
+// L'API Claude refuse le réglage : « `temperature` is deprecated for this
+// model » (HTTP 400, mesuré le 21 déc. 2026). Les autres le reçoivent toujours.
+test('chat : pas de temperature vers l’API Claude, toujours vers les autres', async () => {
+  const bodies = []
+  const fetchImpl = async (u, init) => {
+    bodies.push(JSON.parse(init.body))
+    return new Response(JSON.stringify({ choices: [{ message: { content: 'ok' } }] }), { status: 200 })
+  }
+  const m = [{ role: 'user', content: 'x' }]
+  await chat({ baseUrl: CLAUDE_BASE_URL, model: 'claude-haiku-5-5', apiKey: 'k', temperature: 0.2, messages: m, fetchImpl })
+  await chat({ baseUrl: 'https://x.test/v1/', model: 'm', apiKey: 'k', temperature: 0.2, messages: m, fetchImpl })
+  assert.equal('temperature' in bodies[0], false)
+  assert.equal(bodies[1].temperature, 0.2)
 })
