@@ -5,7 +5,8 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { pendingTitles, vetTitle, translateTitles, pruneTitles, withTitles, withArchiveTitles, titleArticles, BATCH, MAX_CALLS } from '../scripts/lib/article-titles.mjs'
+import { pendingTitles, vetTitle, translateTitles, pruneTitles, withTitles, withArchiveTitles, titleArticles, BATCH, MAX_CALLS, TITLE_FREE_MODEL, titleFreeConfig } from '../scripts/lib/article-titles.mjs'
+import { OPENROUTER_BASE_URL } from '../scripts/lib/culture-llm.mjs'
 import { newsArticles } from '../src/newsFeed.js'
 import { pageArticles, articlePagesFor } from '../scripts/lib/article-pages.mjs'
 import { articleId } from '../src/articleId.js'
@@ -46,14 +47,14 @@ test('vetTitle : français resté, lien, balise, chiffre inventé ou perdu, long
 test('translateTitles : un appel par lot et par langue, titres vérifiés un à un', async () => {
   let n = 0
   const f = (u, o) => reply(/into German/.test(o.body) ? { 1: DE.replace('ss', 'ß'), 2: 'Ein Konzert in Jerewan' } : { 1: IT, 2: B.title })()
-  const out = await translateTitles({ articles: [A, B], cache: {}, config: CFG, log: quiet, fetchImpl: (...a) => (n++, f(...a)) })
+  const out = await translateTitles({ articles: [A, B], cache: {}, config: CFG, freeConfig: null, log: quiet, fetchImpl: (...a) => (n++, f(...a)) })
   assert.equal(n, 2)
   assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
   assert.deepEqual(out[B.url], { src: B.title, de: 'Ein Konzert in Jerewan', n: 1 })
 })
 
 test('translateTitles : 429, réponse illisible, réseau coupé, sans clé — jamais d’exception', async () => {
-  const base = { articles: [A], cache: {}, config: CFG, log: quiet }
+  const base = { articles: [A], cache: {}, config: CFG, freeConfig: null, log: quiet }
   assert.deepEqual(await translateTitles({ ...base, fetchImpl: async () => new Response('{}', { status: 429 }) }), {})
   assert.deepEqual(await translateTitles({ ...base, fetchImpl: async () => { throw new Error('x') } }), {})
   assert.deepEqual(await translateTitles({ ...base, config: { ...CFG, apiKey: '' }, fetchImpl: async () => assert.fail() }), {})
@@ -64,7 +65,7 @@ test('translateTitles : 429, réponse illisible, réseau coupé, sans clé — j
 test('translateTitles : MAX_CALLS lots par passage', async () => {
   let n = 0
   const many = Array.from({ length: BATCH * (MAX_CALLS + 2) }, (_, i) => ({ ...B, url: `u${i}` }))
-  await translateTitles({ articles: many, cache: {}, config: CFG, log: quiet, fetchImpl: (...a) => (n++, reply({})(...a)) })
+  await translateTitles({ articles: many, cache: {}, config: CFG, freeConfig: null, log: quiet, fetchImpl: (...a) => (n++, reply({})(...a)) })
   assert.equal(n, MAX_CALLS)
 })
 
@@ -112,4 +113,51 @@ test('branchements : cache commité, plugin, build, scrape', () => {
   const s = lire('../scripts/scrape.mjs')
   assert.ok(s.indexOf('translateTitles(') > s.indexOf('summarizeAgenda(') && s.indexOf('translateTitles(') < s.indexOf('summarizeArticles('))
   assert.match(lire('../src/components/UneGrid.jsx'), /a\.titleLang !== lang/)
+})
+
+// Banc du 21 déc. 2026 (40 titres) : nemotron-3.5-super-vl:free rend un
+// allemand sans mot inventé ni nom réécrit, là où Gemini Flash-Lite écrivait
+// « Schachenschen ». Il passe donc d'abord, et Gemini (payant) le relève.
+const FREE = { apiKey: 'or', model: TITLE_FREE_MODEL, baseUrl: 'https://or.test/v1/' }
+const ok = (o) => new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(o) } }] }), { status: 200 })
+const answer = (o) => (/into German/.test(o.body) ? { 1: DE } : { 1: IT })
+
+test('titleFreeConfig : OpenRouter et son modèle gratuit, rien sans clé', () => {
+  assert.deepEqual(titleFreeConfig({ OPENROUTER_API_KEY: ' or \n' }), { apiKey: 'or', model: TITLE_FREE_MODEL, baseUrl: OPENROUTER_BASE_URL })
+  assert.equal(titleFreeConfig({}), null)
+})
+
+test('translateTitles : le modèle gratuit d’abord, Gemini n’est pas appelé', async () => {
+  const hosts = []
+  const fetchImpl = async (u, o) => (hosts.push(new URL(u).host), ok(answer(o)))
+  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, log: quiet, fetchImpl })
+  assert.deepEqual(hosts, ['or.test', 'or.test'])
+  assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
+})
+
+test('translateTitles : gratuit saturé → Gemini pour ce lot ET les suivants du passage', async () => {
+  const hosts = []
+  const fetchImpl = async (u, o) => {
+    hosts.push(new URL(u).host)
+    return new URL(u).host === 'or.test' ? new Response('{}', { status: 429 }) : ok(answer(o))
+  }
+  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, log: quiet, fetchImpl })
+  assert.deepEqual(hosts, ['or.test', 'x.test', 'x.test'])
+  assert.deepEqual(out[A.url], { src: A.title, de: DE, it: IT, n: 1 })
+})
+
+test('translateTitles : gratuit hors délai → Gemini aussi', async () => {
+  const fetchImpl = async (u, o) => {
+    if (new URL(u).host === 'or.test') throw Object.assign(new Error('délai'), { name: 'TimeoutError' })
+    return ok(answer(o))
+  }
+  const out = await translateTitles({ articles: [A], cache: {}, config: CFG, freeConfig: FREE, log: quiet, fetchImpl })
+  assert.equal(out[A.url].de, DE)
+})
+
+test('translateTitles : sans clé Gemini, le gratuit seul traduit ; les deux absents, rien', async () => {
+  const none = { ...CFG, apiKey: '' }
+  const out = await translateTitles({ articles: [A], cache: {}, config: none, freeConfig: FREE, log: quiet, fetchImpl: async (u, o) => ok(answer(o)) })
+  assert.equal(out[A.url].it, IT)
+  assert.deepEqual(await translateTitles({ articles: [A], cache: {}, config: none, freeConfig: null, log: quiet, fetchImpl: async () => assert.fail() }), {})
 })

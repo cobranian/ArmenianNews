@@ -6,7 +6,7 @@
 //
 //   node scripts/publication-check.mjs --body <issue.md> --comment <comment.md> [--previous <ancien-corps.md>]
 //
-// Variables : GEMINI_API_KEY, OPENROUTER_API_KEY (et ARTICLES_*), les secrets
+// Variables : GEMINI_API_KEY, GEMINI_FREE_API_KEY, OPENROUTER_API_KEY (et ARTICLES_*), les secrets
 // des réseaux, SOCIAL_LIVE, GH_TOKEN et GITHUB_REPOSITORY (API GitHub).
 // Chaque mesure échoue seule : une API muette devient une ligne du tableau,
 // jamais un tableau absent.
@@ -87,7 +87,12 @@ async function probe(cfg) {
 async function models() {
   const cfg = llmConfig(env)
   const label = /openrouter\.ai/.test(cfg.baseUrl) ? 'OpenRouter (principal)' : 'Gemini'
-  const primary = { label, model: cfg.model, ...(await probe({ ...cfg, label })) }
+  // Deux clés Gemini : chacune est sondée SEULE. La sonde gratuite ne doit pas
+  // retomber sur la payante (elle dirait toujours « ok »), et le « principal »
+  // reste la clé payante, celle dont la panne arrête tout.
+  const { paidKey, ...freeCfg } = cfg
+  const free = paidKey ? await probe({ ...freeCfg, label: 'Gemini gratuit' }) : undefined
+  const primary = { label, model: cfg.model, ...(await probe({ ...freeCfg, ...(paidKey ? { apiKey: paidKey } : {}), label })) }
   const fallbacks = []
   for (const model of CULTURE_FALLBACK_MODELS) {
     if (!env.OPENROUTER_API_KEY) {
@@ -96,7 +101,7 @@ async function models() {
     }
     fallbacks.push({ model, ...(await probe({ baseUrl: OPENROUTER_BASE_URL, model, apiKey: env.OPENROUTER_API_KEY, label: 'OpenRouter' })) })
   }
-  return checkModels({ primary, fallbacks })
+  return checkModels({ primary, fallbacks, free })
 }
 
 // --- GitHub

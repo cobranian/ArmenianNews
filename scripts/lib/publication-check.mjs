@@ -41,9 +41,24 @@ const days = (a, b) => Math.floor((a - b) / 86_400_000)
 
 // --- Les vérifications : chacune rend des lignes { key, level, text, action? }
 
-export function checkModels({ primary, fallbacks }) {
+// `free` : la sonde de la clé Gemini gratuite (GEMINI_FREE_API_KEY), absente
+// quand cette clé n'est pas posée. Refusée, rien ne casse : chaque appel
+// repart sur la clé payante, et seule cette ligne dit que la facture remonte.
+export function checkModels({ primary, fallbacks, free }) {
   const out = []
   const anyFallback = fallbacks.some((f) => f.ok)
+  // La sonde ne voit qu'un instant : un quota épuisé entre deux passages lui
+  // échappe, d'où le renvoi au compte que chaque run écrit à son log.
+  if (free?.ok) out.push({ key: 'llm-free', level: 'ok', text: 'Gemini gratuit répond — la part payante se lit au log : « gemini : N appels gratuits, M payants »' })
+  // Sans statut (délai, réseau) : aucun changement de clé n'a lieu, panne passagère.
+  else if (free && !free.status) out.push({ key: 'llm-free-ko', level: 'info', text: `${free.explain} — passager, le texte attend` })
+  else if (free)
+    out.push({
+      key: `llm-free-${free.status ?? 'ko'}`,
+      level: 'faire',
+      text: `${free.status === 429 ? 'Gemini gratuit : quota gratuit atteint (HTTP 429)' : free.explain} — le texte passe par la clé payante en attendant`,
+      action: free.status === 429 ? 'Lire le quota sur aistudio.google.com/rate-limit (projet gratuit)' : 'Vérifier la clé GEMINI_FREE_API_KEY',
+    })
   if (primary.ok) out.push({ key: 'llm-primary', level: 'ok', text: `${primary.label} répond (\`${primary.model}\`)` })
   else
     out.push({

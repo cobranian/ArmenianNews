@@ -397,3 +397,40 @@ test('checkVideoCatchup : un video.yml en cours n’a pas encore inscrit son tra
   const rows = checkVideoCatchup({ articles: [{ slug: 'ani', result: shortsOf('fr') }], videos: {}, queue: { items: [] }, rendering: true })
   assert.deepEqual(rows, [])
 })
+
+// --- La clé Gemini gratuite (21 déc. 2026) : épuisée, rien ne casse, la
+// facture remonte. Le tableau de bord est le seul endroit qui le dit.
+const vivant = { primary: { label: 'Gemini', model: 'g', ok: true }, fallbacks: [{ model: 'a:free', ok: true }] }
+
+test('clé gratuite qui répond : ligne ok', () => {
+  const row = checkModels({ ...vivant, free: { ok: true } }).find((r) => r.key === 'llm-free')
+  assert.deepEqual(row, { key: 'llm-free', level: 'ok', text: 'Gemini gratuit répond — la part payante se lit au log : « gemini : N appels gratuits, M payants »' })
+})
+
+test('clé gratuite en 429 : à faire, la clé payante paie', () => {
+  const row = checkModels({ ...vivant, free: { ok: false, status: 429, explain: 'Gemini gratuit : quota atteint (HTTP 429)' } }).find((r) => r.key === 'llm-free-429')
+  assert.equal(row.level, 'faire')
+  assert.match(row.text, /quota gratuit atteint/)
+  assert.match(row.text, /clé payante/)
+  assert.equal(row.action, 'Lire le quota sur aistudio.google.com/rate-limit (projet gratuit)')
+})
+
+test('clé gratuite refusée (401/403) : à faire, vérifier GEMINI_FREE_API_KEY', () => {
+  for (const status of [401, 403]) {
+    const row = checkModels({ ...vivant, free: { ok: false, status, explain: 'Gemini gratuit : clé refusée' } }).find((r) => r.key === `llm-free-${status}`)
+    assert.equal(row.level, 'faire')
+    assert.match(row.action, /GEMINI_FREE_API_KEY/)
+    assert.match(row.text, /clé payante/)
+  }
+})
+
+test('sans clé gratuite : aucune ligne de plus', () => {
+  assert.deepEqual(checkModels({ ...vivant, free: undefined }), checkModels(vivant))
+  assert.ok(!checkModels(vivant).some((r) => r.key.startsWith('llm-free')))
+})
+
+test('clé gratuite injoignable (délai, sans statut) : info, sans annoncer un repli payant qui n’a pas lieu', () => {
+  const row = checkModels({ ...vivant, free: { ok: false, explain: 'Gemini gratuit : injoignable (délai dépassé)' } }).find((r) => r.key.startsWith('llm-free'))
+  assert.equal(row.level, 'info')
+  assert.doesNotMatch(row.text, /clé payante/)
+})
