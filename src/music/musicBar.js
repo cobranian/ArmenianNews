@@ -70,6 +70,8 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
     // large et basse (global.css), 80 px pour l'un, 100 px pour l'autre
     iframe.parentNode?.classList.toggle('mbar-player--strip', m.shape === 'strip')
     iframe.parentNode?.classList.toggle('mbar-player--band', m.shape === 'band')
+    // « Appuyez sur ▶ dans le lecteur » : une ligne de 24 px au-dessus du bandeau
+    iframe.parentNode?.classList.toggle('mbar-player--hint', m.hint === true)
     const patch = {}
     if (Number.isInteger(m.i) && m.i !== state.i && state.songs[m.i]) patch.i = m.i
     const playing = m.playing === true

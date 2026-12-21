@@ -2015,9 +2015,16 @@ html:not(.js) [data-theme-toggle] {
    ============================================================ */
 :root {
   --rbar-h: 60px;
+  /* La zone sûre du bas. Firefox Android l'annonce (48 px, la barre de navigation) alors que sa fenêtre
+     s'arrête au-dessus : 48 px vides sous la barre (mesuré le 2026-12-21). theme-init.js pose alors
+     html.no-safe-b. */
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+html.no-safe-b {
+  --safe-b: 0px;
 }
 body:has(> #radio-bar) {
-  padding-bottom: calc(var(--rbar-h) + env(safe-area-inset-bottom));
+  padding-bottom: calc(var(--rbar-h) + var(--safe-b));
 }
 .rbar {
   position: fixed;
@@ -2025,7 +2032,7 @@ body:has(> #radio-bar) {
   right: 0;
   bottom: 0;
   z-index: 90; /* sous le lecteur vidéo et la visionneuse (200) */
-  padding-bottom: env(safe-area-inset-bottom);
+  padding-bottom: var(--safe-b);
   background: rgba(16, 15, 13, 0.97);
   backdrop-filter: blur(14px) saturate(1.2);
   -webkit-backdrop-filter: blur(14px) saturate(1.2);
@@ -5907,7 +5914,7 @@ html:lang(hy) .rubricbar__list li::before {
   justify-content: center;
   align-items: center;
   gap: 6px;
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-bottom: var(--safe-b);
 }
 .vp__rail span {
   flex: 0 1 30px;
@@ -5943,7 +5950,7 @@ html:lang(hy) .rubricbar__list li::before {
      sur ordinateur ; le glissement reste. */
   .vp__nav {
     top: auto;
-    bottom: calc(6px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(6px + var(--safe-b));
     transform: none;
     width: 44px;
     height: 44px;
@@ -5970,7 +5977,7 @@ html:lang(hy) .rubricbar__list li::before {
     min-width: 2px;
   }
   .vp__stage {
-    inset: calc(98px + env(safe-area-inset-top, 0px)) 0 calc(56px + env(safe-area-inset-bottom, 0px));
+    inset: calc(98px + env(safe-area-inset-top, 0px)) 0 calc(56px + var(--safe-b));
   }
   .vp__frame {
     width: 100%;
@@ -5985,10 +5992,10 @@ html:lang(hy) .rubricbar__list li::before {
     left: 0;
     right: 0;
     bottom: 0;
-    height: calc(56px + env(safe-area-inset-bottom, 0px));
+    height: calc(56px + var(--safe-b));
     margin: 0;
     /* La place des deux flèches (44 px + 12 px de bord + 8 px d'air). */
-    padding: 0 64px env(safe-area-inset-bottom, 0px);
+    padding: 0 64px var(--safe-b);
     font-family: var(--font-body);
     font-size-adjust: var(--fsa-body);
     font-size: 0.82rem;
@@ -6383,7 +6390,7 @@ a.vcard:hover {
 .mbar-player {
   position: fixed;
   right: 12px;
-  bottom: calc(var(--rbar-h) + env(safe-area-inset-bottom) + 12px);
+  bottom: calc(var(--rbar-h) + var(--safe-b) + 12px);
   z-index: 91;
   width: min(300px, calc(100vw - 24px));
   height: 170px;
@@ -6404,7 +6411,7 @@ a.vcard:hover {
 @media (max-width: 640px) {
   .mbar-player {
     right: 8px;
-    bottom: calc(var(--rbar-h) + env(safe-area-inset-bottom) + 8px);
+    bottom: calc(var(--rbar-h) + var(--safe-b) + 8px);
     width: 176px;
     height: 99px;
     border-radius: 10px;
@@ -6419,6 +6426,13 @@ a.vcard:hover {
   /* SoundCloud : à 100 px, pochette, titre et onde tiennent dans le bandeau */
   .mbar-player--band {
     height: 100px;
+  }
+  /* le message d'appui occupe 24 px au-dessus du bandeau, qui garde sa hauteur */
+  .mbar-player--strip.mbar-player--hint {
+    height: 104px;
+  }
+  .mbar-player--band.mbar-player--hint {
+    height: 124px;
   }
   body:has(.nav__links.is-open) .mbar-player {
     opacity: 0;
