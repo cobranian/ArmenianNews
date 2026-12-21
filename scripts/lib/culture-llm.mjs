@@ -13,6 +13,10 @@ export const LLM_TIMEOUT_MS = 180000
 // (« կosmopolitism », « Чанаghчи », banc du 21 déc. 2026).
 export const CLAUDE_BASE_URL = 'https://api.anthropic.com/v1/'
 export const CLAUDE_TITLE_MODEL = 'claude-haiku-5-5'
+// Opus : traductions Culture. Banc du 21 déc. 2026, 3 articles en hy et ru :
+// 6 sur 6 passent la garde d'alphabet, « Չանախչի » restitué (Sonnet écrivait
+// « Շանաղչի »), ponctuation arménienne. ~0,12 $ la traduction.
+export const CLAUDE_TRANSLATE_MODEL = 'claude-opus-5-5'
 export function claudeConfig(env = process.env) {
   const apiKey = (env.ANTHROPIC_API_KEY ?? '').trim()
   return apiKey ? { apiKey, model: CLAUDE_TITLE_MODEL, baseUrl: CLAUDE_BASE_URL } : null
@@ -267,6 +271,27 @@ export async function chatResilient({ messages, temperature, env = process.env, 
     }
   }
   throw Object.assign(last, { primaryError: first })
+}
+
+// Les traductions Culture : Claude Opus d'abord, puis chatResilient (Gemini,
+// puis le secours :free). Opus est un modèle PRINCIPAL, pas un repli :
+// `fellBack` reste faux et l'article se fusionne d'office. Refusé une fois
+// (crédit du mois épuisé, clé expirée, panne), il est écarté pour le reste du
+// run — `sticky.claudeOff` — et le signe est « ✗ claude » au log. Une fois le
+// run replié sur le secours (`sticky.model`), il n'est plus tenté : un seul
+// ton par run.
+export async function chatTranslate({ messages, temperature, env = process.env, fetchImpl, sticky = null, log = console } = {}) {
+  const key = (env.ANTHROPIC_API_KEY ?? '').trim()
+  if (key && !sticky?.model && !sticky?.claudeOff) {
+    try {
+      const r = await chat({ messages, temperature, fetchImpl, baseUrl: CLAUDE_BASE_URL, model: CLAUDE_TRANSLATE_MODEL, apiKey: key })
+      return { ...r, model: CLAUDE_TRANSLATE_MODEL, fellBack: false, primaryError: null }
+    } catch (err) {
+      log.warn(`  ✗ claude: ${explain(err, 'Claude')} — traduction par Gemini`)
+      if (sticky) sticky.claudeOff = true
+    }
+  }
+  return chatResilient({ messages, temperature, env, fetchImpl, sticky })
 }
 
 // Nom historique, gardé pour les appelants de la rédaction.
