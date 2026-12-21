@@ -280,19 +280,22 @@ export async function chatResilient({ messages, temperature, env = process.env, 
 // run — `sticky.claudeOff` — et le signe est « ✗ claude » au log. Une fois le
 // run replié sur le secours (`sticky.model`), il n'est plus tenté : un seul
 // ton par run.
-export async function chatTranslate({ messages, temperature, env = process.env, fetchImpl, sticky = null, log = console } = {}) {
+export async function chatClaudeFirst({ messages, temperature, env = process.env, fetchImpl, sticky = null, log = console } = {}) {
   const key = (env.ANTHROPIC_API_KEY ?? '').trim()
   if (key && !sticky?.model && !sticky?.claudeOff) {
     try {
       const r = await chat({ messages, temperature, fetchImpl, baseUrl: CLAUDE_BASE_URL, model: CLAUDE_TRANSLATE_MODEL, apiKey: key })
       return { ...r, model: CLAUDE_TRANSLATE_MODEL, fellBack: false, primaryError: null }
     } catch (err) {
-      log.warn(`  ✗ claude: ${explain(err, 'Claude')} — traduction par Gemini`)
+      log.warn(`  ✗ claude: ${explain(err, 'Claude')} — Gemini prend la relève`)
       if (sticky) sticky.claudeOff = true
     }
   }
   return chatResilient({ messages, temperature, env, fetchImpl, sticky })
 }
+
+// Les traductions Culture l’appellent sous ce nom ; le brouillon, sous l’autre.
+export const chatTranslate = chatClaudeFirst
 
 // Nom historique, gardé pour les appelants de la rédaction.
 export const chatDraft = (opts) => chatResilient(opts)
