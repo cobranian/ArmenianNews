@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import {
   chat, chatDraft, chatResilient, isUnavailable, isKeyRefused, explain, llmConfig, DEFAULT_BASE_URL, DEFAULT_MODEL,
-  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState, geminiKeyCounts, CLAUDE_BASE_URL,
+  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState, geminiKeyCounts, CLAUDE_BASE_URL, CLAUDE_TRANSLATE_MODEL, chatTranslate,
 } from '../scripts/lib/culture-llm.mjs'
 
 const fake = (status, body, seen = {}) => async (url, init) => {
@@ -451,4 +451,59 @@ test('chat : pas de temperature vers l’API Claude, toujours vers les autres', 
   await chat({ baseUrl: 'https://x.test/v1/', model: 'm', apiKey: 'k', temperature: 0.2, messages: m, fetchImpl })
   assert.equal('temperature' in bodies[0], false)
   assert.equal(bodies[1].temperature, 0.2)
+})
+
+// Traductions Culture : Claude Opus d'abord (banc du 21 déc. 2026 : 6
+// traductions hy/ru sur 6 passent les gardes, noms propres restitués), payé
+// par le crédit API de l'abonnement Max. Ce n'est PAS un repli : `fellBack`
+// reste faux, l'article est fusionné d'office comme avec Gemini.
+const hostReply = (table, calls = []) => async (url, init) => {
+  const host = new URL(url).host
+  calls.push(host)
+  const r = table[host]
+  return typeof r === 'number' ? new Response('{}', { status: r }) : new Response(JSON.stringify({ model: JSON.parse(init.body).model, choices: [{ message: { content: r } }] }), { status: 200 })
+}
+const tEnv = { GEMINI_API_KEY: 'g', OPENROUTER_API_KEY: 'o', ANTHROPIC_API_KEY: 'c' }
+
+test('chatTranslate : Opus d’abord, Gemini n’est pas appelé, pas un repli', async () => {
+  const calls = []
+  const r = await chatTranslate({ messages, env: tEnv, sticky: {}, fetchImpl: hostReply({ 'api.anthropic.com': 'opus' }, calls) })
+  assert.deepEqual(calls, ['api.anthropic.com'])
+  assert.equal(r.text, 'opus')
+  assert.equal(r.model, CLAUDE_TRANSLATE_MODEL)
+  assert.equal(r.fellBack, false)
+})
+
+test('chatTranslate : Claude refusé (crédit épuisé, clé expirée) → Gemini pour cette langue ET les suivantes', async () => {
+  const calls = []
+  const sticky = {}
+  const fetchImpl = hostReply({ 'api.anthropic.com': 401, 'generativelanguage.googleapis.com': 'gemini' }, calls)
+  const a = await chatTranslate({ messages, env: tEnv, sticky, fetchImpl })
+  const b = await chatTranslate({ messages, env: tEnv, sticky, fetchImpl })
+  assert.deepEqual(calls, ['api.anthropic.com', 'generativelanguage.googleapis.com', 'generativelanguage.googleapis.com'])
+  assert.equal(a.text, 'gemini')
+  assert.equal(a.fellBack, false, 'Gemini reste un modèle principal')
+  assert.equal(b.text, 'gemini')
+})
+
+test('chatTranslate : sans clé Claude, c’est chatResilient tel quel', async () => {
+  const calls = []
+  const r = await chatTranslate({ messages, env: { GEMINI_API_KEY: 'g' }, sticky: {}, fetchImpl: hostReply({ 'generativelanguage.googleapis.com': 'gemini' }, calls) })
+  assert.deepEqual(calls, ['generativelanguage.googleapis.com'])
+  assert.equal(r.text, 'gemini')
+})
+
+test('chatTranslate : une fois replié sur le secours :free, Claude n’est plus tenté', async () => {
+  const calls = []
+  const sticky = { model: 'nvidia/nemotron-3.5-super-vl:free', primaryError: Object.assign(new Error('x'), { status: 402 }) }
+  const r = await chatTranslate({ messages, env: tEnv, sticky, fetchImpl: hostReply({ 'openrouter.ai': 'secours' }, calls) })
+  assert.deepEqual(calls, ['openrouter.ai'])
+  assert.equal(r.fellBack, true)
+})
+
+test('workflows : tout job qui traduit la Culture reçoit ANTHROPIC_API_KEY', async () => {
+  for (const f of ['articles-merged', 'articles-publish', 'articles-translate']) {
+    const y = await readFile(new URL(`../.github/workflows/${f}.yml`, import.meta.url), 'utf8')
+    assert.match(y, /ANTHROPIC_API_KEY: \$\{\{ secrets\.ANTHROPIC_API_KEY \}\}/, f)
+  }
 })
