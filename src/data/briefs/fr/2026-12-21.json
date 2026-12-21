@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "lang": "fr",
+  "generatedAt": "2026-12-21T04:32:42.209Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "L'actualité arménienne du jour est marquée par les suites de la déclaration de Miami et une aide humanitaire internationale, ainsi que par des débats politiques et culturels internes.",
+  "topics": [
+    {
+      "title": "Aide humanitaire onusienne",
+      "text": "Le Fonds des Nations unies pour la réponse aux pertes et préjudices a accordé à l’Arménie une subvention de 6,4 millions de dollars pour soutenir les projets de réponse aux catastrophes et aux pertes.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268754",
+          "title": "Le Fonds des Nations unies pour la réponse aux pertes et préjudices a accordé à l’Arménie une subvention de 6,4 millions de dollars"
+        }
+      ]
+    },
+    {
+      "title": "Déclaration de Miami et perspectives stratégiques",
+      "text": "Plusieurs analyses font état de la déclaration de Miami. Selon Vigen Hovsepian, elle ouvre des perspectives stratégiques à l’Arménie, tandis que D. Petrossian estime qu’elle renforce la dissuasion mais n’apporte pas une stabilité totale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36750/",
+          "title": "Selon Vigen Hovsepian, la déclaration de Miami ouvre des perspectives stratégiques à l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36710/",
+          "title": "Selon D. Petrossian, la déclaration de Miami renforce la dissuasion de l’Arménie, mais n’apporte pas une stabilité totale"
+        }
+      ]
+    },
+    {
+      "title": "Contestation sur la déclaration d’indépendance",
+      "text": "Le journaliste Vahram Atanessian a contesté la « défense » faite par le Conseil suprême concernant la déclaration d’indépendance, soulignant des points de divergence.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36729/",
+          "title": "Déclaration d’indépendance : le journaliste Vahram Atanessian conteste sa « défense » par le Conseil suprême"
+        }
+      ]
+    },
+    {
+      "title": "Soutien politique américain",
+      "text": "Un législateur américain a promis son soutien pour protéger le quartier arménien de Jérusalem, marquant une implication diplomatique dans la région.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-legislateur-americain-promet-son-soutien-pour-proteger-le-quartier-armenien-de-jerusalem/",
+          "title": "Un législateur américain promet son soutien pour protéger le quartier arménien de Jérusalem"
+        }
+      ]
+    },
+    {
+      "title": "Indépendance vis-à-vis de figures locales",
+      "text": "Guevorg Ghazarian envisage son indépendance vis-à-vis de Samvel Karapetian et Arman Sahakian, selon une vidéo diffusée sur les réseaux.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/comment-guevorg-ghazarian-envisage-son-independance-vis-a-vis-de-samvel-karapetian-et-arman-sahakian-video/",
+          "title": "Comment Guevorg Ghazarian envisage son indépendance vis-à-vis de Samvel Karapetian et Arman Sahakian : vidéo"
+        }
+      ]
+    },
+    {
+      "title": "Expansion économique",
+      "text": "L’expansion de TRIPP devrait créer des opportunités sans précédent pour le Caucase du Sud et l’Asie centrale, selon les analyses de Pigott.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lexpansion-de-tripp-creera-des-opportunites-sans-precedent-pour-le-caucase-du-sud-et-lasie-centrale-selon-pigott/",
+          "title": "L’expansion de TRIPP créera des opportunités sans précédent pour le Caucase du Sud et l’Asie centrale, selon Pigott"
+        }
+      ]
+    },
+    {
+      "title": "Vie culturelle et opinion publique",
+      "text": "Le « blogueur lifestyle » au G20 a suscité la moquerie mondiale suite à la visite de l’hôtel de Nikol Pachinian à Miami, divisant l’opinion publique quant à l’image projetée.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-blogueur-lifestyle-au-g20-comment-la-visite-de-lhotel-de-nikol-pachinian-a-miami-a-divise-lopinion-publique-et-suscite-la-moquerie-mondiale/",
+          "title": "Le « blogueur lifestyle » au G20 : comment la visite de l’hôtel de Nikol Pachinian à Miami a divisé l’opinion publique et suscité la moquerie mondiale"
+        }
+      ]
+    }
+  ]
+}
