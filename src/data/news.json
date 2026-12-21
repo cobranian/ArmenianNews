@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:08:44.379Z",
+  "generatedAt": "2026-12-21T03:23:52.326Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -6520,13 +6520,6 @@
         "label": "News",
         "articles": [
           {
-            "title": "Diaspora’s Devotion to Armenia Does Not Legitimize Pashinyan’s Rule",
-            "url": "https://www.oragark.com/diasporas-devotion-to-armenia-does-not-legitimize-pashinyans-rule/",
-            "date": "2026-12-21T01:59:11.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/Baronian-Alpha-News-Interview-768x430.jpg",
-            "rubric": "opinion"
-          },
-          {
             "title": "ARF Bureau Representative Armen Rustamyan: A Strong and Viable State Is the Key to Our Survival",
             "url": "https://www.oragark.com/arf-bureau-representative-armen-rustamyan-a-strong-and-viable-state-is-the-key-to-our-survival/",
             "date": "2026-12-21T01:30:47.000Z",
@@ -6588,6 +6581,13 @@
             "date": "2026-11-23T06:48:57.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2026/11/iclaw-report-cover-768x994.png",
             "rubric": "societe"
+          },
+          {
+            "title": "Armenian National Committee–International: Justice for the Rohingya",
+            "url": "https://www.oragark.com/armenian-national-committee-international-justice-for-the-rohingya/",
+            "date": "2026-11-23T06:37:44.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/11/anc-rohingya-statement-graphic-768x432.jpg",
+            "rubric": "diaspora"
           }
         ]
       },
@@ -6595,12 +6595,6 @@
         "categoryKey": "armenia",
         "label": "Armenia",
         "articles": [
-          {
-            "title": "Diaspora’s Devotion to Armenia Does Not Legitimize Pashinyan’s Rule",
-            "url": "https://www.oragark.com/diasporas-devotion-to-armenia-does-not-legitimize-pashinyans-rule/",
-            "date": "2026-12-21T01:59:11.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/Baronian-Alpha-News-Interview-768x430.jpg"
-          },
           {
             "title": "ARF Bureau Representative Armen Rustamyan: A Strong and Viable State Is the Key to Our Survival",
             "url": "https://www.oragark.com/arf-bureau-representative-armen-rustamyan-a-strong-and-viable-state-is-the-key-to-our-survival/",
@@ -6654,6 +6648,12 @@
             "url": "https://www.oragark.com/armenia-stripped-of-voting-rights-in-russian-led-csto-over-unpaid-membership-dues/",
             "date": "2026-11-12T03:17:06.000Z",
             "image": "https://www.oragark.com/wp-content/uploads/2022/12/CSTO-ARMENIA-768x399.jpg"
+          },
+          {
+            "title": "Armenian Opposition Unites Against Pashinyan’s Constitutional Plans, Launches Nationwide Campaign",
+            "url": "https://www.oragark.com/armenian-opposition-unites-against-pashinyans-constitutional-plans-launches-nationwide-campaign/",
+            "date": "2026-11-09T07:46:26.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2026/11/united-opposition-768x413.jpg"
           }
         ]
       },
@@ -11102,6 +11102,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Ալմա-Աթայի հռչակագիր. Պանդորայի ա՞րկղ, թե՞ ոսկե հրովարտակ",
+            "url": "https://news.am/hy/news/1081968",
+            "date": "2026-12-21T03:30:00.000Z",
+            "image": "https://news.am/storage/media/26/12/17/jt2Kc7r2Dzp46ppS.webp"
+          },
+          {
             "title": "Պուտինը դեկտեմբերի 21-ին ոչ պաշտոնական հանդիպում կանցկացնի ԱՊՀ երկրների ղեկավարների հետ, իսկ դեկտեմբերի 22-ին ԵԱՏՄ գագաթնաժողովն է",
             "url": "https://news.am/hy/news/1082551",
             "date": "2026-12-20T21:23:35.000Z",
@@ -11154,12 +11160,6 @@
             "url": "https://news.am/hy/news/1082523",
             "date": "2026-12-20T18:23:00.000Z",
             "image": "https://news.am/storage/media/26/12/20/BhxCMUQfsCMkW5R1.webp"
-          },
-          {
-            "title": "Իրանի և Ադրբեջանի նախագահները պայմանավորվել են հակազդել տարածաշրջանային կայունությանը սպառնացող սադրանքներին",
-            "url": "https://news.am/hy/news/1082539",
-            "date": "2026-12-20T17:53:17.000Z",
-            "image": "https://news.am/storage/media/26/12/20/3J3SeP6vhzElLgDA.webp"
           }
         ]
       },
@@ -11764,6 +11764,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "35 лет Алма-Атинской Декларации: Ящик Пандоры или Золотая грамота?",
+            "url": "https://news.am/ru/news/1081968",
+            "date": "2026-12-21T03:30:00.000Z",
+            "image": "https://news.am/storage/media/26/12/17/jt2Kc7r2Dzp46ppS.webp"
+          },
+          {
             "title": "Путин 21 декабря проведет неформальную встречу с лидерами СНГ, а 22 декабря - саммит ЕАЭС",
             "url": "https://news.am/ru/news/1082551",
             "date": "2026-12-20T21:23:35.000Z",
@@ -11816,12 +11822,6 @@
             "url": "https://news.am/ru/news/1082539",
             "date": "2026-12-20T17:53:17.000Z",
             "image": "https://news.am/storage/media/26/12/20/3J3SeP6vhzElLgDA.webp"
-          },
-          {
-            "title": "Министр обороны Израиля намерен увеличить срок службы в армии до трех лет",
-            "url": "https://news.am/ru/news/1082517",
-            "date": "2026-12-20T17:52:00.000Z",
-            "image": "https://news.am/storage/media/26/12/20/IjJ5h9xxjBYvpzjc.webp"
           }
         ]
       },
