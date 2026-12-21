@@ -713,7 +713,10 @@ de production servent toujours depuis la racine de leur domaine.
   source nouvelle prend 96 h par défaut : un hebdomadaire ou une revue à
   numéros (Artzakank, `null`) y déclencherait une fausse alerte à chaque
   creux — déclarez son seuil dans le même commit.
-- **Brève quotidienne : le hreflang d'une page datée ne cite que les langues présentes ce jour-là** (`scripts/lib/brief-links.mjs`, partagé avec le sitemap). Une journée sans brève ne casse rien : le seul signe est `✗ brief/{lang}` au log (`gh run view <id> --log | grep brief`). Le modèle ne fournit jamais d'URL : elles viennent des articles sélectionnés. Seul filtre de texte : l'alphabet (`brief-script.mjs`) — un sujet hy/ru qui écrit du latin hors titres sources (ou l'inverse en fr/en) est écarté ; signe au log : `✗ brief/hy: alphabet`. Les modèles :free le faisaient (« successoffice », « football » en russe, 17 oct. 2026).
+- **Brève quotidienne : le hreflang d'une page datée ne cite que les langues présentes ce jour-là** (`scripts/lib/brief-links.mjs`, partagé avec le sitemap). Une journée sans brève ne casse rien : le seul signe est `✗ brief/{lang}` au log (`gh run view <id> --log | grep brief`). Le modèle ne fournit jamais d'URL : elles viennent des articles sélectionnés. Seul filtre de texte : l'alphabet (`brief-script.mjs`) — un sujet hy/ru qui écrit du latin hors titres sources (ou l'inverse en fr/en) est écarté ; signe au log : `✗ brief/hy: alphabet`.
+- **Deux clés Gemini pour le texte** (`llmConfig`, `scripts/lib/culture-llm.mjs`) : `GEMINI_FREE_API_KEY` (projet sans
+  facturation) d'abord, `GEMINI_API_KEY` si elle est refusée. Quota gratuit épuisé : rien ne casse, la facture remonte ;
+  signes : `clé gratuite refusée` au log, ligne « Gemini gratuit » du tableau de bord. Voix et images : clé payante seule.
 - **Résumés d'articles** (`scripts/lib/article-resumes.mjs`) : passent en DERNIER sur le quota `:free` ;
   `src/data/article-resumes` doit rester dans le `git add` de `hourly.yml` (sinon refaits chaque heure) ;
   signe de panne `✗ résumé-article`.
