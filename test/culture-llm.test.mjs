@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import {
   chat, chatDraft, chatResilient, isUnavailable, isKeyRefused, explain, llmConfig, DEFAULT_BASE_URL, DEFAULT_MODEL,
-  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState, geminiKeyCounts, CLAUDE_BASE_URL, CLAUDE_TRANSLATE_MODEL, chatTranslate,
+  CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL, resetFreeKeyState, geminiKeyCounts, CLAUDE_BASE_URL, CLAUDE_TRANSLATE_MODEL, chatTranslate, chatClaudeFirst,
 } from '../scripts/lib/culture-llm.mjs'
 
 const fake = (status, body, seen = {}) => async (url, init) => {
@@ -506,4 +506,17 @@ test('workflows : tout job qui traduit la Culture reçoit ANTHROPIC_API_KEY', as
     const y = await readFile(new URL(`../.github/workflows/${f}.yml`, import.meta.url), 'utf8')
     assert.match(y, /ANTHROPIC_API_KEY: \$\{\{ secrets\.ANTHROPIC_API_KEY \}\}/, f)
   }
+})
+
+// Brouillon Culture : même chaîne que les traductions (essai du 21 déc. 2026
+// sur Minas Avétissian : noms francisés, ton sobre, 108 s contre 277 s). Seule
+// la RÉDACTION y passe ; contrôle des faits, Short, idées et /corrige restent
+// sur Gemini, non jugés sur Opus.
+test('brouillon Culture : rédigé par chatClaudeFirst, et articles.yml reçoit la clé', async () => {
+  assert.equal(chatTranslate, chatClaudeFirst)
+  const src = await readFile(new URL('../scripts/culture-draft.mjs', import.meta.url), 'utf8')
+  assert.match(src, /chatClaudeFirst\(\{ messages: buildDraftMessages\(/)
+  assert.equal((src.match(/chatClaudeFirst\(/g) ?? []).length, 1, 'la rédaction seule')
+  const y = await readFile(new URL('../.github/workflows/articles.yml', import.meta.url), 'utf8')
+  assert.match(y, /ANTHROPIC_API_KEY: \$\{\{ secrets\.ANTHROPIC_API_KEY \}\}/)
 })

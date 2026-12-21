@@ -723,7 +723,8 @@ de production servent toujours depuis la racine de leur domaine.
   (modèle retiré, clé Claude expirée) ne casse rien et la facture Gemini remonte ; signe : `✗ titre (gratuit|claude)` et « N lots gratuits, N claude, N gemini » au log.
 - **Traductions Culture : Claude Opus d'abord** (`chatTranslate`, `culture-llm.mjs`), Gemini puis le secours `:free` ensuite. Opus est un modèle principal
   (fusion d'office). Crédit Max du mois épuisé ou clé expirée : rien ne casse, Gemini reprend et sa facture remonte ; signe : `✗ claude` au log, et
-  `model:` de chaque traduction. Les textes des Shorts (`short.*.json`) restent sur Gemini : non essayés sur Opus.
+  `model:` de chaque traduction. Le **brouillon** français y passe aussi (`chatClaudeFirst`, rédaction seule) ; contrôle des faits, Shorts,
+  idées et `/corrige` restent sur Gemini : non jugés sur Opus.
 - **Résumés d'articles** (`scripts/lib/article-resumes.mjs`) : passent en DERNIER sur le quota `:free` ;
   `src/data/article-resumes` doit rester dans le `git add` de `hourly.yml` (sinon refaits chaque heure) ;
   signe de panne `✗ résumé-article`.
