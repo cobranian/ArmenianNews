@@ -5222,6 +5222,10 @@
     "lastCallAt": "2026-12-22T05:30:04.763Z"
   },
   "https://news.am/en/news/1082777": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian presidential spokesman Dmitry Peskov stated that Europe is attempting to strengthen Armenia's aspiration for European integration. He noted that Armenia itself has not yet decided on its foreign policy direction. Peskov stressed that Armenia must decide in 2027 whether it wants to continue striving for EU membership or continue integration within the Eurasian Economic Union."
+    },
     "url": "https://news.am/en/news/1082777",
     "lang": "en",
     "source": "newsam",
@@ -5229,8 +5233,9 @@
     "image": "https://news.am/storage/media/26/05/29/3TlMo0F1TFEnjqDK.webp",
     "rubric": "politique",
     "date": "2026-12-21T19:46:00.000Z",
-    "checkedAt": "2026-12-22T06:30:54.830Z",
-    "stub": true
+    "checkedAt": "2026-12-22T10:31:04.208Z",
+    "hash": "eeff2b930add",
+    "lastCallAt": "2026-12-22T10:31:04.208Z"
   },
   "https://news.am/hy/news/1081968": {
     "attempts": 2,
