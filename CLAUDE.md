@@ -589,7 +589,8 @@ dispatch manuel et sur push vers `main` :
 que la liste blanche permet. Instantanés figés sur `main` → runs
 `robot-promote` et issues `[robot-refus]`. Le préfixe `robot: ` des commits
 de fusion est **porteur** : c'est lui qui empêche le `on: push` de hourly de
-tout relancer. `PROMOTION_APP_ID` vide = repli sur le `GITHUB_TOKEN`.
+tout relancer. `main` est fermé par ruleset (20 déc. 2026) : seuls l'App de promotion et
+une fusion de PR y écrivent, un push direct est refusé (GH013).
 
 **« Toutes les heures » n'est PAS tenu par GitHub** : son cron saute des
 passages sous charge — 5 à 6 par jour, même décalé à `:23` (mesuré du 14 au
@@ -712,7 +713,18 @@ de production servent toujours depuis la racine de leur domaine.
   source nouvelle prend 96 h par défaut : un hebdomadaire ou une revue à
   numéros (Artzakank, `null`) y déclencherait une fausse alerte à chaque
   creux — déclarez son seuil dans le même commit.
-- **Brève quotidienne : le hreflang d'une page datée ne cite que les langues présentes ce jour-là** (`scripts/lib/brief-links.mjs`, partagé avec le sitemap). Une journée sans brève ne casse rien : le seul signe est `✗ brief/{lang}` au log (`gh run view <id> --log | grep brief`). Le modèle ne fournit jamais d'URL : elles viennent des articles sélectionnés. Seul filtre de texte : l'alphabet (`brief-script.mjs`) — un sujet hy/ru qui écrit du latin hors titres sources (ou l'inverse en fr/en) est écarté ; signe au log : `✗ brief/hy: alphabet`. Les modèles :free le faisaient (« successoffice », « football » en russe, 17 oct. 2026).
+- **Brève quotidienne : le hreflang d'une page datée ne cite que les langues présentes ce jour-là** (`scripts/lib/brief-links.mjs`, partagé avec le sitemap). Une journée sans brève ne casse rien : le seul signe est `✗ brief/{lang}` au log (`gh run view <id> --log | grep brief`). Le modèle ne fournit jamais d'URL : elles viennent des articles sélectionnés. Seul filtre de texte : l'alphabet (`brief-script.mjs`) — un sujet hy/ru qui écrit du latin hors titres sources (ou l'inverse en fr/en) est écarté ; signe au log : `✗ brief/hy: alphabet`.
+- **Deux clés Gemini pour le texte** (`llmConfig`, `scripts/lib/culture-llm.mjs`) : `GEMINI_FREE_API_KEY` (projet sans
+  facturation) d'abord, `GEMINI_API_KEY` si elle est refusée. Quota gratuit épuisé : rien ne casse, la facture remonte ;
+  signe : `gemini : N appels gratuits, M payants` au log de chaque passage (la sonde du tableau de bord ne voit qu'un instant). Voix et images : clé payante seule.
+- **Titres de/it : gratuit → Claude Haiku → Gemini** (`scripts/lib/article-titles.mjs`). `TITLE_FREE_MODEL` (OpenRouter) d'abord ; `ANTHROPIC_API_KEY` ensuite,
+  payée par le crédit API de l'abonnement Max (aucun moyen de paiement : épuisé, il refuse sans facturer) ; Gemini en dernier. Chacun se choisit au banc
+  d'essai (21 déc. 2026 : Flash-Lite invente des mots allemands ; Haiku mêle les alphabets en hy/ru — jamais pour ces langues). Un maillon mort
+  (modèle retiré, clé Claude expirée) ne casse rien et la facture Gemini remonte ; signe : `✗ titre (gratuit|claude)` et « N lots gratuits, N claude, N gemini » au log.
+- **Traductions Culture : Claude Opus d'abord** (`chatTranslate`, `culture-llm.mjs`), Gemini puis le secours `:free` ensuite. Opus est un modèle principal
+  (fusion d'office). Crédit Max du mois épuisé ou clé expirée : rien ne casse, Gemini reprend et sa facture remonte ; signe : `✗ claude` au log, et
+  `model:` de chaque traduction. Le **brouillon** français y passe aussi (`chatClaudeFirst`, rédaction seule) ; contrôle des faits, Shorts,
+  idées et `/corrige` restent sur Gemini : non jugés sur Opus.
 - **Résumés d'articles** (`scripts/lib/article-resumes.mjs`) : passent en DERNIER sur le quota `:free` ;
   `src/data/article-resumes` doit rester dans le `git add` de `hourly.yml` (sinon refaits chaque heure) ;
   signe de panne `✗ résumé-article`.

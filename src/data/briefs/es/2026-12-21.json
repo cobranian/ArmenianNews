@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-21",
+  "lang": "es",
+  "generatedAt": "2026-12-21T03:33:23.613Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las noticias de hoy en Armenia se centran en la salud del expresidente Robert Kocharyan, la documentación de irregularidades electorales por parte de la OSCE y la difusión cultural del Genocidio Armenio.",
+  "topics": [
+    {
+      "title": "Robert Kocharyan trasladado a hospital",
+      "text": "El expresidente de Armenia, Robert Kocharyan, fue trasladado de urgencia a un hospital debido al deterioro de su salud mientras se encuentra en prisión. La noticia ha generado preocupación entre los observadores políticos del país.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/el-expresidente-de-armenia-robert-kocharyan-fue-trasladado-de-urgencia-a-un-hospital-tras-el-deterioro-de-su-salud-en-prision/",
+          "title": "El expresidente de Armenia Robert Kocharyan fue trasladado de urgencia a un hospital tras el deterioro de su salud en prisión"
+        }
+      ]
+    },
+    {
+      "title": "La OSCE documenta irregularidades electorales en Armenia",
+      "text": "La Organización para la Seguridad y la Cooperación en Europa (OSCE) documentó presiones sobre los votantes, falta de equidad electoral y un sesgo de la televisión pública a favor del partido de Pashinyan en las recientes elecciones de Armenia, señalando déficits en el proceso democrático.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/la-osce-documento-presiones-sobre-los-votantes-falta-de-equidad-electoral-y-un-sesgo-de-la-television-publica-a-favor-del-partido-de-pashinyan-en-las-elecciones-de-armenia/",
+          "title": "La OSCE documentó presiones sobre los votantes, falta de equidad electoral y un sesgo de la televisión pública a favor del partido de Pashinyan en las elecciones de Armenia"
+        }
+      ]
+    },
+    {
+      "title": "La Promesa disponible en YouTube",
+      "text": "La superproducción sobre el Genocidio Armenio, titulada 'La Promesa', ya se puede ver y compartir en YouTube, buscando amplificar la memoria histórica y llegar a nuevos públicos internacionales.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/la-promesa-la-superproduccion-sobre-el-genocidio-armenio-ya-se-puede-ver-y-compartir-en-youtube/",
+          "title": "La Promesa, la superproducción sobre el Genocidio Armenio, ya se puede ver y compartir en YouTube"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/geopolitica-genocidio-armenio-y-artsaj-en-el-balance-anual-de-la-biblioteca-artekis-de-jujuy/",
+          "title": "Geopolítica, Genocidio Armenio y Artsaj en el balance anual de la Biblioteca Artekis de Jujuy"
+        }
+      ]
+    },
+    {
+      "title": "Geopolítica y Genocidio Armenio en Jujuy",
+      "text": "La Biblioteca Artekis de Jujuy publicó su balance anual, abordando temas de geopolítica, el Genocidio Armenio y la cuestión de Artsaj, reflejando el interés internacional por estos temas.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/geopolitica-genocidio-armenio-y-artsaj-en-el-balance-anual-de-la-biblioteca-artekis-de-jujuy/",
+          "title": "Geopolítica, Genocidio Armenio y Artsaj en el balance anual de la Biblioteca Artekis de Jujuy"
+        }
+      ]
+    }
+  ]
+}

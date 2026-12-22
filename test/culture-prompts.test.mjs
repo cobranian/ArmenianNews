@@ -307,3 +307,13 @@ test('ytQuestion : demandée au brouillon (règle, forme, exemple), traduite seu
   assert.doesNotMatch(noUser.content, /ytQuestion/)
   assert.doesNotMatch(noSys.content, /ytQuestion/)
 })
+
+// Relecture du 21 déc. 2026 : un titre d'œuvre que le français donne SEUL est
+// retraduit par la traduction (« Նաիրի երկիր » pour « Երկիր Նաիրի ») ; donné
+// avec sa translittération (« *Anlr'eli zangakatunë* »), il est restitué juste.
+test('brouillon : chaque œuvre porte la translittération de son titre original ; la traduction s’en sert', () => {
+  const [draftSys] = buildDraftMessages({ topic, sources })
+  assert.match(draftSys.content, /œuvre[^\n]*première mention[^\n]*translittération[^\n]*titre original[^\n]*parenthèses/)
+  const [trSys] = buildTranslateMessages({ lang: 'hy', title: 'T', description: 'D', body: 'B' })
+  assert.match(trSys.content, /translittération[^\n]*parenthèses[^\n]*titre original/)
+})
