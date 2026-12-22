@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Minas Awetissjan",
+      "title": "1972",
+      "text": "Eine Brandstiftung verwüstete sein Atelier in Eriwan und vernichtete auf einen Schlag fast dreihundert seiner Werke.",
+      "spoken": "1972 vernichtete eine Brandstiftung fast dreihundert Werke von Minas.",
+      "big": true
+    },
+    {
+      "eyebrow": "Dschadschur · 1928",
+      "title": "Kind von Überlebenden",
+      "text": "In einer bäuerlichen Familie in Dschadschur geboren, hatten seine Eltern die Massaker von 1915 überlebt.",
+      "spoken": "In Dschadschur geboren: Seine Eltern hatten die Massaker von 1915 überlebt.",
+      "big": false
+    },
+    {
+      "eyebrow": "Moderne Malerei",
+      "title": "Die befreite Farbe",
+      "text": "Als geistiger Sohn von Martiros Sarjan befreit er Rot, Gelb und Blau in ihrer ganzen Ausdruckskraft.",
+      "spoken": "Als geistiger Sohn Sarjans befreit er die Farbe in ihrer ganzen Ausdruckskraft.",
+      "big": false
+    },
+    {
+      "eyebrow": "Öffentlicher Raum",
+      "title": "Fabrikfresken",
+      "text": "Zwischen 1970 und 1974 schuf er rund zwanzig monumentale Wandfresken in Fabriken und öffentlichen Einrichtungen.",
+      "spoken": "Zwischen 1970 und 1974 schuf er rund zwanzig monumentale Wandfresken.",
+      "big": false
+    },
+    {
+      "eyebrow": "Theater und Ballett",
+      "title": "Bühnenbildner",
+      "text": "1974 gestaltete Minas die denkwürdige Ausstattung des Balletts von Aram Chatschaturjan, die einhellig gefeiert wurde.",
+      "spoken": "1974 begeisterte sein Bühnenbild für Aram Chatschaturjan das Publikum.",
+      "big": false
+    },
+    {
+      "eyebrow": "16. Februar 1975",
+      "title": "46 Jahre",
+      "text": "Von einem Auto erfasst, erlag der Maler seinen Verletzungen mit 46 Jahren bei einem vom KGB befohlenen Mord.",
+      "spoken": "Mit 46 Jahren von einem Auto erfasst, wurde er im Auftrag des KGB ermordet.",
+      "big": true
+    },
+    {
+      "eyebrow": "Nachleben",
+      "title": "Gerettete Fresken",
+      "text": "Vor dem Erdbeben von 1988 gerettet, zieren seine Fresken heute den Flughafen Swartnoz und den Regierungssitz.",
+      "spoken": "Vor dem Erdbeben von 1988 gerettet, schmücken sie heute den Flughafen Swartnoz.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Minas Awetissjan",
+  "ytTitle": "Minas Awetissjan, Meister der Farben und vom KGB ermordet",
+  "ytLead": "Als bedeutender Maler des 20. Jahrhunderts erleuchtete Minas Awetissjan die armenische Kunst mit der Glut seiner Palette und seinen monumentalen Fresken. Sein kometenhafter Aufstieg endete 1975 tragisch unter den Schlägen der sowjetischen Macht.",
+  "ytQuestion": "Haben Sie schon einmal eines der leuchtenden Gemälde von Minas in Eriwan oder Dschadschur bewundert?",
+  "sourceHash": "61e20c007ff0356b5705d36c58bf3c9171ffddab4cbb82e3d90755aa0997c0ac",
+  "model": "gemini-flash-latest"
+}
