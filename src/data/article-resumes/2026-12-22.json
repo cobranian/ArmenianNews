@@ -3178,15 +3178,16 @@
     "stub": true
   },
   "https://asbarez.am/archives/514942": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/514942",
     "lang": "hy",
     "source": "asbarez",
     "title": "Պէյրութի Նաւահանգիստի Պայթումին Գործով Ձերբակալութեան Հրամանագիրներ Արձակուեցան",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/22121618/1222leb.jpeg",
-    "rubric": "politique",
+    "rubric": "diaspora",
     "date": "2026-12-22T20:17:15.000Z",
-    "checkedAt": "2026-12-22T20:30:51.618Z",
-    "stub": true
+    "checkedAt": "2026-12-22T23:31:35.965Z"
   },
   "https://asbarez.am/archives/514946": {
     "attempts": 2,
@@ -3272,6 +3273,62 @@
     "lastCallAt": "2026-12-22T22:20:19.526Z",
     "geminiAt": "2026-12-22T22:20:19.526Z"
   },
+  "https://asbarez.am/archives/514985": {
+    "url": "https://asbarez.am/archives/514985",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Ռուսիա Պատրաստ Է Հայաստանի Հետ Երկխօսութեան՝ Գիւղմթերքի Արտածման Հարցով",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/22143405/1223OVER.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-22T22:34:40.000Z",
+    "checkedAt": "2026-12-22T23:31:35.965Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514989": {
+    "url": "https://asbarez.am/archives/514989",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Կսմիթներ Եւ Կշտամբանքներ ԵԱՏՄ Հաւաքին. Փաշինեան Եւ Լուքաշենքօ Զիրար Մեղադրեցին",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/22143955/1223nisd.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-22T22:41:23.000Z",
+    "checkedAt": "2026-12-22T23:31:35.965Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/514994": {
+    "url": "https://asbarez.am/archives/514994",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Նիկոլ Փաշինեան Դատ Բացաւ Լեւոն Զուրաբեանին Դէմ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/22144544/1223ZOU.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-22T22:46:29.000Z",
+    "checkedAt": "2026-12-22T23:31:35.965Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/515001": {
+    "url": "https://asbarez.am/archives/515001",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Քոչարեանին Արտօնուեցաւ Հիւանդանոց Մնալ՝ Մերձաւոր Ազգականի Խնամքին Տակ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/22151646/1223Robert.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-22T23:17:13.000Z",
+    "checkedAt": "2026-12-22T23:31:35.965Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/515008": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/515008",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Եպիսկոպոսներու Հաւաքը Դատապարտեց ԱԺ Քննիչ Յանձնաժողովին Մէջ Հայ Եկեղեցւոյ Եւ Հոգեւոր Դասին Հասցէին Յօրինեալ Մեղադրանքները",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/22152137/1223Echmiyatzin-1.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-22T23:22:19.000Z",
+    "checkedAt": "2026-12-22T23:31:35.965Z"
+  },
   "https://asbarez.com/70-u-s-senators-representatives-challenge-trumps-reckless-reversal-to-allow-u-s-aid-to-azerbaijan/": {
     "url": "https://asbarez.com/70-u-s-senators-representatives-challenge-trumps-reckless-reversal-to-allow-u-s-aid-to-azerbaijan/",
     "lang": "en",
@@ -3298,6 +3355,23 @@
     "checkedAt": "2026-12-22T19:30:27.694Z",
     "hash": "5245fe9ef17c",
     "lastCallAt": "2026-12-22T19:30:27.694Z"
+  },
+  "https://asbarez.com/at-eeu-summit-pashinyan-promises-eu-referendum-next-year-clashes-with-belarus-leader/": {
+    "attempts": 2,
+    "resumes": {
+      "en": "According to Asbarez, Armenian Prime Minister Nikol Pashinyan announced at an EEU summit in Saint Petersburg on Tuesday that Armenia plans to hold a referendum in 2027 on European Union membership simultaneously with a vote on a new Constitution. The summit was marked by a verbal exchange between Pashinyan and Belarusian President Alexander Lukashenko, who apologized on behalf of Belarus for past remarks while urging predictability. The four other EEU leaders subsequently issued a joint statement noting Pashinyan’s referendum announcement."
+    },
+    "url": "https://asbarez.com/at-eeu-summit-pashinyan-promises-eu-referendum-next-year-clashes-with-belarus-leader/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "At EEU Summit, Pashinyan Promises EU Referendum Next Year, Clashes with Belarus Leader",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/12/22145656/EEUsummitStPetersburg.jpg",
+    "rubric": "politique",
+    "date": "2026-12-22T22:57:58.000Z",
+    "checkedAt": "2026-12-22T23:31:35.965Z",
+    "hash": "77c7793945c9",
+    "lastCallAt": "2026-12-22T23:31:35.965Z",
+    "geminiAt": "2026-12-22T23:31:35.965Z"
   },
   "https://asbarez.com/iala-announces-recipients-of-its-2026-creative-writing-and-literary-translation-grants/": {
     "url": "https://asbarez.com/iala-announces-recipients-of-its-2026-creative-writing-and-literary-translation-grants/",
@@ -3341,6 +3415,23 @@
     "checkedAt": "2026-12-22T19:30:27.694Z",
     "hash": "0731926fc7ef",
     "lastCallAt": "2026-12-22T19:30:27.694Z"
+  },
+  "https://asbarez.com/russian-sanctions-impact-armenias-agricultural-exports/": {
+    "attempts": 2,
+    "resumes": {
+      "en": "Armenia’s agricultural exports dropped by roughly half in the first ten months of 2026 following import bans imposed by Russia. Moscow blocked plant, meat, and dairy products citing sanitary grounds as it pressured Yerevan over its European Union membership bid. While the Armenian government provided subsidies and the EU opened its market, local exporters faced high transport costs and strict safety standards. Following December 2 talks in Moscow with President Vladimir Putin, Prime Minister Nikol Pashinyan stated he is ready to hold a referendum on EU membership by next fall."
+    },
+    "url": "https://asbarez.com/russian-sanctions-impact-armenias-agricultural-exports/",
+    "lang": "en",
+    "source": "asbarez",
+    "title": "Russian Sanctions Impact Armenia’s Agricultural Exports",
+    "image": "https://media.asbarez.com/wp-content/uploads/2026/08/28132955/Armenianflowers.jpg",
+    "rubric": "economie",
+    "date": "2026-12-22T22:59:51.000Z",
+    "checkedAt": "2026-12-22T23:31:35.965Z",
+    "hash": "6be7cb398afd",
+    "lastCallAt": "2026-12-22T23:31:35.965Z",
+    "geminiAt": "2026-12-22T23:31:35.965Z"
   },
   "https://civilnet.am/en/news/1016130": {
     "attempts": 1,
@@ -9626,6 +9717,22 @@
     "checkedAt": "2026-12-22T18:30:57.914Z",
     "hash": "e7de6d8e0374",
     "lastCallAt": "2026-12-22T18:30:57.914Z"
+  },
+  "https://soyarmenio.com/armenia-mejores-deportes-votacion-2026/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El Ministerio de Educación, Ciencia, Cultura y Deportes de Armenia anunció a los ganadores del concurso 'Selección de los Mejores del Año en Deportes' tras una votación secreta de periodistas deportivos acreditados. Los tres mejores atletas del año son Artur Davtyan y Hamlet Manukyan en gimnasia artística, y Karen Aslanyan en lucha grecorromana. Emma Poghosyan fue distinguida como mejor atleta femenina en halterofilia, Sargis Sargsyan como mejor atleta con discapacidad en ajedrez y la Selección nacional de fútbol sala como mejor equipo. Malkhas Amoyan recibió el premio al atleta más popular, Samvel Terteryan al mejor atleta joven, Gevorg Tadevosyan por regreso o revelación, y Hakob Serobyan como mejor entrenador."
+    },
+    "url": "https://soyarmenio.com/armenia-mejores-deportes-votacion-2026/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Armenia anuncia los mejores del año en deportes tras concurso y votación de periodistas",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/mejores-deportes-armenia-767x511.jpg",
+    "rubric": "sports",
+    "date": "2026-12-22T22:54:00.000Z",
+    "checkedAt": "2026-12-22T23:31:35.965Z",
+    "hash": "8408e77349d3",
+    "lastCallAt": "2026-12-22T23:31:35.965Z"
   },
   "https://soyarmenio.com/armenia-museo-de-la-biblia-fondo/": {
     "attempts": 1,
