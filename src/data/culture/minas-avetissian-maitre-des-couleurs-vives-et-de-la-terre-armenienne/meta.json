@@ -74,26 +74,20 @@
   "model": "gemini-flash-latest",
   "shortImages": [
     {
-      "file": "File:Armenia mural in Vahramaberd Culture House.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Armenia_mural_in_Vahramaberd_Culture_House.jpg/1920px-Armenia_mural_in_Vahramaberd_Culture_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 4032,
-      "height": 3024,
-      "mime": "image/jpeg",
-      "author": "Armineaghayan",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenia_mural_in_Vahramaberd_Culture_House.jpg"
+      "manual": "autoportrait",
+      "file": "Autoportrait (WikiArt)",
+      "author": "© Minas Avétissian",
+      "sourceUrl": "https://www.wikiart.org/en/minas-avetisyan/self-portrait",
+      "width": 1200,
+      "height": 804
     },
     {
-      "file": "File:Minas Avetisyan bust.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Minas_Avetisyan_bust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 1488,
-      "height": 2068,
-      "mime": "image/jpeg",
-      "author": "Armineaghayan",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Minas_Avetisyan_bust.jpg"
+      "manual": "a-la-source-1967",
+      "file": "À la source, 1967 (Shapiro Auctions)",
+      "author": "© Minas Avétissian",
+      "sourceUrl": "https://www.shapiroauctions.com/auction-lot/minas-avetisyan-armenian-1928-1976_bbc48e0908",
+      "width": 1200,
+      "height": 901
     },
     {
       "file": "File:Armenian artists.jpg",
@@ -107,37 +101,25 @@
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenian_artists.jpg"
     },
     {
-      "file": "File:Minas Avetisyan, memorial stone.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Minas_Avetisyan%2C_memorial_stone.JPG/1920px-Minas_Avetisyan%2C_memorial_stone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 3648,
-      "height": 2736,
-      "mime": "image/jpeg",
-      "author": "Armineaghayan",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Minas_Avetisyan,_memorial_stone.JPG"
+      "manual": "couple-collines",
+      "file": "Tableau : un couple devant les collines",
+      "author": "© Minas Avétissian",
+      "width": 679,
+      "height": 946
     },
     {
-      "file": "File:Copy (2) of p 008.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Copy_%282%29_of_p_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "width": 1287,
-      "height": 927,
-      "mime": "image/jpeg",
-      "author": "Mika Vardparonyan",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Copy_(2)_of_p_008.jpg"
+      "manual": "minas-atelier",
+      "file": "Minas Avétissian dans son atelier",
+      "author": "© Unknown photographer",
+      "width": 1200,
+      "height": 839
     },
     {
-      "file": "File:Minas Avetisyan Spinning Needles, Zvartnots (3).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Minas_Avetisyan_Spinning_Needles%2C_Zvartnots_%283%29.jpg/1920px-Minas_Avetisyan_Spinning_Needles%2C_Zvartnots_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "width": 4032,
-      "height": 3024,
-      "mime": "image/jpeg",
-      "author": "Armineaghayan",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Minas_Avetisyan_Spinning_Needles,_Zvartnots_(3).jpg"
+      "manual": "femme-drape-bleu",
+      "file": "Tableau : femme au drapé bleu",
+      "author": "© Minas Avétissian",
+      "width": 670,
+      "height": 892
     }
   ]
 }
