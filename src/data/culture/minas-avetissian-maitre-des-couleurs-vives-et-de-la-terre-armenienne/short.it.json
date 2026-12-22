@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Minas Avetisyan",
+      "title": "1972",
+      "text": "Nel 1972, un incendio doloso devastò il suo atelier di Erevan, annientando quasi trecento opere del pittore.",
+      "spoken": "Nel 1972, un incendio doloso distrusse quasi trecento opere di Minas.",
+      "big": true
+    },
+    {
+      "eyebrow": "Jajur · 1928",
+      "title": "Figlio di superstiti",
+      "text": "Nato in una famiglia rurale a Jajur, i suoi genitori erano scampati ai massacri del 1915.",
+      "spoken": "Nato a Jajur, entrambi i genitori erano scampati ai massacri del 1915.",
+      "big": false
+    },
+    {
+      "eyebrow": "Pittura moderna",
+      "title": "Il colore liberato",
+      "text": "Figlio spirituale di Martiros Saryan, libera il rosso, il giallo e il blu in tutta la loro forza espressiva.",
+      "spoken": "Figlio spirituale di Saryan, libera il colore con tutta la sua forza.",
+      "big": false
+    },
+    {
+      "eyebrow": "Spazio pubblico",
+      "title": "Affreschi di fabbriche",
+      "text": "Tra il 1970 e il 1974 eseguì una ventina di affreschi monumentali in fabbriche e istituzioni pubbliche.",
+      "spoken": "Tra il 1970 e il 1974 realizzò una ventina di affreschi monumentali.",
+      "big": false
+    },
+    {
+      "eyebrow": "Teatro e balletto",
+      "title": "Scenografo",
+      "text": "Nel 1974 ideò le memorabili scene per il balletto di Aram Khachaturian, accolte con unanime successo.",
+      "spoken": "Nel 1974 la sua scenografia per Aram Khachaturian colpisce tutti.",
+      "big": false
+    },
+    {
+      "eyebrow": "16 febbraio 1975",
+      "title": "46 anni",
+      "text": "Investito da un'automobile, il pittore morì a 46 anni in un assassinio ordinato dal KGB.",
+      "spoken": "Investito da un'auto a 46 anni, fu assassinato su ordine del KGB.",
+      "big": true
+    },
+    {
+      "eyebrow": "Eredità",
+      "title": "Affreschi salvati",
+      "text": "Salvati dal sisma del 1988, i suoi affreschi ornano oggi l'aeroporto Zvartnots e la sede del governo.",
+      "spoken": "Salvati dal sisma del 1988, i suoi affreschi ornano Zvartnots.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Minas Avetisyan",
+  "ytTitle": "Minas Avetisyan, il maestro dei colori assassinato dal KGB",
+  "ytLead": "Pittore di spicco del XX secolo, Minas Avetisyan ha illuminato l'arte armena con l'ardore della sua tavolozza e i suoi affreschi monumentali. Il suo fulgido percorso si spezzò tragicamente nel 1975 sotto i colpi del potere sovietico.",
+  "ytQuestion": "Avete mai ammirato una delle vibranti tele di Minas a Erevan o a Jajur?",
+  "sourceHash": "61e20c007ff0356b5705d36c58bf3c9171ffddab4cbb82e3d90755aa0997c0ac",
+  "model": "gemini-flash-latest"
+}

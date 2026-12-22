@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Minas Avetisyan",
+      "title": "1972",
+      "text": "Un incendio provocado arrasó su taller de Ereván y aniquiló cerca de trescientas obras del pintor.",
+      "spoken": "En 1972, un incendio provocado aniquiló cerca de trescientas obras de Minas.",
+      "big": true
+    },
+    {
+      "eyebrow": "Jajur · 1928",
+      "title": "Hijo de sobrevivientes",
+      "text": "Nacido en una familia rural de Jajur, sus padres habían sobrevivido a las masacres de 1915.",
+      "spoken": "Nacido en Jajur, sus dos padres habían sobrevivido a las masacres de 1915.",
+      "big": false
+    },
+    {
+      "eyebrow": "Pintura moderna",
+      "title": "El color liberado",
+      "text": "Hijo espiritual de Martirós Sarián, libera el rojo, el amarillo y el azul con toda su fuerza expresiva.",
+      "spoken": "Hijo espiritual de Sarián, libera el color con toda su fuerza expresiva.",
+      "big": false
+    },
+    {
+      "eyebrow": "Espacio público",
+      "title": "Murales de fábricas",
+      "text": "Entre 1970 y 1974 realizó una veintena de murales monumentales en fábricas e instituciones públicas.",
+      "spoken": "Entre 1970 y 1974 pintó una veintena de murales monumentales.",
+      "big": false
+    },
+    {
+      "eyebrow": "Teatro y ballet",
+      "title": "Escenógrafo",
+      "text": "En 1974, Minas diseñó los memorables decorados del ballet de Aram Jachaturián, elogiados de forma unánime.",
+      "spoken": "En 1974, su escenografía para Aram Jachaturián dejó una huella imborrable.",
+      "big": false
+    },
+    {
+      "eyebrow": "16 de febrero de 1975",
+      "title": "46 años",
+      "text": "Atropellado por un automóvil, el pintor murió a los 46 años en un asesinato ordenado por el KGB.",
+      "spoken": "Atropellado por un auto a los 46 años, fue asesinado por orden del KGB.",
+      "big": true
+    },
+    {
+      "eyebrow": "Posteridad",
+      "title": "Murales salvados",
+      "text": "Salvados del terremoto de 1988, sus murales adornan hoy el aeropuerto de Zvartnots y la sede del gobierno.",
+      "spoken": "Salvados del terremoto de 1988, sus murales adornan el aeropuerto de Zvartnots.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Minas Avetisyan",
+  "ytTitle": "Minas Avetisyan, el maestro del color asesinado por el KGB",
+  "ytLead": "Pintor fundamental del siglo XX, Minas Avetisyan iluminó el arte armenio con el ardor de su paleta y sus murales monumentales. Su trayectoria fulgurante se truncó trágicamente en 1975 a manos del poder soviético.",
+  "ytQuestion": "¿Han contemplado alguna vez uno de los vibrantes lienzos de Minas en Ereván o en Jajur?",
+  "sourceHash": "61e20c007ff0356b5705d36c58bf3c9171ffddab4cbb82e3d90755aa0997c0ac",
+  "model": "gemini-flash-latest"
+}
