@@ -105,7 +105,7 @@ for (const slug of slugs) {
   if (skipped) console.warn(`⚠ ${slug} : ${skipped} image(s) de la vidéo sautée(s) — lancer node scripts/culture-short-images.mjs ${slug}`)
   for (const { entry, src } of usable) {
     await copyFile(src, path.join(root, 'public/photos', `${slug}-${list.length}.jpg`))
-    list.push({ author: cleanCredit(entry.author), license: cleanCredit(entry.license), commonsUrl: entry.commonsUrl, width: entry.width, height: entry.height })
+    list.push({ author: cleanCredit(entry.author), license: cleanCredit(entry.license), ...(entry.commonsUrl ? { commonsUrl: entry.commonsUrl } : { manual: true }), width: entry.width, height: entry.height })
   }
   credits[slug] = list
 }
