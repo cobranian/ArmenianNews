@@ -3347,7 +3347,7 @@
     "checkedAt": "2026-12-22T01:31:27.915Z"
   },
   "https://asbarez.am/archives/514919": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/514919",
     "lang": "hy",
@@ -3356,10 +3356,10 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21145658/1222ZANK.jpg",
     "rubric": "armenie",
     "date": "2026-12-21T23:04:47.000Z",
-    "checkedAt": "2026-12-22T01:31:27.915Z"
+    "checkedAt": "2026-12-22T03:31:55.079Z"
   },
   "https://asbarez.am/archives/514923": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/514923",
     "lang": "hy",
@@ -3368,7 +3368,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21145813/1222Tavit.jpg",
     "rubric": "armenie",
     "date": "2026-12-21T22:58:39.000Z",
-    "checkedAt": "2026-12-22T01:31:27.915Z"
+    "checkedAt": "2026-12-22T03:31:55.079Z"
   },
   "https://asbarez.com/293637-2/": {
     "attempts": 1,
@@ -3759,6 +3759,10 @@
     "lastCallAt": "2026-12-21T07:33:49.226Z"
   },
   "https://en.armradio.am/2026/12/21/fresh-strikes-on-putins-crimean-bridge-halt-rail-traffic-ukraine-says/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Ukraine's General Staff said overnight strikes on the Crimean Bridge, also known as the Kerch Bridge, have completely halted rail traffic to the peninsula. Ukrainian forces conducted a multi-stage operation targeting the bridge's arch and railway portion. The Russian-installed head of Crimea claimed more than 200 drones and missiles were launched in the raid. Services across the bridge remain suspended while officials inspect the structure for damage."
+    },
     "url": "https://en.armradio.am/2026/12/21/fresh-strikes-on-putins-crimean-bridge-halt-rail-traffic-ukraine-says/",
     "lang": "en",
     "source": "armradio",
@@ -3766,8 +3770,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/12/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg-768x432.webp",
     "rubric": "monde",
     "date": "2026-12-21T06:32:51.000Z",
-    "checkedAt": "2026-12-21T07:33:49.226Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "8e9594edd073",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://en.armradio.am/2026/12/21/magnitude-5-2-earthquake-near-van-felt-across-armenia/": {
     "attempts": 1,
@@ -3898,6 +3903,10 @@
     "lastCallAt": "2026-12-21T06:33:10.223Z"
   },
   "https://hy.armradio.am/archives/778126": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Վրաստանի Քութայիսում անցած «Maia Cup — 2026» կայծակնային շախմատի մրցաշարում գրոսմայստերներ Մամիկոն Ղարիբյանը և Էմին Օհանյանը 9 հնարավորից 7.5 միավոր վաստակելով կիսեցին 1-4-րդ հորիզոնականները։ Լրացուցիչ ցուցանիշներով Ղարիբյանը զբաղեցրել է 2-րդ, իսկ Օհանյանը՝ 4-րդ հորիզոնականը։ Կանանց մրցաշարում միջազգային վարպետ Մարիամ Մկրտչյանը նույնպես 7.5 միավոր վաստակելով կիսեց 1-3-րդ հորիզոնականները և լրացուցիչ ցուցանիշներով զբաղեցրեց 3-րդ հորիզոնականը։"
+    },
     "url": "https://hy.armradio.am/archives/778126",
     "lang": "hy",
     "source": "armradio",
@@ -3905,8 +3914,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6710.jpeg",
     "rubric": "sports",
     "date": "2026-12-21T06:25:06.000Z",
-    "checkedAt": "2026-12-21T07:33:49.226Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "558d3d94bdcc",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://hy.armradio.am/archives/778129": {
     "url": "https://hy.armradio.am/archives/778129",
@@ -4040,6 +4050,10 @@
     "geminiAt": "2026-12-21T08:33:53.452Z"
   },
   "https://hy.armradio.am/archives/778178": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Առողջապահության համաշխարհային կազմակերպությունը հաստատել է Չինաստանի Սինցզյանի Ուրումչի քաղաքում Մերձավոր Արևելքի շնչառական համախտանիշի (MERS) երեք դեպք, որոնցից մեկը՝ մահվան ելքով։ Վարակվածները 50 տարեկանից բարձր են եղել և ունեցել են ուղեկցող հիվանդություններ, ոչ մեկը էլ չի աշխատել առողջապահության ոլորտում։ Չինաստանի իշխանությունները դեռևս չեն պարզել վարակի աղբյուրը և դեպքերի միջև կապը, վարակվածները չհայտարարել ուղտերի կամ հիվանդների հետ շփման մասին։ Երկրում վարակի երկրորդային դեպքեր չեն հայտնաբերվել, նախորդ անգամ նման դեպք գրանցվել էր 2015 թվականի մայիսին։"
+    },
     "url": "https://hy.armradio.am/archives/778178",
     "lang": "hy",
     "source": "armradio",
@@ -4047,10 +4061,15 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6720-768x512.webp",
     "rubric": "monde",
     "date": "2026-12-21T08:38:35.000Z",
-    "checkedAt": "2026-12-21T09:34:19.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "69013e0ec232",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://hy.armradio.am/archives/778182": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայաստանի ֆուտբոլի ֆեդերացիայի 28-րդ ընտրական ժողովը մեկնարկվել է 2026 թվականի դեկտեմբերի 21-ին ֆեդերացիայի գրասենյակում։ Նախագահի պաշտոնին հավակնում են Գևորգ Ղազարյանը և Դենիս Ջորկաեֆը։ Ընտրում են 34 անդամ կազմակերպությունների պատվիրակները փակ գաղտնի քվեարկությամբ։"
+    },
     "url": "https://hy.armradio.am/archives/778182",
     "lang": "hy",
     "source": "armradio",
@@ -4058,8 +4077,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/MHM0167821-768x531.jpg",
     "rubric": "sports",
     "date": "2026-12-21T08:51:10.000Z",
-    "checkedAt": "2026-12-21T09:34:19.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "9c0f30bd3b3a",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://hy.armradio.am/archives/778188": {
     "url": "https://hy.armradio.am/archives/778188",
@@ -4073,6 +4093,8 @@
     "stub": true
   },
   "https://hy.armradio.am/archives/778190": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/778190",
     "lang": "hy",
     "source": "armradio",
@@ -4080,8 +4102,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6721-768x384.jpeg",
     "rubric": "sports",
     "date": "2026-12-21T09:04:12.000Z",
-    "checkedAt": "2026-12-21T09:34:19.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "53a41774678d",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://hy.armradio.am/archives/778195": {
     "url": "https://hy.armradio.am/archives/778195",
@@ -4151,6 +4174,10 @@
     "checkedAt": "2026-12-21T10:33:59.589Z"
   },
   "https://hy.armradio.am/archives/778219": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՀՖՖ 28-րդ ընտրական ժողովի ընթացքում նախագահի թեկնածու Գևորգ Ղազարյանը քվեարկությունից առաջ հրաժարվեց մասնակցել գործընթացին և լքեց գրասենյակը։ Նա նշեց, որ սպասվող փոփոխությունը չեղավ, և հայտարարեց, որ չի մասնակցելու բեմադրությանը, այլ գնում է երկրպագուների մոտ։"
+    },
     "url": "https://hy.armradio.am/archives/778219",
     "lang": "hy",
     "source": "armradio",
@@ -4158,8 +4185,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6724.jpeg",
     "rubric": "sports",
     "date": "2026-12-21T10:22:42.000Z",
-    "checkedAt": "2026-12-21T11:33:04.016Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "e6eabed5a91e",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://hy.armradio.am/archives/778231": {
     "attempts": 0,
@@ -4550,6 +4578,10 @@
     "geminiAt": "2026-12-21T04:33:24.312Z"
   },
   "https://med.news.am/en/news/43430": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Researchers at University Hospital Bonn and the University of Bonn discovered a mechanism explaining why sodium channel-blocking epilepsy medications lose effectiveness. Published in Science, the study led by Dr. Kunihiko Araki found that epilepsy alters neuronal metabolism, causing a buildup of N1-acetylspermidine. This molecule interferes with drug binding to sodium channels without changing the drug target itself. The mechanism was confirmed using human brain tissue, mouse models, and human stem cell-derived neurons, where correcting the metabolic disruption restored drug efficacy."
+    },
     "url": "https://med.news.am/en/news/43430",
     "lang": "en",
     "source": "newsam",
@@ -4557,8 +4589,9 @@
     "image": "https://med.news.am/storage/media/26/12/21/C2sHEMn8XMixb19c.webp",
     "rubric": "societe",
     "date": "2026-12-21T09:52:00.000Z",
-    "checkedAt": "2026-12-21T12:36:09.717Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "5c655b62caaa",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://med.news.am/en/news/43431": {
     "attempts": 1,
@@ -4626,6 +4659,10 @@
     "geminiAt": "2026-12-21T04:33:24.312Z"
   },
   "https://med.news.am/hy/news/43429": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ISGlobal գիտական կենտրոնի փորձագետները նախազգուշացնում են, որ միջազգային առողջապահական ֆինանսավորման կրճատումը վտանգում է Եվրոպայի սանիտարական անվտանգությանը։ Կլաուդիա Գարսիա-Վասը նշեց, որ արտերկրում կատարվող ներդրումները՝ հիվանդությունների մշտադիտարկումից մինչև դրանց վերացման ծրագրեր, կանխում են սպառնալիքների ներթափանցումը Եվրոպա։ ՏՀԶԿ-ի տվյալներով՝ 2025 թվականին պաշտոնական զարգացման օգնությունը կրճատվել է 23%-ով՝ կազմելով 174,3 միլիարդ դոլար, ինչը դիտարկումների պատմության ամենամեծ տարեկան անկումն է։ Կրճատման 95,7%-ը գերմանիա, ԱՄՆ, Մեծ Բրիտանիա, Ճապոնիա և Ֆրանսիա են պատասխանատու, իսկ 2024–2026 թվականներին առողջապահության ոլորտի օգնությունը կարող է նվազել 29–46%-ով։"
+    },
     "url": "https://med.news.am/hy/news/43429",
     "lang": "hy",
     "source": "newsam",
@@ -4633,10 +4670,15 @@
     "image": "https://med.news.am/storage/media/26/12/21/Ztw65Z6afvfaUl1k.webp",
     "rubric": "societe",
     "date": "2026-12-21T06:51:00.000Z",
-    "checkedAt": "2026-12-21T08:33:53.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "6abbca06b7d3",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://med.news.am/hy/news/43430": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Բոննի համալսարանական կլինիկայի և Բոննի համալսարանի գիտնականները՝ դոկտոր Կունիհիկո Արակիի գլխավորությամբ, հայտնաբերել են էպիլեպսիայի դեղակայունության նոր մեխանիզմ, որի արդյունքները հրապարակվել են «Science» ամսագրում։ Հետազոտությունը ցույց տվեց, որ էպիլեպսիան փոխում է նյարդային բջիջների նյութափոխանակությունը, ինչի հետևանքով կուտակվում է N1-ացետիլսպերմիդին մոլեկուլը, որը խանգարում է հակացնցումային դեղերին միանալ նատրիումական անցուղիներին։ Գիտնականները ապացուցեցին, որ եթե նպատակաուղղված շտկվի խանգարված նյութափոխանակությունը, հնարավոր է վերականգնել արդեն գոյություն ունեցող դեղի ազդեցությունը, ինչը ապացուցվել է մարդու նեյրոնների և մկների մոդելների վրա։ Պրոֆեսոր Բեքը կարևորեց, որ անհրաժեշտ է վերանայել դեղակազմների ստեղծման մոտեցումը՝ ձգտելով դեղեր, որոնք պահպանում են արդյունավետությունը նաև փոփոխված բժշկական պայմաններում։"
+    },
     "url": "https://med.news.am/hy/news/43430",
     "lang": "hy",
     "source": "newsam",
@@ -4644,8 +4686,9 @@
     "image": "https://med.news.am/storage/media/26/12/21/C2sHEMn8XMixb19c.webp",
     "rubric": "societe",
     "date": "2026-12-21T09:52:00.000Z",
-    "checkedAt": "2026-12-21T13:34:18.105Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "022969eee172",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://med.news.am/hy/news/43431": {
     "attempts": 1,
@@ -4722,6 +4765,10 @@
     "lastCallAt": "2026-12-21T04:33:24.312Z"
   },
   "https://med.news.am/ru/news/43429": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Эксперты ISGlobal предупреждают, что сокращение международного финансирования здравоохранения ставит под угрозу санитарную безопасность ЕС. По данным ОЭСР, официальная помощь в целях развития (ODA) в 2025 году упала на 23% — с 215,1 млрд до 174,3 млрд долларов, что стало рекордным падением за историю наблюдений. 95,7% сокращения пришлось на Германию, США, Великобританию, Японию и Францию. Прогнозируется дальнейшее снижение финансирования здравоохранения на 29–46% к 2026 году до уровня 2008 года."
+    },
     "url": "https://med.news.am/ru/news/43429",
     "lang": "ru",
     "source": "newsam",
@@ -4729,8 +4776,9 @@
     "image": "https://med.news.am/storage/media/26/12/21/Ztw65Z6afvfaUl1k.webp",
     "rubric": "societe",
     "date": "2026-12-21T06:51:00.000Z",
-    "checkedAt": "2026-12-21T07:33:49.226Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "51c2d8d05197",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://med.news.am/ru/news/43430": {
     "attempts": 0,
@@ -4811,6 +4859,10 @@
     "lastCallAt": "2026-12-21T19:44:54.620Z"
   },
   "https://news.am/en/news/1082554": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's Ambassador to the US, Narek Mkrtchyan, and Museum of the Bible CEO Carlos Campo signed an agreement establishing the $4 million Armenian Christian Heritage Endowment. Co-funded by both parties, the Museum of the Bible and the History Museum of Armenia will host permanent exhibitions of Armenian historical treasures and manuscripts with regularly updated displays. The endowment also creates an annual lecture series in Washington, D.C., featuring international scholars and experts on Armenia's Christian heritage. The agreement follows a letter of intent signed in May 2026 by Campo and Armenian Minister Zhanna Andreasyan, with future cooperation coordinated by the Ministry of Education, Science, Culture and Sports."
+    },
     "url": "https://news.am/en/news/1082554",
     "lang": "en",
     "source": "newsam",
@@ -4818,10 +4870,15 @@
     "image": "https://news.am/storage/media/26/12/21/081eydHVn4j8RDl6.jfif",
     "rubric": "culture",
     "date": "2026-12-21T04:17:00.000Z",
-    "checkedAt": "2026-12-21T07:33:49.226Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "ba8509a351ab",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/en/news/1082557": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Paris and cities across France are cleaning up after nationwide cost-of-living protests that led to clashes with police and over 660 arrests. Interior Minister Laurent Nunez said 70,000 security forces were deployed and measures worked perfectly despite violence and systematic attempts to loot shops. Shopkeepers report a 50% drop in shoppers on the last Saturday before Christmas, with city-center stores boarded up. On October 17, nearly 2,500 businesses were damaged during the worst protest day, which saw over 1,300 arrests."
+    },
     "url": "https://news.am/en/news/1082557",
     "lang": "en",
     "source": "newsam",
@@ -4829,8 +4886,9 @@
     "image": "https://news.am/storage/media/26/12/19/N3Rq0uzbAi1AkRKv.webp",
     "rubric": "economie",
     "date": "2026-12-21T08:36:00.000Z",
-    "checkedAt": "2026-12-21T09:34:19.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "32302721549e",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/en/news/1082571": {
     "attempts": 1,
@@ -4894,6 +4952,10 @@
     "lastCallAt": "2026-12-21T09:34:19.452Z"
   },
   "https://news.am/en/news/1082632": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Iranian MFA spokesperson Esmail Baghaei stated Iran acts based on national interests and does not rush decisions. He noted Tehran has raised issues needing resolution in relations with Azerbaijan. The presidents held a productive phone call and agreed the Azerbaijani president's special representative will visit Tehran."
+    },
     "url": "https://news.am/en/news/1082632",
     "lang": "en",
     "source": "newsam",
@@ -4901,10 +4963,15 @@
     "image": "https://news.am/storage/media/26/06/03/jTAa9JwZug9iueOk.webp",
     "rubric": "politique",
     "date": "2026-12-21T08:55:00.000Z",
-    "checkedAt": "2026-12-21T10:33:59.589Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "79b85797a3fd",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/en/news/1082642": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Prime Minister Nikol Pashinyan received Georgian Prosecutor General Giorgi Gvarakidze in Yerevan. Pashinyan emphasized strong strategic cooperation between the two countries and expressed confidence that ties in justice and combating cross-border crimes will expand. Gvarakidze noted that friendly bilateral relations facilitate effective cooperation between prosecutors' offices and discussed results of talks with Armenian colleagues. The sides also exchanged views on other matters of mutual interest."
+    },
     "url": "https://news.am/en/news/1082642",
     "lang": "en",
     "source": "newsam",
@@ -4912,8 +4979,9 @@
     "image": "https://news.am/storage/media/26/12/21/3B43Ut7C498zhmth.webp",
     "rubric": "politique",
     "date": "2026-12-21T09:14:00.000Z",
-    "checkedAt": "2026-12-21T10:33:59.589Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "02da4269a375",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/en/news/1082643": {
     "attempts": 1,
@@ -4946,6 +5014,10 @@
     "lastCallAt": "2026-12-21T10:33:59.589Z"
   },
   "https://news.am/en/news/1082663": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's former President Robert Kocharyan was not brought to a scheduled court hearing on Monday due to medical reasons. His son, opposition MP Levon Kocharyan, told reporters that detaining his father during the postoperative period in poor conditions aims to worsen his health. Levon Kocharyan stated his father's condition improved compared to Sunday but remains worse than ten days post-surgery. He criticized the 7-square-meter cell lacking natural light, contrasting it with better conditions for an Azerbaijani soldier, and alleged the Ministry of Health prematurely announced a hospital transfer. The defense requested a closed hearing to review medical reports last week. Robert Kocharyan was urgently hospitalized at Erebouni Medical Center on Sunday."
+    },
     "url": "https://news.am/en/news/1082663",
     "lang": "en",
     "source": "newsam",
@@ -4953,8 +5025,9 @@
     "image": "https://news.am/storage/media/26/12/21/okGsr2l4szKy42gj.webp",
     "rubric": "politique",
     "date": "2026-12-21T10:21:00.000Z",
-    "checkedAt": "2026-12-21T12:36:09.717Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "b89ce0d8d391",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/en/news/1082665": {
     "attempts": 0,
@@ -5392,6 +5465,10 @@
     "lastCallAt": "2026-12-21T07:33:49.226Z"
   },
   "https://news.am/hy/news/1082583": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայկական HogaTAR ստարտափը կազմակերպում է երեխաների անվտանգ փոխադրումները տեխնոլոգիական հարթակի միջոցով։ Սկսած 10 երեխայից, այժմ ամեն օր տրանսպորտավորում է շուրջ 200 երեխայի, իսկ ծառայություններից օգտվողների թիվը գերազանցում է 500-ը։ Համագործակցում է 9 դպրոցների հետ՝ օգտագործելով մոտ 12 տրանսպորտային միջոց։ Հարթակը միացնում է ծնողներին, վարորդներին, ուղեկցողներին և դպրոցներին, ապահովելով ճանապարհի յուրաքանչյուր փուլի վերահսկում։ Տիմը մասնակցում է Yandex Armenia Startup Accelerator-ին՝ նպատակ ունենալով ընդլայնել համագործակցությունը, զարգացնել պրեմիում ծառայությունը և ուսումնասիրել նոր շուկաներ։"
+    },
     "url": "https://news.am/hy/news/1082583",
     "lang": "hy",
     "source": "newsam",
@@ -5399,10 +5476,13 @@
     "image": "https://i.ytimg.com/vi/iyka58YDZls/maxresdefault.jpg",
     "rubric": "economie",
     "date": "2026-12-21T06:31:56.000Z",
-    "checkedAt": "2026-12-21T07:33:49.226Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "ec3d2ea41082",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/hy/news/1082589": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://news.am/hy/news/1082589",
     "lang": "hy",
     "source": "newsam",
@@ -5410,8 +5490,9 @@
     "image": "https://news.am/storage/media/26/12/21/F04RXCpB4htMgFYw.webp",
     "rubric": "societe",
     "date": "2026-12-21T06:52:00.000Z",
-    "checkedAt": "2026-12-21T07:33:49.226Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "d5e595760b81",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/hy/news/1082591": {
     "attempts": 0,
@@ -5453,6 +5534,10 @@
     "hash": "61d189ded264"
   },
   "https://news.am/hy/news/1082602": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբերի 20-ին Գյումրիի Վարդանանց հրապարակում հանդիսավորությամբ վառվեցին քաղաքի գլխավոր տոնածառի լույսերը, նշելով ամանորյա միջոցառումների մեկնարկը։ Գյումրիի համայնքապետի պաշտոնակատար Ավետիս Առաքելյանը շնորհավորեց ներկաներին և մաղթեց խաղաղություն, առողջություն և բարեկեցություն։ Տոնական ձևավորման շրջանակում հրապարակում տեղադրվել են վեց մետաղական լուսավորվող կամարներ, որոնք ձևավորում են 20 մետր երկարությամբ լուսային թունել։ Բյուջեից հատկացվել է 37 մլն 350 հազար դրամ, տենդերում հաղթող է «ՎԻ ԷՄ ԺԻ» ՍՊԸ-ն։"
+    },
     "url": "https://news.am/hy/news/1082602",
     "lang": "hy",
     "source": "newsam",
@@ -5460,8 +5545,9 @@
     "image": "https://news.am/storage/media/26/12/21/OUlKi5T9YCAGwghe.webp",
     "rubric": "culture",
     "date": "2026-12-21T07:39:00.000Z",
-    "checkedAt": "2026-12-21T08:33:53.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "232392361e1c",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/hy/news/1082604": {
     "attempts": 0,
@@ -5547,6 +5633,10 @@
     "lastCallAt": "2026-12-21T08:33:53.452Z"
   },
   "https://news.am/hy/news/1082620": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Երևանի քաղաքապետ Տիգրան Ավինյանը դեկտեմբերի 21-ին գործակարգավարական խորհրդակցության ժամանակ ասաց, որ տեսախցիկներով 49 մանկապարտեզի դեպք է հայտնաբերվել, պատասխանատվության ենթարկվել տնօրենները և դաստիարակները։ Հանրակրթության վարչության պետ Կարինե Կոստանյանը զեկուցեց, որ դեկտեմբերի 7-ին բռնության դեպքեր են արձանագրվել ավագ խմբի դաստիարակի կողմից։ Դեկտեմբերի 8-ին դաստիարակը ազատվել է աշխատությունից, 11-ին՝ տնօրենը, իսկ իրավապահ մարմինները տեղեկացվել են։ Ավինյանը նշեց, որ տեսախցիկի տակ դաստիարակի երեխաներին ծեծելը տարօրինակ է և չպետք է ունենա նման դաստիարակներ։"
+    },
     "url": "https://news.am/hy/news/1082620",
     "lang": "hy",
     "source": "newsam",
@@ -5554,8 +5644,9 @@
     "image": "https://i.ytimg.com/vi/ei9Er2zJwSw/maxresdefault.jpg",
     "rubric": "societe",
     "date": "2026-12-21T08:19:15.000Z",
-    "checkedAt": "2026-12-21T09:34:19.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "a301772da398",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/hy/news/1082628": {
     "url": "https://news.am/hy/news/1082628",
@@ -5685,15 +5776,20 @@
     "stub": true
   },
   "https://news.am/hy/news/1082641": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՀՀ կառավարությունը նախատեսում է «Կարեն Դեմիրճյանի անվան մարզահամերգային համալիր» ՓԲԸ-ի 100 տոկոս պետական բաժնետոմսերի կառավարման լիազորությունները վերապահել ԿԳՄՍ նախարարությանը։ Համապատասխան նախագիծը հանրային քննարկման է դրվել Իրավական ակտերի նախագծերի հրապարակման միասնական հարթակում։ Փոփոխության նպատակն է համալիրի գործունեությունը ավելի սերտ կապել նախարարության պետական ծրագրերի հետ և բարձրացնել արդյունավետությունը։ Որոշման անհրաժեշտությունը հիմնավորվում է 2027 թվականին նախատեսված միջազգային խոշոր մարզական մրցաշարերի հետ։"
+    },
     "url": "https://news.am/hy/news/1082641",
     "lang": "hy",
     "source": "newsam",
     "title": "Մարզահամերգային համալիրի կառավարումը կհանձնվի ԿԳՄՍ նախարարությանը",
     "image": "https://news.am/storage/media/26/12/21/xoI5xvP49X7pxdbo.webp",
-    "rubric": "politique",
+    "rubric": "culture",
     "date": "2026-12-21T09:12:00.000Z",
-    "checkedAt": "2026-12-21T09:34:19.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "cabb2956fc6c",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/hy/news/1082642": {
     "attempts": 0,
@@ -7221,6 +7317,10 @@
     "geminiAt": "2026-12-21T08:33:53.452Z"
   },
   "https://news.am/ru/news/1082602": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Вечером 20 декабря на площади Вардананц в Гюмри зажгли огни на главной городской новогодней елке. На церемонии присутствовало много жителей, их поздравил исполняющий обязанности главы общины Аветис Аракелян. В рамках оформления установили шесть световых арок, образующих 20-метровый тоннель. Из бюджета общины на праздничное украшение города выделено 37 млн 350 тыс. драмов, закупку выиграло ООО «ВИ ЭМ ДЖИ»."
+    },
     "url": "https://news.am/ru/news/1082602",
     "lang": "ru",
     "source": "newsam",
@@ -7228,8 +7328,9 @@
     "image": "https://news.am/storage/media/26/12/21/OUlKi5T9YCAGwghe.webp",
     "rubric": "culture",
     "date": "2026-12-21T07:39:00.000Z",
-    "checkedAt": "2026-12-21T08:33:53.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "9f4af0d5debd",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/ru/news/1082605": {
     "url": "https://news.am/ru/news/1082605",
@@ -7287,6 +7388,10 @@
     "lastCallAt": "2026-12-21T08:33:53.452Z"
   },
   "https://news.am/ru/news/1082620": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Мэр Еревана Тигран Авинян на совещании 21 декабря обратился к главе управления образования Карине Костанян по поводу случая насилия в детском саду №49. Костанян доложила, что 7 декабря сотрудник зафиксировал на камерах избиение детей воспитательницей старшей группы. Воспитательницу уволили 8 декабря, а 11 декабря — директора сада; помощнице воспитательницы объявили строгий выговор, в правоохранительные органы сообщение направлено. Авинян отметил, что программа видеонаблюдения оправдала себя на 100%, и выразил недоумение по поводу действий воспитательницы, бившей детей под камерами."
+    },
     "url": "https://news.am/ru/news/1082620",
     "lang": "ru",
     "source": "newsam",
@@ -7294,8 +7399,9 @@
     "image": "https://i.ytimg.com/vi/ei9Er2zJwSw/maxresdefault.jpg",
     "rubric": "societe",
     "date": "2026-12-21T08:19:15.000Z",
-    "checkedAt": "2026-12-21T10:33:59.589Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "f8f81ed93093",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/ru/news/1082623": {
     "url": "https://news.am/ru/news/1082623",
@@ -7380,6 +7486,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1082641": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Правительство Армении планирует передать Министерству образования, науки, культуры и спорта полномочия по управлению 100% акций ЗАО «Спортивно-концертный комплекс имени Карена Демирчяна». Соответствующий проект вынесен на общественное обсуждение на Единой платформе публикации проектов правовых актов. Цель изменения — теснее увязать деятельность комплекса с государственными программами министерства и повысить эффективность использования инфраструктуры. Решение также связано с проведением крупных международных спортивных турниров в комплексе в 2027 году."
+    },
     "url": "https://news.am/ru/news/1082641",
     "lang": "ru",
     "source": "newsam",
@@ -7387,8 +7497,9 @@
     "image": "https://news.am/storage/media/26/12/21/xoI5xvP49X7pxdbo.webp",
     "rubric": "culture",
     "date": "2026-12-21T09:12:00.000Z",
-    "checkedAt": "2026-12-21T12:36:09.717Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "77abe6a6a388",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://news.am/ru/news/1082643": {
     "attempts": 0,
@@ -8527,6 +8638,10 @@
     "hash": "df956f969a5a"
   },
   "https://ru.armradio.am/2026/12/21/%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b7%d0%b0%d0%ba%d1%80%d0%b5%d0%bf%d0%b8%d1%82%d1%81%d1%8f-%d1%8f%d1%81%d0%bd%d0%b0%d1%8f-%d0%b8-%d1%83%d0%bc%d0%b5%d1%80%d0%b5%d0%bd%d0%bd%d0%be/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Центр гидрометеорологии и мониторинга Армении опубликовал прогноз на 21–25 декабря. По всей республике ожидается ясная погода без осадков, северо-западный ветер 2–5 м/с. В Ереване днем температура составит 1–3 °C, ночью — морозы 3–5 °C. Существенного изменения температуры не прогнозируется."
+    },
     "url": "https://ru.armradio.am/2026/12/21/%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b7%d0%b0%d0%ba%d1%80%d0%b5%d0%bf%d0%b8%d1%82%d1%81%d1%8f-%d1%8f%d1%81%d0%bd%d0%b0%d1%8f-%d0%b8-%d1%83%d0%bc%d0%b5%d1%80%d0%b5%d0%bd%d0%bd%d0%be/",
     "lang": "ru",
     "source": "armradio",
@@ -8534,8 +8649,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2025/08/tmb_42970_4171-768x576.jpg",
     "rubric": "societe",
     "date": "2026-12-21T07:27:34.000Z",
-    "checkedAt": "2026-12-21T08:33:53.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "dc0c1762522d",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://ru.armradio.am/2026/12/21/%d0%b4%d0%b5%d0%bd%d0%b8%d1%81-%d0%b4%d0%b6%d0%be%d1%80%d0%ba%d0%b0%d0%b5%d1%84%d1%84-%d0%b8%d0%b7%d0%b1%d1%80%d0%b0%d0%bd-%d0%bf%d1%80%d0%b5%d0%b7%d0%b8%d0%b4%d0%b5%d0%bd%d1%82%d0%be%d0%bc-%d1%84/": {
     "attempts": 1,
@@ -9258,6 +9374,10 @@
     "lastCallAt": "2026-12-21T05:34:27.992Z"
   },
   "https://sport.news.am/eng/news/171047/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The 16th round of the Italian Serie A has concluded. Lazio (Rome) lead the league table with 42 points. The article lists other recent sports news items dated December 21, including gymnastics, football, and NBA updates."
+    },
     "url": "https://sport.news.am/eng/news/171047/",
     "lang": "en",
     "source": "newsam",
@@ -9265,10 +9385,15 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171047.jpg",
     "rubric": "sports",
     "date": "2026-12-21T07:36:00.000Z",
-    "checkedAt": "2026-12-21T08:33:53.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "af86e30b0b0e",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://sport.news.am/eng/news/171048/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A farewell match for former Argentine footballer Carlos Tevez took place at La Bombonera stadium in Buenos Aires. A team named \"Tevez's Friends\" defeated Boca Juniors 7–5. Lionel Messi, playing for Tevez's Friends, scored a hat-trick. Tevez himself scored two goals for each of the two teams."
+    },
     "url": "https://sport.news.am/eng/news/171048/",
     "lang": "en",
     "source": "newsam",
@@ -9276,8 +9401,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171048.jpg",
     "rubric": "sports",
     "date": "2026-12-21T06:44:00.000Z",
-    "checkedAt": "2026-12-21T09:34:19.452Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "cc0f60ec204b",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://sport.news.am/eng/news/171052/": {
     "attempts": 1,
@@ -9310,6 +9436,10 @@
     "lastCallAt": "2026-12-21T10:33:59.589Z"
   },
   "https://sport.news.am/eng/news/171054/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Denis Djorkaeff was elected president of the Football Federation of Armenia (FFA) for a four-year term during the 28th regular elective assembly. He received 27 votes against 6 for former national team player Gevorg Ghazaryan. Delegates from 33 of the FFA's 34 member clubs participated; the delegate from Shirak, which nominated Ghazaryan, did not attend. Members of the FFA Executive Committee will also be elected."
+    },
     "url": "https://sport.news.am/eng/news/171054/",
     "lang": "en",
     "source": "newsam",
@@ -9317,8 +9447,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171054.jpg",
     "rubric": "sports",
     "date": "2026-12-21T10:25:00.000Z",
-    "checkedAt": "2026-12-21T11:33:04.016Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "16a6fa565f3c",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://sport.news.am/eng/news/171055/": {
     "attempts": 0,
@@ -9497,6 +9628,10 @@
     "lastCallAt": "2026-12-21T10:33:59.589Z"
   },
   "https://sport.news.am/rus/news/171054/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "На 28-м очередном собрании Федерации футбола Армении (ФФА) Денис Джоркаефф избран президентом на четырехлетний срок. Он набрал 27 голосов, опередив другого кандидата, бывшего футболиста сборной Геворга Казаряна, который получил 6 голосов. Также был утвержден список из 20 кандидатов в члены Исполкома ФФА, среди которых представители клубов «Пюник», «Арарат-Армения», «Урарту» и других."
+    },
     "url": "https://sport.news.am/rus/news/171054/",
     "lang": "ru",
     "source": "newsam",
@@ -9504,8 +9639,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171054.jpg",
     "rubric": "sports",
     "date": "2026-12-21T10:25:00.000Z",
-    "checkedAt": "2026-12-21T11:33:04.016Z",
-    "stub": true
+    "checkedAt": "2026-12-22T03:31:55.079Z",
+    "hash": "1210bae59ae3",
+    "lastCallAt": "2026-12-22T03:31:55.079Z"
   },
   "https://sport.news.am/rus/news/171055/": {
     "attempts": 0,
