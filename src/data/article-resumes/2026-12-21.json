@@ -3341,7 +3341,7 @@
     "lastCallAt": "2026-12-22T02:30:04.528Z"
   },
   "https://asbarez.am/archives/514914": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/514914",
     "lang": "hy",
@@ -3350,7 +3350,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/21145034/1222Robert-2.jpg",
     "rubric": "armenie",
     "date": "2026-12-21T22:51:44.000Z",
-    "checkedAt": "2026-12-22T04:31:09.124Z"
+    "checkedAt": "2026-12-22T05:30:04.763Z"
   },
   "https://asbarez.am/archives/514919": {
     "attempts": 3,
@@ -5120,6 +5120,70 @@
     "checkedAt": "2026-12-22T02:30:04.528Z",
     "hash": "e2d5abe10249",
     "lastCallAt": "2026-12-22T02:30:04.528Z"
+  },
+  "https://news.am/en/news/1082719": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Prime Minister Nikol Pashinyan sent a congratulatory message to French President Emmanuel Macron on his birthday. Pashinyan expressed gratitude for Macron's friendship and personal contribution to strengthening Armenian-French relations. He noted that bilateral relations have reached an unprecedented level during Macron's presidency. Pashinyan highlighted the state visit to Armenia in May and the signing of a Joint Declaration on Strategic Partnership as a historic milestone."
+    },
+    "url": "https://news.am/en/news/1082719",
+    "lang": "en",
+    "source": "newsam",
+    "title": "PM Pashinyan to President Macron: Armenia-France relations have reached unprecedented level during your presidency",
+    "image": "https://news.am/storage/media/26/12/21/oeWNToSgsL6p06RA.webp",
+    "rubric": "politique",
+    "date": "2026-12-21T14:14:00.000Z",
+    "checkedAt": "2026-12-22T05:30:04.763Z",
+    "hash": "c8fcff48e6eb",
+    "lastCallAt": "2026-12-22T05:30:04.763Z"
+  },
+  "https://news.am/en/news/1082727": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Prime Minister Nikol Pashinyan arrived in St. Petersburg, Russia, on a two-day working visit. He was welcomed by Governor Alexander Beglov at Pulkovo Airport. Pashinyan will participate in an informal CIS leaders' summit today. A meeting of the Supreme Eurasian Economic Council is scheduled for Tuesday in St. Petersburg."
+    },
+    "url": "https://news.am/en/news/1082727",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Armenia PM arrives in Russia’s St. Petersburg on working visit (VIDEO)",
+    "image": "https://news.am/storage/media/26/12/18/WzPFBiwNY5ypwxDK.webp",
+    "rubric": "politique",
+    "date": "2026-12-21T14:52:00.000Z",
+    "checkedAt": "2026-12-22T05:30:04.763Z",
+    "hash": "7bec87f5ff0f",
+    "lastCallAt": "2026-12-22T05:30:04.763Z"
+  },
+  "https://news.am/en/news/1082743": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian President Vladimir Putin welcomed CIS leaders, including Armenian Prime Minister Nikol Pashinyan, in Saint Petersburg for an unofficial pre-New Year summit. Pashinyan traveled to Russia on a working visit to attend the gathering. On Tuesday, the leaders will participate in a meeting of the Supreme Eurasian Economic Council."
+    },
+    "url": "https://news.am/en/news/1082743",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Russia's Putin welcomes CIS leaders, including Armenia's Pashinyan, in St. Petersburg (VIDEO)",
+    "image": "https://news.am/storage/media/26/11/30/ABLU6YJwrQeVuqft.webp",
+    "rubric": "politique",
+    "date": "2026-12-21T16:12:00.000Z",
+    "checkedAt": "2026-12-22T05:30:04.763Z",
+    "hash": "3f925ad1b78c",
+    "lastCallAt": "2026-12-22T05:30:04.763Z"
+  },
+  "https://news.am/en/news/1082751": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The informal summit of CIS leaders began Monday evening in Saint Petersburg, Russia, at the invitation of Russian President Vladimir Putin. Armenian Prime Minister Nikol Pashinyan is among the attendees, while Azerbaijani President Ilham Aliyev is not participating. The summit coincides with the Supreme Eurasian Economic Council meeting scheduled for Tuesday."
+    },
+    "url": "https://news.am/en/news/1082751",
+    "lang": "en",
+    "source": "newsam",
+    "title": "CIS leaders’ informal summit underway in Russia’s St. Petersburg, Armenia premier also attending",
+    "image": "https://news.am/storage/media/26/06/05/0nnrJuCvbMB8a118.webp",
+    "rubric": "politique",
+    "date": "2026-12-21T16:52:00.000Z",
+    "checkedAt": "2026-12-22T05:30:04.763Z",
+    "hash": "356449c14a4e",
+    "lastCallAt": "2026-12-22T05:30:04.763Z"
   },
   "https://news.am/hy/news/1081968": {
     "attempts": 2,
