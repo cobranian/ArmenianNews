@@ -1,6 +1,6 @@
 {
   "https://armenianweekly.com/2026/12/23/armenia-secured-a-global-agreement-for-nature-will-it-change-policy-at-home/": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/23/armenia-secured-a-global-agreement-for-nature-will-it-change-policy-at-home/",
     "lang": "en",
@@ -9,7 +9,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/image3-768x512.jpg",
     "rubric": "monde",
     "date": "2026-12-23T16:55:57.000Z",
-    "checkedAt": "2026-12-23T18:09:52.254Z"
+    "checkedAt": "2026-12-23T18:31:15.664Z"
   },
   "https://armenianweekly.com/2026/12/23/european-treaty-body-asks-armenian-authorities-to-halt-amulsar-gold-mine/": {
     "attempts": 1,
@@ -2357,7 +2357,7 @@
     "lastCallAt": "2026-12-23T17:31:43.013Z"
   },
   "https://armenpress.am/hy/article/1269102": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269102",
     "lang": "hy",
@@ -2366,12 +2366,12 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/23/9LZzGSrfLrWzytrW7goxDb4w1A8Ld2UpMRCKjEd7.webp",
     "rubric": "monde",
     "date": "2026-12-23T17:41:00.000Z",
-    "checkedAt": "2026-12-23T18:09:52.254Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
     "hash": "38e583713c72",
-    "lastCallAt": "2026-12-23T18:09:52.254Z"
+    "lastCallAt": "2026-12-23T18:31:15.664Z"
   },
   "https://armenpress.am/hy/article/1269103": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269103",
     "lang": "hy",
@@ -2380,9 +2380,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/23/158QTgUjlANHOggaPjEP4q2TnVzQSmSbZMl5ehvd.webp",
     "rubric": "armenie",
     "date": "2026-12-23T17:58:00.000Z",
-    "checkedAt": "2026-12-23T18:09:52.254Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
     "hash": "60ccfa7df901",
-    "lastCallAt": "2026-12-23T18:09:52.254Z"
+    "lastCallAt": "2026-12-23T18:31:15.664Z"
   },
   "https://armenpress.am/ru/article/1268976": {
     "attempts": 1,
@@ -4898,6 +4898,22 @@
     "checkedAt": "2026-12-23T17:31:43.013Z",
     "stub": true
   },
+  "https://med.news.am/en/news/43450": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Researchers at the Vall d'Hebron Institute of Oncology in Spain analyzed over 1,000 cancer cell lines to map their dependence on cyclin-dependent kinases and cyclins, proteins regulating the cell cycle. The study, published in Cell Reports, found that some tumor models depend on cyclin D1 but can survive without CDK4, suggesting that blocking CDK4 and CDK6 may not always stop tumor growth. Scientists also analyzed data from over 10,000 human tumor samples, finding that cancer cells may switch to other mechanisms to control the cell cycle as they develop treatment resistance. The researchers created an online tool to help identify tumor vulnerabilities for more personalized treatments, though it is intended for research and cannot yet predict drug efficacy for individual patients."
+    },
+    "url": "https://med.news.am/en/news/43450",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Scientists map cancer cell vulnerabilities that could help guide the development of new treatments",
+    "image": "https://med.news.am/static/news/b/2023/05/34090.jpg",
+    "rubric": "societe",
+    "date": "2026-12-23T18:19:00.000Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
+    "hash": "49a19f70cd83",
+    "lastCallAt": "2026-12-23T18:31:15.664Z"
+  },
   "https://med.news.am/hy/news/43442": {
     "attempts": 1,
     "resumes": {
@@ -4985,6 +5001,20 @@
     "date": "2026-12-23T16:36:00.000Z",
     "checkedAt": "2026-12-23T17:31:43.013Z",
     "stub": true
+  },
+  "https://med.news.am/hy/news/43450": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43450",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գիտնականները քարտեզագրել են քաղցկեղային բջիջների խոցելի կողմերը, ինչը կարող է օգնել բուժման նոր եղանակներ մշակել",
+    "image": "https://med.news.am/static/news/b/2023/05/34090.jpg",
+    "rubric": "societe",
+    "date": "2026-12-23T18:23:00.000Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
+    "hash": "bdb551a700e7",
+    "lastCallAt": "2026-12-23T18:31:15.664Z"
   },
   "https://med.news.am/ru/news/43440": {
     "attempts": 1,
@@ -5103,6 +5133,18 @@
     "date": "2026-12-23T16:36:00.000Z",
     "checkedAt": "2026-12-23T17:31:43.013Z",
     "stub": true
+  },
+  "https://med.news.am/ru/news/43450": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://med.news.am/ru/news/43450",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Ученые составили карту уязвимостей раковых клеток, которая может помочь разработать новые методы лечения",
+    "image": "https://med.news.am/static/news/b/2023/05/34090.jpg",
+    "rubric": "societe",
+    "date": "2026-12-23T18:19:00.000Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z"
   },
   "https://news.am/en/news/1083036": {
     "url": "https://news.am/en/news/1083036",
@@ -6705,6 +6747,31 @@
     "checkedAt": "2026-12-23T17:31:43.013Z",
     "stub": true
   },
+  "https://news.am/hy/news/1083210": {
+    "url": "https://news.am/hy/news/1083210",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Չեռնոգորիայում մի քանի օրում կոռուպցիայի կասկածանքով երկու նախարար և մեկ քաղաքապետ են ձերբակալվել",
+    "image": "https://news.am/storage/media/26/12/23/DtAiRyNyi5cSApRC.webp",
+    "rubric": "politique",
+    "date": "2026-12-23T18:09:00.000Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083213": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083213",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ֆրանսիայում նախագահական ընտրությունները մայիսմեկյան ցույցերի պատճառով մեկ շաբաթով առաջ են բերել",
+    "image": "https://news.am/storage/media/26/07/20/Yp36h6hSKLQd4oqm.webp",
+    "rubric": "politique",
+    "date": "2026-12-23T18:24:00.000Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
+    "hash": "d5aa2bedd10f",
+    "lastCallAt": "2026-12-23T18:31:15.664Z"
+  },
   "https://news.am/hy/news/1083214": {
     "url": "https://news.am/hy/news/1083214",
     "lang": "hy",
@@ -7916,6 +7983,33 @@
     "checkedAt": "2026-12-23T17:31:43.013Z",
     "stub": true
   },
+  "https://news.am/ru/news/1083210": {
+    "url": "https://news.am/ru/news/1083210",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Черногории в течение нескольких дней арестовали за коррупцию двух министров и одного мэра",
+    "image": "https://news.am/storage/media/26/12/23/DtAiRyNyi5cSApRC.webp",
+    "rubric": "politique",
+    "date": "2026-12-23T18:09:00.000Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083213": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Франция перенесла президентские выборы 2027 года на неделю раньше: первый тур состоится 11 апреля, второй — 25 апреля. Изменение призвано избежать проведения второго тура на следующий день после первомайских демонстраций, которые сопровождаются политическими выступлениями профсоюзов и партий. Власти опасаются, что на фоне общественной поляризации это может привести к усилению напряженности и беспорядков."
+    },
+    "url": "https://news.am/ru/news/1083213",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Во Франции перенесли президентские выборы на неделю раньше из-за первомайских демонстраций",
+    "image": "https://news.am/storage/media/26/07/20/Yp36h6hSKLQd4oqm.webp",
+    "rubric": "politique",
+    "date": "2026-12-23T18:24:00.000Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
+    "hash": "f9e0dc080082",
+    "lastCallAt": "2026-12-23T18:31:15.664Z"
+  },
   "https://news.am/ru/news/1083214": {
     "url": "https://news.am/ru/news/1083214",
     "lang": "ru",
@@ -8637,7 +8731,7 @@
     "stub": true
   },
   "https://sport.news.am/arm/news/171099/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171099/",
     "lang": "hy",
@@ -8646,9 +8740,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171099.jpg",
     "rubric": "sports",
     "date": "2026-12-23T17:56:00.000Z",
-    "checkedAt": "2026-12-23T18:09:52.254Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
     "hash": "cb142e8d2f87",
-    "lastCallAt": "2026-12-23T18:09:52.254Z"
+    "lastCallAt": "2026-12-23T18:31:15.664Z"
   },
   "https://sport.news.am/eng/news/171084/": {
     "attempts": 1,
@@ -8858,6 +8952,22 @@
     "checkedAt": "2026-12-23T18:09:52.254Z",
     "hash": "85fd483b3010",
     "lastCallAt": "2026-12-23T18:09:52.254Z"
+  },
+  "https://www.norsevan.com/post/nuevos-hallazgos-en-el-asesinato-de-hrant-dink": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Los resultados fueron entregados a la Fiscalía General de Estambul y dados a conocer en una rueda de prensa en el espacio de memoria “23.5 Hrant Dink” en el distrito de Şişli. La abogada de la familia, Hülya Deveci, señaló que se adjuntaron dos informes periciales independientes basados en grabaciones de cámaras de seguridad y pruebas existentes. Estos informes concluyen que es imposible que Ogun Samast actuara solo y contradicen la versión oficial del asesinato."
+    },
+    "url": "https://www.norsevan.com/post/nuevos-hallazgos-en-el-asesinato-de-hrant-dink",
+    "lang": "es",
+    "source": "norsevan",
+    "title": "Nuevos hallazgos en el asesinato de Hrant Dink",
+    "image": "https://static.wixstatic.com/media/5902e4_530a3cca6c684cf1a7037e96651c1dd1~mv2.png",
+    "rubric": "societe",
+    "date": "2026-12-23T18:24:26.000Z",
+    "checkedAt": "2026-12-23T18:31:15.664Z",
+    "hash": "febe17bcf930",
+    "lastCallAt": "2026-12-23T18:31:15.664Z"
   },
   "https://www.oragark.com/hy/axe-murderer-nato-program-director-serve-on-same-defense-journal/": {
     "attempts": 1,
