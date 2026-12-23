@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:00:00.313Z",
+  "generatedAt": "2026-12-23T18:24:03.894Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -7836,6 +7836,26 @@
   "norsevan": {
     "es": [
       {
+        "categoryKey": "derechos-humanos",
+        "label": "Derechos Humanos",
+        "articles": [
+          {
+            "title": "Nuevos hallazgos en el asesinato de Hrant Dink",
+            "url": "https://www.norsevan.com/post/nuevos-hallazgos-en-el-asesinato-de-hrant-dink",
+            "date": "2026-12-23T18:24:26.000Z",
+            "image": "https://static.wixstatic.com/media/5902e4_530a3cca6c684cf1a7037e96651c1dd1~mv2.png",
+            "rubric": "societe"
+          },
+          {
+            "title": "\"En Armenia, USAID formó a generaciones enteras con propaganda antiestatal y antiarmenia\"",
+            "url": "https://www.norsevan.com/post/en-armenia-usaid-formo-a-generaciones-enteras-con-propaganda-antiestatal-y-antiarmenia",
+            "date": "2026-12-04T22:16:27.000Z",
+            "image": "https://static.wixstatic.com/media/5902e4_fd9ae2cdc7684d73a4167b9b30ae867f~mv2.png",
+            "rubric": "monde"
+          }
+        ]
+      },
+      {
         "categoryKey": "opinion",
         "label": "Opinión",
         "articles": [
@@ -7981,25 +8001,6 @@
             "url": "https://www.norsevan.com/post/finalizo-la-conferencia-internacional-de-la-comunidad-de-azerbaiyan-occidental",
             "date": "2026-12-08T21:21:52.000Z",
             "image": "https://static.wixstatic.com/media/5902e4_cac2aaf9e667497798d479a1f8cf380d~mv2.jpg"
-          },
-          {
-            "title": "Pasar de los dichos a los hechos...",
-            "url": "https://www.norsevan.com/post/pasar-de-los-dichos-a-los-hechos",
-            "date": "2026-12-03T17:21:11.000Z",
-            "image": "https://static.wixstatic.com/media/5902e4_f754a5e90d544ce58bfb6028aa89dd87~mv2.webp"
-          }
-        ]
-      },
-      {
-        "categoryKey": "derechos-humanos",
-        "label": "Derechos Humanos",
-        "articles": [
-          {
-            "title": "\"En Armenia, USAID formó a generaciones enteras con propaganda antiestatal y antiarmenia\"",
-            "url": "https://www.norsevan.com/post/en-armenia-usaid-formo-a-generaciones-enteras-con-propaganda-antiestatal-y-antiarmenia",
-            "date": "2026-12-04T22:16:27.000Z",
-            "image": "https://static.wixstatic.com/media/5902e4_fd9ae2cdc7684d73a4167b9b30ae867f~mv2.png",
-            "rubric": "monde"
           }
         ]
       }
@@ -10582,7 +10583,7 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
-            "title": "Al-Nassr won the Super Cup, Ronaldo scored his 922nd goal, and Spertsyan took part in the match (video)",
+            "title": "Al-Nassr win Saudi Super Cup, Ronaldo scored his 922nd goal, and Spertsyan took part in the match (video)",
             "url": "https://sport.news.am/eng/news/171099/",
             "date": "2026-12-23T17:56:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171099.jpg"
@@ -10846,6 +10847,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Scientists map cancer cell vulnerabilities that could help guide the development of new treatments",
+            "url": "https://med.news.am/en/news/43450",
+            "date": "2026-12-23T18:19:00.000Z",
+            "image": "https://med.news.am/static/news/b/2023/05/34090.jpg"
+          },
+          {
             "title": "Estrogen creams for younger-looking skin: Do they work?",
             "url": "https://med.news.am/en/news/43449",
             "date": "2026-12-23T16:36:00.000Z",
@@ -10898,12 +10905,6 @@
             "url": "https://med.news.am/en/news/43441",
             "date": "2026-12-22T16:34:00.000Z",
             "image": "https://med.news.am/static/news/b/2024/12/37634.jpg"
-          },
-          {
-            "title": "World Health Organization finds major gaps in global cause-of-death statistics",
-            "url": "https://med.news.am/en/news/43438",
-            "date": "2026-12-22T12:50:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/22/vNr1SjHNemEs3CbK.webp"
           }
         ]
       },
@@ -11112,6 +11113,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Ֆրանսիայում նախագահական ընտրությունները մայիսմեկյան ցույցերի պատճառով մեկ շաբաթով առաջ են բերել",
+            "url": "https://news.am/hy/news/1083213",
+            "date": "2026-12-23T18:24:00.000Z",
+            "image": "https://news.am/storage/media/26/07/20/Yp36h6hSKLQd4oqm.webp"
+          },
+          {
+            "title": "Չեռնոգորիայում մի քանի օրում կոռուպցիայի կասկածանքով երկու նախարար և մեկ քաղաքապետ են ձերբակալվել",
+            "url": "https://news.am/hy/news/1083210",
+            "date": "2026-12-23T18:09:00.000Z",
+            "image": "https://news.am/storage/media/26/12/23/DtAiRyNyi5cSApRC.webp"
+          },
+          {
             "title": "Պակիստանն ավիահարված է հասցրել Աֆղանստանին․ զոհվել են կանայք և երեխաներ",
             "url": "https://news.am/hy/news/1083222",
             "date": "2026-12-23T18:03:21.000Z",
@@ -11158,18 +11171,6 @@
             "url": "https://news.am/hy/news/1083195",
             "date": "2026-12-23T16:37:00.000Z",
             "image": "https://news.am/storage/media/26/09/04/bu77N06Pv85fFuZc.webp"
-          },
-          {
-            "title": "Ինչպես է TRIPP-ը փոխում Եվրասիայի աշխարհաքաղաքական քարտեզը. The National Interest",
-            "url": "https://news.am/hy/news/1083205",
-            "date": "2026-12-23T16:11:16.000Z",
-            "image": "https://news.am/storage/media/26/12/17/Z8MZVdyhw7jDT6Ko.webp"
-          },
-          {
-            "title": "Երեկ ամրագրվեցին Պուտինի և Փաշինյանի ձեռք բերած պայմանավորվածությունները. ռուսաստանցի քաղաքագետ",
-            "url": "https://news.am/hy/news/1083164",
-            "date": "2026-12-23T16:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/02/jmhyy4voRP4jKH4T.webp"
           }
         ]
       },
@@ -11508,6 +11509,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Գիտնականները քարտեզագրել են քաղցկեղային բջիջների խոցելի կողմերը, ինչը կարող է օգնել բուժման նոր եղանակներ մշակել",
+            "url": "https://med.news.am/hy/news/43450",
+            "date": "2026-12-23T18:23:00.000Z",
+            "image": "https://med.news.am/static/news/b/2023/05/34090.jpg"
+          },
+          {
             "title": "Մաշկը երիտասարդացնող հորմոնային քսուք․ արդյունավետությունը կասկածի տակ է",
             "url": "https://med.news.am/hy/news/43449",
             "date": "2026-12-23T16:36:00.000Z",
@@ -11560,12 +11567,6 @@
             "url": "https://med.news.am/hy/news/43441",
             "date": "2026-12-22T16:34:00.000Z",
             "image": "https://med.news.am/static/news/b/2024/12/37634.jpg"
-          },
-          {
-            "title": "Բժշկական ապահովագրություն՝ կրթության հաշվի՞ն․ ինչպես կփոխվի ապահովագրավճարների և սոցկրեդիտների համակարգը ՀՀ-ում",
-            "url": "https://med.news.am/hy/news/43440",
-            "date": "2026-12-22T14:57:00.000Z",
-            "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxfHxoZWFsdGglMjBpbnN1cmFuY2V8ZW58MHx8fHwxNzk3OTI5MDMzfDA&ixlib=rb-4.1.0&q=80&w=1080"
           }
         ]
       },
@@ -11774,6 +11775,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Во Франции перенесли президентские выборы на неделю раньше из-за первомайских демонстраций",
+            "url": "https://news.am/ru/news/1083213",
+            "date": "2026-12-23T18:24:00.000Z",
+            "image": "https://news.am/storage/media/26/07/20/Yp36h6hSKLQd4oqm.webp"
+          },
+          {
+            "title": "В Черногории в течение нескольких дней арестовали за коррупцию двух министров и одного мэра",
+            "url": "https://news.am/ru/news/1083210",
+            "date": "2026-12-23T18:09:00.000Z",
+            "image": "https://news.am/storage/media/26/12/23/DtAiRyNyi5cSApRC.webp"
+          },
+          {
             "title": "Пакистан нанес авиаудар по Афганистану: погибли женщины и дети",
             "url": "https://news.am/ru/news/1083222",
             "date": "2026-12-23T18:03:21.000Z",
@@ -11820,18 +11833,6 @@
             "url": "https://news.am/ru/news/1083195",
             "date": "2026-12-23T16:37:00.000Z",
             "image": "https://news.am/storage/media/26/09/04/bu77N06Pv85fFuZc.webp"
-          },
-          {
-            "title": "The National Interest: Как TRIPP меняет геополитическую карту Евразии",
-            "url": "https://news.am/ru/news/1083205",
-            "date": "2026-12-23T16:11:16.000Z",
-            "image": "https://news.am/storage/media/26/12/17/Z8MZVdyhw7jDT6Ko.webp"
-          },
-          {
-            "title": "Российский политолог: Вчера были закреплены те договорённости, которые были достигнуты Путиным и Пашиняном",
-            "url": "https://news.am/ru/news/1083164",
-            "date": "2026-12-23T16:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/02/jmhyy4voRP4jKH4T.webp"
           }
         ]
       },
@@ -12170,6 +12171,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Ученые составили карту уязвимостей раковых клеток, которая может помочь разработать новые методы лечения",
+            "url": "https://med.news.am/ru/news/43450",
+            "date": "2026-12-23T18:19:00.000Z",
+            "image": "https://med.news.am/static/news/b/2023/05/34090.jpg"
+          },
+          {
             "title": "Гормональный крем для молодости кожи: эффект оказался под вопросом",
             "url": "https://med.news.am/ru/news/43449",
             "date": "2026-12-23T16:36:00.000Z",
@@ -12222,12 +12229,6 @@
             "url": "https://med.news.am/ru/news/43443",
             "date": "2026-12-22T18:46:00.000Z",
             "image": "https://med.news.am/static/news/b/2020/03/25373.jpg"
-          },
-          {
-            "title": "После рака груди сердце под угрозой: привычный медицинский прогноз может ошибаться вдвое",
-            "url": "https://med.news.am/ru/news/43441",
-            "date": "2026-12-22T16:34:00.000Z",
-            "image": "https://med.news.am/static/news/b/2024/12/37634.jpg"
           }
         ]
       },
