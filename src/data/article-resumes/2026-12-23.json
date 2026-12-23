@@ -982,8 +982,12 @@
     "lastCallAt": "2026-12-23T20:31:13.805Z"
   },
   "https://armenpress.am/en/article/1269102": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "The UK government appointed British Ambassador to Spain Alex Ellis to lead efforts resetting relations with the EU. Ellis will reportedly be recalled from Madrid to coordinate a year of 'brainstorming' on future bilateral ties. The Financial Times noted his extensive experience in international and EU affairs, including work at the Department for Exiting the European Union.",
+      "de": "Die britische Regierung ernannte den britischen Botschafter in Spanien, Alex Ellis, zu einem führenden Rolle bei der Neuausrichtung der Beziehungen zur EU. Ellis soll angeblich aus Madrid abgezogen und mit der Koordination eines Jahres 'Brainstorming' zu zukünftigen bilateralen Beziehungen beauftragt werden. Die Financial Times hob seine umfangreiche Erfahrung in internationalen und EU-Fragen hervor, darunter eine Tätigkeit im Department for Exiting the European Union.",
+      "it": "Il governo britannico ha nominato l'ambasciatore britannico in Spagna, Alex Ellis, a capo degli sforzi per resettare i rapporti con l'UE. Ellis sarà richiamato da Madrid e incaricato di coordinare un anno di 'brainstorming' sulla forma futura delle relazioni bilaterali. Il Financial Times ha evidenziato la sua vasta esperienza in materia internazionale e UE, inclusa una permanenza nel Department for Exiting the European Union."
+    },
     "url": "https://armenpress.am/en/article/1269102",
     "lang": "en",
     "source": "armenpress",
@@ -991,9 +995,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/23/9LZzGSrfLrWzytrW7goxDb4w1A8Ld2UpMRCKjEd7.webp",
     "rubric": "monde",
     "date": "2026-12-23T19:36:00.000Z",
-    "checkedAt": "2026-12-23T20:31:13.805Z",
+    "checkedAt": "2026-12-23T21:31:35.263Z",
     "hash": "0042ad35f89d",
-    "lastCallAt": "2026-12-23T20:31:13.805Z"
+    "lastCallAt": "2026-12-23T21:31:35.263Z"
   },
   "https://armenpress.am/es/article/1268995": {
     "attempts": 1,
@@ -3271,7 +3275,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/515067": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/515067",
     "lang": "hy",
@@ -3280,10 +3284,10 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/23111951/1223Kataeb-Hezbollah.jpg",
     "rubric": "monde",
     "date": "2026-12-23T19:20:08.000Z",
-    "checkedAt": "2026-12-23T20:31:13.805Z"
+    "checkedAt": "2026-12-23T21:31:35.263Z"
   },
   "https://asbarez.am/archives/515072": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/515072",
     "lang": "hy",
@@ -3292,7 +3296,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/23113508/0000KH-iragan.jpg",
     "rubric": "armenie",
     "date": "2026-12-23T19:36:35.000Z",
-    "checkedAt": "2026-12-23T20:31:13.805Z"
+    "checkedAt": "2026-12-23T21:31:35.263Z"
   },
   "https://asbarez.am/archives/515076": {
     "url": "https://asbarez.am/archives/515076",
@@ -5025,7 +5029,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/images-2-5-1.jpg",
     "rubric": "societe",
     "date": "2026-12-23T19:58:00.000Z",
-    "checkedAt": "2026-12-23T20:31:13.805Z"
+    "checkedAt": "2026-12-23T21:31:35.263Z",
+    "hash": "952310c509cc",
+    "lastCallAt": "2026-12-23T21:31:35.263Z"
   },
   "https://med.news.am/en/news/43442": {
     "url": "https://med.news.am/en/news/43442",
@@ -7094,6 +7100,20 @@
     "hash": "efbcb9637a54",
     "lastCallAt": "2026-12-23T19:31:13.852Z"
   },
+  "https://news.am/hy/news/1083231": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083231",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բրազիլիայում հայտնել են, որ բացահայտել են Լուլա դա Սիլվայի երդմնակալությունից առաջ հարձակումներ իրականացնելու դավադրությունը",
+    "image": "https://news.am/storage/media/26/08/15/99KLZzzyljlb1ZCb.webp",
+    "rubric": "politique",
+    "date": "2026-12-23T20:41:00.000Z",
+    "checkedAt": "2026-12-23T21:31:35.263Z",
+    "hash": "c6e6420e0462",
+    "lastCallAt": "2026-12-23T21:31:35.263Z"
+  },
   "https://news.am/hy/news/1083235": {
     "url": "https://news.am/hy/news/1083235",
     "lang": "hy",
@@ -8458,6 +8478,22 @@
     "hash": "9dc340f2a6b9",
     "lastCallAt": "2026-12-23T19:31:13.852Z"
   },
+  "https://news.am/ru/news/1083231": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Полиция Бразилии проводит обыски по 15 адресам восьми штатов в рамках расследования предполагаемого заговора с целью нападений перед инаугурацией президента Луиса Инасиу Лулы да Силвы, назначаемой на 5 января. Подозреваемые координировали действия через социальные сети и мессенджеры, создавая неформальную группу для вербовки, финансирования, логистики и подготовки нападений. Целью нападавших назывались здание Конгресса, президентский дворец и столичная система метро."
+    },
+    "url": "https://news.am/ru/news/1083231",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Бразилии заявили, что раскрыли заговор с целью атак перед инаугурацией Лулы да Силвы",
+    "image": "https://news.am/storage/media/26/08/15/99KLZzzyljlb1ZCb.webp",
+    "rubric": "politique",
+    "date": "2026-12-23T20:41:00.000Z",
+    "checkedAt": "2026-12-23T21:31:35.263Z",
+    "hash": "f5804122bf94",
+    "lastCallAt": "2026-12-23T21:31:35.263Z"
+  },
   "https://news.am/ru/news/1083235": {
     "url": "https://news.am/ru/news/1083235",
     "lang": "ru",
@@ -9209,6 +9245,20 @@
     "checkedAt": "2026-12-23T20:31:13.805Z",
     "hash": "61f525494f53",
     "lastCallAt": "2026-12-23T20:31:13.805Z"
+  },
+  "https://sport.news.am/arm/news/171102/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/171102/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գատուզո․ Հույս ունեմ, որ մեր տրամադրվածությունը չի փոխվի",
+    "image": "https://sport.news.am/static/news/b/2026/12/171102.jpg",
+    "rubric": "sports",
+    "date": "2026-12-23T21:04:00.000Z",
+    "checkedAt": "2026-12-23T21:31:35.263Z",
+    "hash": "a90587bfdeb9",
+    "lastCallAt": "2026-12-23T21:31:35.263Z"
   },
   "https://sport.news.am/eng/news/171084/": {
     "attempts": 1,
