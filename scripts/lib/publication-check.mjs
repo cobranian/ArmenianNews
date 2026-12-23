@@ -435,6 +435,61 @@ export function checkIndexing({ google }) {
   return rows
 }
 
+// Ce que Google a RÉELLEMENT indexé (API d'inspection d'URL, lecture seule),
+// page par page du sitemap. `coverage` : null (pas de clé, ou accès refusé —
+// checkIndexing le dit déjà), ou [{ site, total, missing: [{ url, state }],
+// error? }].
+// Deux poids : une page DATÉE (brève du jour, /AAAA-MM-JJ/) hors de l'index
+// est courante et sans gravité — Google en laisse toujours de côté ; toute
+// autre page (accueil, vue, rubrique, agenda par pays, article Culture) est
+// une page qui compte : alerte, avec la liste, pour demander son indexation à
+// la main dans la Search Console (aucune API ne le fait).
+// Une brève de moins de INDEX_GRACE_DAYS jours n'est pas comptée : Google n'a
+// pas encore eu le temps.
+export const INDEX_GRACE_DAYS = 3
+export const INDEX_LIST_MAX = 20
+const DATED = /\/(\d{4}-\d{2}-\d{2})\/$/
+export function checkIndexCoverage(coverage, now = new Date()) {
+  if (!coverage) return []
+  const rows = []
+  for (const c of coverage) {
+    if (c.error) {
+      rows.push({ key: `idx-cover-${c.site}-ko`, level: 'info', text: `Google (${c.site}) : indexation non mesurée à ce passage (${c.error})` })
+      continue
+    }
+    const pathOf = (u) => new URL(u).pathname
+    const briefs = []
+    const pages = []
+    let young = 0
+    for (const m of c.missing) {
+      const d = DATED.exec(pathOf(m.url))
+      if (!d) pages.push(m)
+      else if (days(now, new Date(`${d[1]}T00:00:00Z`)) < INDEX_GRACE_DAYS) young++
+      else briefs.push(m)
+    }
+    const indexed = c.total - c.missing.length
+    rows.push({
+      key: `idx-cover-${c.site}`,
+      level: pages.length || briefs.length ? 'info' : 'ok',
+      text:
+        `Google (${c.site}) : ${indexed} pages indexées sur ${c.total} au sitemap` +
+        (briefs.length ? ` — ${briefs.length} brève(s) datée(s) laissée(s) de côté par Google` : '') +
+        (young ? ` — ${young} brève(s) trop récente(s) pour être jugée(s)` : ''),
+    })
+    if (pages.length)
+      rows.push({
+        key: `idx-missing-${c.site}`,
+        level: 'faire',
+        text:
+          `Google (${c.site}) : ${pages.length} page(s) importante(s) hors de l’index : ` +
+          pages.slice(0, INDEX_LIST_MAX).map((m) => `\`${pathOf(m.url)}\``).join(', ') +
+          (pages.length > INDEX_LIST_MAX ? `, et ${pages.length - INDEX_LIST_MAX} autre(s)` : ''),
+        action: `Demander l’indexation de ces pages dans la Search Console (${c.site}), à la main ou en séance avec Claude`,
+      })
+  }
+  return rows
+}
+
 export function checkDeadlines(now = new Date(), list = DEADLINES) {
   return list.map((d) => {
     const left = days(new Date(`${d.date}T00:00:00Z`), now)
