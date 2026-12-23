@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:39:20.445Z",
+  "generatedAt": "2026-12-23T03:23:56.833Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -86,16 +86,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/maqueta-de-una-casa-calculadora-y-documentos-con-llaves-sobre-el-escri.jpg.avif?itok=jSHdrHuf"
         },
         {
-          "title": "Une enfance et toute une vie dans un \"domik\"",
-          "url": "https://courrier.am/une-enfance-et-toute-une-vie-dans-un-domik",
-          "date": "2026-12-15T09:33:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261203_131025506.RAW-01.COVER_.jpg.avif?itok=RjiFO88r"
-        },
-        {
           "title": "Human Rights Watch appelle le Parlement à revoir le projet d’enregistrement obligatoire des téléphones portables",
           "url": "https://courrier.am/human-rights-watch-appelle-le-parlement-revoir-le-projet-denregistrement-obligatoire-des-telephones",
           "date": "2026-12-15T05:02:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/shutterstock_1674860833-min-scaled.jpg.avif?itok=82vAtK1g"
+        },
+        {
+          "title": "Une enfance et toute une vie dans un \"domik\"",
+          "url": "https://courrier.am/une-enfance-et-toute-une-vie-dans-un-domik",
+          "date": "2026-12-15T09:33:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261203_131025506.RAW-01.COVER_.jpg.avif?itok=RjiFO88r"
         },
         {
           "title": "La patinoire du Lac des Cygnes ouvre aujourd'hui à Erevan",
@@ -110,16 +110,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Elsa.jpg.avif?itok=5cue4Rqx"
         },
         {
-          "title": "Anna, 9 ans au moment du séisme: «Ce jour-là, j’ai perdu mon enfance»",
-          "url": "https://courrier.am/anna-9-ans-au-moment-du-seisme-ce-jour-la-jai-perdu-mon-enfance",
-          "date": "2026-12-08T15:58:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261204_073204467.RAW-01.COVER_.jpg.avif?itok=_4X8tx-j"
-        },
-        {
           "title": "Faire converger les énergies pour relever les défis environnementaux",
           "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
           "date": "2026-12-08T15:58:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_3.png.avif?itok=_3B5MO9H"
+        },
+        {
+          "title": "Anna, 9 ans au moment du séisme: «Ce jour-là, j’ai perdu mon enfance»",
+          "url": "https://courrier.am/anna-9-ans-au-moment-du-seisme-ce-jour-la-jai-perdu-mon-enfance",
+          "date": "2026-12-08T15:58:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261204_073204467.RAW-01.COVER_.jpg.avif?itok=_4X8tx-j"
         },
         {
           "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction",
@@ -6885,6 +6885,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Ministerio de Justicia autoriza cuidado de familiar para Robert Kocharyan y crece debate judicial",
+          "url": "https://soyarmenio.com/justicia-autoriza-cuidado-familiar-robert-kocharyan/",
+          "date": "2026-12-23T03:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/justicia-robert-kocharyan-767x1002.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Turismo en Armenia crece 6% y demanda hotelera rusa sube 42% en 2026",
           "url": "https://soyarmenio.com/turismo-armenia-crece-6-demanda-hoteles-ruso/",
           "date": "2026-12-22T23:54:00.000Z",
@@ -6946,13 +6953,6 @@
           "date": "2026-12-21T16:30:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/10/tripp-767x413.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "Residentes extranjeros en Armenia acceden a garantías sociales con registro local",
-          "url": "https://soyarmenio.com/residentes-extranjeros-armenia-garantias-sociales/",
-          "date": "2026-12-21T16:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2024/10/Armenia-inmigrantes-control.jpg",
-          "rubric": "societe"
         }
       ]
     },
@@ -6960,6 +6960,12 @@
       "categoryKey": "politica",
       "label": "Política",
       "articles": [
+        {
+          "title": "Ministerio de Justicia autoriza cuidado de familiar para Robert Kocharyan y crece debate judicial",
+          "url": "https://soyarmenio.com/justicia-autoriza-cuidado-familiar-robert-kocharyan/",
+          "date": "2026-12-23T03:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/justicia-robert-kocharyan-767x1002.jpg"
+        },
         {
           "title": "Georgia frena el paquete para la presidencia de la OSCE de Armenia y Azerbaiyán",
           "url": "https://soyarmenio.com/georgia-bloquea-presidencia-osce-armenia-azerbaiyan/",
@@ -7013,12 +7019,6 @@
           "url": "https://soyarmenio.com/comision-parlamentaria-armenia-sesion-iglesia/",
           "date": "2026-12-19T12:22:06.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Gevorg-Saroyan-767x511.jpg"
-        },
-        {
-          "title": "Nikol Pashinyan anuncia una hoja de ruta con Turquía para abrir la frontera y confirma gestiones por detenidos en Miami",
-          "url": "https://soyarmenio.com/pashinyan-armenia-turquia-hoja-ruta-apertura-frontera/",
-          "date": "2026-12-18T15:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Pashinyan-Press-12-17-b-768x430.jpg"
         }
       ]
     },

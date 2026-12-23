@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-23",
+  "lang": "de",
+  "generatedAt": "2026-12-23T03:39:35.603Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über politische, wirtschaftliche und gesellschaftliche Entwicklungen in Armenien und der Region.",
+  "topics": [
+    {
+      "title": "Pashinjan reist zu GUS- und EAWU-Gipfeln",
+      "text": "Der armenische Ministerpräsident Nikol Pashinjan begibt sich nach Sankt Petersburg, um an den Gipfeltreffen der Gemeinschaft Unabhängiger Staaten und der Eurasischen Wirtschaftsunion teilzunehmen. Er nahm zudem an einer geschlossenen Sitzung der EAWU in eingeschränkter Zusammensetzung teil.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268991",
+          "title": "Nikol Pashinyan a participé à la séance à huis clos en format restreint de l’Union économique eurasiatique (UEEA)"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-se-rend-a-saint-petersbourg-pour-assister-aux-sommets-de-la-cei-et-de-luee/",
+          "title": "Pachinian se rend à Saint-Pétersbourg pour assister aux sommets de la CEI et de l’UEE"
+        }
+      ]
+    },
+    {
+      "title": "Umsetzung der Miami-Erklärung soll Wirtschaftsbeziehungen stärken",
+      "text": "Laut Premierminister Pashinjan wird die Umsetzung der Miami-Erklärung neue Perspektiven für die Vertiefung der wirtschaftlichen und handelsmässigen Beziehungen eröffnen. Dies wurde im Rahmen aktueller Regierungserklärungen hervorgehoben.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269000",
+          "title": "Premier ministre։ la mise en œuvre de la Déclaration de Miami ouvrira de nouvelles perspectives pour le renforcement des relations économiques et commerciales"
+        }
+      ]
+    },
+    {
+      "title": "Neue Finanzierungsregeln für öffentliche Schulen geplant",
+      "text": "Die armenische Regierung überarbeitet die Finanzierung staatlicher Schulen. Ziel ist eine Anpassung der Mittelverteilung an aktuelle Bedürfnisse.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-gouvernement-armenien-revise-le-financement-des-ecoles-publiques/",
+          "title": "Le gouvernement arménien révise le financement des écoles publiques"
+        }
+      ]
+    },
+    {
+      "title": "Historischer Flughafen-Terminal in Zvartnots wird wiederhergestellt",
+      "text": "Das historische Terminalgebäude des Flughafens Zvartnots soll saniert und wieder in Betrieb genommen werden. Das Projekt zielt auf den Erhalt des architektonischen Erbes ab.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-terminal-historique-de-laeroport-de-zvartnots-va-renaitre/",
+          "title": "Le terminal historique de l’aéroport de Zvartnots va renaître"
+        }
+      ]
+    },
+    {
+      "title": "Abkommen zum Schutz des christlich-armenischen Kulturerbes",
+      "text": "Es wurde eine historische Vereinbarung zur Bewahrung des christlichen Kulturerbes Armeniens unterzeichnet. Das Abkommen sieht Massnahmen zur Dokumentation und Restaurierung bedrohter Stätten vor.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-accord-historique-pour-preserver-le-patrimoine-chretien-armenien/",
+          "title": "Un accord historique pour préserver le patrimoine chrétien arménien"
+        }
+      ]
+    },
+    {
+      "title": "Ehemaliger Präsident Kotscharjan im Spital",
+      "text": "Robert Kotscharjan, ehemaliger Präsident Armeniens, wurde ins Krankenhaus eingeliefert. Über den genauen Gesundheitszustand wurden keine Details bekannt gegeben.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/robert-kotcharian-hospitalise/",
+          "title": "Robert Kotcharian hospitalisé"
+        }
+      ]
+    },
+    {
+      "title": "Generalstaatsanwältin trifft georgischen Amtskollegen",
+      "text": "Die Generalstaatsanwältin Armeniens hat sich mit ihrem georgischen Gegenüber zu einem Arbeitsgespräch getroffen. Dabei ging es um Fragen der justiziellen Zusammenarbeit.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-procureure-generale-darmenie-rencontre-son-homologue-georgien/",
+          "title": "La Procureure Générale d’Arménie rencontre son homologue géorgien"
+        }
+      ]
+    }
+  ]
+}
