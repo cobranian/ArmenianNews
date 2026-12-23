@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-23",
+  "lang": "it",
+  "generatedAt": "2026-12-23T03:39:35.603Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna odierna evidenzia gli sviluppi politici, economici e sociali in Armenia, con particolare attenzione ai vertici internazionali, alle riforme interne e alle questioni umanitarie.",
+  "topics": [
+    {
+      "title": "Pashinyan ai vertici CEI e UEE a San Pietroburgo",
+      "text": "Il Primo Ministro Nikol Pashinyan si è recato a San Pietroburgo per partecipare ai summit della Comunità degli Stati Indipendenti e dell'Unione Economica Eurasiatica. Durante la sessione a porte chiuse dell'UEE, sono state discusse le prospettive di cooperazione economica regionale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268991",
+          "title": "Nikol Pashinyan a participé à la séance à huis clos en format restreint de l’Union économique eurasiatique (UEEA)"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-se-rend-a-saint-petersbourg-pour-assister-aux-sommets-de-la-cei-et-de-luee/",
+          "title": "Pachinian se rend à Saint-Pétersbourg pour assister aux sommets de la CEI et de l’UEE"
+        }
+      ]
+    },
+    {
+      "title": "Riforma del finanziamento delle scuole pubbliche",
+      "text": "Il governo armeno sta rivedendo i meccanismi di finanziamento degli istituti scolastici statali. L'iniziativa mira a migliorare l'efficienza e l'equità nella distribuzione delle risorse per l'istruzione pubblica.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-gouvernement-armenien-revise-le-financement-des-ecoles-publiques/",
+          "title": "Le gouvernement arménien révise le financement des écoles publiques"
+        }
+      ]
+    },
+    {
+      "title": "Accordo per la tutela del patrimonio cristiano armeno",
+      "text": "È stato siglato un accordo definito storico per la preservazione del patrimonio culturale e religioso cristiano dell'Armenia. L'intesa prevede misure concrete per la protezione e la valorizzazione di siti e monumenti storici.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-accord-historique-pour-preserver-le-patrimoine-chretien-armenien/",
+          "title": "Un accord historique pour préserver le patrimoine chrétien arménien"
+        }
+      ]
+    },
+    {
+      "title": "Ricerche sui dispersi e sorte dei detenuti in Azerbaigian",
+      "text": "Le autorità di Erevan hanno fatto il punto sulle attività di ricerca delle persone scomparse durante il conflitto e sulla situazione dei prigionieri armeni detenuti in Azerbaigian. Il tema rimane centrale nell'agenda umanitaria e diplomatica.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/erevan-fait-le-point-sur-les-recherches-des-personnes-disparues-et-le-sort-des-detenus-en",
+          "title": "Erevan fait le point sur les recherches des personnes disparues et le sort des détenus en Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Riunione del Consiglio consultivo per la prevenzione della tortura",
+      "text": "Il Consiglio consultivo presso il Difensore dei diritti umani dell'Armenia si è riunito in formazione allargata. L'organismo ha esaminato le misure per rafforzare la prevenzione dei maltrattamenti nei luoghi di privazione della libertà.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268959",
+          "title": "Le Conseil consultatif pour la prévention de la torture auprès du Défenseur des droits de l’homme de la République d’Arménie s’est réuni en formation élargie"
+        }
+      ]
+    },
+    {
+      "title": "Vantaggi sociali per i residenti stranieri in Armenia",
+      "text": "I cittadini stranieri che risiedono legalmente in Armenia possono ora accedere a determinati benefici e programmi di assistenza sociale. La misura amplia la rete di protezione sociale includendo i residenti non cittadini.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-citoyens-etrangers-residant-en-armenie-peuvent-beneficier-davantages-sociaux/",
+          "title": "Les citoyens étrangers résidant en Arménie peuvent bénéficier d’avantages sociaux"
+        }
+      ]
+    },
+    {
+      "title": "Ristrutturazione del terminal storico dell'aeroporto di Zvartnots",
+      "text": "Lo storico terminal dell'aeroporto internazionale di Zvartnots sarà oggetto di un intervento di recupero e restauro. Il progetto valorizzerà l'architettura sovietica dell'edificio, simbolo dell'aviazione armena.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-terminal-historique-de-laeroport-de-zvartnots-va-renaitre/",
+          "title": "Le terminal historique de l’aéroport de Zvartnots va renaître"
+        }
+      ]
+    }
+  ]
+}
