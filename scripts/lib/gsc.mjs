@@ -61,3 +61,26 @@ export function jwtAssertion(sa, now = Math.floor(Date.now() / 1000), scope = GS
   const sig = createSign('RSA-SHA256').update(`${head}.${claims}`).sign(sa.private_key).toString('base64url')
   return `${head}.${claims}.${sig}`
 }
+
+// --- Lecture de l'index (23 déc. 2026) : « cette page est-elle sur Google ? »
+// L'API d'inspection d'URL répond ce que dit l'outil « Inspection de l'URL »
+// de la Search Console. LECTURE seule : aucune API ne demande une indexation
+// (ce geste reste manuel, ~10 par jour et par propriété). Quota : 2 000
+// inspections par jour et par propriété, 600 par minute.
+export const INSPECT_URL = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect'
+
+export function inspectBody(host, url) {
+  return { inspectionUrl: url, siteUrl: siteProperty(host) }
+}
+
+// `verdict: PASS` = la page est dans l'index. `state` : le libellé de Google
+// (« Crawled - currently not indexed »…), affiché tel quel.
+export function inspectionState(body) {
+  const s = body?.inspectionResult?.indexStatusResult
+  return { indexed: s?.verdict === 'PASS', state: s?.coverageState ?? '' }
+}
+
+// Les URL d'un sitemap (les <loc>, dans l'ordre).
+export function sitemapUrls(xml) {
+  return [...String(xml ?? '').matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, '&'))
+}

@@ -5,8 +5,8 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { generateKeyPairSync, createVerify } from 'node:crypto'
-import { siteProperty, submitUrl, parseServiceAccount, jwtAssertion, GSC_SCOPE, TOKEN_URL } from '../scripts/lib/gsc.mjs'
-import { checkIndexing } from '../scripts/lib/publication-check.mjs'
+import { siteProperty, submitUrl, parseServiceAccount, jwtAssertion, GSC_SCOPE, TOKEN_URL, inspectBody, inspectionState, sitemapUrls } from '../scripts/lib/gsc.mjs'
+import { checkIndexing, checkIndexCoverage } from '../scripts/lib/publication-check.mjs'
 
 test('propriétés de domaine, sitemap désigné par son URL complète', () => {
   assert.equal(siteProperty('https://armenieinfo.ch'), 'sc-domain:armenieinfo.ch')
@@ -67,4 +67,55 @@ test('social-check.yml : la clé Google n’entre que dans l’étape qui mesure
   const next = y.indexOf('- name:', m + 5)
   assert.ok(y.slice(m, next).includes('GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}'))
   assert.equal(y.match(/secrets\.GSC_SERVICE_ACCOUNT/g).length, 1)
+})
+
+// L'index réel (API d'inspection) : une brève datée hors de l'index est
+// courante, une autre page est une alerte ; une brève trop récente n'est pas
+// jugée ; une mesure ratée ne se fait pas passer pour un index complet.
+test('inspection : corps de la requête, verdict, URL du sitemap', () => {
+  assert.deepEqual(inspectBody('https://armenieinfo.ch', 'https://armenieinfo.ch/radio/'), {
+    inspectionUrl: 'https://armenieinfo.ch/radio/',
+    siteUrl: 'sc-domain:armenieinfo.ch',
+  })
+  assert.deepEqual(inspectionState({ inspectionResult: { indexStatusResult: { verdict: 'PASS', coverageState: 'Submitted and indexed' } } }), { indexed: true, state: 'Submitted and indexed' })
+  assert.equal(inspectionState({ inspectionResult: { indexStatusResult: { verdict: 'NEUTRAL', coverageState: 'Crawled - currently not indexed' } } }).indexed, false)
+  assert.equal(inspectionState({}).indexed, false)
+  assert.deepEqual(sitemapUrls('<urlset><url><loc>https://a.ch/</loc></url><url><loc> https://a.ch/x/?a=1&amp;b=2 </loc></url></urlset>'), ['https://a.ch/', 'https://a.ch/x/?a=1&b=2'])
+})
+
+test('tableau de bord : pages hors de l’index, brèves à part', () => {
+  const now = new Date('2026-12-23T14:00:00Z')
+  assert.deepEqual(checkIndexCoverage(null, now), [])
+  const full = checkIndexCoverage([{ site: 'ch', total: 439, missing: [] }], now)
+  assert.equal(full.length, 1)
+  assert.equal(full[0].level, 'ok')
+  assert.match(full[0].text, /439 pages indexées sur 439/)
+  const rows = checkIndexCoverage(
+    [
+      {
+        site: 'org',
+        total: 588,
+        missing: [
+          { url: 'https://armenianews.org/ru/culture/khatchkar/', state: 'Discovered - currently not indexed' },
+          { url: 'https://armenianews.org/brief/2026-11-14/', state: 'Discovered - currently not indexed' },
+          { url: 'https://armenianews.org/hy/brief/2026-12-22/', state: 'URL is unknown to Google' },
+        ],
+      },
+    ],
+    now,
+  )
+  const sum = rows.find((r) => r.key === 'idx-cover-org')
+  assert.equal(sum.level, 'info')
+  assert.match(sum.text, /585 pages indexées sur 588 au sitemap — 1 brève\(s\) datée\(s\).*1 brève\(s\) trop récente/)
+  const miss = rows.find((r) => r.key === 'idx-missing-org')
+  assert.equal(miss.level, 'faire')
+  assert.match(miss.text, /1 page\(s\) importante\(s\).*`\/ru\/culture\/khatchkar\/`/)
+  assert.doesNotMatch(miss.text, /brief/)
+  // Seules des brèves manquent : aucune alerte.
+  const briefsOnly = checkIndexCoverage([{ site: 'ch', total: 10, missing: [{ url: 'https://armenieinfo.ch/breve/2026-11-19/', state: 'x' }] }], now)
+  assert.equal(briefsOnly.some((r) => r.level === 'faire'), false)
+  // Mesure ratée : une ligne d'information, pas un index « complet ».
+  const ko = checkIndexCoverage([{ site: 'ch', error: 'quota du jour atteint' }], now)
+  assert.equal(ko[0].level, 'info')
+  assert.match(ko[0].text, /non mesurée.*quota/)
 })
