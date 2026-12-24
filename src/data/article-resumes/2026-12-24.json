@@ -407,8 +407,12 @@
     "lastCallAt": "2026-12-24T09:34:37.201Z"
   },
   "https://armenpress.am/en/article/1269148": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "The Armenian government extended its intensive orchard establishment program through 2031. Economy Minister Gevorg Papoyan announced the extension at a Cabinet meeting on December 24. Between 2021 and 2026, applications were received for 9,000 hectares, with 6,312 hectares already established, exceeding initial targets.",
+      "de": "Die armenische Regierung verlängerte ihr Programm zur intensiven Obstplantagengründung bis 2031. Wirtschaftsminister Gevorg Papoyan gab die Verlängerung auf einer Kabinettssitzung am 24. Dezember bekannt. Zwischen 2021 und 2026 gingen Anträge für 9.000 Hektar ein, von denen bereits 6.312 Hektar etabliert wurden, was die ursprünglichen Ziele übertraf.",
+      "it": "Il governo armeno ha prorogato il programma di stabilimento di orchidee intensive fino al 2031. Il ministro dell'economia Gevorg Papoyan ha annunciato il proroga durante una riunione del Gabinetto il 24 dicembre. Tra il 2021 e il 2026 sono state presentate richieste per 9.000 ettari, di cui 6.312 ettari sono già stati realizzati, superando gli obiettivi iniziali."
+    },
     "url": "https://armenpress.am/en/article/1269148",
     "lang": "en",
     "source": "armenpress",
@@ -416,9 +420,9 @@
     "image": "https://armenpress.am/storage/images/articles/2024/11/07/uDvclMRf3CmbwbqfhMA4A1Wq6wyE8NdHnEio9X3J.webp",
     "rubric": "economie",
     "date": "2026-12-24T08:48:00.000Z",
-    "checkedAt": "2026-12-24T11:34:27.734Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
     "hash": "fb5ceebb27e4",
-    "lastCallAt": "2026-12-24T11:34:27.734Z"
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
   },
   "https://armenpress.am/en/article/1269152": {
     "attempts": 0,
@@ -453,18 +457,22 @@
     "lastCallAt": "2026-12-24T09:34:37.201Z"
   },
   "https://armenpress.am/en/article/1269154": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia is exploring alternative LPG supply options following Prime Minister Nikol Pashinyan's statement on December 24. Discussions on the issue took place at the Supreme Eurasian Economic Council meeting in St. Petersburg, Russia. The Deputy Prime Minister is overseeing the matter amid a Russian export ban on LPG for non-producers in effect until April 30, 2027.",
+      "de": "Armenien prüft alternative LPG-Lieferoptionen nach Angaben von Premier Nikol Pashinyan am 24. Dezember. Das Thema wurde auf dem Treffen des Obersten Eurasiatischen Wirtschaftsrats in St. Petersburg, Russland, diskutiert. Der stellvertretende Premierminister leitet die Angelegenheit, während Russland bis zum 30. April 2027 einen Exportstopp für LPG bei Nicht-Produzenten verhängt hat.",
+      "it": "L'Armenia sta esplorando opzioni alternative per le forniture di LPG, come dichiarato dal primo ministro Nikol Pashinyan il 24 dicembre. La questione è stata discussa al meeting del Supremo Consiglio economico eurasiatico a San Pietroburgo, in Russia. Il vicepremier si sta occupando della questione mentre la Russia ha imposto un divieto temporaneo sulle esportazioni di GPL per i non produttori fino al 30 aprile 2027."
+    },
     "url": "https://armenpress.am/en/article/1269154",
     "lang": "en",
     "source": "armenpress",
     "title": "Armenia working to secure alternative LPG supplies",
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/g1BscEMM2LWDW3EwVSGyYMFkgivF0fMuFqRUlNs1.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-24T09:04:00.000Z",
-    "checkedAt": "2026-12-24T09:34:37.201Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
     "hash": "fb5325336f6c",
-    "lastCallAt": "2026-12-24T09:34:37.201Z"
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
   },
   "https://armenpress.am/en/article/1269157": {
     "attempts": 1,
@@ -646,6 +654,42 @@
     "hash": "4001722b9f7e",
     "lastCallAt": "2026-12-24T11:34:27.734Z"
   },
+  "https://armenpress.am/en/article/1269183": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian border guards and Russian FSB servicemen detained three Armenian citizens on December 23 near the Margara border crossing on the Araks River. The suspects were caught transporting five boxes of Terea-type electronic cigarettes from Armenia to Türkiye using an inflatable boat and a rope. They are charged under Article 469, Part 3, Point 2 of the Criminal Code for illegal border crossing by a group acting upon prior agreement.",
+      "de": "Armenische Grenztruppen und russische FSB-Soldaten haben drei armenische Staatsbürger am 23. Dezember nahe der Grenzübergangsstelle Margara am Araks-Fluss festgenommen. Die Verdächtigen wurden dabei ertappt, wie sie fünf Boxen Terea-E-Zigaretten von Armenien nach der Türkei mit einem aufblasbaren Boot und einer Seil transportierten. Ihnen wird gemäß Artikel 469, Teil 3, Ziff. 2 des armenischen Strafgesetzbuches illegale Grenzüberquerung durch eine Gruppe vorab Absprache gestattet vorgeworfen.",
+      "it": "Tre cittadini armeni sono stati arrestati il 23 dicembre dai servizi di frontiera armeni e dai militari russi FSB vicino al valico di frontiera di Margara sul fiume Araks. Gli arrestati sono sospettati di aver trasportato cinque scatole di sigarette elettroniche tipo Terea dall'Armenia in Turchia usando un'imbarcazione gonfiabile e una corda. Sono accusati di aver attraversato illegalmente il confine armeno-turco in gruppo previo accordo, ai sensi dell'articolo 469, parte 3, punto 2 del Codice penale armeno."
+    },
+    "url": "https://armenpress.am/en/article/1269183",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Three detained for smuggling e-cigarettes across Armenia-Türkiye border",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:32:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "1f791b33bab5",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
+  },
+  "https://armenpress.am/en/article/1269185": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia is expanding its role in industrial cooperation projects within the Eurasian Economic Union. Armenian companies are involved in supplying technological equipment and providing engineering and construction services. One notable example is a railway engineering project approved in December 2025, where an Armenian company provides support for producing high-tech components for high-speed trains.",
+      "de": "Armenien erweitert seine Rolle in industriellen Kooperationsprojekten innerhalb der EAEU. Armenische Unternehmen sind an der Lieferung technischer Ausrüstung und der Erbringung ingenieurtechnischer und konstruktiver Dienstleistungen beteiligt. Ein bemerkenswertes Beispiel ist ein Eisenbahnprojekt, das im Dezember 2025 genehmigt wurde, bei dem ein armenisches Unternehmen Unterstützung für die Produktion hochtechnologischer Komponenten für Hochgeschwindigkeitszüge leistet.",
+      "it": "L'Armenia sta ampliando il suo ruolo nei progetti di cooperazione industriale nell'Unione economica eurasiatica. Le aziende armene sono coinvolte nella fornitura di attrezzature tecnologiche e nella fornitura di servizi di ingegneria e costruzione. Un esempio notevole è un progetto di ingegneria ferroviaria approvato a dicembre 2025, in cui un'azienda armena fornisce supporto per l'installazione di impianti per la produzione di componenti ad alta tecnologia utilizzati nei treni ad alta velocità."
+    },
+    "url": "https://armenpress.am/en/article/1269185",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Armenia expands participation in EAEU industrial cooperation projects",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:42:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "7d5886d06b58",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
+  },
   "https://armenpress.am/es/article/1269064": {
     "url": "https://armenpress.am/es/article/1269064",
     "lang": "es",
@@ -699,6 +743,60 @@
     "checkedAt": "2026-12-24T10:31:09.348Z",
     "hash": "8a8a39078b56",
     "lastCallAt": "2026-12-24T10:31:09.348Z"
+  },
+  "https://armenpress.am/es/article/1269157": {
+    "url": "https://armenpress.am/es/article/1269157",
+    "lang": "es",
+    "source": "armenpress",
+    "title": "Pashinyan habló sobre la pertenencia de Armenia a la UEEA y la perspectiva de ingresar a la UE: “No somos huéspedes en ningún lado”",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/w8NNCsoo27NXRcnkKMtgu4jKGfeSkNzsz1MdkTwE.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:28:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "stub": true
+  },
+  "https://armenpress.am/es/article/1269160": {
+    "url": "https://armenpress.am/es/article/1269160",
+    "lang": "es",
+    "source": "armenpress",
+    "title": "Pashinyan habló sobre su visita a San Petersburgo: “No tengo la costumbre de llegar a acuerdos entre bastidores”",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/dDOptwKvGdCFI9mh66K5S1XJTxViFS9fqhoAw3wG.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:32:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "stub": true
+  },
+  "https://armenpress.am/es/article/1269165": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El primer ministro Nikol Pashinyan confía en que en otoño de 2027 se celebrarán dos referendos en Armenia: uno sobre la nueva Constitución y otro sobre la adhesión a la Unión Europea. Para la Constitución, el Gobierno necesita seis votos adicionales en el Parlamento, ya que el partido Contrato Civil no tiene mayoría suficiente; los bloques opositores se han negado a aportarlos. Pashinyan señaló que, antes de los comicios, deberá definir su postura sobre la UE basándose en la información disponible y tras trabajar con la institución."
+    },
+    "url": "https://armenpress.am/es/article/1269165",
+    "lang": "es",
+    "source": "armenpress",
+    "title": "Pashinyan confía en que los referendos sobre la nueva Constitución y la Unión Europea se celebrarán en otoño de 2027",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/QixuimurgJMLshLU1mqk7AIvkQNM2NsNytQuNxmH.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:37:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "5e784e8a237f",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
+  },
+  "https://armenpress.am/es/article/1269183": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El Servicio de Seguridad Nacional de Armenia detectó un cruce ilegal de la frontera con Turquía el 23 de diciembre. Tres ciudadanos armenios fueron detenidos en la zona fronteriza del puesto de control de Margara, junto al río Arax, mientras transportaban cinco cajas con cartuchos para cigarrillos electrónicos tipo Terea. Se inició un proceso penal por el presunto cruce ilegal de la frontera estatal por parte de un grupo de personas actuadas con acuerdo previo."
+    },
+    "url": "https://armenpress.am/es/article/1269183",
+    "lang": "es",
+    "source": "armenpress",
+    "title": "El Servicio de Seguridad Nacional de Armenia detectó un cruce ilegal de la frontera con Turquía: hay detenidos",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:43:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "6602eef4192f",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
   },
   "https://armenpress.am/fr/article/1269122": {
     "attempts": 1,
@@ -1624,6 +1722,67 @@
     "hash": "c77e0549536d",
     "lastCallAt": "2026-12-24T11:34:27.734Z"
   },
+  "https://armenpress.am/hy/article/1269183": {
+    "url": "https://armenpress.am/hy/article/1269183",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ՀՀ ԱԱԾ-ն բացահայտել է հայ–թուրքական պետական սահմանն ապօրինի հատելու դեպք․ կան ձերբակալվածներ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:23:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269184": {
+    "url": "https://armenpress.am/hy/article/1269184",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Բարձրագույն կրթության և գիտության կոմիտեն նոր նախագահ ունի. Սարգիս Հակոբյանը գիտական աստիճանը ստացել է Շվեյցարիայում",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/GmwVUlErFiiZ89eKjCamIiuNwnmecEHN80A8WMT3.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:28:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269185": {
+    "url": "https://armenpress.am/hy/article/1269185",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Հայաստանը ներգրավված է ԵԱՏՄ արդյունաբերական կոոպերացիայի հինգ նախագծերում. Գոհար Բարսեղյան",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:28:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269186": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269186",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "«Հեզբոլլահ»-ը հայտարարել է Սուրբ ծննդյան տոների կապակցությամբ հանրահավաքները երկու օրով դադարեցնելու մասին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/8STS2UF98V2M3E01GtE4gWIlDSlcZoSUC8B1ptaw.webp",
+    "rubric": "monde",
+    "date": "2026-12-24T11:29:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "ed50bc10041a",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
+  },
+  "https://armenpress.am/hy/article/1269187": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269187",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Ուսուցիչների կամավոր ատեստավորման սահմանված դեպքերում կկիրառվի 300 հազար դրամ դրույքաչափ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/tIkivG09NPoXsojnb6XXy0wE7Uk6XRhnIR8IonYV.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:35:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "80a36d3ca8e5",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
+  },
   "https://armenpress.am/ru/article/1269064": {
     "attempts": 1,
     "resumes": {
@@ -2223,6 +2382,54 @@
     "checkedAt": "2026-12-24T11:34:27.734Z",
     "hash": "4c4219f19405",
     "lastCallAt": "2026-12-24T11:34:27.734Z"
+  },
+  "https://armenpress.am/ru/article/1269181": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Лидеры ЕС и Франции, Германии, Италии, Польши и Великобритании приветствовали инициативу по установлению режима прекращения огня между Россией и Украиной на праздники. Европейские лидеры подчеркнули необходимость создания механизмов мониторинга выполнения режима и проверки возможных нарушений. В заявлении отмечено, что это уникальная возможность продвинуться к более прочному миру, и выражена готовность к переговорам с США, Украиной и Россией для достижения справедливого и долгосрочного мира."
+    },
+    "url": "https://armenpress.am/ru/article/1269181",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "ЕС и ряд европейских стран придают важность созданию механизмов контроля за прекращением огня между Россией и Украиной",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/R9WBUx2yDPaV3btW3T5MskXuEVmisq00iUgoqfkh.webp",
+    "rubric": "monde",
+    "date": "2026-12-24T11:26:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "bee702d2384e",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
+  },
+  "https://armenpress.am/ru/article/1269182": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Правительство Армении внедряет новые правила в систему государственных закупок, направленные на повышение эффективности и прозрачности. В систему закупок внедряется концепция цифрового магазина, где поставщики регистрируются на платформе и подают предложения со стабильной ценой и сроками доставки, а заказчик выбирает вариант с наименьшей общей стоимостью из минимум трех вариантов. Также планируется использование искусственного интеллекта для анализа рыночных цен и выявления ограничений конкуренции, однако решения об отклонении заявок или определении победителя принимаются только после проверки человеком. Изменения вступят в силу поэтапно: правила цифровых магазинов вступят в силу 1 января 2028 года, а правила использования ИИ — 1 января 2029 года."
+    },
+    "url": "https://armenpress.am/ru/article/1269182",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Правительство Армении внедряет ИИ и новые правила в систему государственных закупок",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/qsVc6AK1PMNmoyY3myeuNAlBE8ZIvHUhIDQctsxE.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:43:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "f6f7d984565d",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
+  },
+  "https://armenpress.am/ru/article/1269183": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В результате оперативно-разведывательных мероприятий Службы национальной безопасности Армении 23 декабря был выявлен случай незаконного пересечения государственной границы группой лиц. На пограничном пункте «Маргара» на реке Аракс были задержаны граждане Армении Д. Г., К. К. и С. М. При попытке незаконной перевозки электронных сигарет «Terea» с территории Армении в Турцию через реку Аракс на резиновой лодке и с помощью веревки задержанные вернулись в Армению. По факту возбуждено уголовное дело по статье 469 УК РА о незаконном пересечении границы группой лиц по предварительному сговору."
+    },
+    "url": "https://armenpress.am/ru/article/1269183",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "СНБ Армении раскрыла случай незаконного пересечения армяно-турецкой государственной границы: есть задержанные",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T11:37:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "5a62bc2baefd",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
   },
   "https://civilnet.am/en/news/1016185": {
     "attempts": 1,
@@ -3640,6 +3847,20 @@
     "hash": "1bc086657f35",
     "lastCallAt": "2026-12-24T11:34:27.734Z"
   },
+  "https://hy.armradio.am/archives/779000": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779000",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Հայ-թուրքական սահմանն ապօրինի հատելու դեպք է բացահայտվել․ երեք անձ ձերբակալվել է",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/2-12-768x436.jpg",
+    "rubric": "societe",
+    "date": "2026-12-24T11:28:29.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "dc2d4b67f666",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
+  },
   "https://med.news.am/en/news/43451": {
     "attempts": 2,
     "resumes": {
@@ -3677,6 +3898,17 @@
     "rubric": "societe",
     "date": "2026-12-24T08:16:04.000Z",
     "checkedAt": "2026-12-24T09:34:37.201Z",
+    "stub": true
+  },
+  "https://med.news.am/hy/news/43453": {
+    "url": "https://med.news.am/hy/news/43453",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ծանր կաթվածի դեպքում շարժունակությունը մասամբ վերականգնելու միջոց է գտնվել․ PNAS",
+    "image": "https://med.news.am/storage/media/26/12/24/O7M6C919WNNXDmyi.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T10:31:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
     "stub": true
   },
   "https://med.news.am/ru/news/43451": {
@@ -4849,8 +5081,19 @@
     "hash": "f0eca0bce3c0",
     "lastCallAt": "2026-12-24T11:34:27.734Z"
   },
+  "https://news.am/hy/news/1083369": {
+    "url": "https://news.am/hy/news/1083369",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Դատվում են ոչ միայն անհատներ, այլ ընտանիքներ. Լիլիթ Գալստյան",
+    "image": "https://i.ytimg.com/vi/Dxw9ZjbUx0U/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-24T10:50:13.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1083371": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083371",
     "lang": "hy",
@@ -4859,7 +5102,7 @@
     "image": "https://news.am/storage/media/26/12/24/OGfg0rUQDsZyJXyn.webp",
     "rubric": "economie",
     "date": "2026-12-24T11:06:50.000Z",
-    "checkedAt": "2026-12-24T11:34:27.734Z"
+    "checkedAt": "2026-12-24T11:53:26.106Z"
   },
   "https://news.am/hy/news/1083372": {
     "attempts": 1,
@@ -4874,6 +5117,20 @@
     "checkedAt": "2026-12-24T11:34:27.734Z",
     "hash": "d96175ed8ea5",
     "lastCallAt": "2026-12-24T11:34:27.734Z"
+  },
+  "https://news.am/hy/news/1083377": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083377",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Որոշողը հայ ժողովուրդն է․ Փաշինյանը՝ Լուկաշենկոյի ներողության մասին",
+    "image": "https://news.am/storage/media/26/12/24/b11qBGrIyQ9iJeff.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T11:15:16.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "hash": "133f840834ae",
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
   },
   "https://news.am/ru/news/1083113": {
     "attempts": 1,
@@ -5591,6 +5848,17 @@
     "checkedAt": "2026-12-24T11:34:27.734Z",
     "stub": true
   },
+  "https://news.am/ru/news/1083360": {
+    "url": "https://news.am/ru/news/1083360",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Армен Ашотян после выхода из-под домашнего ареста: Пусть мой антирекорд останется непобитым",
+    "image": "https://news.am/storage/media/26/12/24/EGgpVZADm22FzorS.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T10:40:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1083361": {
     "attempts": 0,
     "resumes": {},
@@ -5648,6 +5916,17 @@
     "checkedAt": "2026-12-24T11:34:27.734Z",
     "hash": "1800e7e835da",
     "lastCallAt": "2026-12-24T11:34:27.734Z"
+  },
+  "https://news.am/ru/news/1083369": {
+    "url": "https://news.am/ru/news/1083369",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Общественный совет по защите прав политзаключенных подвёл итоги года: в Армении «нулевая демократия»",
+    "image": "https://i.ytimg.com/vi/Dxw9ZjbUx0U/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-24T10:50:00.000Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
+    "stub": true
   },
   "https://news.am/ru/news/1083371": {
     "attempts": 0,
@@ -5933,7 +6212,7 @@
     "lastCallAt": "2026-12-24T10:31:09.348Z"
   },
   "https://sport.news.am/arm/news/171111/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171111/",
     "lang": "hy",
@@ -5942,9 +6221,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171111.jpg",
     "rubric": "sports",
     "date": "2026-12-24T11:10:00.000Z",
-    "checkedAt": "2026-12-24T11:34:27.734Z",
+    "checkedAt": "2026-12-24T11:53:26.106Z",
     "hash": "22fd0399669a",
-    "lastCallAt": "2026-12-24T11:34:27.734Z"
+    "lastCallAt": "2026-12-24T11:53:26.106Z"
   },
   "https://sport.news.am/arm/news/171112/": {
     "attempts": 0,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:23:50.553Z",
+  "generatedAt": "2026-12-24T11:45:55.617Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Հայ-թուրքական սահմանն ապօրինի հատելու դեպք է բացահայտվել․ երեք անձ ձերբակալվել է",
+            "url": "https://hy.armradio.am/archives/779000",
+            "date": "2026-12-24T11:28:29.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/2-12-768x436.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Անհայտ կորած քաղաքացիական անձանց ընտանիքներին ամսական աջակցության փոխարեն կտրամադրվի միանվագ 3,6 մլն դրամ",
             "url": "https://hy.armradio.am/archives/778996",
             "date": "2026-12-24T11:16:09.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/778924",
             "date": "2026-12-24T06:06:39.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/HRDO-10-768x512.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Ապօրինի գույքի գործով 100% հաշտություն. պետությանը կվերադարձվի 2,8 մլրդ դրամ",
-            "url": "https://hy.armradio.am/archives/778919",
-            "date": "2026-12-24T05:32:08.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/241226-768x576.webp",
             "category": "Կարևոր"
           }
         ]
@@ -3708,6 +3708,18 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Armenia expands participation in EAEU industrial cooperation projects",
+            "url": "https://armenpress.am/en/article/1269185",
+            "date": "2026-12-24T11:42:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo.webp"
+          },
+          {
+            "title": "Three detained for smuggling e-cigarettes across Armenia-Türkiye border",
+            "url": "https://armenpress.am/en/article/1269183",
+            "date": "2026-12-24T11:32:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp"
+          },
+          {
             "title": "Armenia introduces new public procurement rules featuring AI",
             "url": "https://armenpress.am/en/article/1269182",
             "date": "2026-12-24T11:22:00.000Z",
@@ -3754,24 +3766,18 @@
             "url": "https://armenpress.am/en/article/1269157",
             "date": "2026-12-24T09:13:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/24/w8NNCsoo27NXRcnkKMtgu4jKGfeSkNzsz1MdkTwE.webp"
-          },
-          {
-            "title": "Armenia working to secure alternative LPG supplies",
-            "url": "https://armenpress.am/en/article/1269154",
-            "date": "2026-12-24T09:04:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/g1BscEMM2LWDW3EwVSGyYMFkgivF0fMuFqRUlNs1.webp"
-          },
-          {
-            "title": "Armenia discusses appointments to TRIPP Development Company's board of directors",
-            "url": "https://armenpress.am/en/article/1269153",
-            "date": "2026-12-24T08:57:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/sefpyuwtZIOirSJYnWB2ThQUWvQWRPRZoXfJxJ4M.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Armenia expands participation in EAEU industrial cooperation projects",
+            "url": "https://armenpress.am/en/article/1269185",
+            "date": "2026-12-24T11:42:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo.webp"
+          },
           {
             "title": "Armenia introduces new public procurement rules featuring AI",
             "url": "https://armenpress.am/en/article/1269182",
@@ -3825,12 +3831,6 @@
             "url": "https://armenpress.am/en/article/1269107",
             "date": "2026-12-24T04:55:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/24/M9RdKGZNbzdoaRQZvAp3DN6k18Dw7w4UTu8oGKCV.webp"
-          },
-          {
-            "title": "European Stocks up - 23-12-26",
-            "url": "https://armenpress.am/en/article/1269108",
-            "date": "2026-12-24T04:55:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/7aRkOQFmcC5ZbGzbj2kO5s3J5KGXnXxboUuzViEH.webp"
           }
         ]
       },
@@ -4185,6 +4185,30 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Ուսուցիչների կամավոր ատեստավորման սահմանված դեպքերում կկիրառվի 300 հազար դրամ դրույքաչափ",
+            "url": "https://armenpress.am/hy/article/1269187",
+            "date": "2026-12-24T11:35:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/tIkivG09NPoXsojnb6XXy0wE7Uk6XRhnIR8IonYV.webp"
+          },
+          {
+            "title": "Բարձրագույն կրթության և գիտության կոմիտեն նոր նախագահ ունի. Սարգիս Հակոբյանը գիտական աստիճանը ստացել է Շվեյցարիայում",
+            "url": "https://armenpress.am/hy/article/1269184",
+            "date": "2026-12-24T11:28:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/GmwVUlErFiiZ89eKjCamIiuNwnmecEHN80A8WMT3.webp"
+          },
+          {
+            "title": "Հայաստանը ներգրավված է ԵԱՏՄ արդյունաբերական կոոպերացիայի հինգ նախագծերում. Գոհար Բարսեղյան",
+            "url": "https://armenpress.am/hy/article/1269185",
+            "date": "2026-12-24T11:28:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo.webp"
+          },
+          {
+            "title": "ՀՀ ԱԱԾ-ն բացահայտել է հայ–թուրքական պետական սահմանն ապօրինի հատելու դեպք․ կան ձերբակալվածներ",
+            "url": "https://armenpress.am/hy/article/1269183",
+            "date": "2026-12-24T11:23:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp"
+          },
+          {
             "title": "Կառավարությունը պետական գնումների համակարգում արհեստական բանականություն և նոր կանոններ է ներդնում",
             "url": "https://armenpress.am/hy/article/1269182",
             "date": "2026-12-24T11:16:00.000Z",
@@ -4219,36 +4243,18 @@
             "url": "https://armenpress.am/hy/article/1269173",
             "date": "2026-12-24T10:30:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/24/EqAGo4urGnTHzRs1HUQyWFB00RyT3h55aolmS6jl.webp"
-          },
-          {
-            "title": "Գեղարքունիքի մարզում կատարվել է 10 հազար 339,8 հեկտար աշնանացան",
-            "url": "https://armenpress.am/hy/article/1269171",
-            "date": "2026-12-24T10:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/IHsPZX6mGMM98p1TDRNY8EMVkSeW8F1wRWXiKCkb.webp"
-          },
-          {
-            "title": "MyAmeria` գնում կատարելու և մաս-մաս վճարելու համար",
-            "url": "https://armenpress.am/hy/article/1269169",
-            "date": "2026-12-24T10:05:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/mXLMGwoBspc4BCRAxI2imrBNLqghQzLlbGmY68yT.webp"
-          },
-          {
-            "title": "ՀՀ ԱԺ նախագահն ընդունել է Վրաստանի խորհրդարանի արտաքին հարաբերությունների հանձնաժողովի նախագահի գլխավորած պատվիրակությանը",
-            "url": "https://armenpress.am/hy/article/1269168",
-            "date": "2026-12-24T09:57:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/kzZzNWiOY0A7zPKKxtqckM9WbSrUZHIc96Ybvw8N.webp"
-          },
-          {
-            "title": "Wildberries-ը հրավիրում է Հայաստանի բնակիչներին Ամանորի ինտերակտիվ տոնական տաղավար՝ Սիզընս այգում",
-            "url": "https://armenpress.am/hy/article/1269167",
-            "date": "2026-12-24T09:51:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/5FLZegyW6osnsUx8L2jmJfLzUYCQAoAbL0sfayJa.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Հայաստանը ներգրավված է ԵԱՏՄ արդյունաբերական կոոպերացիայի հինգ նախագծերում. Գոհար Բարսեղյան",
+            "url": "https://armenpress.am/hy/article/1269185",
+            "date": "2026-12-24T11:28:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo.webp"
+          },
           {
             "title": "Կառավարությունը պետական գնումների համակարգում արհեստական բանականություն և նոր կանոններ է ներդնում",
             "url": "https://armenpress.am/hy/article/1269182",
@@ -4302,18 +4308,18 @@
             "url": "https://armenpress.am/hy/article/1269129",
             "date": "2026-12-24T07:18:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/24/i2ZBMTLmWL49v28Tu8V1Jw9ogxZ5bjruBiZqWwLc.webp"
-          },
-          {
-            "title": "Եվրոպական ինդեքսներն աճել են - 23/12/26",
-            "url": "https://armenpress.am/hy/article/1269108",
-            "date": "2026-12-24T04:39:14.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/7aRkOQFmcC5ZbGzbj2kO5s3J5KGXnXxboUuzViEH.webp"
           }
         ]
       },
       {
         "categoryKey": "world",
         "articles": [
+          {
+            "title": "«Հեզբոլլահ»-ը հայտարարել է Սուրբ ծննդյան տոների կապակցությամբ հանրահավաքները երկու օրով դադարեցնելու մասին",
+            "url": "https://armenpress.am/hy/article/1269186",
+            "date": "2026-12-24T11:29:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/8STS2UF98V2M3E01GtE4gWIlDSlcZoSUC8B1ptaw.webp"
+          },
           {
             "title": "ԵՄ-ն և եվրոպական մի շարք երկրներ կարևորում են ՌԴ-Ուկրաինա հրադադարի ընթացքը վերահսկող մեխանիզմների ստեղծումը",
             "url": "https://armenpress.am/hy/article/1269181",
@@ -4367,12 +4373,6 @@
             "url": "https://armenpress.am/hy/article/1269143",
             "date": "2026-12-24T08:10:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/24/W33mGyjoGs0r7fXCGeKkqocwQEKaOAbPlujaQm0x.webp"
-          },
-          {
-            "title": "Աֆղանստանը հայտարարել է Պակիստանին ավիահարվածներ հասցնելու մասին. Իսլամաբադը հերքել է այս պնդումը",
-            "url": "https://armenpress.am/hy/article/1269141",
-            "date": "2026-12-24T08:02:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/s4aqvoAIlJmVTYAi4VPIQr8qBXUB605bEpPGDlgN.webp"
           }
         ]
       },
@@ -4662,6 +4662,18 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Правительство Армении внедряет ИИ и новые правила в систему государственных закупок",
+            "url": "https://armenpress.am/ru/article/1269182",
+            "date": "2026-12-24T11:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/qsVc6AK1PMNmoyY3myeuNAlBE8ZIvHUhIDQctsxE.webp"
+          },
+          {
+            "title": "СНБ Армении раскрыла случай незаконного пересечения армяно-турецкой государственной границы: есть задержанные",
+            "url": "https://armenpress.am/ru/article/1269183",
+            "date": "2026-12-24T11:37:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp"
+          },
+          {
             "title": "Мера пресечения бывшему министру образования Армении Армену Ашотяну изменена – с домашнего ареста на административный надзор",
             "url": "https://armenpress.am/ru/article/1269176",
             "date": "2026-12-24T11:23:00.000Z",
@@ -4708,24 +4720,18 @@
             "url": "https://armenpress.am/ru/article/1269152",
             "date": "2026-12-24T09:11:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/24/PHQWUEGzRfOQ59XOQnLLNi6y3iVwZvNuoTYLZHO6.webp"
-          },
-          {
-            "title": "Армения работает над альтернативными источниками поставок сжиженного газа - Пашинян",
-            "url": "https://armenpress.am/ru/article/1269154",
-            "date": "2026-12-24T08:59:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/g1BscEMM2LWDW3EwVSGyYMFkgivF0fMuFqRUlNs1.webp"
-          },
-          {
-            "title": "Правительство Армении обсуждает вопрос назначения представителей Армении в Совет директоров TRIPP Development Company",
-            "url": "https://armenpress.am/ru/article/1269153",
-            "date": "2026-12-24T08:52:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/sefpyuwtZIOirSJYnWB2ThQUWvQWRPRZoXfJxJ4M.webp"
           }
         ]
       },
       {
         "categoryKey": "economy",
         "articles": [
+          {
+            "title": "Правительство Армении внедряет ИИ и новые правила в систему государственных закупок",
+            "url": "https://armenpress.am/ru/article/1269182",
+            "date": "2026-12-24T11:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/qsVc6AK1PMNmoyY3myeuNAlBE8ZIvHUhIDQctsxE.webp"
+          },
           {
             "title": "Армения работает над альтернативными источниками поставок сжиженного газа - Пашинян",
             "url": "https://armenpress.am/ru/article/1269154",
@@ -4779,18 +4785,18 @@
             "url": "https://armenpress.am/ru/article/1269078",
             "date": "2026-12-23T12:48:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/23/9EP9S1gxGWpMFAbnlvhNt7Xrc2UaBsoIJBPW47Q2.webp"
-          },
-          {
-            "title": "Азиатские индексы выросли - 23-12-26",
-            "url": "https://armenpress.am/ru/article/1269076",
-            "date": "2026-12-23T12:46:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/23/pefXSUq8vMZVmBrxnXWdMEd44kkMxsvDPBFu0jEo.webp"
           }
         ]
       },
       {
         "categoryKey": "world",
         "articles": [
+          {
+            "title": "ЕС и ряд европейских стран придают важность созданию механизмов контроля за прекращением огня между Россией и Украиной",
+            "url": "https://armenpress.am/ru/article/1269181",
+            "date": "2026-12-24T11:26:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/R9WBUx2yDPaV3btW3T5MskXuEVmisq00iUgoqfkh.webp"
+          },
           {
             "title": "Министерство обороны России сообщило о 346 случаях нарушения режима прекращения огня со стороны Украины",
             "url": "https://armenpress.am/ru/article/1269178",
@@ -4844,12 +4850,6 @@
             "url": "https://armenpress.am/ru/article/1269136",
             "date": "2026-12-24T07:51:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/08/20/FXMVO1FPzZEhyFBspD2y7DNdhuHpH9ROWZnKZaAZ.webp"
-          },
-          {
-            "title": "Премьер-министр Грузии подчеркнул важность поддержания диалога с Россией",
-            "url": "https://armenpress.am/ru/article/1269130",
-            "date": "2026-12-24T07:29:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/24/unhUXTBYfLHDMHPzWGfKJ8JYrkmmc7o6ZTfWyr4H.webp"
           }
         ]
       },
@@ -5139,6 +5139,30 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "El Servicio de Seguridad Nacional de Armenia detectó un cruce ilegal de la frontera con Turquía: hay detenidos",
+            "url": "https://armenpress.am/es/article/1269183",
+            "date": "2026-12-24T11:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp"
+          },
+          {
+            "title": "Pashinyan confía en que los referendos sobre la nueva Constitución y la Unión Europea se celebrarán en otoño de 2027",
+            "url": "https://armenpress.am/es/article/1269165",
+            "date": "2026-12-24T11:37:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/QixuimurgJMLshLU1mqk7AIvkQNM2NsNytQuNxmH.webp"
+          },
+          {
+            "title": "Pashinyan habló sobre su visita a San Petersburgo: “No tengo la costumbre de llegar a acuerdos entre bastidores”",
+            "url": "https://armenpress.am/es/article/1269160",
+            "date": "2026-12-24T11:32:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/dDOptwKvGdCFI9mh66K5S1XJTxViFS9fqhoAw3wG.webp"
+          },
+          {
+            "title": "Pashinyan habló sobre la pertenencia de Armenia a la UEEA y la perspectiva de ingresar a la UE: “No somos huéspedes en ningún lado”",
+            "url": "https://armenpress.am/es/article/1269157",
+            "date": "2026-12-24T11:28:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/24/w8NNCsoo27NXRcnkKMtgu4jKGfeSkNzsz1MdkTwE.webp"
+          },
+          {
             "title": "Pashinyan propuso publicar la conversación privada que mantuvo con Lukashenko",
             "url": "https://armenpress.am/es/article/1269152",
             "date": "2026-12-24T09:34:00.000Z",
@@ -5173,30 +5197,6 @@
             "url": "https://armenpress.am/es/article/1269035",
             "date": "2026-12-23T10:42:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/23/YOlDrFeAfeFCQYHX7SKga33mmxEKokptmuide8dH.webp"
-          },
-          {
-            "title": "Pashinyan: “La implementación de la Declaración de Miami abrirá nuevas oportunidades para fortalecer las relaciones comerciales y económicas en el marco de la UEEA y la CEI”",
-            "url": "https://armenpress.am/es/article/1269000",
-            "date": "2026-12-23T07:48:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/22/k1Vsd95wRo68VvqcEIp9nUIh0hpx3Dahe7RCx0UH.webp"
-          },
-          {
-            "title": "Overchuk sobre la necesidad de aumentar el volumen del comercio entre Armenia y Rusia: “Existe una visión clara de las medidas que deben adoptarse”",
-            "url": "https://armenpress.am/es/article/1269003",
-            "date": "2026-12-23T07:47:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/22/QJ1q6rz20KLCsyVJriT5kExSsGSzRads8Pf7Nz4J.webp"
-          },
-          {
-            "title": "Rusia, Bielorrusia, Kazajistán y Kirguistán esperan que Armenia celebre un referéndum sobre su permanencia en la Unión Económica Euroasiática antes del 1 de diciembre de 2027",
-            "url": "https://armenpress.am/es/article/1268998",
-            "date": "2026-12-23T06:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/22/rLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp"
-          },
-          {
-            "title": "Lukashenko pidió disculpas a los armenios",
-            "url": "https://armenpress.am/es/article/1268997",
-            "date": "2026-12-23T06:17:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/22/4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp"
           }
         ]
       },
@@ -11113,6 +11113,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Որոշողը հայ ժողովուրդն է․ Փաշինյանը՝ Լուկաշենկոյի ներողության մասին",
+            "url": "https://news.am/hy/news/1083377",
+            "date": "2026-12-24T11:15:16.000Z",
+            "image": "https://news.am/storage/media/26/12/24/b11qBGrIyQ9iJeff.webp"
+          },
+          {
             "title": "Հայաստանն ահաբեկչության ֆինանսավորման դեմ պայքարի մասին փաստաթուղթ կստորագրի ՄԱԿ-ի հետ",
             "url": "https://news.am/hy/news/1083372",
             "date": "2026-12-24T11:09:20.000Z",
@@ -11129,6 +11135,12 @@
             "url": "https://news.am/hy/news/1083361",
             "date": "2026-12-24T10:50:33.000Z",
             "image": "https://news.am/storage/media/26/12/24/NG6u9C77oPE3bhcs.webp"
+          },
+          {
+            "title": "Դատվում են ոչ միայն անհատներ, այլ ընտանիքներ. Լիլիթ Գալստյան",
+            "url": "https://news.am/hy/news/1083369",
+            "date": "2026-12-24T10:50:13.000Z",
+            "image": "https://i.ytimg.com/vi/Dxw9ZjbUx0U/maxresdefault.jpg"
           },
           {
             "title": "Տարոսը մյուս հայ քաղբանտարկյալներին. թող իմ հակառեկորդը մնա չհաղթահարված. Աշոտյան՝ տնային կալանքից դուրս գալուց հետո (վիդեո)",
@@ -11159,18 +11171,6 @@
             "url": "https://news.am/hy/news/1083351",
             "date": "2026-12-24T10:08:33.000Z",
             "image": "https://i.ytimg.com/vi/0mtNKelxmoQ/maxresdefault.jpg?v=6b2cef23"
-          },
-          {
-            "title": "Հանրաքվեները տեղի կունենան 2027 հոկտեմբեր-նոյեմբերին. Փաշինյան",
-            "url": "https://news.am/hy/news/1083344",
-            "date": "2026-12-24T09:25:03.000Z",
-            "image": "https://i.ytimg.com/vi/s2Gy2S3DVfA/maxresdefault.jpg"
-          },
-          {
-            "title": "Կառավարությունում քննարկվում է TRIPP-ի զարգացման ընկերության տնօրենների խորհրդում ՀՀ ներկայացուցիչների նշանակման հարցը․ Փաշինյան",
-            "url": "https://news.am/hy/news/1083337",
-            "date": "2026-12-24T09:16:56.000Z",
-            "image": "https://news.am/storage/media/26/12/24/T2FPbwG1jZWV8i8o.webp"
           }
         ]
       },
@@ -11509,6 +11509,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Ծանր կաթվածի դեպքում շարժունակությունը մասամբ վերականգնելու միջոց է գտնվել․ PNAS",
+            "url": "https://med.news.am/hy/news/43453",
+            "date": "2026-12-24T10:31:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/24/O7M6C919WNNXDmyi.webp"
+          },
+          {
             "title": "Մանդարինների OPP-1 պոլիսախարիդը կարող է նվազեցնել աղիների բորբոքումը․ F&F",
             "url": "https://med.news.am/hy/news/43452",
             "date": "2026-12-24T08:16:04.000Z",
@@ -11561,12 +11567,6 @@
             "url": "https://med.news.am/hy/news/43444",
             "date": "2026-12-23T06:12:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/23/vYYTSzHIvttEyeyp.webp"
-          },
-          {
-            "title": "Օրական երեք գավաթ սուրճ․ հետազոտությունը ծերացման հետ անսպասելի փոխադարձ կապ է բացահայտել",
-            "url": "https://med.news.am/hy/news/43442",
-            "date": "2026-12-23T04:41:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/10/42060.jpg"
           }
         ]
       },
@@ -11787,7 +11787,7 @@
             "image": "https://news.am/storage/media/26/10/16/DYeqt26kXv1xua2N.webp"
           },
           {
-            "title": "Армен Ашотян: Пашинян в политике - Копперфильд",
+            "title": "Оппозиционер: Армения – чемпион по числу политзаключенных",
             "url": "https://news.am/ru/news/1083365",
             "date": "2026-12-24T10:51:00.000Z",
             "image": "https://news.am/storage/media/26/12/24/BYSJ6GFOn12BOLcC.webp"
@@ -11797,6 +11797,18 @@
             "url": "https://news.am/ru/news/1083361",
             "date": "2026-12-24T10:50:33.000Z",
             "image": "https://news.am/storage/media/26/12/24/NG6u9C77oPE3bhcs.webp"
+          },
+          {
+            "title": "Общественный совет по защите прав политзаключенных подвёл итоги года: в Армении «нулевая демократия»",
+            "url": "https://news.am/ru/news/1083369",
+            "date": "2026-12-24T10:50:00.000Z",
+            "image": "https://i.ytimg.com/vi/Dxw9ZjbUx0U/maxresdefault.jpg"
+          },
+          {
+            "title": "Армен Ашотян после выхода из-под домашнего ареста: Пусть мой антирекорд останется непобитым",
+            "url": "https://news.am/ru/news/1083360",
+            "date": "2026-12-24T10:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/24/EGgpVZADm22FzorS.webp"
           },
           {
             "title": "Пашинян: Членство Армении в ЕАЭС необходимо этому Союзу так же, как и самой Армении",
@@ -11821,18 +11833,6 @@
             "url": "https://news.am/ru/news/1083351",
             "date": "2026-12-24T10:08:33.000Z",
             "image": "https://i.ytimg.com/vi/0mtNKelxmoQ/maxresdefault.jpg?v=6b2cef23"
-          },
-          {
-            "title": "Пашинян уверен: референдумы по принятию новой Конституции и членству в ЕС пройдут осенью 2027 года",
-            "url": "https://news.am/ru/news/1083344",
-            "date": "2026-12-24T09:34:00.000Z",
-            "image": "https://i.ytimg.com/vi/s2Gy2S3DVfA/maxresdefault.jpg"
-          },
-          {
-            "title": "Пашинян: В Правительстве обсуждают вопрос о назначении представителей Армении в Совет директоров компании по развитию TRIPP",
-            "url": "https://news.am/ru/news/1083337",
-            "date": "2026-12-24T09:16:56.000Z",
-            "image": "https://news.am/storage/media/26/12/24/T2FPbwG1jZWV8i8o.webp"
           }
         ]
       },
