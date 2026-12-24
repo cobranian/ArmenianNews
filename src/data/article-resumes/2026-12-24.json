@@ -38,8 +38,10 @@
     "lastCallAt": "2026-12-24T15:30:50.899Z"
   },
   "https://armenianweekly.com/2026/12/24/seasons-greetings/": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "en": "Robert and Becky sent seasonal greetings. The article describes a proposition bet involving apes with human faces. The author portrays Becky humorously, referencing a painting from earlier this year featuring both of them among the Ossipee Bears."
+    },
     "url": "https://armenianweekly.com/2026/12/24/seasons-greetings/",
     "lang": "en",
     "source": "armenianweekly",
@@ -47,9 +49,9 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/imresizer-resize-234-768x512.jpg",
     "rubric": "opinion",
     "date": "2026-12-24T14:11:59.000Z",
-    "checkedAt": "2026-12-24T15:30:50.899Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
     "hash": "d837e4f660c4",
-    "lastCallAt": "2026-12-24T15:30:50.899Z"
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
   },
   "https://armenianweekly.com/2026/12/24/the-region-in-brief-196/": {
     "attempts": 1,
@@ -1077,6 +1079,42 @@
     "checkedAt": "2026-12-24T15:30:50.899Z",
     "hash": "9036ca656f3e",
     "lastCallAt": "2026-12-24T15:30:50.899Z"
+  },
+  "https://armenpress.am/en/article/1269229": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Lion Finance Group, which includes Ameriabank, plans to acquire up to 90% of AS Citadele banka. This transaction will allow Lion Finance Group to operate in the European Union for the first time, adding the Baltic markets of Latvia, Lithuania, and Estonia. Economist Haykaz Fanyan stated that having banks operating in two regions within the same group can facilitate cross-border payments and trade finance for Armenian and Georgian companies cooperating with Baltic partners.",
+      "de": "Lion Finance Group, zu der Ameriabank gehört, plant den Erwerb von bis zu 90 % der Anteile von AS Citadele banka. Durch den Erwerb soll Lion Finance Group erstmals in der Europäischen Union tätig werden und die baltischen Märkte Lettland, Litauen und Estland hinzufügen. Der Ökonom Haykaz Fanyan sagte, dass Banken, die in zwei Regionen desselben Konzerns tätig sind, grenzüberschreitende Zahlungen und Handelsfinanzierung für Unternehmen aus Armenien und Georgien sowie umgekehrt erleichtern können.",
+      "it": "Lion Finance Group, che include Ameriabank, prevede l'acquisizione di fino al 90% delle azioni di AS Citadele banka. Questa operazione permetterà al gruppo di operare per la prima volta nell'Unione Europea, aggiungendo i mercati baltici di Lettonia, Lituania ed Estonia. L'economista Haykaz Fanyan ha affermato che avere banche operative in due regioni appartenenti allo stesso gruppo può facilitare pagamenti transfrontalieri e finanza commerciale per le aziende armene e georgiane che cooperano con partner baltici e viceversa."
+    },
+    "url": "https://armenpress.am/en/article/1269229",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "“Having banks operating in two regions included in the same group can facilitate cross-border payments and trade finance.” Haykaz Fanyan",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/yk85psVliGnVbE5XfJU4J9c5UkLXo34K1cPJZPFN.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T15:39:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "437d4e065155",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
+  "https://armenpress.am/en/article/1269232": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Prime Minister Nikol Pashinyan chaired a meeting on the Academic City project and university consolidation in higher education reforms. Minister Zhanna Andreasyan presented the project's procedures and timetable, aiming to create a modern environment meeting international standards. The government's strategic goal is to make education accessible and of the highest possible quality, with plans for at least four Armenian universities to rank among the top 500 internationally by 2030.",
+      "de": "Premier Nikol Pashinyan leitete ein Treffen zum Academic-City-Projekt und zur Konsolidierung von Universitäten im Rahmen von Reformen im höheren Bildungsbereich. Bildungsministerin Zhanna Andreasyan stellte die Verfahren und den Zeitplan vor, mit dem Ziel, eine moderne Umgebung zu schaffen, die internationalen Standards entspricht. Die strategische Zielsetzung der Regierung ist es, Bildung zugänglich zu machen und die höchstmögliche Qualität zu gewährleisten, wobei geplant ist, dass mindestens vier armenische Universitäten bis 2030 unter den weltweit besten 500 rangieren.",
+      "it": "Il primo ministro Nikol Pashinyan ha presieduto un incontro sul progetto Academic City e sulla consolidazione delle università nell'ambito delle riforme dell'istruzione superiore. La ministra dell'Istruzione, della Scienza, della Cultura e dello Sport Zhanna Andreasyan ha presentato le procedure e il calendario del progetto, mirato a creare un ambiente moderno che soddisfi gli standard internazionali. L'obiettivo strategico del governo è rendere l'istruzione accessibile e di altissima qualità, con piani affinché almeno quattro università armene entrino tra le prime 500 nelle classifiche internazionali entro il 2030."
+    },
+    "url": "https://armenpress.am/en/article/1269232",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Government’s strategic goal is to make education accessible and of the highest possible quality, says Pashinyan",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/2nHa4iSbeb1pfRbD0jofUpdvyd3xU8liFofDyD1j.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T16:04:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "7af2651b31c7",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
   },
   "https://armenpress.am/es/article/1269064": {
     "url": "https://armenpress.am/es/article/1269064",
@@ -2733,6 +2771,53 @@
     "hash": "9de441170961",
     "lastCallAt": "2026-12-24T15:30:50.899Z"
   },
+  "https://armenpress.am/hy/article/1269231": {
+    "url": "https://armenpress.am/hy/article/1269231",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Բացառիկ ցուցադրություններ, նշանակալի համագործակցություններ. Հայաստանի ազգային պատկերասրահն ամփոփել է 2026-ը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/SpgcxSAeFY8TFltHdRJzKh4g2GyJ89HvaIQvlgsL.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T15:41:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269232": {
+    "url": "https://armenpress.am/hy/article/1269232",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Կառավարության ռազմավարական նպատակն է, որպեսզի կրթությունը լինի հասանելի և մաքսիմալ որակով․վարչապետ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/2nHa4iSbeb1pfRbD0jofUpdvyd3xU8liFofDyD1j.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T15:50:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269233": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269233",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ՆԳՆ 7 ծառայողի նկատմամբ կիրառվել է «Ծառայության դադարեցում» կարգապահական տույժ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/24/GqzYhPESXSUKDDENyDpioaXQNYSIHcDHosVrcolK.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T16:20:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "3711f758e9c3",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
+  "https://armenpress.am/hy/article/1269234": {
+    "url": "https://armenpress.am/hy/article/1269234",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ՀՀ Էկոնոմիկայի նախարարը հայտնել է, որ Դիլիջանը կունենա գերժամանակակից ճոպանուղի",
+    "image": "https://armenpress.am/storage/images/articles/2025/02/03/akvIojSGooGDKO5dgDEzk692usOuZmIWdkIVZwk4.webp",
+    "rubric": "armenie",
+    "date": "2026-12-24T16:05:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
   "https://armenpress.am/ru/article/1269064": {
     "attempts": 1,
     "resumes": {
@@ -3675,8 +3760,10 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1269228": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "Число погибших при оползне под Сан-Габаном в юго-восточном регионе Пуно Перу выросло до 61, еще 60 человек числятся пропавшими без вести. Спасатели ищут выживших среди перевернутых машин и завалов, вызванных сильными дождями, связанными с явлением El Niño. Пострадавшие регион столкнулся с разрушениями дорог, домами и посевами, что привело к отмене поездки президента Перу Кейко Фухимори в США."
+    },
     "url": "https://armenpress.am/ru/article/1269228",
     "lang": "ru",
     "source": "armenpress",
@@ -3684,9 +3771,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/hYOie2fTDpq1Yw0GYjOO9WwjufVxL7VQvH7C3KVl.webp",
     "rubric": "monde",
     "date": "2026-12-24T14:45:00.000Z",
-    "checkedAt": "2026-12-24T15:30:50.899Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
     "hash": "8ac471a2d1cf",
-    "lastCallAt": "2026-12-24T15:30:50.899Z"
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
   },
   "https://armenpress.am/ru/article/1269229": {
     "attempts": 1,
@@ -3750,6 +3837,17 @@
     "checkedAt": "2026-12-24T06:30:40.727Z",
     "hash": "5dac3f4f35b7",
     "lastCallAt": "2026-12-24T06:30:40.727Z"
+  },
+  "https://civilnet.am/hy/news/1016188": {
+    "url": "https://civilnet.am/hy/news/1016188",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "Պակիստանը մերձենում է Մոսկվայի հետ, մինչ Արևմուտքում աճում է մտահոգությունը զինվորականների իշխանության շուրջ",
+    "image": "https://civilnet.am/storage/media/26/12/24/ZVXWUKhk9lmXbT6N.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T06:49:47.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
   },
   "https://civilnet.am/hy/news/1016189": {
     "attempts": 1,
@@ -5589,6 +5687,31 @@
     "checkedAt": "2026-12-24T15:30:50.899Z",
     "stub": true
   },
+  "https://hy.armradio.am/archives/779121": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779121",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Ո՞վ էր մեղավոր Մարադոնայի մահվան համար․ Արգենտինայի դատարանը հրապարակել է դատավճիռը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/By78FfuWQe_0_28_3000_1688_0_x-large-768x432.avif",
+    "rubric": "monde",
+    "date": "2026-12-24T15:55:28.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "b1d75d3d134b",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
+  "https://hy.armradio.am/archives/779127": {
+    "url": "https://hy.armradio.am/archives/779127",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Քննարկվել են «Ակադեմիական քաղաք» ծրագրին և բուհերի խոշորացմանը վերաբերող հարցեր",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/958905235_1000771959494183_6529193236652722937_n-768x511.jpg",
+    "rubric": "societe",
+    "date": "2026-12-24T15:50:28.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
   "https://med.news.am/en/news/43451": {
     "attempts": 2,
     "resumes": {
@@ -5615,6 +5738,55 @@
     "rubric": "societe",
     "date": "2026-12-24T08:16:04.000Z",
     "checkedAt": "2026-12-24T15:30:50.899Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43453": {
+    "url": "https://med.news.am/en/news/43453",
+    "lang": "en",
+    "source": "newsam",
+    "title": "PNAS: Spinal cord stimulation partially restores movement in people with severe paralysis",
+    "image": "https://med.news.am/storage/media/26/12/24/O7M6C919WNNXDmyi.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T10:31:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43454": {
+    "url": "https://med.news.am/en/news/43454",
+    "lang": "en",
+    "source": "newsam",
+    "title": "F&F: Phytosterols from nuts and seeds lower the risk of heart disease",
+    "image": "https://med.news.am/storage/media/26/12/24/AHGi1XkelXJquZPs.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T12:28:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://med.news.am/en/news/43456": {
+    "attempts": 1,
+    "resumes": {
+      "en": "SGLT2 inhibitors used for type 2 diabetes may increase the risk of phimosis, a foreskin tightening condition. Danish researchers analyzed data from 44,964 uncircumcised men with type 2 diabetes in Norway, finding phimosis diagnosed in 1,224 men taking SGLT2 inhibitors and 375 on GLP-1 receptor agonists. The risk was nearly twice as high among SGLT2 inhibitor users."
+    },
+    "url": "https://med.news.am/en/news/43456",
+    "lang": "en",
+    "source": "newsam",
+    "title": "JIM: SGLT2 diabetes drugs may cause tightening of the foreskin",
+    "image": "https://med.news.am/storage/media/26/12/24/CGKhPmIvSYu5MczX.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T16:28:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "60c9d0cdad78",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
+  "https://med.news.am/en/news/43459": {
+    "url": "https://med.news.am/en/news/43459",
+    "lang": "en",
+    "source": "newsam",
+    "title": "MERS-CoV poses a threat because of its high fatality rate and pathogenicity",
+    "image": "https://med.news.am/storage/media/26/12/24/oL9TrZbdlHCYvNZA.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T14:14:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
     "stub": true
   },
   "https://med.news.am/hy/news/43451": {
@@ -5661,6 +5833,20 @@
     "checkedAt": "2026-12-24T14:32:03.115Z",
     "stub": true
   },
+  "https://med.news.am/hy/news/43456": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43456",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Շաքարային դիաբետի բուժման համար կիրառվող SGLT2 խմբի դեղերը կարող են թլիպի նեղացում առաջացնել. JIM",
+    "image": "https://med.news.am/storage/media/26/12/24/CGKhPmIvSYu5MczX.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T16:28:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "c32f21ab4654",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
   "https://med.news.am/hy/news/43459": {
     "url": "https://med.news.am/hy/news/43459",
     "lang": "hy",
@@ -5670,6 +5856,17 @@
     "rubric": "societe",
     "date": "2026-12-24T14:14:00.000Z",
     "checkedAt": "2026-12-24T14:32:03.115Z",
+    "stub": true
+  },
+  "https://med.news.am/hy/news/43464": {
+    "url": "https://med.news.am/hy/news/43464",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Նաիրի» ԲԿ-ում քիթ-կոկորդ-ականջաբանության ոլորտում կիրառվում են նորագույն տեխնոլոգիաներ",
+    "image": "https://img.youtube.com/vi/cx9lDf71f2M/maxresdefault.jpg",
+    "rubric": "societe",
+    "date": "2026-12-24T16:02:11.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
     "stub": true
   },
   "https://med.news.am/ru/news/43451": {
@@ -5726,6 +5923,22 @@
     "hash": "c0f77735c499",
     "lastCallAt": "2026-12-24T12:31:15.532Z"
   },
+  "https://med.news.am/ru/news/43456": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Препараты группы ингибиторов SGLT2, используемые при лечении сахарного диабета второго типа, могут повышать риск развития фимоза — состояния, при котором крайняя плоть становится слишком узкой. Исследование ученых из Орхусского университета в Дании, опубликованное в журнале Journal of Internal Medicine, проанализировало данные 44 964 необрезанных мужчин с диабетом из Норвегии. За период до пяти лет фимоз диагностировали у 1224 пациентов, принимавших ингибиторы SGLT2 (такие как дапаглифлозин и эмпаглифлозин), и у 375 участников, получавших агонисты рецепторов ГПП-1. Вероятность развития этого состояния при приеме ингибиторов SGLT2 была почти в два раза выше, чем при других препаратах. Авторы подчеркивают, что это дополнительный риск, который врачи должны учитывать, но не считается причиной отмены эффективных препаратов, положительно влияющих на сердце и почки."
+    },
+    "url": "https://med.news.am/ru/news/43456",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "JIM: препараты против диабета группы SGLT2 могут вызвать сужение крайней плоти",
+    "image": "https://med.news.am/storage/media/26/12/24/CGKhPmIvSYu5MczX.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T16:28:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "617982931793",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
   "https://med.news.am/ru/news/43459": {
     "attempts": 1,
     "resumes": {
@@ -5741,6 +5954,17 @@
     "checkedAt": "2026-12-24T14:32:03.115Z",
     "hash": "0f92eaaaba61",
     "lastCallAt": "2026-12-24T14:32:03.115Z"
+  },
+  "https://med.news.am/ru/news/43464": {
+    "url": "https://med.news.am/ru/news/43464",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В медицинском центре «Наири» применяют новейшие технологии в оториноларингологии",
+    "image": "https://img.youtube.com/vi/cx9lDf71f2M/maxresdefault.jpg",
+    "rubric": "societe",
+    "date": "2026-12-24T16:02:11.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
   },
   "https://news.am/en/news/1083113": {
     "url": "https://news.am/en/news/1083113",
@@ -7407,6 +7631,78 @@
     "checkedAt": "2026-12-24T15:30:50.899Z",
     "stub": true
   },
+  "https://news.am/hy/news/1083451": {
+    "url": "https://news.am/hy/news/1083451",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ-ի պատժամիջոցներն ու ճնշումը չեն ստիպի Իրանին անձնատուր լինել. Արաղչի",
+    "image": "https://news.am/storage/media/26/12/24/sAtuTGrbludjZcTp.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T15:52:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083452": {
+    "url": "https://news.am/hy/news/1083452",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Լավ չէր քայլում, տանը մենակ պառկած է եղել, երբ տունը վшռվել է, մարմինը մոխրшցել. հրդեհ Դաշտավանում",
+    "image": "https://i.ytimg.com/vi/OQU9h0hAo-g/maxresdefault.jpg",
+    "rubric": "societe",
+    "date": "2026-12-24T15:31:50.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083454": {
+    "url": "https://news.am/hy/news/1083454",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ֆրանսիայի մի քանի քաղաքների քաղաքապետեր Սուրբ Ծննդին ահաբեկչություն իրականացնելու սպառնալիքներ են ստացել. BFMTV",
+    "image": "https://news.am/storage/media/26/12/24/sAKgqrEz6t6l6Imt.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T16:08:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083455": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083455",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ-ի սպառնալիքների պայմաններում երկխոսությունն արդյունք չի տա. Փեզեշքիան",
+    "image": "https://news.am/storage/media/26/12/24/6ofIlSvmoWyuLYI3.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T16:23:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "071d9c103eaf",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
+  "https://news.am/hy/news/1083463": {
+    "url": "https://news.am/hy/news/1083463",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ռուսաստանն Ուկրաինայի հետ հավերժական խաղաղություն է ուզում. Պուտին",
+    "image": "https://news.am/storage/media/26/12/24/oKSby2fQ8mRRu3hg.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T16:20:33.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083464": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083464",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՀԷՑ–ին բացատրեք՝ արտադրամասները առանց հոսանքի չեն կարող աշխատել. «Փարիզյան սուրճի» սեփականատերը դիմել է Փաշինյանին",
+    "image": "https://news.am/storage/media/26/12/09/2nTPd85t21SBPTPK.webp",
+    "rubric": "economie",
+    "date": "2026-12-24T16:27:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "0ee4cf4e7772",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
   "https://news.am/ru/news/1083113": {
     "attempts": 1,
     "resumes": {
@@ -8648,6 +8944,66 @@
     "hash": "b2ac1b0c3df9",
     "lastCallAt": "2026-12-24T15:30:50.899Z"
   },
+  "https://news.am/ru/news/1083451": {
+    "url": "https://news.am/ru/news/1083451",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Аракчи: санкции и давление США не заставят Иран капитулировать",
+    "image": "https://news.am/storage/media/26/12/24/sAtuTGrbludjZcTp.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T15:52:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083452": {
+    "url": "https://news.am/ru/news/1083452",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Пожар в Даштаване: пожилая женщина была дома одна - спасатели нашли ее обугленное тело",
+    "image": "https://i.ytimg.com/vi/OQU9h0hAo-g/maxresdefault.jpg",
+    "rubric": "societe",
+    "date": "2026-12-24T15:31:50.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083454": {
+    "url": "https://news.am/ru/news/1083454",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "BFMTV: во Франции мэры нескольких городов получили угрозы терактом на Рождество",
+    "image": "https://news.am/storage/media/26/12/24/sAKgqrEz6t6l6Imt.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T16:08:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083455": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент Ирана Масуд Пезешкиан заявил, что диалог с США не принесет результата в условиях угроз и санкций. По его словам, конструктивный диалог невозможен в атмосфере давления и блокировки. Тегеран считает дипломатию предпочтительным путем решения проблем."
+    },
+    "url": "https://news.am/ru/news/1083455",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Пезешкиан: диалог в условиях угроз со стороны США не принесет результата",
+    "image": "https://news.am/storage/media/26/12/24/6ofIlSvmoWyuLYI3.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T16:23:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "11b27f483017",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
+  },
+  "https://news.am/ru/news/1083463": {
+    "url": "https://news.am/ru/news/1083463",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Путин: Россия хочет вечного мира с Украиной",
+    "image": "https://news.am/storage/media/26/12/24/oKSby2fQ8mRRu3hg.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T16:20:33.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
+  },
   "https://ru.armradio.am/2026/12/24/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d1%83%d0%b5%d1%82-%d0%b2-%d0%bf%d1%80%d0%be%d0%b5%d0%ba%d1%82%d0%b0%d1%85-%d0%bf%d1%80%d0%be%d0%bc%d1%8b%d1%88%d0%bb/": {
     "url": "https://ru.armradio.am/2026/12/24/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d1%83%d0%b5%d1%82-%d0%b2-%d0%bf%d1%80%d0%be%d0%b5%d0%ba%d1%82%d0%b0%d1%85-%d0%bf%d1%80%d0%be%d0%bc%d1%8b%d1%88%d0%bb/",
     "lang": "ru",
@@ -8674,6 +9030,17 @@
     "checkedAt": "2026-12-24T15:30:50.899Z",
     "hash": "7f88f4c555e7",
     "lastCallAt": "2026-12-24T15:30:50.899Z"
+  },
+  "https://ru.armradio.am/2026/12/24/%d0%b1%d0%b0%d0%b9%d1%80%d0%b0%d0%bc%d0%be%d0%b2-%d0%bd%d0%b5-%d0%b8%d1%81%d0%ba%d0%bb%d1%8e%d1%87%d0%b8%d0%bb-%d0%b2%d0%b8%d0%b7%d0%b8%d1%82%d0%b0-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd%d0%b0/": {
+    "url": "https://ru.armradio.am/2026/12/24/%d0%b1%d0%b0%d0%b9%d1%80%d0%b0%d0%bc%d0%be%d0%b2-%d0%bd%d0%b5-%d0%b8%d1%81%d0%ba%d0%bb%d1%8e%d1%87%d0%b8%d0%bb-%d0%b2%d0%b8%d0%b7%d0%b8%d1%82%d0%b0-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd%d0%b0/",
+    "lang": "ru",
+    "source": "armradio",
+    "title": "Байрамов не исключил визита Мирзояна в Азербайджан и своего визита в Армению",
+    "image": "https://ru.armradio.am/wp-content/uploads/2025/08/ecfcb42850b19642274ed6bba264c067-768x432.jpeg",
+    "rubric": "politique",
+    "date": "2026-12-24T15:34:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "stub": true
   },
   "https://ru.armradio.am/2026/12/24/%d0%b1%d1%83%d0%b4%d0%b5%d1%82-%d0%bb%d0%b8-%d1%8f%d0%bd%d0%b2%d0%b0%d1%80%d1%8c-%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b0%d0%bd%d0%be%d0%bc%d0%b0%d0%bb%d1%8c%d0%bd%d0%be-%d1%82%d0%b5/": {
     "attempts": 1,
@@ -9169,6 +9536,20 @@
     "checkedAt": "2026-12-24T15:30:50.899Z",
     "hash": "543852ed77de",
     "lastCallAt": "2026-12-24T15:30:50.899Z"
+  },
+  "https://sport.news.am/arm/news/171117/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/171117/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Անահիտ Արոյանը՝ IBO աշխարհի չեմպիոն",
+    "image": "https://sport.news.am/static/news/b/2026/12/171117.jpg",
+    "rubric": "sports",
+    "date": "2026-12-24T16:08:00.000Z",
+    "checkedAt": "2026-12-24T16:31:36.510Z",
+    "hash": "bcf14304c822",
+    "lastCallAt": "2026-12-24T16:31:36.510Z"
   },
   "https://sport.news.am/eng/news/171105/": {
     "url": "https://sport.news.am/eng/news/171105/",
