@@ -4828,6 +4828,8 @@
     "lastCallAt": "2026-12-22T17:08:40.562Z"
   },
   "https://med.news.am/en/news/43443": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://med.news.am/en/news/43443",
     "lang": "en",
     "source": "newsam",
@@ -4835,8 +4837,9 @@
     "image": "https://med.news.am/static/news/b/2020/03/25373.jpg",
     "rubric": "societe",
     "date": "2026-12-22T18:46:00.000Z",
-    "checkedAt": "2026-12-23T15:31:36.014Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "1c826d3dfbb5",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://med.news.am/hy/news/43434": {
     "attempts": 1,
@@ -5548,6 +5551,10 @@
     "stub": true
   },
   "https://news.am/en/news/1083014": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian Deputy Prime Minister Alexey Overchuk stated that Russia is ready to discuss with Armenia the entry of Armenian agricultural products into the Russian market, provided they meet quality standards. Overchuk made the remarks to reporters, noting that trade between Russia and Armenia has decreased this year while trade with other EAEU countries has increased. He added that a recent intergovernmental commission meeting comprehensively discussed issues affecting trade development."
+    },
     "url": "https://news.am/en/news/1083014",
     "lang": "en",
     "source": "newsam",
@@ -5555,8 +5562,9 @@
     "image": "https://news.am/storage/media/26/06/07/tHwxs36W1QaoDP4G.webp",
     "rubric": "economie",
     "date": "2026-12-22T18:58:00.000Z",
-    "checkedAt": "2026-12-23T06:32:21.312Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "cd17195bbabe",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/en/news/1083019": {
     "url": "https://news.am/en/news/1083019",
@@ -5570,15 +5578,20 @@
     "stub": true
   },
   "https://news.am/en/news/1083021": {
+    "attempts": 1,
+    "resumes": {
+      "en": "At a Supreme Eurasian Economic Council meeting in Saint Petersburg on Tuesday, leaders of the EAEU member countries adopted 16 joint documents and a statement on Armenia. The presidents of Russia, Belarus, Kazakhstan, and Kyrgyzstan noted Armenian Prime Minister Nikol Pashinyan's statement that a nationwide referendum on the country's EAEU membership would be held by December 1, 2027. The referendum document was adopted outside the meeting's agenda."
+    },
     "url": "https://news.am/en/news/1083021",
     "lang": "en",
     "source": "newsam",
     "title": "Eurasian Economic Union leaders adopt 16 documents, in addition to statement on Armenia",
     "image": "https://news.am/storage/media/26/12/10/JD2JduRfhxzsdnB5.webp",
-    "rubric": "politique",
+    "rubric": "economie",
     "date": "2026-12-22T19:55:00.000Z",
-    "checkedAt": "2026-12-23T07:30:55.963Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "53df32230ac8",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/hy/news/1082766": {
     "attempts": 1,

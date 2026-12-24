@@ -1919,6 +1919,8 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1269059": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269059",
     "lang": "hy",
     "source": "armenpress",
@@ -1926,8 +1928,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/23/82e3VuKkjgVObPrAPQscWxo6TLMEiNeERG2V2fsg.webp",
     "rubric": "sports",
     "date": "2026-12-23T11:05:00.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "71104d328dd4",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://armenpress.am/hy/article/1269060": {
     "url": "https://armenpress.am/hy/article/1269060",
@@ -2028,6 +2031,8 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1269069": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269069",
     "lang": "hy",
     "source": "armenpress",
@@ -2035,8 +2040,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/23/A6Ufl31PKsKV8D5H3mctSxKTQcicfS5xrkihJDFp.webp",
     "rubric": "sports",
     "date": "2026-12-23T12:01:00.000Z",
-    "checkedAt": "2026-12-23T12:30:57.910Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "188903af61e1",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://armenpress.am/hy/article/1269070": {
     "attempts": 1,
@@ -2982,6 +2988,10 @@
     "lastCallAt": "2026-12-23T12:30:57.910Z"
   },
   "https://armenpress.am/ru/article/1269063": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Генеральный прокурор Армении Анна Вардапетян удовлетворила запрос Германии. Мужчина В.С., обвиняемый в грабеже в особо крупном размере, совершенном группой лиц с применением оружия, и в незаконном лишении человека свободы, был передан немецким властям 21 декабря 2026 года."
+    },
     "url": "https://armenpress.am/ru/article/1269063",
     "lang": "ru",
     "source": "armenpress",
@@ -2989,8 +2999,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/23/MGwxD9zMoTLKeT2H1y3SNbYTNaLotgghAdE5UpLu.webp",
     "rubric": "armenie",
     "date": "2026-12-23T11:31:00.000Z",
-    "checkedAt": "2026-12-23T12:30:57.910Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "f9141a8deb6b",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://armenpress.am/ru/article/1269068": {
     "attempts": 1,
@@ -3418,7 +3429,7 @@
     "checkedAt": "2026-12-24T00:30:38.124Z"
   },
   "https://asbarez.am/archives/515096": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/515096",
     "lang": "hy",
@@ -3427,10 +3438,10 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/23134010/1224nisd.jpg",
     "rubric": "armenie",
     "date": "2026-12-23T21:40:23.000Z",
-    "checkedAt": "2026-12-24T00:30:38.124Z"
+    "checkedAt": "2026-12-24T03:37:42.952Z"
   },
   "https://asbarez.am/archives/515105": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/515105",
     "lang": "hy",
@@ -3439,7 +3450,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/23140049/1224Kocharian.png",
     "rubric": "armenie",
     "date": "2026-12-23T22:02:16.000Z",
-    "checkedAt": "2026-12-23T22:30:48.692Z"
+    "checkedAt": "2026-12-24T03:37:42.952Z"
   },
   "https://asbarez.com/mary-balian-releases-armenian-christmas-album/": {
     "attempts": 1,
@@ -3608,6 +3619,8 @@
     "lastCallAt": "2026-12-23T10:38:05.133Z"
   },
   "https://civilnet.am/hy/news/1016159": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://civilnet.am/hy/news/1016159",
     "lang": "hy",
     "source": "civilnet",
@@ -3615,8 +3628,9 @@
     "image": "https://civilnet.am/storage/media/26/12/23/sunpuT4mNnO25dZS.webp",
     "rubric": "politique",
     "date": "2026-12-23T10:41:47.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "a7135b8b4107",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://civilnet.am/hy/news/1016161": {
     "attempts": 1,
@@ -3710,6 +3724,10 @@
     "lastCallAt": "2026-12-23T13:35:31.680Z"
   },
   "https://en.armradio.am/2026/12/23/hoksen-mirzoyan-appointed-acting-president-of-armenian-national-olympic-committee-elections-set-for-january-23/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Hoksen Mirzoyan has been appointed acting president of the Armenian National Olympic Committee following the expiration of Gagik Tsarukyan's term. New presidential elections are scheduled for January 23, 2027, with a working group established to organize the assembly. The International Olympic Committee and European Olympic Committees have been informed, and an IOC representative is expected to attend."
+    },
     "url": "https://en.armradio.am/2026/12/23/hoksen-mirzoyan-appointed-acting-president-of-armenian-national-olympic-committee-elections-set-for-january-23/",
     "lang": "en",
     "source": "armradio",
@@ -3717,8 +3735,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/12/Olympic-COmmittee-768x429.webp",
     "rubric": "sports",
     "date": "2026-12-23T11:32:59.000Z",
-    "checkedAt": "2026-12-23T12:30:57.910Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "5c5f99bd0b11",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://en.armradio.am/2026/12/23/legendary-and-effortless-hollywood-remembers-clint-eastwood-who-has-died-aged-96/": {
     "attempts": 1,
@@ -4024,6 +4043,8 @@
     "lastCallAt": "2026-12-23T11:30:58.517Z"
   },
   "https://hy.armradio.am/archives/778696": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/778696",
     "lang": "hy",
     "source": "armradio",
@@ -4031,8 +4052,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/8f21a790-feb1-11f1-b462-6bbda1ac84cb.jpg-768x431.webp",
     "rubric": "monde",
     "date": "2026-12-23T11:11:13.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "471063bf6583",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://hy.armradio.am/archives/778701": {
     "url": "https://hy.armradio.am/archives/778701",
@@ -4336,6 +4358,10 @@
     "lastCallAt": "2026-12-23T23:30:22.216Z"
   },
   "https://med.news.am/en/news/43442": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A study of 1,755 Americans over 50 found that people who drink at least three cups of coffee or caffeinated tea daily may age more slowly biologically, based on DNA methylation patterns measured in 2016 blood samples. However, researchers emphasize that the observational study does not prove these drinks slow aging, as results varied by measurement and smoking or health factors may influence the link. The authors note it is too early to conclude coffee or tea can keep people biologically younger, calling for more research."
+    },
     "url": "https://med.news.am/en/news/43442",
     "lang": "en",
     "source": "newsam",
@@ -4343,10 +4369,13 @@
     "image": "https://med.news.am/static/news/b/2026/10/42060.jpg",
     "rubric": "societe",
     "date": "2026-12-23T04:41:00.000Z",
-    "checkedAt": "2026-12-23T15:31:36.014Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "a53250fa18c7",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://med.news.am/en/news/43444": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://med.news.am/en/news/43444",
     "lang": "en",
     "source": "newsam",
@@ -4354,10 +4383,15 @@
     "image": "https://med.news.am/storage/media/26/12/23/vYYTSzHIvttEyeyp.webp",
     "rubric": "societe",
     "date": "2026-12-23T06:12:00.000Z",
-    "checkedAt": "2026-12-23T15:31:36.014Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "d809ba517737",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://med.news.am/en/news/43445": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Neuroscientists from UCLA, Cornell, and Vanderbilt University published in the journal Brain that the vegetative state diagnosis is flawed, as it equates lack of responsiveness with lack of consciousness. Review of the condition shows about 20% of patients retain covert consciousness, meaning they can understand and experience events despite showing no outward response. Researchers used fMRI and EEG to detect this by asking patients to imagine movements, finding brain activity similar to healthy individuals. The authors propose a new two-level diagnosis separating observed clinical phenotypes from endotypes based on brain imaging to improve accurate prognosis and access to brain-computer interfaces for these patients."
+    },
     "url": "https://med.news.am/en/news/43445",
     "lang": "en",
     "source": "newsam",
@@ -4365,10 +4399,15 @@
     "image": "https://med.news.am/storage/media/26/12/23/jVGsYTOiR9nbM4Sf.webp",
     "rubric": "societe",
     "date": "2026-12-23T08:31:00.000Z",
-    "checkedAt": "2026-12-23T15:31:36.014Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "8b5e744c1432",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://med.news.am/en/news/43446": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Psychiatrists from the University of Sydney and Newcastle University reviewed 72 studies published in BMC Psychiatry, finding that disrupted circadian rhythms predict new depressive episodes. In unipolar depression, irregular sleep and activity patterns, evening chronotype, and altered cortisol levels serve as warning signs. In bipolar disorder, day-to-day fluctuations in sleep duration and bedtime signal approaching depressive episodes, while unusually regular sleep and earlier activity patterns signal approaching manic episodes. Wearable sensors can predict mood episodes with 78–90% accuracy for depression and 91–94% accuracy for mania."
+    },
     "url": "https://med.news.am/en/news/43446",
     "lang": "en",
     "source": "newsam",
@@ -4376,8 +4415,9 @@
     "image": "https://med.news.am/storage/media/26/12/23/7HxeR7ezvb4jHkre.webp",
     "rubric": "societe",
     "date": "2026-12-23T10:42:00.000Z",
-    "checkedAt": "2026-12-23T15:31:36.014Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "70defc857bc5",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://med.news.am/en/news/43447": {
     "attempts": 1,
@@ -4488,6 +4528,8 @@
     "lastCallAt": "2026-12-23T09:33:42.173Z"
   },
   "https://med.news.am/hy/news/43446": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://med.news.am/hy/news/43446",
     "lang": "hy",
     "source": "newsam",
@@ -4495,8 +4537,9 @@
     "image": "https://med.news.am/storage/media/26/12/23/7HxeR7ezvb4jHkre.webp",
     "rubric": "societe",
     "date": "2026-12-23T10:42:00.000Z",
-    "checkedAt": "2026-12-23T13:35:31.680Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "49f2c821da4c",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://med.news.am/hy/news/43447": {
     "attempts": 0,
@@ -4621,6 +4664,8 @@
     "lastCallAt": "2026-12-23T09:33:42.173Z"
   },
   "https://med.news.am/ru/news/43446": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://med.news.am/ru/news/43446",
     "lang": "ru",
     "source": "newsam",
@@ -4628,8 +4673,9 @@
     "image": "https://med.news.am/storage/media/26/12/23/7HxeR7ezvb4jHkre.webp",
     "rubric": "societe",
     "date": "2026-12-23T10:42:00.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "3d1782ca1e0f",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://med.news.am/ru/news/43447": {
     "attempts": 1,
@@ -4692,6 +4738,10 @@
     "checkedAt": "2026-12-23T18:31:15.664Z"
   },
   "https://news.am/en/news/1083036": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Drivers in Armenia are warning that liquid gas prices are gradually rising, currently around 300 drams per liter after previously being about 260 drams. They report that consumption may cease entirely by the end of the year. The article notes that gas station employees suggest the price could reach up to 300 drams."
+    },
     "url": "https://news.am/en/news/1083036",
     "lang": "en",
     "source": "newsam",
@@ -4699,8 +4749,9 @@
     "image": "https://news.am/storage/media/26/12/23/uiOaS4Z77o0Fl0Fg.webp",
     "rubric": "economie",
     "date": "2026-12-23T04:44:00.000Z",
-    "checkedAt": "2026-12-23T08:30:34.188Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "40eecab395be",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/en/news/1083040": {
     "attempts": 1,
@@ -4767,6 +4818,10 @@
     "lastCallAt": "2026-12-23T09:33:42.173Z"
   },
   "https://news.am/en/news/1083079": {
+    "attempts": 1,
+    "resumes": {
+      "en": "New Israeli Prime Minister Gadi Eisenkot stated that aerial bombing of Iran will not lead to the overthrow of the country's government. He said such a change must come from within Iran alongside economic and diplomatic pressure. Eisenkot also warned that economic pressure alone will not stop Iran while it possesses roughly 440 kilograms of highly enriched uranium."
+    },
     "url": "https://news.am/en/news/1083079",
     "lang": "en",
     "source": "newsam",
@@ -4774,8 +4829,9 @@
     "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp",
     "rubric": "politique",
     "date": "2026-12-23T08:41:00.000Z",
-    "checkedAt": "2026-12-23T10:38:05.133Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "55372898d36a",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/en/news/1083093": {
     "attempts": 1,
@@ -4794,6 +4850,10 @@
     "lastCallAt": "2026-12-23T10:38:05.133Z"
   },
   "https://news.am/en/news/1083101": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's second President Robert Kocharyan's health condition has stabilized but not fully normalized, with blood pressure remaining at a threshold and vestibulopathy complications requiring further medical examinations. His lawyer Hovhannes Khudoyan stated that the health condition was already sufficient for the court to commute his detention measure on Saturday, though Kocharyan maintains the case is illegal. The lawyer also criticized Justice Minister Srbuhi Galyan's comments on the health situation, calling them a propaganda trick."
+    },
     "url": "https://news.am/en/news/1083101",
     "lang": "en",
     "source": "newsam",
@@ -4801,10 +4861,15 @@
     "image": "https://i.ytimg.com/vi/7xSJd_KFVf8/maxresdefault.jpg",
     "rubric": "politique",
     "date": "2026-12-23T09:03:00.000Z",
-    "checkedAt": "2026-12-23T13:35:31.680Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "b9426d3cd8fb",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/en/news/1083103": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Bagrat Mikoyan, former chief of office to Armenia's second President Robert Kocharyan, criticized Justice Minister Srbuhi Galyan's statement on Kocharyan's health at Yerevan's Erebouni Medical Center on Wednesday. He claimed her description of his condition as non-acute was an ugly lie, questioning the mismatch between her words and appearance. Mikoyan also alleged Galyan was taking on crimes belonging to Prosecutor General Anna Vardapetyan, suggesting she may have been forced to do so. Regarding Kocharyan's health, Mikoyan stated his blood pressure remains stably high despite intervention, and the cause remains unclear. He warned that a day of retribution was approaching for those involved."
+    },
     "url": "https://news.am/en/news/1083103",
     "lang": "en",
     "source": "newsam",
@@ -4812,10 +4877,15 @@
     "image": "https://i.ytimg.com/vi/XFiS7kso2xk/maxresdefault.jpg",
     "rubric": "politique",
     "date": "2026-12-23T09:06:00.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "f72be2151246",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/en/news/1083108": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Leader of the opposition 'Armenia' parliamentary faction Anna Grigoryan visited former President Robert Kocharyan at Erebouni Medical Center in Yerevan on Wednesday. She reported there has been no significant positive change in his health, meaning treatment processes must continue. Grigoryan also stated that, given Kocharyan's condition and the completed investigation phase, the judge must release him from custody today."
+    },
     "url": "https://news.am/en/news/1083108",
     "lang": "en",
     "source": "newsam",
@@ -4823,10 +4893,15 @@
     "image": "https://i.ytimg.com/vi/W5Bw1n9602Y/maxresdefault.jpg",
     "rubric": "politique",
     "date": "2026-12-23T09:17:00.000Z",
-    "checkedAt": "2026-12-23T12:30:57.910Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "6291a8262c8a",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/en/news/1083117": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Anti-Corruption Court of Armenia is examining a new criminal case against former President Robert Kocharyan and his son Sedrak Kocharyan. The court has postponed hearings multiple times due to Kocharyan's deteriorating health, which led to his hospitalization after detention following major surgery. The charges relate to signing government decisions presented as actions arising from his official duties."
+    },
     "url": "https://news.am/en/news/1083117",
     "lang": "en",
     "source": "newsam",
@@ -4834,10 +4909,15 @@
     "image": "https://i.ytimg.com/vi/R-xtSlxizck/maxresdefault.jpg?v=6b2b936d",
     "rubric": "politique",
     "date": "2026-12-23T10:00:00.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "02ede3e8451c",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/en/news/1083120": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Speaker of the Parliament of Georgia Shalva Papuashvili explained that Armenia and Azerbaijan were invited to the G20 summit due to US President Donald Trump's personal involvement in their peace process, which resolved a conflict lasting over 30 years. Papuashvili noted that Trump facilitated a historic visit by Armenia's Security Council secretary to Baku. He stated that Georgia's situation differs as it is a key link in the Middle Corridor but was not invited, emphasizing that Georgia's geography cannot be changed and it remains ready to be friends with all who want it."
+    },
     "url": "https://news.am/en/news/1083120",
     "lang": "en",
     "source": "newsam",
@@ -4845,8 +4925,9 @@
     "image": "https://news.am/storage/media/26/12/23/GQ8cntY19DugcFGx.webp",
     "rubric": "politique",
     "date": "2026-12-23T09:47:00.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "a3a57308c210",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/en/news/1083152": {
     "attempts": 1,
@@ -5802,6 +5883,8 @@
     "stub": true
   },
   "https://news.am/hy/news/1083147": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://news.am/hy/news/1083147",
     "lang": "hy",
     "source": "newsam",
@@ -5809,8 +5892,9 @@
     "image": "https://news.am/storage/media/26/12/23/L9qwjzm4w3VWyAbJ.webp",
     "rubric": "economie",
     "date": "2026-12-23T11:59:00.000Z",
-    "checkedAt": "2026-12-23T12:30:57.910Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "2dd4e77341ba",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/hy/news/1083149": {
     "attempts": 1,
@@ -6924,6 +7008,10 @@
     "lastCallAt": "2026-12-23T08:30:34.188Z"
   },
   "https://news.am/ru/news/1083087": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По информации NEWS.am, проверка видеозаписей в Ереванском детском саду № 143, инициированная после анонимных сообщений о насилии, ничего необычного не выявила. Следствие по факту предполагаемого психологического воздействия воспитательницы начато на основании сообщения МВД, при этом обвинение никому не предъявлено. Родители и сотрудники сада отрицают применение насилия, утверждая, что садик пытаются дискредитировать, а ранее бывшая заведующая Рузанна Даниелян пыталась вызвать недовольство среди родителей."
+    },
     "url": "https://news.am/ru/news/1083087",
     "lang": "ru",
     "source": "newsam",
@@ -6931,8 +7019,9 @@
     "image": "https://news.am/storage/media/26/12/23/Kl7Rvlmu4OTNwkDE.webp",
     "rubric": "societe",
     "date": "2026-12-23T08:12:04.000Z",
-    "checkedAt": "2026-12-23T10:38:05.133Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "a56cde3ed173",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/ru/news/1083088": {
     "attempts": 1,
@@ -7190,6 +7279,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1083135": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Бывший депутат АРФ Дашнакцутюн Гарник Даниелян сообщил, что армянские грузовики со сжиженным газом застряли на границе из-за российских ограничений на экспорт, действующих с 16 декабря 2026 по 30 апреля 2027 года. Водителям требуют опорожнить цистерны и вернуться в Армению, что создает проблемы для предпринимателей и потребителей. Даниелян отметил, что премьер-министр Пашинян трижды встречался с президентом Путиным, но публично не сообщалось о результатах решения проблемы, а цены на газ уже выросли на 30%."
+    },
     "url": "https://news.am/ru/news/1083135",
     "lang": "ru",
     "source": "newsam",
@@ -7197,8 +7290,9 @@
     "image": "https://news.am/storage/media/26/12/23/zPieufofA0hhGuZX.webp",
     "rubric": "economie",
     "date": "2026-12-23T10:38:00.000Z",
-    "checkedAt": "2026-12-23T12:30:57.910Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "1498961d03c5",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://news.am/ru/news/1083138": {
     "url": "https://news.am/ru/news/1083138",
@@ -8029,6 +8123,10 @@
     "lastCallAt": "2026-12-23T08:30:34.188Z"
   },
   "https://ru.armradio.am/2026/12/23/%d0%b2-%d0%bc%d0%b8%d0%bd%d0%b7%d0%b4%d1%80%d0%b0%d0%b2%d0%b5-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%be%d1%86%d0%b5%d0%bd%d0%b8%d0%bb%d0%b8-%d1%83%d0%b3%d1%80%d0%be%d0%b7%d1%83-%d1%80%d0%b0/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В Минздраве Армении считают, что международные данные о случаях заражения MERS-CoV в Китае не свидетельствуют о непосредственной угрозе для страны. По оценке ВОЗ, глобальный риск остается умеренным, и организация не рекомендует вводить ограничения на международные поездки и торговлю. В Урумчи (Китай) 18 декабря 2026 года зарегистрировано три лабораторно подтвержденных случая, один из которых завершился летальным исходом, а среди выявленных 367 контактных лиц вторичных случаев не зафиксировано."
+    },
     "url": "https://ru.armradio.am/2026/12/23/%d0%b2-%d0%bc%d0%b8%d0%bd%d0%b7%d0%b4%d1%80%d0%b0%d0%b2%d0%b5-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%be%d1%86%d0%b5%d0%bd%d0%b8%d0%bb%d0%b8-%d1%83%d0%b3%d1%80%d0%be%d0%b7%d1%83-%d1%80%d0%b0/",
     "lang": "ru",
     "source": "armradio",
@@ -8036,8 +8134,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/tzb93b1lywtvvu4355h92pwerjzvhcl3-768x526.webp",
     "rubric": "societe",
     "date": "2026-12-23T11:46:00.000Z",
-    "checkedAt": "2026-12-23T12:30:57.910Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "c4a9a4a39c38",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://ru.armradio.am/2026/12/23/%d0%ba%d0%b0%d0%ba-%d0%b2-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d0%b5-%d0%b1%d1%83%d0%b4%d1%83%d1%82-%d0%b1%d0%be%d1%80%d0%be%d1%82%d1%8c%d1%81%d1%8f-%d1%81-%d0%bf%d1%80%d0%be%d0%b1%d0%ba%d0%b0%d0%bc/": {
     "attempts": 1,
@@ -8121,6 +8220,10 @@
     "lastCallAt": "2026-12-23T07:30:55.963Z"
   },
   "https://ru.armradio.am/2026/12/23/%d0%bc%d1%8d%d1%80-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d0%b0-%d0%b8%d0%bd%d0%be%d1%8f%d0%b7%d1%8b%d1%87%d0%bd%d1%8b%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d1%8b-%d0%bd%d1%83%d0%b6%d0%bd%d0%be-%d0%bf/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Мэр Еревана Тигран Авинян заявил, что действующие иноязычные классы в столице нужно преобразовать в адаптационные. Он отметил, что позиция министра образования совпадает с его мнением: классы следует перевести на армянский язык с сохранением высокого уровня преподавания родного языка и литературы. Авинян подчеркнул цель — чтобы выпускники школ свободно владели армянским языком."
+    },
     "url": "https://ru.armradio.am/2026/12/23/%d0%bc%d1%8d%d1%80-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d0%b0-%d0%b8%d0%bd%d0%be%d1%8f%d0%b7%d1%8b%d1%87%d0%bd%d1%8b%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d1%8b-%d0%bd%d1%83%d0%b6%d0%bd%d0%be-%d0%bf/",
     "lang": "ru",
     "source": "armradio",
@@ -8128,8 +8231,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2025/09/f67bcc1adb14d3-67bcc1adb1518-_x588-quality90-768x493.jpg",
     "rubric": "societe",
     "date": "2026-12-23T10:43:14.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "d5a09c8a75ad",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://ru.armradio.am/2026/12/23/%d0%be%d0%b3%d1%81%d0%b5%d0%bd-%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b1%d1%83%d0%b4%d0%b5%d1%82-%d0%b8%d1%81%d0%bf%d0%be%d0%bb%d0%bd%d1%8f%d1%82%d1%8c-%d0%be%d0%b1%d1%8f%d0%b7%d0%b0%d0%bd/": {
     "attempts": 1,
@@ -8566,6 +8670,8 @@
     "lastCallAt": "2026-12-23T10:38:05.133Z"
   },
   "https://sport.news.am/arm/news/171092/": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://sport.news.am/arm/news/171092/",
     "lang": "hy",
     "source": "newsam",
@@ -8573,8 +8679,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171092.jpg",
     "rubric": "sports",
     "date": "2026-12-23T11:01:00.000Z",
-    "checkedAt": "2026-12-23T11:30:58.517Z",
-    "stub": true
+    "checkedAt": "2026-12-24T03:37:42.952Z",
+    "hash": "a63a2f261a87",
+    "lastCallAt": "2026-12-24T03:37:42.952Z"
   },
   "https://sport.news.am/arm/news/171093/": {
     "attempts": 1,

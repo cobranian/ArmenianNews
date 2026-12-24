@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-24",
+  "lang": "it",
+  "generatedAt": "2026-12-24T03:36:25.709Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Le panorama politico-istituzionale armeno si arricchisce di nuovi sviluppi, spaziando dalle dinamiche interne al contesto internazionale.",
+  "topics": [
+    {
+      "title": "Pachinian tra Miami e le sfide armene",
+      "text": "Il primo ministro Nikol Pashinian ha ottenuto un successo a Miami, sebbene permanga il dubbio sulla tenuta del suo potere in Armenia. La sua presenza internazionale segnala un impegno diplomatico attivo, ma le sfide interne restano complesse.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/podcast-pachinian-triomphe-a-miami-mais-perd-il-larmenie/",
+          "title": "Podcast | Pachinian triomphe à Miami, mais perd-il l’Arménie ?"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-preside-la-10e-reunion-du-comite-dinvestissement-public/",
+          "title": "Le Premier ministre Pachinian préside la 10e réunion du Comité d’investissement public"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016150",
+          "title": "Entre l'UE et l'Union eurasiatique, Pachinian promet de laisser le dernier mot aux Arméniens"
+        }
+      ]
+    },
+    {
+      "title": "Yuri Avagyan e la richiesta di liste cittadine",
+      "text": "Yuri Avagyan ha denunciato ciò che definisce una \"caccia\" ai notabili da parte dei grandi partiti, auspicando invece l'adozione di liste composte da cittadini comuni per le prossime elezioni locali.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36736/",
+          "title": "Locales : Yuri Avagyan dénonce la « chasse » des grands partis aux notables et plaide pour des listes citoyennes"
+        }
+      ]
+    },
+    {
+      "title": "Lil Pump al centro di Erevan",
+      "text": "Il rapper di fama mondiale Lil Pump ha attraversato una strada nel centro di Erevan, attirando l'attenzione dei media e dei passanti per un evento che mescola cultura pop e presenza internazionale nella capitale.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269089",
+          "title": "Le rappeur de renommée mondiale Lil Pump a balayé une rue du centre d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Debito sull'estrazione aurifera in Lori",
+      "text": "L'esplorazione aurifera nella provincia di Lori suscita un acceso dibattito, evidenziando preoccupazioni ambientali e socio-economiche tra la popolazione locale e gli attivisti.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lexploration-aurifere-suscite-un-debat-houleux-dans-la-province-de-lori-en-armenie/",
+          "title": "L’exploration aurifère suscite un débat houleux dans la province de Lori en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Il Consiglio di Sicurezza si riunisce regolarmente",
+      "text": "Si è tenuta una riunione ordinaria del Consiglio di Sicurezza, un atto istituzionale di routine nel calendario politico armeno.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269074",
+          "title": "Réunion ordinaire du Conseil de sécurité"
+        }
+      ]
+    },
+    {
+      "title": "Fanian e il ripristino ferroviario",
+      "text": "L'economista Fanian giudica difficile ma vitale la remise in stato di efficienza della rete ferroviaria, sottolineando l'importanza strategica di un'infrastruttura spesso trascurata.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36767/",
+          "title": "Arménie : l’économiste Fanian juge la remise à niveau du rail difficile mais vitale"
+        }
+      ]
+    },
+    {
+      "title": "L'UE e l'integrazione eurasiatica",
+      "text": "Pashinian promette di lasciare l'ultima parola agli armeni nella scelta tra l'Unione Europea e l'Unione Eurasiatica, in un contesto di bilanciamento geopolitico sempre più complesso.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016150",
+          "title": "Entre l'UE et l'Union eurasiatique, Pachinian promet de laisser le dernier mot aux Arméniens"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016151",
+          "title": "Les dirigeants de quatre pays de l'UEEA attendent de l'Arménie qu'elle organise un référendum avant le 1er décembre 2027"
+        }
+      ]
+    }
+  ]
+}
