@@ -4175,7 +4175,7 @@
     "lastCallAt": "2026-12-24T19:06:48.118Z"
   },
   "https://asbarez.am/archives/515117": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/515117",
     "lang": "hy",
@@ -4184,7 +4184,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/24104159/1224AK.png",
     "rubric": "armenie",
     "date": "2026-12-24T21:34:50.000Z",
-    "checkedAt": "2026-12-24T22:30:39.052Z"
+    "checkedAt": "2026-12-24T23:34:31.320Z"
   },
   "https://asbarez.am/archives/515126": {
     "attempts": 1,
@@ -7873,6 +7873,20 @@
     "hash": "17b079f4fbad",
     "lastCallAt": "2026-12-24T10:31:09.348Z"
   },
+  "https://news.am/hy/news/1083358": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083358",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Չինաստանում ռեստորանների ցանցը պարգևավճար է տվել ոսկու ձուլակտորներով ու ոսկեդրամներով",
+    "image": "https://news.am/storage/media/26/12/24/QhC9sJjLvpy5Sywq.webp",
+    "rubric": "economie",
+    "date": "2026-12-24T23:19:00.000Z",
+    "checkedAt": "2026-12-24T23:34:31.320Z",
+    "hash": "186f7226fb02",
+    "lastCallAt": "2026-12-24T23:34:31.320Z"
+  },
   "https://news.am/hy/news/1083360": {
     "attempts": 0,
     "resumes": {},
@@ -8603,7 +8617,7 @@
     "stub": true
   },
   "https://news.am/hy/news/1083487": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083487",
     "lang": "hy",
@@ -8612,13 +8626,15 @@
     "image": "https://news.am/storage/media/26/12/24/D43e3G4W9lFjtm4f.webp",
     "rubric": "societe",
     "date": "2026-12-24T19:44:59.000Z",
-    "checkedAt": "2026-12-24T22:30:39.052Z",
+    "checkedAt": "2026-12-24T23:34:31.320Z",
     "hash": "3b2cf769ab90",
-    "lastCallAt": "2026-12-24T22:30:39.052Z"
+    "lastCallAt": "2026-12-24T23:34:31.320Z"
   },
   "https://news.am/hy/news/1083488": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "hy": "Կաթոլիկ Սուրբ Ծննդյան նախօրեին Սանտա Կլաուսը շրջում է աշխարհով մեկ նվերներ հասցնելու համար. Հինգշաբթի հայտնել է Հյուսիսային Ամերիկայի օդատիեզերական պաշտպանության միացյալ հրամանատարությունը (ՆՈՐԱԴ). Նրա տեղաշարժը արդեն այցելել է տասնյակ երկրներ, դրանց թվում Հնդկաստան, Ռուսաստան, Չինաստան, Ճապոնիա և Ավստրալիա. մինչ այժմ նա ավելի քան 2,3 միլիոն նվեր է բաժանել։"
+    },
     "url": "https://news.am/hy/news/1083488",
     "lang": "hy",
     "source": "newsam",
@@ -8626,12 +8642,12 @@
     "image": "https://news.am/storage/media/26/12/24/oqIuck8qBlnWUfoQ.webp",
     "rubric": "culture",
     "date": "2026-12-24T20:28:00.000Z",
-    "checkedAt": "2026-12-24T22:30:39.052Z",
+    "checkedAt": "2026-12-24T23:34:31.320Z",
     "hash": "1d727889c544",
-    "lastCallAt": "2026-12-24T22:30:39.052Z"
+    "lastCallAt": "2026-12-24T23:34:31.320Z"
   },
   "https://news.am/hy/news/1083489": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083489",
     "lang": "hy",
@@ -8640,9 +8656,9 @@
     "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp",
     "rubric": "politique",
     "date": "2026-12-24T20:43:00.000Z",
-    "checkedAt": "2026-12-24T22:30:39.052Z",
+    "checkedAt": "2026-12-24T23:34:31.320Z",
     "hash": "d35f8cec06df",
-    "lastCallAt": "2026-12-24T22:30:39.052Z"
+    "lastCallAt": "2026-12-24T23:34:31.320Z"
   },
   "https://news.am/ru/news/1083113": {
     "attempts": 1,
@@ -9370,6 +9386,22 @@
     "date": "2026-12-24T10:16:00.000Z",
     "checkedAt": "2026-12-24T11:34:27.734Z",
     "stub": true
+  },
+  "https://news.am/ru/news/1083358": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Китайская сеть ресторанов Haidilao International Holding выдала премию ветеранам компании в виде золотых слитков и монет. Всего на выплаты направлено около 100 млн юаней (15 млн долларов). Награды вручаются каждые пять лет работы, размер вознаграждения зависит от стажа: за пятилетний стаж получают золото стоимостью 8 тысяч юаней, за 30 лет — около 55 тысяч юаней. На монетах выгравированы имена работников и их стаж работы."
+    },
+    "url": "https://news.am/ru/news/1083358",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Китае сеть ресторанов выдала премию золотыми слитками и монетами",
+    "image": "https://news.am/storage/media/26/12/24/QhC9sJjLvpy5Sywq.webp",
+    "rubric": "economie",
+    "date": "2026-12-24T23:19:00.000Z",
+    "checkedAt": "2026-12-24T23:34:31.320Z",
+    "hash": "6a3d7ad58bcd",
+    "lastCallAt": "2026-12-24T23:34:31.320Z"
   },
   "https://news.am/ru/news/1083360": {
     "url": "https://news.am/ru/news/1083360",
@@ -10896,7 +10928,7 @@
     "lastCallAt": "2026-12-24T20:30:44.246Z"
   },
   "https://sport.news.am/arm/news/171122/": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171122/",
     "lang": "hy",
@@ -10905,9 +10937,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171122.jpg",
     "rubric": "sports",
     "date": "2026-12-24T20:39:00.000Z",
-    "checkedAt": "2026-12-24T22:30:39.052Z",
+    "checkedAt": "2026-12-24T23:34:31.320Z",
     "hash": "2fafecc91f8a",
-    "lastCallAt": "2026-12-24T22:30:39.052Z"
+    "lastCallAt": "2026-12-24T23:34:31.320Z"
   },
   "https://sport.news.am/eng/news/171105/": {
     "url": "https://sport.news.am/eng/news/171105/",
