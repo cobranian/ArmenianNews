@@ -4199,15 +4199,16 @@
     "checkedAt": "2026-12-24T19:06:48.118Z"
   },
   "https://asbarez.am/archives/515128": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/515128",
     "lang": "hy",
     "source": "asbarez",
     "title": "«Հըզպալլա»ի Համակիրները Լիբանանի Տարբեր Շրջաններու Մէջ Ճամբաներ Փակեցին",
-    "image": null,
-    "rubric": "armenie",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/24110615/1224Hezbollah.jpg",
+    "rubric": "diaspora",
     "date": "2026-12-24T19:03:34.000Z",
-    "checkedAt": "2026-12-24T19:06:48.118Z",
-    "stub": true
+    "checkedAt": "2026-12-24T20:30:44.246Z"
   },
   "https://asbarez.am/archives/515133": {
     "attempts": 1,
@@ -4232,6 +4233,18 @@
     "rubric": "armenie",
     "date": "2026-12-24T19:23:40.000Z",
     "checkedAt": "2026-12-24T19:29:34.669Z"
+  },
+  "https://asbarez.am/archives/515156": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/515156",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Մարդու Մի՛ Վստահիր",
+    "image": "https://media.asbarez.am/wp-content/uploads/2023/03/17140219/0000Chifjian-book2-1-1.jpg",
+    "rubric": "politique",
+    "date": "2026-12-24T19:42:15.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z"
   },
   "https://asbarez.com/armenian-american-museum-announces-exclusive-limited-edition-glenmorangie-whisky-release/": {
     "attempts": 1,
@@ -8511,6 +8524,56 @@
     "hash": "84e47cae037e",
     "lastCallAt": "2026-12-24T19:06:48.118Z"
   },
+  "https://news.am/hy/news/1083484": {
+    "url": "https://news.am/hy/news/1083484",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Մակրոնն Իրանի նախագահին կոչ է արել դադարեցնել Ֆրանսիայի դեմ «թշնամական գործողությունները»",
+    "image": "https://news.am/storage/media/26/12/24/gykdHj10zkoku7c6.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T19:42:00.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083485": {
+    "url": "https://news.am/hy/news/1083485",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բեյրութում կրկին վառել են նախօրեին այրված գլխավոր տոնածառի լույսերը",
+    "image": "https://news.am/storage/media/26/12/24/sAGEw8jsOYkx5l1R.webp",
+    "rubric": "culture",
+    "date": "2026-12-24T19:57:00.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083487": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083487",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«ՀԷՑ–ից նույնիսկ չեն հարցրել՝ ո՞ղջ է իրենց աշխատակիցը»․ Մուսալեռում երիտասարդը հոսանքահարվել է",
+    "image": "https://news.am/storage/media/26/12/24/D43e3G4W9lFjtm4f.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T19:44:59.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "hash": "3b2cf769ab90",
+    "lastCallAt": "2026-12-24T20:30:44.246Z"
+  },
+  "https://news.am/hy/news/1083488": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083488",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սանտա Կլաուսն այցելել է տասնյակ երկրներ և ավելի քան 2 միլիոն նվեր բաժանել",
+    "image": "https://news.am/storage/media/26/12/24/oqIuck8qBlnWUfoQ.webp",
+    "rubric": "culture",
+    "date": "2026-12-24T20:28:00.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "hash": "1d727889c544",
+    "lastCallAt": "2026-12-24T20:30:44.246Z"
+  },
   "https://news.am/ru/news/1083113": {
     "attempts": 1,
     "resumes": {
@@ -9947,7 +10010,7 @@
     "lastCallAt": "2026-12-24T18:30:33.498Z"
   },
   "https://news.am/ru/news/1083482": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/ru/news/1083482",
     "lang": "ru",
@@ -9956,7 +10019,7 @@
     "image": "https://img.youtube.com/vi/QzqqA-LNSNU/maxresdefault.jpg",
     "rubric": "economie",
     "date": "2026-12-24T18:39:15.000Z",
-    "checkedAt": "2026-12-24T19:29:34.669Z"
+    "checkedAt": "2026-12-24T20:30:44.246Z"
   },
   "https://news.am/ru/news/1083483": {
     "url": "https://news.am/ru/news/1083483",
@@ -9968,6 +10031,65 @@
     "date": "2026-12-24T18:53:45.000Z",
     "checkedAt": "2026-12-24T19:29:34.669Z",
     "stub": true
+  },
+  "https://news.am/ru/news/1083484": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент Франции Эммануэль Макрон в четверг призвал президента Ирана Масуда Пезешкиана прекратить враждебные действия против Франции. Макрон выразил решительное осуждение инцидентам, связанным с кибератаками на интеллектуальные холодильники в октябре, за которые Париж обвинил Тегеран. Кроме того, Макрон подтвердил Пезешкиану приверженность продолжению переговоров о кризисе на Ближнем Востоке, включая восстановление свободы судоходства в Ормузском проливе и возобновление инспекций МАГАТЭ."
+    },
+    "url": "https://news.am/ru/news/1083484",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Макрон призвал президента Ирана прекратить «враждебные действия» против Франции",
+    "image": "https://news.am/storage/media/26/12/24/gykdHj10zkoku7c6.webp",
+    "rubric": "politique",
+    "date": "2026-12-24T19:42:00.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "hash": "c30095791c74",
+    "lastCallAt": "2026-12-24T20:30:44.246Z"
+  },
+  "https://news.am/ru/news/1083485": {
+    "url": "https://news.am/ru/news/1083485",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Бейруте вновь зажгли сожженную накануне главную рождественскую елку",
+    "image": "https://news.am/storage/media/26/12/24/sAGEw8jsOYkx5l1R.webp",
+    "rubric": "culture",
+    "date": "2026-12-24T19:57:00.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083487": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "28-летний сотрудник ЭСА получил удар током и упал в яму при выполнении работ на электроподстанции в селе Мусалер. Родственники утверждают, что руководство не убедилось в отключении напряжения, а брат пострадавшего трижды спрашивал о безопасности, после чего получил ответ, что напряжение отключено. Мужчина прооперировали: сосуды на руках закупорены, врачи предупреждают о возможной ампутации. На месте происшествия были руководители и другие сотрудники, однако представители ЭСА до сих пор не посещали пострадавшего и не уточнили, жив ли он."
+    },
+    "url": "https://news.am/ru/news/1083487",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«В ЭСА даже не спросили, жив ли их сотрудник»: в Мусалере молодого мужчину ударило током",
+    "image": "https://news.am/storage/media/26/12/24/D43e3G4W9lFjtm4f.webp",
+    "rubric": "societe",
+    "date": "2026-12-24T19:44:59.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "hash": "83c81a166210",
+    "lastCallAt": "2026-12-24T20:30:44.246Z"
+  },
+  "https://news.am/ru/news/1083488": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Санта Клаус совершает путешествие по всему миру в канун католического Рождества, сообщает НОРАД. Американские и канадские военные ведут трансляцию на специальном сайте для отслеживания передвижений Санта Клауса. По данным сайта, он посетил десятки стран, включая Индию, Россию, Китай, Японию и Австралию, и раздал более 2,3 млн подарков."
+    },
+    "url": "https://news.am/ru/news/1083488",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Санта Клаус посетил десятки стран и раздал свыше 2 млн подарков",
+    "image": "https://news.am/storage/media/26/12/24/oqIuck8qBlnWUfoQ.webp",
+    "rubric": "culture",
+    "date": "2026-12-24T20:28:00.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "hash": "a362cb78aa92",
+    "lastCallAt": "2026-12-24T20:30:44.246Z"
   },
   "https://ru.armradio.am/2026/12/24/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d1%83%d0%b5%d1%82-%d0%b2-%d0%bf%d1%80%d0%be%d0%b5%d0%ba%d1%82%d0%b0%d1%85-%d0%bf%d1%80%d0%be%d0%bc%d1%8b%d1%88%d0%bb/": {
     "url": "https://ru.armradio.am/2026/12/24/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d1%83%d0%b5%d1%82-%d0%b2-%d0%bf%d1%80%d0%be%d0%b5%d0%ba%d1%82%d0%b0%d1%85-%d0%bf%d1%80%d0%be%d0%bc%d1%8b%d1%88%d0%bb/",
@@ -10223,6 +10345,22 @@
     "checkedAt": "2026-12-24T15:30:50.899Z",
     "hash": "98100c21f49d",
     "lastCallAt": "2026-12-24T15:30:50.899Z"
+  },
+  "https://soyarmenio.com/erdogan-destaca-artistas-armenios-cultura-turca/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El presidente turco Recep Tayyip Erdogan reivindicó el legado de los artistas armenios Tateos Efendi y Nubar Terzian como \"hijos natos de la nación turca\" durante los Grandes Premios Presidenciales de Cultura y Artes, celebrados el 23 de diciembre de 2026 en el Centro Nacional de Convenciones y Cultura de Beştepe. Erdogan subrayó la diversidad cultural del patrimonio común del país y rechazó restringir la identidad nacional, afirmando que figuras como el poeta Mehmet Akif Ersoy y el novelista Yaşar Kemal son componentes fundamentales de la historia compartida. El consejero Aram Kuran, de origen turco-armenio, expresó su satisfacción por el reconocimiento oficial, destacando el impacto emocional de las declaraciones del mandatario."
+    },
+    "url": "https://soyarmenio.com/erdogan-destaca-artistas-armenios-cultura-turca/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Erdogan destacó el legado de dos artistas armenios como pilares de la cultura turca",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/erdogan-artistas-armenios-768x524.jpg",
+    "rubric": "diaspora",
+    "date": "2026-12-24T20:00:00.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "hash": "ff6684362e2f",
+    "lastCallAt": "2026-12-24T20:30:44.246Z"
   },
   "https://soyarmenio.com/erevan-adquirira-259-autobuses-nuevos-171-electricos/": {
     "attempts": 0,
@@ -10624,6 +10762,20 @@
     "checkedAt": "2026-12-24T19:29:34.669Z",
     "hash": "bb08a9babe07",
     "lastCallAt": "2026-12-24T19:29:34.669Z"
+  },
+  "https://sport.news.am/arm/news/171121/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/171121/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՊՍԺ-ն ցանկանում է ձեռք բերել Թուրքիայի հավաքականի խաղացողին",
+    "image": "https://sport.news.am/static/news/b/2026/12/171121.jpg",
+    "rubric": "sports",
+    "date": "2026-12-24T20:29:00.000Z",
+    "checkedAt": "2026-12-24T20:30:44.246Z",
+    "hash": "2995eae3e79d",
+    "lastCallAt": "2026-12-24T20:30:44.246Z"
   },
   "https://sport.news.am/eng/news/171105/": {
     "url": "https://sport.news.am/eng/news/171105/",
