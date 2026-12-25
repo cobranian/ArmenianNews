@@ -72,6 +72,24 @@
     "lastCallAt": "2026-12-25T19:30:36.105Z",
     "trAttempts": 1
   },
+  "https://armenieinfo.tv/le-tribunal-prolonge-la-detention-de-robert-et-sedrak-kotcharian-dun-mois/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le tribunal a prolongé d'un mois la détention de l'ancien président arménien Robert Kotcharian et de son fils Sedrak Kotcharian. Selon la décision, leurs proches parents ainsi que tous les députés de l'Assemblée nationale peuvent leur rendre visite. Ils sont accusés de corruption à grande échelle, de blanchiment d'argent et d'abus de pouvoir présumé.",
+      "de": "Das Gericht hat die Untersuchungshaft von Robert Kotcharian und seinem Sohn Sedrak Kotcharian um einen Monat verlängert. Nach der Entscheidung können ihre Verwandten sowie alle Abgeordneten der Nationalversammlung sie besuchen. Der ehemalige Präsident und sein Sohn werden beschuldigt, auf großem Maßstab Korruption, Geldwäsche und Amtsmissbrauch begangen zu haben.",
+      "it": "Il tribunale ha prorogato di un mese la detenzione dell'ex presidente armeno Robert Kotcharian e del figlio Sedrak Kotcharian. Secondo la decisione, i parenti stretti e tutti i deputati dell'Assemblea nazionale possono far loro visita. A loro sono contestati i reati di corruzione su larga scala, riciclaggio di denaro e abuso di potere presunto."
+    },
+    "url": "https://armenieinfo.tv/le-tribunal-prolonge-la-detention-de-robert-et-sedrak-kotcharian-dun-mois/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Le tribunal prolonge la détention de Robert et Sedrak Kotcharian d’un mois",
+    "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-kotcharian-detention-prolongee.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T19:30:00.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "hash": "a9a96356104c",
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
+  },
   "https://armenieinfo.tv/pachinian-consolide-ses-plans-pour-un-referendum-sur-lue-en-2027-apres-une-reunion-de-luee/": {
     "attempts": 1,
     "resumes": {
@@ -2401,7 +2419,7 @@
     "lastCallAt": "2026-12-25T17:56:04.653Z"
   },
   "https://armenpress.am/hy/article/1269342": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269342",
     "lang": "hy",
@@ -2410,9 +2428,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/25/AIqiw1NNAHpRdpKNG9EdFsBWoOOoIsArLX1K3Abr.webp",
     "rubric": "armenie",
     "date": "2026-12-25T18:30:00.000Z",
-    "checkedAt": "2026-12-25T19:30:36.105Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
     "hash": "e20bee617c13",
-    "lastCallAt": "2026-12-25T19:30:36.105Z"
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
   },
   "https://armenpress.am/ru/article/1269177": {
     "attempts": 0,
@@ -6594,6 +6612,20 @@
     "checkedAt": "2026-12-25T14:30:31.285Z",
     "stub": true
   },
+  "https://news.am/hy/news/1083634": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083634",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սուրբծննդյան մթերքների գները Եվրոպայում․ ի՞նչն է թանկացել, ի՞նչն՝ էժանացել",
+    "image": "https://news.am/storage/media/26/12/25/P54esw0y735YAV5r.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T20:27:00.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "hash": "5a676c79417c",
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
+  },
   "https://news.am/hy/news/1083635": {
     "url": "https://news.am/hy/news/1083635",
     "lang": "hy",
@@ -6661,6 +6693,17 @@
     "rubric": "politique",
     "date": "2026-12-25T13:38:00.000Z",
     "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083642": {
+    "url": "https://news.am/hy/news/1083642",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Փորձագետները զգուշացրել են Գերմանիայում հնարավոր անկարգությունների մասին, եթե ընդդիմադիր կուսակցությունն արգելվի",
+    "image": "https://news.am/storage/media/26/12/25/Uj43KTMR9i2ca7k7.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T19:58:00.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
     "stub": true
   },
   "https://news.am/hy/news/1083643": {
@@ -6919,6 +6962,45 @@
     "date": "2026-12-25T19:14:26.000Z",
     "checkedAt": "2026-12-25T19:30:36.105Z",
     "stub": true
+  },
+  "https://news.am/hy/news/1083677": {
+    "url": "https://news.am/hy/news/1083677",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Պուտինը շնորհավորել է Թրամփին",
+    "image": "https://news.am/storage/media/26/06/14/r3YZy4GXKJ9euU3r.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T19:28:57.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083678": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083678",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ֆինլանդիան հայտարարել է, որ խոցված ռուսական հրթիռը թռչում էր սպառազինության պահեստի ուղղությամբ",
+    "image": "https://news.am/storage/media/26/12/25/E06VGcr27OfsfJTE.webp",
+    "rubric": "societe",
+    "date": "2026-12-25T19:36:00.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "hash": "29192fc016cb",
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
+  },
+  "https://news.am/hy/news/1083679": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083679",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսրայելի բանակը չի կատարել Իրանի դեմ հարվածների նախապատրաստվելու Նեթանյահուի հրամանը",
+    "image": "https://news.am/storage/media/26/12/10/5M00EVuFV91FDsBd.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T20:08:05.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "hash": "0ca4128fd3b1",
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
   },
   "https://news.am/ru/news/1083373": {
     "attempts": 1,
@@ -7735,6 +7817,22 @@
     "checkedAt": "2026-12-25T15:02:56.838Z",
     "stub": true
   },
+  "https://news.am/ru/news/1083634": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В ЕС цены на мясо птицы выросли менее чем на 1%, при этом рост зафиксирован в 11 странах, а снижение — в 15. Цены на говядину увеличились на 3%, выросли в 20 странах, остались без изменений в Латвии и снизились в шести. Цены на рыбу выросли на 5%, самый большой рост среди рассматриваемых категорий, зафиксирован в 23 странах, изменения варьировались от снижения на 2% в Чехии до роста на 10% в Литве и Болгарии. Цены на сливочное масло снизились на 13%, снижение зафиксировано в 23 из 27 стран-членов."
+    },
+    "url": "https://news.am/ru/news/1083634",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Цены на рождественские продукты в Европе: Что подорожало, а что подешевело?",
+    "image": "https://news.am/storage/media/26/12/25/P54esw0y735YAV5r.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T20:27:00.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "hash": "b568a8bc83f7",
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
+  },
   "https://news.am/ru/news/1083635": {
     "url": "https://news.am/ru/news/1083635",
     "lang": "ru",
@@ -7804,6 +7902,17 @@
     "rubric": "politique",
     "date": "2026-12-25T13:38:00.000Z",
     "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083642": {
+    "url": "https://news.am/ru/news/1083642",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Эксперты предупредили о возможных беспорядках в Германии в случае запрета оппозиционной партии",
+    "image": "https://news.am/storage/media/26/12/25/Uj43KTMR9i2ca7k7.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T19:58:00.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
     "stub": true
   },
   "https://news.am/ru/news/1083643": {
@@ -8072,6 +8181,17 @@
     "checkedAt": "2026-12-25T19:30:36.105Z",
     "stub": true
   },
+  "https://news.am/ru/news/1083676": {
+    "url": "https://news.am/ru/news/1083676",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Микоян: Действующая власть Армении потакает комплексам Алиева",
+    "image": "https://news.am/storage/media/26/12/20/mCvy6QH4kmgYTtee.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T19:14:26.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1083677": {
     "attempts": 1,
     "resumes": {},
@@ -8083,6 +8203,38 @@
     "rubric": "politique",
     "date": "2026-12-25T19:28:57.000Z",
     "checkedAt": "2026-12-25T19:30:36.105Z"
+  },
+  "https://news.am/ru/news/1083678": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Финские власти собрали данные о конструкции сбитой над территорией ракеты, сообщил вице-адмирал Маркку Хассинен. Глава Пограничной охраны считает, что ракета Х-101 вероятнее всего принадлежит России, и данные указывают на отсутствие намерения направлять её в Финляндию. По данным СМИ, ракета летела со стороны Ладожского озера, пересекла границу недалеко от Париккалы и направлялась к складу вооружений, после чего была сбита диспетчерами из Санкт-Петербурга."
+    },
+    "url": "https://news.am/ru/news/1083678",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Финляндия заявила, что сбитая российская ракета летела к складу вооружений",
+    "image": "https://news.am/storage/media/26/12/25/E06VGcr27OfsfJTE.webp",
+    "rubric": "societe",
+    "date": "2026-12-25T19:36:00.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "hash": "396eb56f79b9",
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
+  },
+  "https://news.am/ru/news/1083679": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Несмотря на приказ бывшего премьер-министра Израиля Биньямина Нетаньяху подготовиться к удару по Ирану, армия не выполнила его. Военные не стали готовиться из-за ряда практических и стратегических причин. Главнокомандующий армией генерал Замир не отдал четкого приказа, так как США не поддерживают совместный удар, а погодные условия в Иране были неблагоприятными для авиаударов."
+    },
+    "url": "https://news.am/ru/news/1083679",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "СМИ: Армия Израиля не выполнила приказ Нетаньяху о подготовке к ударам по Ирану",
+    "image": "https://news.am/storage/media/26/12/10/5M00EVuFV91FDsBd.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T20:08:05.000Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "hash": "2d39e5baee44",
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
   },
   "https://ru.armradio.am/2026/12/25/%d0%b0%d0%bd%d0%b0%d0%b8%d1%82-%d0%b0%d1%80%d0%be%d1%8f%d0%bd-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%ba%d0%b0-%d0%bc%d0%b8%d1%80%d0%b0-%d0%bf%d0%be-%d0%b1%d0%be%d0%ba%d1%81/": {
     "attempts": 1,
@@ -8579,7 +8731,7 @@
     "stub": true
   },
   "https://sport.news.am/arm/news/171137/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171137/",
     "lang": "hy",
@@ -8588,9 +8740,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171137.jpg",
     "rubric": "sports",
     "date": "2026-12-25T19:15:00.000Z",
-    "checkedAt": "2026-12-25T19:30:36.105Z",
+    "checkedAt": "2026-12-25T20:30:16.794Z",
     "hash": "06fcd485c829",
-    "lastCallAt": "2026-12-25T19:30:36.105Z"
+    "lastCallAt": "2026-12-25T20:30:16.794Z"
   },
   "https://sport.news.am/eng/news/171124/": {
     "attempts": 0,
@@ -8778,7 +8930,7 @@
     "lastCallAt": "2026-12-25T02:31:48.038Z"
   },
   "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/": {
-    "attempts": 8,
+    "attempts": 9,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/",
     "lang": "fr",
@@ -8787,7 +8939,7 @@
     "image": null,
     "rubric": "opinion",
     "date": "2026-12-25T15:00:56.000Z",
-    "checkedAt": "2026-12-25T19:30:36.105Z"
+    "checkedAt": "2026-12-25T20:30:16.794Z"
   },
   "https://www.thecaliforniacourier.com/former-member-of-parliament-mher-sedrakyan-affiliates-agree-to-7-8-million-asset-confiscation-settlement/": {
     "attempts": 1,
