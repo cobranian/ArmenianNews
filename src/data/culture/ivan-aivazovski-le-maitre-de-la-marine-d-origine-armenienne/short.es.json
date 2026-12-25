@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Hovhannes Aivazián",
+      "title": "Unas 6000 obras",
+      "text": "Iván Aivazovski pintaba el mar de memoria en su taller y firmaba a veces en alfabeto armenio.",
+      "spoken": "Aivazovski pintó unas 6000 obras de memoria, sin pintar del natural.",
+      "big": true
+    },
+    {
+      "eyebrow": "Crimea · 1817",
+      "title": "La iglesia de San Sarkís",
+      "text": "Bautizado Hovhannes en esta iglesia de Feodosia, aprende solo el violín en una familia arruinada.",
+      "spoken": "Nacido en Feodosia en 1817, el joven Hovhannes aprende solo a tocar el violín.",
+      "big": false
+    },
+    {
+      "eyebrow": "Venecia · San Lazzaro",
+      "title": "Los mequitaristas",
+      "text": "En 1840, visita a su hermano Gabriel con los monjes mequitaristas y estudia allí manuscritos.",
+      "spoken": "En Venecia, visita a su hermano monje y estudia los manuscritos armenios.",
+      "big": false
+    },
+    {
+      "eyebrow": "San Petersburgo",
+      "title": "Pintor de la Marina",
+      "text": "En 1844, es pintor del Estado Mayor de la Marina Imperial, antes de recibir rango de almirante.",
+      "spoken": "Como pintor de la Marina Imperial, alcanzó un rango civil equivalente a almirante.",
+      "big": false
+    },
+    {
+      "eyebrow": "Cáucaso · 1868",
+      "title": "El monte Ararat",
+      "text": "Al visitar Armenia Oriental, se convierte en el primer artista armenio en pintar el Ararat.",
+      "spoken": "En 1868, es el primer pintor armenio en representar el monte Ararat.",
+      "big": false
+    },
+    {
+      "eyebrow": "Indignación moral",
+      "title": "Ante las masacres",
+      "text": "Conmocionado por las matanzas hamidianas de 1894 a 1896, arroja sus condecoraciones otomanas al mar.",
+      "spoken": "Conmocionado por las matanzas hamidianas, arroja al mar sus medallas otomanas.",
+      "big": false
+    },
+    {
+      "eyebrow": "Feodosia · 1900",
+      "title": "«Nacido mortal»",
+      "text": "Sepultado en San Sarkís, su sarcófago lleva en grabar: «Nacido mortal, dejó de sí un recuerdo inmortal».",
+      "spoken": "En su tumba, una frase en armenio clásico recuerda su memoria inmortal.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Iván Aivazovski",
+  "ytTitle": "Iván Aivazovski, el genio del mar que firmaba sus lienzos en armenio",
+  "ytLead": "Nacido Hovhannes Aivazián en Crimea, Iván Aivazovski fue uno de los más ilustres pintores marinos del siglo XIX. A lo largo de su prolífica carrera, mantuvo un lazo inquebrantable con sus raíces armenias.",
+  "ytQuestion": "¿Cuál es su lienzo favorito entre las marinas de este gran maestro? Compartan sus impresiones en los comentarios.",
+  "sourceHash": "32d70a046b99a6f78265fee6dab8f3ae7a5466c9f0746ee62453b9c101a7006f",
+  "model": "gemini-flash-latest"
+}
