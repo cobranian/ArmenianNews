@@ -1212,6 +1212,8 @@
     "lastCallAt": "2026-12-24T10:31:09.348Z"
   },
   "https://armenpress.am/es/article/1269157": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/es/article/1269157",
     "lang": "es",
     "source": "armenpress",
@@ -1219,10 +1221,13 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/w8NNCsoo27NXRcnkKMtgu4jKGfeSkNzsz1MdkTwE.webp",
     "rubric": "armenie",
     "date": "2026-12-24T11:28:00.000Z",
-    "checkedAt": "2026-12-24T11:53:26.106Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "55f38c19d820",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://armenpress.am/es/article/1269160": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/es/article/1269160",
     "lang": "es",
     "source": "armenpress",
@@ -1230,8 +1235,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/dDOptwKvGdCFI9mh66K5S1XJTxViFS9fqhoAw3wG.webp",
     "rubric": "armenie",
     "date": "2026-12-24T11:32:00.000Z",
-    "checkedAt": "2026-12-24T11:53:26.106Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "86b99db2cada",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://armenpress.am/es/article/1269165": {
     "attempts": 1,
@@ -2547,15 +2553,18 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1269185": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269185",
     "lang": "hy",
     "source": "armenpress",
     "title": "Հայաստանը ներգրավված է ԵԱՏՄ արդյունաբերական կոոպերացիայի հինգ նախագծերում. Գոհար Բարսեղյան",
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-24T11:28:00.000Z",
-    "checkedAt": "2026-12-24T11:53:26.106Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "8aa200b6a985",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://armenpress.am/hy/article/1269186": {
     "attempts": 1,
@@ -2586,15 +2595,18 @@
     "lastCallAt": "2026-12-24T11:53:26.106Z"
   },
   "https://armenpress.am/hy/article/1269188": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269188",
     "lang": "hy",
     "source": "armenpress",
     "title": "Ավելի քան 5 հազար ներկայացում և 50-ից ավելի մրցանակներ. Սոս Սարգսյանի անվան համազգային թատրոնը տոնում է 35-ամյակը",
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/fd2k0JcZXxf4wgv7XZmXkr11Uj495Da3NOOeTGQx.webp",
-    "rubric": "armenie",
+    "rubric": "culture",
     "date": "2026-12-24T11:45:00.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "b1a1eaf316d9",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://armenpress.am/hy/article/1269190": {
     "url": "https://armenpress.am/hy/article/1269190",
@@ -2619,6 +2631,8 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1269192": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269192",
     "lang": "hy",
     "source": "armenpress",
@@ -2626,19 +2640,23 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/mVpPm1gMwJsz0JhJmw9Jb0Wqj1i3O63MQKuJadgl.webp",
     "rubric": "monde",
     "date": "2026-12-24T12:07:00.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "4be2299668f3",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://armenpress.am/hy/article/1269193": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269193",
     "lang": "hy",
     "source": "armenpress",
     "title": "ԵԱՏՄ արդյունաբերական կոոպերացիայի ֆինանսական աջակցությունը նոր հնարավորություններ է բացում Հայաստանի ՓՄՁ-ների համար",
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/SU9Dz16mSsgBQ61j1wYF2OhiJcXDISS2FNtybK57.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-24T12:10:00.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "5b6fb9e81d40",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://armenpress.am/hy/article/1269194": {
     "url": "https://armenpress.am/hy/article/1269194",
@@ -3842,17 +3860,24 @@
     "lastCallAt": "2026-12-24T12:31:15.532Z"
   },
   "https://armenpress.am/ru/article/1269185": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/ru/article/1269185",
     "lang": "ru",
     "source": "armenpress",
     "title": "Армения участвует в пяти проектах промышленного сотрудничества ЕАЭС - Гоар Барсегян",
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-24T11:54:00.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "ff7566429e2d",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://armenpress.am/ru/article/1269191": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Турция начала процесс отказа от российских зенитно-ракетных комплексов С-400. Как сообщает ТАСС со ссылкой на Минобороны Турции, процедуры передачи систем и устранение препятствий для закупки истребителей F-35 могут вестись одновременно. Ранее министр обороны Яшар Гюлер заявил, что Анкара намерена заменить С-400 другими видами вооружения."
+    },
     "url": "https://armenpress.am/ru/article/1269191",
     "lang": "ru",
     "source": "armenpress",
@@ -3860,8 +3885,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/k9TCqMv7VJ9iOU7vNWzsn5LrvKjrryEpVe2CfMDI.webp",
     "rubric": "monde",
     "date": "2026-12-24T12:05:00.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "35dfbdbcbf9d",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://armenpress.am/ru/article/1269192": {
     "attempts": 1,
@@ -5219,6 +5245,8 @@
     "lastCallAt": "2026-12-24T12:31:15.532Z"
   },
   "https://hy.armradio.am/archives/779014": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779014",
     "lang": "hy",
     "source": "armradio",
@@ -5226,10 +5254,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/971499839_4661653277406337_3604105369048118302_n-768x512.jpg",
     "rubric": "monde",
     "date": "2026-12-24T11:54:32.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "ecabf0ce14fa",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://hy.armradio.am/archives/779018": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779018",
     "lang": "hy",
     "source": "armradio",
@@ -5237,10 +5268,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/938250675_1923096948857579_5210811397091763711_n-768x511.jpg",
     "rubric": "monde",
     "date": "2026-12-24T12:04:45.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "08e2e09650ff",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://hy.armradio.am/archives/779024": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779024",
     "lang": "hy",
     "source": "armradio",
@@ -5248,10 +5282,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/image1170x530cropped-768x348.jpg",
     "rubric": "monde",
     "date": "2026-12-24T12:18:29.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "c81dbe89fe20",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://hy.armradio.am/archives/779029": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779029",
     "lang": "hy",
     "source": "armradio",
@@ -5259,10 +5296,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/06/IMG_3666.jpeg",
     "rubric": "economie",
     "date": "2026-12-24T12:25:03.000Z",
-    "checkedAt": "2026-12-24T13:32:04.029Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "23408491f829",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://hy.armradio.am/archives/779031": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779031",
     "lang": "hy",
     "source": "armradio",
@@ -5270,8 +5310,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/kassovyj-chek-v-smartfone-768x427.jpg",
     "rubric": "economie",
     "date": "2026-12-24T12:29:05.000Z",
-    "checkedAt": "2026-12-24T13:32:04.029Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "cf47dc0b90ce",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://hy.armradio.am/archives/779035": {
     "url": "https://hy.armradio.am/archives/779035",
@@ -5642,6 +5683,10 @@
     "stub": true
   },
   "https://med.news.am/en/news/43454": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A varied diet rich in phytosterols from nuts, seeds, and vegetable oils may lower the risk of cardiovascular disease by up to 33%, according to a study analyzing data from over 113,000 people published in Food & Function. Researchers examined 113,476 participants without existing cardiovascular disease over 9.7 years, during which 10,062 cases were recorded. People with the highest phytosterol intake had a 13% lower risk of cardiovascular disease than those with the lowest intake, with the strongest association seen in those consuming phytosterols from a variety of foods."
+    },
     "url": "https://med.news.am/en/news/43454",
     "lang": "en",
     "source": "newsam",
@@ -5649,8 +5694,9 @@
     "image": "https://med.news.am/storage/media/26/12/24/AHGi1XkelXJquZPs.webp",
     "rubric": "societe",
     "date": "2026-12-24T12:28:00.000Z",
-    "checkedAt": "2026-12-24T16:31:36.510Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "513a92501b4e",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://med.news.am/en/news/43456": {
     "attempts": 1,
@@ -5732,6 +5778,8 @@
     "stub": true
   },
   "https://med.news.am/hy/news/43454": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://med.news.am/hy/news/43454",
     "lang": "hy",
     "source": "newsam",
@@ -5739,8 +5787,9 @@
     "image": "https://med.news.am/storage/media/26/12/24/AHGi1XkelXJquZPs.webp",
     "rubric": "societe",
     "date": "2026-12-24T12:28:00.000Z",
-    "checkedAt": "2026-12-24T14:32:03.115Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "c428a0e89f04",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://med.news.am/hy/news/43456": {
     "attempts": 1,
@@ -6103,6 +6152,8 @@
     "stub": true
   },
   "https://news.am/en/news/1083361": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/en/news/1083361",
     "lang": "en",
     "source": "newsam",
@@ -6110,10 +6161,13 @@
     "image": "https://news.am/storage/media/26/12/24/NG6u9C77oPE3bhcs.webp",
     "rubric": "politique",
     "date": "2026-12-24T10:50:00.000Z",
-    "checkedAt": "2026-12-24T13:32:04.029Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "4476071605d5",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://news.am/en/news/1083377": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/en/news/1083377",
     "lang": "en",
     "source": "newsam",
@@ -6121,10 +6175,13 @@
     "image": "https://news.am/storage/media/26/12/24/b11qBGrIyQ9iJeff.webp",
     "rubric": "politique",
     "date": "2026-12-24T11:15:00.000Z",
-    "checkedAt": "2026-12-24T13:32:04.029Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "b18d02cc8482",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://news.am/en/news/1083389": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/en/news/1083389",
     "lang": "en",
     "source": "newsam",
@@ -6132,10 +6189,15 @@
     "image": "https://news.am/storage/media/26/10/30/QrNNRdPbpp3ugSM8.webp",
     "rubric": "politique",
     "date": "2026-12-24T11:58:00.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "2e3365751537",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://news.am/en/news/1083392": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Azerbaijani Foreign Minister Jeyhun Bayramov stated that work to subject Armenia to international legal accountability for harm caused to Azerbaijan continues within international judicial and arbitration proceedings. He added that appropriate legal mechanisms are being used to protect Azerbaijan's rights and interests at the international level."
+    },
     "url": "https://news.am/en/news/1083392",
     "lang": "en",
     "source": "newsam",
@@ -6143,10 +6205,15 @@
     "image": "https://news.am/storage/media/26/10/26/2nxwq8CkzgsbGdPd.webp",
     "rubric": "politique",
     "date": "2026-12-24T12:05:00.000Z",
-    "checkedAt": "2026-12-24T13:32:04.029Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "3a19c2ed61ea",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://news.am/en/news/1083395": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Azerbaijani Foreign Minister Jeyhun Bayramov announced that Armenian Foreign Minister Ararat Mirzoyan will be invited to a '3+3' format meeting in Baku in early 2027. Bayramov stated the next meeting could be held in Armenia and did not rule out bilateral talks in other cities. He reiterated that Azerbaijan's main condition is for Armenia to remove the reference to the Declaration of Independence from its constitution."
+    },
     "url": "https://news.am/en/news/1083395",
     "lang": "en",
     "source": "newsam",
@@ -6154,10 +6221,15 @@
     "image": "https://news.am/storage/media/26/09/25/6OpRa24fTEy0iDCY.webp",
     "rubric": "politique",
     "date": "2026-12-24T12:10:00.000Z",
-    "checkedAt": "2026-12-24T14:32:03.115Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "8ee2eb4bcc1d",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://news.am/en/news/1083400": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia and Azerbaijan will soon begin border delimitation for the TRIPP project. Azerbaijani Foreign Minister Jeyhun Bayramov announced the work will proceed from north to south, starting at the tripoint with Georgia and ending at the border with Iran. The parties will decide connection points for transport routes during the process."
+    },
     "url": "https://news.am/en/news/1083400",
     "lang": "en",
     "source": "newsam",
@@ -6165,8 +6237,9 @@
     "image": "https://news.am/storage/media/26/08/28/SVhvwAAc1Ye1n9dG.webp",
     "rubric": "politique",
     "date": "2026-12-24T12:15:00.000Z",
-    "checkedAt": "2026-12-24T14:32:03.115Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "ef3b8b3c66ed",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://news.am/en/news/1083408": {
     "attempts": 0,
@@ -7293,6 +7366,8 @@
     "lastCallAt": "2026-12-24T11:34:27.734Z"
   },
   "https://news.am/hy/news/1083374": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/hy/news/1083374",
     "lang": "hy",
     "source": "newsam",
@@ -7300,8 +7375,9 @@
     "image": "https://news.am/storage/media/26/12/24/5oK7Ei15RVcUaZdO.webp",
     "rubric": "economie",
     "date": "2026-12-24T11:11:30.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "f628faf87765",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://news.am/hy/news/1083377": {
     "attempts": 1,
@@ -9804,6 +9880,10 @@
     "lastCallAt": "2026-12-24T10:31:09.348Z"
   },
   "https://ru.armradio.am/2026/12/24/%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d1%80%d0%b5%d1%84%d0%b5%d1%80%d0%b5%d0%bd%d0%b4%d1%83%d0%bc%d1%8b-%d0%bf%d0%be-%d0%ba%d0%be%d0%bd%d1%81%d1%82%d0%b8%d1%82%d1%83%d1%86%d0%b8%d0%b8-%d0%b8-2/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Премьер-министр Армении Никол Пашинян заявил 24 декабря, что осенью 2027 года пройдут референдумы по принятию новой Конституции и вступлению в Европейский союз. Для проведения голосования по проекту Конституции требуется 6 дополнительных голосов в парламенте, которых правящая партия «Гражданский договор» не имеет, так как оппозиция не намерена их предоставлять. Ранее Пашинян сообщал, что референдум в 2027 году будет касаться выбора между Евразийским экономическим союзом и Европейским союзом."
+    },
     "url": "https://ru.armradio.am/2026/12/24/%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d1%80%d0%b5%d1%84%d0%b5%d1%80%d0%b5%d0%bd%d0%b4%d1%83%d0%bc%d1%8b-%d0%bf%d0%be-%d0%ba%d0%be%d0%bd%d1%81%d1%82%d0%b8%d1%82%d1%83%d1%86%d0%b8%d0%b8-%d0%b8-2/",
     "lang": "ru",
     "source": "armradio",
@@ -9811,8 +9891,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2025/08/GSH5XljJDUfAkJGsuRayCw-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-24T12:23:02.000Z",
-    "checkedAt": "2026-12-24T13:32:04.029Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "f9f63ce7a1dd",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://ru.armradio.am/2026/12/24/%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d1%83-%d0%bc%d0%b5%d0%bd%d1%8f-%d0%bd%d0%b5%d1%82-%d0%bf%d1%80%d0%b8%d0%b2%d1%8b%d1%87%d0%ba%d0%b8-%d0%b7%d0%b0%d0%ba%d0%bb%d1%8e%d1%87%d0%b0%d1%82/": {
     "attempts": 1,
@@ -10030,6 +10111,10 @@
     "lastCallAt": "2026-12-25T01:31:06.893Z"
   },
   "https://soyarmenio.com/pashinyan-referendos-otono-2027/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El primer ministro Nikol Pashinyan anunció que Armenia celebrará dos referendos en otoño de 2027 para decidir la adopción de una nueva Constitución y la adhesión a la Unión Europea. El Gobierno ya publicó el borrador constitucional y lo sometió a debate público, aunque el partido oficial carece de los escaños necesarios en el Parlamento para convocar la consulta. Pashinyan señaló que Armenia deberá mantener conversaciones con las instituciones europeas antes de la votación para exponer su postura ante la ciudadanía."
+    },
     "url": "https://soyarmenio.com/pashinyan-referendos-otono-2027/",
     "lang": "es",
     "source": "soyarmenio",
@@ -10037,8 +10122,9 @@
     "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-referendos-otono-767x511.jpg",
     "rubric": "politique",
     "date": "2026-12-24T11:58:04.000Z",
-    "checkedAt": "2026-12-24T12:31:15.532Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "d5ea5a48b439",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://soyarmenio.com/patriarca-kirill-condecora-ilham-aliyev-moscu/": {
     "attempts": 1,
@@ -10427,6 +10513,8 @@
     "lastCallAt": "2026-12-24T09:34:37.201Z"
   },
   "https://sport.news.am/eng/news/171112/": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://sport.news.am/eng/news/171112/",
     "lang": "en",
     "source": "newsam",
@@ -10434,8 +10522,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171112.jpg",
     "rubric": "sports",
     "date": "2026-12-24T10:43:00.000Z",
-    "checkedAt": "2026-12-24T14:32:03.115Z",
-    "stub": true
+    "checkedAt": "2026-12-25T04:33:34.503Z",
+    "hash": "355c587b6b9c",
+    "lastCallAt": "2026-12-25T04:33:34.503Z"
   },
   "https://sport.news.am/eng/news/171117/": {
     "attempts": 0,
