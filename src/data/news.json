@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:23:54.965Z",
+  "generatedAt": "2026-12-25T18:35:06.334Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -3153,6 +3153,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Le Premier ministre arménien Nikol Pachinian s’exprime sur l’adhésion à l’UE",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-nikol-pachinian-sexprime-sur-ladhesion-a-lue/",
+          "date": "2026-12-25T18:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-pachinian-adhesion-ue-ueea.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Pachinian consolide ses plans pour un référendum sur l’UE en 2027 après une réunion de l’UEE",
           "url": "https://armenieinfo.tv/pachinian-consolide-ses-plans-pour-un-referendum-sur-lue-en-2027-apres-une-reunion-de-luee/",
           "date": "2026-12-25T17:30:00.000Z",
@@ -3214,13 +3221,6 @@
           "date": "2026-12-23T06:00:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visual-lisnard-citation-source.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "Ce jour dans l’histoire — Création de l’ordre arménien de la Gloire",
-          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-22/",
-          "date": "2026-12-22T19:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/hebdo-histoire-2026-12-22.png",
-          "rubric": "armenie"
         }
       ]
     }
@@ -4185,6 +4185,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Աթլետիկայի ֆեդերացիան կաջակցի Արայիկ Հարությունյանի թեկնածությանը ՀԱՕԿ նախագահի պաշտոնում",
+            "url": "https://armenpress.am/hy/article/1269342",
+            "date": "2026-12-25T18:30:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/25/AIqiw1NNAHpRdpKNG9EdFsBWoOOoIsArLX1K3Abr.webp"
+          },
+          {
             "title": "Գեղարքունիքի մարզի «Արմաթ» ճարտարագիտական աշխատանոցները 2026 թվականն ամփոփում են նկատելի ձեռքբերումներով",
             "url": "https://armenpress.am/hy/article/1269334",
             "date": "2026-12-25T17:58:00.000Z",
@@ -4237,12 +4243,6 @@
             "url": "https://armenpress.am/hy/article/1269332",
             "date": "2026-12-25T15:46:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/25/Y8OxFs8HmYjDhmBo2kNctmku4SQKKqQgMFt48NYf.webp"
-          },
-          {
-            "title": "Հայաստան ՀՀ քաղաքացիների ժամանումների թիվը շուրջ 45 հազարով գերազանցել է մեկնումների թիվը. Փաշինյան",
-            "url": "https://armenpress.am/hy/article/1269331",
-            "date": "2026-12-25T15:30:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/25/lxsEGJjpTKdvNv8VqqlQmduZzifyxzAccwRcQIbQ.webp"
           }
         ]
       },
@@ -4445,6 +4445,12 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "Աթլետիկայի ֆեդերացիան կաջակցի Արայիկ Հարությունյանի թեկնածությանը ՀԱՕԿ նախագահի պաշտոնում",
+            "url": "https://armenpress.am/hy/article/1269342",
+            "date": "2026-12-25T18:30:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/25/AIqiw1NNAHpRdpKNG9EdFsBWoOOoIsArLX1K3Abr.webp"
+          },
+          {
             "title": "Սամբոյի ֆեդերացիան աջակցություն է հայտնել Արայիկ Հարությունյանի թեկնածությանը ՀԱՕԿ նախագահի պաշտոնում",
             "url": "https://armenpress.am/hy/article/1269263",
             "date": "2026-12-25T07:50:00.000Z",
@@ -4497,12 +4503,6 @@
             "url": "https://armenpress.am/hy/article/1269051",
             "date": "2026-12-23T10:12:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/23/uR8PWW7CCFvfaIQaclnDsAxj5WwvmOBuBcM3dFke.webp"
-          },
-          {
-            "title": "Հայտնի է սպորտի ոլորտում «Հանդիսատեսի համակրանք» անվանակարգի հաղթողը",
-            "url": "https://armenpress.am/hy/article/1269024",
-            "date": "2026-12-23T06:53:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/23/x94VkXNXyIslnZCF8kL9RABZhcPX7Id5yvAiWyqK.webp"
           }
         ]
       },
@@ -10588,6 +10588,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "The best transfers in the English Premier League have been revealed",
+            "url": "https://sport.news.am/eng/news/171136/",
+            "date": "2026-12-25T18:34:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171136.jpg"
+          },
+          {
             "title": "The world's most expensive footballers",
             "url": "https://sport.news.am/eng/news/171131/",
             "date": "2026-12-25T14:18:00.000Z",
@@ -10640,12 +10646,6 @@
             "url": "https://sport.news.am/eng/news/171107/",
             "date": "2026-12-24T07:03:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171107.jpg"
-          },
-          {
-            "title": "NBA: Game results, highlights of the day",
-            "url": "https://sport.news.am/eng/news/171105/",
-            "date": "2026-12-24T06:27:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171105.jpg"
           }
         ]
       },
@@ -11912,6 +11912,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Стали известны лучшие трансферы английской Премьер-лиги",
+            "url": "https://sport.news.am/rus/news/171136/",
+            "date": "2026-12-25T18:34:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171136.jpg"
+          },
+          {
             "title": "Винисиус сменил имидж",
             "url": "https://sport.news.am/rus/news/171132/",
             "date": "2026-12-25T15:20:00.000Z",
@@ -11964,12 +11970,6 @@
             "url": "https://sport.news.am/rus/news/171099/",
             "date": "2026-12-23T17:56:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171099.jpg"
-          },
-          {
-            "title": "NBA: Результаты и лучшие эпизоды дня (видео)",
-            "url": "https://sport.news.am/rus/news/171091/",
-            "date": "2026-12-23T10:05:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171091.jpg"
           }
         ]
       },
