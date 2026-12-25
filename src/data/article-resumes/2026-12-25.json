@@ -5084,6 +5084,22 @@
     "hash": "3c3b408ff49b",
     "lastCallAt": "2026-12-25T17:31:39.460Z"
   },
+  "https://med.news.am/en/news/43467": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The United States could approve its first psychedelic drug next year, with an FDA decision expected by early July 2027. British company Compass Pathways said the FDA set this deadline to complete its review of a psilocybin-based treatment for treatment-resistant depression. A standard six-month priority review period applies to the drug developed from the naturally occurring psychedelic compound found in certain mushrooms."
+    },
+    "url": "https://med.news.am/en/news/43467",
+    "lang": "en",
+    "source": "newsam",
+    "title": "US to review application for first psychedelic drug to treat depression in 2027",
+    "image": "https://med.news.am/storage/media/26/12/25/9vdSmLHbCqSM5U1r.webp",
+    "rubric": "societe",
+    "date": "2026-12-25T20:30:00.000Z",
+    "checkedAt": "2026-12-25T20:50:42.655Z",
+    "hash": "20cc26434dd5",
+    "lastCallAt": "2026-12-25T20:50:42.655Z"
+  },
   "https://med.news.am/hy/news/43458": {
     "attempts": 1,
     "resumes": {
@@ -5194,6 +5210,20 @@
     "hash": "98f83f0032a9",
     "lastCallAt": "2026-12-25T18:40:32.198Z"
   },
+  "https://med.news.am/hy/news/43467": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43467",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "2027 թվականին ԱՄՆ-ում կքննարկեն դեպրեսիայի բուժման համար նախատեսված առաջին փսիխոդելիկ դեղամիջոցի գրանցման հայտը",
+    "image": "https://med.news.am/storage/media/26/12/25/9vdSmLHbCqSM5U1r.webp",
+    "rubric": "societe",
+    "date": "2026-12-25T20:30:00.000Z",
+    "checkedAt": "2026-12-25T20:50:42.655Z",
+    "hash": "86d18c7c58c9",
+    "lastCallAt": "2026-12-25T20:50:42.655Z"
+  },
   "https://med.news.am/ru/news/43458": {
     "attempts": 1,
     "resumes": {
@@ -5301,6 +5331,22 @@
     "checkedAt": "2026-12-25T17:31:39.460Z",
     "hash": "4b6e587c0d2a",
     "lastCallAt": "2026-12-25T17:31:39.460Z"
+  },
+  "https://med.news.am/ru/news/43467": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В 2027 году Управление по санитарному надзору FDA рассмотрит заявку на регистрацию первого психоделического препарата от депрессии. Британская компания Compass Pathways сообщила, что решение ожидается к началу июля. Препарат на основе псилоцибина разрабатывается для лечения лекарственно-резистентной депрессии."
+    },
+    "url": "https://med.news.am/ru/news/43467",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В 2027 году в США рассмотрят заявку на регистрацию первого психоделического препарата от депрессии",
+    "image": "https://med.news.am/storage/media/26/12/25/9vdSmLHbCqSM5U1r.webp",
+    "rubric": "societe",
+    "date": "2026-12-25T20:30:00.000Z",
+    "checkedAt": "2026-12-25T20:50:42.655Z",
+    "hash": "634c1849f872",
+    "lastCallAt": "2026-12-25T20:50:42.655Z"
   },
   "https://news.am/en/news/1083433": {
     "attempts": 1,
@@ -6613,8 +6659,10 @@
     "stub": true
   },
   "https://news.am/hy/news/1083634": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Եվրոպայում Սուրբծննդյան տոնական մթերքների գները այս տարի տարբեր կերպ են փոխվել։ ԵՄ-ում թռչնամսի գները 1 տոկոսից էլ պակաս են, իսկ 27 երկրից 11-ում են աճել, 15-ում՝ նվազել։ Տավարի մսի գները 3 տոկոսով աճել են, իսկ ձկան գները 5 տոկոսով, որը դիտարկված տասը ապրանքախմբերում ամենամեծ աճն է։ Կարագի գները 13 տոկոսով նվազել են, իսկ շոկոլադի գները գրեթե չեն փոխվել։"
+    },
     "url": "https://news.am/hy/news/1083634",
     "lang": "hy",
     "source": "newsam",
@@ -6622,9 +6670,9 @@
     "image": "https://news.am/storage/media/26/12/25/P54esw0y735YAV5r.webp",
     "rubric": "economie",
     "date": "2026-12-25T20:27:00.000Z",
-    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "checkedAt": "2026-12-25T20:50:42.655Z",
     "hash": "5a676c79417c",
-    "lastCallAt": "2026-12-25T20:30:16.794Z"
+    "lastCallAt": "2026-12-25T20:50:42.655Z"
   },
   "https://news.am/hy/news/1083635": {
     "url": "https://news.am/hy/news/1083635",
@@ -6989,7 +7037,7 @@
     "lastCallAt": "2026-12-25T20:30:16.794Z"
   },
   "https://news.am/hy/news/1083679": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083679",
     "lang": "hy",
@@ -6998,9 +7046,9 @@
     "image": "https://news.am/storage/media/26/12/10/5M00EVuFV91FDsBd.webp",
     "rubric": "politique",
     "date": "2026-12-25T20:08:05.000Z",
-    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "checkedAt": "2026-12-25T20:50:42.655Z",
     "hash": "0ca4128fd3b1",
-    "lastCallAt": "2026-12-25T20:30:16.794Z"
+    "lastCallAt": "2026-12-25T20:50:42.655Z"
   },
   "https://news.am/ru/news/1083373": {
     "attempts": 1,
@@ -8731,7 +8779,7 @@
     "stub": true
   },
   "https://sport.news.am/arm/news/171137/": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171137/",
     "lang": "hy",
@@ -8740,9 +8788,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171137.jpg",
     "rubric": "sports",
     "date": "2026-12-25T19:15:00.000Z",
-    "checkedAt": "2026-12-25T20:30:16.794Z",
+    "checkedAt": "2026-12-25T20:50:42.655Z",
     "hash": "06fcd485c829",
-    "lastCallAt": "2026-12-25T20:30:16.794Z"
+    "lastCallAt": "2026-12-25T20:50:42.655Z"
   },
   "https://sport.news.am/eng/news/171124/": {
     "attempts": 0,
@@ -8930,7 +8978,7 @@
     "lastCallAt": "2026-12-25T02:31:48.038Z"
   },
   "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/": {
-    "attempts": 9,
+    "attempts": 10,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/",
     "lang": "fr",
@@ -8939,7 +8987,7 @@
     "image": null,
     "rubric": "opinion",
     "date": "2026-12-25T15:00:56.000Z",
-    "checkedAt": "2026-12-25T20:30:16.794Z"
+    "checkedAt": "2026-12-25T20:50:42.655Z"
   },
   "https://www.thecaliforniacourier.com/former-member-of-parliament-mher-sedrakyan-affiliates-agree-to-7-8-million-asset-confiscation-settlement/": {
     "attempts": 1,
