@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-25",
+  "lang": "en",
+  "generatedAt": "2026-12-25T03:30:10.281Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Daily overview of Armenian and international news, focusing on political developments, diplomatic appointments, and economic updates.",
+  "topics": [
+    {
+      "title": "Armenian FM to visit Georgia",
+      "text": "The Armenian Foreign Minister is scheduled to pay an official visit to Georgia, reflecting ongoing regional diplomatic engagements.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/armenian-fm-to-pay-official-visit-to-georgia/",
+          "title": "Armenian FM to pay official visit to Georgia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269239",
+          "title": "Armenian foreign minister to pay official visit to Georgia"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/24/questions-over-state-responsibility-follow-kocharyans-hospitalization/",
+          "title": "Questions over state responsibility follow Kocharyan’s hospitalization"
+        }
+      ]
+    },
+    {
+      "title": "Diplomatic appointments to key posts",
+      "text": "Several Armenian officials have been appointed as ambassadors to various countries including Greece, Spain, Argentina, and the Netherlands, alongside a new mission head to NATO.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269217",
+          "title": "Karine Sujayan appointed Armenia’s ambassador to Greece"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/karine-sujayan-to-serve-as-armenias-ambassador-to-greece/",
+          "title": "Karine Sujayan to serve as Armenia’s Ambassador to Greece"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269220",
+          "title": "Arman Israelian appointed Armenia’s ambassador to the Netherlands"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/armenia-appoints-anahit-harutyunyan-as-ambassador-to-spain/",
+          "title": "Armenia appoints Anahit Harutyunyan as Ambassador to Spain"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/hovhannes-virabyan-appointed-armenias-ambassador-to-israel/",
+          "title": "Hovhannes Virabyan appointed Armenia’s Ambassador to Israel"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/armenia-appoints-arman-israelyan-as-ambassador-to-the-netherlands/",
+          "title": "Armenia appoints Arman Israelyan as Ambassador to the Netherlands"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/armenia-appoints-arman-hovhannisyan-as-head-of-mission-to-nato/",
+          "title": "Armenia appoints Arman Hovhannisyan as Head of Mission to NATO"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/tigran-mkrtchyan-appointed-armenias-%d0%b0mbassador-to-argentina/",
+          "title": "Tigran Mkrtchyan appointed Armenia’s Аmbassador to Argentina"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083435",
+          "title": "Hovhannes Virabyan appointed Armenia's Ambassador to Israel"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/armenia-azerbaijan-agree-to-hold-next-two-33-ministerial-meetings-in-baku-and-yerevan/",
+          "title": "Armenia, Azerbaijan agree to hold next two 3+3 ministerial meetings in Baku and Yerevan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269213",
+          "title": "Hovhannes Virabyan appointed Armenia’s ambassador to Israel"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083429",
+          "title": "Tigran Mkrtchyan appointed Armenia Ambassador to Argentina"
+        }
+      ]
+    },
+    {
+      "title": "Armenia-Azerbaijan border and cooperation",
+      "text": "Discussions continue regarding border delimitation, the '3+3' format, and trade cooperation, with officials from both sides engaging in diplomatic exchanges.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/armenia-azerbaijan-agree-to-hold-next-two-33-ministerial-meetings-in-baku-and-yerevan/",
+          "title": "Armenia, Azerbaijan agree to hold next two 3+3 ministerial meetings in Baku and Yerevan"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083408",
+          "title": "Azerbaijani FM: Enclave, exclave issues should be resolved within Armenia-Azerbaijan border delimitation framework"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269195",
+          "title": "New EAEU mechanism could boost Armenia's agro-industrial cooperation, says EEC official"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083400",
+          "title": "Armenia and Azerbaijan to soon begin border delimitation necessary for TRIPP project, Azerbaijan MFA chief says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083395",
+          "title": "Azerbaijan FM announces possible visit to Yerevan, reiterates their demand on Armenia's constitution"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083392",
+          "title": "Azerbaijan continued to “hold Armenia accountable,” FM says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083389",
+          "title": "Azerbaijani FM: \"3+3\" format’s next meeting will be held in Azerbaijan, Armenia FM may come to Baku"
+        }
+      ]
+    },
+    {
+      "title": "Economic updates and trade",
+      "text": "Reports on exchange rates, precious metal prices, EAEU cooperation, new procurement rules, and Armenia's economic prospects including sanctions and export policies.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269205",
+          "title": "Central Bank of Armenia: exchange rates and prices of precious metals - 24-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269204",
+          "title": "Asian Stocks up - 24-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269202",
+          "title": "Azerbaijani FM comments on expansion of trade with Armenia"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083409",
+          "title": "Azerbaijan announces it buys aluminum products from, supplies construction materials to, Armenia"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/azerbaijan-imports-100000-worth-of-aluminum-foil-from-armenia-minister/",
+          "title": "Azerbaijan imports $100,000 worth of aluminum foil from Armenia – Minister"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083408",
+          "title": "Azerbaijani FM: Enclave, exclave issues should be resolved within Armenia-Azerbaijan border delimitation framework"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269195",
+          "title": "New EAEU mechanism could boost Armenia's agro-industrial cooperation, says EEC official"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269185",
+          "title": "Armenia expands participation in EAEU industrial cooperation projects"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269182",
+          "title": "Armenia introduces new public procurement rules featuring AI"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/three-armenian-nationals-arrested-for-illegally-crossing-border-to-smuggle-e-cigarettes-into-turkey/",
+          "title": "Three Armenian nationals arrested for illegally crossing border to smuggle e-cigarettes into Turkey"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083377",
+          "title": "Armenia's Pashinyan on apology of Belarus' Lukashenko: Armenian people must decide"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083352",
+          "title": "Armenia membership in Eurasian Economic Union is as necessary for the union as it is for the country itself, premier says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083339",
+          "title": "PM Pashinyan: Armenia held talks with Russia on liquefied gas"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269154",
+          "title": "Armenia working to secure alternative LPG supplies"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083327",
+          "title": "Armenia extends temporary ban on grain exports outside Eurasian Economic Union"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083315",
+          "title": "Armenia economy minister on prospects for lifting Russian sanctions: There is a political decision"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083311",
+          "title": "Armenia allocates additional funds to assist exporters"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083302",
+          "title": "Armenia extends validity periods of agreements on Iran border checkpoint"
+        }
+      ]
+    },
+    {
+      "title": "Sports developments",
+      "text": "Updates on Armenian athletes and sports federations, including endorsements for political candidacies and weightlifting achievements.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/171117/",
+          "title": "Anahit Aroyan - IBO World Champion"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/171112/",
+          "title": "The Guardian: The Top 10 Footballers of the Year"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269144",
+          "title": "Water Polo Federation endorses Arayik Harutyunyan’s candidacy for ARMNOC president"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/171107/",
+          "title": "Armenia's best Weightlifters of 2026"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269121",
+          "title": "Tsarukyan comments on recent developments at Armenian National Olympic Committee"
+        }
+      ]
+    },
+    {
+      "title": "Society and culture",
+      "text": "News on community events, health research, social policies, and cultural heritage preservation.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/crescenta-valley-armenian-youth-center-donates-hundreds-of-gifts-at-holiday-toy-drive/",
+          "title": "Crescenta Valley Armenian Youth Center Donates Hundreds of Gifts at Holiday Toy Drive"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43457",
+          "title": "Researchers identify a vulnerability linked to metastatic growth in aggressive breast cancer"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43456",
+          "title": "JIM: SGLT2 diabetes drugs may cause tightening of the foreskin"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/24/iclaw-report-to-u-n-highlights-artsakhs-heritage-and-endangered-biodiversity/",
+          "title": "ICLaw report to U.N. highlights Artsakh’s heritage and endangered biodiversity"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43454",
+          "title": "F&F: Phytosterols from nuts and seeds lower the risk of heart disease"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/grotto-believed-to-be-birthplace-of-jesus-gets-first-makeover-for-600-years/",
+          "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/armenias-un-envoy-receives-u-s-army-war-college-delegation/",
+          "title": "Armenia’s UN envoy receives U.S. Army War College delegation"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43453",
+          "title": "PNAS: Spinal cord stimulation partially restores movement in people with severe paralysis"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083334",
+          "title": "Assistance to families of civilians missing due to Karabakh war in 2020 to be terminated in Armenia"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43452",
+          "title": "Food & Function: OPP-1 polysaccharide in mandarins may reduce gut inflammation"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/final-and-biggest-supermoon-of-2026-brightens-night-sky-around-the-world/",
+          "title": "Final and biggest supermoon of 2026 brightens night sky around the world"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43451",
+          "title": "Ten proteins found in blood could reveal lung disease risk long before symptoms appear"
+        }
+      ]
+    },
+    {
+      "title": "World news",
+      "text": "International events including Middle East developments, European affairs, and global health updates.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269238",
+          "title": "Iran ready to resolve differences with Europe, Pezeshkian says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083361",
+          "title": "Russia deputy FM meets with new Armenian ambassador, presents Moscow’s position on Yerevan’s European aspirations"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269172",
+          "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/24/iala-announces-2026-grant-recipients/",
+          "title": "IALA announces 2026 grant recipients"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/schumachers-bugatti-car-could-fetch-8-5-million-at-auction/",
+          "title": "Schumacher’s Bugatti car could fetch $8.5 million at auction"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269120",
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/24/two-day-christmas-ceasefire-between-ukraine-and-russia-appears-to-hold/",
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold"
+        }
+      ]
+    }
+  ]
+}
