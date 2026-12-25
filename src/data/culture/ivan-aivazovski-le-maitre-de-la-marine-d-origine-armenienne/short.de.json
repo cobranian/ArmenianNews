@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Hovhannes Aiwasjan",
+      "title": "Rund 6000 Werke",
+      "text": "Iwan Aiwasowski malte das Meer im Atelier aus dem Gedächtnis und signierte teils auf Armenisch.",
+      "spoken": "Aiwasowski malte rund 6000 Werke aus dem Gedächtnis, nie direkt vor dem Motiv.",
+      "big": true
+    },
+    {
+      "eyebrow": "Krim · 1817",
+      "title": "Die Surb-Sarkis-Kirche",
+      "text": "In dieser Kirche in Feodossija auf Hovhannes getauft, lernt er in Armut selbst das Geigenspiel.",
+      "spoken": "1817 in Feodossija geboren, bringt sich der junge Hovhannes selbst das Geigenspiel bei.",
+      "big": false
+    },
+    {
+      "eyebrow": "Venedig · San Lazzaro",
+      "title": "Die Mechitharisten",
+      "text": "1840 besucht er seinen Bruder Gabriel bei den Mechitharisten und studiert alte Handschriften.",
+      "spoken": "In Venedig besucht er seinen Bruder und entdeckt die Kunst armenischer Handschriften.",
+      "big": false
+    },
+    {
+      "eyebrow": "Sankt Petersburg",
+      "title": "Maler der Marine",
+      "text": "1844 wird er Maler des Marinestabs und erhält später einen Rang, der dem eines Admirals entsprach.",
+      "spoken": "Als Marinemaler ernannt, erreicht er später einen Rang, der dem eines Admirals glich.",
+      "big": false
+    },
+    {
+      "eyebrow": "Kaukasus · 1868",
+      "title": "Der Berg Ararat",
+      "text": "Bei einer Reise nach Ostarmenien wird er der erste armenische Maler, der den Ararat darstellt.",
+      "spoken": "1868 malt er als erster armenischer Künstler den biblischen Berg Ararat.",
+      "big": false
+    },
+    {
+      "eyebrow": "Moralische Empörung",
+      "title": "Gegen die Massaker",
+      "text": "Erschüttert über die Massaker von 1894 bis 1896 wirft er seine osmanischen Orden ins Meer.",
+      "spoken": "Erschüttert über die Hamidischen Massaker wirft er seine osmanischen Orden ins Meer.",
+      "big": false
+    },
+    {
+      "eyebrow": "Feodossija · 1900",
+      "title": "«Sterblich geboren»",
+      "text": "Bei Surb Sarkis beigesetzt, trägt sein Grab auf Grabar: «Sterblich geboren, unsterblich in Erinnerung».",
+      "spoken": "Auf seinem Grab erinnert eine Inschrift auf klassischem Armenisch an sein Wirken.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Iwan Aiwasowski",
+  "ytTitle": "Iwan Aiwasowski: Der Meister des Meeres und seine armenischen Wurzeln",
+  "ytLead": "Als Hovhannes Aiwasjan auf der Krim geboren, wurde Iwan Aiwasowski zu einem der berühmtesten Marinemaler des 19. Jahrhunderts. Seinen armenischen Wurzeln blieb er zeitlebens tief verbunden.",
+  "ytQuestion": "Welches Meeresbild dieses grossen Meisters berührt Sie am meisten? Teilen Sie Ihre Gedanken in den Kommentaren!",
+  "sourceHash": "32d70a046b99a6f78265fee6dab8f3ae7a5466c9f0746ee62453b9c101a7006f",
+  "model": "gemini-flash-latest"
+}

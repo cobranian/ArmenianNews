@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Hovhannes Aivazian",
+      "title": "Some 6,000 works",
+      "text": "Ivan Aivazovsky painted the sea from memory in the studio and sometimes signed in the Armenian alphabet.",
+      "spoken": "Aivazovsky painted some 6,000 works from memory without painting from nature.",
+      "big": true
+    },
+    {
+      "eyebrow": "Crimea · 1817",
+      "title": "Church of Saint Sarkis",
+      "text": "Baptized Hovhannes in this Feodosia church, he taught himself the violin in a ruined family.",
+      "spoken": "Born in Feodosia in 1817, young Hovhannes first taught himself the violin.",
+      "big": false
+    },
+    {
+      "eyebrow": "Venice · San Lazzaro",
+      "title": "The Mekhitarists",
+      "text": "In 1840, he visited his brother Gabriel among the Mekhitarists and studied manuscripts there.",
+      "spoken": "In Venice, he reunited with his monk brother and studied Armenian manuscripts.",
+      "big": false
+    },
+    {
+      "eyebrow": "Saint Petersburg",
+      "title": "Painter of the Navy",
+      "text": "In 1844, he became painter to the Imperial Navy's Main Naval Staff, later ranking as an admiral.",
+      "spoken": "Named painter to the Imperial Navy, he reached a civil rank equal to admiral.",
+      "big": false
+    },
+    {
+      "eyebrow": "Caucasus · 1868",
+      "title": "Mount Ararat",
+      "text": "Visiting Eastern Armenia, he became the first Armenian artist to depict Mount Ararat.",
+      "spoken": "In 1868, he became the first Armenian artist to depict Mount Ararat.",
+      "big": false
+    },
+    {
+      "eyebrow": "Moral outrage",
+      "title": "Facing the massacres",
+      "text": "Deeply shaken by the Hamidian massacres of 1894 to 1896, he threw his Ottoman decorations into the sea.",
+      "spoken": "Shaken by the Hamidian massacres, he threw his Ottoman decorations into the sea.",
+      "big": false
+    },
+    {
+      "eyebrow": "Feodosia · 1900",
+      "title": "\"Born mortal\"",
+      "text": "Buried at Saint Sarkis, his sarcophagus bears in Classical Armenian: \"Born mortal, he left behind an immortal memory\".",
+      "spoken": "On his tomb, a phrase in Classical Armenian recalls his immortal memory.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Ivan Aivazovsky",
+  "ytTitle": "Ivan Aivazovsky, the master of the sea who signed his art in Armenian",
+  "ytLead": "Born Hovhannes Aivazian in Crimea, Ivan Aivazovsky was one of the greatest nineteenth-century marine painters. Throughout his prolific career, he maintained an unfailing bond with his Armenian roots.",
+  "ytQuestion": "What is your favorite seascape by this great master? Share your thoughts in the comments.",
+  "sourceHash": "32d70a046b99a6f78265fee6dab8f3ae7a5466c9f0746ee62453b9c101a7006f",
+  "model": "gemini-flash-latest"
+}
