@@ -2259,6 +2259,20 @@
     "hash": "e401aa00926b",
     "lastCallAt": "2026-12-25T17:31:39.460Z"
   },
+  "https://armenpress.am/hy/article/1269334": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269334",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Գեղարքունիքի մարզի «Արմաթ» ճարտարագիտական աշխատանոցները 2026 թվականն ամփոփում են նկատելի ձեռքբերումներով",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/nNeQ4JREbSRQHQHNdh8wbKjL5oPBQprkkl1UiZH3.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T17:58:00.000Z",
+    "checkedAt": "2026-12-25T18:31:07.528Z",
+    "hash": "56abf8edef2b",
+    "lastCallAt": "2026-12-25T18:31:07.528Z"
+  },
   "https://armenpress.am/hy/article/1269336": {
     "url": "https://armenpress.am/hy/article/1269336",
     "lang": "hy",
@@ -3061,6 +3075,22 @@
     "date": "2026-12-25T16:37:00.000Z",
     "checkedAt": "2026-12-25T17:31:39.460Z",
     "stub": true
+  },
+  "https://armenpress.am/ru/article/1269341": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В рамках визита в Тбилиси 25 декабря министр иностранных дел Армении Арарат Мирзоян встретился с председателем парламента Грузии Шалвой Папуашвили. Обсуждались вопросы развития двусторонних отношений на основе братских уз и стратегического партнерства, в том числе расширение экономического сотрудничества и транзитных перевозок. Мирзоян также представил усилия по институционализации мира с Азербайджаном и отметил важность сотрудничества на Южном Кавказе."
+    },
+    "url": "https://armenpress.am/ru/article/1269341",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Глава МИД Армении и спикер парламента Грузии обсудили двусторонние отношения",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/lcQioCvGbZRXgW25M2n3x40Iwtd3J5bVzHHxE3nn.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T17:34:00.000Z",
+    "checkedAt": "2026-12-25T18:31:07.528Z",
+    "hash": "03b8e0ce9674",
+    "lastCallAt": "2026-12-25T18:31:07.528Z"
   },
   "https://civilnet.am/en/news/1016206": {
     "attempts": 1,
@@ -4816,7 +4846,7 @@
     "stub": true
   },
   "https://hy.armradio.am/archives/779385": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779385",
     "lang": "hy",
@@ -4825,9 +4855,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/64780942_1004-e1798217817685-768x392.webp",
     "rubric": "monde",
     "date": "2026-12-25T16:57:22.000Z",
-    "checkedAt": "2026-12-25T17:56:04.653Z",
+    "checkedAt": "2026-12-25T18:31:07.528Z",
     "hash": "1a1fdbb8cb06",
-    "lastCallAt": "2026-12-25T17:56:04.653Z"
+    "lastCallAt": "2026-12-25T18:31:07.528Z"
   },
   "https://med.news.am/en/news/43458": {
     "attempts": 1,
@@ -5029,9 +5059,9 @@
     "image": "https://images.unsplash.com/photo-1745940369366-330f0159720d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw0fHxvemVtcGljfGVufDB8fHx8MTc5ODE5NDQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
     "rubric": "societe",
     "date": "2026-12-25T17:28:00.000Z",
-    "checkedAt": "2026-12-25T17:56:04.653Z",
+    "checkedAt": "2026-12-25T18:31:07.528Z",
     "hash": "98f83f0032a9",
-    "lastCallAt": "2026-12-25T17:56:04.653Z"
+    "lastCallAt": "2026-12-25T18:31:07.528Z"
   },
   "https://med.news.am/ru/news/43458": {
     "attempts": 1,
@@ -6531,8 +6561,22 @@
     "checkedAt": "2026-12-25T14:30:31.285Z",
     "stub": true
   },
+  "https://news.am/hy/news/1083647": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083647",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսրայելի նոր կառավարությանը կոչ են արել փոխել հայերի նկատմամբ քաղաքականությունը",
+    "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T18:01:00.000Z",
+    "checkedAt": "2026-12-25T18:31:07.528Z",
+    "hash": "200f7a006959",
+    "lastCallAt": "2026-12-25T18:31:07.528Z"
+  },
   "https://news.am/hy/news/1083649": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083649",
     "lang": "hy",
@@ -6541,9 +6585,9 @@
     "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp",
     "rubric": "economie",
     "date": "2026-12-25T17:30:00.000Z",
-    "checkedAt": "2026-12-25T17:56:04.653Z",
+    "checkedAt": "2026-12-25T18:31:07.528Z",
     "hash": "208f5483d665",
-    "lastCallAt": "2026-12-25T17:56:04.653Z"
+    "lastCallAt": "2026-12-25T18:31:07.528Z"
   },
   "https://news.am/hy/news/1083650": {
     "url": "https://news.am/hy/news/1083650",
@@ -7624,6 +7668,22 @@
     "checkedAt": "2026-12-25T14:30:31.285Z",
     "stub": true
   },
+  "https://news.am/ru/news/1083647": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Новое правительство Израиля, вступившее в должность 10 декабря, получило возможность исправить историческую несправедливость, призвав на официальное признание геноцида армян. Статья The Jerusalem Post указывает, что в июне кабинет министров уже единогласно одобрил предложение признания, но решение было отложено под давлением Турции и Азербайджана. Авторы статьи подчеркивают, что признание необходимо для защиты армянской общины в Иерусалиме, которая сталкивается с преследованиями и актами вандализма."
+    },
+    "url": "https://news.am/ru/news/1083647",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Новое правительство Израиля призвали изменить политику в отношении армян",
+    "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T18:01:00.000Z",
+    "checkedAt": "2026-12-25T18:31:07.528Z",
+    "hash": "f743e7b841ba",
+    "lastCallAt": "2026-12-25T18:31:07.528Z"
+  },
   "https://news.am/ru/news/1083649": {
     "attempts": 1,
     "resumes": {
@@ -8305,6 +8365,20 @@
     "hash": "89c57f2b79b9",
     "lastCallAt": "2026-12-25T17:56:04.653Z"
   },
+  "https://sport.news.am/arm/news/171135/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/171135/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Ինտերը» նոր պայմանագիր կառաջարկի Չալհանօղլուին",
+    "image": "https://sport.news.am/static/news/b/2026/12/171135.jpg",
+    "rubric": "sports",
+    "date": "2026-12-25T17:53:00.000Z",
+    "checkedAt": "2026-12-25T18:31:07.528Z",
+    "hash": "4e6d355340e5",
+    "lastCallAt": "2026-12-25T18:31:07.528Z"
+  },
   "https://sport.news.am/eng/news/171124/": {
     "attempts": 0,
     "resumes": {},
@@ -8459,7 +8533,7 @@
     "lastCallAt": "2026-12-25T02:31:48.038Z"
   },
   "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/": {
-    "attempts": 5,
+    "attempts": 6,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/",
     "lang": "fr",
@@ -8468,7 +8542,7 @@
     "image": null,
     "rubric": "opinion",
     "date": "2026-12-25T15:00:56.000Z",
-    "checkedAt": "2026-12-25T17:56:04.653Z"
+    "checkedAt": "2026-12-25T18:31:07.528Z"
   },
   "https://www.thecaliforniacourier.com/former-member-of-parliament-mher-sedrakyan-affiliates-agree-to-7-8-million-asset-confiscation-settlement/": {
     "attempts": 1,
