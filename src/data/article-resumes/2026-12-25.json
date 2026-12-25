@@ -45,9 +45,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798166120-8600.jpg",
     "rubric": "politique",
     "date": "2026-12-25T11:30:00.000Z",
-    "checkedAt": "2026-12-25T13:30:05.391Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
     "hash": "c939ca35a671",
-    "lastCallAt": "2026-12-25T13:30:05.391Z"
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://armenpress.am/en/article/1269177": {
     "attempts": 1,
@@ -444,8 +444,12 @@
     "lastCallAt": "2026-12-25T11:30:23.899Z"
   },
   "https://armenpress.am/en/article/1269294": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Prime Minister Nikol Pashinyan met with Japan's State Minister for Foreign Affairs Yasutaka Nakasone in Yerevan. The discussion focused on developing Armenia-Japan relations, emphasizing Pashinyan's 2023 visit and future high-level reciprocal visits. Both sides highlighted expanding trade, economic cooperation, and agriculture/technology ties, while Nakasone noted the successful operation of the TUMO Center in Takasaki.",
+      "de": "Armenischer Ministerpräsident Nikol Pashinyan traf sich in Jerewan mit Japans Staatsminister für Auswärtige Angelegenheiten Yasutaka Nakasone. Das Gespräch konzentrierte sich auf die Entwicklung der armenisch-japanischen Beziehungen und die Bedeutung von Pashinyans Arbeitsbesuch im vergangenen Jahr sowie zukünftige hochrangige Gegenseitbesuche. Beide Seiten betonten die Erweiterung von Handels- und Wirtschaftskooperation sowie Zusammenarbeit in Landwirtschaft und Hochtechnologien. Nakasone hob zudem die erfolgreiche Eröffnung des TUMO-Zentrums in Takasaki, Präfektur Gunma, hervor.",
+      "it": "Il primo ministro armeno Nikol Pashinyan ha incontrato a Yerevan il ministro di Stato giapponese per gli Affari esteri Yasutaka Nakasone. L'incontro ha trattato lo sviluppo dei rapporti Armenia-Giappone e l'importanza della visita di lavoro di Pashinyan in Giappone lo scorso anno, oltre a futuri incontri di alto livello. Pashinyan ha descritto come aree promettenti lo sviluppo del commercio, della cooperazione economica e dell'agricoltura e delle tecnologie avanzate. Nakasone ha evidenziato l'avvio e l'operazione di successo del centro TUMO a Takasaki, nella prefettura di Gunma."
+    },
     "url": "https://armenpress.am/en/article/1269294",
     "lang": "en",
     "source": "armenpress",
@@ -453,13 +457,17 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/25/CauZvjwfWiBKU3BRV5DccRAL3Q92ZfriKueV4F6U.webp",
     "rubric": "armenie",
     "date": "2026-12-25T11:31:00.000Z",
-    "checkedAt": "2026-12-25T13:30:05.391Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
     "hash": "b3458fca5401",
-    "lastCallAt": "2026-12-25T13:30:05.391Z"
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://armenpress.am/en/article/1269295": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian Foreign Minister Ararat Mirzoyan stated there are no political obstacles to cooperation with Russia or other partners on building a new nuclear power plant in Armenia. He emphasized that the existing partnership with Russia can continue while involving other international partners. Mirzoyan clarified that while there is political understanding and preference, a final written agreement has not yet been signed, as negotiations on details, timelines, and costs are ongoing.",
+      "de": "Armenische Außenminister Ararat Mirzoyan erklärte, dass es keine politischen Hindernisse für die Zusammenarbeit mit Russland oder anderen Partnern beim Bau eines neuen Kernkraftwerks in Armenien gibt. Er betonte, dass die bestehende Partnerschaft mit Russland fortgeführt werden kann und weitere internationale Partner einbezogen werden sollen. Zwar bestehe politisches Verständnis und Präferenz, so Mirzoyan, aber ein endgültiger, schriftlich fixierter und öffentlich gemachter Vertrag stehe noch aus, da Details, Zeitpläne und Kosten verhandelt werden müssten.",
+      "it": "Il ministro degli esteri armeno Ararat Mirzoyan ha affermato che non ci sono ostacoli politici alla cooperazione con la Russia o altri partner per la costruzione di un nuovo impianto nucleare in Armenia. Ha precisato che la partnership esistente con la Russia può continuare mentre si coinvolgono altri partner internazionali. Sebbene vi sia comprensione politica e preferenza, Mirzoyan ha chiarito che un accordo finale, scritto e pubblico, non è stato ancora sigillato, in quanto sono in corso negoziazioni su dettagli, tempistiche e costi."
+    },
     "url": "https://armenpress.am/en/article/1269295",
     "lang": "en",
     "source": "armenpress",
@@ -467,9 +475,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/25/U8LrGIZIXtmsI8rv4J0nCAI07l72s9nNmg1dBLzW.webp",
     "rubric": "armenie",
     "date": "2026-12-25T11:38:00.000Z",
-    "checkedAt": "2026-12-25T13:30:05.391Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
     "hash": "028053ec4fa3",
-    "lastCallAt": "2026-12-25T13:30:05.391Z"
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://armenpress.am/en/article/1269296": {
     "attempts": 1,
@@ -614,6 +622,24 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "hash": "99149725b0bc",
     "lastCallAt": "2026-12-25T13:30:05.391Z"
+  },
+  "https://armenpress.am/en/article/1269316": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The National Gallery of Armenia in Yerevan has opened a new shop-café-library combining souvenirs, coffee service, and book browsing. Minister Zhanna Andreasyan stated that generating economic value from culture is a key priority, noting the venue enhances visitor experience and generates revenue. Director Marina Hakobyan reported that souvenir revenue has almost doubled this year, with popular items including scarves and bags reflecting Armenian and European art.",
+      "de": "Die Nationalgalerie Armeniens in Jerevan hat einen neuen Shop-Café-Bibliothek-Komplex eröffnet, der kunstinspirierte Souvenirs, Kaffee und Buchreisen verbindet. Bildungsministerin Zhanna Andreasyan betonte, dass die Generierung wirtschaftlichen Wertes aus Kultur eine Schlüsselpriorität sei und das Besucherlebnis sowie die Einnahmen verbessere. Direktorin Marina Hakobyan berichtete, dass Souvenir-Einnahmen dieses Jahr fast verdoppelt wurden, wobei Schals und Taschen besonders beliebt seien.",
+      "it": "La National Gallery of Armenia a Yerevan ha aperto un nuovo spazio shop-caffè-biblioteca che offre souvenir ispirati alle collezioni, servizio di caffè e possibilità di consultare libri. La ministra dell'Istruzione Zhanna Andreasyan ha affermato che generare valore economico dalla cultura è una priorità chiave, migliorando l'esperienza dei visitatori e generando entrate. La direttrice Marina Hakobyan ha riferito che i ricavi dai souvenir sono quasi raddoppiati quest'anno, con sciarpe e borse molto apprezzate."
+    },
+    "url": "https://armenpress.am/en/article/1269316",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "National Gallery of Armenia’s new shop-café-library offers art-inspired souvenirs and more",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/OTowp1QvxbH8GdUZfbziJHMzvxEcXkMG7BKI3feo.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T13:48:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "be71feeb5ea0",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://armenpress.am/es/article/1269177": {
     "attempts": 1,
@@ -784,6 +810,42 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "hash": "0c532a754ff1",
     "lastCallAt": "2026-12-25T13:30:05.391Z"
+  },
+  "https://armenpress.am/fr/article/1269294": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le Premier ministre Nikol Pashinyan a reçu le ministre d’État japonais aux Affaires étrangères Yasutaka Nakasone. Les discussions ont porté sur le développement des relations entre l’Arménie et le Japon, notamment la visite de Pashinyan l’an dernier et l’ouverture du centre TUMO à Takasaki. Les deux parties ont souligné la volonté de renforcer la coopération économique et technologique.",
+      "de": "Premierminister Nikol Pashinyan empfing den japanischen Staatsminister für auswärtige Angelegenheiten Yasutaka Nakasone. Das Gespräch konzentrierte sich auf die Entwicklung der Beziehungen zwischen Armenien und Japan, insbesondere auf den Besuch Pashinyans im vergangenen Jahr und die Eröffnung des TUMO-Zentrums in Takasaki. Beide Seiten betonten das Bestreben, die wirtschaftliche und technologische Zusammenarbeit zu stärken.",
+      "it": "Il primo ministro Nikol Pashinyan ha ricevuto il ministro di Stato giapponese per gli Affari esteri Yasutaka Nakasone. L’incontro è stato incentrato sullo sviluppo dei rapporti tra Armenia e Giappone, sulla visita di Pashinyan l’anno scorso e sull’apertura del centro TUMO a Takasaki. Le parti hanno evidenziato l’intenzione di rafforzare la cooperazione economica e tecnologica."
+    },
+    "url": "https://armenpress.am/fr/article/1269294",
+    "lang": "fr",
+    "source": "armenpress",
+    "title": "Le Premier ministre a reçu le ministre d’État japonais aux Affaires étrangères",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/CauZvjwfWiBKU3BRV5DccRAL3Q92ZfriKueV4F6U.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T11:52:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "50f262b60a3d",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
+  "https://armenpress.am/fr/article/1269302": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "La Géorgie salue l’accord entre l’Arménie et l’Azerbaïdjan comme une étape vers une paix durable. La vice-Première ministre et ministre des Affaires étrangères, Maka Botchorishvili, a déclaré que la Géorgie reste prête à contribuer au processus de paix, au dialogue et à la coopération régionale. Elle a souligné que la stabilité du Caucase du Sud est dans l’intérêt de la Géorgie.",
+      "de": "Georgien begrüßt das Abkommen zwischen Armenien und Aserbaidschan als Schritt zu dauerhaftem Frieden. Vize-Premierministerin und Außenministerin Maka Botchorishvili erklärte, Georgien bleibe bereit, den Friedensprozess, den Dialog und die regionale Zusammenarbeit zu unterstützen. Sie betonte, Stabilität im Südkaukasus sei im Interesse Georgiens.",
+      "it": "La Georgia accoglie con favore l’accordo tra Armenia e Azerbaigian come passo verso una pace duratura. La vicepremier e ministra degli Esteri Maka Botchorishvili ha dichiarato che la Georgia rimane pronta a contribuire al processo di pace, al dialogo e alla cooperazione regionale. Ha sottolineato che la stabilità del Caucaso meridionale è nell’interesse della Georgia."
+    },
+    "url": "https://armenpress.am/fr/article/1269302",
+    "lang": "fr",
+    "source": "armenpress",
+    "title": "La Géorgie est prête à contribuer au processus de paix entre l’Arménie et l’Azerbaïdjan",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/dNlzDtGoexvKJ3c9EHsE4vYOvKG0kQIUzZjhRN5w.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:13:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "8623ab2817b7",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://armenpress.am/hy/article/1269177": {
     "attempts": 2,
@@ -1704,6 +1766,17 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "stub": true
   },
+  "https://armenpress.am/hy/article/1269316": {
+    "url": "https://armenpress.am/hy/article/1269316",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Հայաստանի ազգային պատկերասրահում բացվել է նոր ձևաչափով և նորացված տեսականիով հուշանվերների խանութը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/OTowp1QvxbH8GdUZfbziJHMzvxEcXkMG7BKI3feo.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T13:36:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
   "https://armenpress.am/hy/article/1269317": {
     "attempts": 0,
     "resumes": {},
@@ -1717,6 +1790,80 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "hash": "5a958fdec4b4",
     "lastCallAt": "2026-12-25T13:30:05.391Z"
+  },
+  "https://armenpress.am/hy/article/1269319": {
+    "url": "https://armenpress.am/hy/article/1269319",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Քաղաքաշինության կոմիտեի նախագահին կից հասարակական խորհրդի նիստում քննարկվել են ոլորտային բարեփոխման գաղափարներ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/QMcet4Crge7vba6Vg0DqG0u3CAtoHKDdwxLiIoIe.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T13:33:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269322": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269322",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Ղալիբաֆը հայտնել է Իրան-Չինաստան հարաբերությունների ընդլայնման անհրաժեշտության մասին",
+    "image": "https://armenpress.am/storage/images/articles/2026/09/29/oQEvb3Byggp6WNNH0I1luQUNGDqTiijVcCznD4AI.webp",
+    "rubric": "monde",
+    "date": "2026-12-25T13:47:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "ef187a0b2003",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
+  "https://armenpress.am/hy/article/1269323": {
+    "url": "https://armenpress.am/hy/article/1269323",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "«Հայաստան» համահայկական հիմնադրամն ամփոփել է 2026 թվականի դրամահավաք-արշավի արդյունքները. ընդհանուր ցուցանիշը կազմել է ավելի քան 15,1 միլիոն դոլար",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/F5pUJXgIPy0PhfyDKNOZC0OxwJl5KQDmLsEXD3vS.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T13:59:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269324": {
+    "url": "https://armenpress.am/hy/article/1269324",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Գեղարքունիքի մարզի համայնքների տեղական բյուջեների սեփական եկամուտները հավաքագրվել են 104, 6 տոկոսով",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/oRAo0PQFKuDe2qWxMesnLPhhxfw9Nq8URwhTfa19.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:13:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269325": {
+    "url": "https://armenpress.am/hy/article/1269325",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Սոս Ավետիսյանը նշանակվել է ԵՄ-ում ՀՀ ներկայացուցչության ղեկավար",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/mxbxQEPLe4LUFs9qMxRLryP7PR4vUFXdYtzfA51t.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:20:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269326": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՀՀ նախագահ Վահագն Խաչատուրյանի հրամանագրով Վիկտոր Բիյագովը նշանակվել է Մեծ Բրիտանիայի և Հյուսիսային Իռլանդիայի Միացյալ Թագավորումում ՀՀ դեսպան։ Հիմք ընդունելով վարչապետի առաջարկությունը` համաձայն Սահմանադրության 132-րդ հոդվածի 1-ին մասի 2-րդ կետի, ինչպես նաև «Դիվանագիտական ծառայության մասին» օրենքի 13-րդ և 14-րդ հոդվածների՝ Վիկտոր Բիյագովին նշանակել Մեծ Բրիտանիայի և Հյուսիսային Իռլանդիայի Միացյալ Թագավորումում Հայաստանի Հանրապետության արտակարգ և լիազոր դեսպան (նստավայրը՝ Լոնդոն)։"
+    },
+    "url": "https://armenpress.am/hy/article/1269326",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Վիկտոր Բիյագովը նշանակվել է ՄԹ-ում ՀՀ դեսպան",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/fHQa1PBP9LAnNc4qlpS9Gjbeyi4F9ww9DBttYlYZ.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:21:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "1525df85191b",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://armenpress.am/ru/article/1269177": {
     "attempts": 0,
@@ -2323,6 +2470,29 @@
     "hash": "fa98db4c4e72",
     "lastCallAt": "2026-12-25T13:30:05.391Z"
   },
+  "https://armenpress.am/ru/article/1269325": {
+    "url": "https://armenpress.am/ru/article/1269325",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Сос Аветисян назначен главой представительства Республики Армения в ЕС",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/mxbxQEPLe4LUFs9qMxRLryP7PR4vUFXdYtzfA51t.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:20:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1269326": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/ru/article/1269326",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Виктор Биягов назначен послом Республики Армения в Соединенном Королевстве Великобритании и Северной Ирландии",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/fHQa1PBP9LAnNc4qlpS9Gjbeyi4F9ww9DBttYlYZ.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:21:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z"
+  },
   "https://civilnet.am/en/news/1016206": {
     "attempts": 1,
     "resumes": {},
@@ -2404,8 +2574,12 @@
     "lastCallAt": "2026-12-25T08:32:41.645Z"
   },
   "https://civilnet.am/fr/news/1016214": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "fr": "Le ministre arménien des Affaires étrangères Ararat Mirzoyan affirme qu'il n'existe pas d'obstacles politiques à une coopération avec la Russie pour la construction d'une nouvelle centrale nucléaire en Arménie, soulignant un grand intérêt et même une préférence, bien que de nombreux détails, délais et prix restent à négocier. Erevan souhaite remplacer la centrale de Metsamor, située à une trentaine de kilomètres de la capitale, qui fournissait environ 30 % de l'électricité du pays en 2023 et dont les réacteurs soviétiques VVER-440 arrivent en fin de vie. Le ministre indique que le partenariat avec Moscou peut se poursuivre en y associant d'autres pays, soulignant qu'un accord définitif n'a pas encore été signé et que les négociations sont en cours.",
+      "de": "Armenienische Außenminister Ararat Mirzoyan erklärt, dass es keine politischen Hindernisse für eine Zusammenarbeit mit Russland beim Bau eines neuen Kernkraftwerks in Armenien gibt; es gebe großes Interesse und sogar eine Präferenz, so er im Interview mit Boon TV. Es stünden jedoch noch viele Details, Fristen und Preise zur Verhandlung. Jerewan möchte das einzige Kraftwerk Metsamor ersetzen, das sich etwa 30 Kilometer von der Hauptstadt entfernt befinde und 2023 rund 30 % des Stroms geliefert habe. Mirzoyan betonte, dass das bestehende Russland-Partnerschaftsmodell fortgesetzt werden könne, und verwies auf bereits bestehende internationale Konsortien.",
+      "it": "Il ministro degli Esteri armeno Ararat Mirzoyan afferma che non esistono ostacoli politici a una cooperazione con la Russia per la costruzione di una nuova centrale nucleare in Armenia, sottolineando un grande interesse e persino una preferenza, sebbene debbano ancora essere negoziati numerosi dettagli, scadenze e prezzi. Yerevan intende sostituire la centrale di Metsamor, situata a una trentina di chilometri dalla capitale, che nel 2023 forniva circa il 30% dell'elettricità del paese. Mirzoyan ha precisato che il partenershipo con Mosca può continuare includendo altri partner internazionali, precisando che l'accordo definitivo non è ancora stato firmato e che le trattative sono in corso."
+    },
     "url": "https://civilnet.am/fr/news/1016214",
     "lang": "fr",
     "source": "civilnet",
@@ -2413,9 +2587,9 @@
     "image": "https://civilnet.am/storage/media/26/12/25/vJiSaVYuLvvHPcXZ.webp",
     "rubric": "politique",
     "date": "2026-12-25T11:03:08.000Z",
-    "checkedAt": "2026-12-25T13:30:05.391Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
     "hash": "be95ba2d5ab4",
-    "lastCallAt": "2026-12-25T13:30:05.391Z"
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://civilnet.am/fr/news/1016216": {
     "attempts": 1,
@@ -2533,6 +2707,17 @@
     "rubric": "politique",
     "date": "2026-12-25T12:36:05.000Z",
     "checkedAt": "2026-12-25T13:30:05.391Z",
+    "stub": true
+  },
+  "https://civilnet.am/hy/news/1016222": {
+    "url": "https://civilnet.am/hy/news/1016222",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "Հայաստանի տնտեսական ակտիվության աճը նոյեմբերին դանդաղել է մինչև 1,4%",
+    "image": "https://civilnet.am/storage/media/26/12/25/UJWhUJTXxPN5ILyY.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T13:49:49.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
     "stub": true
   },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
@@ -3506,6 +3691,22 @@
     "checkedAt": "2026-12-25T10:31:31.568Z",
     "stub": true
   },
+  "https://en.armradio.am/2026/12/25/georgia-welcomes-armenia-azerbaijan-agreements-says-they-can-create-opportunities-for-regional-peace/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Georgia welcomes agreements between Armenia and Azerbaijan as a step toward lasting peace in the South Caucasus. Deputy Prime Minister and Foreign Minister Maka Bochorishvili stated this at a joint press conference with Armenian Foreign Minister Ararat Mirzoyan in Tbilisi on December 25. She emphasized Georgia's readiness to contribute to the peace process through dialogue and regional cooperation."
+    },
+    "url": "https://en.armradio.am/2026/12/25/georgia-welcomes-armenia-azerbaijan-agreements-says-they-can-create-opportunities-for-regional-peace/",
+    "lang": "en",
+    "source": "armradio",
+    "title": "Georgia welcomes Armenia-Azerbaijan agreements, says they can create opportunities for regional peace",
+    "image": "https://en.armradio.am/wp-content/uploads/2026/12/981824670_1719777009697905_6908236946725140373_n-768x497.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T13:52:54.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "7ccad265a482",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
   "https://en.armradio.am/2026/12/25/independent-statehood-requires-independent-revenue-generation-armenian-pm-says-during-visit-to-state-revenue-committee/": {
     "attempts": 1,
     "resumes": {
@@ -3791,6 +3992,42 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "stub": true
   },
+  "https://hy.armradio.am/archives/779290": {
+    "url": "https://hy.armradio.am/archives/779290",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Ադամանդե զարդեր, թղթե խաղալիքներ ու տոնական լույսեր՝ օդային տագնապի տակ․ ինչի մասին են պատմում աշխարհի տոնածառերը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/Screenshot-2026-12-25-162712.png",
+    "rubric": "monde",
+    "date": "2026-12-25T13:34:35.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://hy.armradio.am/archives/779292": {
+    "url": "https://hy.armradio.am/archives/779292",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Հայաստանի տնտեսությունը 2026-ին․ հարկերի աճ և արտաքին մարտահրավերներ",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/958519647_1866062191396652_6350227334144672967_n-768x511.jpg",
+    "rubric": "economie",
+    "date": "2026-12-25T13:53:16.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://hy.armradio.am/archives/779318": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779318",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "TRIPP և վրացական երթուղի․ Երևանն ու Թբիլիսին մրցակցության փոխարեն խոսում են փոխլրացման մասին",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/1798202557338-768x512.jpeg",
+    "rubric": "politique",
+    "date": "2026-12-25T14:09:40.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "c2582ccdd425",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
   "https://med.news.am/en/news/43458": {
     "attempts": 1,
     "resumes": {
@@ -3854,6 +4091,20 @@
     "checkedAt": "2026-12-25T10:31:31.568Z",
     "hash": "4f122c978afe",
     "lastCallAt": "2026-12-25T10:31:31.568Z"
+  },
+  "https://med.news.am/en/news/43463": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://med.news.am/en/news/43463",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Scientific Reports: COVID-19 may double the risk of rheumatic diseases",
+    "image": "https://med.news.am/storage/media/26/12/24/GdPTDu085TPQOtZF.webp",
+    "rubric": "societe",
+    "date": "2026-12-25T13:39:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "2e464156dbc9",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://med.news.am/hy/news/43458": {
     "attempts": 1,
@@ -3919,6 +4170,20 @@
     "checkedAt": "2026-12-25T11:30:23.899Z",
     "hash": "83a119b1da76",
     "lastCallAt": "2026-12-25T11:30:23.899Z"
+  },
+  "https://med.news.am/hy/news/43463": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43463",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "SciRep. COVID-19-ը կարող է կրկնապատկել ռևմատիկ հիվանդությունների առաջացման ռիսկը",
+    "image": "https://med.news.am/storage/media/26/12/24/GdPTDu085TPQOtZF.webp",
+    "rubric": "societe",
+    "date": "2026-12-25T13:39:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "ed447cd7e627",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://med.news.am/hy/news/43465": {
     "attempts": 2,
@@ -4000,6 +4265,20 @@
     "checkedAt": "2026-12-25T11:30:23.899Z",
     "hash": "a2253ae3cc55",
     "lastCallAt": "2026-12-25T11:30:23.899Z"
+  },
+  "https://med.news.am/ru/news/43463": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://med.news.am/ru/news/43463",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "SciRep: COVID-19 может удваивать риск ревматических заболеваний",
+    "image": "https://med.news.am/storage/media/26/12/24/GdPTDu085TPQOtZF.webp",
+    "rubric": "societe",
+    "date": "2026-12-25T13:39:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "a2d7303c5569",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://med.news.am/ru/news/43465": {
     "attempts": 0,
@@ -4257,6 +4536,17 @@
     "rubric": "economie",
     "date": "2026-12-25T12:00:00.000Z",
     "checkedAt": "2026-12-25T13:30:05.391Z",
+    "stub": true
+  },
+  "https://news.am/en/news/1083619": {
+    "url": "https://news.am/en/news/1083619",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Tbilisi thanks Yerevan for its “firm support of Georgia’s sovereignty and territorial integrity”",
+    "image": "https://news.am/storage/media/26/12/25/LdPbrhlA2rOgKlLr.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:28:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
     "stub": true
   },
   "https://news.am/hy/news/1083373": {
@@ -5243,6 +5533,17 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "stub": true
   },
+  "https://news.am/hy/news/1083622": {
+    "url": "https://news.am/hy/news/1083622",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բավարար լավ չեն բանակցել Ադրբեջանի հետ. Վարդանովը՝ անհետ կորածների խնդրի մասին",
+    "image": "https://i.ytimg.com/vi/Kc4WmS-493g/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T12:58:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1083635": {
     "url": "https://news.am/hy/news/1083635",
     "lang": "hy",
@@ -5252,6 +5553,86 @@
     "rubric": "politique",
     "date": "2026-12-25T13:21:00.000Z",
     "checkedAt": "2026-12-25T13:30:05.391Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083637": {
+    "url": "https://news.am/hy/news/1083637",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Այն, ինչ ասել է Սեւակ Հակոբյանը, ծայրից ծայր համաձայն եմ, փաստեր է ներկայացրել. Անժելա Թովմասյան",
+    "image": "https://i.ytimg.com/vi/s5C1oCDwj5k/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T13:31:35.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083638": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083638",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Պուտին․ Ռուսաստանում գործազրկություն գրեթե չկա",
+    "image": "https://news.am/storage/media/26/12/24/oKSby2fQ8mRRu3hg.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T14:03:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "f3c951d061b8",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
+  "https://news.am/hy/news/1083639": {
+    "url": "https://news.am/hy/news/1083639",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իրանն անդրադարձել է TRIPP նախագծին․ «Մենք դեմ ենք ԱՄՆ ցանկացած ներկայությանը» Կովկասում",
+    "image": "https://news.am/storage/media/26/12/18/i1PuMXcNulyOuko8.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:39:06.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083640": {
+    "url": "https://news.am/hy/news/1083640",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սոս Ավետիսյանը նշանակվել է ԵՄ-ում ՀՀ ներկայացուցչության ղեկավար",
+    "image": "https://news.am/storage/media/26/12/25/viNiX1lX3jLeq5qL.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:35:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083641": {
+    "url": "https://news.am/hy/news/1083641",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Վիկտոր Բիյագովը նշանակվել է ՄԹ-ում ՀՀ դեսպան",
+    "image": "https://news.am/storage/media/26/12/25/c9k6SB184dI2Ojr1.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:38:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083643": {
+    "url": "https://news.am/hy/news/1083643",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հայաստանը՝ մարդկային ներուժի զարգացման «վտանգավոր գոտում». «Լույս» հիմնադրամ",
+    "image": "https://news.am/storage/media/26/12/25/YC5fIIfBuWUzeZyQ.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T13:40:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1083654": {
+    "url": "https://news.am/hy/news/1083654",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Դատարանը պարտավորեցրել է «Ժողովուրդ» օրաթերթին հերքել Ալեն Սիմոնյանի եղբոր վերաբերյալ լուրը",
+    "image": "https://news.am/storage/media/26/12/25/GuIBcPshj4bcMqIS.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:54:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
     "stub": true
   },
   "https://news.am/ru/news/1083373": {
@@ -6058,6 +6439,102 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "stub": true
   },
+  "https://news.am/ru/news/1083635": {
+    "url": "https://news.am/ru/news/1083635",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Новый посол Словакии вручила верительные грамоты президенту Армении",
+    "image": "https://news.am/storage/media/26/12/25/eUaqGwaBvbnQJYke.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:21:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083638": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент России Владимир Путин заявил, что в стране практически нет безработицы. По его словам, РФ уверенно сохраняет 4-е место в мире по размеру экономики. Путин подчеркнул, что нехватку рабочих рук нужно компенсировать повышением производительности труда."
+    },
+    "url": "https://news.am/ru/news/1083638",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Путин: В России практически нет безработицы",
+    "image": "https://news.am/storage/media/26/12/24/oKSby2fQ8mRRu3hg.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T14:03:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "c1594b891447",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
+  "https://news.am/ru/news/1083639": {
+    "url": "https://news.am/ru/news/1083639",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Иран прокомментировал проект TRIPP: «Мы против любого присутствия США на Кавказе»",
+    "image": "https://news.am/storage/media/26/12/18/i1PuMXcNulyOuko8.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:39:06.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083640": {
+    "url": "https://news.am/ru/news/1083640",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Сос Аветисян назначен главой представительства Армении в ЕС",
+    "image": "https://news.am/storage/media/26/12/25/viNiX1lX3jLeq5qL.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:35:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083641": {
+    "url": "https://news.am/ru/news/1083641",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Виктор Биягов назначен послом Армении в Великобритании",
+    "image": "https://news.am/storage/media/26/12/25/c9k6SB184dI2Ojr1.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:38:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083643": {
+    "url": "https://news.am/ru/news/1083643",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Фонд «Луйс»: Армения оказалась в «опасной зоне» по уровню человеческого развития",
+    "image": "https://news.am/storage/media/26/12/25/YC5fIIfBuWUzeZyQ.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T13:40:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083654": {
+    "url": "https://news.am/ru/news/1083654",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Армении суд обязал газету «Жоховурд» опровергнуть информацию о брате Алена Симоняна",
+    "image": "https://news.am/storage/media/26/12/25/GuIBcPshj4bcMqIS.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:54:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083656": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1083656",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Более 70 конгрессменов США выступили против отмены ограничений на предоставление помощи Азербайджану",
+    "image": "https://news.am/storage/media/26/11/24/tPnxXia8sZRETayM.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T14:30:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "593dffb7d359",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
   "https://ru.armradio.am/2026/12/25/%d0%b0%d0%bd%d0%b0%d0%b8%d1%82-%d0%b0%d1%80%d0%be%d1%8f%d0%bd-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%ba%d0%b0-%d0%bc%d0%b8%d1%80%d0%b0-%d0%bf%d0%be-%d0%b1%d0%be%d0%ba%d1%81/": {
     "attempts": 1,
     "resumes": {
@@ -6115,6 +6592,17 @@
     "rubric": "monde",
     "date": "2026-12-25T12:40:35.000Z",
     "checkedAt": "2026-12-25T13:30:05.391Z",
+    "stub": true
+  },
+  "https://ru.armradio.am/2026/12/25/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bf%d1%80%d0%be%d0%b2%d1%91%d0%bb-%d0%b2%d1%81%d1%82%d1%80-2/": {
+    "url": "https://ru.armradio.am/2026/12/25/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bf%d1%80%d0%be%d0%b2%d1%91%d0%bb-%d0%b2%d1%81%d1%82%d1%80-2/",
+    "lang": "ru",
+    "source": "armradio",
+    "title": "Премьер‑министр Армении провёл встречу с госминистром иностранных дел Японии",
+    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/CauZvjwfWiBKU3BRV5DccRAL3Q92ZfriKueV4F6U-768x512.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:50:05.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
     "stub": true
   },
   "https://ru.armradio.am/2026/12/25/%d0%bf%d1%80%d0%be%d0%b3%d0%bd%d0%be%d0%b7-%d0%bf%d0%be%d0%b3%d0%be%d0%b4%d1%8b-%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b2-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d0%b5-%d0%be%d0%b6%d0%b8/": {
@@ -6245,6 +6733,22 @@
     "checkedAt": "2026-12-25T09:30:35.182Z",
     "hash": "22398c494364",
     "lastCallAt": "2026-12-25T09:30:35.182Z"
+  },
+  "https://soyarmenio.com/turquia-irak-acuerdo-corredor-carretera-desarrollo/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Turquía e Irak firmaron un memorando de entendimiento para financiar el corredor 'Carretera del Desarrollo' con un valor de 17.000 millones de dólares. El acuerdo establece que las obras de infraestructura serán financiadas con los ingresos provenientes de la venta de petróleo iraquí. El proyecto busca conectar el puerto de Grand Fao con la frontera turca mediante ferrocarriles y autopistas, consolidando una ruta alternativa al Canal de Suez."
+    },
+    "url": "https://soyarmenio.com/turquia-irak-acuerdo-corredor-carretera-desarrollo/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Turquía e Irak firman acuerdo de US$17.000 millones para financiar el corredor “Carretera del Desarrollo”",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/11/Turquia-irak-carretera-768x512.jpg",
+    "rubric": "monde",
+    "date": "2026-12-25T14:00:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "f4184d66cea3",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://sport.news.am/arm/news/171123/": {
     "attempts": 2,
@@ -6377,6 +6881,20 @@
     "hash": "f3ff236f1970",
     "lastCallAt": "2026-12-25T13:30:05.391Z"
   },
+  "https://sport.news.am/arm/news/171131/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://sport.news.am/arm/news/171131/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Աշխարհի ամենաթանկ ֆուտբոլիստները",
+    "image": "https://sport.news.am/static/news/b/2026/12/171131.jpg",
+    "rubric": "sports",
+    "date": "2026-12-25T14:18:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "60bf3ac4398d",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
   "https://sport.news.am/eng/news/171124/": {
     "attempts": 0,
     "resumes": {},
@@ -6434,6 +6952,22 @@
     "hash": "1c0eb8d74193",
     "lastCallAt": "2026-12-25T13:30:05.391Z"
   },
+  "https://sport.news.am/eng/news/171131/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Transfermarkt released a December ranking of the world's most valuable footballers. Lamine Yamal of Barcelona leads at €250 million, followed by Erling Haaland of Manchester City at €220 million. Jude Bellingham, Michael Olise, and Kylian Mbappé share third place at €200 million each."
+    },
+    "url": "https://sport.news.am/eng/news/171131/",
+    "lang": "en",
+    "source": "newsam",
+    "title": "The world's most expensive footballers",
+    "image": "https://sport.news.am/static/news/b/2026/12/171131.jpg",
+    "rubric": "sports",
+    "date": "2026-12-25T14:18:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "2a286dca7dfc",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
   "https://sport.news.am/rus/news/171124/": {
     "attempts": 1,
     "resumes": {
@@ -6465,6 +6999,22 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "hash": "dcfb0c2611cb",
     "lastCallAt": "2026-12-25T13:30:05.391Z"
+  },
+  "https://sport.news.am/rus/news/171131/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Transfermarkt представил рейтинг самых дорогих футболистов мира. Ламин Ямаль (19 лет, «Барселона», Испания) возглавляет список с оценкой в 250 млн евро. В топ-5 также входят Холанд (220 млн), Беллингем, Олисе и Мбаппе (по 200 млн евро каждый)."
+    },
+    "url": "https://sport.news.am/rus/news/171131/",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Названы самые дорогие футболисты мира",
+    "image": "https://sport.news.am/static/news/b/2026/12/171131.jpg",
+    "rubric": "sports",
+    "date": "2026-12-25T14:18:00.000Z",
+    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "hash": "06fcc05c1f31",
+    "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
   "https://www.oragark.com/hy/new-year-sacred-mystery-of-love-and-devotion-grish-davtian/": {
     "attempts": 1,
