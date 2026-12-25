@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-25",
+  "lang": "es",
+  "generatedAt": "2026-12-25T03:30:10.281Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las principales noticias de la jornada política y diplomática en Armenia.",
+  "topics": [
+    {
+      "title": "Armenia fortalece su red diplomática internacional",
+      "text": "El gobierno armenio ha anunciado la renovación de sus embajadas en Argentina, España, Israel, Grecia, Países Bajos y la OTAN, con el objetivo de reforzar sus relaciones exteriores y la presencia diplomática en key regiones.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-embajadores-argentina-espana-israel-grecia-otan/",
+          "title": "Armenia renueva sus embajadas en Argentina, España, Israel, Grecia, Países Bajos y la OTAN"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/anahit-harutyunyan-fue-nombrada-nueva-embajadora-de-armenia-en-espana/",
+          "title": "Anahit Harutyunyan fue nombrada nueva Embajadora de Armenia en España"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/tigran-mkrtchyan-fue-designado-nuevo-embajador-de-armenia-en-argentina/",
+          "title": "Tigran Mkrtchyan fue designado nuevo Embajador de Armenia en Argentina"
+        }
+      ]
+    },
+    {
+      "title": "Tensión entre la Iglesia y el Parlamento por Bagrat Galstanyan",
+      "text": "Se ha reportado tensión entre la Iglesia Apostólica Armenia y el Parlamento debido al movimiento liderado por Bagrat Galstanyan, reflejando una disputa interna sobre el rumbo político y religioso del país.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tension-iglesia-apostolica-armenia-parlamento/",
+          "title": "Tensión entre la Iglesia Apostólica Armenia y el Parlamento por el movimiento de Bagrat Galstanyan"
+        }
+      ]
+    },
+    {
+      "title": "EE. UU. considera a Armenia candidato clave para iniciativa tecnológica",
+      "text": "Estados Unidos ha identificado a Armenia como un candidato clave para la iniciativa tecnológica Pax Silica, subrayando el creciente interés estratégico y de innovación de Washington en la región sureña del Cáucaso.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/estados-unidos-armenia-candidato-pax-silica/",
+          "title": "Estados Unidos considera a Armenia un candidato clave para la iniciativa tecnológica Pax Silica"
+        }
+      ]
+    },
+    {
+      "title": "Pashinyan califica de éxito su visita a San Petersburgo",
+      "text": "El primer ministro Nikol Pashinyan ha calificado su visita a San Petersburgo como un éxito y ha descartado la existencia de acuerdos secretos, reafirmando la transparencia en las relaciones entre Armenia y Rusia.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-califica-exito-visita-san-petersburgo/",
+          "title": "Pashinyan califica de éxito su visita a San Petersburgo y descarta cualquier acuerdo secreto"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269160",
+          "title": "Pashinyan habló sobre su visita a San Petersburgo: “No tengo la costumbre de llegar a acuerdos entre bastidores”"
+        }
+      ]
+    },
+    {
+      "title": "Armenia amplía su membresía en la Unión Económica Euroasiática",
+      "text": "El primer ministro Pashinyan ha asegurado que la membresía de Armenia es vital tanto para la Unión Económica Euroasiática como para la Unión Europea, destacando el equilibrio geopolítico que busca el gobierno armenio.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-pertenencia-armenia-uee-uee/",
+          "title": "Pashinyan asegura que la membresía de Armenia es igualmente vital para la UEE y la UE"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269157",
+          "title": "Pashinyan habló sobre la pertenencia de Armenia a la UEEA y la perspectiva de ingresar a la UE: “No somos huéspedes en ningún lado”"
+        }
+      ]
+    },
+    {
+      "title": "Nuevo récord histórico de empleo en Armenia",
+      "text": "Armenia ha marcado un nuevo récord histórico al registrar más de 858.000 empleos, señalando un crecimiento significativo en el mercado laboral y la economía del país.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-record-historico-858-mil-empleos-registrados/",
+          "title": "Armenia marca un nuevo récord histórico con más de 858.00 empleos registrados"
+        }
+      ]
+    },
+    {
+      "title": "Ereván implementará inteligencia artificial en jardines de infancia",
+      "text": "El gobierno de Ereván ha anunciado planes para vigilar todos los jardines de infancia con inteligencia artificial para el año 2027, con el objetivo de mejorar la seguridad y la calidad educativa en la primera infancia.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/erevan-camaras-inteligencia-artificial-jardines-infancia/",
+          "title": "Ereván vigilará todos sus jardines de infancia con inteligencia artificial para 2027"
+        }
+      ]
+    }
+  ]
+}
