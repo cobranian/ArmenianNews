@@ -7062,7 +7062,7 @@
     "stub": true
   },
   "https://news.am/hy/news/1083681": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083681",
     "lang": "hy",
@@ -7071,12 +7071,12 @@
     "image": "https://news.am/storage/media/26/12/26/LUgmNDNNpUAT8JBj.webp",
     "rubric": "politique",
     "date": "2026-12-25T21:10:58.000Z",
-    "checkedAt": "2026-12-25T21:29:59.250Z",
+    "checkedAt": "2026-12-25T22:32:17.920Z",
     "hash": "280d1d99dd39",
-    "lastCallAt": "2026-12-25T21:29:59.250Z"
+    "lastCallAt": "2026-12-25T22:32:17.920Z"
   },
   "https://news.am/hy/news/1083682": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083682",
     "lang": "hy",
@@ -7085,7 +7085,7 @@
     "image": "https://news.am/storage/media/26/07/30/oI9LvbVokTxtqXV3.webp",
     "rubric": "societe",
     "date": "2026-12-25T21:15:26.000Z",
-    "checkedAt": "2026-12-25T21:29:59.250Z"
+    "checkedAt": "2026-12-25T22:32:17.920Z"
   },
   "https://news.am/ru/news/1083373": {
     "attempts": 1,
@@ -8333,7 +8333,7 @@
     "stub": true
   },
   "https://news.am/ru/news/1083681": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/ru/news/1083681",
     "lang": "ru",
@@ -8342,10 +8342,10 @@
     "image": "https://news.am/storage/media/26/12/26/LUgmNDNNpUAT8JBj.webp",
     "rubric": "politique",
     "date": "2026-12-25T21:10:58.000Z",
-    "checkedAt": "2026-12-25T21:29:59.250Z"
+    "checkedAt": "2026-12-25T22:32:17.920Z"
   },
   "https://news.am/ru/news/1083682": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/ru/news/1083682",
     "lang": "ru",
@@ -8354,7 +8354,7 @@
     "image": "https://news.am/storage/media/26/07/30/oI9LvbVokTxtqXV3.webp",
     "rubric": "societe",
     "date": "2026-12-25T21:15:26.000Z",
-    "checkedAt": "2026-12-25T21:29:59.250Z"
+    "checkedAt": "2026-12-25T22:32:17.920Z"
   },
   "https://ru.armradio.am/2026/12/25/%d0%b0%d0%bd%d0%b0%d0%b8%d1%82-%d0%b0%d1%80%d0%be%d1%8f%d0%bd-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%ba%d0%b0-%d0%bc%d0%b8%d1%80%d0%b0-%d0%bf%d0%be-%d0%b1%d0%be%d0%ba%d1%81/": {
     "attempts": 1,
@@ -9033,6 +9033,22 @@
     "hash": "a03e6e80bc5e",
     "lastCallAt": "2026-12-25T18:40:32.198Z"
   },
+  "https://www.norsevan.com/post/pashinyan-entre-la-ueea-y-la-ue": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El primer ministro Nikol Pashinyan no celebrará un referéndum sobre la salida de la UEEA antes del 1 de diciembre del próximo año. El politólogo Hrant Mikaelyan señala que Pashinyan miente a sus socios rusos para ganar tiempo. La declaración se produjo tras la visita de Pashinyan a Rusia, donde afirmó que primero deben completarse los trámites institucionales y presentarse la solicitud oficial de adhesión a la UE."
+    },
+    "url": "https://www.norsevan.com/post/pashinyan-entre-la-ueea-y-la-ue",
+    "lang": "es",
+    "source": "norsevan",
+    "title": "¿Está Pashinyan dispuesto a celebrar un referéndum sobre la elección entre la Unión Económica Euroasiática (UEEA) y la Unión Europea (UE)?",
+    "image": "https://static.wixstatic.com/media/5902e4_0a8d1337f20b467c833897d1942a4d4c~mv2.webp",
+    "rubric": "monde",
+    "date": "2026-12-25T21:42:06.000Z",
+    "checkedAt": "2026-12-25T22:32:17.920Z",
+    "hash": "cc903153d756",
+    "lastCallAt": "2026-12-25T22:32:17.920Z"
+  },
   "https://www.oragark.com/hy/new-year-sacred-mystery-of-love-and-devotion-grish-davtian/": {
     "attempts": 1,
     "resumes": {
@@ -9050,7 +9066,7 @@
     "lastCallAt": "2026-12-25T02:31:48.038Z"
   },
   "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/": {
-    "attempts": 11,
+    "attempts": 12,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/",
     "lang": "fr",
@@ -9059,7 +9075,7 @@
     "image": null,
     "rubric": "opinion",
     "date": "2026-12-25T15:00:56.000Z",
-    "checkedAt": "2026-12-25T21:29:59.250Z"
+    "checkedAt": "2026-12-25T22:32:17.920Z"
   },
   "https://www.thecaliforniacourier.com/former-member-of-parliament-mher-sedrakyan-affiliates-agree-to-7-8-million-asset-confiscation-settlement/": {
     "attempts": 1,
