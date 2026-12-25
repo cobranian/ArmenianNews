@@ -17,6 +17,10 @@ armenieinfo.ch {
 	@h2 path /assets/*
 	@h3 path /fonts/*
 	@h4 path /play/*
+	@h5 path_regexp `^/(?:musique|de/musik|it/musica|music|es/musica|hy/music|ru/music|musique-app)(?:/.*)?$`
+	@h6 path /musique-app/barre.html
+	@h7 path /musique-app/assets/*
+	@h8 path /musique-app/music/*
 	@hidden path_regexp `/\.`
 	@r0 path_regexp r `^/events/?$`
 	@r1 path_regexp r `^/de/events/?$`
@@ -29,6 +33,16 @@ armenieinfo.ch {
 	@r8 path_regexp r `^/it/games/?$`
 	@r9 path_regexp r `^/es/?$`
 	@r10 path_regexp r `^/es/(?P<rest>.+)$`
+	@w0s {
+		path_regexp `^/(?:musique|de/musik|it/musica)(?:/.*)?$`
+		path */
+		not file {path}index.html
+	}
+	@w0f {
+		path_regexp `^/(?:musique|de/musik|it/musica)(?:/.*)?$`
+		not path */
+		not file {path}
+	}
 	@dir {
 		file {path}/index.html
 		not path */
@@ -40,12 +54,17 @@ armenieinfo.ch {
 		header X-Frame-Options "DENY"
 		header Referrer-Policy "strict-origin-when-cross-origin"
 		header Permissions-Policy "geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()"
-		header Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; upgrade-insecure-requests"
+		header Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; upgrade-insecure-requests"
 		header @h1 Cache-Control "public, max-age=0, s-maxage=3600"
 		header @h2 Cache-Control "public, max-age=31536000, immutable"
 		header @h3 Cache-Control "public, max-age=31536000, immutable"
 		header @h4 Cache-Control "no-cache"
 		header @h4 X-Robots-Tag "noindex"
+		header @h5 Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://open.spotify.com https://w.soundcloud.com https://widget.deezer.com https://embed.music.apple.com https://archive.org https://bandcamp.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com https://www.youtube.com https://s.ytimg.com https://open.spotify.com https://embed-cdn.spotifycdn.com https://w.soundcloud.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://open.spotify.com; upgrade-insecure-requests"
+		header @h6 X-Frame-Options "SAMEORIGIN"
+		header @h6 Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://open.spotify.com https://w.soundcloud.com https://widget.deezer.com https://embed.music.apple.com https://archive.org https://bandcamp.com; frame-ancestors 'self'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com https://www.youtube.com https://s.ytimg.com https://open.spotify.com https://embed-cdn.spotifycdn.com https://w.soundcloud.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://open.spotify.com; upgrade-insecure-requests"
+		header @h7 Cache-Control "public, max-age=31536000, immutable"
+		header @h8 Cache-Control "public, max-age=0, s-maxage=3600"
 		error @hidden 404
 		redir @r0 /agenda/{?query} 301
 		redir @r1 /de/veranstaltungen/{?query} 301
@@ -59,6 +78,8 @@ armenieinfo.ch {
 		redir @r9 https://armenianews.org/es/{?query} 301
 		redir @r10 https://armenianews.org/es/{re.r.rest}{?query} 301
 		redir @dir {re.dir.0}/{?query} 301
+		rewrite @w0s /musique-app/index.html
+		rewrite @w0f /musique-app/index.html
 		file_server {
 			disable_canonical_uris
 		}
@@ -70,12 +91,17 @@ armenieinfo.ch {
 			header X-Frame-Options "DENY"
 			header Referrer-Policy "strict-origin-when-cross-origin"
 			header Permissions-Policy "geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()"
-			header Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; upgrade-insecure-requests"
+			header Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; upgrade-insecure-requests"
 			header @h1 Cache-Control "public, max-age=0, s-maxage=3600"
 			header @h2 Cache-Control "public, max-age=31536000, immutable"
 			header @h3 Cache-Control "public, max-age=31536000, immutable"
 			header @h4 Cache-Control "no-cache"
 			header @h4 X-Robots-Tag "noindex"
+			header @h5 Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://open.spotify.com https://w.soundcloud.com https://widget.deezer.com https://embed.music.apple.com https://archive.org https://bandcamp.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com https://www.youtube.com https://s.ytimg.com https://open.spotify.com https://embed-cdn.spotifycdn.com https://w.soundcloud.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://open.spotify.com; upgrade-insecure-requests"
+			header @h6 X-Frame-Options "SAMEORIGIN"
+			header @h6 Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://open.spotify.com https://w.soundcloud.com https://widget.deezer.com https://embed.music.apple.com https://archive.org https://bandcamp.com; frame-ancestors 'self'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com https://www.youtube.com https://s.ytimg.com https://open.spotify.com https://embed-cdn.spotifycdn.com https://w.soundcloud.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://open.spotify.com; upgrade-insecure-requests"
+			header @h7 Cache-Control "public, max-age=31536000, immutable"
+			header @h8 Cache-Control "public, max-age=0, s-maxage=3600"
 			rewrite * /404.html
 			file_server
 		}
@@ -99,6 +125,10 @@ armenianews.org {
 	@h2 path /assets/*
 	@h3 path /fonts/*
 	@h4 path /play/*
+	@h5 path_regexp `^/(?:musique|de/musik|it/musica|music|es/musica|hy/music|ru/music|musique-app)(?:/.*)?$`
+	@h6 path /musique-app/barre.html
+	@h7 path /musique-app/assets/*
+	@h8 path /musique-app/music/*
 	@hidden path_regexp `/\.`
 	@r0 path_regexp r `^/agenda/?$`
 	@r1 path_regexp r `^/es/(?:events|agenda)/?$`
@@ -109,6 +139,16 @@ armenianews.org {
 	@r6 path_regexp r `^/fr/?$`
 	@r7 path_regexp r `^/(?P<lang>de|it)/?$`
 	@r8 path_regexp r `^/(?P<lang>de|it)/(?P<rest>.+)$`
+	@w0s {
+		path_regexp `^/(?:music|es/musica|hy/music|ru/music)(?:/.*)?$`
+		path */
+		not file {path}index.html
+	}
+	@w0f {
+		path_regexp `^/(?:music|es/musica|hy/music|ru/music)(?:/.*)?$`
+		not path */
+		not file {path}
+	}
 	@dir {
 		file {path}/index.html
 		not path */
@@ -120,12 +160,17 @@ armenianews.org {
 		header X-Frame-Options "DENY"
 		header Referrer-Policy "strict-origin-when-cross-origin"
 		header Permissions-Policy "geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()"
-		header Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; upgrade-insecure-requests"
+		header Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; upgrade-insecure-requests"
 		header @h1 Cache-Control "public, max-age=0, s-maxage=3600"
 		header @h2 Cache-Control "public, max-age=31536000, immutable"
 		header @h3 Cache-Control "public, max-age=31536000, immutable"
 		header @h4 Cache-Control "no-cache"
 		header @h4 X-Robots-Tag "noindex"
+		header @h5 Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://open.spotify.com https://w.soundcloud.com https://widget.deezer.com https://embed.music.apple.com https://archive.org https://bandcamp.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com https://www.youtube.com https://s.ytimg.com https://open.spotify.com https://embed-cdn.spotifycdn.com https://w.soundcloud.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://open.spotify.com; upgrade-insecure-requests"
+		header @h6 X-Frame-Options "SAMEORIGIN"
+		header @h6 Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://open.spotify.com https://w.soundcloud.com https://widget.deezer.com https://embed.music.apple.com https://archive.org https://bandcamp.com; frame-ancestors 'self'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com https://www.youtube.com https://s.ytimg.com https://open.spotify.com https://embed-cdn.spotifycdn.com https://w.soundcloud.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://open.spotify.com; upgrade-insecure-requests"
+		header @h7 Cache-Control "public, max-age=31536000, immutable"
+		header @h8 Cache-Control "public, max-age=0, s-maxage=3600"
 		error @hidden 404
 		redir @r0 /events/{?query} 301
 		redir @r1 /es/eventos/{?query} 301
@@ -137,6 +182,8 @@ armenianews.org {
 		redir @r7 https://armenieinfo.ch/{re.r.lang}/{?query} 301
 		redir @r8 https://armenieinfo.ch/{re.r.lang}/{re.r.rest}{?query} 301
 		redir @dir {re.dir.0}/{?query} 301
+		rewrite @w0s /musique-app/index.html
+		rewrite @w0f /musique-app/index.html
 		file_server {
 			disable_canonical_uris
 		}
@@ -148,12 +195,17 @@ armenianews.org {
 			header X-Frame-Options "DENY"
 			header Referrer-Policy "strict-origin-when-cross-origin"
 			header Permissions-Policy "geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()"
-			header Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; upgrade-insecure-requests"
+			header Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; upgrade-insecure-requests"
 			header @h1 Cache-Control "public, max-age=0, s-maxage=3600"
 			header @h2 Cache-Control "public, max-age=31536000, immutable"
 			header @h3 Cache-Control "public, max-age=31536000, immutable"
 			header @h4 Cache-Control "no-cache"
 			header @h4 X-Robots-Tag "noindex"
+			header @h5 Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://open.spotify.com https://w.soundcloud.com https://widget.deezer.com https://embed.music.apple.com https://archive.org https://bandcamp.com; frame-ancestors 'none'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com https://www.youtube.com https://s.ytimg.com https://open.spotify.com https://embed-cdn.spotifycdn.com https://w.soundcloud.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://open.spotify.com; upgrade-insecure-requests"
+			header @h6 X-Frame-Options "SAMEORIGIN"
+			header @h6 Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://open.spotify.com https://w.soundcloud.com https://widget.deezer.com https://embed.music.apple.com https://archive.org https://bandcamp.com; frame-ancestors 'self'; form-action 'self' https://buttondown.com; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.gstatic.com https://www.youtube.com https://s.ytimg.com https://open.spotify.com https://embed-cdn.spotifycdn.com https://w.soundcloud.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev https://eu1.stream4cast.com https://eu.stream4cast.com https://icecast.worldweb.services https://s8.myradiostream.com:15554 https://radio-mariam-proxy.cobranian.workers.dev https://radio-yeraz-proxy.cobranian.workers.dev https://vovan.s3ming.com https://am.radioaurora.am https://cast5.asurahosting.com https://stream.votreradiosurlenet.eu https://stric6.streamakaci.com; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://radio-now-playing.cobranian.workers.dev https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://open.spotify.com; upgrade-insecure-requests"
+			header @h7 Cache-Control "public, max-age=31536000, immutable"
+			header @h8 Cache-Control "public, max-age=0, s-maxage=3600"
 			rewrite * /404.html
 			file_server
 		}

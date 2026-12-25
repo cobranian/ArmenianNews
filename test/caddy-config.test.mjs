@@ -56,6 +56,27 @@ test('dossier sans slash → 301 vers le chemin + slash, requête gardée, pas 3
   for (const ko of ['//evil.com/radio', '/\\evil.com/radio', '/\\evil.com/../radio', '/x/../radio', '/./radio', '/a//b', '/%5Cevil.com/../radio', '/%5cevil']) assert.ok(!re.test(ko), ko)
 })
 
+test('rewrites : la page de destination seulement quand aucun fichier ne répond, après les redirections', () => {
+  for (const h of fb.hosting) {
+    const b = siteBlock(cf, HOSTS[h.site].host)
+    ;(h.rewrites || []).forEach((r, i) => {
+      assert.ok(b.includes(`@w${i}s {\n\t\tpath_regexp \`${r.regex}\`\n\t\tpath */\n\t\tnot file {path}index.html\n\t}`), 'dossier : son index.html passe avant')
+      assert.ok(b.includes(`@w${i}f {\n\t\tpath_regexp \`${r.regex}\`\n\t\tnot path */\n\t\tnot file {path}\n\t}`), 'fichier : il passe avant')
+      for (const k of ['s', 'f']) {
+        const at = b.indexOf(`rewrite @w${i}${k} ${r.destination}`)
+        assert.ok(at > b.indexOf('redir @dir ') && at < b.indexOf('file_server {'), 'entre les redirections et les fichiers')
+      }
+    })
+  }
+})
+
+test('rewrites : sans `rewrites`, rien ne change ; une forme inconnue est refusée', () => {
+  const sans = { hosting: fb.hosting.map(({ rewrites, ...h }) => h) }
+  assert.ok(!caddyfileFrom(sans, { hosts: HOSTS, tls: 'acme' }).includes('rewrite @w'))
+  const glob = { hosting: [{ ...fb.hosting[0], rewrites: [{ source: '**', destination: '/index.html' }] }] }
+  assert.throws(() => caddyfileFrom(glob, { hosts: HOSTS, tls: 'acme' }), /réécriture non prise en charge/)
+})
+
 test('404 par vitrine servie avec sa page 404.html', () => {
   assert.match(siteBlock(cf, 'armenianews.org'), /handle_errors \{[\s\S]*rewrite \* \/404\.html[\s\S]*file_server/)
 })

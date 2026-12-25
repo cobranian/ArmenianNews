@@ -9,7 +9,8 @@
 // Caddy diffère de Firebase sur deux points qu'il faut neutraliser : il
 // redirige un dossier sans slash et le http en 308, et il trie ses directives
 // `header` par spécificité — d'où le `route`, qui garde l'ordre de firebase.json.
-// La précédence est celle de Firebase : redirections, puis fichiers.
+// La précédence est celle de Firebase : redirections, puis fichiers, puis
+// réécritures (`rewrites` : une adresse sans fichier servie par une page).
 
 export const HOSTS = {
   'armenie-info': { host: 'armenieinfo.ch', root: '/srv/site/ch/current' },
@@ -65,6 +66,19 @@ function httpsBlock(site, { host, root }, tls) {
   // n'ont ni point, ni barre oblique inverse, ni %. Et Location reprend la
   // CAPTURE validée ({re.dir.0}), pas {path} : si Caddy teste le chemin
   // nettoyé, c'est lui qui part ; s'il teste le brut, le brut est sûr.
+  // `rewrites` de firebase.json : Firebase sert d'abord le fichier qui existe,
+  // et ne réécrit que le reste. Deux matchers par règle, parce que le matcher
+  // `file` de Caddy prend un chemin fini par « / » pour un DOSSIER (qui existe
+  // même sans index.html) : avec slash on cherche son index.html, sans slash
+  // le fichier lui-même. La requête et l'adresse affichée ne changent pas.
+  const rewrites = site.rewrites || []
+  rewrites.forEach((r, i) => {
+    if (!r.regex || !/^\/[A-Za-z0-9_\/.-]+$/.test(r.destination || '')) throw new Error(`réécriture non prise en charge : ${JSON.stringify(r)}`)
+    lines.push(
+      `${t}@w${i}s {`, `${t}${t}path_regexp ${raw(r.regex)}`, `${t}${t}path */`, `${t}${t}not file {path}index.html`, `${t}}`,
+      `${t}@w${i}f {`, `${t}${t}path_regexp ${raw(r.regex)}`, `${t}${t}not path */`, `${t}${t}not file {path}`, `${t}}`,
+    )
+  })
   lines.push(`${t}@dir {`, `${t}${t}file {path}/index.html`, `${t}${t}not path */`, `${t}${t}path_regexp dir ${raw('^(/[A-Za-z0-9_~-]+)+$')}`, `${t}}`, `${t}route {`)
   lines.push(...headerLines(site.headers, t + t))
   lines.push(`${t}${t}error @hidden 404`)
@@ -74,6 +88,7 @@ function httpsBlock(site, { host, root }, tls) {
   })
   lines.push(
     `${t}${t}redir @dir {re.dir.0}/{?query} 301`,
+    ...rewrites.flatMap((r, i) => [`${t}${t}rewrite @w${i}s ${r.destination}`, `${t}${t}rewrite @w${i}f ${r.destination}`]),
     `${t}${t}file_server {`,
     `${t}${t}${t}disable_canonical_uris`,
     `${t}${t}}`,
