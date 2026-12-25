@@ -36,8 +36,12 @@
     "lastCallAt": "2026-12-25T13:30:05.391Z"
   },
   "https://armenieinfo.tv/larmenie-va-saisir-la-cour-de-luee-concernant-les-restrictions-commerciales-russes/": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "fr": "L'Arménie déposera plainte auprès de la Cour de l'Union économique eurasiatique en janvier 2027 pour obtenir un avis consultatif sur les restrictions russes imposées depuis avril 2026 sur les produits arméniens. Cette démarche vise à lever ces mesures si aucune avancée n'est réalisée d'ici mi-janvier. Le ministre de l'Économie Gevorg Papoyan a indiqué que la question a été résolue politiquement suite à la rencontre entre Nikol Pachinian et Vladimir Poutine.",
+      "de": "Armenien plant vor der Wirtschaftsgerichtsbarkeit der Eurasischen Wirtschaftsunion (EWU) im Jänner 2027 einen Gutachtenantrag wegen russischer Einschränkungen armenischer Produkte. Dies soll erfolgen, wenn bis Mitte Jänner keine Fortschritte zur Aufhebung der Maßnahmen erzielt werden. Seit April 2026 verhängte Russland Importbeschränkungen für zahlreiche armenische Waren, die auch den Transit über Russland betrafen. Ministerpräsident Nikol Pachinian erklärte nach einem Treffen mit Wladimir Putin, die politische Frage dahinter sei geklärt worden.",
+      "it": "L'Armenia presenterà ricorso presso la Corte dell'Unione economica eurasiatica a gennaio 2027 per ottenere un parere consultivo sulle restrizioni russe sui prodotti armeni, in vigore dall'aprile 2026. La mossa sarà presa se non saranno raggiunti progressi d'qui metà gennaio. Il ministro dell'Economia Gevorg Papoyan ha dichiarato che la questione è stata risolta politicamente dopo l'incontro tra Nikol Pachinian e Vladimir Poutine."
+    },
     "url": "https://armenieinfo.tv/larmenie-va-saisir-la-cour-de-luee-concernant-les-restrictions-commerciales-russes/",
     "lang": "fr",
     "source": "armenieinfotv",
@@ -45,9 +49,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798166120-8600.jpg",
     "rubric": "politique",
     "date": "2026-12-25T11:30:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "hash": "c939ca35a671",
-    "lastCallAt": "2026-12-25T14:30:31.285Z"
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://armenpress.am/en/article/1269177": {
     "attempts": 1,
@@ -640,6 +644,24 @@
     "checkedAt": "2026-12-25T14:30:31.285Z",
     "hash": "be71feeb5ea0",
     "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
+  "https://armenpress.am/en/article/1269325": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenian President Vahagn Khachaturyan appointed Sos Avetisyan as head of Armenia's mission to the European Union. The decree was issued upon the Prime Minister's recommendation and cites constitutional and legal provisions regarding the diplomatic service. Avetisyan will lead the mission based in Brussels.",
+      "de": "Armenischer Präsident Vahagn Khachaturyan hat Sos Avetisyan zum Leiter der armenischen Mission bei der Europäischen Union ernannt. Der Erlass erfolgte auf Vorschlag des Premierministers und berief sich auf verfassungs- und gesetzliche Bestimmungen des diplomatischen Dienstes. Avetisyan leitet die Mission in Brüssel.",
+      "it": "Il presidente armeno Vahagn Khachaturyan ha nominato Sos Avetisyan capo della missione armena presso l'Unione Europea. Il decreto è stato emesso su proposta del primo ministro e si basa su disposizioni costituzionali e legislative sul servizio diplomatico. Avetisyan guiderà la missione con sede a Bruxelles."
+    },
+    "url": "https://armenpress.am/en/article/1269325",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Sos Avetisyan appointed head of Armenia’s mission to the EU",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/mxbxQEPLe4LUFs9qMxRLryP7PR4vUFXdYtzfA51t.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:39:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "hash": "545513cfb7d2",
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://armenpress.am/es/article/1269177": {
     "attempts": 1,
@@ -1812,9 +1834,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/09/29/oQEvb3Byggp6WNNH0I1luQUNGDqTiijVcCznD4AI.webp",
     "rubric": "monde",
     "date": "2026-12-25T13:47:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "hash": "ef187a0b2003",
-    "lastCallAt": "2026-12-25T14:30:31.285Z"
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://armenpress.am/hy/article/1269323": {
     "url": "https://armenpress.am/hy/article/1269323",
@@ -1864,6 +1886,31 @@
     "checkedAt": "2026-12-25T14:30:31.285Z",
     "hash": "1525df85191b",
     "lastCallAt": "2026-12-25T14:30:31.285Z"
+  },
+  "https://armenpress.am/hy/article/1269327": {
+    "url": "https://armenpress.am/hy/article/1269327",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Ժիրայր Անանյանը նշանակվել է Բուլղարիայում ՀՀ դեսպան",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/wv4htzFkF7cIYaWpbrmdjWFjmk2Kwelm8J0h201C.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:29:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269328": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269328",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Վահագն Խաչատուրյանին իր հավատարմագրերն է հանձնել ՀՀ-ում Սլովակիայի Հանրապետության նորանշանակ դեսպանը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/kzAiFnhw3r1vrPkpqGE8n8kgy56d8UIPy6TpTABz.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:46:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "hash": "8c16d84787c1",
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://armenpress.am/ru/article/1269177": {
     "attempts": 0,
@@ -2492,6 +2539,33 @@
     "rubric": "armenie",
     "date": "2026-12-25T14:21:00.000Z",
     "checkedAt": "2026-12-25T14:30:31.285Z"
+  },
+  "https://armenpress.am/ru/article/1269327": {
+    "url": "https://armenpress.am/ru/article/1269327",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Жирайр Ананян назначен Чрезвычайным и Полномочным послом Республики Армения в Республике Болгария",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/wv4htzFkF7cIYaWpbrmdjWFjmk2Kwelm8J0h201C.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:30:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1269328": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президенту Ваагну Хачатуряну вручили верительные грамоты новому послу Словакии Катарине Жаковой. Хачатурян пожелал ей плодотворной работы на благо укрепления отношений между Арменией и Словакией. Посол отметила намерение способствовать развитию многоотраслевого сотрудничества и углублению взаимодействия в экономической, образовательной и культурной сферах."
+    },
+    "url": "https://armenpress.am/ru/article/1269328",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Новоназначенный посол Словакии вручила верительные грамоты президенту Армении",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/kzAiFnhw3r1vrPkpqGE8n8kgy56d8UIPy6TpTABz.webp",
+    "rubric": "armenie",
+    "date": "2026-12-25T14:49:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "hash": "b2d48b4adb75",
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://civilnet.am/en/news/1016206": {
     "attempts": 1,
@@ -3755,6 +3829,39 @@
     "hash": "d6f78444f747",
     "lastCallAt": "2026-12-25T07:30:08.419Z"
   },
+  "https://en.armradio.am/2026/12/25/sos-avetisyan-appointed-head-of-armenias-mission-to-the-european-union/": {
+    "url": "https://en.armradio.am/2026/12/25/sos-avetisyan-appointed-head-of-armenias-mission-to-the-european-union/",
+    "lang": "en",
+    "source": "armradio",
+    "title": "Sos Avetisyan appointed Head of Armenia’s Mission to the European Union",
+    "image": "https://en.armradio.am/wp-content/uploads/2026/11/Sos-Avetisyan.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T14:36:31.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
+  "https://en.armradio.am/2026/12/25/viktor-biyagov-appointed-armenias-ambassador-to-the-united-kingdom/": {
+    "url": "https://en.armradio.am/2026/12/25/viktor-biyagov-appointed-armenias-ambassador-to-the-united-kingdom/",
+    "lang": "en",
+    "source": "armradio",
+    "title": "Viktor Biyagov appointed Armenia’s Ambassador to the United Kingdom",
+    "image": "https://en.armradio.am/wp-content/uploads/2026/12/Viktor-Biyagov-768x449.jpeg",
+    "rubric": "politique",
+    "date": "2026-12-25T14:32:52.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
+  "https://en.armradio.am/2026/12/25/zhirayr-ananyan-appointed-armenias-ambassador-to-bulgaria/": {
+    "url": "https://en.armradio.am/2026/12/25/zhirayr-ananyan-appointed-armenias-ambassador-to-bulgaria/",
+    "lang": "en",
+    "source": "armradio",
+    "title": "Zhirayr Ananyan appointed Armenia’s Ambassador to Bulgaria",
+    "image": "https://en.armradio.am/wp-content/uploads/2026/12/1761375612608-768x422.jpeg",
+    "rubric": "politique",
+    "date": "2026-12-25T14:31:34.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
   "https://hy.armradio.am/archives/779152": {
     "attempts": 2,
     "resumes": {
@@ -4028,6 +4135,45 @@
     "hash": "c2582ccdd425",
     "lastCallAt": "2026-12-25T14:30:31.285Z"
   },
+  "https://hy.armradio.am/archives/779334": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779334",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "«3+3»-ը՝ Բաքվում, այնուհետև Երևանում․ տարածաշրջանային երկխոսության նոր փուլը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/17293384335862-768x512.jpeg",
+    "rubric": "politique",
+    "date": "2026-12-25T14:50:19.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "hash": "109b3f60363e",
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
+  },
+  "https://hy.armradio.am/archives/779336": {
+    "url": "https://hy.armradio.am/archives/779336",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Սահմանազատում՝ TRIPP-ի համար․ ո՞ր ուղղությամբ կլինի դելիմիտացիան",
+    "image": "https://hy.armradio.am/wp-content/uploads/2025/09/sahman-768x609-1.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T14:40:30.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
+  "https://hy.armradio.am/archives/779340": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779340",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "12 ամիս, 12 հանդիպում, 7-9 մլն դոլար՝ ազդակիր համայնքներին․ «Լիդիան Արմենիա»-ի տարեվերջյան ամփոփումը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/lidian-768x421.jpg",
+    "rubric": "economie",
+    "date": "2026-12-25T14:36:14.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "hash": "7af6b83563a6",
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
+  },
   "https://med.news.am/en/news/43458": {
     "attempts": 1,
     "resumes": {
@@ -4102,9 +4248,9 @@
     "image": "https://med.news.am/storage/media/26/12/24/GdPTDu085TPQOtZF.webp",
     "rubric": "societe",
     "date": "2026-12-25T13:39:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "hash": "2e464156dbc9",
-    "lastCallAt": "2026-12-25T14:30:31.285Z"
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://med.news.am/hy/news/43458": {
     "attempts": 1,
@@ -4181,9 +4327,9 @@
     "image": "https://med.news.am/storage/media/26/12/24/GdPTDu085TPQOtZF.webp",
     "rubric": "societe",
     "date": "2026-12-25T13:39:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "hash": "ed447cd7e627",
-    "lastCallAt": "2026-12-25T14:30:31.285Z"
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://med.news.am/hy/news/43465": {
     "attempts": 2,
@@ -4276,9 +4422,9 @@
     "image": "https://med.news.am/storage/media/26/12/24/GdPTDu085TPQOtZF.webp",
     "rubric": "societe",
     "date": "2026-12-25T13:39:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "hash": "a2d7303c5569",
-    "lastCallAt": "2026-12-25T14:30:31.285Z"
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://med.news.am/ru/news/43465": {
     "attempts": 0,
@@ -4547,6 +4693,66 @@
     "rubric": "politique",
     "date": "2026-12-25T13:28:00.000Z",
     "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/en/news/1083638": {
+    "attempts": 1,
+    "resumes": {
+      "en": "President Vladimir Putin stated that unemployment is practically non-existent in Russia, noting the country holds the fourth-largest economy globally. He identified labor shortages as a challenge requiring increased productivity and highlighted defense spending as the third-largest budget item, stressing the need to balance military and civilian sectors. Putin also emphasized the growing role of high technology and the need to boost exports of non-resource goods."
+    },
+    "url": "https://news.am/en/news/1083638",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Putin: Unemployment practically non-existent in Russia",
+    "image": "https://news.am/storage/media/26/12/24/oKSby2fQ8mRRu3hg.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T14:03:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "hash": "68cd040f8b5a",
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
+  },
+  "https://news.am/en/news/1083639": {
+    "url": "https://news.am/en/news/1083639",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Iran FM on TRIPP project: We oppose any US presence in Caucasus",
+    "image": "https://news.am/storage/media/26/12/18/i1PuMXcNulyOuko8.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:39:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
+  "https://news.am/en/news/1083640": {
+    "url": "https://news.am/en/news/1083640",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Sos Avetisyan appointed Head of Armenia Mission to EU",
+    "image": "https://news.am/storage/media/26/12/25/viNiX1lX3jLeq5qL.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:35:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
+  "https://news.am/en/news/1083641": {
+    "url": "https://news.am/en/news/1083641",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Viktor Biyagov becomes Armenia's new ambassador to UK",
+    "image": "https://news.am/storage/media/26/12/25/c9k6SB184dI2Ojr1.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T13:38:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
+  "https://news.am/en/news/1083656": {
+    "url": "https://news.am/en/news/1083656",
+    "lang": "en",
+    "source": "newsam",
+    "title": "More than 70 members of Congress oppose lifting restrictions on providing US military aid to Azerbaijan",
+    "image": "https://news.am/storage/media/26/11/24/tPnxXia8sZRETayM.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T14:30:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "stub": true
   },
   "https://news.am/hy/news/1083373": {
@@ -5635,6 +5841,17 @@
     "checkedAt": "2026-12-25T14:30:31.285Z",
     "stub": true
   },
+  "https://news.am/hy/news/1083656": {
+    "url": "https://news.am/hy/news/1083656",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ Կոնգրեսի ավելի քան 70 անդամ դեմ է արտահայտվել Ադրբեջանին օգնություն տրամադրելու սահմանափակումների վերացմանը",
+    "image": "https://news.am/storage/media/26/11/24/tPnxXia8sZRETayM.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T14:30:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1083373": {
     "attempts": 1,
     "resumes": {
@@ -6439,6 +6656,17 @@
     "checkedAt": "2026-12-25T13:30:05.391Z",
     "stub": true
   },
+  "https://news.am/ru/news/1083622": {
+    "url": "https://news.am/ru/news/1083622",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Варданов о проблеме без вести пропавших: Переговоры с Азербайджаном вели недостаточно хорошо",
+    "image": "https://i.ytimg.com/vi/Kc4WmS-493g/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T12:58:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1083635": {
     "url": "https://news.am/ru/news/1083635",
     "lang": "ru",
@@ -6448,6 +6676,17 @@
     "rubric": "politique",
     "date": "2026-12-25T13:21:00.000Z",
     "checkedAt": "2026-12-25T14:30:31.285Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1083637": {
+    "url": "https://news.am/ru/news/1083637",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Анжела Товмасян: Полностью согласна с тем, что сказал Севак Акопян - он представил факты",
+    "image": "https://i.ytimg.com/vi/s5C1oCDwj5k/maxresdefault.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T13:31:35.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "stub": true
   },
   "https://news.am/ru/news/1083638": {
@@ -6522,8 +6761,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1083656": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "Более 70 конгрессменов США, включая представителей Палаты представителей Джима Косты и Фрэнка Паллона, а сенаторов Шелтона Уайтхауса и Джека Рида, выступили против решения президента Дональда Трампа об отмене ограничений на американскую помощь Азербайджану. Коалиция призвала к немедленному применению раздела 907 Закона о поддержке свободы, требуя предоставить Конгрессу отчет с доказательствами выполнения Азербайджаном условий. Законодатели выразили обеспокоенность тем, что отмена ограничений при отсутствии мирного договора и нерешенными проблемами в сфере прав человека поощряет азербайджанскую агрессию."
+    },
     "url": "https://news.am/ru/news/1083656",
     "lang": "ru",
     "source": "newsam",
@@ -6531,9 +6772,9 @@
     "image": "https://news.am/storage/media/26/11/24/tPnxXia8sZRETayM.webp",
     "rubric": "politique",
     "date": "2026-12-25T14:30:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "hash": "593dffb7d359",
-    "lastCallAt": "2026-12-25T14:30:31.285Z"
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://ru.armradio.am/2026/12/25/%d0%b0%d0%bd%d0%b0%d0%b8%d1%82-%d0%b0%d1%80%d0%be%d1%8f%d0%bd-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%ba%d0%b0-%d0%bc%d0%b8%d1%80%d0%b0-%d0%bf%d0%be-%d0%b1%d0%be%d0%ba%d1%81/": {
     "attempts": 1,
@@ -6550,6 +6791,17 @@
     "checkedAt": "2026-12-25T11:30:23.899Z",
     "hash": "b9b07960a6f7",
     "lastCallAt": "2026-12-25T11:30:23.899Z"
+  },
+  "https://ru.armradio.am/2026/12/25/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb%d0%b8-%d1%83%d0%bf%d1%80%d0%be%d1%89%d0%b5%d0%bd%d0%b8%d0%b5-%d1%82/": {
+    "url": "https://ru.armradio.am/2026/12/25/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb%d0%b8-%d1%83%d0%bf%d1%80%d0%be%d1%89%d0%b5%d0%bd%d0%b8%d0%b5-%d1%82/",
+    "lang": "ru",
+    "source": "armradio",
+    "title": "Армения и Грузия обсудили упрощение таможенных процедур и улучшение транзитных условий",
+    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/39hJONKvTUprwygP1xq526SCaABtoK6C3ro1XTi9-768x512.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T14:19:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "stub": true
   },
   "https://ru.armradio.am/2026/12/25/%d0%b1%d0%be%d0%bb%d0%b5%d0%b5-400-000-%d1%87%d0%b5%d0%bb%d0%be%d0%b2%d0%b5%d0%ba-%d0%bf%d1%80%d0%be%d0%be%d0%bf%d0%b5%d1%80%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d1%8b-%d0%b2-%d0%b0%d1%80/": {
     "attempts": 1,
@@ -6592,6 +6844,17 @@
     "rubric": "monde",
     "date": "2026-12-25T12:40:35.000Z",
     "checkedAt": "2026-12-25T13:30:05.391Z",
+    "stub": true
+  },
+  "https://ru.armradio.am/2026/12/25/%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b0-%d1%81%d0%be%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%bc%d0%b8%d1%80%d0%bd%d0%be%d0%bc%d1%83/": {
+    "url": "https://ru.armradio.am/2026/12/25/%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b0-%d1%81%d0%be%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%bc%d0%b8%d1%80%d0%bd%d0%be%d0%bc%d1%83/",
+    "lang": "ru",
+    "source": "armradio",
+    "title": "Грузия готова содействовать мирному процессу между Арменией и Азербайджаном",
+    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/dNlzDtGoexvKJ3c9EHsE4vYOvKG0kQIUzZjhRN5w-768x512.jpg",
+    "rubric": "politique",
+    "date": "2026-12-25T13:34:00.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "stub": true
   },
   "https://ru.armradio.am/2026/12/25/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bf%d1%80%d0%be%d0%b2%d1%91%d0%bb-%d0%b2%d1%81%d1%82%d1%80-2/": {
@@ -6653,6 +6916,22 @@
     "checkedAt": "2026-12-25T07:30:08.419Z",
     "hash": "81af374f9e74",
     "lastCallAt": "2026-12-25T07:30:08.419Z"
+  },
+  "https://ru.armradio.am/2026/12/25/%d1%86%d0%b5%d0%bd%d1%82%d1%80%d0%be%d0%b1%d0%b0%d0%bd%d0%ba-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%ba%d1%83%d1%80%d1%81%d1%8b-%d0%b2%d0%b0%d0%bb%d1%8e%d1%82-%d0%b8-%d1%86%d0%b5%d0%bd%d1%8b/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Центробанк Армении сообщил о снижении курса доллара до 357,13 драма и евро до 381,56 драма 25 декабря 2026 года. Курс российского рубля вырос до 4,3452 драма, а британский фунт опустился до 456,2 драма. Цены на драгоценные металлы: золото снизилось до 41 126 драмов, серебро — до 474,67 драмов."
+    },
+    "url": "https://ru.armradio.am/2026/12/25/%d1%86%d0%b5%d0%bd%d1%82%d1%80%d0%be%d0%b1%d0%b0%d0%bd%d0%ba-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%ba%d1%83%d1%80%d1%81%d1%8b-%d0%b2%d0%b0%d0%bb%d1%8e%d1%82-%d0%b8-%d1%86%d0%b5%d0%bd%d1%8b/",
+    "lang": "ru",
+    "source": "armradio",
+    "title": "Центробанк Армении: курсы валют и цены на драгоценные металлы на 25.12.2026",
+    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/75u0p3FYFZlUDDJCnJ974mBY629dZNSIJdmodmpN-768x512.webp",
+    "rubric": "economie",
+    "date": "2026-12-25T14:40:31.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "hash": "731d9fff6e2c",
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://soyarmenio.com/200-camiones-gas-licuado-armenia-varados/": {
     "attempts": 1,
@@ -6882,7 +7161,7 @@
     "lastCallAt": "2026-12-25T13:30:05.391Z"
   },
   "https://sport.news.am/arm/news/171131/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171131/",
     "lang": "hy",
@@ -6891,9 +7170,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171131.jpg",
     "rubric": "sports",
     "date": "2026-12-25T14:18:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
     "hash": "60bf3ac4398d",
-    "lastCallAt": "2026-12-25T14:30:31.285Z"
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://sport.news.am/eng/news/171124/": {
     "attempts": 0,
@@ -7031,5 +7310,31 @@
     "checkedAt": "2026-12-25T02:31:48.038Z",
     "hash": "b0fea426367f",
     "lastCallAt": "2026-12-25T02:31:48.038Z"
+  },
+  "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/",
+    "lang": "fr",
+    "source": "californiacourier",
+    "title": "Des Turcs volent au secours de Sinanyan après que la FRA l’a déclaré « personne indésirable »",
+    "image": null,
+    "rubric": "opinion",
+    "date": "2026-12-25T15:00:56.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z"
+  },
+  "https://www.thecaliforniacourier.com/former-member-of-parliament-mher-sedrakyan-affiliates-agree-to-7-8-million-asset-confiscation-settlement/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://www.thecaliforniacourier.com/former-member-of-parliament-mher-sedrakyan-affiliates-agree-to-7-8-million-asset-confiscation-settlement/",
+    "lang": "en",
+    "source": "californiacourier",
+    "title": "Former Member of Parliament Mher Sedrakyan, affiliates agree to $7.8 million asset confiscation settlement",
+    "image": "/cc/590884572cd1c5a4.webp",
+    "rubric": "politique",
+    "date": "2026-12-25T14:59:31.000Z",
+    "checkedAt": "2026-12-25T15:02:56.838Z",
+    "hash": "f0293b06d23a",
+    "lastCallAt": "2026-12-25T15:02:56.838Z"
   }
 }
