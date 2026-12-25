@@ -239,3 +239,51 @@ test('image de la vidéo relue à la publication : la fusion attend, la fusion �
   assert.ok(merged.includes(`grep -q "${SHORT_IMAGE_REFETCHED_MARK}"`))
   assert.match(merged, /if \[ -z "\$drafted" \] && \[ -z "\$imgheld" \]; then gh workflow run video\.yml/)
 })
+
+// Une PR culture/* qui touche du code ne fusionne jamais d'elle-même, même
+// cochée « Faits vérifiés » : le contrôle porte sur le commit exact qui
+// tourne puis fusionne (compare base...SHA), avec le module de la BASE, et
+// AVANT npm ci (un package.json de la PR exécuterait son code).
+test('articles-publish contrôle les chemins avant de fusionner', async () => {
+  const y = await read('articles-publish.yml')
+  assert.ok(y.includes('git show FETCH_HEAD:scripts/robot-paths-check.mjs'), 'CLI lu sur la base')
+  assert.ok(y.includes('git show FETCH_HEAD:scripts/lib/robot-paths.mjs'), 'liste lue sur la base')
+  const npmCi = y.indexOf('- run: npm ci')
+  assert.ok(y.indexOf('garde/scripts/robot-paths-check.mjs" --culture') > 0, 'liste de la culture')
+  const premier = y.indexOf('bash -e "$RUNNER_TEMP/garde/verifier.sh" "$(git rev-parse HEAD)"')
+  assert.ok(premier > 0 && premier < npmCi, 'commit relu jugé avant npm ci')
+  const dernier = y.indexOf('bash -e "$RUNNER_TEMP/garde/verifier.sh" "$SHA"')
+  const fusion = y.indexOf('GH_TOKEN="$MERGE_TOKEN" gh pr merge')
+  assert.ok(dernier > npmCi && dernier < fusion, 'commit final rejugé juste avant la fusion')
+  assert.ok(dernier < y.lastIndexOf('node scripts/culture-check.mjs'), 'avant le contrôle final (code de la branche)')
+  assert.ok(y.slice(dernier, fusion).includes('SHA="$(git rev-parse HEAD)"') === false, 'le SHA jugé est celui fusionné')
+  assert.ok(y.lastIndexOf('SHA="$(git rev-parse HEAD)"', dernier) > y.lastIndexOf('- name:', dernier), 'SHA pris dans la même étape')
+  assert.match(y, /--match-head-commit "\$SHA"/)
+  assert.match(y, /repos\/\$GITHUB_REPOSITORY\/compare\//)
+  assert.match(y, /previous_filename/, 'un renommage compte aussi son ancien chemin')
+  assert.match(y, /gh pr comment "\$PR" --body-file "\$RUNNER_TEMP\/hors-culture\.md"/)
+})
+
+// Une fusion faite avec le jeton de l'App déclenche `pull_request: closed` :
+// articles-merged.yml ne doit répondre qu'aux fusions humaines (sinon vidéos
+// rendues deux fois — 56 requêtes TTS par sujet sur un quota de 100/jour).
+test('articles-merged : une fusion par un robot ne relance rien', async () => {
+  const y = await read('articles-merged.yml')
+  assert.match(y, /!endsWith\(github\.event\.pull_request\.merged_by\.login, '\[bot\]'\)/)
+})
+
+test('le jeton de l’App sert au push de main et à la fusion, jamais aux autres appels gh', async () => {
+  for (const f of ['articles-closed.yml', 'articles-ideas.yml', 'articles-merged.yml']) {
+    const y = await read(f)
+    assert.match(y, /token: \$\{\{ steps\.app\.outputs\.token \|\| github\.token \}\}/, `${f} : checkout`)
+    assert.match(y, /permission-contents: write/, f)
+  }
+  const p = await read('articles-publish.yml')
+  // Le checkout de la branche relue garde GITHUB_TOKEN : un push de l'App y
+  // déclencherait `synchronize`, donc une publication qui annule celle-ci.
+  const co = p.slice(p.indexOf('actions/checkout@'), p.indexOf('\n      - ', p.indexOf('actions/checkout@')))
+  assert.doesNotMatch(co, /token:/)
+  assert.match(p, /GH_TOKEN="\$MERGE_TOKEN" gh pr merge/)
+  assert.match(p, /MERGE_TOKEN: \$\{\{ steps\.app\.outputs\.token \|\| github\.token \}\}/)
+  assert.match(p, /permission-pull-requests: write/)
+})

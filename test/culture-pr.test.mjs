@@ -5,6 +5,7 @@ import { AUTO_START, AUTO_END, buildAutoSection, buildPrBody, replaceAutoSection
 import { SHORT_IMAGE_REFETCHED_MARK } from '../scripts/lib/culture-short-credits.mjs'
 import { factsChecked } from '../scripts/lib/culture-validate.mjs'
 import { meta } from './helpers/culture-fixture.mjs'
+import { QUESTION_FALLBACK } from '../scripts/lib/culture-short.mjs'
 
 const base = { title: 'Komitas', frBody: 'Premier paragraphe.\n\n## Intertitre\n\n### Sous-titre\n\nSecond.', meta: meta('komitas'), unsupported: { facts: [], names: [] }, editorial: [], overlap: 0.03, warnings: [] }
 
@@ -331,4 +332,9 @@ test('F8 : les images relues à la publication portent la marque, crédit en cod
   assert.ok(lines[0].startsWith(`- ⏸️ image 3 de la vidéo — ${SHORT_IMAGE_REFETCHED_MARK} : [File:N.jpg](https://c/File:N.jpg) — \`Auteur\`, \`CC0\``))
   assert.equal(lines[1], '  <img src="https://u/n.jpg" width="160">')
   assert.deepEqual(refetchedImageLines([], SHORT_IMAGE_REFETCHED_MARK), [])
+})
+
+test('shortLines : question au spectateur, ou question fixe signalée', () => {
+  assert.ok(shortLines({ ...SHORT, ytQuestion: 'Et vous ?' }).includes('Question au spectateur : Et vous ?'))
+  assert.ok(shortLines(SHORT).includes(`Question au spectateur : (question fixe) ${QUESTION_FALLBACK.fr}`))
 })

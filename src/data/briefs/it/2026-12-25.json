@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "lang": "it",
+  "generatedAt": "2026-12-25T03:30:10.281Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Le panorama quotidiano delle notizie dall'Armenia.",
+  "topics": [
+    {
+      "title": "Visita ufficiale del ministro degli Esteri armeno in Georgia",
+      "text": "Il ministro degli Affari esteri e del Commercio internazionale dell'Armenia si recherà in visita ufficiale in Georgia. L'incontro mira a rafforzare i rapporti bilaterali tra i due paesi.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269239",
+          "title": "Le ministre arménien des Affaires étrangères et du Commerce international sera en visite officielle en Géorgie"
+        }
+      ]
+    },
+    {
+      "title": "Nomina di Arman Hovhannisyan a capo della missione presso l'OTAN",
+      "text": "Arman Hovhannisyan è stato nominato capo della missione dell'Armenia presso l'OTAN. La nomina rafforza il ruolo del paese nell'alleanza atlantica.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269223",
+          "title": "Arman Hovhannisyan nommé chef de la mission de l’Arménie auprès de l’OTAN"
+        }
+      ]
+    },
+    {
+      "title": "Nuovo ambasciatore del Giappone in Armenia",
+      "text": "Il nuovo ambasciatore del Giappone in Armenia ha presentato le lettere credenziali a Vahagn Khatchatourian. L'evento segna l'avvio di una nuova fase nelle relazioni bilaterali tra i due stati.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269222",
+          "title": "Le nouvel ambassadeur du Japon en Arménie a présenté ses lettres de créance à Vahagn Khatchatourian"
+        }
+      ]
+    },
+    {
+      "title": "Accordo per le prossime riunioni del formato 3+3",
+      "text": "È stato trovato un accordo per tenere le prossime due riunioni ministeriali del formato « 3+3 » in Azerbaigian e in Armenia. L'iniziativa mira a promuovere la cooperazione regionale.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269206",
+          "title": "Un accord a été trouvé pour tenir les deux prochaines réunions ministérielles du format « 3+3 » en Azerbaïdjan et en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Espansione delle relazioni commerciali tra Armenia e Azerbaigian",
+      "text": "Baïramov ha fatto il punto su un ampliamento delle relazioni commerciali tra Armenia e Azerbaigian. I due paesi stanno lavorando per rafforzare i legami economici.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269202",
+          "title": "Baïramov fait état d’un élargissement des relations commerciales entre l’Arménie et l’Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Intelligenza artificiale nel sistema di appalti pubblici",
+      "text": "Il governo ha introdotto l'intelligenza artificiale e nuove regole nel sistema di appalti pubblici. La riforma mira a modernizzare e rendere più trasparenti le procedure.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269182",
+          "title": "Le gouvernement introduit l’intelligence artificielle et de nouvelles règles dans le système de passation des marchés publics"
+        }
+      ]
+    },
+    {
+      "title": "Participazione dell'Armenia a progetti di cooperazione industriale UEEA",
+      "text": "L'Armenia partecipa a cinque progetti di cooperazione industriale all'interno dell'UEEA, secondo Gohar Barseghyan. L'iniziativa fa parte di un più ampio programma di sviluppo industriale regionale.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269185",
+          "title": "L’Arménie participe à cinq projets de coopération industrielle au sein de l’UEEA, selon Gohar Barseghyan"
+        }
+      ]
+    }
+  ]
+}

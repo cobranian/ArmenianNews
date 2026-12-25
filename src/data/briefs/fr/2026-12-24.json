@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-24",
+  "lang": "fr",
+  "generatedAt": "2026-12-24T04:30:18.822Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "L'actualité arménienne du jour est marquée par le bilan du Premier ministre Pashinian à Miami, les préparatifs électoraux locaux et une série d'annonces officielles allant de la sécurité à l'économie.",
+  "topics": [
+    {
+      "title": "Pashinian à Miami : triomphe politique mais défis internes",
+      "text": "Le Premier ministre Nikol Pashinian a connu un succès lors d'une événement à Miami, bien que des interrogations subsistent quant à son soutien au sein de la société arménienne. Cette visite s'inscrit dans un contexte de redéfinition des alliances régionales.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/podcast-pachinian-triomphe-a-miami-mais-perd-il-larmenie/",
+          "title": "Podcast | Pachinian triomphe à Miami, mais perd-il l’Arménie ?"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-preside-la-10e-reunion-du-comite-dinvestissement-public/",
+          "title": "Le Premier ministre Pachinian préside la 10e réunion du Comité d’investissement public"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016150",
+          "title": "Entre l'UE et l'Union eurasiatique, Pachinian promet de laisser le dernier mot aux Arméniens"
+        }
+      ]
+    },
+    {
+      "title": "Débat sur l'exploration aurifère dans la province de Lori",
+      "text": "L'exploitation aurifère suscite un vif débat dans la province de Lori, les autorités et la population s'interrogeant sur les impacts environnementaux et économiques du projet.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lexploration-aurifere-suscite-un-debat-houleux-dans-la-province-de-lori-en-armenie/",
+          "title": "L’exploration aurifère suscite un débat houleux dans la province de Lori en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Nouvelle Constitution et dépendance judiciaire",
+      "text": "Avec l'adoption de la nouvelle Constitution, il est envisagé que les juges puissent dépendre de la majorité au pouvoir, soulevant des préoccupations quant à l'indépendance de la justice.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016159",
+          "title": "Avec la nouvelle Constitution, les juges pourraient dépendre de la majorité au pouvoir"
+        }
+      ]
+    },
+    {
+      "title": "Lil Pump investi une rue du centre d'Erevan",
+      "text": "Le rappeur mondialement connu Lil Pump a été filmé en train de traverser une rue du centre d'Erevan, attirant l'attention des médias et des passants.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269089",
+          "title": "Le rappeur de renommée mondiale Lil Pump a balayé une rue du centre d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Railway modernization : un défi vital selon Fanian",
+      "text": "L'économiste Fanian juge la remise à niveau du réseau ferroviaire arménien comme étant difficile à mettre en œuvre, mais considérée comme vitale pour le développement du pays.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36767/",
+          "title": "Arménie : l’économiste Fanian juge la remise à niveau du rail difficile mais vitale"
+        }
+      ]
+    },
+    {
+      "title": "Mise en place du système de passeports biométriques OACI",
+      "text": "L'Arménie a rejoint le système international de vérification des passeports biométriques de l'OACI, une étape technique importante pour les contrôles frontaliers.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/larmenie-rejoint-le-systeme-international-de-verification-des-passeports-biometriques-de-loaci",
+          "title": "L’Arménie rejoint le système international de vérification des passeports biométriques de l’OACI"
+        }
+      ]
+    }
+  ]
+}

@@ -24,7 +24,7 @@ import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
 import { rankTopics, availableTopics, queueFull, needsIdeas } from './lib/culture-topic.mjs'
 import { articleSlugs } from './lib/culture-load.mjs'
-import { chatDraft } from './lib/culture-llm.mjs'
+import { chatDraft, chatClaudeFirst } from './lib/culture-llm.mjs'
 import {
   buildDraftMessages, buildIdeasMessages, parseArticleJson, parseIdeas, eventFacts,
 } from './lib/culture-prompts.mjs'
@@ -170,7 +170,7 @@ async function draftArticle({ topic, event }) {
   // Partagé par l'article et sa vidéo : après un repli, le Short va droit au
   // modèle de secours qui a répondu (même ton, pas de délai perdu).
   const sticky = {}
-  const draftRes = await chatDraft({ messages: buildDraftMessages({ topic, entity, sources, facts, event }), sticky })
+  const draftRes = await chatClaudeFirst({ messages: buildDraftMessages({ topic, entity, sources, facts, event }), sticky })
   if (draftRes.fellBack) warnings.push(`Rédigé par le modèle de secours ${draftRes.model} (Gemini indisponible).`)
   const draft = parseArticleJson(draftRes.text)
   if (!draft) throw new Error(`brouillon illisible (JSON attendu) — modèle ${draftRes.model}`)

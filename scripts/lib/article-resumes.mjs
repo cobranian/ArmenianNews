@@ -44,7 +44,8 @@ export const MAX_CALLS_PER_DAY = 600
 export const RESERVED = 200
 // Articles de la une par passage (~320 neufs par jour, mesuré le 1er déc. 2026).
 export const MAX_FRONT = 24
-// Gemini est PAYANT (toute la une : ~50 $/mois) : secours de la une seulement.
+// Gemini est PAYANT au-delà du quota de la clé gratuite (toute la une : ~50 $/mois) :
+// secours de la une seulement, tant que ce quota n'a pas été mesuré.
 export const MAX_GEMINI_PER_DAY = 40
 // Au-delà de cet échec par hôte et par passage, l'hôte est sauté jusqu'au passage
 // suivant (armradio défié, asbarez 403 depuis la CI : sans quoi ils mangent le plafond).

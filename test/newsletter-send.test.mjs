@@ -146,7 +146,7 @@ test('workflow : planifié seulement si NEWSLETTER_ENABLED, à :50 (hors du push
   const yml = await readFile(new URL('../.github/workflows/newsletter.yml', import.meta.url), 'utf-8')
   assert.match(yml, /cron: '50 5 \* \* 1,2,3'/)
   assert.ok(
-    yml.includes("if: github.event_name == 'workflow_dispatch' || vars.NEWSLETTER_ENABLED == 'true'"),
+    yml.includes("if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.NEWSLETTER_ENABLED == 'true')"),
     'le job planifié doit être gardé par vars.NEWSLETTER_ENABLED',
   )
 })

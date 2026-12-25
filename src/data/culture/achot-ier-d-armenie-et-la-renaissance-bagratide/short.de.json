@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Königliche Renaissance",
+      "title": "Vier Jahrhunderte",
+      "text": "Aschot I. richtet den Thron Armeniens mehr als vier Jahrhunderte nach dem Ende der Arsakiden wieder auf.",
+      "spoken": "Aschot I. richtet den Thron mehr als vier Jahrhunderte nach seinem Fall auf.",
+      "big": false
+    },
+    {
+      "eyebrow": "Diplomatie · Macht",
+      "title": "862",
+      "text": "Im Jahr 862 ernennt ihn der Kalif zum Fürsten der Fürsten, ein Rang, den Byzanz anerkennt.",
+      "spoken": "862 erkennen das Kalifat und Byzanz seine fürstliche Vorherrschaft an.",
+      "big": true
+    },
+    {
+      "eyebrow": "Sakrale Kunst · Garni",
+      "title": "879",
+      "text": "879 wird in Garni der älteste präzise datierte Chatschkar für seine Gemahlin gemeisselt.",
+      "spoken": "879 wird der älteste datierte Chatschkar für seine Gemahlin geschaffen.",
+      "big": true
+    },
+    {
+      "eyebrow": "Die Krönung",
+      "title": "Um 885",
+      "text": "Um 885 erhält Aschot die Königskrone vom Kalifen und Geschenke des byzantinischen Kaisers.",
+      "spoken": "Um 885 wird er mit Zustimmung von Kalif und Byzanz zum König gesalbt.",
+      "big": true
+    },
+    {
+      "eyebrow": "Wohlstand",
+      "title": "Gold und Silber",
+      "text": "Durch das zentralisierte Steuerwesen füllen sich die Kassen und Städte blühen im Frieden auf.",
+      "spoken": "Das zentralisierte Steuerwesen füllt die Kassen mit Gold und Silber.",
+      "big": false
+    },
+    {
+      "eyebrow": "Apostolischer Glaube",
+      "title": "Unabhängigkeit",
+      "text": "Auf einem Konzil lehnt er die Glaubensunion mit Konstantinopel ab, ohne das Bündnis zu brechen.",
+      "spoken": "Er lehnt die Glaubensunion mit Byzanz ab, ohne das Bündnis zu lösen.",
+      "big": false
+    },
+    {
+      "eyebrow": "Bagratidisches Erbe",
+      "title": "Vermächtnis",
+      "text": "Bei seinem Tod im Jahr 890 hinterlässt er ein Reich, das seine Dynastie bis ins 11. Jahrhundert führt.",
+      "spoken": "Seine Dynastie leitet die Geschicke bis ins 11. Jahrhundert.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Aschot I.",
+  "ytTitle": "Aschot I., der Erneuerer des armenischen Königtums im 9. Jahrhundert",
+  "ytLead": "Im 9. Jahrhundert stellte Aschot I. Bagratuni das armenische Königtum nach vier Jahrhunderten wieder her. Von Kalifat und Byzanz anerkannt, begründete er ein goldenes Zeitalter.",
+  "sourceHash": "fcf9eeb63e50bfb48b1a3a294f066cc1b44ac42e28caf24a16e3045a2b489bc9",
+  "model": "gemini-flash-latest"
+}

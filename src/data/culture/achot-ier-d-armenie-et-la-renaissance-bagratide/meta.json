@@ -1,0 +1,126 @@
+{
+  "slug": "achot-ier-d-armenie-et-la-renaissance-bagratide",
+  "qid": "Q463419",
+  "rubrique": "histoire",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Achot Ier d'Arménie",
+      "url": "https://fr.wikipedia.org/wiki/Achot_Ier_d'Arm%C3%A9nie",
+      "revision": 242324910,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Ashot I of Armenia",
+      "url": "https://en.wikipedia.org/wiki/Ashot_I_of_Armenia",
+      "revision": 1391528195,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Աշոտ Ա Մեծ",
+      "url": "https://hy.wikipedia.org/wiki/%D4%B1%D5%B7%D5%B8%D5%BF_%D4%B1_%D5%84%D5%A5%D5%AE",
+      "revision": 10885212,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Ашот I",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%88%D0%BE%D1%82_I",
+      "revision": 155139293,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "de",
+      "title": "Aschot I. (Armenien)",
+      "url": "https://de.wikipedia.org/wiki/Aschot_I._(Armenien)",
+      "revision": 272900574,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "it",
+      "title": "Ashot I",
+      "url": "https://it.wikipedia.org/wiki/Ashot_I",
+      "revision": 147068973,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "es",
+      "title": "Ashot I de Armenia",
+      "url": "https://es.wikipedia.org/wiki/Ashot_I_de_Armenia",
+      "revision": 157077043,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Ashot Medz.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ashot_Medz.png",
+      "width": 321,
+      "height": 320,
+      "mime": "image/png",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ashot_Medz.png"
+    },
+    {
+      "file": "File:Ashot III.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ashot_III.jpg/1920px-Ashot_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4277,
+      "height": 3131,
+      "mime": "image/jpeg",
+      "author": "Armenak Margarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ashot_III.jpg"
+    },
+    {
+      "file": "File:Ashot Harutyunyan at Artists Union of Armenia.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ashot_Harutyunyan_at_Artists_Union_of_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1588,
+      "height": 1703,
+      "mime": "image/jpeg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ashot_Harutyunyan_at_Artists_Union_of_Armenia.jpg"
+    },
+    {
+      "file": "File:Ashot III the Merciful.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ashot_III_the_Merciful.jpg/1920px-Ashot_III_the_Merciful.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3532,
+      "height": 2712,
+      "mime": "image/jpeg",
+      "author": "Armenak Margarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ashot_III_the_Merciful.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Ashot Medz.png",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ashot_Medz.png",
+    "width": 321,
+    "height": 320,
+    "mime": "image/png",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:Ashot_Medz.png",
+    "focusY": 0.2
+  },
+  "agendaEvent": null,
+  "overlap": 0.008,
+  "model": "gemini-flash-latest",
+  "shortImages": []
+}

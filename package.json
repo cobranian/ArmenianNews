@@ -42,7 +42,8 @@
     "culture:short-images": "node scripts/culture-short-images.mjs",
     "actu:publish": "node scripts/actu-publish.mjs",
     "actu:langs": "node scripts/actu-langs.mjs",
-    "musique:copie": "node scripts/musique-copie.mjs"
+    "musique:copie": "node scripts/musique-copie.mjs",
+    "caddy:gen": "node scripts/caddy-gen.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -59,7 +60,7 @@
     "globals": "^15.15.0",
     "puppeteer-core": "^25.6.0",
     "sharp": "^0.35.5",
-    "vite": "^6.0.7"
+    "vite": "^6.4.6"
   },
   "overrides": {
     "minimatch": "^11.0.1"

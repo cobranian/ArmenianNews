@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-20",
+  "lang": "de",
+  "generatedAt": "2026-12-20T03:30:33.419Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Die armenische Nachrichtenlage am heutigen Tag wird von politischen Entwicklungen und wirtschaftlichen Themen geprägt.",
+  "topics": [
+    {
+      "title": "TRIPP-Gesellschaft mit US-Beteiligung genehmigt",
+      "text": "Die armenische Regierung hat offiziell die Gesellschaft für gemeinsame Entwicklung TRIPP genehmigt, an der US-Beteiligte beteiligt sind. Dies markiert ein wirtschaftliches Vorhaben mit internationaler Beteiligung.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-approuve-officiellement-la-societe-de-developpement-conjointe-americano-armenienne-tripp/",
+          "title": "L’Arménie approuve officiellement la société de développement conjointe américano-arménienne TRIPP"
+        }
+      ]
+    },
+    {
+      "title": "Haroutioun Kalaïdjian ehrt Vahram Atanessian",
+      "text": "Zum Gedenken an den verstorbenen Politiker Vahram Atanessian hat Haroutioun Kalaïdjian eine Rede gehalten und ihn als „Staatsmann“ gewürdigt. Die Würdigung erfolgt im Kontext der armenischen Politikgeschichte.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36743/",
+          "title": "Hommage de Haroutioun Kalaïdjian à Vahram Atanessian, « homme d’État » décédé"
+        }
+      ]
+    },
+    {
+      "title": "Innenministerin trifft EU-Kommissarin in Brüssel",
+      "text": "Die armenische Innenministerin hat sich in Brüssel mit der Europäischen Kommissarin getroffen. Das Treffen findet im politischen Kontext zwischen Armenien und der EU statt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-ministre-armenienne-de-linterieur-rencontre-la-commissaire-europeenne-a-bruxelles/",
+          "title": "La ministre arménienne de l’Intérieur rencontre la commissaire européenne à Bruxelles"
+        }
+      ]
+    },
+    {
+      "title": "Ara Toranian wegen Diffamierung verurteilt",
+      "text": "Ara Toranian, Co-Vorsitzender des CCAF, wurde in erster Instanz wegen Diffamierung verurteilt. Die rechtliche Auseinandersetzung betrifft seine öffentliche Tätigkeit.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ara-toranian-copresident-du-ccaf-condamne-en-premiere-instance-pour-diffamation/",
+          "title": "Ara Toranian, coprésident du CCAF, condamné en première instance pour diffamation"
+        }
+      ]
+    },
+    {
+      "title": "Weißes Haus lobt 30 Mrd. Dollar an Abkommen",
+      "text": "Das Weiße Haus hat 30 Milliarden Dollar an Abkommen zwischen den USA, Armenien und Aserbaidschan seit 2025 hervorgehoben. Dies unterstreicht die wirtschaftliche Bedeutung der Region für die USA.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-maison-blanche-vante-30-milliards-de-dollars-daccords-americains-avec-larmenie-et-lazerbaidjan-depuis-2025/",
+          "title": "La Maison Blanche vante 30 milliards de dollars d’accords américains avec l’Arménie et l’Azerbaïdjan depuis 2025"
+        }
+      ]
+    },
+    {
+      "title": "Pachinian über regionale Transitwege",
+      "text": "Premierminister Pachinian hat die Umsetzung des regionalen Transitprojekts präsentiert. Dies geschieht im Zusammenhang mit den jüngsten Abkommen und Entwicklungen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-presente-le-deploiement-du-transit-regional-et-le-changement-de-defense-suite-aux-accords-de-miami/",
+          "title": "Pachinian Présente le Déploiement du Transit Régional et le Changement de Défense Suite aux Accords de Miami"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/jeux-de-la-francophonie-2027-le-compte-rebours-est-lance-erevan-la-mascotte-devoilee",
+          "title": "Jeux de la Francophonie 2027 : le compte à rebours est lancé à Erevan, la mascotte dévoilée"
+        }
+      ]
+    },
+    {
+      "title": "Pachinian spricht über armenische Gefangene in Aserbaidschan",
+      "text": "Der Premierminister Pachinian hat auf dem G20-Gipfel die Frage der armenischen Gefangenen in Aserbaidschan thematisiert. Menschenrechtliche Aspekte stehen im Fokus der Diskussion.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-evoque-la-question-des-prisonniers-armeniens-en-azerbaidjan-lors-du-sommet-du-g20/",
+          "title": "Le Premier ministre Pachinian évoque la question des prisonniers arméniens en Azerbaïdjan lors du sommet du G20"
+        }
+      ]
+    }
+  ]
+}

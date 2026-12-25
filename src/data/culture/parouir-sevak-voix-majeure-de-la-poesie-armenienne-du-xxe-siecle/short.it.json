@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Paruyr Sevak",
+      "title": "A cinque anni",
+      "text": "All'età di cinque anni, Paruyr Sevak sa già leggere e scrivere, camminando chilometri per trovare libri.",
+      "spoken": "All'età di cinque anni, Paruyr Sevak sa già leggere e scrivere.",
+      "big": false
+    },
+    {
+      "eyebrow": "Pseudonimo",
+      "title": "Ruben Sevak",
+      "text": "Adotta il suo nome in omaggio al poeta Ruben Sevak, morto martire durante il genocidio armeno del 1915.",
+      "spoken": "Prende il suo pseudonimo in omaggio al poeta martire del 1915.",
+      "big": false
+    },
+    {
+      "eyebrow": "Capolavoro",
+      "title": "1959",
+      "text": "Nel 1959 appare Il campanile inestinguibile, affresco dove il destino di Komitas riflette il genocidio del 1915.",
+      "spoken": "Nel 1959 pubblica il capolavoro ispirato al destino di Komitas.",
+      "big": true
+    },
+    {
+      "eyebrow": "Il campanile inestinguibile",
+      "title": "Grande successo",
+      "text": "Tirata in cinquemila copie per la prima edizione, questa raccolta maggiore si esaurisce in pochi giorni.",
+      "spoken": "Tirata in cinquemila copie, la raccolta si esaurisce in pochi giorni.",
+      "big": false
+    },
+    {
+      "eyebrow": "Inno ufficiale",
+      "title": "2750º",
+      "text": "Nel 1968, per il 2750º anniversario di Erevan, scrive il testo di Erevan Erebuni, inno ufficiale della città.",
+      "spoken": "Per il 2750º anniversario di Erevan, scrive l'inno della città.",
+      "big": true
+    },
+    {
+      "eyebrow": "Censura sovietica",
+      "title": "Bandito",
+      "text": "Stampata nel 1969 in venticinquemila copie, la raccolta Sia la luce! resta bandita dalla diffusione fino al 1971.",
+      "spoken": "Stampata in venticinquemila copie, la raccolta è subito bandita.",
+      "big": false
+    },
+    {
+      "eyebrow": "Scomparsa",
+      "title": "17 giugno 1971",
+      "text": "Morto il 17 giugno 1971 a quarantasette anni, Paruyr Sevak resta la voce libera e indomita delle lettere armene.",
+      "spoken": "Morto a quarantasette anni il 17 giugno 1971, resta la voce libera armena.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Paruyr Sevak",
+  "ytTitle": "Paruyr Sevak, il risveglio e la coscienza della poesia armena",
+  "ytLead": "Grande poeta e studioso del Novecento, Paruyr Sevak ha segnato la memoria armena con Il campanile inestinguibile e la sua profonda indipendenza. Scomparso nel 1971, rimane un simbolo eterno della cultura e dello spirito armeno.",
+  "sourceHash": "8746b2d2c030cb404f6d7b82e3dfc9cc8810eb460857b8aa0a6f2e8f12e05b1a",
+  "model": "gemini-flash-latest"
+}

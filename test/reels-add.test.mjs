@@ -1,7 +1,7 @@
 // Le manifeste des Reels (src/data/reels.json) : `addReels` est pur et
 // idempotent — relancer `npm run reels:add` n'ajoute rien — et refuse un
 // `asset` qui ne serait pas `<lang>-<slug>.mp4`, le nom du fichier dans la
-// release `reels-1` (un autre nom servirait un 404 à Facebook et Instagram).
+// bucket R2, sous reels/ (un autre nom servirait un 404 à Facebook et Instagram).
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { addReels, assetName } from '../scripts/lib/reels-add.mjs'
@@ -40,7 +40,7 @@ test('addReels : un asset mal nommé lève une erreur', () => {
 })
 
 // --force : un Short re-rendu à musique inchangée a le même manifeste, mais
-// son MP4 doit repartir dans la release (--clobber).
+// son MP4 doit repartir dans R2.
 import { toUpload } from '../scripts/lib/reels-add.mjs'
 
 test('toUpload : sans --force, seul ce que le manifeste change repart', () => {

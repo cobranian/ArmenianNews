@@ -10,7 +10,9 @@ on:
   workflow_dispatch: {}
 jobs:
   probe:
-    runs-on: ubuntu-latest
+    # Le code de main seulement : jamais un `--ref` d'une autre branche.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Sonde
         env:

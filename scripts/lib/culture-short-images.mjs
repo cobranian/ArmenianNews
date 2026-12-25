@@ -32,7 +32,7 @@ import { readdir, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { api, downloadImage, fetchCommonsCandidates as commons, getJson } from './culture-sources.mjs'
 import { makeShortImage as shrink } from './culture-image.mjs'
-import { isStale, SHORT_FILE, shortImageFile } from './culture-short-credits.mjs'
+import { isManual, isStale, SHORT_FILE, shortImageFile } from './culture-short-credits.mjs'
 
 export { isStale, shortImageFile, creditedShortImages, usableShortImages, shortImagesNeedSync, SHORT_IMAGE_REFETCHED_MARK } from './culture-short-credits.mjs'
 
@@ -193,6 +193,13 @@ export async function syncShortImages(base, meta, deps = {}) {
         refetched.push({ place: i + 2, entry: fresh })
       }
       const file = path.join(base, shortImageFile(meta.shortImages[i]))
+      // Fournie à la main : son fichier est déposé avec l'entrée, rien ne se
+      // télécharge. Absent, c'est un échec en clair (elle serait sautée).
+      if (isManual(entry)) {
+        if (!existsSync(file)) throw new Error(`fichier ${shortImageFile(entry)} absent du dossier de l'article`)
+        lines.push(`- ✓ image ${i + 2} : ${entry.file ?? entry.manual} (fournie à la main)`)
+        continue
+      }
       if (!existsSync(file)) {
         // Un téléchargement à la fois, espacés : Wikimedia limite les IP des runners.
         if (downloads++) await pause(wait)

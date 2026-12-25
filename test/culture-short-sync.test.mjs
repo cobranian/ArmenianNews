@@ -238,3 +238,39 @@ test('relecture refusée : rien dans `refetched`', async () => {
   assert.equal(r.failed, 1)
   assert.deepEqual(r.refetched, [])
 })
+
+// Image fournie à la main (22 déc. 2026) : hors de Commons, déposée par
+// l'éditeur. Jamais relue, jamais téléchargée, jamais effacée par le ménage.
+const manual = (id, extra = {}) => ({ manual: id, file: `Légende ${id}`, author: '© Peintre', width: 900, height: 1200, ...extra })
+
+test('image fournie à la main : ni relue ni téléchargée, gardée par le ménage, créditée', async () => {
+  const dir = await tmp()
+  const m = manual('autoportrait')
+  await writeFile(path.join(dir, shortImageFile(m)), 'x')
+  const meta = { image: info('File:A.jpg'), shortImages: [m, info('File:B.jpg')] }
+  const f = fakes([])
+  const r = await syncShortImages(dir, meta, { ...f, fetchCommonsCandidates: async () => assert.fail('aucune relecture attendue') })
+  assert.equal(r.failed, 0)
+  assert.deepEqual(r.refetched, [])
+  assert.deepEqual(f.downloads, [info('File:B.jpg').thumbUrl])
+  assert.deepEqual(meta.shortImages[0], m)
+  assert.equal(shortImagesNeedSync(meta), false)
+  assert.deepEqual(usableShortImages(dir, meta).map((u) => u.entry.manual ?? u.entry.file), ['autoportrait', 'File:B.jpg'])
+})
+
+test('image fournie à la main sans son fichier : échec en clair, et sautée par la vidéo', async () => {
+  const dir = await tmp()
+  const meta = { image: info('File:A.jpg'), shortImages: [manual('absente')] }
+  const r = await syncShortImages(dir, meta, fakes([]))
+  assert.equal(r.failed, 1)
+  assert.match(r.lines[0], /✗ image 2 .*absent/)
+  assert.deepEqual(usableShortImages(dir, meta), [])
+})
+
+test('images fournies à la main : un fichier par identifiant, doublon écarté, identifiant invalide = périmée', () => {
+  assert.notEqual(shortImageFile(manual('une')), shortImageFile(manual('deux')))
+  assert.match(shortImageFile(manual('une')), /^short-[0-9a-f]{10}\.jpg$/)
+  const meta = { image: info('File:A.jpg'), shortImages: [manual('une'), manual('une'), manual('deux'), manual('../x'), { manual: true }] }
+  assert.deepEqual(creditedShortImages(meta).map((e) => e.manual), ['une', 'deux'])
+  assert.equal(shortImagesNeedSync(meta), true)
+})

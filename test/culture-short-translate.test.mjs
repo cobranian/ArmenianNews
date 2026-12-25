@@ -84,3 +84,18 @@ test('fr avec spoken : traduction sans spoken refusée, et shortNeedsTranslation
   const old = { want: shortHash(frOld), lang: 'en', articleText: article, requireSpoken: needSpoken(frOld, '2026-10-17') }
   assert.equal(shortNeedsTranslation({ ...sansVoix(en), sourceHash: shortHash(frOld) }, old), false)
 })
+
+test('translateShort : ytQuestion traduite, gardée par l’alphabet, exigée si le fr en a une', async () => {
+  const frQ = { ...fr, ytQuestion: 'Et vous ?' }
+  const r = await translateShort({ lang: 'en', shortFr: frQ, articleText: article, chat: chatOf({ ...en, ytQuestion: 'And you?' }) })
+  assert.equal(r.short.ytQuestion, 'And you?')
+  await assert.rejects(translateShort({ lang: 'en', shortFr: frQ, articleText: article, chat: chatOf(en) }), /ytQuestion manquant/)
+  await assert.rejects(translateShort({ lang: 'en', shortFr: frQ, articleText: article, chat: chatOf({ ...en, ytQuestion: '  ' }) }), /ytQuestion manquant/)
+  const hy = {
+    facts: en.facts.map((f) => ({ ...f, eyebrow: 'Հայաստան', title: 'Դուդուկ', text: 'Դուդուկը 2005 թվականին։', spoken: 'Դուդուկը 2005 թվականին։' })),
+    outroTitle: 'Դուդուկ', ytTitle: 'Դուդուկ', ytLead: 'Հոբոյ։', ytQuestion: 'And you tell us everything about the duduk you heard at a concert and what it made you feel',
+  }
+  await assert.rejects(translateShort({ lang: 'hy', shortFr: frQ, articleText: article, chat: chatOf(hy) }), /alphabet/)
+  const sans = await translateShort({ lang: 'en', shortFr: fr, articleText: article, chat: chatOf({ ...en, ytQuestion: 'Ignored?' }) })
+  assert.equal('ytQuestion' in sans.short, false)
+})

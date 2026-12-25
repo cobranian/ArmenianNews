@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-23",
+  "lang": "es",
+  "generatedAt": "2026-12-23T03:39:35.603Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La agenda política y diplomática armenia se centra en la cumbre de la Unión Económica Euroasiática en San Petersburgo y las tensiones regionales, mientras la justicia y la economía registran avances internos.",
+  "topics": [
+    {
+      "title": "Cumbre de la UEE y reunión Putin-Pashinyan",
+      "text": "Nikol Pashinyan participó en la sesión a puertas cerradas del Consejo Supremo de la UEE en San Petersburgo y fue recibido por Vladimir Putin. Durante la cumbre mantuvo un cruce público con Alexander Lukashenko, quien luego se disculpó, y Pashinyan invitó al proyecto TRIPP.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/nikol-pashinyan-y-alexander-lukashenko-se-cruzaron-publicamente-durante-la-cumbre-de-la-union-economica-euroasiatica-en-rusia/",
+          "title": "Nikol Pashinyan y Alexander Lukashenko se cruzaron públicamente durante la cumbre de la Unión Económica Euroasiática en Rusia"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-uee-disculpas-lukashenko-tripp/",
+          "title": "Pashinyan enfrenta críticas en la UEE, recibe disculpas de Lukashenko e invita al proyecto TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268991",
+          "title": "Nikol Pashinyan participó en la sesión a puertas cerradas y en formato reducido del Consejo Supremo de la Unión Económica Euroasiática"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268900",
+          "title": "El primer ministro participó en la cumbre de la Comunidad de Estados Independientes"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268894",
+          "title": "Putin recibió a Pashinyan en San Petersburgo"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268891",
+          "title": "Nikol Pashinyan llegó a San Petersburgo en visita de Estado"
+        }
+      ]
+    },
+    {
+      "title": "Declaración TRIPP: Turquía, Azerbaiyán y Armenia",
+      "text": "Recep Tayyip Erdogan calificó la firma de la declaración TRIPP como un paso histórico que vincula a Turquía, Azerbaiyán y Armenia. La misma valoración fue replicada por Armenpress, destacando el alcance regional del acuerdo.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/erdogan-paso-historico-declaracion-tripp/",
+          "title": "Erdogan califica como paso histórico la firma de la declaración TRIPP y destaca el enlace entre Azerbaiyán, Armenia y Turquía"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268899",
+          "title": "Erdogan calificó la firma de la declaración sobre TRIPP como otro paso histórico"
+        }
+      ]
+    },
+    {
+      "title": "Situación judicial de Robert Kocharyan",
+      "text": "El Ministerio de Justicia autorizó el cuidado de un familiar para el expresidente Robert Kocharyan, lo que avivó el debate judicial. Paralelamente, Kocharyan no asistirá a la audiencia judicial por la causa penal en su contra.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/justicia-autoriza-cuidado-familiar-robert-kocharyan/",
+          "title": "Ministerio de Justicia autoriza cuidado de familiar para Robert Kocharyan y crece debate judicial"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268940",
+          "title": "Robert Kocharyan no asistirá a la audiencia judicial por la causa penal en su contra"
+        }
+      ]
+    },
+    {
+      "title": "Georgia bloquea paquete para la presidencia de la OSCE",
+      "text": "Georgia frenó el paquete destinado a la presidencia de la OSCE de Armenia y Azerbaiyán, según informó Soyarmenio. El movimiento añade un obstáculo diplomático en la organización regional.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/georgia-bloquea-presidencia-osce-armenia-azerbaiyan/",
+          "title": "Georgia frena el paquete para la presidencia de la OSCE de Armenia y Azerbaiyán"
+        }
+      ]
+    },
+    {
+      "title": "Crecimiento turístico y demanda hotelera rusa",
+      "text": "El turismo en Armenia creció un 6% y la demanda hotelera rusa aumentó un 42% en 2026, de acuerdo con datos de Soyarmenio. El sector muestra una expansión sostenida impulsada por el mercado ruso.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/turismo-armenia-crece-6-demanda-hoteles-ruso/",
+          "title": "Turismo en Armenia crece 6% y demanda hotelera rusa sube 42% en 2026"
+        }
+      ]
+    },
+    {
+      "title": "Central nuclear de Metsamor cumple 50 años",
+      "text": "La central nuclear de Metsamor celebra cinco décadas de operación mientras Armenia acelera su interconexión energética regional. La efeméride coincide con planes de modernización y seguridad.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/50-aniversario-central-nuclear-metsamor-armenia/",
+          "title": "La central nuclear de Metsamor celebra 50 años y Armenia acelera su interconexión regional"
+        }
+      ]
+    },
+    {
+      "title": "Denuncias de fraude en la elección de la FFA",
+      "text": "Denis Djorkaeff asumió la presidencia de la Federación de Fútbol de Armenia (FFA) en medio de denuncias de fraude durante el proceso electoral. La controversia marca el inicio de su mandato.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/denis-djorkaeff-presidente-ffa-armenia/",
+          "title": "Denis Djorkaeff asume la presidencia de la FFA entre denuncias de fraude"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Paroujr Sewak",
+      "title": "Ab fünf Jahren",
+      "text": "Bereits im Alter von fünf Jahren kann Paroujr Sewak lesen und schreiben und wandert meilenweit für Bücher.",
+      "spoken": "Bereits im Alter von fünf Jahren kann Paroujr Sewak lesen und schreiben.",
+      "big": false
+    },
+    {
+      "eyebrow": "Pseudonym",
+      "title": "Ruben Sewak",
+      "text": "Er wählt seinen Namen zu Ehren des Dichters Ruben Sewak, der beim Völkermord von 1915 den Märtyrertod erlitt.",
+      "spoken": "Er wählt sein Pseudonym zu Ehren des Märtyrerdichters von 1915.",
+      "big": false
+    },
+    {
+      "eyebrow": "Meisterwerk",
+      "title": "1959",
+      "text": "1959 erscheint Der nie verstummende Glockenturm, worin das Schicksal von Komitas den Schmerz von 1915 spiegelt.",
+      "spoken": "1959 veröffentlicht er sein Meisterwerk über das Leben von Komitas.",
+      "big": true
+    },
+    {
+      "eyebrow": "Der nie verstummende Glockenturm",
+      "title": "Riesenerfolg",
+      "text": "In einer Auflage von fünftausend Exemplaren gedruckt, ist dieses grosse Werk in wenigen Tagen vergriffen.",
+      "spoken": "Auf fünftausend Exemplare gedruckt, ist sein Werk in wenigen Tagen vergriffen.",
+      "big": false
+    },
+    {
+      "eyebrow": "Offizielle Hymne",
+      "title": "2750.",
+      "text": "Zum 2750. Jahrestag Jerewans schreibt er 1968 Jerewan Erebuni, das zur offiziellen Hymne der Stadt wird.",
+      "spoken": "Für das 2750. Jubiläum Jerewans verfasst er die Hymne der Stadt.",
+      "big": true
+    },
+    {
+      "eyebrow": "Sowjetische Zensur",
+      "title": "Verboten",
+      "text": "1969 in fünfundzwanzigtausend Exemplaren gedruckt, bleibt sein Band Es werde Licht! bis 1971 verboten.",
+      "spoken": "Gedruckt in fünfundzwanzigtausend Exemplaren, wird sein Band sofort verboten.",
+      "big": false
+    },
+    {
+      "eyebrow": "Heimgang",
+      "title": "17. Juni 1971",
+      "text": "Am 17. Juni 1971 stirbt Paroujr Sewak mit siebenundvierzig Jahren und bleibt Armeniens unvergessene Stimme.",
+      "spoken": "Gestorben mit siebenundvierzig am 17. Juni 1971, bleibt er Armeniens freie Stimme.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Paroujr Sewak",
+  "ytTitle": "Paroujr Sewak, das Erwachen und das Gewissen der armenischen Poesie",
+  "ytLead": "Paroujr Sewak prägte die Literatur des 20. Jahrhunderts mit Werken wie Der nie verstummende Glockenturm und seinem mutigen Geist. Tragisch 1971 verstorben, bleibt er ein Symbol für die Freiheit Armeniens.",
+  "sourceHash": "8746b2d2c030cb404f6d7b82e3dfc9cc8810eb460857b8aa0a6f2e8f12e05b1a",
+  "model": "gemini-flash-latest"
+}

@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Tigrán Mansurián",
+      "title": "El color de la granada",
+      "text": "En 1968 compuso la música de la obra maestra cinematográfica de Serguéi Paradzhánov.",
+      "spoken": "En 1968 compuso la célebre música del filme de Serguéi Paradzhánov.",
+      "big": false
+    },
+    {
+      "eyebrow": "Del Líbano a Shirak",
+      "title": "1947",
+      "text": "Nacido en Beirut en 1939, su familia abandonó el Líbano en 1947 para establecerse en Armenia.",
+      "spoken": "Nacido en Beirut, llegó a Armenia en 1947 durante la repatriación.",
+      "big": true
+    },
+    {
+      "eyebrow": "Conservatorio de Ereván",
+      "title": "Pionero de vanguardia",
+      "text": "Fue el primero en introducir en Armenia el neoclasicismo, el dodecafonismo y el webernismo.",
+      "spoken": "Fue el primero en introducir el dodecafonismo en la música armenia.",
+      "big": false
+    },
+    {
+      "eyebrow": "Raíces musicales",
+      "title": "El espíritu de Komitas",
+      "text": "Su búsqueda moderna se arraiga profundamente en la obra de Komitas, uniendo gravedad y luz.",
+      "spoken": "Su música se arraiga con fuerza en el legado y la obra de Komitas.",
+      "big": false
+    },
+    {
+      "eyebrow": "Poesía y liturgia",
+      "title": "Las voces de lo sagrado",
+      "text": "Puso música a textos de san Mesrop Mashtóts, Nersés Shnorhalí y san Gregorio de Narek.",
+      "spoken": "Puso música a textos de san Mesrop Mashtóts y san Gregorio de Narek.",
+      "big": false
+    },
+    {
+      "eyebrow": "Reconocimiento mundial",
+      "title": "Dos nominaciones",
+      "text": "Su Réquiem por las víctimas del genocidio armenio le valió dos nominaciones a los premios Grammy.",
+      "spoken": "Su Réquiem por el genocidio obtuvo dos nominaciones a los premios Grammy.",
+      "big": false
+    },
+    {
+      "eyebrow": "Ereván · 2024",
+      "title": "85.º aniversario",
+      "text": "El 27 de enero de 2024, un concierto de homenaje celebró su 85.º aniversario en la sala Aram Jachaturián.",
+      "spoken": "El 27 de enero de 2024, Ereván celebró su 85.º aniversario con un concierto.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Tigrán Mansurián",
+  "ytTitle": "Tigrán Mansurián, la gran voz de la música armenia contemporánea",
+  "ytLead": "Nacido en Beirut y maestro indiscutible de la música armenia, Tigrán Mansurián une vanguardia y tradición sagrada. De la banda sonora de Paradzhánov a su célebre Réquiem, un recorrido por su obra magistral.",
+  "sourceHash": "501b55e655a5167dfbc4718154159206fc82c81147948f14e5341527890153cf",
+  "model": "gemini-flash-latest"
+}

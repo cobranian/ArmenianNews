@@ -18,11 +18,15 @@ export async function translateShort({ lang, shortFr, articleText, chat, sticky 
   const res = await chat({ sticky, temperature: 0.2, messages: buildShortTranslateMessages({ lang, short: shortFr, articleText, spoken: requireSpoken }) })
   const parsed = parseShortJson(res.text)
   if (!parsed) throw new Error('réponse illisible (JSON attendu)')
-  const { facts, outroTitle, ytTitle, ytLead } = parsed
+  const { facts, outroTitle, ytTitle, ytLead, ytQuestion } = parsed
   const short = { facts, outroTitle, ytTitle, ytLead }
+  if (typeof shortFr?.ytQuestion === 'string' && shortFr.ytQuestion.trim() !== '') {
+    if (typeof ytQuestion !== 'string' || ytQuestion.trim() === '') throw new Error(`ytQuestion manquant (\`${res.model}\`) : la question au spectateur n'est pas traduite`)
+    short.ytQuestion = ytQuestion
+  }
   const errors = validateShort(short, { lang, articleText, requireSpoken })
   if (errors.length) throw new Error(`short non conforme (\`${res.model}\`) : ${errors.join(' ; ')}`)
-  const texts = [...short.facts.flatMap((f) => [f.eyebrow, f.title, f.text, f.spoken ?? '']), short.outroTitle, short.ytTitle, short.ytLead]
+  const texts = [...short.facts.flatMap((f) => [f.eyebrow, f.title, f.text, f.spoken ?? '']), short.outroTitle, short.ytTitle, short.ytLead, short.ytQuestion ?? '']
   const script = translationScriptProblem(texts.join('\n'), lang)
   if (script) throw new Error(`garde d'alphabet (\`${res.model}\`) : ${script} — vidéo non écrite`)
   return { short: { ...short, sourceHash: shortHash(shortFr), model: res.model }, model: res.model, fellBack: Boolean(res.fellBack) }

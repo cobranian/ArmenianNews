@@ -8,6 +8,7 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { enqueue, EMPTY_QUEUE } from '../scripts/lib/youtube-queue.mjs'
 import { youtubeMeta, musicLine } from '../scripts/lib/youtube-meta.mjs'
+import { QUESTION_FALLBACK } from '../scripts/lib/culture-short.mjs'
 import { videoLangs, shortsToTranslate } from '../scripts/lib/culture-video-plan.mjs'
 
 const NOW = new Date('2026-11-16T12:00:00Z')
@@ -52,7 +53,19 @@ test('youtubeMeta : Khor Virap fr rend EXACTEMENT les métadonnées déjà publi
   const { author, license, commonsUrl } = meta.image
   const got = youtubeMeta({ slug, lang: 'fr', short, credit: { author, license, commonsUrl }, music: short.music })
   assert.equal(got.title, want.title)
-  assert.equal(got.description, want.description)
+  // Depuis la question en tête, seule la suite (à partir du chapeau) reste celle déjà publiée.
+  assert.equal(got.description.split('\n').slice(2).join('\n'), want.description)
+  assert.equal(got.description.split('\n')[0], QUESTION_FALLBACK.fr)
+})
+
+test('youtubeMeta : la question ouvre la description, propre au Short sinon fixe', () => {
+  const credit = { author: 'Anonyme', license: 'CC0', commonsUrl: 'https://commons.wikimedia.org/wiki/File:X.jpg' }
+  const base = { ytTitle: 'Titre', ytLead: 'Chapeau.' }
+  const own = youtubeMeta({ slug: 'duduk', lang: 'fr', short: { ...base, ytQuestion: 'Et vous ?' }, credit, music: 'sergo' }).description
+  assert.deepEqual(own.split('\n').slice(0, 3), ['Et vous ?', '', 'Chapeau.'])
+  const fixed = youtubeMeta({ slug: 'duduk', lang: 'hy', short: base, credit, music: 'sergo' }).description
+  assert.equal(fixed.split('\n')[0], QUESTION_FALLBACK.hy)
+  assert.equal(fixed.split('\n').slice(2).join('\n'), fixed.slice(fixed.indexOf('\n\n') + 2))
 })
 
 test('youtubeMeta : domaine public traduit, pas de ligne de même licence hors BY-SA', () => {

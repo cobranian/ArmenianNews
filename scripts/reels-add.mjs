@@ -1,20 +1,19 @@
 // npm run reels:add -- [--lang xx] [--slug s] [--dry] [--force]
 //
-// Envoie les Shorts rendus (video/out/<lang>/<slug>.mp4) dans la
-// release GitHub `reels-1`, sous le nom <lang>-<slug>.mp4, puis les inscrit
+// Envoie les Shorts rendus (video/out/<lang>/<slug>.mp4) dans le bucket R2
+// public, sous reels/<lang>-<slug>.mp4 (scripts/lib/r2.mjs), puis les inscrit
 // dans src/data/reels.json — le manifeste qui fait foi pour les Reels
 // Facebook et Instagram (scripts/lib/reels-add.mjs). LOCAL seulement, jamais
 // en CI : les vidéos ne vivent que sur ce poste.
 //
 // Sans --lang / --slug : toutes les langues, tous les articles qui ont leur
-// MP4. L'envoi précède l'écriture : une entrée sans vidéo dans la release
+// MP4. L'envoi précède l'écriture : une entrée sans vidéo dans R2
 // servirait un 404 aux plateformes. --dry : dit ce qui serait envoyé et
-// écrit, sans appeler gh ni toucher au fichier. --force : ré-envoie (--clobber)
+// écrit, sans appeler wrangler ni toucher au fichier. --force : ré-envoie
 // chaque MP4 trouvé même si son entrée du manifeste est inchangée (Short
 // re-rendu, même musique).
-import { access, copyFile, mkdtemp, readdir, rm, writeFile } from 'node:fs/promises'
-import { execFileSync } from 'node:child_process'
-import os from 'node:os'
+import { access, readdir, writeFile } from 'node:fs/promises'
+import { r2Put, reelKey } from './lib/r2.mjs'
 import path from 'node:path'
 import { parseArgs } from 'node:util'
 import { fileURLToPath } from 'node:url'
@@ -22,7 +21,6 @@ import { ALL_LANGS } from '../sites.config.js'
 import { addReels, assetName, readReels, toUpload } from './lib/reels-add.mjs'
 import { musicCredit } from '../video/scripts/music.mjs'
 
-const RELEASE = 'reels-1'
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const { values } = parseArgs({
   options: {
@@ -52,32 +50,17 @@ if (!found.length) throw new Error(`aucun Short trouvé (${values.out}/<lang>/<s
 const file = path.join(root, 'src/data/reels.json')
 const { reels, added } = addReels(await readReels(file), found)
 const todo = toUpload(found, added, values.force)
-for (const f of todo) console.log(`  ↑ ${path.relative(root, f.mp4)} → ${RELEASE}/${f.asset}\n    ${f.music}`)
+for (const f of todo) console.log(`  ↑ ${path.relative(root, f.mp4)} → R2 ${reelKey(f.asset)}\n    ${f.music}`)
 if (values.dry) {
   console.log(`${todo.length} Reel(s) à envoyer et inscrire — --dry : rien envoyé, rien écrit`)
   if (todo.length) console.log(JSON.stringify(reels, null, 2))
   process.exit(0)
 }
 
-const gh = (...a) => execFileSync('gh', a, { cwd: root, stdio: ['ignore', 'pipe', 'inherit'] }).toString()
 if (todo.length) {
-  try {
-    gh('release', 'view', RELEASE)
-  } catch {
-    gh('release', 'create', RELEASE, '--title', 'Reels', '--notes', 'Les Shorts Culture en musique, servis aux Reels Facebook et Instagram (src/data/reels.json). Ne pas supprimer : les plateformes y lisent les vidéos.')
-    console.log(`· release ${RELEASE} créée`)
-  }
-  // La release nomme le fichier d'après son nom sur disque : copie renommée.
-  const tmp = await mkdtemp(path.join(os.tmpdir(), 'reels-'))
-  try {
-    for (const f of todo) {
-      const copy = path.join(tmp, f.asset)
-      await copyFile(f.mp4, copy)
-      gh('release', 'upload', RELEASE, copy, '--clobber')
-      console.log(`  ✓ ${f.asset}`)
-    }
-  } finally {
-    await rm(tmp, { recursive: true, force: true })
+  for (const f of todo) {
+    r2Put(reelKey(f.asset), f.mp4)
+    console.log(`  ✓ ${f.asset}`)
   }
   await writeFile(file, JSON.stringify(reels, null, 2) + '\n')
 }

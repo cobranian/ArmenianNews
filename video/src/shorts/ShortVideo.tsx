@@ -84,8 +84,11 @@ const PHOTO: Record<Lang, string> = {
 }
 const licence = (l: string, lang: Lang) => (/^public domain$/i.test(l) ? PUBLIC_DOMAIN[lang] : l)
 
+// Une image fournie à la main ne vient pas de Commons : son crédit seul.
 export const creditLine = (c: Credit, lang: Lang) =>
-  `${PHOTO[lang]}${c.author} · ${licence(c.license, lang)} · Wikimedia Commons`
+  c.manual
+    ? `${PHOTO[lang]}${[c.author, c.license].filter(Boolean).join(' · ')}`
+    : `${PHOTO[lang]}${c.author} · ${licence(c.license, lang)} · Wikimedia Commons`
 
 const dataFor = (slug: string, lang: Lang) => {
   const data = SHORTS.find((s) => s.slug === slug)

@@ -41,9 +41,24 @@ const days = (a, b) => Math.floor((a - b) / 86_400_000)
 
 // --- Les vérifications : chacune rend des lignes { key, level, text, action? }
 
-export function checkModels({ primary, fallbacks }) {
+// `free` : la sonde de la clé Gemini gratuite (GEMINI_FREE_API_KEY), absente
+// quand cette clé n'est pas posée. Refusée, rien ne casse : chaque appel
+// repart sur la clé payante, et seule cette ligne dit que la facture remonte.
+export function checkModels({ primary, fallbacks, free }) {
   const out = []
   const anyFallback = fallbacks.some((f) => f.ok)
+  // La sonde ne voit qu'un instant : un quota épuisé entre deux passages lui
+  // échappe, d'où le renvoi au compte que chaque run écrit à son log.
+  if (free?.ok) out.push({ key: 'llm-free', level: 'ok', text: 'Gemini gratuit répond — la part payante se lit au log : « gemini : N appels gratuits, M payants »' })
+  // Sans statut (délai, réseau) : aucun changement de clé n'a lieu, panne passagère.
+  else if (free && !free.status) out.push({ key: 'llm-free-ko', level: 'info', text: `${free.explain} — passager, le texte attend` })
+  else if (free)
+    out.push({
+      key: `llm-free-${free.status ?? 'ko'}`,
+      level: 'faire',
+      text: `${free.status === 429 ? 'Gemini gratuit : quota gratuit atteint (HTTP 429)' : free.explain} — le texte passe par la clé payante en attendant`,
+      action: free.status === 429 ? 'Lire le quota sur aistudio.google.com/rate-limit (projet gratuit)' : 'Vérifier la clé GEMINI_FREE_API_KEY',
+    })
   if (primary.ok) out.push({ key: 'llm-primary', level: 'ok', text: `${primary.label} répond (\`${primary.model}\`)` })
   else
     out.push({
@@ -417,6 +432,61 @@ export function checkIndexing({ google }) {
       text: 'Google : pas prévenu automatiquement (secret GSC_SERVICE_ACCOUNT absent) — il découvre les pages seul, plus lentement',
       action: 'Créer le compte de service Search Console (docs/google-search-console.md, 10 minutes)',
     })
+  return rows
+}
+
+// Ce que Google a RÉELLEMENT indexé (API d'inspection d'URL, lecture seule),
+// page par page du sitemap. `coverage` : null (pas de clé, ou accès refusé —
+// checkIndexing le dit déjà), ou [{ site, total, missing: [{ url, state }],
+// error? }].
+// Deux poids : une page DATÉE (brève du jour, /AAAA-MM-JJ/) hors de l'index
+// est courante et sans gravité — Google en laisse toujours de côté ; toute
+// autre page (accueil, vue, rubrique, agenda par pays, article Culture) est
+// une page qui compte : alerte, avec la liste, pour demander son indexation à
+// la main dans la Search Console (aucune API ne le fait).
+// Une brève de moins de INDEX_GRACE_DAYS jours n'est pas comptée : Google n'a
+// pas encore eu le temps.
+export const INDEX_GRACE_DAYS = 3
+export const INDEX_LIST_MAX = 20
+const DATED = /\/(\d{4}-\d{2}-\d{2})\/$/
+export function checkIndexCoverage(coverage, now = new Date()) {
+  if (!coverage) return []
+  const rows = []
+  for (const c of coverage) {
+    if (c.error) {
+      rows.push({ key: `idx-cover-${c.site}-ko`, level: 'info', text: `Google (${c.site}) : indexation non mesurée à ce passage (${c.error})` })
+      continue
+    }
+    const pathOf = (u) => new URL(u).pathname
+    const briefs = []
+    const pages = []
+    let young = 0
+    for (const m of c.missing) {
+      const d = DATED.exec(pathOf(m.url))
+      if (!d) pages.push(m)
+      else if (days(now, new Date(`${d[1]}T00:00:00Z`)) < INDEX_GRACE_DAYS) young++
+      else briefs.push(m)
+    }
+    const indexed = c.total - c.missing.length
+    rows.push({
+      key: `idx-cover-${c.site}`,
+      level: pages.length || briefs.length ? 'info' : 'ok',
+      text:
+        `Google (${c.site}) : ${indexed} pages indexées sur ${c.total} au sitemap` +
+        (briefs.length ? ` — ${briefs.length} brève(s) datée(s) laissée(s) de côté par Google` : '') +
+        (young ? ` — ${young} brève(s) trop récente(s) pour être jugée(s)` : ''),
+    })
+    if (pages.length)
+      rows.push({
+        key: `idx-missing-${c.site}`,
+        level: 'faire',
+        text:
+          `Google (${c.site}) : ${pages.length} page(s) importante(s) hors de l’index : ` +
+          pages.slice(0, INDEX_LIST_MAX).map((m) => `\`${pathOf(m.url)}\``).join(', ') +
+          (pages.length > INDEX_LIST_MAX ? `, et ${pages.length - INDEX_LIST_MAX} autre(s)` : ''),
+        action: `Demander l’indexation de ces pages dans la Search Console (${c.site}), à la main ou en séance avec Claude`,
+      })
+  }
   return rows
 }
 

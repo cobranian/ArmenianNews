@@ -25,7 +25,9 @@ concurrency:
 
 jobs:
   draft:
-    runs-on: ubuntu-latest
+    # Le code de main seulement : jamais un `--ref` d'une autre branche.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -56,11 +58,15 @@ jobs:
         id: draft
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           ARTICLES_BASE_URL: ${{ vars.ARTICLES_BASE_URL }}
           ARTICLES_MODEL: ${{ vars.ARTICLES_MODEL }}
           IDEAS_FLAG: ${{ steps.open-ideas.outputs.flag }}
         run: |
+          # Découpage voulu : IDEAS_FLAG porte zéro ou plusieurs options.
+          # shellcheck disable=SC2086
           node scripts/culture-draft.mjs --open-branches "$RUNNER_TEMP/open.json" --out-body "$RUNNER_TEMP/body.md" --out-ideas "$RUNNER_TEMP/ideas.md" $IDEAS_FLAG
 
       - name: Ouvrir la PR de relecture

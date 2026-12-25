@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Tigran Mansourian",
+      "title": "Il colore del melograno",
+      "text": "Nel 1968 compone la celebre colonna sonora per il capolavoro cinematografico di Sergej Paradžanov.",
+      "spoken": "Nel 1968 firma la celebre colonna sonora del film di Sergej Paradžanov.",
+      "big": false
+    },
+    {
+      "eyebrow": "Dal Libano a Shirak",
+      "title": "1947",
+      "text": "Nato a Beirut nel 1939, lascia il Libano con la famiglia nel 1947 per stabilirsi in Armenia.",
+      "spoken": "Nato a Beirut, si stabilisce in Armenia nel 1947 con il grande rimpatrio.",
+      "big": true
+    },
+    {
+      "eyebrow": "Conservatorio di Erevan",
+      "title": "Pioniere dell'avanguardia",
+      "text": "È il primo a introdurre in Armenia il neoclassicismo, la dodecafonia e il webernismo.",
+      "spoken": "È il primo a introdurre la dodecafonia nella musica armena.",
+      "big": false
+    },
+    {
+      "eyebrow": "Radici musicali",
+      "title": "Lo spirito di Komitas",
+      "text": "La sua ricerca moderna si radica nell'opera di Komitas, unendo gravità e luce.",
+      "spoken": "La sua musica si radica a fondo nel pensiero e nell'eredità di Komitas.",
+      "big": false
+    },
+    {
+      "eyebrow": "Poesia e liturgia",
+      "title": "Le voci del sacro",
+      "text": "Mette in musica san Mesrop Mashtots, Nerses Shnorhali e san Gregorio di Narek.",
+      "spoken": "Mette in musica san Mesrop Mashtots e san Gregorio di Narek.",
+      "big": false
+    },
+    {
+      "eyebrow": "Riconoscimento mondiale",
+      "title": "Due candidature",
+      "text": "Il suo Requiem dedicato alle vittime del genocidio ottiene due candidature ai Grammy Awards.",
+      "spoken": "Il Requiem per le vittime del genocidio riceve due candidature ai Grammy Awards.",
+      "big": false
+    },
+    {
+      "eyebrow": "Erevan · 2024",
+      "title": "Ottantacinquesimo compleanno",
+      "text": "Il 27 gennaio 2024, un concerto tributo ha celebrato il suo ottantacinquesimo compleanno alla sala Aram Khachaturian.",
+      "spoken": "Il 27 gennaio 2024, Erevan ha celebrato il suo ottantacinquesimo compleanno.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Tigran Mansourian",
+  "ytTitle": "Tigran Mansourian, la grande voce della musica armena contemporanea",
+  "ytLead": "Nato a Beirut e maestro della musica armena, Tigran Mansourian unisce avanguardia e tradizione sacra. Dalla colonna sonora per Paradžanov al celebre Requiem, ripercorriamo la sua opera magistrale.",
+  "sourceHash": "501b55e655a5167dfbc4718154159206fc82c81147948f14e5341527890153cf",
+  "model": "gemini-flash-latest"
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-22",
+  "lang": "it",
+  "generatedAt": "2026-12-22T03:31:07.061Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna stampa odierna evidenzia sviluppi politici, diplomatici, economici, sportivi e culturali che coinvolgono l'Armenia e i suoi partner internazionali.",
+  "topics": [
+    {
+      "title": "Visita di lavoro del Primo Ministro in Russia",
+      "text": "Il Primo Ministro armeno si è recato in Federazione Russa per una visita di lavoro. Durante il soggiorno ha ricevuto il Procuratore generale della Georgia.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268850",
+          "title": "Le Premier ministre s’est rendu en Fédération de Russie pour une visite de travail"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268843",
+          "title": "Le Premier ministre a reçu le Procureur général de Géorgie"
+        }
+      ]
+    },
+    {
+      "title": "Elezione del nuovo presidente della Federazione armena di calcio",
+      "text": "Denis Djorkaeff è stato eletto presidente della Federazione armena di football. La notizia è riportata da più testate.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268853",
+          "title": "Denis Djorkaeff a été élu président de la Fédération arménienne de football"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/denis-djorkaeff-elu-president-de-la-federation-armenienne-de-football/",
+          "title": "Denis Djorkaeff élu président de la Fédération arménienne de football"
+        }
+      ]
+    },
+    {
+      "title": "Prospettive di cooperazione tra Armenia e Unione Europea",
+      "text": "Il ministro dell'Interno ha definito il 2026 una tappa significativa per lo sviluppo delle relazioni Armenia-UE. Gli scambi vertono anche sulla cooperazione regionale e il consolidamento della pace.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/2026-une-etape-significative-dans-le-developpement-des-relations-armenie-ue-ministre-de-linterieur/",
+          "title": "2026, une étape significative dans le développement des relations Arménie-UE : ministre de l’Intérieur"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-ue-les-perspectives-de-cooperation-regionale-et-la-consolidation-de-la-paix-au-coeur-des",
+          "title": "Arménie-UE : les perspectives de coopération régionale et la consolidation de la paix au cœur des échanges"
+        }
+      ]
+    },
+    {
+      "title": "Posizione bielorussa sull'appartenenza dell'Armenia all'UEE",
+      "text": "Lukashenko ha affermato che la Bielorussia lavorerà per mantenere l'Armenia all'interno dell'Unione economica eurasiatica a guida russa. Un politologo ritiene che il TRIPP indebolisca l'influenza russa e riduca il rischio di guerra.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36754/",
+          "title": "Selon le politologue Armen Vardanian, le TRIPP affaiblit l’influence russe et réduit le risque de guerre"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/loukachenko-affirme-que-la-bielorussie-oeuvrera-pour-maintenir-larmenie-dans-luee-dirigee-par-la-russie/",
+          "title": "Loukachenko affirme que la Biélorussie œuvrera pour maintenir l’Arménie dans l’UEE dirigée par la Russie"
+        }
+      ]
+    },
+    {
+      "title": "Partecipazione armena al vertice dei leader del G20",
+      "text": "Edgar Avetisyan ha preso parte al Vertice dei leader mondiali del G20. L'evento segna un impegno diplomatico ad alto livello.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/edgar-avetisyan-participe-au-sommet-des-leaders-mondiaux-du-g20/",
+          "title": "Edgar Avetisyan participe au Sommet des leaders mondiaux du G20"
+        }
+      ]
+    },
+    {
+      "title": "Polemiche su un'offerta di lavoro da 775 dollari al mese",
+      "text": "Il ministro dell'Economia armeno è stato criticato per un annuncio di lavoro che prevedeva una retribuzione di 775 dollari mensili. La vicenda ha suscitato dibattito pubblico.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-ministre-de-leconomie-armenien-moque-pour-une-offre-demploi-a-775-par-mois/",
+          "title": "Le ministre de l’Économie arménien moqué pour une offre d’emploi à 775 $ par mois"
+        }
+      ]
+    }
+  ]
+}

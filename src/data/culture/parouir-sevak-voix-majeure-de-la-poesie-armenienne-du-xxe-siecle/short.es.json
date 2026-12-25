@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Paruyr Sevak",
+      "title": "Desde los cinco años",
+      "text": "A los cinco años, Paruyr Sevak ya sabía leer y escribir, y caminaba kilómetros buscando libros.",
+      "spoken": "A los cinco años, Paruyr Sevak ya sabía leer y escribir.",
+      "big": false
+    },
+    {
+      "eyebrow": "Nombre de pluma",
+      "title": "Ruben Sevak",
+      "text": "Adoptó su nombre en homenaje al poeta Ruben Sevak, mártir del genocidio armenio de 1915.",
+      "spoken": "Tomó su seudónimo en homenaje al poeta mártir de 1915.",
+      "big": false
+    },
+    {
+      "eyebrow": "Obra maestra",
+      "title": "1959",
+      "text": "En 1959 publicó El campanario incesante, donde el destino de Komitas evoca el genocidio armenio.",
+      "spoken": "En 1959 publicó su obra maestra inspirada en Komitas.",
+      "big": true
+    },
+    {
+      "eyebrow": "El campanario incesante",
+      "title": "Éxito fulgurante",
+      "text": "Con una tirada de cinco mil ejemplares en su primera edición, esta gran obra se agotó en días.",
+      "spoken": "Tirado en cinco mil ejemplares, su gran poemario se agotó en días.",
+      "big": false
+    },
+    {
+      "eyebrow": "Himno oficial",
+      "title": "2750.º",
+      "text": "Para el 2750.º aniversario de Ereván en 1968, escribió Ereván Erebuni, su himno oficial.",
+      "spoken": "Para el 2750.º aniversario de Ereván, escribió su himno oficial.",
+      "big": true
+    },
+    {
+      "eyebrow": "Censura soviética",
+      "title": "Prohibido",
+      "text": "Impreso en 1969 con veinticinco mil ejemplares, su poemario ¡Hágase la luz! se prohibió hasta 1971.",
+      "spoken": "Impreso en veinticinco mil ejemplares, su libro fue prohibido.",
+      "big": false
+    },
+    {
+      "eyebrow": "Desaparición",
+      "title": "17 de junio de 1971",
+      "text": "Fallecido el 17 de junio de 1971 a los cuarenta y siete años, Paruyr Sevak sigue siendo una voz libre.",
+      "spoken": "Muerto a los cuarenta y siete años el 17 de junio de 1971, sigue siendo una voz libre.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Paruyr Sevak",
+  "ytTitle": "Paruyr Sevak, la voz insumisa y la conciencia de la poesía armenia",
+  "ytLead": "Destacado poeta del siglo XX, Paruyr Sevak marcó a Armenia con su obra maestra El campanario incesante y su espíritu indomable. Fallecido en 1971, permanece como un símbolo eterno de rigor e independencia del alma armenia.",
+  "sourceHash": "8746b2d2c030cb404f6d7b82e3dfc9cc8810eb460857b8aa0a6f2e8f12e05b1a",
+  "model": "gemini-flash-latest"
+}

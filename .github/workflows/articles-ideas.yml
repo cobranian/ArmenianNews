@@ -11,8 +11,9 @@
 # l'issue n'atteignent le script que par env: ou par fichier — jamais
 # interpolés dans un run:. Le script relit la commande (parseIdeaCommand).
 #
-# Le push sur main par GITHUB_TOKEN ne déclenche pas de déploiement : rien à
-# déployer, sujets.json n'est lu que par le brouillon de la nuit.
+# Le push sur main se fait avec le jeton de l'App de promotion quand elle
+# existe (sinon GITHUB_TOKEN) : rien à déployer, sujets.json n'est lu que par
+# le brouillon de la nuit.
 name: Culture — idées de sujets
 
 on:
@@ -50,9 +51,24 @@ jobs:
       - name: Accuser réception
         run: gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content=eyes || true
 
+      # Jeton de l'App « armenieinfo-promotion » : le seul autorisé à écrire
+      # main une fois le ruleset changé. Il ne sert qu'au clone (donc au push
+      # de main) ; les autres appels gh gardent le GITHUB_TOKEN (l'App n'a ni
+      # issues, ni statuts, ni actions). Sans PROMOTION_APP_ID : GITHUB_TOKEN,
+      # comme avant. Un push de l'App déclenche `on: push` de hourly.yml
+      # (build et déploiement) : sans conséquence, le déploiement suit.
+      - name: Jeton de l'App de promotion
+        id: app
+        if: vars.PROMOTION_APP_ID != ''
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.PROMOTION_APP_ID }}
+          private-key: ${{ secrets.PROMOTION_APP_KEY }}
+          permission-contents: write
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+          token: ${{ steps.app.outputs.token || github.token }}
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 24

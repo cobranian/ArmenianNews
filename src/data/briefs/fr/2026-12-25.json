@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "lang": "fr",
+  "generatedAt": "2026-12-25T03:30:10.281Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Voici les informations marquantes de la journée.",
+  "topics": [
+    {
+      "title": "Visite du ministre arménien des Affaires étrangères en Géorgie",
+      "text": "Le ministre arménien des Affaires étrangères et du Commerce international se rend en Géorgie pour une visite officielle, renforçant les liens bilatéraux entre les deux pays.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269239",
+          "title": "Le ministre arménien des Affaires étrangères et du Commerce international sera en visite officielle en Géorgie"
+        }
+      ]
+    },
+    {
+      "title": "Nomination d’Arman Hovhannisyan comme chef de mission auprès de l’OTAN",
+      "text": "Arman Hovhannisyan a été nommé chef de la mission de l’Arménie auprès de l’OTAN, marquant une nouvelle étape dans les relations de défense et de coopération du pays.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269223",
+          "title": "Arman Hovhannisyan nommé chef de la mission de l’Arménie auprès de l’OTAN"
+        }
+      ]
+    },
+    {
+      "title": "Relations commerciales élargies entre l’Arménie et l’Azerbaïdjan",
+      "text": "Bayramov fait état d’un élargissement des relations commerciales entre l’Arménie et l’Azerbaïdjan, signe d’une possible détente dans les échanges économiques régionaux.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269202",
+          "title": "Baïramov fait état d’un élargissement des relations commerciales entre l’Arménie et l’Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Accord sur les réunions du format « 3+3 »",
+      "text": "Un accord a été trouvé pour tenir les deux prochaines réunions ministérielles du format « 3+3 » en Azerbaïdjan et en Arménie, poursuivant ainsi le dialogue régional.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269206",
+          "title": "Un accord a été trouvé pour tenir les deux prochaines réunions ministérielles du format « 3+3 » en Azerbaïdjan et en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Décès de Vahram Atanessian",
+      "text": "Vahram Atanessian, journaliste et ancien député arménien et artsakhiote, est décédé à 67 ans, laissant un vide dans le paysage médiatique et politique arménien.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36776/",
+          "title": "Décès de Vahram Atanessian, journaliste et ancien député arménien et artsakhiote, à 67 ans"
+        }
+      ]
+    },
+    {
+      "title": "Nomination d’Arman Israelyan aux Pays-Bas",
+      "text": "Arman Israelyan a été nommé ambassadeur de la République d’Arménie aux Pays-Bas, renforçant la présence diplomatique arménienne en Europe de l’Ouest.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269220",
+          "title": "Arman Israelyan nommé ambassadeur de la République d’Arménie aux Pays-Bas"
+        }
+      ]
+    },
+    {
+      "title": "Nomination de Karine Sujayan en Grèce",
+      "text": "Karine Sujayan a été nommée ambassadrice de la République d’Arménie en Grèce, poursuivant le déploiement des diplomates arméniens à l’international.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269217",
+          "title": "Karine Sujayan nommée ambassadrice de la République d’Arménie en Grèce"
+        }
+      ]
+    }
+  ]
+}

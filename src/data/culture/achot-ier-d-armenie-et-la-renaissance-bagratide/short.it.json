@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Rinascita reale",
+      "title": "Quattro secoli",
+      "text": "Ashot I risolleva il trono d'Armenia più di quattro secoli dopo l'abolizione della monarchia arsacide.",
+      "spoken": "Ashot I risolleva il trono d'Armenia più di quattro secoli dopo la sua caduta.",
+      "big": false
+    },
+    {
+      "eyebrow": "Diplomazia · Potere",
+      "title": "862",
+      "text": "Nell'862, il califfo gli concede il titolo di «principe dei principi», subito riconosciuto da Bisanzio.",
+      "spoken": "Nell'862, Bisanzio e il califfo riconoscono il suo primato principesco.",
+      "big": true
+    },
+    {
+      "eyebrow": "Arte sacra · Garni",
+      "title": "879",
+      "text": "Nell'879 è scolpito a Garni il più antico khachkar datato con precisione, dedicato a sua moglie.",
+      "spoken": "Nell'879, il più antico khachkar datato è scolpito per sua moglie.",
+      "big": true
+    },
+    {
+      "eyebrow": "L'incoronazione",
+      "title": "Verso l'885",
+      "text": "Verso l'885, Ashot riceve la corona reale dal califfo e i doni dell'imperatore bizantino.",
+      "spoken": "Verso l'885, è consacrato re con l'accordo del califfo e di Bisanzio.",
+      "big": true
+    },
+    {
+      "eyebrow": "Prosperità materiale",
+      "title": "Oro e argento",
+      "text": "Grazie alla centralizzazione fiscale, il regno si arricchisce e ricostruisce le città in pace.",
+      "spoken": "Le imposte centralizzate riempiono le casse pubbliche d'oro e d'argento.",
+      "big": false
+    },
+    {
+      "eyebrow": "Fede apostolica",
+      "title": "Indipendenza",
+      "text": "Riunito in concilio, rifiuta l'unione dogmatica con Costantinopoli senza rompere l'alleanza.",
+      "spoken": "Rifiuta l'unione dottrinale con Bisanzio senza rompere l'alleanza.",
+      "big": false
+    },
+    {
+      "eyebrow": "L'età d'oro bagratide",
+      "title": "Eredità",
+      "text": "Alla morte nell'890, lascia un regno la cui dinastia guiderà l'Armenia fino alla metà dell'XI secolo.",
+      "spoken": "La sua dinastia guiderà i destini armeni fino alla metà dell'XI secolo.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Ashot I",
+  "ytTitle": "Ashot I, il re che fece rinascere la monarchia armena nel IX secolo",
+  "ytLead": "Nel IX secolo, Ashot I Bagratuni ripristinò la regalità armena dopo quattro secoli. Riconosciuto da califfato e Bisanzio, aprì un'era di rinascita.",
+  "sourceHash": "fcf9eeb63e50bfb48b1a3a294f066cc1b44ac42e28caf24a16e3045a2b489bc9",
+  "model": "gemini-flash-latest"
+}

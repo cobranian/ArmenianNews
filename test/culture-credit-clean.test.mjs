@@ -84,3 +84,23 @@ test('description YouTube : crédit nettoyé', async () => {
   const sync = await readFile(new URL('../video/scripts/sync.mjs', import.meta.url), 'utf8')
   assert.equal((sync.match(/author: cleanCredit\(/g) ?? []).length, 2)
 })
+
+// Image fournie à la main (hors Commons, 22 déc. 2026) : la description ne
+// doit ni la dire « via Wikimedia Commons », ni placer la vidéo sous licence libre.
+test('description YouTube : une image fournie à la main n’est ni « Commons » ni « même licence »', () => {
+  const short = { ytTitle: 'Titre', ytLead: 'Chapeau.' }
+  const commons = { author: 'A', license: 'CC BY-SA 4.0', commonsUrl: 'https://commons.wikimedia.org/wiki/File:A.jpg' }
+  const peint = { author: '© Peintre', manual: true, sourceUrl: 'https://example.org/tableau' }
+  const sans = { author: '© Peintre', manual: true }
+  const autre = { author: '© Inconnu', manual: true, sourceUrl: 'javascript:alert(1)' }
+  const libre = youtubeMeta({ slug: 'komitas', lang: 'fr', short, credit: [commons], music: 'whispers' }).description
+  assert.match(libre, /même licence/)
+  const d = youtubeMeta({ slug: 'komitas', lang: 'fr', short, credit: [commons, peint, sans, sans, autre], music: 'whispers' }).description
+  assert.match(d, /Photo : A, CC BY-SA 4\.0, via Wikimedia Commons :/)
+  assert.match(d, /Photo : © Peintre\nhttps:\/\/example\.org\/tableau/)
+  assert.equal(d.split('Photo : © Peintre').length - 1, 2, 'deux images sans source au même crédit : une seule ligne')
+  assert.match(d, /Photo : © Inconnu/)
+  assert.ok(!d.includes('javascript:'))
+  assert.ok(!d.includes('même licence'))
+  assert.equal(d.split('Wikimedia Commons').length - 1, 1)
+})

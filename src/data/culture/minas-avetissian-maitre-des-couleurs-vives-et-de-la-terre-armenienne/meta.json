@@ -1,0 +1,125 @@
+{
+  "slug": "minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne",
+  "qid": "Q1971520",
+  "rubrique": "arts",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Minas Avétissian",
+      "url": "https://fr.wikipedia.org/wiki/Minas_Av%C3%A9tissian",
+      "revision": 241398143,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Minas Avetisyan",
+      "url": "https://en.wikipedia.org/wiki/Minas_Avetisyan",
+      "revision": 1380742002,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Մինաս Ավետիսյան",
+      "url": "https://hy.wikipedia.org/wiki/%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6",
+      "revision": 10806068,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Аветисян, Минас Карапетович",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%B5%D1%82%D0%B8%D1%81%D1%8F%D0%BD%2C_%D0%9C%D0%B8%D0%BD%D0%B0%D1%81_%D0%9A%D0%B0%D1%80%D0%B0%D0%BF%D0%B5%D1%82%D0%BE%D0%B2%D0%B8%D1%87",
+      "revision": 156514188,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "de",
+      "title": "Minas Awetissjan",
+      "url": "https://de.wikipedia.org/wiki/Minas_Awetissjan",
+      "revision": 247125453,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Մինաս Ավետիսյան.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 540,
+      "height": 600,
+      "mime": "image/jpeg",
+      "author": "Vahan Kochar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6.jpg"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Մինաս Ավետիսյան.jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 540,
+    "height": 600,
+    "mime": "image/jpeg",
+    "author": "Vahan Kochar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D5%84%D5%AB%D5%B6%D5%A1%D5%BD_%D4%B1%D5%BE%D5%A5%D5%BF%D5%AB%D5%BD%D5%B5%D5%A1%D5%B6.jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0.005,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "manual": "autoportrait",
+      "file": "Autoportrait (WikiArt)",
+      "author": "© Minas Avétissian",
+      "sourceUrl": "https://www.wikiart.org/en/minas-avetisyan/self-portrait",
+      "width": 1200,
+      "height": 804
+    },
+    {
+      "manual": "a-la-source-1967",
+      "file": "À la source, 1967 (Shapiro Auctions)",
+      "author": "© Minas Avétissian",
+      "sourceUrl": "https://www.shapiroauctions.com/auction-lot/minas-avetisyan-armenian-1928-1976_bbc48e0908",
+      "width": 1200,
+      "height": 901
+    },
+    {
+      "file": "File:Armenian artists.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Armenian_artists.jpg/1920px-Armenian_artists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2800,
+      "height": 2000,
+      "mime": "image/jpeg",
+      "author": "GAK wiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Armenian_artists.jpg"
+    },
+    {
+      "manual": "couple-collines",
+      "file": "Tableau : un couple devant les collines",
+      "author": "© Minas Avétissian",
+      "width": 679,
+      "height": 946
+    },
+    {
+      "manual": "minas-atelier",
+      "file": "Minas Avétissian dans son atelier",
+      "author": "© Unknown photographer",
+      "width": 1200,
+      "height": 839
+    },
+    {
+      "manual": "femme-drape-bleu",
+      "file": "Tableau : femme au drapé bleu",
+      "author": "© Minas Avétissian",
+      "width": 670,
+      "height": 892
+    }
+  ]
+}

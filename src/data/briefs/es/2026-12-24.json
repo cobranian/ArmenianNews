@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-24",
+  "lang": "es",
+  "generatedAt": "2026-12-24T03:36:25.709Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las noticias más relevantes de hoy en Armenia y la diáspora.",
+  "topics": [
+    {
+      "title": "Presiones a CivilNet y proceso de paz",
+      "text": "Reporteros Sin Fronteras condenó las presiones contra CivilNet por su cobertura crítica del proceso de paz entre Armenia y Azerbaiyán. La FRA también declaró persona non grata al primer ministro Nikol Pashinyan, lo que provocó respuestas rápidas desde Turquía.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/reporteros-sin-fronteras-condeno-las-presiones-contra-civilnet-por-su-cobertura-critica-del-proceso-de-paz-entre-armenia-y-azerbaiyan/",
+          "title": "Reporteros Sin Fronteras condenó las presiones contra CivilNet por su cobertura crítica del 'proceso de paz' entre Armenia y Azerbaiyán"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/los-turcos-se-apresuraron-a-defender-a-sinanyan-despues-de-que-la-fra-lo-declarara-persona-no-grata/",
+          "title": "Los turcos se apresuraron a defender a Sinanyan después de que la FRA lo declarara persona no grata"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/hrair-marujian-la-vigencia-de-su-pensamiento-politico-a-28-anos-de-su-muerte/",
+          "title": "Hrair Marujian: la vigencia de su pensamiento político a 28 años de su muerte"
+        }
+      ]
+    },
+    {
+      "title": "Situación institucional y referéndum en la UEEA",
+      "text": "Lukashenko pidió disculpas a los armenios. Rusia, Bielorrusia, Kazajistán y Kirguistán esperan que Armenia celebre un referéndum sobre su permanencia en la Unión Económica Euroasiática antes del 1 de diciembre de 2027. Pashinyan aseguró que Armenia no incumplió obligaciones ante la UEEA.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/erdogan-represalias-union-europea-excluye-turquia/",
+          "title": "Erdogan advierte represalias si la Unión Europea aprueba el proyecto de ley actual y excluye a Turquía"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268998",
+          "title": "Rusia, Bielorrusia, Kazajistán y Kirguistán esperan que Armenia celebre un referéndum sobre su permanencia en la Unión Económica Euroasiática antes del 1 de diciembre de 2027"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268995",
+          "title": "Pashinyan: “Armenia no incumplió ninguna de las obligaciones asumidas ante la Unión Económica Euroasiática”"
+        }
+      ]
+    },
+    {
+      "title": "Comercio y economía",
+      "text": "Overchuk condiciona el agro armenio en Rusia y cuestiona el retorno del TRIPP sin Moscú. Por otro lado, se ratificó un préstamo de KfW para la Red Eléctrica del Cáucaso que interconecta Armenia y Georgia. La Asamblea Nacional aprobó un aumento salarial para funcionarios y empleados públicos.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269074",
+          "title": "Se celebró una reunión del Consejo de Seguridad encabezada por Nikol Pashinyan"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/overchuk-agro-armenio-rusia-inversiones-tripp/",
+          "title": "Overchuk condiciona agro armenio en Rusia y cuestiona retorno de TRIPP sin Moscú"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/kfw-red-electrica-del-caucaso-armenia-georgia/",
+          "title": "Ratifican préstamo de KfW para la Red Eléctrica del Cáucaso que interconecta Armenia y Georgia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269003",
+          "title": "Overchuk sobre la necesidad de aumentar el volumen del comercio entre Armenia y Rusia: “Existe una visión clara de las medidas que deben adoptarse”"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/aprueba-aumento-salarial-funcionarios-armenia/",
+          "title": "Asamblea Nacional aprueba aumento salarial para funcionarios y empleados públicos en Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Salud pública y sociedad",
+      "text": "Crece la obesidad infantil en Armenia: uno de cada tres niños de 7 a 8 años tiene sobrepeso. Además, las infracciones de transporte infantil subieron un 44% y la multa llega a AMD 40 mil.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/estudio-sobrepeso-obesidad-infantil-armenia/",
+          "title": "Crece la obesidad infantil: Uno de cada tres niños de 7 a 8 años en Armenia tiene sobrepeso"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/infracciones-transporte-infantil-armenia/",
+          "title": "Infracciones de transporte infantil suben 44% en Armenia y la multa llega a AMD40 mil"
+        }
+      ]
+    },
+    {
+      "title": "Deportes",
+      "text": "Arayik Harutyunyan fue nominado para el Comité Olímpico de Armenia y Ogsen Mirzoyan fue designado. El atleta Roman Sahradyan logró su décimo récord Guinness con 70 vueltas.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/arayik-harutyunyan-candidato-comite-olimpico-armenia/",
+          "title": "Nominan a Arayik Harutyunyan para el Comité Olímpico de Armenia y designan a Ogsen Mirzoyan"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/roman-sahradyan-decimo-record-guinness/",
+          "title": "Atleta armenio Roman Sahradyan logra décimo récord Guinness con 70 vueltas"
+        }
+      ]
+    },
+    {
+      "title": "Conflictos internacionales",
+      "text": "Erdogan advirtió represalias si la Unión Europea aprueba el proyecto de ley actual y excluye a Turquía. Un diputado alemán calificó al régimen de Azerbaiyán como uno de los más brutales del mundo tras la muerte en prisión de un detenido.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/diputado-aleman-critica-regimen-azerbaiyan/",
+          "title": "Diputado alemán califica al régimen de Azerbaiyán entre los más brutales del mundo tras muerte en prisión"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/erdogan-represalias-union-europea-excluye-turquia/",
+          "title": "Erdogan advierte represalias si la Unión Europea aprueba el proyecto de ley actual y excluye a Turquía"
+        }
+      ]
+    },
+    {
+      "title": "Cultura y diáspora",
+      "text": "El Patriarcado Armenio de Jerusalén invitó a Mahmoud Abbas a la liturgia navideña en Belén. La diseñadora armenia Armine Ohanyan participó en un desfile por el final de la serie 'Emily en París'.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/patriarcado-armenio-jerusalen-mahmoud-abbas/",
+          "title": "Patriarcado Armenio de Jerusalén invita a Mahmoud Abbas a la liturgia navideña en Belén"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armine-ohanyan-desfile-final-emily-en-paris/",
+          "title": "Diseñadora armenia Armine Ohanyan participa en desfile por el final de Emily en París"
+        }
+      ]
+    }
+  ]
+}

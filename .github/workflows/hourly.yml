@@ -16,7 +16,7 @@ on:
     branches: [main]
 
 permissions:
-  contents: write # commit refreshed data
+  contents: write # pousser l'instantané sur une branche robot-data/…
   issues: write # ouvrir/refermer les alertes [sources-down] et [prerender-down]
 
 # Les groupes sont posés PAR JOB, pas sur le workflow : posé ici, un run plus
@@ -24,9 +24,30 @@ permissions:
 # l'envoi — tout était marqué « parti », rien n'était envoyé (revue du
 # 2 nov. 2026). Le snapshot garde l'annulation (le plus récent gagne) ; le job
 # social, lui, n'est jamais annulé.
+#
+# Deux gardes sur chaque job :
+#  · `refs/heads/main` : le robot ne tourne que sur le code de main — un
+#    `gh workflow run hourly.yml --ref <autre>` ne l'exécute pas ;
+#  · un commit de promotion (`robot: robot-data/…`, robot-promote.yml) poussé
+#    avec le jeton de l'App DÉCLENCHE `on: push` : sans la seconde garde,
+#    chaque promotion relancerait build et déploiement. Les jobs social et
+#    youtube suivent : ils attendent un snapshot réussi.
 jobs:
   snapshot:
-    runs-on: ubuntu-latest
+    # Bloc `>-` et non une ligne : « 'robot: ' » contient « : », qu'un
+    # scalaire YAML nu prendrait pour une clé — le workflow entier serait
+    # invalide (test/runner-config.test.mjs le garde).
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'robot: '))
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
+    # Celles du workflow, plus `actions: write` pour lancer robot-promote.yml
+    # (scripts/robot-push.mjs) — au job, pas au workflow : seuls les jobs
+    # qui poussent en ont besoin.
+    permissions:
+      contents: write # pousser l'instantané sur une branche robot-data/…
+      issues: write # ouvrir/refermer les alertes [sources-down] et [prerender-down]
+      actions: write # lancer robot-promote.yml
     concurrency:
       group: deploy
       cancel-in-progress: true
@@ -71,10 +92,22 @@ jobs:
           # Titres de/it des articles français (scripts/lib/article-titles.mjs).
           # Sans elle, ils restent dans leur langue et le log porte « ✗ titre ».
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: npm run scrape
 
+      # Le passage DÉPLOIE depuis sa propre copie : il pousse sa branche
+      # robot-data/… sans attendre (--sans-attendre), et ne vérifie l'arrivée
+      # sur main qu'à la DERNIÈRE étape — une promotion lente ou cassée ne gèle
+      # plus le déploiement. Plus de `git pull --rebase` ni de boucle : la
+      # branche est neuve et unique, et la promotion la FUSIONNE dans le main
+      # du moment (robot-promote.mjs) — un rebase n'apportait rien de plus, et
+      # un conflit qui le cassait casse la fusion de la même façon.
       - name: Commit refreshed data
+        id: commit
         if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -91,15 +124,8 @@ jobs:
             echo "No data changes."
           else
             git commit -m "data: hourly snapshot $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            # Le job social d'un run précédent peut pousser son registre
-            # pendant ce scrape (il n'est plus annulé) : on se remet à jour.
-            # Il ne touche que social-posted.json, donc aucun conflit possible.
-            for i in 1 2 3; do
-              git pull --rebase && git push && break
-              git rebase --abort 2>/dev/null || true
-              [ "$i" = 3 ] && exit 1
-              sleep 5
-            done
+            # Écrit branch= et sha= dans $GITHUB_OUTPUT, pour la dernière étape.
+            node scripts/robot-push.mjs --sans-attendre
           fi
 
       - name: Build
@@ -402,6 +428,11 @@ jobs:
         run: node scripts/indexnow.mjs --save "$RUNNER_TEMP/sitemaps-avant"
 
       - name: Deploy to Firebase Hosting
+        id: firebase
+        # DEPLOY_TARGET (variable de dépôt) : `firebase` (défaut, sans
+        # variable), `both` pendant l'essai du VPS et les semaines de secours,
+        # `vps` une fois Firebase Hosting abandonné.
+        if: (vars.DEPLOY_TARGET || 'firebase') != 'vps'
         env:
           # UNE CLÉ PAR VITRINE, chacune Firebase Hosting Admin sur SON projet
           # seulement — et rien d'autre (cloisonnement du 11 nov. 2026). Avant,
@@ -482,7 +513,25 @@ jobs:
       # slug jumeau de l'autre langue doit rediriger. Quelques essais espacés,
       # parce que le CDN met parfois une dizaine de secondes à servir la
       # nouvelle version.
+      # Le VPS Infomaniak (docs/superpowers/specs/2026-12-18-hebergement-maison-
+      # infomaniak-design.md). Une version neuve par passage, activée seulement
+      # si l'envoi a réussi (scripts/lib/releases.mjs) ; la clé n'ouvre sur le
+      # VPS que robot-gate (infra/vps/robot-gate.sh). Le runner de la maison
+      # seul a rsync et le chemin réseau : ne pas poser DEPLOY_TARGET tant que
+      # ROBOT_RUNNER ne vaut pas `maison`.
+      - name: Déployer sur le VPS
+        id: vps
+        if: vars.DEPLOY_TARGET == 'both' || vars.DEPLOY_TARGET == 'vps'
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          node scripts/deploy-vps.mjs --site ch
+          node scripts/deploy-vps.mjs --site org
+
       - name: Sonder la production (404 francs, slugs jumeaux, brève, culture, de/it, jeux)
+        id: probe
         run: |
           # url, code attendu[, Location attendu tel que Firebase l'écrit —
           # relatif pour une destination relative (/agenda/), absolu sinon].
@@ -490,7 +539,7 @@ jobs:
           # mal substituée (…/de/:rest littéral) répondrait 301 elle aussi.
           probe() {
             hdr="$RUNNER_TEMP/sonde-entetes"
-            for i in 1 2 3 4; do
+            for _ in 1 2 3 4; do
               code=$(curl -s -o /dev/null -D "$hdr" -w '%{http_code}' "$1")
               loc=$(tr -d '\r' < "$hdr" | awk 'tolower($1)=="location:"{print $2}')
               if [ "$code" = "$2" ] && { [ -z "$3" ] || [ "$loc" = "$3" ]; }; then
@@ -540,8 +589,11 @@ jobs:
       # le quota de soumission manuelle dans Bing Webmaster Tools est de ZÉRO.
       # Après la sonde, pour ne jamais annoncer une page encore absente du CDN.
       # Un refus n'échoue pas le job : le signe est « ✗ indexnow » au log.
+      # Dès qu'UN déploiement a publié les pages : un VPS en échec pendant
+      # l'essai (Firebase sert encore) ne doit pas faire perdre l'écart de ce
+      # passage — le suivant relirait des sitemaps qui les contiennent déjà.
       - name: IndexNow — soumettre les pages nouvelles
-        if: success()
+        if: always() && (steps.firebase.outcome == 'success' || steps.vps.outcome == 'success') && steps.probe.outcome != 'failure'
         run: node scripts/indexnow.mjs --since "$RUNNER_TEMP/sitemaps-avant"
 
       # Google ne lit pas IndexNow : on lui renvoie le sitemap de chaque
@@ -549,10 +601,41 @@ jobs:
       # — scripts/lib/gsc.mjs). Même écart, même moment qu'IndexNow. Sans le
       # secret, le pas est sauté ; un refus n'échoue pas le job (« ✗ gsc »).
       - name: Google — renvoyer les sitemaps changés
-        if: success()
+        if: always() && (steps.firebase.outcome == 'success' || steps.vps.outcome == 'success') && steps.probe.outcome != 'failure'
         env:
           GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
         run: node scripts/gsc-sitemaps.mjs --since "$RUNNER_TEMP/sitemaps-avant"
+
+      # La DERNIÈRE étape du travail : l'instantané doit être sur main avant
+      # que social et youtube (needs: snapshot) ne partent. Échec (refus,
+      # timeout : la branche est alors supprimée) = job rouge, `✗ robot-push`
+      # au log, et social/youtube ne partent pas. Aucune reprise. Placée
+      # juste avant le signal « robot vivant », pour que celui-ci voie l'échec.
+      - name: Attendre l'arrivée de l'instantané sur main
+        if: steps.commit.outputs.branch != ''
+        timeout-minutes: 15
+        env:
+          BRANCH: ${{ steps.commit.outputs.branch }}
+          SHA: ${{ steps.commit.outputs.sha }}
+        run: node scripts/robot-push.mjs --attendre "$BRANCH" "$SHA"
+
+      # « Je suis vivant » au service de surveillance (dead man's switch) : sans
+      # signal pendant 3 h — runner de la maison éteint, box coupée, job figé —
+      # Nareg est alerté sur son téléphone. /fail signale un passage en échec.
+      # Sans le secret, l'étape ne fait rien.
+      - name: Signal « robot vivant »
+        if: always()
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_URL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          [ -n "$HC_PING_URL" ] || exit 0
+          # Un passage annulé par le suivant (cancel-in-progress, plusieurs
+          # fois par jour) n'est ni vivant ni en panne : rien n'est envoyé.
+          [ "$JOB_STATUS" = "cancelled" ] && exit 0
+          suffix=""
+          [ "$JOB_STATUS" = "failure" ] && suffix="/fail"
+          curl -fsS -m 10 --retry 3 "$HC_PING_URL$suffix" > /dev/null || true
 
   # Publication sur les réseaux (scripts/social-post.mjs). Job À PART, pour que
   # ses secrets ne soient visibles que de lui : ni le scrape, ni le build, ni
@@ -565,8 +648,8 @@ jobs:
   # Un échec d'envoi rend CE job rouge, jamais le déploiement.
   social:
     needs: snapshot
-    if: needs.snapshot.result == 'success'
-    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && needs.snapshot.result == 'success'
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     environment: social
     # Jamais annulé : un seul envoi à la fois, les suivants attendent (GitHub
     # n'en garde qu'un en attente — le plan suivant reprendra le reste).
@@ -574,8 +657,8 @@ jobs:
       group: social
       cancel-in-progress: false
     permissions:
-      contents: write # pousser le registre src/data/social-posted.json
-      actions: write # relancer le tableau de bord après un échec
+      contents: write # pousser le registre src/data/social-posted.json (branche robot-data/…)
+      actions: write # relancer le tableau de bord après un échec ; lancer robot-promote.yml
     env:
       SOCIAL_LIVE: ${{ vars.SOCIAL_LIVE }}
       SOCIAL_KINDS: ${{ vars.SOCIAL_KINDS }}
@@ -660,9 +743,12 @@ jobs:
 
       # AVANT l'envoi : un run annulé ensuite perd au pire une publication, il
       # n'en double jamais. Un push refusé fait échouer l'étape, donc rien ne
-      # part — le prochain run recalculera le plan.
+      # part — le prochain run recalculera le plan. robot-push ne rend la main
+      # qu'une fois le registre ARRIVÉ sur main (promu), jamais avant.
       - name: Enregistrer le registre avant l'envoi
         if: env.SOCIAL_LIVE == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -671,7 +757,7 @@ jobs:
             echo "Registre inchangé."
           else
             git commit -m "social: registre $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            if ! { git pull --rebase && git push; }; then
+            if ! { git pull --rebase origin main && node scripts/robot-push.mjs; }; then
               git rebase --abort 2>/dev/null || true
               exit 1
             fi
@@ -689,8 +775,10 @@ jobs:
       # dépôt à mi-rebase), on repart de main et on REFAIT le report.
       - name: Reporter les résultats au registre
         if: always() && env.SOCIAL_LIVE == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          for i in 1 2 3 4; do
+          for _ in 1 2 3 4; do
             git fetch -q origin main
             git reset -q --hard origin/main
             node scripts/social-post.mjs settle --results "$RUNNER_TEMP/social-results.jsonl" --plan "$RUNNER_TEMP/social-plan.json"
@@ -700,7 +788,10 @@ jobs:
               exit 0
             fi
             git commit -q -m "social: résultats $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push -q origin HEAD:main && exit 0
+            # Seuls un conflit ou un timeout (code 3) justifient une reprise :
+            # un refus (code 2) se répéterait à l'identique.
+            if node scripts/robot-push.mjs; then exit 0; else rc=$?; fi
+            [ "$rc" = 2 ] && exit 1
             sleep 5
           done
           exit 1
@@ -725,14 +816,14 @@ jobs:
   # dédoublonne pas.
   youtube:
     needs: [snapshot, social]
-    if: always() && needs.snapshot.result == 'success'
-    runs-on: ubuntu-latest
+    if: always() && github.ref == 'refs/heads/main' && needs.snapshot.result == 'success'
+    runs-on: ${{ vars.ROBOT_RUNNER || 'ubuntu-latest' }}
     concurrency:
       group: youtube
       cancel-in-progress: false
     permissions:
-      contents: write # registre, file et culture-videos.json
-      actions: write # relancer le tableau de bord après un échec
+      contents: write # registre, file et culture-videos.json (branche robot-data/…)
+      actions: write # relancer le tableau de bord après un échec ; lancer robot-promote.yml
     env:
       YOUTUBE_AUTO: ${{ vars.YOUTUBE_AUTO }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -759,8 +850,11 @@ jobs:
 
       # AVANT l'envoi : un run coupé ensuite perd au pire un envoi, il n'en
       # double jamais. Un push refusé fait échouer l'étape, donc rien ne part.
+      # robot-push ne rend la main qu'une fois le registre promu sur main.
       - name: Enregistrer le registre avant l'envoi
         if: env.YOUTUBE_AUTO == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -769,7 +863,7 @@ jobs:
             echo "Registre inchangé."
           else
             git commit -m "youtube: registre $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            if ! { git pull --rebase && git push; }; then
+            if ! { git pull --rebase origin main && node scripts/robot-push.mjs; }; then
               git rebase --abort 2>/dev/null || true
               exit 1
             fi
@@ -786,10 +880,12 @@ jobs:
       # (registre, file, culture-videos.json), sans rebase.
       - name: Reporter les résultats
         if: always() && env.YOUTUBE_AUTO == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for i in 1 2 3 4; do
+          for _ in 1 2 3 4; do
             git fetch -q origin main
             git reset -q --hard origin/main
             node scripts/youtube-post.mjs settle --results "$RUNNER_TEMP/youtube-results.jsonl" --plan "$RUNNER_TEMP/youtube-plan.json"
@@ -799,7 +895,10 @@ jobs:
               exit 0
             fi
             git commit -q -m "youtube: résultats $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            git push -q origin HEAD:main && exit 0
+            # Seuls un conflit ou un timeout (code 3) justifient une reprise :
+            # un refus (code 2) se répéterait à l'identique.
+            if node scripts/robot-push.mjs; then exit 0; else rc=$?; fi
+            [ "$rc" = 2 ] && exit 1
             sleep 5
           done
           exit 1

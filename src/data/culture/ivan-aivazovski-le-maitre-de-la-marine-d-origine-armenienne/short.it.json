@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Hovhannes Ajvazyan",
+      "title": "Circa 6.000 opere",
+      "text": "Ivan Ajvazovskij dipingeva il mare a memoria in atelier e firmava talvolta in caratteri armeni.",
+      "spoken": "Ajvazovskij dipinse circa 6.000 opere a memoria, senza dipingere dal vero.",
+      "big": true
+    },
+    {
+      "eyebrow": "Crimea · 1817",
+      "title": "La chiesa di San Sargis",
+      "text": "Battezzato Hovhannes in questa chiesa di Feodosia, impara da solo il violino in una famiglia impoverita.",
+      "spoken": "Nato a Feodosia nel 1817, il giovane Hovhannes impara da solo il violino.",
+      "big": false
+    },
+    {
+      "eyebrow": "Venezia · San Lazzaro",
+      "title": "I mechitaristi",
+      "text": "Nel 1840 fa visita al fratello Gabriel dai padri mechitaristi e vi studia i manoscritti armeni.",
+      "spoken": "A Venezia ritrova il fratello monaco e si accosta all'arte dei manoscritti armeni.",
+      "big": false
+    },
+    {
+      "eyebrow": "San Pietroburgo",
+      "title": "Pittore della Marina",
+      "text": "Nel 1844 diventa pittore dello stato maggiore della Marina imperiale, prima di ottenere il rango di ammiraglio.",
+      "spoken": "Nominato pittore della Marina imperiale, raggiungerà un rango pari ad ammiraglio.",
+      "big": false
+    },
+    {
+      "eyebrow": "Caucaso · 1868",
+      "title": "Il monte Ararat",
+      "text": "Visitando l'Armenia orientale, diventa il primo artista armeno a dipingere il monte Ararat.",
+      "spoken": "Nel 1868 è il primo artista armeno a dipingere il monte Ararat.",
+      "big": false
+    },
+    {
+      "eyebrow": "Rivolta morale",
+      "title": "Di fronte ai massacri",
+      "text": "Sconvolto dai massacri hamidiani dal 1894 al 1896, getta in mare le sue onorificenze ottomane.",
+      "spoken": "Sconvolto dai massacri hamidiani, getta in mare le sue onorificenze ottomane.",
+      "big": false
+    },
+    {
+      "eyebrow": "Feodosia · 1900",
+      "title": "«Nato mortale»",
+      "text": "Sepolto a San Sargis, sul suo sarcofago è inciso: «Nato mortale, ha lasciato di sé un ricordo immortale».",
+      "spoken": "Sulla sua tomba, una frase in armeno classico ricorda la sua memoria immortale.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Ivan Ajvazovskij",
+  "ytTitle": "Ivan Ajvazovskij, il maestro del mare che firmava in armeno",
+  "ytLead": "Battezzato Hovhannes Ajvazyan in Crimea, Ivan Ajvazovskij è uno dei più celebri maestri della pittura di marina del XIX secolo. Lungo tutta la sua prolifica carriera, mantenne un legame indissolubile con le sue radici armene.",
+  "ytQuestion": "Qual è la vostra tela preferita tra le marine di questo grande maestro? Scrivetelo nei commenti.",
+  "sourceHash": "32d70a046b99a6f78265fee6dab8f3ae7a5466c9f0746ee62453b9c101a7006f",
+  "model": "gemini-flash-latest"
+}

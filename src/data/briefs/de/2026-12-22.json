@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-22",
+  "lang": "de",
+  "generatedAt": "2026-12-22T03:31:07.061Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Mehrere armenische Medien berichten heute über politische, wirtschaftliche und kulturelle Entwicklungen im Land und in der Region.",
+  "topics": [
+    {
+      "title": "Arbeitsbesuch des Premierministers in Russland",
+      "text": "Der armenische Premierminister hat eine Arbeitsreise nach Russland unternommen. Dabei traf er auch den georgischen Generalstaatsanwalt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268850",
+          "title": "Le Premier ministre s’est rendu en Fédération de Russie pour une visite de travail"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268843",
+          "title": "Le Premier ministre a reçu le Procureur général de Géorgie"
+        }
+      ]
+    },
+    {
+      "title": "Neuer Präsident des armenischen Fussballverbands",
+      "text": "Denis Djorkaeff wurde zum Präsidenten der Fussballföderation Armeniens gewählt. Die Wahl wurde von mehreren Medien bestätigt.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268853",
+          "title": "Denis Djorkaeff a été élu président de la Fédération arménienne de football"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/denis-djorkaeff-elu-president-de-la-federation-armenienne-de-football/",
+          "title": "Denis Djorkaeff élu président de la Fédération arménienne de football"
+        }
+      ]
+    },
+    {
+      "title": "Entwicklung der Beziehungen zwischen Armenien und der EU",
+      "text": "Der Innenminister bezeichnete das Jahr 2026 als wichtigen Meilenstein für die Beziehungen zu der Europäischen Union. Auch ein französisches Medium thematisiert die Kooperationsperspektiven und die Friedensfestigung.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/2026-une-etape-significative-dans-le-developpement-des-relations-armenie-ue-ministre-de-linterieur/",
+          "title": "2026, une étape significative dans le développement des relations Arménie-UE : ministre de l’Intérieur"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-ue-les-perspectives-de-cooperation-regionale-et-la-consolidation-de-la-paix-au-coeur-des",
+          "title": "Arménie-UE : les perspectives de coopération régionale et la consolidation de la paix au cœur des échanges"
+        }
+      ]
+    },
+    {
+      "title": "Kritik an niedrigem Stellenangebot des Wirtschaftsministers",
+      "text": "Der armenische Wirtschaftsminister wurde für eine Stellenausschreibung mit einem Monatslohn von 775 Dollar kritisiert. Das Angebot sorgte für Spott in der Öffentlichkeit.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-ministre-de-leconomie-armenien-moque-pour-une-offre-demploi-a-775-par-mois/",
+          "title": "Le ministre de l’Économie arménien moqué pour une offre d’emploi à 775 $ par mois"
+        }
+      ]
+    },
+    {
+      "title": "Armenischer Film für Festival in Rotterdam ausgewählt",
+      "text": "Der armenische Film \"Zemfo\" wurde für das Internationale Filmfestival Rotterdam selektioniert. Dies stellt einen Erfolg für die heimische Filmszene dar.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-film-armenien-zemfo-selectionne-pour-le-festival-international-du-film-de-rotterdam/",
+          "title": "Le film arménien Zemfo sélectionné pour le Festival international du film de Rotterdam"
+        }
+      ]
+    },
+    {
+      "title": "Vorbereitung der Francophonie-Spiele 2027 in Jerewan",
+      "text": "In Jerewan fand die Eröffnungszeremonie des Countdowns für die 10. Spiele der Francophonie statt. Das Ereignis markiert den Beginn der offiziellen Vorbereitungen.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ceremonie-de-lancement-du-compte-a-rebours-pour-les-10emes-jeux-de-la-francophonie-a-erevan/",
+          "title": "Cérémonie de lancement du compte à rebours pour les 10èmes Jeux de la Francophonie à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Diskussionen zur Bewahrung kultureller Traditionen",
+      "text": "Im Rahmen der \"Nuit des idées\" in Jerewan wurde darüber debattiert, wie kulturelle Traditionen lebendig gehalten werden können. Die Veranstaltung vereinte Diskussionen und künstlerische Beiträge.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/comment-faire-vivre-les-traditions-debats-et-creations-la-nuit-des-idees-derevan",
+          "title": "Comment faire vivre les traditions ? Débats et créations à la Nuit des idées d’Erevan"
+        }
+      ]
+    }
+  ]
+}

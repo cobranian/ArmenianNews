@@ -39,3 +39,15 @@ visible dans le JSON sous `client_email`) → autorisation **Total**.
 au vert. Au premier article publié, le journal du job horaire dit
 `✓ gsc/ch : sitemap renvoyé…` (`gh run view <id> --log | grep gsc`).
 Un `✗ gsc … 403` = le compte n'est pas (encore) utilisateur de la propriété.
+
+## Ce que Google a réellement indexé (23 déc. 2026)
+
+La même clé sert au tableau de bord à **lire** l'index : deux fois par jour, il
+passe chaque page des deux sitemaps à l'API d'inspection d'URL et écrit, section
+« 🔎 Référencement », combien sont indexées et lesquelles ne le sont pas. Une
+page importante hors de l'index (tout sauf une brève datée) devient une action
+à faire : demander son indexation dans la Search Console, à la main — aucune
+API ne le fait, et Google reste seul juge. La liste complète, brèves comprises,
+est au journal du passage (`gh run view <id> --log | grep "hors index"`).
+Quota de l'API : 2 000 inspections par jour et par propriété ; dépassé, la
+ligne dit « non mesurée à ce passage ».

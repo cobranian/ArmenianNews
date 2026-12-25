@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-23",
+  "lang": "fr",
+  "generatedAt": "2026-12-23T03:39:35.603Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "L'actualité arménienne du jour est marquée par l'activité diplomatique du Premier ministre Nikol Pachinian en Russie et les discussions sur le patrimoine chrétien, tandis que la justice et les questions sociales occupent le devant de la scène intérieure.",
+  "topics": [
+    {
+      "title": "Pachinian aux sommets de la CEI et de l'UEE à Saint-Pétersbourg",
+      "text": "Le Premier ministre Nikol Pachinian s'est rendu à Saint-Pétersbourg pour participer aux sommets de la Communauté des États indépendants (CEI) et de l'Union économique eurasiatique (UEE). Il a notamment pris part à une séance à huis clos en format restreint de l'UEE et a souligné que la mise en œuvre de la Déclaration de Miami ouvrirait de nouvelles perspectives pour les relations économiques et commerciales.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269000",
+          "title": "Premier ministre։ la mise en œuvre de la Déclaration de Miami ouvrira de nouvelles perspectives pour le renforcement des relations économiques et commerciales"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268991",
+          "title": "Nikol Pashinyan a participé à la séance à huis clos en format restreint de l’Union économique eurasiatique (UEEA)"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-se-rend-a-saint-petersbourg-pour-assister-aux-sommets-de-la-cei-et-de-luee/",
+          "title": "Pachinian se rend à Saint-Pétersbourg pour assister aux sommets de la CEI et de l’UEE"
+        }
+      ]
+    },
+    {
+      "title": "Accord historique pour la préservation du patrimoine chrétien arménien",
+      "text": "Un accord qualifié d'historique a été conclu visant à préserver le patrimoine chrétien arménien. Parallèlement, le Conseil consultatif pour la prévention de la torture auprès du Défenseur des droits de l'homme s'est réuni en formation élargie.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-accord-historique-pour-preserver-le-patrimoine-chretien-armenien/",
+          "title": "Un accord historique pour préserver le patrimoine chrétien arménien"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268959",
+          "title": "Le Conseil consultatif pour la prévention de la torture auprès du Défenseur des droits de l’homme de la République d’Arménie s’est réuni en formation élargie"
+        }
+      ]
+    },
+    {
+      "title": "Érevan fait le point sur les disparus et les détenus en Azerbaïdjan",
+      "text": "Les autorités arméniennes ont dressé un bilan concernant les recherches des personnes portées disparues et le sort des détenus retenus en Azerbaïdjan. La Procureure générale d'Arménie a également rencontré son homologue géorgien dans ce contexte judiciaire.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/erevan-fait-le-point-sur-les-recherches-des-personnes-disparues-et-le-sort-des-detenus-en",
+          "title": "Erevan fait le point sur les recherches des personnes disparues et le sort des détenus en Azerbaïdjan"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-procureure-generale-darmenie-rencontre-son-homologue-georgien/",
+          "title": "La Procureure Générale d’Arménie rencontre son homologue géorgien"
+        }
+      ]
+    },
+    {
+      "title": "Révision du financement des écoles publiques",
+      "text": "Le gouvernement arménien a annoncé une révision du mécanisme de financement des écoles publiques. Cette mesure s'inscrit dans le cadre des réformes du secteur éducatif.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-gouvernement-armenien-revise-le-financement-des-ecoles-publiques/",
+          "title": "Le gouvernement arménien révise le financement des écoles publiques"
+        }
+      ]
+    },
+    {
+      "title": "Renaissance du terminal historique de l'aéroport de Zvartnots",
+      "text": "Le terminal historique de l'aéroport international de Zvartnots, près d'Erevan, va faire l'objet d'une rénovation pour lui redonner vie. Ce bâtiment emblématique date de l'époque soviétique.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-terminal-historique-de-laeroport-de-zvartnots-va-renaitre/",
+          "title": "Le terminal historique de l’aéroport de Zvartnots va renaître"
+        }
+      ]
+    },
+    {
+      "title": "Robert Kotcharian hospitalisé",
+      "text": "L'ancien président de la République Robert Kotcharian a été hospitalisé. Les détails concernant son état de santé n'ont pas été précisés dans les dépêches.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/robert-kotcharian-hospitalise/",
+          "title": "Robert Kotcharian hospitalisé"
+        }
+      ]
+    },
+    {
+      "title": "Nouveau président de la Fédération de football d'Arménie",
+      "text": "Denis Djorkaeff a été élu à la tête de la Fédération de football d'Arménie. L'ancien joueur international français d'origine arménienne prend ainsi les rênes du football national.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016123",
+          "title": "Qui est Denis Djorkaeff, le nouveau patron du football arménien?"
+        }
+      ]
+    }
+  ]
+}

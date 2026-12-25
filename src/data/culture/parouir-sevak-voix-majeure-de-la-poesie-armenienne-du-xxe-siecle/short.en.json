@@ -1,0 +1,58 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Paruyr Sevak",
+      "title": "By Age Five",
+      "text": "By the age of five, Paruyr Sevak could read and write, walking miles to find books to read.",
+      "spoken": "By the age of five, Paruyr Sevak could already read and write.",
+      "big": false
+    },
+    {
+      "eyebrow": "Pen Name",
+      "title": "Ruben Sevak",
+      "text": "He took his pen name in tribute to Ruben Sevak, a poet martyred during the 1915 Armenian Genocide.",
+      "spoken": "He took his pen name in honor of the poet martyred in 1915.",
+      "big": false
+    },
+    {
+      "eyebrow": "Masterpiece",
+      "title": "1959",
+      "text": "In 1959, he published The Incessant Belfry, an epic where Komitas mirrors the pain of the genocide.",
+      "spoken": "In 1959, he published his masterpiece inspired by Komitas.",
+      "big": true
+    },
+    {
+      "eyebrow": "The Incessant Belfry",
+      "title": "Instant Success",
+      "text": "Printed in five thousand copies for its first edition, this major work sold out in days.",
+      "spoken": "Printed in five thousand copies, his great collection sold out in days.",
+      "big": false
+    },
+    {
+      "eyebrow": "Official Anthem",
+      "title": "2,750th",
+      "text": "For Yerevan's 2,750th anniversary in 1968, he wrote Erebuni-Yerevan, the capital's anthem.",
+      "spoken": "For Yerevan's 2,750th anniversary, he wrote the city's official anthem.",
+      "big": true
+    },
+    {
+      "eyebrow": "Soviet Censorship",
+      "title": "Banned",
+      "text": "Printed in 1969 in twenty-five thousand copies, Let There Be Light! was banned until 1971.",
+      "spoken": "Printed in twenty-five thousand copies, his collection was quickly banned.",
+      "big": false
+    },
+    {
+      "eyebrow": "Tragic Loss",
+      "title": "June 17, 1971",
+      "text": "Tragically killed on June 17, 1971, at forty-seven, Paruyr Sevak remains a free voice of Armenia.",
+      "spoken": "Dying at forty-seven on June 17, 1971, he remains Armenia's free voice.",
+      "big": true
+    }
+  ],
+  "outroTitle": "Paruyr Sevak",
+  "ytTitle": "Paruyr Sevak, the Defiant Voice and Conscience of Armenian Poetry",
+  "ytLead": "A major 20th-century poet, Paruyr Sevak marked Armenia with his masterpiece The Incessant Belfry and his fierce independence. Tragically killed in 1971, he remains an eternal symbol of rigor and freedom for the Armenian spirit.",
+  "sourceHash": "8746b2d2c030cb404f6d7b82e3dfc9cc8810eb460857b8aa0a6f2e8f12e05b1a",
+  "model": "gemini-flash-latest"
+}

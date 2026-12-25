@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "lang": "it",
+  "generatedAt": "2026-12-21T04:32:42.209Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Le panorama informativo armeno odierno offre una panoramica su temi che spaziano dalla politica estera all'economia, fino alle dinamiche sociali interne.",
+  "topics": [
+    {
+      "title": "Indipendenza e posizioni giornalistiche",
+      "text": "Vahram Atanessian contesta la 'difesa' della dichiarazione di indipendenza da parte del Consiglio supremo, evidenziando posizioni critiche all'interno del panorama mediatico armeno.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36729/",
+          "title": "Déclaration d’indépendance : le journaliste Vahram Atanessian conteste sa « défense » par le Conseil suprême"
+        }
+      ]
+    },
+    {
+      "title": "Perspective strategiche dalla dichiarazione di Miami",
+      "text": "Secondo Vigen Hovsepian, la dichiarazione di Miami apre nuove prospettive strategiche per l'Armenia, mentre D. Petrossian conferma che il documento rafforza la dissuasione, sebbene non garantisca una stabilità totale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36750/",
+          "title": "Selon Vigen Hovsepian, la déclaration de Miami ouvre des perspectives stratégiques à l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36710/",
+          "title": "Selon D. Petrossian, la déclaration de Miami renforce la dissuasion de l’Arménie, mais n’apporte pas une stabilité totale"
+        }
+      ]
+    },
+    {
+      "title": "Sostegno internazionale al quartiere armeno di Gerusalemme",
+      "text": "Un legislatore americano ha promesso supporto per proteggere il quartiere armeno di Gerusalemme, sottolineando l'importanza delle relazioni internazionali per la comunità della diaspora.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-legislateur-americain-promet-son-soutien-pour-proteger-le-quartier-armenien-de-jerusalem/",
+          "title": "Un législateur américain promet son soutien pour protéger le quartier arménien de Jérusalem"
+        }
+      ]
+    },
+    {
+      "title": "Aiuti umanitari e finanziari",
+      "text": "Il Fondo delle Nazioni Unite per la risposta alle perdite e ai danni ha assegnato all'Armenia un contributo di 6,4 milioni di dollari, una risorsa significativa per le attuali esigenze economiche e di ricostruzione.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268754",
+          "title": "Le Fonds des Nations unies pour la réponse aux pertes et préjudices a accordé à l’Arménie une subvention de 6,4 millions de dollars"
+        }
+      ]
+    },
+    {
+      "title": "Crescita economica e opportunità nel Caucaso",
+      "text": "L'espansione di TRIPP creerà opportunità senza precedenti per il Caucaso meridionale e l'Asia centrale, secondo gli analisti, segnando un passo avanti nella cooperazione regionale e nello sviluppo infrastrutturale.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lexpansion-de-tripp-creera-des-opportunites-sans-precedent-pour-le-caucase-du-sud-et-lasie-centrale-selon-pigott/",
+          "title": "L’expansion de TRIPP créera des opportunités sans précédent pour le Caucase du Sud et l’Asie centrale, selon Pigott"
+        }
+      ]
+    },
+    {
+      "title": "Dinamiche sociali e opinione pubblica",
+      "text": "La visita di Nikol Pashinian al G20 a Miami ha diviso l'opinione pubblica e suscitato critiche a livello mondiale, evidenziando fratture e percezioni diverse all'interno della società armena e della diaspora.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-blogueur-lifestyle-au-g20-comment-la-visite-de-lhotel-de-nikol-pachinian-a-miami-a-divise-lopinion-publique-et-suscite-la-moquerie-mondiale/",
+          "title": "Le « blogueur lifestyle » au G20 : comment la visite de l’hôtel de Nikol Pachinian à Miami a divisé l’opinion publique et suscité la moquerie mondiale"
+        }
+      ]
+    },
+    {
+      "title": "Relazioni personali e politiche interne",
+      "text": "Gevorg Ghazarian illustra la sua indipendenza da Samvel Karapetian e Arman Sahakian in un video, offrendo uno sguardo sulle dinamiche politiche interne e sulle alleanze in corso.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/comment-guevorg-ghazarian-envisage-son-independance-vis-a-vis-de-samvel-karapetian-et-arman-sahakian-video/",
+          "title": "Comment Guevorg Ghazarian envisage son indépendance vis-à-vis de Samvel Karapetian et Arman Sahakian : vidéo"
+        }
+      ]
+    }
+  ]
+}

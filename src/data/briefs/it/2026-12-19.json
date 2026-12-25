@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-19",
+  "lang": "it",
+  "generatedAt": "2026-12-19T03:30:43.091Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna stampa odierna evidenzia tensioni politiche interne, sviluppi diplomatici regionali e questioni sociali ed economiche in Armenia.",
+  "topics": [
+    {
+      "title": "L'opposizione armena si oppone al referendum costituzionale",
+      "text": "Le forze di opposizione hanno firmato una dichiarazione in cui si impegnano a non partecipare al voto per il referendum costituzionale. La mossa segnala un profondo dissenso rispetto all'iniziativa referendaria promossa dal governo.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lopposition-armenienne-signe-une-declaration-promettant-de-ne-pas-voter-pour-le-referendum-constitutionnel/",
+          "title": "L’opposition arménienne signe une déclaration promettant de ne pas voter pour le référendum constitutionnel"
+        }
+      ]
+    },
+    {
+      "title": "Richiesta di confisca di beni a Karen Vanetsyan",
+      "text": "La procura ha chiesto la confisca di sei immobili e 183 miliardi di dram a Karen Vanetsyan. Il provvedimento rientra in un'indagine giudiziaria in corso su presunte irregolarità finanziarie.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-parquet-demande-la-confiscation-de-6-biens-immobiliers-et-183-milliards-de-drams-a-karen-vanetsyan/",
+          "title": "Le parquet demande la confiscation de 6 biens immobiliers et 183 milliards de drams à Karen Vanetsyan"
+        }
+      ]
+    },
+    {
+      "title": "Pashinyan e Macron discutono relazioni UE e corridoio di transito al G20",
+      "text": "Il primo ministro Pashinyan e il presidente Macron si sono incontrati a Miami a margine del G20. Al centro dei colloqui i rapporti con l'Unione europea e un nuovo patto di transito sostenuto dagli Stati Uniti.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-et-macron-discutent-des-liens-avec-lue-et-dun-nouveau-pacte-de-transit-soutenu-par-les-etats-unis-au-g20-de-miami/",
+          "title": "Pachinian et Macron discutent des liens avec l’UE et d’un nouveau pacte de transit soutenu par les États-Unis au G20 de Miami"
+        }
+      ]
+    },
+    {
+      "title": "Pashinyan chiede una rapida delimitazione del confine con l'Azerbaigian in Syunik",
+      "text": "Il premier armeno ha sollecitato un'accelerazione dei lavori di delimitazione della frontiera nella regione del Syunik. La richiesta arriva in un contesto di negoziati in corso con Baku.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-appelle-a-une-delimitation-rapide-de-la-frontiere-avec-lazerbaidjan-en-syunik/",
+          "title": "Le Premier ministre Pachinian appelle à une délimitation rapide de la frontière avec l’Azerbaïdjan en Syunik"
+        }
+      ]
+    },
+    {
+      "title": "Armenia e Turchia: concordata una roadmap per l'apertura della frontiera",
+      "text": "Secondo Pashinyan, la tabella di marcia per la riapertura del confine tra Armenia e Turchia sarebbe già stata concordata. L'annuncio suggerisce progressi nel processo di normalizzazione delle relazioni bilaterali.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-turquie-la-feuille-de-route-pour-louverture-de-la-frontiere-aurait-deja-ete-convenue-affirme",
+          "title": "Arménie-Turquie : la feuille de route pour l’ouverture de la frontière aurait déjà été convenue, affirme Pashinyan"
+        }
+      ]
+    },
+    {
+      "title": "Allarme ambientale per un progetto minerario aurifero vicino a Vanadzor",
+      "text": "Un gruppo ecologista ha lanciato un allarme su un progetto di estrazione d'oro nelle vicinanze di Vanadzor. L'iniziativa solleva preoccupazioni per l'impatto ambientale e la salute delle comunità locali.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-groupe-environnemental-alerte-sur-un-projet-de-mine-dor-pres-de-vanadzor/",
+          "title": "Un groupe environnemental alerte sur un projet de mine d’or près de Vanadzor"
+        }
+      ]
+    },
+    {
+      "title": "L'Abkhazia apre un'inchiesta penale su un libro di storia sugli armeni della regione",
+      "text": "Le autorità abkhaze hanno avviato un procedimento penale in relazione a una pubblicazione storica sulla comunità armena locale. Il caso solleva interrogativi sulla libertà accademica e la narrazione storica.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/labkhazie-ouvre-une-enquete-criminelle-sur-un-livre-dhistoire-concernant-les-armeniens-de-la-region/",
+          "title": "L’Abkhazie ouvre une enquête criminelle sur un livre d’histoire concernant les Arméniens de la région"
+        }
+      ]
+    }
+  ]
+}
