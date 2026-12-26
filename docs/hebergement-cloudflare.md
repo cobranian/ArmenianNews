@@ -60,9 +60,9 @@ enregistrements hors SOA et NS de l'apex** (le .ch a un jeton nu de plus, le
   quels (les clés DKIM restent servies par Infomaniak) ;
 - les SRV.
 
-**DNSSEC éteint sur armenianews.org le 26 décembre 2026 à 11 h 40**
-(Manager → tableau de bord du domaine → Options). Celui d'armenieinfo.ch est
-encore actif.
+**DNSSEC éteint le 26 décembre 2026 sur les deux domaines** (armenianews.org
+à 11 h 40, armenieinfo.ch vers 12 h ; Manager → tableau de bord du domaine →
+Options). Les serveurs de noms, eux, changent un domaine après l'autre.
 
 ## Phase A : les zones passent chez Cloudflare, nuage gris
 
