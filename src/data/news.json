@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:50:17.718Z",
+  "generatedAt": "2026-12-26T09:23:47.487Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
-          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
-          "date": "2026-12-11T13:50:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
-        },
-        {
           "title": "Le dram arménien atteint un niveau historique face à l’euro",
           "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
           "date": "2026-12-15T12:24:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
+        },
+        {
+          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
+          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
+          "date": "2026-12-11T13:50:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -1150,6 +1150,27 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Դասվարի կողմից աշակերտի նկատմամբ ֆիզիկական ուժեղ ցավ և հոգեկան ուժեղ տառապանք պատճառելու վերաբերյալ քրեական վարույթի նախաքննությունն ավարտվել է",
+            "url": "https://hy.armradio.am/archives/779426",
+            "date": "2026-12-26T09:18:16.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6790-768x433.webp",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "Ամուսիններին վնասվածքներ է պատճառել որդին․ համայնքային ոստիկանները ձերբակալել են նրան",
+            "url": "https://hy.armradio.am/archives/779419",
+            "date": "2026-12-26T08:54:50.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/08/naruchnik-768x432.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "Հունվարի 1-ից հաշվառված բոլոր անձինք կունենան հանրային ծառայությունների համարանիշ",
+            "url": "https://hy.armradio.am/archives/779415",
+            "date": "2026-12-26T08:51:14.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/665A0CD9-4170-4E10-88AF-652F6EB1C5EB-768x497.png",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Օդի ջերմաստիճանը կբարձրանա",
             "url": "https://hy.armradio.am/archives/779404",
             "date": "2026-12-26T06:03:00.000Z",
@@ -1197,27 +1218,6 @@
             "date": "2026-12-25T15:14:56.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2022/09/zinvor-4-e1603717338549-768x513.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Պետական գնումները կթվայնացվեն․ հաստատվել են ոլորտի նոր կարգավորումները",
-            "url": "https://hy.armradio.am/archives/779316",
-            "date": "2026-12-25T15:00:08.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/petgnumner-tender.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Արարատի մարզի Մասիս համայնքին կվերադարձվի շուրջ 3.4 հա մակերեսով արոտավայր. Դատախազություն",
-            "url": "https://hy.armradio.am/archives/779285",
-            "date": "2026-12-25T12:55:21.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2025/06/Dataxaz-768x576.jpg",
-            "category": "Հասարակություն"
-          },
-          {
-            "title": "«Լիդիան Արմենիան» Ամուլսարի շրջակա համայնքների ներկայացուցիչների հետ քննարկել է առաջիկա անելիքները",
-            "url": "https://hy.armradio.am/archives/779239",
-            "date": "2026-12-25T11:44:19.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/c51f6739-5375-0cb9-09d5-7c0fa4f16430-768x512.jpg",
-            "category": "Հասարակություն"
           }
         ]
       },
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Բրազիլիայի հարավում տարեցների խնամքի տանը բռնկված հրդեհի հետևանքով առնվազն 14 մարդ է զոհվել",
+            "url": "https://hy.armradio.am/archives/779422",
+            "date": "2026-12-26T09:03:42.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6789-768x512.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Նոր Զելանդիայում անտառային հրդեհի հետևանքով 16 տուն է ոչնչացել, հարյուրավոր մարդիկ տարհանվել են",
             "url": "https://hy.armradio.am/archives/779408",
             "date": "2026-12-26T06:37:00.000Z",
@@ -1436,13 +1443,6 @@
             "date": "2026-12-25T04:00:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-327.png",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Ո՞վ էր մեղավոր Մարադոնայի մահվան համար․ Արգենտինայի դատարանը հրապարակել է դատավճիռը",
-            "url": "https://hy.armradio.am/archives/779121",
-            "date": "2026-12-24T15:55:28.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/By78FfuWQe_0_28_3000_1688_0_x-large-768x432.avif",
-            "category": "Միջազգային"
           }
         ]
       },
@@ -4185,6 +4185,18 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Ոստիկանությունը հերքել է Երևանում ամուսինների վրա ավազակային հարձակման մասին տեղեկությունները",
+            "url": "https://armenpress.am/hy/article/1269356",
+            "date": "2026-12-26T09:15:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/26/yAW9TXA9PIuBaQpGiqfZcJ1YdqJFee7z5Xkco6UF.webp"
+          },
+          {
+            "title": "Գեղարքունիքում աշակերտին ցուցափայտով հարվածելու մեջ մեղադրվող դասվարի նկատմամբ տնային կալանք է կիրառվել",
+            "url": "https://armenpress.am/hy/article/1269355",
+            "date": "2026-12-26T08:54:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/26/Oy16sdBZbXG6yjfJVs86b7RFNk7Yz6Wij3zugaN2.webp"
+          },
+          {
             "title": "Հրշեջ-փրկարարները Գավառ քաղաքում կանխել են հրդեհի տարածումը. բնակարանում հայտնաբերվել է քաղաքացու դի",
             "url": "https://armenpress.am/hy/article/1269351",
             "date": "2026-12-26T08:09:00.000Z",
@@ -4231,18 +4243,6 @@
             "url": "https://armenpress.am/hy/article/1269341",
             "date": "2026-12-25T17:30:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/25/lcQioCvGbZRXgW25M2n3x40Iwtd3J5bVzHHxE3nn.webp"
-          },
-          {
-            "title": "2026-ին Գեղարքունիքի մարզի բուժհիմնարկներում հաշվառված 208 հազար 580 բնակիչներից առողջապահական ապահովագրական համակարգի շահառու են 108 հազար 495-ը",
-            "url": "https://armenpress.am/hy/article/1269333",
-            "date": "2026-12-25T17:20:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/25/3Z8GGuLxT0a0xGosAF4pDkxC9i4uJJRJcxA2QAeG.webp"
-          },
-          {
-            "title": "Տիգրան Ավինյանը պարգևատրել է միջազգային ասպարեզում հաջողություններ գրանցած մարզիկներին",
-            "url": "https://armenpress.am/hy/article/1269338",
-            "date": "2026-12-25T17:02:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/25/LzGWVdoZUk94hKCK6mA5C3kiGnpml9AKhyhesKKJ.webp"
           }
         ]
       },
@@ -6891,6 +6891,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Azerbaiyán vigilará el río Voghji y prepara el terreno para reclamos millonarios contra la minería de Armenia",
+          "url": "https://soyarmenio.com/azerbaiyan-vigilara-rio-voghji-reclamos-mineria-armenia/",
+          "date": "2026-12-26T09:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/voghji-mineria-armenia-768x512.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "El Convenio de Berna insta a Armenia a detener las obras en la mina de oro de Amulsar",
           "url": "https://soyarmenio.com/convenio-berna-armenia-mina-oro-amulsar/",
           "date": "2026-12-25T16:00:00.000Z",
@@ -6952,13 +6959,6 @@
           "date": "2026-12-24T17:05:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-pax-silica-768x512.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "Pashinyan califica de éxito su visita a San Petersburgo y descarta cualquier acuerdo secreto",
-          "url": "https://soyarmenio.com/pashinyan-califica-exito-visita-san-petersburgo/",
-          "date": "2026-12-24T16:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-uee-768x432.jpg",
-          "rubric": "politique"
         }
       ]
     },
@@ -6966,6 +6966,12 @@
       "categoryKey": "politica",
       "label": "Política",
       "articles": [
+        {
+          "title": "Azerbaiyán vigilará el río Voghji y prepara el terreno para reclamos millonarios contra la minería de Armenia",
+          "url": "https://soyarmenio.com/azerbaiyan-vigilara-rio-voghji-reclamos-mineria-armenia/",
+          "date": "2026-12-26T09:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/voghji-mineria-armenia-768x512.jpg"
+        },
         {
           "title": "Armenia y Azerbaiyán acuerdan las próximas reuniones del formato “3+3” y amplían su intercambio comercial bilateral",
           "url": "https://soyarmenio.com/armenia-azerbaiyan-acuerdan-reuniones-3-mas-3/",
@@ -7019,12 +7025,6 @@
           "url": "https://soyarmenio.com/justicia-autoriza-cuidado-familiar-robert-kocharyan/",
           "date": "2026-12-23T03:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/justicia-robert-kocharyan-767x1002.jpg"
-        },
-        {
-          "title": "Georgia frena el paquete para la presidencia de la OSCE de Armenia y Azerbaiyán",
-          "url": "https://soyarmenio.com/georgia-bloquea-presidencia-osce-armenia-azerbaiyan/",
-          "date": "2026-12-22T20:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2025/08/OSCE-.jpg"
         }
       ]
     },
@@ -11249,6 +11249,12 @@
         "label": "NEWS.am Sport",
         "articles": [
           {
+            "title": "Հայաստանի Մ-16 թիմի բասկետբոլիստ Դմիտրի Հաջյանը 1 խաղում վաստակել է 81 միավոր",
+            "url": "https://sport.news.am/arm/news/171140/",
+            "date": "2026-12-26T09:25:00.000Z",
+            "image": "https://sport.news.am/static/news/b/2026/12/171140.jpg"
+          },
+          {
             "title": "Հակոբ Սերոբյան․ Շնորհակալ եմ մեր թիմին, որ չեմպիոնական տիտղոսներով եւ ամենաբարձր արդյունքներով ենք ճանապարհում տարին",
             "url": "https://sport.news.am/arm/news/171139/",
             "date": "2026-12-26T08:30:00.000Z",
@@ -11301,12 +11307,6 @@
             "url": "https://sport.news.am/arm/news/171131/",
             "date": "2026-12-25T14:18:00.000Z",
             "image": "https://sport.news.am/static/news/b/2026/12/171131.jpg"
-          },
-          {
-            "title": "FourFourTwo. 2026թ. աշխարհի 20 լավագույն ֆուտբոլիստները",
-            "url": "https://sport.news.am/arm/news/171130/",
-            "date": "2026-12-25T13:16:00.000Z",
-            "image": "https://sport.news.am/static/news/b/2026/12/171130.jpg"
           }
         ]
       },
@@ -11314,6 +11314,12 @@
         "categoryKey": "economics",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Կիմ Չեն Ընի դուստրը նոր հանգստավայրի բացմանը դահուկ է քշել առանց սաղավարտի",
+            "url": "https://news.am/hy/news/1083724",
+            "date": "2026-12-26T09:07:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/cfGERUM5q1jFA7Su.webp"
+          },
           {
             "title": "ՌԴ ԱԳՆ-ում հայտարարել են, որ եվրոպական երկրները վերադառնում են «վառելափայտով ջեռուցմանը»",
             "url": "https://news.am/hy/news/1083712",
@@ -11367,12 +11373,6 @@
             "url": "https://news.am/hy/news/1083649",
             "date": "2026-12-25T17:30:00.000Z",
             "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp"
-          },
-          {
-            "title": "Օվերչուկը հավաստիացրել է, որ ԵԱՏՄ-ում երկրորդ սորտի երկրներ չկան",
-            "url": "https://news.am/hy/news/1083650",
-            "date": "2026-12-25T17:01:00.000Z",
-            "image": "https://news.am/storage/media/26/06/05/BlTPGiyOQFsaP8IL.webp"
           }
         ]
       },
@@ -11519,6 +11519,12 @@
             "image": "https://img.youtube.com/vi/RUi2UiBVLaw/maxresdefault.jpg"
           },
           {
+            "title": "Քաշի նվազեցում առանց սրտխառնոցի․ գիտնականները ճարպակալման դեմ դեղերի համար նոր թիրախ են գտել",
+            "url": "https://med.news.am/hy/news/43470",
+            "date": "2026-12-26T06:27:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/25/5wy9Hy37jmsnr09W.webp"
+          },
+          {
             "title": "Ռոբոտացված երրորդ բութ մատը մարդկանց թույլ է տվել շոշափելով տարբերել մակերեսները նույնիսկ անջատված վիճակում",
             "url": "https://med.news.am/hy/news/43469",
             "date": "2026-12-26T04:15:00.000Z",
@@ -11565,12 +11571,6 @@
             "url": "https://med.news.am/hy/news/43461",
             "date": "2026-12-25T08:31:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/24/GpC2sAwiw1SjAnP0.webp"
-          },
-          {
-            "title": "Nutrients. չիչխանի էքստրակտը կարող է նվազեցնել որովայնի ճարպի կուտակումը նույնիսկ առանց դիետաների",
-            "url": "https://med.news.am/hy/news/43460",
-            "date": "2026-12-25T06:19:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/24/yjYxlDqNl9VRuXre.webp"
           }
         ]
       },
@@ -11779,6 +11779,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Армения между ЕС и ЕАЭС: политические противоречия и экономические риски курса Пашиняна - «Международная жизнь»",
+            "url": "https://news.am/ru/news/1083740",
+            "date": "2026-12-26T09:21:26.000Z",
+            "image": "https://news.am/storage/media/26/09/25/3hxADjYalGrXj3Lk.webp"
+          },
+          {
             "title": "Фаворит президентских выборов в Сербии призвал не спешить обвинять Россию во взрыве на заводе",
             "url": "https://news.am/ru/news/1083719",
             "date": "2026-12-26T08:36:00.000Z",
@@ -11831,12 +11837,6 @@
             "url": "https://news.am/ru/news/1083679",
             "date": "2026-12-25T20:08:05.000Z",
             "image": "https://news.am/storage/media/26/12/10/5M00EVuFV91FDsBd.webp"
-          },
-          {
-            "title": "Эксперты предупредили о возможных беспорядках в Германии в случае запрета оппозиционной партии",
-            "url": "https://news.am/ru/news/1083642",
-            "date": "2026-12-25T19:58:00.000Z",
-            "image": "https://news.am/storage/media/26/12/25/Uj43KTMR9i2ca7k7.webp"
           }
         ]
       },
@@ -11977,6 +11977,24 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "В Нигерии не менее 19 человек погибли в давке, пытаясь получить бесплатную еду на Рождество",
+            "url": "https://news.am/ru/news/1083726",
+            "date": "2026-12-26T09:22:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/xFuGfTN96HaBQmrq.webp"
+          },
+          {
+            "title": "Армения между ЕС и ЕАЭС: политические противоречия и экономические риски курса Пашиняна - «Международная жизнь»",
+            "url": "https://news.am/ru/news/1083740",
+            "date": "2026-12-26T09:21:26.000Z",
+            "image": "https://news.am/storage/media/26/09/25/3hxADjYalGrXj3Lk.webp"
+          },
+          {
+            "title": "Дочь Ким Чен Ына прокатилась на лыжах без шлема на открытии нового курорта",
+            "url": "https://news.am/ru/news/1083724",
+            "date": "2026-12-26T09:07:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/cfGERUM5q1jFA7Su.webp"
+          },
+          {
             "title": "В МИД России заявили о возвращении стран Европы к «отоплению дровами»",
             "url": "https://news.am/ru/news/1083712",
             "date": "2026-12-26T07:50:00.000Z",
@@ -12017,24 +12035,6 @@
             "url": "https://news.am/ru/news/1083649",
             "date": "2026-12-25T17:30:00.000Z",
             "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp"
-          },
-          {
-            "title": "Оверчук заверил, что в ЕАЭС нет стран второго сорта",
-            "url": "https://news.am/ru/news/1083650",
-            "date": "2026-12-25T17:01:00.000Z",
-            "image": "https://news.am/storage/media/26/06/05/BlTPGiyOQFsaP8IL.webp"
-          },
-          {
-            "title": "Путин: В России практически нет безработицы",
-            "url": "https://news.am/ru/news/1083638",
-            "date": "2026-12-25T14:03:00.000Z",
-            "image": "https://news.am/storage/media/26/12/24/oKSby2fQ8mRRu3hg.webp"
-          },
-          {
-            "title": "Фонд «Луйс»: Армения оказалась в «опасной зоне» по уровню человеческого развития",
-            "url": "https://news.am/ru/news/1083643",
-            "date": "2026-12-25T13:40:00.000Z",
-            "image": "https://news.am/storage/media/26/12/25/YC5fIIfBuWUzeZyQ.webp"
           }
         ]
       },
@@ -12241,6 +12241,12 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "В Нигерии не менее 19 человек погибли в давке, пытаясь получить бесплатную еду на Рождество",
+            "url": "https://news.am/ru/news/1083726",
+            "date": "2026-12-26T09:22:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/xFuGfTN96HaBQmrq.webp"
+          },
+          {
             "title": "Супругов-врачей ранил их собственный сын: он задержан",
             "url": "https://news.am/ru/news/1083734",
             "date": "2026-12-26T08:47:24.000Z",
@@ -12293,12 +12299,6 @@
             "url": "https://news.am/ru/news/1083701",
             "date": "2026-12-26T05:48:00.000Z",
             "image": "https://news.am/storage/media/26/12/26/9zoiGbdP2iEYAPDD.webp"
-          },
-          {
-            "title": "Катар обвинил Иран в нападении на танкер с СПГ и обратился в ООН",
-            "url": "https://news.am/ru/news/1083697",
-            "date": "2026-12-26T04:49:00.000Z",
-            "image": "https://news.am/storage/media/26/10/29/ndBGfoOJhtXhxwC5.webp"
           }
         ]
       },
