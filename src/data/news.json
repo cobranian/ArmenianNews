@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:23:46.756Z",
+  "generatedAt": "2026-12-26T15:23:49.622Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -246,16 +246,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/4G3A1251.JPG.avif?itok=ufZUd82w"
         },
         {
-          "title": "Un nouveau souffle pour les grandes institutions culturelles de la capitale",
-          "url": "https://courrier.am/un-nouveau-souffle-pour-les-grandes-institutions-culturelles-de-la-capitale",
-          "date": "2026-12-10T11:48:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_4.png.avif?itok=nLmr2Sg8"
-        },
-        {
           "title": "Le patrimoine de l’Arménie antique à l’honneur au musée de l’Acropole d’Athènes",
           "url": "https://courrier.am/le-patrimoine-de-larmenie-antique-lhonneur-au-musee-de-lacropole-dathenes",
           "date": "2026-12-02T13:17:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/1000108674%20%281%29.jpg.avif?itok=yZNmQEee"
+        },
+        {
+          "title": "Un nouveau souffle pour les grandes institutions culturelles de la capitale",
+          "url": "https://courrier.am/un-nouveau-souffle-pour-les-grandes-institutions-culturelles-de-la-capitale",
+          "date": "2026-12-10T11:48:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_4.png.avif?itok=nLmr2Sg8"
         },
         {
           "title": "Un fil, de broderie, tendu entre la France et l’Arménie : l’histoire de Jacqueline, volontaire AVC",
@@ -439,16 +439,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
-          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
-          "date": "2026-11-12T06:46:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
-        },
-        {
           "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
           "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
           "date": "2026-11-12T07:03:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
+        },
+        {
+          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
+          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
+          "date": "2026-11-12T06:46:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Հանրային ռադիոյի «Սփյուռքի ձայնը» հաղորդման հեղինակն արժանացել է «Հայաստան-Սփյուռք» համահայկական մրցանակին",
+            "url": "https://hy.armradio.am/archives/779488",
+            "date": "2026-12-26T14:43:49.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/14837331-b15d-435d-9e6f-9219fa011707-1-768x354.jpg",
+            "category": "Հասարակություն"
+          },
+          {
             "title": "ՄԱԿ-ի կենտրոնակայանից ամեն օր զանգ՝ Ախալցիխե",
             "url": "https://hy.armradio.am/archives/779465",
             "date": "2026-12-26T13:06:51.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-12-26T06:03:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2023/01/yerevan-exanak-768x482.png",
             "category": "Կարևոր"
-          },
-          {
-            "title": "ՀՀ տարածքում ավտոճանապարհները հիմնականում անցանելի են",
-            "url": "https://hy.armradio.am/archives/779400",
-            "date": "2026-12-26T05:31:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6784-768x512.webp",
-            "category": "Հասարակություն"
           }
         ]
       },
@@ -1300,6 +1300,13 @@
         "categoryKey": "analytics",
         "articles": [
           {
+            "title": "«1918-ից հետո ձևավորված ինքնություն»․ Ադրբեջանի պատմության մասին «Գեղարդի» մենագրությունները՝ երկու լեզվով",
+            "url": "https://hy.armradio.am/archives/779484",
+            "date": "2026-12-26T14:46:22.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/974-0__2026-12-25-20-23-41-768x402.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "TRIPP-ի հեռանկարներից մինչև Լուկաշենկոյի հետ փակ զրույցի հրապարակման առաջարկ. հատվածներ Փաշինյանի ասուլիսից",
             "url": "https://hy.armradio.am/archives/779083",
             "date": "2026-12-24T14:18:32.000Z",
@@ -1360,13 +1367,6 @@
             "url": "https://hy.armradio.am/archives/771245",
             "date": "2026-11-17T14:25:54.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/04/661541924_1358034279693329_1798607604233710347_n.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Հայաստան-Ադրբեջան «ջրային» երկխոսություն․ ինչ է ենթադրում Փաշինյան-Ալիև նոր պայմանավորվածությունը",
-            "url": "https://hy.armradio.am/archives/770551",
-            "date": "2026-11-13T15:43:21.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/71085_b-768x512.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -6891,6 +6891,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Armenia reintegrará 20% por la compra de vehículos eléctricos en 2027 y proyecta un polo automotriz regional",
+          "url": "https://soyarmenio.com/armenia-reintegrara-20-por-ciento-vehiculos-electricos-2027/",
+          "date": "2026-12-26T15:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2024/11/vehiculos-electricos.jpeg",
+          "rubric": "economie"
+        },
+        {
           "title": "El regreso de dos joyas medievales: Armenia entrega manuscritos únicos al Matenadaran",
           "url": "https://soyarmenio.com/regreso-manuscritos-armenia-matenadaran/",
           "date": "2026-12-26T14:26:00.000Z",
@@ -6951,13 +6958,6 @@
           "url": "https://soyarmenio.com/convenio-berna-armenia-mina-oro-amulsar/",
           "date": "2026-12-25T16:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/10/amulsar-pib-armenia-768x432.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Armenia recurrirá al Tribunal de la UEE en enero de 2027 por las restricciones comerciales de Rusia",
-          "url": "https://soyarmenio.com/armenia-tribunal-uee-restricciones-comerciales-rusia/",
-          "date": "2026-12-25T15:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/08/productos-armenia-exportacion.jpg",
           "rubric": "politique"
         }
       ]
@@ -7165,6 +7165,12 @@
       "label": "Economía",
       "articles": [
         {
+          "title": "Armenia reintegrará 20% por la compra de vehículos eléctricos en 2027 y proyecta un polo automotriz regional",
+          "url": "https://soyarmenio.com/armenia-reintegrara-20-por-ciento-vehiculos-electricos-2027/",
+          "date": "2026-12-26T15:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2024/11/vehiculos-electricos.jpeg"
+        },
+        {
           "title": "Kazajistán ofrece construir el tramo de Armenia del TRIPP y reaviva el debate sobre la concesión ferroviaria rusa",
           "url": "https://soyarmenio.com/kazajistan-ofrece-construir-tramo-armenia-trip/",
           "date": "2026-12-26T14:00:00.000Z",
@@ -7217,12 +7223,6 @@
           "url": "https://soyarmenio.com/armenia-record-historico-858-mil-empleos-registrados/",
           "date": "2026-12-24T14:30:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/09/construccion-768x448.jpg"
-        },
-        {
-          "title": "Armenia prorrogará por seis meses la prohibición de exportar trigo fuera de la Unión Económica Euroasiática",
-          "url": "https://soyarmenio.com/armenia-prohibicion-exportar-trigo-uee/",
-          "date": "2026-12-24T12:52:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/09/armenia-importaciones-trigo-768x512.jpg"
         }
       ]
     },
@@ -9087,6 +9087,12 @@
         "label": "Economy",
         "articles": [
           {
+            "title": "Armenia’s Zvartnots Airport unveils $330 million expansion plan: THIS WEEK IN BUSINESS",
+            "url": "https://civilnet.am/en/news/1016215",
+            "date": "2026-12-26T15:05:00.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/25/YvnD3k2Xajn7OpP2.webp"
+          },
+          {
             "title": "Developer tied to Armenia’s deputy PM was not fined, investigation finds",
             "url": "https://civilnet.am/en/news/1016210",
             "date": "2026-12-25T07:44:14.000Z",
@@ -9139,12 +9145,6 @@
             "url": "https://civilnet.am/en/news/1015994",
             "date": "2026-12-15T17:34:57.000Z",
             "image": "https://civilnet.am/storage/media/26/12/15/HaVf8leb0vWcjwIH.webp"
-          },
-          {
-            "title": "Armenians cite economic rather than security challenges as country's biggest problem",
-            "url": "https://civilnet.am/en/news/1015987",
-            "date": "2026-12-15T12:26:16.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/15/xfReeXi4fTsolbFB.webp"
           }
         ]
       },
@@ -11117,6 +11117,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Իտալիան կարող է դադարեցնել Ուկրաինա նոր սպառազինության մատակարարումները մինչև Մելոնիի կառավարության լիազորությունների ավարտը",
+            "url": "https://news.am/hy/news/1083764",
+            "date": "2026-12-26T15:06:00.000Z",
+            "image": "https://news.am/storage/media/26/05/20/sE9GaKZqlbDOc2JM.webp"
+          },
+          {
             "title": "Իրաքի հակաահաբեկչական ծառայությունը սպառնացել է «երկաթե բռունցքով» պատասխանել անվտանգության սպառնալիքներին",
             "url": "https://news.am/hy/news/1083774",
             "date": "2026-12-26T14:23:46.000Z",
@@ -11169,12 +11175,6 @@
             "url": "https://news.am/hy/news/1083710",
             "date": "2026-12-26T07:35:00.000Z",
             "image": "https://news.am/storage/media/26/12/17/3pHTxm9TqvTq8LXQ.webp"
-          },
-          {
-            "title": "Լարվածության աճի ֆոնին Կուբայի ափերի մոտ ԱՄՆ ռազմանավ է հայտնվել",
-            "url": "https://news.am/hy/news/1083709",
-            "date": "2026-12-26T07:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/26/Qx8SrHT1mPZpywyv.jfif"
           }
         ]
       },
@@ -11315,6 +11315,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Ford-ը 100 տարվա արտադրությունից հետո կփակի Քյոլնի ավտոգործարանը․ 2 300 մարդ կկորցնի աշխատանքը",
+            "url": "https://news.am/hy/news/1083765",
+            "date": "2026-12-26T15:21:00.000Z",
+            "image": "https://news.am/storage/media/26/06/11/hMqirw7q0QJ2yeoN.webp"
+          },
+          {
             "title": "Կատարի, Թուրքիայի և Եգիպտոսի ընկերությունները 26 մլրդ դոլար կներդնեն Դամասկոսի վերականգնման համար",
             "url": "https://news.am/hy/news/1083758",
             "date": "2026-12-26T14:05:00.000Z",
@@ -11367,12 +11373,6 @@
             "url": "https://news.am/hy/news/1083692",
             "date": "2026-12-26T04:35:00.000Z",
             "image": "https://news.am/storage/media/26/12/26/x8pVhdruzXQFK7N2.webp"
-          },
-          {
-            "title": "«Փաստ». Էժանացած վարդերն ու թանկացած պաշտոնյաները. ո՞ւմ «ոտերին» են սահմանափակումները",
-            "url": "https://news.am/hy/news/1083687",
-            "date": "2026-12-26T04:10:00.000Z",
-            "image": "https://news.am/storage/media/26/12/26/8hMjY1JxKqepbaTT.webp"
           }
         ]
       },
@@ -11513,6 +11513,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Սրտի պաշտպանությունը սկսվում է երիտասարդ տարիքից. ստատինները կարող են 26 տոկոսով նվազեցնել բարդությունների ռիսկը",
+            "url": "https://med.news.am/hy/news/43474",
+            "date": "2026-12-26T14:45:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/08/41637.jpg"
+          },
+          {
             "title": "Կոնգոյում Էբոլայի բռնկման հետևանքով մահացածների թիվը գերազանցել է 7000-ը",
             "url": "https://med.news.am/hy/news/43481",
             "date": "2026-12-26T12:47:00.000Z",
@@ -11565,12 +11571,6 @@
             "url": "https://med.news.am/hy/news/43463",
             "date": "2026-12-25T13:39:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/24/GdPTDu085TPQOtZF.webp"
-          },
-          {
-            "title": "Biol Psychiatry․ դեպրեսիայի դեպքում ուղեղը ՄՌՏ պատկերներում երկու տարով ավելի ծեր տեսք է ունեցել",
-            "url": "https://med.news.am/hy/news/43462",
-            "date": "2026-12-25T11:28:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/24/nwQjtuBOtOsg6pfu.webp"
           }
         ]
       },
@@ -11578,6 +11578,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Գերմանիայում հետաքննում են սպա կենտրոնում տեղի ունեցած հրաձգությունը․ ոստիկանությունը ստուգում է հանցավոր կլանի հնարավոր առնչությունը",
+            "url": "https://news.am/hy/news/1083762",
+            "date": "2026-12-26T14:50:00.000Z",
+            "image": "https://images.unsplash.com/photo-1663181766879-431c2f4c2ca5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxN3x8JUQxJTgxJUQwJUJGJUQwJUIwfGVufDB8fHx8MTc5ODI4ODc3N3ww&ixlib=rb-4.1.0&q=80&w=1080"
+          },
           {
             "title": "Իրանի զինված ուժերը հայտնել են, որ Հորմուզի նեղուցի շրջանում երրորդ լցանավն է բախվել ականին",
             "url": "https://news.am/hy/news/1083770",
@@ -11631,12 +11637,6 @@
             "url": "https://news.am/hy/news/1083708",
             "date": "2026-12-26T07:05:00.000Z",
             "image": "https://news.am/storage/media/26/12/26/rapkmenG6XLnxldk.webp"
-          },
-          {
-            "title": "Երեւանում բժիշկ ամուսինների են դանակահшրել",
-            "url": "https://news.am/hy/news/1083721",
-            "date": "2026-12-26T06:59:39.000Z",
-            "image": "https://news.am/storage/media/26/11/10/4bsn8yRbFqbF3JuO.webp"
           }
         ]
       },
@@ -11779,6 +11779,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Италия может прекратить поставки новых вооружений Украине до конца полномочий правительства Мелони",
+            "url": "https://news.am/ru/news/1083764",
+            "date": "2026-12-26T15:06:00.000Z",
+            "image": "https://news.am/storage/media/26/05/20/sE9GaKZqlbDOc2JM.webp"
+          },
+          {
             "title": "Контртеррористическая служба Ирака пригрозила ответить «железным кулаком» на угрозы безопасности",
             "url": "https://news.am/ru/news/1083774",
             "date": "2026-12-26T14:23:46.000Z",
@@ -11831,12 +11837,6 @@
             "url": "https://news.am/ru/news/1083710",
             "date": "2026-12-26T07:35:00.000Z",
             "image": "https://news.am/storage/media/26/12/17/3pHTxm9TqvTq8LXQ.webp"
-          },
-          {
-            "title": "Военный корабль США появился у берегов Кубы на фоне роста напряженности",
-            "url": "https://news.am/ru/news/1083709",
-            "date": "2026-12-26T07:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/26/Qx8SrHT1mPZpywyv.jfif"
           }
         ]
       },
@@ -11977,6 +11977,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Ford закроет автозавод в Кёльне после 100 лет производства: работы лишатся 2300 человек",
+            "url": "https://news.am/ru/news/1083765",
+            "date": "2026-12-26T15:21:00.000Z",
+            "image": "https://news.am/storage/media/26/06/11/hMqirw7q0QJ2yeoN.webp"
+          },
+          {
             "title": "Катарские, турецкие и египетские компании вложат $26 млрд в восстановление Дамаска",
             "url": "https://news.am/ru/news/1083758",
             "date": "2026-12-26T14:05:00.000Z",
@@ -12029,12 +12035,6 @@
             "url": "https://news.am/ru/news/1083692",
             "date": "2026-12-26T04:35:00.000Z",
             "image": "https://news.am/storage/media/26/12/26/x8pVhdruzXQFK7N2.webp"
-          },
-          {
-            "title": "Цены на рождественские продукты в Европе: Что подорожало, а что подешевело?",
-            "url": "https://news.am/ru/news/1083634",
-            "date": "2026-12-25T20:27:00.000Z",
-            "image": "https://news.am/storage/media/26/12/25/P54esw0y735YAV5r.webp"
           }
         ]
       },
@@ -12175,6 +12175,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Защита сердца начинается в молодости: статины могут снизить риск осложнений на 26%",
+            "url": "https://med.news.am/ru/news/43474",
+            "date": "2026-12-26T14:45:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/08/41637.jpg"
+          },
+          {
             "title": "Число погибших в результаты вспышки Эболы в Конго превысило 7000",
             "url": "https://med.news.am/ru/news/43481",
             "date": "2026-12-26T12:47:00.000Z",
@@ -12227,12 +12233,6 @@
             "url": "https://med.news.am/ru/news/43462",
             "date": "2026-12-25T11:28:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/24/nwQjtuBOtOsg6pfu.webp"
-          },
-          {
-            "title": "Из Европы в Армению для лечение рака: «Я в восторге от условий в медцентре „Наири“»",
-            "url": "https://med.news.am/ru/news/43465",
-            "date": "2026-12-25T09:40:22.000Z",
-            "image": "https://img.youtube.com/vi/EnS8POSuEL4/maxresdefault.jpg"
           }
         ]
       },
@@ -12240,6 +12240,12 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "В Германии расследуют стрельбу в спа-центре: полиция проверяет возможную причастность криминального клана",
+            "url": "https://news.am/ru/news/1083762",
+            "date": "2026-12-26T14:50:00.000Z",
+            "image": "https://images.unsplash.com/photo-1663181766879-431c2f4c2ca5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxN3x8JUQxJTgxJUQwJUJGJUQwJUIwfGVufDB8fHx8MTc5ODI4ODc3N3ww&ixlib=rb-4.1.0&q=80&w=1080"
+          },
           {
             "title": "ВС Ирана заявили о подрыве третьего танкера на мине в районе Ормузского пролива",
             "url": "https://news.am/ru/news/1083770",
@@ -12293,12 +12299,6 @@
             "url": "https://news.am/ru/news/1083708",
             "date": "2026-12-26T07:05:00.000Z",
             "image": "https://news.am/storage/media/26/12/26/rapkmenG6XLnxldk.webp"
-          },
-          {
-            "title": "В Ереване ранили ножом супругов-врачей",
-            "url": "https://news.am/ru/news/1083721",
-            "date": "2026-12-26T06:59:39.000Z",
-            "image": "https://news.am/storage/media/26/11/10/4bsn8yRbFqbF3JuO.webp"
           }
         ]
       },
