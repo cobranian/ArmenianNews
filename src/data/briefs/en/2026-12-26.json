@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-26",
+  "lang": "en",
+  "generatedAt": "2026-12-26T03:31:57.571Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Daily overview of Armenian and regional news, focusing on topics covered by multiple outlets.",
+  "topics": [
+    {
+      "title": "Armenian ambassadors appointed to key posts",
+      "text": "Several Armenian ambassadors have been recently appointed to represent the country in the UK, Bulgaria, and the European Union, reflecting ongoing diplomatic reshuffling.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/former-member-of-parliament-mher-sedrakyan-affiliates-agree-to-7-8-million-asset-confiscation-settlement/",
+          "title": "Former Member of Parliament Mher Sedrakyan, affiliates agree to $7.8 million asset confiscation settlement"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/25/sos-avetisyan-appointed-head-of-armenias-mission-to-the-european-union/",
+          "title": "Sos Avetisyan appointed Head of Armenia’s Mission to the European Union"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/25/viktor-biyagov-appointed-armenias-ambassador-to-the-united-kingdom/",
+          "title": "Viktor Biyagov appointed Armenia’s Ambassador to the United Kingdom"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/25/zhirayr-ananyan-appointed-armenias-ambassador-to-bulgaria/",
+          "title": "Zhirayr Ananyan appointed Armenia’s Ambassador to Bulgaria"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083641",
+          "title": "Viktor Biyagov becomes Armenia's new ambassador to UK"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083640",
+          "title": "Sos Avetisyan appointed Head of Armenia Mission to EU"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/25/armenia-fm-briefs-georgian-counterpart-on-progress-of-tripp-project/",
+          "title": "Armenia FM briefs Georgian counterpart on progress of TRIPP project"
+        }
+      ]
+    },
+    {
+      "title": "Armenia-Georgia diplomatic and economic ties",
+      "text": "Armenian and Georgian officials have discussed growing ties, customs simplification, and mutual investment, with Armenia's FM highlighting Georgia as a key trading partner.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269341",
+          "title": "Mirzoyan discusses growing ties between Armenia and Georgia with Georgian parliament speaker"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269330",
+          "title": "Ararat Mirzoyan meets with Georgian President"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269296",
+          "title": "Armenian FM hails growing tourism interest from Georgia"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083595",
+          "title": "Armenian and Georgian capital’s mutual investment continues growing, Armenia FM says"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269293",
+          "title": "Armenia and Georgia discuss simplifying customs procedures and improving transit conditions"
+        }
+      ]
+    },
+    {
+      "title": "Reciprocal foreign minister visits between Armenia and Azerbaijan",
+      "text": "Armenia and Azerbaijan have announced reciprocal visits by their foreign ministers, signaling a step toward normalized relations.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016224",
+          "title": "Armenia, Azerbaijan announce reciprocal foreign minister visits"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083619",
+          "title": "Tbilisi thanks Yerevan for its “firm support of Georgia’s sovereignty and territorial integrity”"
+        }
+      ]
+    },
+    {
+      "title": "Armenian government donates manuscripts to Matenadaran",
+      "text": "The Armenian government has donated exceptional manuscripts to the Matenadaran, marking a homecoming of cultural heritage for the institution.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269339",
+          "title": "Homecoming of Manuscripts – Armenian government donates exceptional manuscripts to the Matenadaran"
+        }
+      ]
+    },
+    {
+      "title": "Economic activity and trade in the EAEU",
+      "text": "Armenia's economic activity indicator rose by 5.9% in January-November, and trade within the EAEU approached $100 billion, though some reports note challenges with Armenian participation.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269314",
+          "title": "Central Bank of Armenia: exchange rates and prices of precious metals - 25-12-26"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083604",
+          "title": "Lydian Armenia Holds Year-End Meeting with Amulsar’s Surrounding Communities to Review 2026 and Discuss the Way Forward"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083594",
+          "title": "All EAEU countries want Armenia to stay in the union, Russia deputy premier says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083579",
+          "title": "Russia deputy PM: Trade between EAEU member states is active and growing with all partners, except Armenia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269282",
+          "title": "Armenia’s economic activity indicator rises 5.9% in January-November, construction leads growth"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083522",
+          "title": "“Having banks operating in two regions included in the same group can facilitate cross-border payments and trade finance.” Haykaz Fanyan"
+        }
+      ]
+    },
+    {
+      "title": "International envoys present credentials in Yerevan",
+      "text": "New ambassadors from Nigeria, Israel, and Slovakia have presented their credentials to President Vahagn Khachaturyan, underscoring Armenia's growing international diplomatic engagement.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269340",
+          "title": "Nigeria’s new ambassador to Armenia presents credentials to President Vahagn Khachaturyan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269332",
+          "title": "Israel’s new ambassador to Armenia presents credentials to President Vahagn Khachaturyan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269328",
+          "title": "Slovakia’s new ambassador to Armenia presents credentials to President Vahagn Khachaturyan"
+        }
+      ]
+    },
+    {
+      "title": "Political developments and opinions",
+      "text": "Opinion pieces and political reports cover topics such as the Russia-Armenia relationship, US military aid restrictions, and the TRIPP project, reflecting a dynamic political landscape.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016227",
+          "title": "OPINION: Russia's loss is not yet Armenia's gain"
+        },
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/former-member-of-parliament-mher-sedrakyan-affiliates-agree-to-7-8-million-asset-confiscation-settlement/",
+          "title": "Former Member of Parliament Mher Sedrakyan, affiliates agree to $7.8 million asset confiscation settlement"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083656",
+          "title": "More than 70 members of Congress oppose lifting restrictions on providing US military aid to Azerbaijan"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/25/georgia-welcomes-armenia-azerbaijan-agreements-says-they-can-create-opportunities-for-regional-peace/",
+          "title": "Georgia welcomes Armenia-Azerbaijan agreements, says they can create opportunities for regional peace"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016221",
+          "title": "What we stood for in 2026"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083564",
+          "title": "New York Times: Russia sends signal to Armenia, Moldova through Serbia"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/25/new-constitution-defines-armenias-mission-as-building-an-independent-peaceful-secure-and-prosperous-state-pashinyan/",
+          "title": "New Constitution defines Armenia’s mission as building an independent, peaceful, secure and prosperous state – Pashinyan"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083498",
+          "title": "Greenland is under “permanent” US control, Trump says"
+        }
+      ]
+    }
+  ]
+}
