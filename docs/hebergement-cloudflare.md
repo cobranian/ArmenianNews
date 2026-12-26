@@ -48,9 +48,9 @@ La page Musique n'est pas en ligne aujourd'hui (`/music/search.json` répond
 | SRV courrier | `_imap`, `_imaps`, `_pop3`, `_pop3s`, `_submission`, `_submissions` (`._tcp`) vers `mail.infomaniak.com` | idem |
 
 Les lignes à partir de DKIM ont été lues dans le Manager (Zone DNS, vue
-avancée) : rien ne les montre de l'extérieur. Chaque zone compte **23
-enregistrements hors SOA et NS de l'apex** (22 pour le .org, qui n'a pas le
-jeton nu) ; c'est le compte à retrouver dans Cloudflare.
+avancée) : rien ne les montre de l'extérieur. Chaque zone compte **21
+enregistrements hors SOA et NS de l'apex** (le .ch a un jeton nu de plus, le
+.org un `_atproto` de plus) ; c'est le compte à retrouver dans Cloudflare.
 
 **Trois enregistrements que l'import de Cloudflare ne devinera pas :**
 
