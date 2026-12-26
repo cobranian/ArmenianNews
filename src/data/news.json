@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:23:47.996Z",
+  "generatedAt": "2026-12-26T18:23:51.377Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-15T12:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-15T12:24:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -439,16 +439,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
-          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
-          "date": "2026-11-12T07:03:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
-        },
-        {
           "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
           "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
           "date": "2026-11-12T06:46:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
+        },
+        {
+          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
+          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
+          "date": "2026-11-12T07:03:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -3153,6 +3153,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "La Géorgie prête à soutenir le processus de paix Arménie-Azerbaïdjan",
+          "url": "https://armenieinfo.tv/la-georgie-prete-a-soutenir-le-processus-de-paix-armenie-azerbaidjan/",
+          "date": "2026-12-26T17:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798203718-3233.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "L’ancien ministre de la Défense arménien accusé d’abus d’autorité dans une affaire de logement",
           "url": "https://armenieinfo.tv/lancien-ministre-de-la-defense-armenien-accuse-dabus-dautorite-dans-une-affaire-de-logement/",
           "date": "2026-12-26T10:30:00.000Z",
@@ -3214,13 +3221,6 @@
           "date": "2026-12-25T11:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798166120-8600.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "Présidentielle 2027 : le CCAF condamné à déposer des gerbes en silence",
-          "url": "https://armenieinfo.tv/presidentielle-2027-le-ccaf-condamne-a-deposer-des-gerbes-en-silence/",
-          "date": "2026-12-24T06:00:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visual-ccaf-presidentielle-2027-entier.jpg",
-          "rubric": "opinion"
         }
       ]
     }
@@ -11117,6 +11117,24 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Ռուսաստանում ոստիկանությունը կարող է ստուգումներ սկսել բոլոր ռուսաստանցիների «գնդակահարության» մասին մեմի պատճառով",
+            "url": "https://news.am/hy/news/1083786",
+            "date": "2026-12-26T18:24:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/nM0v1eyy5qr9pj3I.webp"
+          },
+          {
+            "title": "Իրանի գերագույն առաջնորդի խորհրդականը հանդիպել է զոհված Ռազմիկ Խաչատրյանի ընտանիքի հետ",
+            "url": "https://news.am/hy/news/1083802",
+            "date": "2026-12-26T17:59:52.000Z",
+            "image": "https://news.am/storage/media/26/12/26/N0QLkiJBtXPtt4A9.webp"
+          },
+          {
+            "title": "Ֆրանսիան Վրաստանը հանել է ապաստան հայցողների համար անվտանգ երկրների ցանկից",
+            "url": "https://news.am/hy/news/1083779",
+            "date": "2026-12-26T17:38:00.000Z",
+            "image": "https://news.am/storage/media/26/07/20/Yp36h6hSKLQd4oqm.webp"
+          },
+          {
             "title": "ՌԴ ԱԳՆ-ում նշել են ԱՄՆ-ի հետ ռազմավարական երկխոսությունը վերսկսելու պայմանը",
             "url": "https://news.am/hy/news/1083777",
             "date": "2026-12-26T17:23:00.000Z",
@@ -11157,24 +11175,6 @@
             "url": "https://news.am/hy/news/1083766",
             "date": "2026-12-26T13:15:19.000Z",
             "image": "https://news.am/storage/media/26/05/30/hpRm3B8LhfTMGN3x.webp"
-          },
-          {
-            "title": "Պակիստանը փակել է Al Jazeera-ի գրասենյակն Իսլամաբադում",
-            "url": "https://news.am/hy/news/1083752",
-            "date": "2026-12-26T13:11:00.000Z",
-            "image": "https://news.am/storage/media/26/12/26/maPYA3Mu68LU1rkw.webp"
-          },
-          {
-            "title": "Բանգլադեշի նախկին վարչապետ Շեյխ Հասինան ձերբակալության սպառնալիքի ֆոնին երկու օրով հետաձգել է հայրենիք վերադառնալը",
-            "url": "https://news.am/hy/news/1083749",
-            "date": "2026-12-26T12:40:00.000Z",
-            "image": "https://news.am/storage/media/26/06/28/dNtghZAwsFLpKB6P.webp"
-          },
-          {
-            "title": "Հիգինսը ներգաղթյալներին անվանել է սպիտակամորթ կանանց սպանող ու բռնաբարող «բարբարոսներ»․ ԶԼՄ",
-            "url": "https://news.am/hy/news/1083732",
-            "date": "2026-12-26T09:52:00.000Z",
-            "image": "https://news.am/storage/media/26/11/17/PPCuFPyR8VFdQTBR.webp"
           }
         ]
       },
@@ -11315,6 +11315,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "WP․ ԱՄՆ զինված ուժերում ռեկորդային համալրումից հետո Պենտագոնը բախվել է միջոցների պակասի",
+            "url": "https://news.am/hy/news/1083780",
+            "date": "2026-12-26T17:53:00.000Z",
+            "image": "https://news.am/storage/media/26/10/29/jM8tiiTzIpJ0FS02.webp"
+          },
+          {
             "title": "ԱՄՆ պետքարտուղարություն․ TRIPP նախագիծը կարող է մինչև 50 տոկոսով կրճատել Կենտրոնական Ասիայից բեռների տարանցման ժամանակը",
             "url": "https://news.am/hy/news/1083782",
             "date": "2026-12-26T15:36:41.000Z",
@@ -11367,12 +11373,6 @@
             "url": "https://news.am/hy/news/1083712",
             "date": "2026-12-26T07:50:00.000Z",
             "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp"
-          },
-          {
-            "title": "Չինաստանն էժան արհեստական քարերով փլուզել է ադամանդների համաշխարհային շուկան․ Reuters",
-            "url": "https://news.am/hy/news/1083699",
-            "date": "2026-12-26T05:18:00.000Z",
-            "image": "https://images.unsplash.com/photo-1638517747460-4d9e114ab3e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw1fHwlRDAlQjElRDElODAlRDAlQjglRDAlQkIlRDAlQkIlRDAlQjglRDAlQjAlRDAlQkQlRDElODJ8ZW58MHx8fHwxNzk4MjYwODA5fDA&ixlib=rb-4.1.0&q=80&w=1080"
           }
         ]
       },
@@ -11579,6 +11579,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Զովունի-Եղվարդ ավտոճանապարհին «Opel»-ը վրաերթի է ենթարկել հետիոտնին․ բժիշկները պայքարում են նրա կյանքի համար",
+            "url": "https://news.am/hy/news/1083800",
+            "date": "2026-12-26T17:43:29.000Z",
+            "image": "https://news.am/storage/media/26/12/26/7rSsFfEvvP1AfFpQ.webp"
+          },
+          {
             "title": "Էր Ռիադում հութիների հրթիռի խոցումից հետո զոհվել է երկու կին, 24 մարդ վիրավորվել է",
             "url": "https://news.am/hy/news/1083797",
             "date": "2026-12-26T17:17:05.000Z",
@@ -11631,12 +11637,6 @@
             "url": "https://news.am/hy/news/1083726",
             "date": "2026-12-26T09:22:00.000Z",
             "image": "https://news.am/storage/media/26/12/26/xFuGfTN96HaBQmrq.webp"
-          },
-          {
-            "title": "Բժիշկ ամուսիններին վնասվածքներ է պատճառել որդին․ վերջինս ձերբակալվել է",
-            "url": "https://news.am/hy/news/1083734",
-            "date": "2026-12-26T08:47:24.000Z",
-            "image": "https://news.am/storage/media/26/12/11/7vNc0cEsKMvtS6wf.webp"
           }
         ]
       },
@@ -11711,6 +11711,12 @@
         "label": "Մշակույթ",
         "articles": [
           {
+            "title": "Հայազգի լրագրող Կամիլա Դոլաբջյանն արժանացել է մրցանակի Արգենտինայի նախկին նախագահի գործի հետաքննության համար",
+            "url": "https://news.am/hy/news/1083801",
+            "date": "2026-12-26T17:54:27.000Z",
+            "image": "https://news.am/storage/media/26/12/26/wv66Jm4M78c5DZE8.jfif"
+          },
+          {
             "title": "Ի՞նչ է տեղի ունենում այս ձեռագրերի հետ, գաղթն ավարտվում է, պանդխտությունն ավարտվում է. Փաշինյան",
             "url": "https://news.am/hy/news/1083668",
             "date": "2026-12-25T16:21:59.000Z",
@@ -11763,12 +11769,6 @@
             "url": "https://news.am/hy/news/1083178",
             "date": "2026-12-23T13:27:35.000Z",
             "image": "https://news.am/storage/media/26/12/23/Jj52yrB8DpdkAOWq.webp"
-          },
-          {
-            "title": "Սանտա Կլաուսի սահնակը Հյուսիսային բևեռից օդ է բարձրացել՝ սկսելով շուրջերկրյա ճանապարհորդությունը",
-            "url": "https://news.am/hy/news/1083159",
-            "date": "2026-12-23T12:44:00.000Z",
-            "image": "https://news.am/storage/media/26/12/23/BGU15z4pX4lfaFlk.webp"
           }
         ]
       }
@@ -11778,6 +11778,30 @@
         "categoryKey": "politics",
         "label": "Политика",
         "articles": [
+          {
+            "title": "Ирак объявил высшую степень боевой готовности на фоне угроз группировки «Катаиб Хезболла»",
+            "url": "https://news.am/ru/news/1083804",
+            "date": "2026-12-26T18:25:08.000Z",
+            "image": "https://news.am/storage/media/26/12/26/8wM5LScqly5WnKYW.webp"
+          },
+          {
+            "title": "В России могут начать полицейские проверки из-за мема о «расстреле» всех россиян",
+            "url": "https://news.am/ru/news/1083786",
+            "date": "2026-12-26T18:24:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/nM0v1eyy5qr9pj3I.webp"
+          },
+          {
+            "title": "Советник верховного лидера Ирана встретился с семьёй погибшего Размика Хачатуряна",
+            "url": "https://news.am/ru/news/1083802",
+            "date": "2026-12-26T17:59:52.000Z",
+            "image": "https://news.am/storage/media/26/12/26/N0QLkiJBtXPtt4A9.webp"
+          },
+          {
+            "title": "Франция исключила Грузию из списка безопасных стран для просителей убежища",
+            "url": "https://news.am/ru/news/1083779",
+            "date": "2026-12-26T17:38:00.000Z",
+            "image": "https://news.am/storage/media/26/07/20/Yp36h6hSKLQd4oqm.webp"
+          },
           {
             "title": "В МИД России назвали условие для возобновления стратегического диалога с США",
             "url": "https://news.am/ru/news/1083777",
@@ -11813,30 +11837,6 @@
             "url": "https://news.am/ru/news/1083774",
             "date": "2026-12-26T14:23:46.000Z",
             "image": "https://news.am/storage/media/26/08/30/wnJRU8kyLE3L3Fnf.webp"
-          },
-          {
-            "title": "«Катаиб Хезболла» призвала граждан Ирака держаться подальше от посольства США и снять деньги со счетов",
-            "url": "https://news.am/ru/news/1083766",
-            "date": "2026-12-26T13:15:19.000Z",
-            "image": "https://news.am/storage/media/26/05/30/hpRm3B8LhfTMGN3x.webp"
-          },
-          {
-            "title": "Пакистан закрыл бюро Al Jazeera в Исламабаде",
-            "url": "https://news.am/ru/news/1083752",
-            "date": "2026-12-26T13:11:00.000Z",
-            "image": "https://news.am/storage/media/26/12/26/maPYA3Mu68LU1rkw.webp"
-          },
-          {
-            "title": "Экс-премьер Бангладеш Шейх Хасина отложила возвращение на родину на два дня на фоне угрозы ареста",
-            "url": "https://news.am/ru/news/1083749",
-            "date": "2026-12-26T12:40:00.000Z",
-            "image": "https://news.am/storage/media/26/06/28/dNtghZAwsFLpKB6P.webp"
-          },
-          {
-            "title": "СМИ: Новый глава религиозного управления Пентагона называл иммигрантов «варварами», убивающими и насилующими белых женщин",
-            "url": "https://news.am/ru/news/1083732",
-            "date": "2026-12-26T09:52:00.000Z",
-            "image": "https://news.am/storage/media/26/11/17/PPCuFPyR8VFdQTBR.webp"
           }
         ]
       },
@@ -11977,6 +11977,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "WP: Пентагон столкнулся с нехваткой средств после рекордного набора в армию США",
+            "url": "https://news.am/ru/news/1083780",
+            "date": "2026-12-26T17:53:00.000Z",
+            "image": "https://news.am/storage/media/26/10/29/jM8tiiTzIpJ0FS02.webp"
+          },
+          {
             "title": "Госдеп США: Проект TRIPP может сократить время транзита грузов из Центральной Азии до 50%",
             "url": "https://news.am/ru/news/1083782",
             "date": "2026-12-26T15:36:41.000Z",
@@ -12029,12 +12035,6 @@
             "url": "https://news.am/ru/news/1083712",
             "date": "2026-12-26T07:50:00.000Z",
             "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp"
-          },
-          {
-            "title": "Reuters: Китай обрушил мировой рынок бриллиантов дешевыми искусственными камнями",
-            "url": "https://news.am/ru/news/1083699",
-            "date": "2026-12-26T05:18:00.000Z",
-            "image": "https://images.unsplash.com/photo-1638517747460-4d9e114ab3e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw1fHwlRDAlQjElRDElODAlRDAlQjglRDAlQkIlRDAlQkIlRDAlQjglRDAlQjAlRDAlQkQlRDElODJ8ZW58MHx8fHwxNzk4MjYwODA5fDA&ixlib=rb-4.1.0&q=80&w=1080"
           }
         ]
       },
@@ -12241,6 +12241,12 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "На трассе Зовуни — Егвард Opel сбил пешехода: врачи борются за его жизнь",
+            "url": "https://news.am/ru/news/1083800",
+            "date": "2026-12-26T17:43:29.000Z",
+            "image": "https://news.am/storage/media/26/12/26/7rSsFfEvvP1AfFpQ.webp"
+          },
+          {
             "title": "В Эр-Рияде две женщины погибли после перехвата ракеты хуситов: 24 человека ранены",
             "url": "https://news.am/ru/news/1083797",
             "date": "2026-12-26T17:17:05.000Z",
@@ -12293,12 +12299,6 @@
             "url": "https://news.am/ru/news/1083726",
             "date": "2026-12-26T09:22:00.000Z",
             "image": "https://news.am/storage/media/26/12/26/xFuGfTN96HaBQmrq.webp"
-          },
-          {
-            "title": "Супругов-врачей ранил их собственный сын: он задержан",
-            "url": "https://news.am/ru/news/1083734",
-            "date": "2026-12-26T08:47:24.000Z",
-            "image": "https://news.am/storage/media/26/12/11/7vNc0cEsKMvtS6wf.webp"
           }
         ]
       },
@@ -12373,6 +12373,12 @@
         "label": "Культура",
         "articles": [
           {
+            "title": "Журналистка армянского происхождения Камилa Долабджян получила награду за расследование дела экс-президента Аргентины",
+            "url": "https://news.am/ru/news/1083801",
+            "date": "2026-12-26T17:54:27.000Z",
+            "image": "https://news.am/storage/media/26/12/26/wv66Jm4M78c5DZE8.jfif"
+          },
+          {
             "title": "Пашинян побывал в Матенадаране",
             "url": "https://news.am/ru/news/1083668",
             "date": "2026-12-25T16:21:59.000Z",
@@ -12425,12 +12431,6 @@
             "url": "https://news.am/ru/news/1083159",
             "date": "2026-12-23T12:44:00.000Z",
             "image": "https://news.am/storage/media/26/12/23/BGU15z4pX4lfaFlk.webp"
-          },
-          {
-            "title": "В Российско-Армянском университете отметили иранский праздник Ялда",
-            "url": "https://news.am/ru/news/1082970",
-            "date": "2026-12-22T14:53:49.000Z",
-            "image": "https://news.am/storage/media/26/12/22/689kBNmmK0pbzt3k.jfif"
           }
         ]
       }
