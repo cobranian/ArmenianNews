@@ -37,7 +37,10 @@ Conception : `docs/superpowers/specs/2026-12-18-hebergement-maison-infomaniak-de
      curl -sk -o /dev/null -w "%{http_code} %{redirect_url}\n" --path-as-is --resolve armenieinfo.ch:443:<IP> "https://armenieinfo.ch$p"
    done
    ```
-4. Le jour de la bascule DNS : `ssh root@<IP> 'bash /root/vps/setup.sh acme'`.
+4. Le jour de la bascule DNS : `ssh root@<IP> 'bash /root/vps/setup.sh acme'`,
+   enregistrements en **nuage gris** à ce moment-là, orange ensuite
+   (`docs/hebergement-cloudflare.md`, phase B, et « Ce que le proxy change sur
+   le VPS » pour ce qui reste à écrire dans `caddy:gen` et `setup.sh`).
 
 ## Mettre à jour la configuration
 

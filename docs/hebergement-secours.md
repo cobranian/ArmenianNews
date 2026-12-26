@@ -101,3 +101,10 @@ Une fois les clés neuves en place : un run manuel de `hourly.yml`, puis
 contrôler le site servi (accueil, `/radio/`, `/hy/`) et la sonde de production.
 Écrire un rapport daté dans `docs/securite/AAAA-MM-JJ-<étape>.md`, **sans aucun
 secret**.
+
+## Pannes du proxy Cloudflare
+
+Une fois le site derrière Cloudflare (526, 521, 522, lecteurs bloqués par un
+défi, retour à Firebase) : tableau « Secours » de
+`docs/hebergement-cloudflare.md`. Premier geste tant que l'origine n'est pas
+fermée : repasser l'enregistrement en nuage gris.

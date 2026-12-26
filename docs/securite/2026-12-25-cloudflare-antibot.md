@@ -3,6 +3,11 @@
 > Consigne préparée le 2026-12-25 depuis la session **app musique**, à exécuter
 > depuis une session ouverte dans `Armenie-Info/ArmenianNews`.
 
+> **Révisée le 26 décembre 2026** par `docs/hebergement-cloudflare.md`, qui
+> fait foi : pas de nuage orange devant Firebase (étapes 2 à 4 reportées à la
+> bascule vers le VPS), pas de Bot Fight Mode (étape 5 abandonnée), limitation
+> de débit comptée sur 10 secondes (étape 6).
+
 ## Pourquoi, et la limite à garder en tête
 
 Objectif : mettre les domaines derrière Cloudflare pour obtenir un **antibot** et

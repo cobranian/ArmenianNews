@@ -280,6 +280,11 @@ sa clé à part (`FIREBASE_SERVICE_ACCOUNT_PURGE`). Deux ajouts :
 - Anti-DDoS d'OVHcloud (inclus). Protection contre les essais de mots de passe
   (fail2ban ou CrowdSec, au choix du constructeur).
 - Le VPS ne contient aucun secret du robot (conception du 18).
+- **Cloudflare devant le VPS** (ajout du 26 déc. 2026,
+  `docs/hebergement-cloudflare.md`) : adresse réelle du lecteur dans Caddy et
+  CrowdSec, renouvellement du certificat mesuré derrière le proxy sur
+  l'adresse d'essai, puis origine fermée aux seules plages Cloudflare. Entre
+  dans les tests de l'étape 4.
 
 ### Étape 5 — Surveillance et alertes
 
@@ -347,7 +352,8 @@ résultat est consigné dans `docs/securite/AAAA-MM-JJ-<étape>.md`.
 | 7 | janvier | Dépôt privé, runners branchés, essai `DEPLOY_TARGET=both` plusieurs jours | tests 2 |
 | 8 | janvier / février | Passage de relais (un seul robot actif) | répétition générale |
 | 9 | février | **Test professionnel**, corrections | rapport accepté |
-| 10 | février | Bascule DNS | sondes de production |
+| 3 bis | janvier | Zones DNS chez Cloudflare, nuage gris (`docs/hebergement-cloudflare.md`, phase A) | site, courrier, DNSSEC rallumé |
+| 10 | février | Bascule DNS dans Cloudflare : nuage gris, puis orange (phase B) | sondes de production, contrôles du proxy |
 | 11 | + 2 à 4 semaines | Firebase en secours, puis arrêt de l'hébergement | — |
 
 ## Latence
@@ -358,6 +364,8 @@ aujourd'hui depuis des relais mondiaux : la diaspora lointaine perdra quelques
 dixièmes de seconde au premier chargement. **Décision reportée** : Nareg lit la
 part des lecteurs hors d'Europe dans Google Analytics ; si elle est forte, on
 ajoute un CDN **à crédit prépayé** (facture plafonnée, objectif du 18).
+*26 déc. 2026 : le proxy Cloudflare gratuit de la phase B répond à ce point
+pour les fichiers statiques ; à mesurer après la bascule.*
 
 ## Coûts ajoutés
 

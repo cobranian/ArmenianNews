@@ -269,7 +269,10 @@ Firebase reste en ligne et en service jusqu'à la fin.
 3. **Passage de relais.** Dans une même séance : GitHub cesse (workflows
    planifiés désactivés, Worker `hourly-trigger` arrêté), puis le mini-PC prend
    la main **avec** effets de bord. Un seul robot actif à tout instant.
-4. **DNS.** Les deux zones sont déjà chez Infomaniak (vérifié le 18 déc.
+4. **DNS.** *Révisé le 26 déc. 2026 par `docs/hebergement-cloudflare.md` :
+   les zones passent d'abord chez Cloudflare, et la bascule s'y fait (nuage
+   gris, puis orange), plus dans le Manager Infomaniak.*
+   Les deux zones sont déjà chez Infomaniak (vérifié le 18 déc.
    2026 : armenieinfo.ch sur `ns11/ns12.infomaniak.ch`, armenianews.org sur
    `nsany1/nsany2.infomaniak.com`). Aujourd'hui : un enregistrement A par apex
    (`199.36.158.100`, Firebase), aucun AAAA, `www` en alias de l'apex. La
