@@ -42,7 +42,27 @@ La page Musique n'est pas en ligne aujourd'hui (`/music/search.json` répond
 | TXT (apex) | `hosting-site=armenie-info`, SPF Infomaniak, `google-site-verification`, un jeton nu | `hosting-site=armenia-news-org`, SPF Infomaniak, `google-site-verification` |
 | `_dmarc` | `v=DMARC1; p=reject` | idem |
 | `autoconfig` | CNAME vers `infomaniak.com` | idem |
-| DKIM | sélecteur inconnu de l'extérieur : **à lire dans le Manager** | idem |
+| DKIM | `_domainkey` **délégué** (NS) à `ns11` / `ns12.infomaniak.ch` | délégué à `nsany1` / `nsany2.infomaniak.com` |
+| `autodiscover` | CNAME vers `infomaniak.com` | idem |
+| `_atproto` (Bluesky) | TXT sur `_atproto`, `_atproto.de`, `_atproto.it` | TXT sur `_atproto`, `_atproto.es`, `_atproto.hy`, `_atproto.ru` |
+| SRV courrier | `_imap`, `_imaps`, `_pop3`, `_pop3s`, `_submission`, `_submissions` (`._tcp`) vers `mail.infomaniak.com` | idem |
+
+Les lignes à partir de DKIM ont été lues dans le Manager (Zone DNS, vue
+avancée) : rien ne les montre de l'extérieur. Chaque zone compte **23
+enregistrements hors SOA et NS de l'apex** (22 pour le .org, qui n'a pas le
+jeton nu) ; c'est le compte à retrouver dans Cloudflare.
+
+**Trois enregistrements que l'import de Cloudflare ne devinera pas :**
+
+- les `_atproto` : sans eux, les comptes Bluesky perdent leur nom de domaine
+  et la publication automatique vers Bluesky échoue ;
+- la délégation `_domainkey` : deux enregistrements **NS** à recréer tels
+  quels (les clés DKIM restent servies par Infomaniak) ;
+- les SRV.
+
+**DNSSEC éteint sur armenianews.org le 26 décembre 2026 à 11 h 40**
+(Manager → tableau de bord du domaine → Options). Celui d'armenieinfo.ch est
+encore actif.
 
 ## Phase A : les zones passent chez Cloudflare, nuage gris
 
