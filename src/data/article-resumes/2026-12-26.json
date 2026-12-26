@@ -360,8 +360,11 @@
     "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenpress.am/en/article/1269369": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Deputy Minister Tatev Aslanyan met with the Gyumri Development Laboratory team, winners of the Future Innovators category at the World Robot Olympiad Open Championship Europe 2026 in Zagreb, Croatia. She congratulated them on representing Armenia internationally and highlighted that students from regional technology centers are developing innovative solutions across the country. The team presented SCANEMA, a robotics and AI system that digitizes printed books and converts content into audio materials and educational guides to improve access for people with visual impairments.",
+      "de": "Stellvertreterministerin Tatev Aslanyan traf sich mit dem Team des Gyumri Development Laboratory, das den ersten Platz in der Senior-Altersgruppe der Kategorie Future Innovators bei der World Robot Olympiad Open Championship Europe 2026 in Zagreb, Kroatien, gewann. Sie gratulierte den Mitgliedern und ihrem Trainer zu ihrer Leistung. Sie betonte, dass es besonders ermutigend sei, dass Schüler aus regionalen Technologiezentren internationale Wettbewerbe gewinnen und so innovative Lösungen in Armenien entwickelt werden. Das Team stellte SCANEMA vor, eine Kombination aus Robotik und KI, die gedruckte Bücher scant und deren Inhalt in Audiomaterialien und Bildungsleitfäden umwandelt."
+    },
     "url": "https://armenpress.am/en/article/1269369",
     "lang": "en",
     "source": "armenpress",
@@ -369,9 +372,27 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/Ef64jws5u4MErZ0JsngERXRJsIx1euZq7WuEoUbA.webp",
     "rubric": "armenie",
     "date": "2026-12-26T12:08:00.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "bd5f8bda77bb",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://armenpress.am/en/article/1269372": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, according to government data cited by Reuters. The 17th outbreak, declared on May 15 and caused by the Bundibugyo species, has seen confirmed cases reach nearly 14,000 across eight provinces. The death toll rose to 7,021 from 6,635, and confirmed cases increased to nearly 14,000 from 13,278 since December 15.",
+      "de": "Die Ebola-Ausbruch in der Demokratischen Republik Kongo hat nach von Reuters zitierten Regierungsdaten mehr als 7.000 Menschen getötet. Die 17. Ausbruch, die am 15. Mai ausgerufen wurde und durch das Bundibugyo-Spezies verursacht wurde, hat fast 14.000 bestätigte Fälle in acht Provinzen. Die Todeszahl stieg auf 7.021 von 6.635, und bestätigte Fälle stiegen auf fast 14.000 von 13.278 seit dem 15. Dezember.",
+      "it": "L'epidemia di Ebola nella Repubblica Democratica del Congo ha causato la morte di più di 7.000 persone, secondo dati governativi citati da Reuters. L'17° epidemia, dichiarata il 15 maggio e causata dalla specie Bundibugyo, ha registrato quasi 14.000 casi confermati in otto province. Il numero dei morti è salito a 7.021 da 6.635, e i casi confermati sono aumentati a quasi 14.000 da 13.278 dal 15 dicembre."
+    },
+    "url": "https://armenpress.am/en/article/1269372",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Congo says Ebola outbreak death toll tops 7,000",
+    "image": "https://armenpress.am/storage/images/articles/2026/10/02/stGrXFQCN9oS3EIZl4XWyzwyTfsjjX5oApHkSdTX.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T13:11:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "f858563ddabc",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://armenpress.am/hy/article/1269344": {
     "attempts": 3,
@@ -656,6 +677,34 @@
     "hash": "2e3a4a1e7de6",
     "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
+  "https://armenpress.am/hy/article/1269362": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269362",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Կայացել է Վարդենիս համայնքի ղեկավար Ահարոն Խաչատրյանի երդմնակալության արարողությունը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/oBBtPdsCndphc7e63kYssJdXZQ8bopwyEhJ33Uvv.webp",
+    "rubric": "armenie",
+    "date": "2026-12-26T13:15:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "1124cd6cf300",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://armenpress.am/hy/article/1269364": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269364",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "2026-ին Գեղարքունիքի մարզում կամավոր ատեստավորված ուսուցիչների թիվն ավելացել է 197-ով",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/4RBGifjEOWyroNqT94mA8Vm7NmT6mrZ6xuMdOBpt.webp",
+    "rubric": "armenie",
+    "date": "2026-12-26T12:41:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "fc9cd03a0214",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
   "https://armenpress.am/hy/article/1269365": {
     "attempts": 1,
     "resumes": {},
@@ -666,9 +715,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/DsPTKrhmeCEaxK5DAotQpBBPBbSHB0N47B1gfEqu.webp",
     "rubric": "armenie",
     "date": "2026-12-26T10:49:00.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "f628ef5c705e",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://armenpress.am/hy/article/1269366": {
     "attempts": 2,
@@ -680,9 +729,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/UvKLGSnjpwFcyZeNUouatN54jEF1VrqJyE6Lef0t.webp",
     "rubric": "armenie",
     "date": "2026-12-26T10:58:00.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "ee8f1b24d474",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://armenpress.am/hy/article/1269367": {
     "attempts": 1,
@@ -694,9 +743,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/pAnAdRRklzv6U4EFhQUDNNXISgoS6asZCs2u0QnS.webp",
     "rubric": "monde",
     "date": "2026-12-26T11:30:00.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "f05e4c466008",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://armenpress.am/hy/article/1269368": {
     "attempts": 1,
@@ -708,9 +757,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/CvYBWf3GKpWgDmBHpAe06i6jR5VJgGkgxfKyBXKG.webp",
     "rubric": "monde",
     "date": "2026-12-26T11:40:00.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "e947b1756e55",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://armenpress.am/hy/article/1269369": {
     "attempts": 1,
@@ -722,9 +771,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/Ef64jws5u4MErZ0JsngERXRJsIx1euZq7WuEoUbA.webp",
     "rubric": "armenie",
     "date": "2026-12-26T11:50:00.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "06c3bd195e2b",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://armenpress.am/hy/article/1269370": {
     "attempts": 1,
@@ -736,12 +785,12 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/AIPrxijWv0u1VsP0OL0qTQDYQaPc0IzPJn72x39f.webp",
     "rubric": "monde",
     "date": "2026-12-26T12:04:00.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "af50c7f6cb96",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://armenpress.am/hy/article/1269372": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269372",
     "lang": "hy",
@@ -750,9 +799,53 @@
     "image": "https://armenpress.am/storage/images/articles/2026/10/02/stGrXFQCN9oS3EIZl4XWyzwyTfsjjX5oApHkSdTX.webp",
     "rubric": "monde",
     "date": "2026-12-26T12:23:00.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "54e6f39e9138",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://armenpress.am/hy/article/1269373": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269373",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Պենտագոնը նախատեսում է ԱՄՆ զինված ուժերը համալրել բարձր հզորության լազերային համակարգերով",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/FEbPWh4IESMt4xehUh8rQvuELdC9dt5Wox2pZMCd.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T12:51:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "54a3e3218164",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://armenpress.am/hy/article/1269374": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269374",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Բեռլինի ֆուտբոլային մարզադաշտում շուրջ 30 հազար մարդ մոմերի լույսի ներքո սուրբծննդյան երգեր է կատարել",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/5Ujvv0Fmfn6GkGhHEzuajhG9XfIMEG8CwQrjiO8N.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T13:10:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "2c38059ba45f",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://armenpress.am/hy/article/1269375": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Կատարի, Թուրքիայի և Եգիպտոսի ընկերությունները կմասնակցեն Սիրիայի վերականգնման 10-ամյա ծրագրին. Դեկտեմբերի 26-ին հաղորդում է The National պարբերականը, որովհետև Սիրիայի Damascus Gateway ծրագիրը կկազմակերպվի 26 մլրդ դոլարի արժեքի ծրագիրը, որի իրականացումը նախատեսված է 10 տարին։ Կմասնակցեն Assets Group, Hassan Allam Holding և FTG Development ընկերությունները, որոնք կվերականգնեն փլատակների մաքրմանը, բնակելի և առևտրային օբյեկտներ, ինչպես նաև դպրոցներ, հիվանդանոցներ և մզկիթներ։"
+    },
+    "url": "https://armenpress.am/hy/article/1269375",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Կատարի, Թուրքիայի և Եգիպտոսի ընկերությունները կմասնակցեն Սիրիայի վերականգնման 10-ամյա ծրագրին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/dUGVeGdhGtNmt0IG7OEy8BQMJYuUalJwGINCCFTa.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T13:22:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "63fe25d5e109",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://armenpress.am/ru/article/1269344": {
     "attempts": 1,
@@ -1014,6 +1107,22 @@
     "hash": "e428cf342cce",
     "lastCallAt": "2026-12-26T11:30:22.807Z"
   },
+  "https://armenpress.am/ru/article/1269364": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "К 25 декабря 2026 года в школах Гегаркуникской области работали 2849 учителей, из которых 707 прошли добровольную аттестацию. В 2026 году количество аттестованных педагогов увеличилось на 197 человек (на 45%) по сравнению с 2025 годом. В рамках обязательной периодической аттестации 528 учителей прошли профессиональную подготовку за счет выделенных 9 548 500 драмов."
+    },
+    "url": "https://armenpress.am/ru/article/1269364",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "В 2026 году число учителей, прошедших добровольную аттестацию в Гегаркуникской области, увеличилось на 197 человек",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/4RBGifjEOWyroNqT94mA8Vm7NmT6mrZ6xuMdOBpt.webp",
+    "rubric": "armenie",
+    "date": "2026-12-26T13:04:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "d8dade47506d",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
   "https://armenpress.am/ru/article/1269365": {
     "attempts": 1,
     "resumes": {
@@ -1077,6 +1186,70 @@
     "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "f871c402a76e",
     "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
+  "https://armenpress.am/ru/article/1269369": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Заместитель министра высокотехнологичной промышленности и искусственного интеллекта РА Татев Асланян приняла команду Гюмрийской лаборатории развития, победившую на открытом чемпионате Европы Всемирной олимпиады роботов (World Robot Olympiad-WRO) в Загребе. Команда заняла первое место в старшей возрастной группе в категории «Будущие новаторы», представив проект системы SCANEMA, объединяющей робототехнику и искусственный интеллект для автоматизированного сканирования книг и преобразования их содержимого в аудиоматериалы и видеоролики. Встреча посвящена поддержке талантов из региональных технологических центров и обсуждению перспектив развития проекта."
+    },
+    "url": "https://armenpress.am/ru/article/1269369",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Заместитель министра ВТПИИ РА принял команду-победительницу открытого турнира World Robot Olympiad-WRO",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/Ef64jws5u4MErZ0JsngERXRJsIx1euZq7WuEoUbA.webp",
+    "rubric": "armenie",
+    "date": "2026-12-26T12:39:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "8f50a4d9e6b0",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://armenpress.am/ru/article/1269370": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "На горнолыжном курорте Улудаг в турецкой провинции Бурса завершилась спасательная операция: 64 человека, застрявшие на высоте нескольких метров над землей из-за поломки канатной дороги, были эвакуированы. Всех людей удалось благополучно спасти в ходе операции, которая длилась три часа. Спасатели эвакуировали отдыхающих с помощью лестниц и веревок; после оказания первой помощи их доставили к отелю на снегоходах и гусеничных транспортных средствах."
+    },
+    "url": "https://armenpress.am/ru/article/1269370",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Спасены все 64 отдыхающих в Турции, оказавшиеся в ловушке в воздухе из-за неисправности канатной дороги",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/AIPrxijWv0u1VsP0OL0qTQDYQaPc0IzPJn72x39f.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T12:45:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "011dba1f3fa3",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://armenpress.am/ru/article/1269372": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В Демократической Республике Конго число жертв вспышки лихорадки Эбола достигло 7021 человека, при этом зарегистрировано 13 946 подтвержденных случаев заражения. По состоянию на 24 декабря показатель летальности составил 50,3%. Всего выздоровели 3937 человек."
+    },
+    "url": "https://armenpress.am/ru/article/1269372",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Число погибших от лихорадки Эбола в Конго превысило 7000 человек",
+    "image": "https://armenpress.am/storage/images/articles/2026/10/02/stGrXFQCN9oS3EIZl4XWyzwyTfsjjX5oApHkSdTX.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T12:49:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "4638d476b38c",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://armenpress.am/ru/article/1269373": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Пентагон планирует оснастить все виды Вооруженных сил США лазерными системами высокой мощности для борьбы с крылатыми ракетами и беспилотниками. По данным пресс-релиза ВМС США, управление программой создания «Объединенной лазерной системы вооружения» возложено на группу военно-морских специалистов в Калифорнии. Первые прототипы мощностью 150 киловатт планируется увеличить до 500 киловатт, а системы будут устанавливаться на наземные машины и корабли в специальных контейнерах."
+    },
+    "url": "https://armenpress.am/ru/article/1269373",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Пентагон планирует оснастить Вооруженные силы США лазерными системами высокой мощности",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/FEbPWh4IESMt4xehUh8rQvuELdC9dt5Wox2pZMCd.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T13:10:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "6edf8119a40b",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://civilnet.am/hy/news/1016225": {
     "attempts": 1,
@@ -2013,7 +2186,7 @@
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
   "https://hy.armradio.am/archives/779235": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779235",
     "lang": "hy",
@@ -2022,9 +2195,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-3990-768x425.jpeg",
     "rubric": "culture",
     "date": "2026-12-26T11:38:43.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "06f1270db583",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://hy.armradio.am/archives/779294": {
     "attempts": 1,
@@ -2196,9 +2369,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2023/08/qnnchakan-shenq-nor-scaled-1-768x429.jpg",
     "rubric": "societe",
     "date": "2026-12-26T11:02:10.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "98d3951ea5e4",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://hy.armradio.am/archives/779442": {
     "attempts": 2,
@@ -2227,9 +2400,23 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/armavir-768x575.jpeg",
     "rubric": "societe",
     "date": "2026-12-26T12:14:27.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "843baf3fca7e",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://hy.armradio.am/archives/779465": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779465",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "ՄԱԿ-ի կենտրոնակայանից ամեն օր զանգ՝ Ախալցխա",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/67572b8f-1368-4ec4-bfa8-28d5f8bee454.jpg",
+    "rubric": "societe",
+    "date": "2026-12-26T13:06:51.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "ddc0f322d75d",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://med.news.am/en/news/43469": {
     "attempts": 1,
@@ -2337,6 +2524,20 @@
     "hash": "73dc8f4f9ad5",
     "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
+  "https://med.news.am/hy/news/43481": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43481",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Կոնգոյում Էբոլայի բռնկման հետևանքով մահացածների թիվը գերազանցել է 7000-ը",
+    "image": "https://med.news.am/static/news/b/2026/08/41714.jpg",
+    "rubric": "societe",
+    "date": "2026-12-26T12:47:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "3858bed4e940",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
   "https://med.news.am/ru/news/43469": {
     "attempts": 1,
     "resumes": {
@@ -2384,6 +2585,22 @@
     "checkedAt": "2026-12-26T10:31:45.339Z",
     "hash": "f1f0901248e5",
     "lastCallAt": "2026-12-26T10:31:45.339Z"
+  },
+  "https://med.news.am/ru/news/43481": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Число жертв вспышки лихорадки Эбола в Демократической Республике Конго превысило 7000 человек. По данным Министерства здравоохранения, к субботе умерло 7021 человек, а подтверждено 13 946 случаев заражения. Вирус Бундибуджо вызывает вспышку, для которой нет одобренной вакцины и специфического лечения."
+    },
+    "url": "https://med.news.am/ru/news/43481",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Число погибших в результаты вспышки Эболы в Конго превысило 7000",
+    "image": "https://med.news.am/static/news/b/2026/08/41714.jpg",
+    "rubric": "societe",
+    "date": "2026-12-26T12:47:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "edb0776308d6",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://news.am/hy/news/1083683": {
     "attempts": 3,
@@ -2859,6 +3076,20 @@
     "hash": "49756fe8829c",
     "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
+  "https://news.am/hy/news/1083749": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083749",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բանգլադեշի նախկին վարչապետ Շեյխ Հասինան ձերբակալության սպառնալիքի ֆոնին երկու օրով հետաձգել է հայրենիք վերադառնալը",
+    "image": "https://news.am/storage/media/26/06/28/dNtghZAwsFLpKB6P.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T12:40:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "5b4a69206392",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
   "https://news.am/hy/news/1083750": {
     "attempts": 1,
     "resumes": {},
@@ -2869,9 +3100,51 @@
     "image": "https://news.am/storage/media/26/12/10/oT6Xk1rKLtb9iERD.webp",
     "rubric": "societe",
     "date": "2026-12-26T10:43:59.000Z",
-    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "1c86d1c807d8",
-    "lastCallAt": "2026-12-26T12:30:12.630Z"
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://news.am/hy/news/1083752": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083752",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Պակիստանը փակել է Al Jazeera-ի գրասենյակն Իսլամաբադում",
+    "image": "https://news.am/storage/media/26/12/26/maPYA3Mu68LU1rkw.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T13:11:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "7f86943d7a26",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://news.am/hy/news/1083761": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083761",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "610 հոգու համար ճաշ, ժամացույցներ ու նվերներ. պետական կառույցների տարեվերջյան գնումները. Սպուտնիկ Արմենիա",
+    "image": "https://news.am/storage/media/26/12/26/dJl074VJrtP75cOL.webp",
+    "rubric": "economie",
+    "date": "2026-12-26T12:34:26.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "41c5c6d09fcc",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://news.am/hy/news/1083766": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083766",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Քաթաիբ Հեզբոլլահը» Իրաքի քաղաքացիներին կոչ է արել հեռու մնալ ԱՄՆ դեսպանատնից և հանել գումարը հաշիվներից",
+    "image": "https://news.am/storage/media/26/05/30/hpRm3B8LhfTMGN3x.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T13:15:19.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "5d4ea04c0aa3",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://news.am/ru/news/1083690": {
     "attempts": 1,
@@ -3272,6 +3545,22 @@
     "hash": "11dc230068a4",
     "lastCallAt": "2026-12-26T09:30:27.268Z"
   },
+  "https://news.am/ru/news/1083749": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Бывший премьер-министр Бангладеш Шейх Хасина отложила возвращение на родину на два дня. Ранее она планировала прилет в субботу, но теперь прибудет в понедельник, 28 декабря, через пограничный переход Бенаполь на границе с Индией. Партия «Авами лиг» призвала сторонников собраться утром в приграничном округе Джашор для обеспечения безопасного возвращения 79-летней Хасины."
+    },
+    "url": "https://news.am/ru/news/1083749",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Экс-премьер Бангладеш Шейх Хасина отложила возвращение на родину на два дня на фоне угрозы ареста",
+    "image": "https://news.am/storage/media/26/06/28/dNtghZAwsFLpKB6P.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T12:40:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "f6fbef477ef2",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
   "https://news.am/ru/news/1083750": {
     "attempts": 1,
     "resumes": {
@@ -3287,6 +3576,54 @@
     "checkedAt": "2026-12-26T11:30:22.807Z",
     "hash": "1a9b5d83bcc3",
     "lastCallAt": "2026-12-26T11:30:22.807Z"
+  },
+  "https://news.am/ru/news/1083752": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Власти Пакистана закрыли бюро телеканала Al Jazeera в Исламабаде из-за разногласий в вопросах освещения нападения на горнодобывающий комплекс Реко-Дик в Белуджистане. Телеканал осудил решение, назвав его посягательством на свободу прессы. Министр информации Аттаулла Тарар объяснил, что телеканал не заменил слова «бойцы» и «сепаратисты» на «террористы», как требовала власть."
+    },
+    "url": "https://news.am/ru/news/1083752",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Пакистан закрыл бюро Al Jazeera в Исламабаде",
+    "image": "https://news.am/storage/media/26/12/26/maPYA3Mu68LU1rkw.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T13:11:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "8e8b258376f3",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://news.am/ru/news/1083761": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Государственные органы Армении в конце года заключили контракты на миллионы драмов на организацию обедов и закупку часов и подарков. По данным Sputnik Армения, 23 закупки на сумму 32 млн 820 тыс. драмов доставили в основном прокуратуре (более половины суммы). Прокуратура закупила обеды на 610 человек у единственного поставщика ООО «Ван Григ 77» за 16,6 млн драмов и еще обед у ООО «Сеганатун» за 663 тыс. драмов. Также госорганы закупили часы у армянского производителя AWI: Следственный комитет за 3,5 млн драмов, Министерство финансов — на 1,1 млн, Служба государственного контроля — на 668 тыс. Общая стоимость 10 контрактов с компанией AWI с октября по декабрь составила 7 млн 185 тыс. драмов."
+    },
+    "url": "https://news.am/ru/news/1083761",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Обед на 610 человек, часы и подарки: закупки госорганов в конце года - Sputnik Армения",
+    "image": "https://news.am/storage/media/26/12/26/dJl074VJrtP75cOL.webp",
+    "rubric": "economie",
+    "date": "2026-12-26T12:34:26.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "1b427560866b",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://news.am/ru/news/1083766": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Иракская вооруженная группировка «Катаиб Хезболла» призвала граждан держаться подальше от посольства США в Багдаде. Группировка потребовала вкладчиков банка Al-Janoub вывести свои средства в течение трех дней, предупредив, что после истечения срока сделать это будет невозможно. Также «Катаиб Хезболла» потребовала сотрудников компаний, связанных с иракским бизнесменом Али аль-Заиди, покинуть свои рабочие места в тот же трехдневный срок."
+    },
+    "url": "https://news.am/ru/news/1083766",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Катаиб Хезболла» призвала граждан Ирака держаться подальше от посольства США и снять деньги со счетов",
+    "image": "https://news.am/storage/media/26/05/30/hpRm3B8LhfTMGN3x.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T13:15:19.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "a02089ca12f1",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://soyarmenio.com/10-paises-proximas-potencias-geopoliticas-2026/": {
     "attempts": 1,
@@ -3320,6 +3657,38 @@
     "hash": "a42bf2024b93",
     "lastCallAt": "2026-12-26T11:30:22.807Z"
   },
+  "https://soyarmenio.com/armenia-georgia-alinean-proyectos-transporte-aduana/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Armenia y Georgia realizaron una visita oficial el 25 de diciembre de 2024 para consolidar su asociación estratégica. El ministro de Asuntos Exteriores armenio, Ararat Mirzoyan, y la contraparte georgiana, Maka Bojorishvili, acordaron modernizar los puestos fronterizos y simplificar los procedimientos aduaneros para facilitar el tránsito comercial. Se destacaron avances en el proyecto TRIPP y el crecimiento de la inversión mutua y el turismo, con cerca de 400.000 turistas georgianos visitando Armenia en 2026."
+    },
+    "url": "https://soyarmenio.com/armenia-georgia-alinean-proyectos-transporte-aduana/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Armenia y Georgia buscan alinear sus proyectos de transporte y aduanas en plena reconfiguración del Cáucaso Meridional",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-georgia-aduana-767x430.jpg",
+    "rubric": "economie",
+    "date": "2026-12-26T12:30:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "bf707bbbc75c",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://soyarmenio.com/armenia-principal-socio-comercial-georgia-bojorishvili/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Maka Bojorishvili, ministra de Asuntos Exteriores de Georgia, afirmó el 25 de diciembre en Tiflis que Armenia es el principal socio comercial de Georgia y subrayó el papel estratégico de las redes de transporte y logística para el desarrollo del Cáucaso Meridional. Las declaraciones ocurrieron durante una rueda de prensa conjunta tras su encuentro con el canciller armenio Ararat Mirzoyan. Bojorishvili destacó la amistad centenaria, la historia común y la cercanía entre ambos pueblos como base para la asociación estratégica bilateral, y resaltó el crecimiento de los vínculos comerciales y sectoriales en transporte, energía, turismo, cultura y educación."
+    },
+    "url": "https://soyarmenio.com/armenia-principal-socio-comercial-georgia-bojorishvili/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Maka Bojorishvili destaca que Armenia es el principal socio comercial de Georgia y prioriza los lazos logísticos",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/bojorishvili-tripp-georgia-768x512.jpg",
+    "rubric": "economie",
+    "date": "2026-12-26T13:27:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "9d7d189524a9",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
   "https://soyarmenio.com/azerbaiyan-vigilara-rio-voghji-reclamos-mineria-armenia/": {
     "attempts": 1,
     "resumes": {
@@ -3335,6 +3704,38 @@
     "checkedAt": "2026-12-26T09:30:27.268Z",
     "hash": "b44387131179",
     "lastCallAt": "2026-12-26T09:30:27.268Z"
+  },
+  "https://soyarmenio.com/congresistas-trump-restablecer-seccion-907-azerbaiyan/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Un grupo de 72 congresistas de EE. UU., entre ellos Chuck Schumer y Nancy Pelosi, instó al presidente Donald Trump a restablecer la Sección 907 contra Azerbaiyán. Los legisladores argumentan que la reciente decisión de Trump debilita la supervisión del Congreso y cuestionan que EE. UU. otorgue beneficios a Bakú pese a la ocupación de territorios armenios y la retención de prisioneros. La iniciativa busca condicionar la ayuda estadounidense a la liberación de detenidos, el repliegue de tropas azerbaiyanas y la firma de un tratado de paz definitivo."
+    },
+    "url": "https://soyarmenio.com/congresistas-trump-restablecer-seccion-907-azerbaiyan/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Legisladores de Estados Unidos instan a Donald Trump a restablecer la Sección 907 contra Azerbaiyán",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/aliyev-trump-768x572.jpg",
+    "rubric": "monde",
+    "date": "2026-12-26T12:00:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "7cda4eecb713",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://soyarmenio.com/mirzoyan-cooperacion-rusia-central-nuclear-armenia/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El ministro de Asuntos Exteriores y Comercio Internacional de Armenia, Ararat Mirzoyan, afirmó que no existen obstáculos políticos para cooperar con Rusia y otros socios en la construcción de una nueva central nuclear. Declaró que el país ya tiene experiencia consolidada con la Federación Rusa y puede continuar esa colaboración, al tiempo que involucrar a otros socios internacionales. Mirzoyan aclaró que el proyecto aún no tiene un acuerdo final firmado ni público y que las partes se encuentran en plena fase de negociación."
+    },
+    "url": "https://soyarmenio.com/mirzoyan-cooperacion-rusia-central-nuclear-armenia/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Mirzoyan afirma que no existen obstáculos políticos para cooperar con Rusia y otros socios en una nueva central nuclear",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/central-nuclear-armenia-767x429.jpg",
+    "rubric": "politique",
+    "date": "2026-12-26T13:00:00.000Z",
+    "checkedAt": "2026-12-26T13:30:15.632Z",
+    "hash": "a46a7895f8de",
+    "lastCallAt": "2026-12-26T13:30:15.632Z"
   },
   "https://soyarmenio.com/situacion-iran-retrasa-paso-fronterizo-meghri-armenia/": {
     "attempts": 1,
