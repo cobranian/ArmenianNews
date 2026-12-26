@@ -17,6 +17,24 @@
     "hash": "3add823b7895",
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
+  "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-26/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le 26 décembre 1993, un Antonov An-26B de Kuban Airlines s'est écrasé à l'atterrissage à l'aéroport international Shirak de Gyumri, tuant 35 personnes. C'était la pire catastrophe aérienne en Arménie depuis 1991. L'avion transportait du fret et 31 passagers, dont l'équipage a tenté un atterrissage malgré une visibilité réduite à 300 mètres, inférieure aux minimums requis.",
+      "de": "Am 26. Dezember 1993 stürzte ein Antonov An-26B der Kuban Airlines Airlines bei der Landung am internationalen Flughafen Shirak in Gyumri ab und forderte 35 Todesopfer. Es war der schlimmste Flugzeugabsturz in Armenien seit 1991. Die Maschine transportierte Fracht und 31 Passagiere. Die Piloten führten trotz reduzierter Sicht von 300 Metern einen Anflug durch, obwohl dies unter den für die An-26 erforderlichen Minima lag.",
+      "it": "Il 26 dicembre 1993, un Antonov An-26B della Kuban Airlines si è schiantato all'atterraggio all'aeroporto internazionale Shirak di Gyumri, causando 35 vittime. È stato il peggior disastro aereo in Armenia dal 1991. L'aereo trasportava 31 passeggeri e del carico. I piloti hanno iniziato la discesa nonostante la visibilità fosse scesa a 300 metri, inferiore ai minimi richiesti per l'aeroporto."
+    },
+    "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-26/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Ce jour dans l’histoire — Catastrophe aérienne du vol Kuban Airlines 5719 à Gyumri",
+    "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/vol-kuban-airlines-5719-gyumri.jpg",
+    "rubric": "societe",
+    "date": "2026-12-26T08:30:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "ebb550612774",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
+  },
   "https://armenieinfo.tv/explication-quelle-est-loffre-de-pachinian-pour-convaincre-lopposition/": {
     "attempts": 1,
     "resumes": {
@@ -179,8 +197,26 @@
     "hash": "8e4c3601dd35",
     "lastCallAt": "2026-12-26T08:34:11.589Z"
   },
-  "https://armenpress.am/hy/article/1269344": {
+  "https://armenpress.am/en/article/1269352": {
     "attempts": 1,
+    "resumes": {
+      "en": "Iranian Foreign Minister Abbas Araghchi told TASS that there are currently no serious ceasefire negotiations between Iran and the United States. He stated that after the US midterm elections, Washington has not made serious moves toward talks. Araghchi also noted that Iran views the return to economic pressure and sanctions as a sign of US desperation due to military actions.",
+      "de": "Iranischer Außenminister Abbas Araghchi sagte der Nachrichtenagentur TASS, dass es derzeit keine ernsthaften Verhandlungen zwischen Iran und den USA über einen Waffenstillstand gibt. Er erklärte, dass nach den Zwischenwahlen in den USA keine ernsthaften Schritte von Washington zu beobachten seien. Araghchi fügte hinzu, dass Iran den Rückgriff auf wirtschaftliche Druckmittel und Sanktionen als Zeichen von US-Desperation im Licht militärischer Aktionen wertet.",
+      "it": "Il ministro degli Esteri iraniano Abbas Araghchi ha detto all'agenzia di stampa TASS che non sono in corso negoziati seri su un cessate il fuoco tra Iran e Stati Uniti. Ha affermato che, dopo le elezioni di medio termine negli USA, Washington non ha compiuto mosse serie verso i colloqui. Araghchi ha anche osservato che il ritorno a pressioni economiche e sanzioni da parte degli Stati Uniti è visto da Teheran come segno di disperazione di fronte a azioni militari."
+    },
+    "url": "https://armenpress.am/en/article/1269352",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "No serious US-Iran ceasefire talks currently under way — top diplomat",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/c0u9qczyDsJlB4YpHY8ZvmB5urIFxMVGC1SEzSTL.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T08:38:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "cd617972c2f4",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
+  },
+  "https://armenpress.am/hy/article/1269344": {
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269344",
     "lang": "hy",
@@ -189,9 +225,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/V9dL8nYI4rV4L4rjrETmL9g6lpZpkuVnOVA8gck7.webp",
     "rubric": "economie",
     "date": "2026-12-26T06:42:50.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "e357e1da0736",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://armenpress.am/hy/article/1269345": {
     "attempts": 2,
@@ -211,7 +247,7 @@
     "geminiAt": "2026-12-26T07:33:55.609Z"
   },
   "https://armenpress.am/hy/article/1269346": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269346",
     "lang": "hy",
@@ -220,9 +256,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/3WjR5gFVsVd8eX5N2CciuXSn3EoKE6tW1AIcGw7J.webp",
     "rubric": "armenie",
     "date": "2026-12-26T07:02:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "8a92e4e6d255",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://armenpress.am/hy/article/1269347": {
     "attempts": 1,
@@ -241,7 +277,7 @@
     "lastCallAt": "2026-12-26T07:33:55.609Z"
   },
   "https://armenpress.am/hy/article/1269348": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269348",
     "lang": "hy",
@@ -250,12 +286,12 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/cx4iunAmPPAsu5G5nCbdfuWCXJYfcQ8DRA4N1uDw.webp",
     "rubric": "armenie",
     "date": "2026-12-26T07:32:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "eb5cd90683fb",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://armenpress.am/hy/article/1269349": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269349",
     "lang": "hy",
@@ -264,12 +300,12 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/juPZXNr2jRWvfrjyBnY70jxmdQquH3O8mo7Bhsb2.webp",
     "rubric": "armenie",
     "date": "2026-12-26T07:42:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "ed2f0d7d2789",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://armenpress.am/hy/article/1269350": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269350",
     "lang": "hy",
@@ -278,9 +314,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/mwVJThs7ZGfkpr1q6ceZqVOrAXMouHXyCryEuxzc.webp",
     "rubric": "monde",
     "date": "2026-12-26T07:55:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "e44823909a9f",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://armenpress.am/hy/article/1269351": {
     "attempts": 2,
@@ -316,6 +352,23 @@
     "lastCallAt": "2026-12-26T08:34:11.589Z",
     "geminiAt": "2026-12-26T08:34:11.589Z"
   },
+  "https://armenpress.am/hy/article/1269353": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Մալդիվների իսլամական հարցերի նախարարությունը ներքին քննություն է սկսել երկրում Սուրբ Ծնունդը տոնելն արգելող շրջաբերականի հրապարակման հանգամանքները պարզելու համար: Գերատեսչությունը դեկտեմբերի 26-ին հայտարարել է, որ դեկտեմբերի 21-ի փաստաթուղթը հրապարակվել է նախարարի փոփոխության ժամանակահատվածում՝ առանց հաստատման պարտադիր ընթացակարգերի և խորհրդակցությունների: Այդ շրջաբերականով հանձնարարվել էր կանխել տոնակատարությունները բոլոր կղզիներում, այդ թվում՝ արգելել տոնածառերի տեղադրումն ու այլ կրոնների խորհրդանիշների ցուցադրումը:"
+    },
+    "url": "https://armenpress.am/hy/article/1269353",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Մալդիվներում Սուրբ Ծնունդը տոնելու արգելքի առնչությամբ ներքին քննություն է սկսվել",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/Z81B7jAkRKquyEEVG7pf81pybeUIVebgZrGj9UQo.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T08:35:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "f11ac165660f",
+    "lastCallAt": "2026-12-26T08:57:30.483Z",
+    "geminiAt": "2026-12-26T08:57:30.483Z"
+  },
   "https://armenpress.am/ru/article/1269344": {
     "attempts": 1,
     "resumes": {
@@ -350,8 +403,10 @@
     "geminiAt": "2026-12-26T07:33:55.609Z"
   },
   "https://armenpress.am/ru/article/1269347": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "С 1 января 2027 года всем лицам, зарегистрированным в Государственном реестре населения, будет автоматически присвоен номер для получения государственных услуг (PSN). Граждане, ранее отказавшиеся от получения номера, могут продолжать пользоваться электронными услугами без дополнительных заявлений. Если потребуется информация о номере, ее можно получить в территориальном подразделении Службы по вопросам миграции и гражданства."
+    },
     "url": "https://armenpress.am/ru/article/1269347",
     "lang": "ru",
     "source": "armenpress",
@@ -359,9 +414,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/FYOKKpoqwFpjpDYRE2m2c1X97pZnA63R1saMUaQW.webp",
     "rubric": "armenie",
     "date": "2026-12-26T07:31:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "b35f81e44371",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://armenpress.am/ru/article/1269348": {
     "attempts": 1,
@@ -412,6 +467,38 @@
     "hash": "76c09a8587fd",
     "lastCallAt": "2026-12-26T08:34:11.589Z",
     "geminiAt": "2026-12-26T08:34:11.589Z"
+  },
+  "https://armenpress.am/ru/article/1269352": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Иран не ведет серьезных переговоров с США о прекращении огня, при этом Вашингтон не предпринимает значимых шагов после промежуточных выборов в Конгресс. Министр иностранных дел Аббас Арагчи заявил, что США столкнулись с неудачами в военных операциях и возвращаются к политике экономического давления и санкций. Арагчи выразил уверенность, что политика санкций не принесет результата за 47 лет практики."
+    },
+    "url": "https://armenpress.am/ru/article/1269352",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Между Ираном и США не ведется никаких серьезных переговоров о прекращении огня. Арагчи",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/c0u9qczyDsJlB4YpHY8ZvmB5urIFxMVGC1SEzSTL.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T08:36:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "245b05a7b960",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
+  },
+  "https://armenpress.am/ru/article/1269353": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Минство по делам ислама Мальдив начало внутреннее расследование в связи с публикацией циркуляра, запрещающего празднование Рождества. Согласно сообщению The Times of India, циркуляр был издан 21 декабря в период смены министра, минуя обязательные процедуры утверждения и консультации между ведомствами. В документе распорядилось запретить рождественские праздники на всех островах, включая курорты, а также установку елок, ношение костюмов Санта-Клауса и демонстрацию инородной символики."
+    },
+    "url": "https://armenpress.am/ru/article/1269353",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "По факту запрета на празднование Рождества на Мальдивах начато внутреннее расследование",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/Z81B7jAkRKquyEEVG7pf81pybeUIVebgZrGj9UQo.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T08:48:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "c5f88ba601f5",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://civilnet.am/hy/news/1016225": {
     "attempts": 1,
@@ -1348,7 +1435,7 @@
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
   "https://hy.armradio.am/archives/779392": {
-    "attempts": 3,
+    "attempts": 4,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779392",
     "lang": "hy",
@@ -1357,7 +1444,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6783-768x579.jpeg",
     "rubric": "politique",
     "date": "2026-12-26T04:56:00.000Z",
-    "checkedAt": "2026-12-26T07:33:55.609Z"
+    "checkedAt": "2026-12-26T08:57:30.483Z"
   },
   "https://hy.armradio.am/archives/779400": {
     "attempts": 0,
@@ -1369,12 +1456,12 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6784-768x512.webp",
     "rubric": "societe",
     "date": "2026-12-26T05:31:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "4bc5d9bfa0b4",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://hy.armradio.am/archives/779404": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779404",
     "lang": "hy",
@@ -1383,12 +1470,12 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2023/01/yerevan-exanak-768x482.png",
     "rubric": "societe",
     "date": "2026-12-26T06:03:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "9c013fb03797",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://hy.armradio.am/archives/779408": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779408",
     "lang": "hy",
@@ -1397,9 +1484,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6785-768x576.jpeg",
     "rubric": "monde",
     "date": "2026-12-26T06:37:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "48dcf5265177",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://med.news.am/en/news/43469": {
     "attempts": 1,
@@ -1432,6 +1519,36 @@
     "checkedAt": "2026-12-26T06:31:43.905Z",
     "hash": "467188f780eb",
     "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://med.news.am/hy/news/43469": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43469",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ռոբոտացված երրորդ բութ մատը մարդկանց թույլ է տվել շոշափելով տարբերել մակերեսները նույնիսկ անջատված վիճակում",
+    "image": "https://med.news.am/storage/media/26/12/25/lATBbrckNexHbslH.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T04:15:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "293e0d597c9f",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
+  },
+  "https://med.news.am/hy/news/43479": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ամանորա բժշկական կենտրոնում «Շենգավիթ»-ում 13 տարվա ընթացքում շարունակվում է «Փոքրիկ սանտաները» ավանդույթը։ Նորածին փոքրիկները մայրիկների գիրկն ուղեկցում են Ձմեռ պապիկի կերպարով։ Այս տարի ավանդույթը առանձին նշանակություն ունի, քանի որ ուղեկցում են այն երեխաներ, որոնք տարիներ առաջ ծնվել են «Շենգավիթ»-ում և իրենց առաջին Ամանորը դիմավորել են Ձմեռ պապիկի հետ։ Մայրիկների հուզմունքը և անմիջական ժպիտները հիշեցնում են, որ իրական հրաշքները ծնվում են սիրուց ու հոգատարությունից։"
+    },
+    "url": "https://med.news.am/hy/news/43479",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ամանորյա հրաշք «Շենգավիթ» ԲԿ-ում․ «Մի բուռ երջանկություն»՝ Ձմեռ Պապի հագուստով",
+    "image": "https://img.youtube.com/vi/RUi2UiBVLaw/maxresdefault.jpg",
+    "rubric": "societe",
+    "date": "2026-12-26T08:41:56.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "73dc8f4f9ad5",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://med.news.am/ru/news/43469": {
     "attempts": 1,
@@ -1542,7 +1659,7 @@
     "lastCallAt": "2026-12-26T07:33:55.609Z"
   },
   "https://news.am/hy/news/1083690": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083690",
     "lang": "hy",
@@ -1551,9 +1668,9 @@
     "image": "https://news.am/storage/media/26/12/26/bLhRCF7ljPazasis.webp",
     "rubric": "politique",
     "date": "2026-12-26T04:28:00.000Z",
-    "checkedAt": "2026-12-26T07:33:55.609Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "b8482d373949",
-    "lastCallAt": "2026-12-26T07:33:55.609Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083691": {
     "attempts": 2,
@@ -1632,9 +1749,9 @@
     "image": "https://images.unsplash.com/photo-1638517747460-4d9e114ab3e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw1fHwlRDAlQjElRDElODAlRDAlQjglRDAlQkIlRDAlQkIlRDAlQjglRDAlQjAlRDAlQkQlRDElODJ8ZW58MHx8fHwxNzk4MjYwODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "rubric": "economie",
     "date": "2026-12-26T05:18:00.000Z",
-    "checkedAt": "2026-12-26T07:33:55.609Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "7287ee2a2da2",
-    "lastCallAt": "2026-12-26T07:33:55.609Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083701": {
     "attempts": 1,
@@ -1646,9 +1763,9 @@
     "image": "https://news.am/storage/media/26/12/26/9zoiGbdP2iEYAPDD.webp",
     "rubric": "societe",
     "date": "2026-12-26T05:48:00.000Z",
-    "checkedAt": "2026-12-26T07:33:55.609Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "7574f9499e20",
-    "lastCallAt": "2026-12-26T07:33:55.609Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083702": {
     "attempts": 1,
@@ -1660,12 +1777,12 @@
     "image": "https://news.am/storage/media/26/12/26/dTmxneA0dkv2xgOv.webp",
     "rubric": "politique",
     "date": "2026-12-26T06:04:00.000Z",
-    "checkedAt": "2026-12-26T07:33:55.609Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "63ffd3a4a9c8",
-    "lastCallAt": "2026-12-26T07:33:55.609Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083705": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083705",
     "lang": "hy",
@@ -1674,12 +1791,12 @@
     "image": "https://images.unsplash.com/photo-1718157584151-df31653e1cd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw2fHxjb2luYmFzZXxlbnwwfHx8fDE3OTgyNjMxMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "rubric": "societe",
     "date": "2026-12-26T06:19:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "697e5fd691d3",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083706": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083706",
     "lang": "hy",
@@ -1688,9 +1805,9 @@
     "image": "https://news.am/storage/media/26/12/26/uyMmRiY5pwbntLZT.webp",
     "rubric": "societe",
     "date": "2026-12-26T06:34:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "dd9f2e88701d",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083707": {
     "attempts": 2,
@@ -1727,7 +1844,7 @@
     "geminiAt": "2026-12-26T07:33:55.609Z"
   },
   "https://news.am/hy/news/1083709": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/hy/news/1083709",
     "lang": "hy",
@@ -1736,12 +1853,12 @@
     "image": "https://news.am/storage/media/26/12/26/Qx8SrHT1mPZpywyv.jfif",
     "rubric": "politique",
     "date": "2026-12-26T07:20:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "d9936f570b59",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083710": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/hy/news/1083710",
     "lang": "hy",
@@ -1750,9 +1867,9 @@
     "image": "https://news.am/storage/media/26/12/17/3pHTxm9TqvTq8LXQ.webp",
     "rubric": "politique",
     "date": "2026-12-26T07:35:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "e6676965769c",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083712": {
     "attempts": 0,
@@ -1764,9 +1881,9 @@
     "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp",
     "rubric": "economie",
     "date": "2026-12-26T07:50:00.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "de730c61a740",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083713": {
     "attempts": 1,
@@ -1778,12 +1895,43 @@
     "image": "https://news.am/storage/media/26/12/26/JEsFUevTtUpSpJYZ.webp",
     "rubric": "societe",
     "date": "2026-12-26T06:10:32.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "1f5657b0f71b",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
+  },
+  "https://news.am/hy/news/1083716": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083716",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ֆինլանդիայում կասկածում են, որ ռուսական ռազմական ինքնաթիռը խախտել է երկրի օդային տարածքը",
+    "image": "https://news.am/storage/media/26/08/08/YdsQauEkUKrIgP6l.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T08:21:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "ebd7c467c9fc",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
+  },
+  "https://news.am/hy/news/1083719": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Սերբիայի նախագահական ընտրությունների առաջատար թեկնածու Ռադոմիր Սաիչիչը հայտարարել է, որ Բարիչի «Prva Iskra» գործարանում տեղի ունեցած պայթյունների համար Ռուսաստանին մեղադրելը վաղաժամ է, քանի որ դեպքի պատճառները դեռ պարզված չեն: Դեկտեմբերի 12-ին տեղի ունեցած աղետի հետևանքով զոհվել է 20 մարդ, իսկ ավելի քան 1 800-ը վիրավորվել են: Սաիչիչի այս հայտարարությունը հաջորդել է The New York Times-ի հրապարակմանը, որի համաձայն՝ ԱՄՆ-ի և դաշնակիցների հետախուզությունը միջադեպի համար մեղադրում է Ռուսաստանի ԳՌՈւ-ին, ինչը Մոսկվան հերքում է: Թեկնածուն կոչ է արել սպասել պաշտոնական հետաքննության ավարտին:"
+    },
+    "url": "https://news.am/hy/news/1083719",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սերբիայի նախագահական ընտրությունների ֆավորիտը կոչ է արել չշտապել Ռուսաստանին մեղադրել գործարանում տեղի ունեցած պայթյունի մեջ",
+    "image": "https://news.am/storage/media/26/12/26/DYTvrTpgYTk7qr00.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T08:36:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "c8195db238b6",
+    "lastCallAt": "2026-12-26T08:57:30.483Z",
+    "geminiAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083721": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083721",
     "lang": "hy",
@@ -1792,7 +1940,24 @@
     "image": "https://news.am/storage/media/26/11/10/4bsn8yRbFqbF3JuO.webp",
     "rubric": "societe",
     "date": "2026-12-26T06:59:39.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z"
+    "checkedAt": "2026-12-26T08:57:30.483Z"
+  },
+  "https://news.am/hy/news/1083734": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբերի 26-ի առավոտյան Երևանի Կարպ Խաչվանքյան փողոցի տներից մեկից վնասվածքներով բժշկական կենտրոն են տեղափոխվել ամուսիններ։ Պարզվել է, որ անձնական հարցերի շուրջ ծագած վիճաբանության ընթացքում սուր կտրող-ծակող առարկայով նրանց վնասվածքներ է պատճառել տղամարդու որդին։ Ոստիկանները հայտնաբերել և ձերբակալել են նրան։ Բժշկական կենտրոն տեղափոխված ամուսինների կյանքին վտանգ չի սպառնում, կատարվում է նախաքննություն։"
+    },
+    "url": "https://news.am/hy/news/1083734",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բժիշկ ամուսիններին վնասվածքներ է պատճառել որդին․ վերջինս ձերբակալվել է",
+    "image": "https://news.am/storage/media/26/12/11/7vNc0cEsKMvtS6wf.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T08:47:24.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "0f5a69a4195f",
+    "lastCallAt": "2026-12-26T08:57:30.483Z",
+    "geminiAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/ru/news/1083690": {
     "attempts": 1,
@@ -2053,8 +2218,24 @@
     "lastCallAt": "2026-12-26T08:34:11.589Z",
     "geminiAt": "2026-12-26T08:34:11.589Z"
   },
+  "https://news.am/ru/news/1083719": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Фаворит президентских выборов в Сербии, профессор химии Радомир Саичич, призвал не спешить обвинять Россию во взрыве на заводе Prva Iskra. По его словам, причины катастрофы, в результате которой погибли 20 человек и пострадали тысячи, еще не установлены. Саичич подчеркнул, что преждевременные обвинения нанесут ущерб отношениям стран, и призвал дождаться результатов расследования."
+    },
+    "url": "https://news.am/ru/news/1083719",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Фаворит президентских выборов в Сербии призвал не спешить обвинять Россию во взрыве на заводе",
+    "image": "https://news.am/storage/media/26/12/26/DYTvrTpgYTk7qr00.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T08:36:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "f69a95ed03bd",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
+  },
   "https://news.am/ru/news/1083721": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/ru/news/1083721",
     "lang": "ru",
@@ -2063,7 +2244,23 @@
     "image": "https://news.am/storage/media/26/11/10/4bsn8yRbFqbF3JuO.webp",
     "rubric": "societe",
     "date": "2026-12-26T06:59:39.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z"
+    "checkedAt": "2026-12-26T08:57:30.483Z"
+  },
+  "https://news.am/ru/news/1083734": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Супругов-врачей в Ереване ножом ранил их собственный сын. 26 декабря в 07:50 поступило сообщение в МВД о доставке двух человек с травмами из дома на улице Карпа Хачванкяна. В ходе ссоры на личной почве мужчина ранил сына острым предметом, сотрудники полиции задержали его. Жизни супругов ничего не угрожает."
+    },
+    "url": "https://news.am/ru/news/1083734",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Супругов-врачей ранил их собственный сын: он задержан",
+    "image": "https://news.am/storage/media/26/12/11/7vNc0cEsKMvtS6wf.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T08:47:24.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "a67532960ac2",
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://sport.news.am/arm/news/171138/": {
     "attempts": 2,
@@ -2081,6 +2278,23 @@
     "hash": "d1252ea45680",
     "lastCallAt": "2026-12-26T05:30:56.759Z",
     "geminiAt": "2026-12-26T05:30:56.759Z"
+  },
+  "https://sport.news.am/arm/news/171139/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Սպորտային մարմնամարզության Հայաստանի հավաքականի գլխավոր մարզիչ Հակոբ Սերոբյանը NEWS.am Sport-ի հետ զրույցում ամփոփել է 2026 թվականի մրցաշրջանի արդյունքները: Անցնող տարում Արթուր Դավթյանը դարձել է աշխարհի կրկնակի չեմպիոն, Համլետ Մանուկյանը նվաճել է աշխարհի չեմպիոնի տիտղոսը, իսկ Արթուր Ավետիսյանը հաղթել է Եվրոպայի առաջնության օղակների վարժությունում: Աշխարհի առաջնությունում հավաքականը 4 մասնակցով կարողացել է նվաճել 4 մեդալ: Գրանցված արդյունքներից հետո թիմը պատրաստվում է 2027 թվականին Երևանում կայանալիք Եվրոպայի առաջնությանը:"
+    },
+    "url": "https://sport.news.am/arm/news/171139/",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հակոբ Սերոբյան․ Շնորհակալ եմ մեր թիմին, որ չեմպիոնական տիտղոսներով եւ ամենաբարձր արդյունքներով ենք ճանապարհում տարին",
+    "image": "https://sport.news.am/static/news/b/2026/12/171139.jpg",
+    "rubric": "sports",
+    "date": "2026-12-26T08:30:00.000Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
+    "hash": "fd4e2331a0bf",
+    "lastCallAt": "2026-12-26T08:57:30.483Z",
+    "geminiAt": "2026-12-26T08:57:30.483Z"
   },
   "https://www.oragark.com/hy/actually-it-was-pashinyan-apologizing-to-eaeu-not-lukashenko-to-armenia-vartan-oskanian/": {
     "attempts": 2,
@@ -2143,9 +2357,9 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/12/08-in-loving-memory-of-y-rouben-gourjian-768x961.png",
     "rubric": "culture",
     "date": "2026-12-26T06:05:04.000Z",
-    "checkedAt": "2026-12-26T07:33:55.609Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "f6249fd4aa9b",
-    "lastCallAt": "2026-12-26T07:33:55.609Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://www.oragark.com/hy/lapd-investigating-fatal-shooting-of-37-year-old-armenian-man/": {
     "attempts": 1,
@@ -2181,7 +2395,7 @@
     "geminiAt": "2026-12-26T06:31:43.905Z"
   },
   "https://www.oragark.com/hy/salam-blocking-beirut-roads-and-burning-trees-will-only-sow-provocation/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.oragark.com/hy/salam-blocking-beirut-roads-and-burning-trees-will-only-sow-provocation/",
     "lang": "hy",
@@ -2190,9 +2404,9 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/12/05-salam-blocking-beirut-roads-and-burning-trees-will-only-sow-provocation-768x448.jpg",
     "rubric": "societe",
     "date": "2026-12-26T06:10:00.000Z",
-    "checkedAt": "2026-12-26T07:33:55.609Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "a03e54f4f029",
-    "lastCallAt": "2026-12-26T07:33:55.609Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://www.oragark.com/hy/the-year-of-artificial-unintelligence-and-uncertainty-hairenik-editorial/": {
     "attempts": 2,
@@ -2238,8 +2452,8 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/03/hrair-balian-767x633-1.jpg",
     "rubric": "politique",
     "date": "2026-12-26T06:12:11.000Z",
-    "checkedAt": "2026-12-26T08:34:11.589Z",
+    "checkedAt": "2026-12-26T08:57:30.483Z",
     "hash": "dde9021dcc25",
-    "lastCallAt": "2026-12-26T08:34:11.589Z"
+    "lastCallAt": "2026-12-26T08:57:30.483Z"
   }
 }
