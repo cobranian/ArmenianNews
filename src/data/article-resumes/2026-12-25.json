@@ -2108,6 +2108,8 @@
     "lastCallAt": "2026-12-25T13:30:05.391Z"
   },
   "https://armenpress.am/hy/article/1269314": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269314",
     "lang": "hy",
     "source": "armenpress",
@@ -2115,10 +2117,13 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/25/75u0p3FYFZlUDDJCnJ974mBY629dZNSIJdmodmpN.webp",
     "rubric": "economie",
     "date": "2026-12-25T13:02:53.000Z",
-    "checkedAt": "2026-12-25T13:30:05.391Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "25ea82bdb0cf",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://armenpress.am/hy/article/1269315": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269315",
     "lang": "hy",
     "source": "armenpress",
@@ -2126,19 +2131,23 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/25/DwqO67dpb3MEw9qZ4VYT3Vby6r9LxRoYynpZ6v3j.webp",
     "rubric": "monde",
     "date": "2026-12-25T13:04:00.000Z",
-    "checkedAt": "2026-12-25T13:30:05.391Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "006cc72faba1",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://armenpress.am/hy/article/1269316": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269316",
     "lang": "hy",
     "source": "armenpress",
     "title": "Հայաստանի ազգային պատկերասրահում բացվել է նոր ձևաչափով և նորացված տեսականիով հուշանվերների խանութը",
     "image": "https://armenpress.am/storage/images/articles/2026/12/25/OTowp1QvxbH8GdUZfbziJHMzvxEcXkMG7BKI3feo.webp",
-    "rubric": "armenie",
+    "rubric": "culture",
     "date": "2026-12-25T13:36:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "b7a94e2294d4",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://armenpress.am/hy/article/1269317": {
     "attempts": 0,
@@ -3058,15 +3067,16 @@
     "checkedAt": "2026-12-25T14:30:31.285Z"
   },
   "https://armenpress.am/ru/article/1269327": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/ru/article/1269327",
     "lang": "ru",
     "source": "armenpress",
     "title": "Жирайр Ананян назначен Чрезвычайным и Полномочным послом Республики Армения в Республике Болгария",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/25/wv4htzFkF7cIYaWpbrmdjWFjmk2Kwelm8J0h201C.webp",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/25/Qxy0dfEpFHp6u4wJZIHWW6dx8iaVdO2flc0YKvJS.webp",
     "rubric": "armenie",
     "date": "2026-12-25T14:30:00.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z"
   },
   "https://armenpress.am/ru/article/1269328": {
     "attempts": 1,
@@ -3085,6 +3095,10 @@
     "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://armenpress.am/ru/article/1269330": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент Грузии Михаил Кавелашвили 25 декабря принял министра иностранных дел Армении Арарата Мирзояна. В ходе встречи обсуждались вопросы стратегического партнерства и углубления сотрудничества в экономических и культурных сферах. Участники также обменялись мнениями о региональных развитиях и важности взаимосвязанности на Южном Кавказе."
+    },
     "url": "https://armenpress.am/ru/article/1269330",
     "lang": "ru",
     "source": "armenpress",
@@ -3092,10 +3106,15 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/25/aO9CKuN9k9tBpMEGXAD825YSWTTmTUsrXkukA9yU.webp",
     "rubric": "armenie",
     "date": "2026-12-25T15:24:00.000Z",
-    "checkedAt": "2026-12-25T16:30:54.693Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "c41584ed8a74",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://armenpress.am/ru/article/1269331": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По состоянию на 25 декабря количество въездов граждан Республики Армения в Армению примерно на 45 тысяч превысило количество выездов из страны. В 2025 году впервые число уехавших и вернувшихся граждан имело положительное сальдо — 8660, а в 2026 году эта цифра составляет уже около 45 тысяч. Премьер-министр Никол Пашинян оценил, что до конца года показатель может измениться, но существенных изменений он не ожидает."
+    },
     "url": "https://armenpress.am/ru/article/1269331",
     "lang": "ru",
     "source": "armenpress",
@@ -3103,8 +3122,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/25/lxsEGJjpTKdvNv8VqqlQmduZzifyxzAccwRcQIbQ.webp",
     "rubric": "armenie",
     "date": "2026-12-25T15:31:00.000Z",
-    "checkedAt": "2026-12-25T16:30:54.693Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "a4478986d713",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://armenpress.am/ru/article/1269332": {
     "attempts": 1,
@@ -3431,6 +3451,8 @@
     "stub": true
   },
   "https://civilnet.am/hy/news/1016222": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://civilnet.am/hy/news/1016222",
     "lang": "hy",
     "source": "civilnet",
@@ -3438,8 +3460,9 @@
     "image": "https://civilnet.am/storage/media/26/12/25/UJWhUJTXxPN5ILyY.webp",
     "rubric": "economie",
     "date": "2026-12-25T13:49:49.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "492e3fa3155a",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://civilnet.am/hy/news/1016226": {
     "attempts": 1,
@@ -3470,6 +3493,10 @@
     "lastCallAt": "2026-12-25T19:30:36.105Z"
   },
   "https://civilnet.am/ru/news/1016223": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В ходе недели Армения назвала срок, к которому ей предстоит выбрать между Евразийским и Европейским союзами. Ереван намерен подать в суд Евразийского экономического союза из-за введенных Россией ограничений на армянские товары. Лукашенко извинился перед Арменией, однако спор с премьер-министром Пашиняном не был закрыт. Также обсуждался вопрос о поездке министра иностранных дел Арарата Мирзояна в Баку."
+    },
     "url": "https://civilnet.am/ru/news/1016223",
     "lang": "ru",
     "source": "civilnet",
@@ -3477,8 +3504,9 @@
     "image": "https://civilnet.am/storage/media/26/12/25/vFT0yPFO00LUUNvd.webp",
     "rubric": "politique",
     "date": "2026-12-25T15:07:31.000Z",
-    "checkedAt": "2026-12-25T15:30:49.073Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "119a44e48ebf",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://en.armradio.am/2026/12/25/armenia-fm-briefs-georgian-counterpart-on-progress-of-tripp-project/": {
     "url": "https://en.armradio.am/2026/12/25/armenia-fm-briefs-georgian-counterpart-on-progress-of-tripp-project/",
@@ -3615,6 +3643,8 @@
     "lastCallAt": "2026-12-25T07:30:08.419Z"
   },
   "https://en.armradio.am/2026/12/25/sos-avetisyan-appointed-head-of-armenias-mission-to-the-european-union/": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://en.armradio.am/2026/12/25/sos-avetisyan-appointed-head-of-armenias-mission-to-the-european-union/",
     "lang": "en",
     "source": "armradio",
@@ -3622,10 +3652,13 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/11/Sos-Avetisyan.jpg",
     "rubric": "politique",
     "date": "2026-12-25T14:36:31.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z"
   },
   "https://en.armradio.am/2026/12/25/viktor-biyagov-appointed-armenias-ambassador-to-the-united-kingdom/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Viktor Biyagov has been appointed Ambassador Extraordinary and Plenipotentiary of Armenia to the United Kingdom of Great Britain and Northern Ireland. The appointment was formalized by a decree signed by Armenian President Vahagn Khachaturyan, based on a recommendation from Prime Minister Nikol Pashinyan."
+    },
     "url": "https://en.armradio.am/2026/12/25/viktor-biyagov-appointed-armenias-ambassador-to-the-united-kingdom/",
     "lang": "en",
     "source": "armradio",
@@ -3633,10 +3666,15 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/12/Viktor-Biyagov-768x449.jpeg",
     "rubric": "politique",
     "date": "2026-12-25T14:32:52.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "205c7c20c4ed",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://en.armradio.am/2026/12/25/zhirayr-ananyan-appointed-armenias-ambassador-to-bulgaria/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Zhirayr Ananyan was appointed Ambassador Extraordinary and Plenipotentiary of Armenia to Bulgaria. The appointment was formalized by a decree signed by Armenian President Vahagn Khachaturyan based on a recommendation from Prime Minister Nikol Pashinyan. Ananyan's residence will be in Sofia, the capital of Bulgaria."
+    },
     "url": "https://en.armradio.am/2026/12/25/zhirayr-ananyan-appointed-armenias-ambassador-to-bulgaria/",
     "lang": "en",
     "source": "armradio",
@@ -3644,8 +3682,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/12/1761375612608-768x422.jpeg",
     "rubric": "politique",
     "date": "2026-12-25T14:31:34.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "6ec5802e875a",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://hy.armradio.am/archives/779152": {
     "attempts": 2,
@@ -3885,6 +3924,8 @@
     "stub": true
   },
   "https://hy.armradio.am/archives/779290": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779290",
     "lang": "hy",
     "source": "armradio",
@@ -3892,10 +3933,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/Screenshot-2026-12-25-162712.png",
     "rubric": "monde",
     "date": "2026-12-25T13:34:35.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "1d3ef43b4406",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://hy.armradio.am/archives/779292": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779292",
     "lang": "hy",
     "source": "armradio",
@@ -3903,10 +3947,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/958519647_1866062191396652_6350227334144672967_n-768x511.jpg",
     "rubric": "economie",
     "date": "2026-12-25T13:53:16.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "e6f70c3fa48a",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://hy.armradio.am/archives/779316": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779316",
     "lang": "hy",
     "source": "armradio",
@@ -3914,8 +3961,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/petgnumner-tender.jpg",
     "rubric": "societe",
     "date": "2026-12-25T15:00:08.000Z",
-    "checkedAt": "2026-12-25T15:30:49.073Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "bc5ed2469dae",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://hy.armradio.am/archives/779318": {
     "attempts": 1,
@@ -3946,6 +3994,8 @@
     "lastCallAt": "2026-12-25T15:30:49.073Z"
   },
   "https://hy.armradio.am/archives/779332": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779332",
     "lang": "hy",
     "source": "armradio",
@@ -3953,8 +4003,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2024/09/sahmanadrutyun-1.jpg",
     "rubric": "politique",
     "date": "2026-12-25T15:07:03.000Z",
-    "checkedAt": "2026-12-25T15:30:49.073Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "10a7975b1825",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://hy.armradio.am/archives/779334": {
     "attempts": 0,
@@ -3971,6 +4022,8 @@
     "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://hy.armradio.am/archives/779336": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779336",
     "lang": "hy",
     "source": "armradio",
@@ -3978,8 +4031,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2025/09/sahman-768x609-1.jpg",
     "rubric": "politique",
     "date": "2026-12-25T14:40:30.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "a16734399db7",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://hy.armradio.am/archives/779340": {
     "attempts": 3,
@@ -4742,6 +4796,8 @@
     "stub": true
   },
   "https://news.am/en/news/1083619": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/en/news/1083619",
     "lang": "en",
     "source": "newsam",
@@ -4749,8 +4805,9 @@
     "image": "https://news.am/storage/media/26/12/25/LdPbrhlA2rOgKlLr.webp",
     "rubric": "politique",
     "date": "2026-12-25T13:28:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "732f6fdaf32a",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://news.am/en/news/1083638": {
     "attempts": 1,
@@ -4769,6 +4826,8 @@
     "lastCallAt": "2026-12-25T15:02:56.838Z"
   },
   "https://news.am/en/news/1083639": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/en/news/1083639",
     "lang": "en",
     "source": "newsam",
@@ -4776,10 +4835,13 @@
     "image": "https://news.am/storage/media/26/12/18/i1PuMXcNulyOuko8.webp",
     "rubric": "politique",
     "date": "2026-12-25T13:39:00.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "d41ffb16bbc0",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://news.am/en/news/1083640": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/en/news/1083640",
     "lang": "en",
     "source": "newsam",
@@ -4787,10 +4849,13 @@
     "image": "https://news.am/storage/media/26/12/25/viNiX1lX3jLeq5qL.webp",
     "rubric": "politique",
     "date": "2026-12-25T13:35:00.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "1aeb788c3b92",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://news.am/en/news/1083641": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/en/news/1083641",
     "lang": "en",
     "source": "newsam",
@@ -4798,10 +4863,15 @@
     "image": "https://news.am/storage/media/26/12/25/c9k6SB184dI2Ojr1.webp",
     "rubric": "politique",
     "date": "2026-12-25T13:38:00.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "b86a02990e52",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://news.am/en/news/1083656": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Over 70 US Congress members, including Representatives Jim Costa and Frank Pallone and Senators Sheldon Whitehouse and Jack Reed, oppose President Trump's decision to lift restrictions on military aid to Azerbaijan. They cite the President's December 1 determination that Azerbaijan ceased aggression against Armenia, which clears the path for aid. The legislators call for immediate enforcement of Section 907 of the FREEDOM Support Act."
+    },
     "url": "https://news.am/en/news/1083656",
     "lang": "en",
     "source": "newsam",
@@ -4809,8 +4879,9 @@
     "image": "https://news.am/storage/media/26/11/24/tPnxXia8sZRETayM.webp",
     "rubric": "politique",
     "date": "2026-12-25T14:30:00.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "03173bb578f9",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://news.am/hy/news/1083373": {
     "attempts": 2,
@@ -5907,6 +5978,8 @@
     "lastCallAt": "2026-12-26T00:32:17.892Z"
   },
   "https://news.am/hy/news/1083643": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/hy/news/1083643",
     "lang": "hy",
     "source": "newsam",
@@ -5914,8 +5987,9 @@
     "image": "https://news.am/storage/media/26/12/25/YC5fIIfBuWUzeZyQ.webp",
     "rubric": "economie",
     "date": "2026-12-25T13:40:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "de8d93bce5a1",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://news.am/hy/news/1083645": {
     "attempts": 1,
@@ -7173,6 +7247,8 @@
     "lastCallAt": "2026-12-26T00:32:17.892Z"
   },
   "https://news.am/ru/news/1083643": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/ru/news/1083643",
     "lang": "ru",
     "source": "newsam",
@@ -7180,8 +7256,9 @@
     "image": "https://news.am/storage/media/26/12/25/YC5fIIfBuWUzeZyQ.webp",
     "rubric": "economie",
     "date": "2026-12-25T13:40:00.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "be22625f2f6e",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://news.am/ru/news/1083645": {
     "attempts": 1,
@@ -7569,6 +7646,8 @@
     "lastCallAt": "2026-12-25T11:30:23.899Z"
   },
   "https://ru.armradio.am/2026/12/25/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb%d0%b8-%d1%83%d0%bf%d1%80%d0%be%d1%89%d0%b5%d0%bd%d0%b8%d0%b5-%d1%82/": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://ru.armradio.am/2026/12/25/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d0%be%d0%b1%d1%81%d1%83%d0%b4%d0%b8%d0%bb%d0%b8-%d1%83%d0%bf%d1%80%d0%be%d1%89%d0%b5%d0%bd%d0%b8%d0%b5-%d1%82/",
     "lang": "ru",
     "source": "armradio",
@@ -7576,8 +7655,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/39hJONKvTUprwygP1xq526SCaABtoK6C3ro1XTi9-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-25T14:19:00.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "d0db1407a94a",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://ru.armradio.am/2026/12/25/%d0%b1%d0%be%d0%bb%d0%b5%d0%b5-400-000-%d1%87%d0%b5%d0%bb%d0%be%d0%b2%d0%b5%d0%ba-%d0%bf%d1%80%d0%be%d0%be%d0%bf%d0%b5%d1%80%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d1%8b-%d0%b2-%d0%b0%d1%80/": {
     "attempts": 1,
@@ -7623,6 +7703,8 @@
     "stub": true
   },
   "https://ru.armradio.am/2026/12/25/%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b0-%d1%81%d0%be%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%bc%d0%b8%d1%80%d0%bd%d0%be%d0%bc%d1%83/": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://ru.armradio.am/2026/12/25/%d0%b3%d1%80%d1%83%d0%b7%d0%b8%d1%8f-%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b0-%d1%81%d0%be%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%bc%d0%b8%d1%80%d0%bd%d0%be%d0%bc%d1%83/",
     "lang": "ru",
     "source": "armradio",
@@ -7630,10 +7712,15 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/dNlzDtGoexvKJ3c9EHsE4vYOvKG0kQIUzZjhRN5w-768x512.jpg",
     "rubric": "politique",
     "date": "2026-12-25T13:34:00.000Z",
-    "checkedAt": "2026-12-25T15:02:56.838Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "b345fdb901bc",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://ru.armradio.am/2026/12/25/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bf%d1%80%d0%be%d0%b2%d1%91%d0%bb-%d0%b2%d1%81%d1%82%d1%80-2/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Премьер‑министр Армении Никол Пашинян встретился с госминистром иностранных дел Японии Ясутакой Накасонэ. Обсуждались вопросы развития армяно‑японских отношений и перспектив сотрудничества в сферах торговли, сельского хозяйства и технологий. Участники выразили уверенность в дальнейшем укреплении связей между странами."
+    },
     "url": "https://ru.armradio.am/2026/12/25/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%bf%d1%80%d0%be%d0%b2%d1%91%d0%bb-%d0%b2%d1%81%d1%82%d1%80-2/",
     "lang": "ru",
     "source": "armradio",
@@ -7641,8 +7728,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/CauZvjwfWiBKU3BRV5DccRAL3Q92ZfriKueV4F6U-768x512.webp",
     "rubric": "politique",
     "date": "2026-12-25T13:50:05.000Z",
-    "checkedAt": "2026-12-25T14:30:31.285Z",
-    "stub": true
+    "checkedAt": "2026-12-26T01:34:42.518Z",
+    "hash": "7da021231599",
+    "lastCallAt": "2026-12-26T01:34:42.518Z"
   },
   "https://ru.armradio.am/2026/12/25/%d0%bf%d1%80%d0%be%d0%b3%d0%bd%d0%be%d0%b7-%d0%bf%d0%be%d0%b3%d0%be%d0%b4%d1%8b-%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b2-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d0%b5-%d0%be%d0%b6%d0%b8/": {
     "url": "https://ru.armradio.am/2026/12/25/%d0%bf%d1%80%d0%be%d0%b3%d0%bd%d0%be%d0%b7-%d0%bf%d0%be%d0%b3%d0%be%d0%b4%d1%8b-%d0%b2-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b2-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d0%b5-%d0%be%d0%b6%d0%b8/",
