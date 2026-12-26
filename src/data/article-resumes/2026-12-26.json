@@ -3632,7 +3632,7 @@
     "lastCallAt": "2026-12-26T19:30:38.552Z"
   },
   "https://news.am/hy/news/1083780": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083780",
     "lang": "hy",
@@ -3641,9 +3641,9 @@
     "image": "https://news.am/storage/media/26/10/29/jM8tiiTzIpJ0FS02.webp",
     "rubric": "economie",
     "date": "2026-12-26T17:53:00.000Z",
-    "checkedAt": "2026-12-26T20:30:11.246Z",
+    "checkedAt": "2026-12-26T21:30:42.099Z",
     "hash": "9f7aa82f7506",
-    "lastCallAt": "2026-12-26T20:30:11.246Z"
+    "lastCallAt": "2026-12-26T21:30:42.099Z"
   },
   "https://news.am/hy/news/1083782": {
     "attempts": 2,
@@ -3762,7 +3762,7 @@
     "lastCallAt": "2026-12-26T20:30:11.246Z"
   },
   "https://news.am/hy/news/1083795": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083795",
     "lang": "hy",
@@ -3771,9 +3771,9 @@
     "image": "https://news.am/storage/media/26/12/26/0sP93tJEr9tTF9Tg.webp",
     "rubric": "societe",
     "date": "2026-12-26T19:40:00.000Z",
-    "checkedAt": "2026-12-26T20:30:11.246Z",
+    "checkedAt": "2026-12-26T21:30:42.099Z",
     "hash": "60b1ddbbf74e",
-    "lastCallAt": "2026-12-26T20:30:11.246Z"
+    "lastCallAt": "2026-12-26T21:30:42.099Z"
   },
   "https://news.am/hy/news/1083796": {
     "attempts": 1,
@@ -3849,6 +3849,17 @@
     "hash": "52b67f772063",
     "lastCallAt": "2026-12-26T20:30:11.246Z"
   },
+  "https://news.am/hy/news/1083803": {
+    "url": "https://news.am/hy/news/1083803",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսրայելի վարչապետը հերքել է Սիրիայից իսրայելական զորքերը դուրս բերելու ծրագրերի մասին լուրերը և դրուզներին կոչ է արել չհավատալ «ստին»",
+    "image": "https://news.am/storage/media/26/12/20/YcS8Rov9CQs6x0MG.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T20:41:00.000Z",
+    "checkedAt": "2026-12-26T21:30:42.099Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1083804": {
     "attempts": 2,
     "resumes": {},
@@ -3920,6 +3931,20 @@
     "checkedAt": "2026-12-26T20:30:11.246Z",
     "hash": "a3edb61b21a0",
     "lastCallAt": "2026-12-26T20:30:11.246Z"
+  },
+  "https://news.am/hy/news/1083813": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083813",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հայաստանը կարող է նախագահել ԵԱՀԿ-ում 2030 թվականին",
+    "image": "https://news.am/storage/media/26/06/08/F7RgN9bD4cKAcjF1.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T21:04:49.000Z",
+    "checkedAt": "2026-12-26T21:30:42.099Z",
+    "hash": "dfef82921c97",
+    "lastCallAt": "2026-12-26T21:30:42.099Z"
   },
   "https://news.am/ru/news/1083690": {
     "attempts": 1,
@@ -4719,8 +4744,10 @@
     "lastCallAt": "2026-12-26T19:30:38.552Z"
   },
   "https://news.am/ru/news/1083795": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "В Швейцарии, на курорте Санкт-Мориц, под лед озера провалились несколько итальянских туристов. Инцидент произошел 25 декабря: двое человек упали в воду, после чего спасатели извлекли всех участников группы (около десяти человек) на берег. Пострадавших с легкими травмами доставили в больницу, а власти снова предупредили о высокой опасности выхода на лед, так как ледяной покров недостаточно прочный."
+    },
     "url": "https://news.am/ru/news/1083795",
     "lang": "ru",
     "source": "newsam",
@@ -4728,9 +4755,9 @@
     "image": "https://news.am/storage/media/26/12/26/0sP93tJEr9tTF9Tg.webp",
     "rubric": "societe",
     "date": "2026-12-26T19:40:00.000Z",
-    "checkedAt": "2026-12-26T20:30:11.246Z",
+    "checkedAt": "2026-12-26T21:30:42.099Z",
     "hash": "39d7f861d9a5",
-    "lastCallAt": "2026-12-26T20:30:11.246Z"
+    "lastCallAt": "2026-12-26T21:30:42.099Z"
   },
   "https://news.am/ru/news/1083796": {
     "attempts": 1,
@@ -4809,6 +4836,17 @@
     "checkedAt": "2026-12-26T18:31:48.691Z",
     "hash": "4aa9aefba519",
     "lastCallAt": "2026-12-26T18:31:48.691Z"
+  },
+  "https://news.am/ru/news/1083803": {
+    "url": "https://news.am/ru/news/1083803",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Премьер Израиля опроверг планы вывода израильских войск из Сирии и призвал друзов не верить «лжи»",
+    "image": "https://news.am/storage/media/26/12/20/YcS8Rov9CQs6x0MG.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T20:41:00.000Z",
+    "checkedAt": "2026-12-26T21:30:42.099Z",
+    "stub": true
   },
   "https://news.am/ru/news/1083804": {
     "attempts": 1,
@@ -4889,6 +4927,22 @@
     "checkedAt": "2026-12-26T20:30:11.246Z",
     "hash": "fa10b39b37a8",
     "lastCallAt": "2026-12-26T20:30:11.246Z"
+  },
+  "https://news.am/ru/news/1083813": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Постоянные представители стран-участниц ОБСЕ предварительно одобрили проект решения о последовательном председательстве Норвегии, Азербайджана, Австрии и Армении в 2027–2030 годах. Согласно графику, Норвегия председательствует в 2027 году, Азербайджан — в 2028-м, Австрия — в 2029-м, а Армения — в 2030 году. Проект министров иностранных дел проходит процедуру умолчания, которая продлится пять дней; если до 17:00 31 декабря ни одна страна не заявит возражений, документ будет принят."
+    },
+    "url": "https://news.am/ru/news/1083813",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Армения может возглавить ОБСЕ в 2030 году",
+    "image": "https://news.am/storage/media/26/06/08/F7RgN9bD4cKAcjF1.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T21:04:49.000Z",
+    "checkedAt": "2026-12-26T21:30:42.099Z",
+    "hash": "bdd35cb41402",
+    "lastCallAt": "2026-12-26T21:30:42.099Z"
   },
   "https://soyarmenio.com/10-paises-proximas-potencias-geopoliticas-2026/": {
     "attempts": 1,
@@ -5163,7 +5217,7 @@
     "lastCallAt": "2026-12-26T20:30:11.246Z"
   },
   "https://sport.news.am/arm/news/171144/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://sport.news.am/arm/news/171144/",
     "lang": "hy",
@@ -5172,9 +5226,9 @@
     "image": "https://sport.news.am/static/news/b/2026/12/171144.jpg",
     "rubric": "sports",
     "date": "2026-12-26T19:25:00.000Z",
-    "checkedAt": "2026-12-26T20:30:11.246Z",
+    "checkedAt": "2026-12-26T21:30:42.099Z",
     "hash": "61fff368b56d",
-    "lastCallAt": "2026-12-26T20:30:11.246Z"
+    "lastCallAt": "2026-12-26T21:30:42.099Z"
   },
   "https://sport.news.am/rus/news/171144/": {
     "attempts": 1,
