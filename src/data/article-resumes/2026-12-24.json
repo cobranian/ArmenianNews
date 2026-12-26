@@ -2115,6 +2115,8 @@
     "geminiAt": "2026-12-24T08:30:37.932Z"
   },
   "https://armenpress.am/hy/article/1269144": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269144",
     "lang": "hy",
     "source": "armenpress",
@@ -2122,8 +2124,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/7NRvOBv8rhGhWu7hNErKgGCDRhAihXwOdi5M1BWh.webp",
     "rubric": "sports",
     "date": "2026-12-24T08:29:00.000Z",
-    "checkedAt": "2026-12-24T09:34:37.201Z",
-    "stub": true
+    "checkedAt": "2026-12-26T03:32:51.204Z",
+    "hash": "a2e0632a7357",
+    "lastCallAt": "2026-12-26T03:32:51.204Z"
   },
   "https://armenpress.am/hy/article/1269145": {
     "url": "https://armenpress.am/hy/article/1269145",
@@ -4501,6 +4504,8 @@
     "lastCallAt": "2026-12-24T19:06:48.118Z"
   },
   "https://civilnet.am/hy/news/1016164": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://civilnet.am/hy/news/1016164",
     "lang": "hy",
     "source": "civilnet",
@@ -4508,8 +4513,9 @@
     "image": "https://civilnet.am/storage/media/26/12/23/XC2HpzUgaLy0Ajhe.webp",
     "rubric": "politique",
     "date": "2026-12-24T18:20:00.000Z",
-    "checkedAt": "2026-12-25T07:30:08.419Z",
-    "stub": true
+    "checkedAt": "2026-12-26T03:32:51.204Z",
+    "hash": "8931332b7c45",
+    "lastCallAt": "2026-12-26T03:32:51.204Z"
   },
   "https://civilnet.am/hy/news/1016184": {
     "attempts": 0,
@@ -4549,17 +4555,21 @@
     "checkedAt": "2026-12-24T07:32:14.731Z"
   },
   "https://civilnet.am/hy/news/1016191": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://civilnet.am/hy/news/1016191",
     "lang": "hy",
     "source": "civilnet",
     "title": "Կառավարությունը դեմ է վիրավորանքի գործերով պաշտոնյաների դրամական փոխհատուցումը բացառելու Ղազարյանի առաջարկին",
     "image": "https://civilnet.am/storage/media/26/12/24/3Yuhc3VkIliTVVjy.webp",
-    "rubric": "politique",
+    "rubric": "societe",
     "date": "2026-12-24T07:34:25.000Z",
-    "checkedAt": "2026-12-24T08:30:37.932Z",
-    "stub": true
+    "checkedAt": "2026-12-26T03:32:51.204Z",
+    "hash": "a15581c5c2c7"
   },
   "https://civilnet.am/hy/news/1016192": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://civilnet.am/hy/news/1016192",
     "lang": "hy",
     "source": "civilnet",
@@ -4567,8 +4577,9 @@
     "image": "https://civilnet.am/storage/media/26/12/24/zlztMGc80CITBNLz.webp",
     "rubric": "politique",
     "date": "2026-12-24T07:36:57.000Z",
-    "checkedAt": "2026-12-24T08:30:37.932Z",
-    "stub": true
+    "checkedAt": "2026-12-26T03:32:51.204Z",
+    "hash": "d6c36ef0f433",
+    "lastCallAt": "2026-12-26T03:32:51.204Z"
   },
   "https://civilnet.am/hy/news/1016193": {
     "attempts": 0,
@@ -4730,6 +4741,8 @@
     "lastCallAt": "2026-12-24T13:32:04.029Z"
   },
   "https://civilnet.am/ru/news/1016204": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://civilnet.am/ru/news/1016204",
     "lang": "ru",
     "source": "civilnet",
@@ -4737,8 +4750,9 @@
     "image": "https://civilnet.am/storage/media/26/12/24/RuAvlu097k9Yxhz6.webp",
     "rubric": "politique",
     "date": "2026-12-24T13:55:10.000Z",
-    "checkedAt": "2026-12-25T07:30:08.419Z",
-    "stub": true
+    "checkedAt": "2026-12-26T03:32:51.204Z",
+    "hash": "1214541c2517",
+    "lastCallAt": "2026-12-26T03:32:51.204Z"
   },
   "https://en.armradio.am/2026/12/24/armenia-appoints-anahit-harutyunyan-as-ambassador-to-spain/": {
     "attempts": 1,
@@ -4923,6 +4937,8 @@
     "lastCallAt": "2026-12-25T01:31:06.893Z"
   },
   "https://en.armradio.am/2026/12/24/musks-spacex-says-it-restricted-starlink-in-ukraine-over-drone-use/": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://en.armradio.am/2026/12/24/musks-spacex-says-it-restricted-starlink-in-ukraine-over-drone-use/",
     "lang": "en",
     "source": "armradio",
@@ -4930,8 +4946,9 @@
     "image": "https://en.armradio.am/wp-content/uploads/2026/12/SpaceX-Ukraine-768x432.webp",
     "rubric": "monde",
     "date": "2026-12-24T07:34:45.000Z",
-    "checkedAt": "2026-12-24T08:30:37.932Z",
-    "stub": true
+    "checkedAt": "2026-12-26T03:32:51.204Z",
+    "hash": "7b21d1711b81",
+    "lastCallAt": "2026-12-26T03:32:51.204Z"
   },
   "https://en.armradio.am/2026/12/24/schumachers-bugatti-car-could-fetch-8-5-million-at-auction/": {
     "attempts": 1,

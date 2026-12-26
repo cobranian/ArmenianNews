@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-26",
+  "lang": "fr",
+  "generatedAt": "2026-12-26T03:31:57.571Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "L'actualité arménienne du jour est marquée par des développements politiques autour de l'Union européenne, des échanges diplomatiques régionaux et des mesures économiques internes.",
+  "topics": [
+    {
+      "title": "Prolongation de la détention de Robert et Sedrak Kotcharian",
+      "text": "Le tribunal a décidé de prolonger d'un mois la détention de Robert et Sedrak Kotcharian, une mesure qui s'inscrit dans le contexte politique actuel.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-tribunal-prolonge-la-detention-de-robert-et-sedrak-kotcharian-dun-mois/",
+          "title": "Le tribunal prolonge la détention de Robert et Sedrak Kotcharian d’un mois"
+        }
+      ]
+    },
+    {
+      "title": "Position du Premier ministre sur l'adhésion à l'Union européenne",
+      "text": "Nikol Pachinian s'est exprimé sur la perspective d'adhésion à l'UE, alors que son gouvernement consolide les plans pour un référendum prévu en 2027 suite à une réunion de l'Union économique eurasienne.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-nikol-pachinian-sexprime-sur-ladhesion-a-lue/",
+          "title": "Le Premier ministre arménien Nikol Pachinian s’exprime sur l’adhésion à l’UE"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-consolide-ses-plans-pour-un-referendum-sur-lue-en-2027-apres-une-reunion-de-luee/",
+          "title": "Pachinian consolide ses plans pour un référendum sur l’UE en 2027 après une réunion de l’UEE"
+        }
+      ]
+    },
+    {
+      "title": "Évolution des relations Arménie-Géorgie",
+      "text": "Le ministre des Affaires étrangères Ararat Mirzoyan a échangé avec le président du Parlement géorgien, tandis que la Géorgie indique être prête à contribuer au processus de paix entre l'Arménie et l'Azerbaïdjan.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269341",
+          "title": "Ararat Mirzoyan et le président du Parlement géorgien ont évoqué l’évolution des relations bilatérales"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269330",
+          "title": "Ararat Mirzoyan s’est entretenu avec le président de la Géorgie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269302",
+          "title": "La Géorgie est prête à contribuer au processus de paix entre l’Arménie et l’Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Présentation des lettres de créance par de nouveaux ambassadeurs",
+      "text": "Le nouvel ambassadeur du Nigéria et celui d'Israël ont présenté leurs lettres de créance au président Vahagn Khatchatourian, marquant le renforcement des liens diplomatiques bilatéraux.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269340",
+          "title": "Le nouvel ambassadeur du Nigéria en Arménie a présenté ses lettres de créance à Vahagn Khatchatourian"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269332",
+          "title": "Le nouvel ambassadeur d’Israël en Arménie a présenté ses lettres de créance à Vahagn Khatchatourian"
+        }
+      ]
+    },
+    {
+      "title": "Mesures économiques et fiscalité des véhicules électriques",
+      "text": "L'Arménie prévoit de remplacer l'exonération fiscale à l'importation des véhicules électriques par une subvention publique et met fin à la gratuité du stationnement à Erevan.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016206",
+          "title": "L'Arménie va remplacer l'exonération fiscale à l'importation des véhicules électriques par une subvention et mettre fin à la gratuité du stationnement à Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Affaire Renshin et plans économiques pour 2027",
+      "text": "Nikol Pachinian a promis une enquête sur l'annulation de la pénalité de Renshin et a présenté les grands axes économiques et référendaires pour l'année 2027.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-promet-une-enquete-sur-lannulation-de-la-penalite-de-renshin-et-presente-les-plans-economiques-et-referendaires-pour-2027/",
+          "title": "Pachinian promet une enquête sur l’annulation de la pénalité de Renshin et présente les plans économiques et référendaires pour 2027"
+        }
+      ]
+    },
+    {
+      "title": "Liberté de la presse en recul selon civilnet",
+      "text": "L'organisation civilnet alerte sur le recul de la liberté de la presse en Arménie, dénonçant une atmosphère qualifiée de « gourdin contre les médias ».",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016216",
+          "title": "« Un gourdin contre les médias » : en Arménie, la liberté de la presse recule"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "lang": "de",
+  "generatedAt": "2026-12-26T03:31:57.571Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Die armenische Nachrichtenlage am heutigen Tag wird von politischen Entwicklungen rund um die Beziehungen zur Europäischen Union und zur Russischen Föderation sowie von diplomatischen Begegnungen bestimmt.",
+  "topics": [
+    {
+      "title": "Verlängerung der Hausarrests für Kotscharian",
+      "text": "Das Gericht hat die Untersuchungshaft von Robert und Sedrak Kotscharian um einen Monat verlängert. Dies ist ein aktuelles politisches Thema, das von armenieinfotv berichtet wurde.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-tribunal-prolonge-la-detention-de-robert-et-sedrak-kotcharian-dun-mois/",
+          "title": "Le tribunal prolonge la détention de Robert et Sedrak Kotcharian d’un mois"
+        }
+      ]
+    },
+    {
+      "title": "Pachinian über EU-Beitritt und Referendum",
+      "text": "Premierminister Nikol Pachinian äußert sich zur Frage der EU-Mitgliedschaft. Zudem plant er ein Referendum zum Thema für das Jahr 2027 nach einer Sitzung der Eurasischen Wirtschaftsunion. Dies zeigen Berichte von armenieinfotv und armenpress.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-nikol-pachinian-sexprime-sur-ladhesion-a-lue/",
+          "title": "Le Premier ministre arménien Nikol Pachinian s’exprime sur l’adhésion à l’UE"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-consolide-ses-plans-pour-un-referendum-sur-lue-en-2027-apres-une-reunion-de-luee/",
+          "title": "Pachinian consolide ses plans pour un référendum sur l’UE en 2027 après une réunion de l’UEE"
+        }
+      ]
+    },
+    {
+      "title": "Armenien und Georgien stärken Beziehungen",
+      "text": "Außenminister Ararat Mirzoyan hat mit dem Präsidenten des georgischen Parlaments über die Entwicklung der bilateralen Beziehungen gesprochen. Auch die Georgie sei bereit, zum Friedensprozess zwischen Armenien und Aserbaidschan beizutragen, wie weitere Meldungen von armenpress verraten.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269341",
+          "title": "Ararat Mirzoyan et le président du Parlement géorgien ont évoqué l’évolution des relations bilatérales"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269330",
+          "title": "Ararat Mirzoyan s’est entretenu avec le président de la Géorgie"
+        },
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/des-turcs-volent-au-secours-de-sinanyan-apres-que-la-fra-la-declare-personne-indesirable/",
+          "title": "Des Turcs volent au secours de Sinanyan après que la FRA l’a déclaré « personne indésirable »"
+        }
+      ]
+    },
+    {
+      "title": "Neue diplomatische Akkreditierungen",
+      "text": "Der neue Botschafter Nigerias und der neue Botschafter Israels in Armenien haben ihre Akkreditierungspapiere bei Präsident Vahagn Khachatourian übergeben. Dies sind zwei separate Ereignisse, die von armenpress berichtet wurden.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269340",
+          "title": "Le nouvel ambassadeur du Nigéria en Arménie a présenté ses lettres de créance à Vahagn Khatchatourian"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269332",
+          "title": "Le nouvel ambassadeur d’Israël en Arménie a présenté ses lettres de créance à Vahagn Khatchatourian"
+        }
+      ]
+    },
+    {
+      "title": "Pachinian verteidigt Verfassung und plant Wirtschaft",
+      "text": "Premierminister Pachinian verteidigt die Verfassung des Landes im Kontext eines Konflikts mit Moskau. Gleichzeitig kündigte er Untersuchungen zur Aufhebung der Straflosigkeit für Renshin sowie wirtschaftliche Pläne und Referendumsvorbereitungen für 2027 an, wie armenieinfotv berichtet.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-promet-une-enquete-sur-lannulation-de-la-penalite-de-renshin-et-presente-les-plans-economiques-et-referendaires-pour-2027/",
+          "title": "Pachinian promet une enquête sur l’annulation de la pénalité de Renshin et présente les plans économiques et référendaires pour 2027"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269271",
+          "title": "Le Premier ministre s’est rendu au Comité des recettes de l’État"
+        }
+      ]
+    },
+    {
+      "title": "Pressefreiheit unter Druck",
+      "text": "Der Zivilgesellschafts-Portal civilnet warnt vor einem Rückzug der Pressefreiheit in Armenien unter dem Titel „Ein Gummiknüppel gegen die Medien\". Politische Entwicklungen rund um die Verfassung und Moskau stehen dabei im Fokus.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016216",
+          "title": "« Un gourdin contre les médias » : en Arménie, la liberté de la presse recule"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016207",
+          "title": "Arménie : Pachinian défend sa Constitution, sur fond de bras de fer avec Moscou"
+        }
+      ]
+    },
+    {
+      "title": "Armenien reagiert auf russische Handelsbeschränkungen",
+      "text": "Armenien will wegen russischer Handelsbeschränkungen Klage vor dem Gerichtshof der Eurasischen Wirtschaftsunion einreichen. Dies wurde von armenieinfotv thematisiert.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-va-saisir-la-cour-de-luee-concernant-les-restrictions-commerciales-russes/",
+          "title": "L’Arménie va saisir la Cour de l’UEE concernant les restrictions commerciales russes"
+        }
+      ]
+    }
+  ]
+}
