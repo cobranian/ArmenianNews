@@ -54,8 +54,12 @@
     "lastCallAt": "2026-12-26T07:33:55.609Z"
   },
   "https://armenieinfo.tv/lancien-ministre-de-la-defense-armenien-accuse-dabus-dautorite-dans-une-affaire-de-logement/": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "fr": "Le Comité d'enquête arménien a terminé son enquête préliminaire contre l'ancien ministre de la Défense Seyran Ohanyan pour abus d'autorité dans l'attribution illégale de logements militaires. Selon le Département principal d'enquête militaire, l'affaire concerne un ancien chef d'état-major d'unité, identifié par les initiales A.M., qui a privatisé en 2005 un appartement d'une pièce dans la rue Yeritasardutyan à Erevan alors qu'il en bénéficiait gratuitement en 1999. Malgré l'engagement de restituer ce logement en 2006 contre un logement plus grand, Ohanyan a illégalement autorisé en mars 2010 qu'A.M. conserve les deux appartements, causant un préjudice substantiel aux intérêts de l'État.",
+      "de": "Die Armenianische Untersuchungsbehörde hat ihre preliminary Untersuchung gegen den ehemaligen Verteidigungsminister Seyran Ohanyan wegen Amtsmissbrauchs bei der illegalen Wohnungszuweisung abgeschlossen. Laut dem Hauptmilitärischen Ermittlungsdepartment geht es um einen ehemaligen Stabschef einer Einheit, identifiziert als A.M., der eine Ein-Zimmer-Wohnung in der Yeritasardutyan-Straße in Eriwan 2005 privatisierte, obwohl er sie seit 1999 kostenlos nutzte. Trotz eines Engagements von 2006, das Appartement gegen ein größeres zurückzugeben, genehmigte Ohanyan im März 2010 widerrechtlich die Beibehaltung beider Wohnungen, was dem Staat erheblichen Schaden zufügte.",
+      "it": "Il Comitato di indagine armeno ha concluso la sua indagine preliminare su Seyran Ohanyan, ex ministro della Difesa, accusato di abuso di autorità nell'assegnazione illegale di alloggi militari. Secondo il Dipartimento principale di indagine militare, l'affaire concerne un ex capo di stato maggiore di una unità, identificato dalle iniziali A.M., che ha privatizzato nel 2005 un appartamento di una stanza in via Yeritasardutyan ad Erevan, beneficiando gratuitamente dello stesso dal 1999. Nonostante l'impegno del 2006 di restituire l'appartamento in cambio di uno più grande, Ohanyan ha autorizzato illégalement nel marzo 2010 la conservazione di entrambi gli alloggi, cagionando un danno sostanziale agli interessi dello Stato."
+    },
     "url": "https://armenieinfo.tv/lancien-ministre-de-la-defense-armenien-accuse-dabus-dautorite-dans-une-affaire-de-logement/",
     "lang": "fr",
     "source": "armenieinfotv",
@@ -63,9 +67,9 @@
     "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798030947-5380.jpg",
     "rubric": "politique",
     "date": "2026-12-26T10:30:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "a6657d046725",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenieinfo.tv/lenfant-nest-pas-une-story-de-famille/": {
     "attempts": 1,
@@ -102,6 +106,24 @@
     "checkedAt": "2026-12-26T08:34:11.589Z",
     "hash": "429d33a548fc",
     "lastCallAt": "2026-12-26T08:34:11.589Z"
+  },
+  "https://armenieinfo.tv/mer-oughin-36838/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Vilen Gabrielyan, président de la commission parlementaire Défense et Sécurité, estime que les choix de politique étrangère de l’Arménie doivent reposer sur des débats publics et non sur la précipitation. Il juge que la société a été confrontée à une voie européenne sans consultation citoyenne préalable. Concernant la base russe de Gyumri, il indique que son maintien dépend des décisions de Moscou.",
+      "de": "Vilen Gabrielyan, Vorsitzender des ständigen Parlamentsausschusses für Verteidigung und Sicherheit, hält, dass außenpolitische Entscheidungen Armeniens öffentlichen Debatten und Analysen zugrunde liegen sollten. Er kritisiert, dass die Gesellschaft jahrelang auf einen europäischen Integrationsweg hingewiesen wurde, ohne dass die Bürger zuvor gefragt wurden. Zum Erhalt der russischen Basis in Gyumri führt er ab, dass dies von Entscheidungen Moskaus abhängt.",
+      "it": "Vilen Gabrielyan, presidente della commissione parlamentare permanente di Difesa e Sicurezza, ritiene che le grandi scelte di politica estera dell’Armenia debbano basarsi su analisi e dibattiti pubblici e non su precipitazioni. Secondo lui, la società è stata esposta a un percorso europeo per anni senza che i cittadini fossero interpellati. Sulla base russa di Gyumri afferma che il suo mantenimento dipende dalle decisioni della Russia."
+    },
+    "url": "https://armenieinfo.tv/mer-oughin-36838/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Gabrielyan : l’UE et l’UEEA doivent être tranchées par les citoyens, sans précipitation",
+    "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-gabrielyan-ue-ueea-citoyens.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-26T11:30:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "ff9dd066b474",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenieinfo.tv/poursuites-penales-contre-lancien-maire-derevan-yervand-zakharyan-abandonnees/": {
     "attempts": 1,
@@ -319,6 +341,38 @@
     "hash": "8c86b367e259",
     "lastCallAt": "2026-12-26T11:30:22.807Z"
   },
+  "https://armenpress.am/en/article/1269367": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Azerbaijani Presidential Assistant Hikmet Hajiyev arrived in Tehran on December 26 and met with Iranian Foreign Minister Abbas Araghchi and Deputy Vahid Jalalzadeh. The talks focused on developing Azerbaijani-Iranian relations based on friendship and good-neighborliness. Discussions covered cooperation within the 3+3 regional format, the Organization of Islamic Cooperation, the Economic Cooperation Organization, and strengthening bilateral trust.",
+      "de": "Aserbaidschanische Präsidialassistent Hikmet Hajiyev reiste am 26. Dezember nach Teheran und traf dort den iranischen Außenminister Abbas Araghchi und seinen Vize Vahid Jalalzadeh. Das Gespräch drehte sich um die Entwicklung der Beziehungen zwischen Aserbaidschan und Iran auf Basis von Freundschaft und Nachbarschaft. Auch die Zusammenarbeit im Rahmen des 3+3-Formats, der Organisation islamischer Zusammenarbeit und der Organisation für wirtschaftliche Zusammenarbeit wurde besprochen.",
+      "it": "L'assistente presidenziale azerbaigiano Hikmet Hajiyev è arrivato a Teheran il 26 dicembre e ha incontrato il ministro degli esteri iraniano Abbas Araghchi e il suo vice Vahid Jalalzadeh. L'incontro ha evidenziato che le relazioni tra Azerbaigian e Iran si sviluppano sulla base di amicizia e buon vicinato. Sono stati discussi la cooperazione nel formato regionale 3+3, nell'Organizzazione della Cooperazione Islamica e nell'Organizzazione per la Cooperazione Economica, oltre al rafforzamento della fiducia bilaterale."
+    },
+    "url": "https://armenpress.am/en/article/1269367",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Azerbaijani top official meets Iranian FM in Tehran",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/pAnAdRRklzv6U4EFhQUDNNXISgoS6asZCs2u0QnS.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T11:48:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "1b68ae7c0057",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
+  "https://armenpress.am/en/article/1269369": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://armenpress.am/en/article/1269369",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Deputy minister meets with award-winning Gyumri robotics team",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/Ef64jws5u4MErZ0JsngERXRJsIx1euZq7WuEoUbA.webp",
+    "rubric": "armenie",
+    "date": "2026-12-26T12:08:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "bd5f8bda77bb",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
   "https://armenpress.am/hy/article/1269344": {
     "attempts": 3,
     "resumes": {},
@@ -495,7 +549,7 @@
     "geminiAt": "2026-12-26T10:31:45.339Z"
   },
   "https://armenpress.am/hy/article/1269355": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269355",
     "lang": "hy",
@@ -504,9 +558,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/Oy16sdBZbXG6yjfJVs86b7RFNk7Yz6Wij3zugaN2.webp",
     "rubric": "armenie",
     "date": "2026-12-26T08:54:00.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "8351dc9892f4",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenpress.am/hy/article/1269356": {
     "attempts": 2,
@@ -542,7 +596,7 @@
     "lastCallAt": "2026-12-26T10:31:45.339Z"
   },
   "https://armenpress.am/hy/article/1269358": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269358",
     "lang": "hy",
@@ -551,9 +605,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/U6wf6suWPQpW6aPmNNxxwIORzW6yPZf80CUwVkKT.webp",
     "rubric": "monde",
     "date": "2026-12-26T10:06:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "410f448be5db",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenpress.am/hy/article/1269359": {
     "attempts": 2,
@@ -573,7 +627,7 @@
     "geminiAt": "2026-12-26T10:31:45.339Z"
   },
   "https://armenpress.am/hy/article/1269360": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269360",
     "lang": "hy",
@@ -582,13 +636,15 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/UGEYV0bYFycihhIAgcvvaYXoSnl439SSkK1lnibR.webp",
     "rubric": "armenie",
     "date": "2026-12-26T10:31:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "dc7580c5587e",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenpress.am/hy/article/1269361": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ինդոնեզիայի պաշտպանության նախարարությունը հերքել է Թուրքիայից Ս-400 զենիթահրթիռային համակարգեր (ԶՀՀ) գնելու մասին լուրերը։ Ինչպես հաղորդում է «Արմենպրես»-ը, վկայակոչելով «Ինտերֆաքս»-ը, այս մասին դեկտեմբերի 26-ին հայտարարել է Ինդոնեզիայի պաշտպանության նախարարության ներկայացուցիչ Ռիկո Ռիկարդո Սիրաիտը։ Ներկա պահին Ինդոնեզիան որևէ որոշում չի կայացրել, Թուրքիայից Ս-400 ԶՀՀ գնելու պայմանագիր չի կնքել, այդ սպառազինության առաքումները Ինդոնեզիայում չկան։"
+    },
     "url": "https://armenpress.am/hy/article/1269361",
     "lang": "hy",
     "source": "armenpress",
@@ -596,12 +652,12 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/2pxEkcDahhZbKYGtpUOCfjbT48SLgCjvzaOwQfY5.webp",
     "rubric": "monde",
     "date": "2026-12-26T10:41:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "2e3a4a1e7de6",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenpress.am/hy/article/1269365": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269365",
     "lang": "hy",
@@ -610,12 +666,12 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/DsPTKrhmeCEaxK5DAotQpBBPBbSHB0N47B1gfEqu.webp",
     "rubric": "armenie",
     "date": "2026-12-26T10:49:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "f628ef5c705e",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenpress.am/hy/article/1269366": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269366",
     "lang": "hy",
@@ -624,9 +680,79 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/UvKLGSnjpwFcyZeNUouatN54jEF1VrqJyE6Lef0t.webp",
     "rubric": "armenie",
     "date": "2026-12-26T10:58:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "ee8f1b24d474",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
+  "https://armenpress.am/hy/article/1269367": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269367",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Ադրբեջանի նախագահի օգնականը Թեհրանում հանդիպել է Իրանի արտգործնախարարին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/pAnAdRRklzv6U4EFhQUDNNXISgoS6asZCs2u0QnS.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T11:30:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "f05e4c466008",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
+  "https://armenpress.am/hy/article/1269368": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269368",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Ամերիկացի ռեժիսոր Ռոբերտ Էգերսը գիտաֆանտաստիկ ֆիլմի սցենար է գրել",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/CvYBWf3GKpWgDmBHpAe06i6jR5VJgGkgxfKyBXKG.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T11:40:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "e947b1756e55",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
+  "https://armenpress.am/hy/article/1269369": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269369",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "ՀՀ ԲՏԱԱԲ նախարարի տեղակալն ընդունել է Ռոբոտների համաշխարհային օլիմպիադայի բաց մրցաշարի հաղթող թիմին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/Ef64jws5u4MErZ0JsngERXRJsIx1euZq7WuEoUbA.webp",
+    "rubric": "armenie",
+    "date": "2026-12-26T11:50:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "06c3bd195e2b",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
+  "https://armenpress.am/hy/article/1269370": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269370",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Թուրքիայում փրկել են ճոպանուղու խափանման հետևանքով օդում մնացած բոլոր 64 հանգստացողներին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/AIPrxijWv0u1VsP0OL0qTQDYQaPc0IzPJn72x39f.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T12:04:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "af50c7f6cb96",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
+  "https://armenpress.am/hy/article/1269372": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269372",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Կոնգոյում էբոլա տենդից մահացածների թիվը գերազանցել է 7 հազարը",
+    "image": "https://armenpress.am/storage/images/articles/2026/10/02/stGrXFQCN9oS3EIZl4XWyzwyTfsjjX5oApHkSdTX.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T12:23:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "54e6f39e9138",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenpress.am/ru/article/1269344": {
     "attempts": 1,
@@ -841,8 +967,10 @@
     "lastCallAt": "2026-12-26T10:31:45.339Z"
   },
   "https://armenpress.am/ru/article/1269359": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "На побережье Кубы замечен американский военный корабль-база USS Hershel «Woody» Williams. По данным Reuters, корабль находился в 12 километрах от пляжа Плайя-Коваррубиас, его заметили пассажиры круизного лайнера MS Volendam. На палубе корабля находились вертолеты, что подтверждается видеозаписью от 24 декабря."
+    },
     "url": "https://armenpress.am/ru/article/1269359",
     "lang": "ru",
     "source": "armenpress",
@@ -850,9 +978,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/26/OTfGfhi8fslCkX7fAvQkEHL2n4XJMf8uiPWevLsH.webp",
     "rubric": "monde",
     "date": "2026-12-26T10:31:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "d1f1620ea4e9",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://armenpress.am/ru/article/1269360": {
     "attempts": 1,
@@ -917,6 +1045,38 @@
     "checkedAt": "2026-12-26T11:30:22.807Z",
     "hash": "662f59ca9c57",
     "lastCallAt": "2026-12-26T11:30:22.807Z"
+  },
+  "https://armenpress.am/ru/article/1269367": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Помощник президента Азербайджана Хикмет Гаджиев прибыл в Тегеран и 26 декабря встретился с министром иностранных дел Ирана Аббасом Арагчи и его заместителем Вахидом Джалалзаде. Об этом сообщило посольство Азербайджана в Иране в социальной сети X, отметив, что стороны обсудили развитие отношений на основе дружбы и добрососедства, а также продолжение сотрудничества в рамках формата «3+3» и других международных структур."
+    },
+    "url": "https://armenpress.am/ru/article/1269367",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Помощник президента Азербайджана встретился в Тегеране с министром иностранных дел Ирана",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/pAnAdRRklzv6U4EFhQUDNNXISgoS6asZCs2u0QnS.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T11:57:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "c2acd5df300a",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
+  "https://armenpress.am/ru/article/1269368": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Американский режиссер Роберт Эггерс и исландский писатель Сьон написали сценарий научно-фантастического фильма. По словам режиссера, единственный персонаж с белой кожей в картине — это голограмма. Эггерс также отметил, что они работали над другими нереализованными проектами, включая продолжение фильма «Вервульф», вышедшего в прокат 25 декабря."
+    },
+    "url": "https://armenpress.am/ru/article/1269368",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Американский режиссер Роберт Эггерс написал сценарий научно-фантастического фильма",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/26/CvYBWf3GKpWgDmBHpAe06i6jR5VJgGkgxfKyBXKG.webp",
+    "rubric": "monde",
+    "date": "2026-12-26T11:58:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "f871c402a76e",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://civilnet.am/hy/news/1016225": {
     "attempts": 1,
@@ -1852,6 +2012,20 @@
     "hash": "54de7d45d2dc",
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
+  "https://hy.armradio.am/archives/779235": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779235",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "«Ես ուրիշ տեղ չեմ կարող նկարել». Գայանե Խաչատուրյանի թբիլիսյան աշխարհը՝ նոր գրքում",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-3990-768x425.jpeg",
+    "rubric": "culture",
+    "date": "2026-12-26T11:38:43.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "06f1270db583",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
+  },
   "https://hy.armradio.am/archives/779294": {
     "attempts": 1,
     "resumes": {
@@ -1869,7 +2043,7 @@
     "lastCallAt": "2026-12-26T11:30:22.807Z"
   },
   "https://hy.armradio.am/archives/779392": {
-    "attempts": 6,
+    "attempts": 7,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779392",
     "lang": "hy",
@@ -1878,10 +2052,10 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6783-768x579.jpeg",
     "rubric": "politique",
     "date": "2026-12-26T04:56:00.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z"
+    "checkedAt": "2026-12-26T12:30:12.630Z"
   },
   "https://hy.armradio.am/archives/779400": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779400",
     "lang": "hy",
@@ -1890,9 +2064,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6784-768x512.webp",
     "rubric": "societe",
     "date": "2026-12-26T05:31:00.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "4bc5d9bfa0b4",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://hy.armradio.am/archives/779404": {
     "attempts": 3,
@@ -1925,7 +2099,7 @@
     "lastCallAt": "2026-12-26T10:31:45.339Z"
   },
   "https://hy.armradio.am/archives/779415": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779415",
     "lang": "hy",
@@ -1934,12 +2108,12 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/665A0CD9-4170-4E10-88AF-652F6EB1C5EB-768x497.png",
     "rubric": "societe",
     "date": "2026-12-26T08:51:14.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "6d68fd0cd76c",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://hy.armradio.am/archives/779419": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779419",
     "lang": "hy",
@@ -1948,9 +2122,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/08/naruchnik-768x432.jpg",
     "rubric": "societe",
     "date": "2026-12-26T08:54:50.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "85ccc1413908",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://hy.armradio.am/archives/779422": {
     "attempts": 1,
@@ -1970,7 +2144,7 @@
     "geminiAt": "2026-12-26T09:30:27.268Z"
   },
   "https://hy.armradio.am/archives/779426": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779426",
     "lang": "hy",
@@ -1979,10 +2153,10 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6790-768x433.webp",
     "rubric": "societe",
     "date": "2026-12-26T09:18:16.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z"
+    "checkedAt": "2026-12-26T12:30:12.630Z"
   },
   "https://hy.armradio.am/archives/779429": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779429",
     "lang": "hy",
@@ -1991,9 +2165,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6791-768x433.webp",
     "rubric": "societe",
     "date": "2026-12-26T09:20:38.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "d9f3de03862a",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://hy.armradio.am/archives/779433": {
     "attempts": 1,
@@ -2013,7 +2187,7 @@
     "geminiAt": "2026-12-26T10:31:45.339Z"
   },
   "https://hy.armradio.am/archives/779436": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779436",
     "lang": "hy",
@@ -2022,9 +2196,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2023/08/qnnchakan-shenq-nor-scaled-1-768x429.jpg",
     "rubric": "societe",
     "date": "2026-12-26T11:02:10.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "98d3951ea5e4",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://hy.armradio.am/archives/779442": {
     "attempts": 2,
@@ -2042,6 +2216,20 @@
     "hash": "5468baf8fefa",
     "lastCallAt": "2026-12-26T11:30:22.807Z",
     "geminiAt": "2026-12-26T11:30:22.807Z"
+  },
+  "https://hy.armradio.am/archives/779447": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779447",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Ֆուտբոլի դաշտերը՝ Արմավիրի մասնակցային բյուջետավորման ծրագրի թիրախում",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/armavir-768x575.jpeg",
+    "rubric": "societe",
+    "date": "2026-12-26T12:14:27.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "843baf3fca7e",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://med.news.am/en/news/43469": {
     "attempts": 1,
@@ -2106,7 +2294,7 @@
     "lastCallAt": "2026-12-26T09:30:27.268Z"
   },
   "https://med.news.am/hy/news/43470": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43470",
     "lang": "hy",
@@ -2115,12 +2303,12 @@
     "image": "https://med.news.am/storage/media/26/12/25/5wy9Hy37jmsnr09W.webp",
     "rubric": "societe",
     "date": "2026-12-26T06:27:00.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "82e185b52dda",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://med.news.am/hy/news/43472": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43472",
     "lang": "hy",
@@ -2129,9 +2317,9 @@
     "image": "https://med.news.am/static/news/b/2022/09/32808.jpg",
     "rubric": "societe",
     "date": "2026-12-26T10:19:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "9505778e2f34",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://med.news.am/hy/news/43479": {
     "attempts": 1,
@@ -2283,9 +2471,9 @@
     "image": "https://news.am/storage/media/26/12/26/bLhRCF7ljPazasis.webp",
     "rubric": "politique",
     "date": "2026-12-26T04:28:00.000Z",
-    "checkedAt": "2026-12-26T09:30:27.268Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "b8482d373949",
-    "lastCallAt": "2026-12-26T09:30:27.268Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/hy/news/1083691": {
     "attempts": 2,
@@ -2355,8 +2543,10 @@
     "geminiAt": "2026-12-26T05:30:56.759Z"
   },
   "https://news.am/hy/news/1083699": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Չինաստանը փոխում է ադամանդի համաշխարհային շուկան։ Երկիրն ավելացնում է էժան արհեստական քարերի արտադրությունը, մյուս կողմից ներքին շուկայում ընկնում է բնական ադամանդների պահանջարկը։ Նրա համար առօրյա զարդերի համար մարդիկ կարող են ընտրել արհեստական ադամանդներ, իսկ խորհուրդով ոսկի գնել։"
+    },
     "url": "https://news.am/hy/news/1083699",
     "lang": "hy",
     "source": "newsam",
@@ -2364,9 +2554,9 @@
     "image": "https://images.unsplash.com/photo-1638517747460-4d9e114ab3e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw1fHwlRDAlQjElRDElODAlRDAlQjglRDAlQkIlRDAlQkIlRDAlQjglRDAlQjAlRDAlQkQlRDElODJ8ZW58MHx8fHwxNzk4MjYwODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "rubric": "economie",
     "date": "2026-12-26T05:18:00.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "7287ee2a2da2",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/hy/news/1083701": {
     "attempts": 1,
@@ -2383,7 +2573,7 @@
     "lastCallAt": "2026-12-26T10:31:45.339Z"
   },
   "https://news.am/hy/news/1083702": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083702",
     "lang": "hy",
@@ -2392,9 +2582,9 @@
     "image": "https://news.am/storage/media/26/12/26/dTmxneA0dkv2xgOv.webp",
     "rubric": "politique",
     "date": "2026-12-26T06:04:00.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "63ffd3a4a9c8",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/hy/news/1083705": {
     "attempts": 3,
@@ -2487,7 +2677,7 @@
     "lastCallAt": "2026-12-26T10:31:45.339Z"
   },
   "https://news.am/hy/news/1083712": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083712",
     "lang": "hy",
@@ -2496,9 +2686,9 @@
     "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp",
     "rubric": "economie",
     "date": "2026-12-26T07:50:00.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "de730c61a740",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/hy/news/1083713": {
     "attempts": 2,
@@ -2594,7 +2784,7 @@
     "geminiAt": "2026-12-26T10:31:45.339Z"
   },
   "https://news.am/hy/news/1083727": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083727",
     "lang": "hy",
@@ -2603,9 +2793,9 @@
     "image": "https://news.am/storage/media/26/07/27/DHapMQV3RCMt3Tup.webp",
     "rubric": "politique",
     "date": "2026-12-26T09:37:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "d97669439b5f",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/hy/news/1083732": {
     "attempts": 2,
@@ -2642,7 +2832,7 @@
     "geminiAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/hy/news/1083736": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083736",
     "lang": "hy",
@@ -2651,12 +2841,12 @@
     "image": "https://news.am/storage/media/26/12/26/sfac1qDy2fqwSuPD.webp",
     "rubric": "societe",
     "date": "2026-12-26T10:38:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "188577ebe02a",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/hy/news/1083740": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083740",
     "lang": "hy",
@@ -2665,12 +2855,12 @@
     "image": "https://news.am/storage/media/26/09/25/3hxADjYalGrXj3Lk.webp",
     "rubric": "politique",
     "date": "2026-12-26T09:21:26.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "49756fe8829c",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/hy/news/1083750": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/hy/news/1083750",
     "lang": "hy",
@@ -2679,9 +2869,9 @@
     "image": "https://news.am/storage/media/26/12/10/oT6Xk1rKLtb9iERD.webp",
     "rubric": "societe",
     "date": "2026-12-26T10:43:59.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "1c86d1c807d8",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/ru/news/1083690": {
     "attempts": 1,
@@ -3051,8 +3241,10 @@
     "lastCallAt": "2026-12-26T08:57:30.483Z"
   },
   "https://news.am/ru/news/1083736": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "В американском штате Теннесси задержали 33-летнего Шеннона Клайна, который, по версии полиции, угнал грузовик Kenworth и попытался скрыться от правоохранителей на скорости свыше 145 км/ч. Погоня в канун Рождества прошла через пять округов и завершилась в округе Салливан. Во время преследования водитель столкнулся с пикапом, в котором находились два человека; пострадавших доставили в больницу с травмами, не угрожающими жизни, и один полицейский получил легкую травму."
+    },
     "url": "https://news.am/ru/news/1083736",
     "lang": "ru",
     "source": "newsam",
@@ -3060,9 +3252,9 @@
     "image": "https://news.am/storage/media/26/12/26/sfac1qDy2fqwSuPD.webp",
     "rubric": "societe",
     "date": "2026-12-26T10:38:00.000Z",
-    "checkedAt": "2026-12-26T11:30:22.807Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "db6d5d9c8d83",
-    "lastCallAt": "2026-12-26T11:30:22.807Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://news.am/ru/news/1083740": {
     "attempts": 1,
@@ -3095,6 +3287,22 @@
     "checkedAt": "2026-12-26T11:30:22.807Z",
     "hash": "1a9b5d83bcc3",
     "lastCallAt": "2026-12-26T11:30:22.807Z"
+  },
+  "https://soyarmenio.com/10-paises-proximas-potencias-geopoliticas-2026/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Un informe de MD Signal Editorial publicado el 24 de diciembre identificó a los diez Estados emergentes con mayor potencial para convertirse en grandes potencias geopolíticas para 2026. India encabeza el ranking con 8,8/10, seguida por Indonesia (7,1) y Turquía (6,8). El estudio excluye a las potencias actuales y evalúa criterios como peso económico, base militar, alcance diplomático, resiliencia y población."
+    },
+    "url": "https://soyarmenio.com/10-paises-proximas-potencias-geopoliticas-2026/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "Los 10 países que podrían convertirse en las próximas grandes potencias geopolíticas",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/proximas-potencias-geopoliticas-767x509.jpg",
+    "rubric": "monde",
+    "date": "2026-12-26T11:30:00.000Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
+    "hash": "e17ccd2d02f9",
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://soyarmenio.com/armenia-cinco-proyectos-cooperacion-industrial-uee/": {
     "attempts": 1,
@@ -3264,7 +3472,7 @@
     "geminiAt": "2026-12-26T06:31:43.905Z"
   },
   "https://www.oragark.com/hy/in-loving-memory-of-y-rouben-gourjian/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.oragark.com/hy/in-loving-memory-of-y-rouben-gourjian/",
     "lang": "hy",
@@ -3273,9 +3481,9 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/12/08-in-loving-memory-of-y-rouben-gourjian-768x961.png",
     "rubric": "culture",
     "date": "2026-12-26T06:05:04.000Z",
-    "checkedAt": "2026-12-26T10:31:45.339Z",
+    "checkedAt": "2026-12-26T12:30:12.630Z",
     "hash": "f6249fd4aa9b",
-    "lastCallAt": "2026-12-26T10:31:45.339Z"
+    "lastCallAt": "2026-12-26T12:30:12.630Z"
   },
   "https://www.oragark.com/hy/lapd-investigating-fatal-shooting-of-37-year-old-armenian-man/": {
     "attempts": 1,
