@@ -1841,15 +1841,18 @@
     "geminiAt": "2026-12-24T06:30:40.727Z"
   },
   "https://armenpress.am/hy/article/1269121": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269121",
     "lang": "hy",
     "source": "armenpress",
     "title": "Մարզական աշխարհի ներքին համերաշխությունը առաջնահերթ խնդիր է. Գագիկ Ծառուկյանը՝ ՀԱՕԿ-ում զարգացումների մասին",
     "image": "https://armenpress.am/storage/images/articles/2026/12/24/nIg0folXRAQNYPRwe8YqEUTYmaoBZP0Dia9r0dn7.webp",
-    "rubric": "armenie",
+    "rubric": "sports",
     "date": "2026-12-24T06:27:00.000Z",
-    "checkedAt": "2026-12-24T07:32:14.731Z",
-    "stub": true
+    "checkedAt": "2026-12-26T04:33:54.971Z",
+    "hash": "477628111709",
+    "lastCallAt": "2026-12-26T04:33:54.971Z"
   },
   "https://armenpress.am/hy/article/1269122": {
     "attempts": 0,
@@ -6038,6 +6041,8 @@
     "lastCallAt": "2026-12-25T01:31:06.893Z"
   },
   "https://news.am/en/news/1083113": {
+    "attempts": 0,
+    "resumes": {},
     "url": "https://news.am/en/news/1083113",
     "lang": "en",
     "source": "newsam",
@@ -6045,8 +6050,9 @@
     "image": "https://news.am/storage/media/26/12/23/3GgqqocdntD7BKJq.webp",
     "rubric": "economie",
     "date": "2026-12-24T04:03:00.000Z",
-    "checkedAt": "2026-12-24T06:30:40.727Z",
-    "stub": true
+    "checkedAt": "2026-12-26T04:33:54.971Z",
+    "hash": "dcf6449e80e3",
+    "lastCallAt": "2026-12-26T04:33:54.971Z"
   },
   "https://news.am/en/news/1083254": {
     "url": "https://news.am/en/news/1083254",
@@ -8364,6 +8370,10 @@
     "lastCallAt": "2026-12-24T06:30:40.727Z"
   },
   "https://news.am/ru/news/1083287": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "IDBank продолжает серию юбилейных интервью «35 лет о вас», посвященных 35-летию банка. Директор по управлению человеческим капиталом Сона Манучарян отметила, что за годы сложилась культура ответственности, где каждый сотрудник осознает свою роль и свободно высказывает идеи. По её словам, предстоящий год станет годом корпоративной культуры, а развитие будет основано на здоровых отношениях между людьми."
+    },
     "url": "https://news.am/ru/news/1083287",
     "lang": "ru",
     "source": "newsam",
@@ -8371,8 +8381,9 @@
     "image": "https://news.am/storage/media/26/12/24/Zf2UurTWSYXxDely.webp",
     "rubric": "economie",
     "date": "2026-12-24T06:28:59.000Z",
-    "checkedAt": "2026-12-24T07:32:14.731Z",
-    "stub": true
+    "checkedAt": "2026-12-26T04:33:54.971Z",
+    "hash": "649bf0c6cd6a",
+    "lastCallAt": "2026-12-26T04:33:54.971Z"
   },
   "https://news.am/ru/news/1083288": {
     "attempts": 1,
@@ -9766,6 +9777,10 @@
     "lastCallAt": "2026-12-24T21:31:20.324Z"
   },
   "https://ru.armradio.am/2026/12/24/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d1%83%d0%b5%d1%82-%d0%b2-%d0%bf%d1%80%d0%be%d0%b5%d0%ba%d1%82%d0%b0%d1%85-%d0%bf%d1%80%d0%be%d0%bc%d1%8b%d1%88%d0%bb/": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Член коллегии ЕЭК Гоар Барсегян сообщила, что Армения расширяет участие в программах промышленного сотрудничества Евразийского экономического союза. Армянские компании задействованы в различных сферах — от поставки оборудования до оказания инженерно-строительных услуг, что подтверждает их способность вносить вклад в создание производственных мощностей. Одним из примеров стал проект в сфере железнодорожного строительства, утвержденный в декабре 2025 года, при котором армянская компания предоставляет поддержку при создании мощностей для выпуска компонентов высокоскоростных поездов."
+    },
     "url": "https://ru.armradio.am/2026/12/24/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d1%83%d0%b5%d1%82-%d0%b2-%d0%bf%d1%80%d0%be%d0%b5%d0%ba%d1%82%d0%b0%d1%85-%d0%bf%d1%80%d0%be%d0%bc%d1%8b%d1%88%d0%bb/",
     "lang": "ru",
     "source": "armradio",
@@ -9773,8 +9788,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/c2lFZDDrVURhNaACFNVqHZjQdZBEWevqODPDecHo-768x512.jpg",
     "rubric": "economie",
     "date": "2026-12-24T06:28:00.000Z",
-    "checkedAt": "2026-12-24T13:32:04.029Z",
-    "stub": true
+    "checkedAt": "2026-12-26T04:33:54.971Z",
+    "hash": "f145848736bc",
+    "lastCallAt": "2026-12-26T04:33:54.971Z"
   },
   "https://ru.armradio.am/2026/12/24/%d0%b1%d0%b0%d0%b9%d1%80%d0%b0%d0%bc%d0%be%d0%b2-%d0%b2%d0%be%d0%bf%d1%80%d0%be%d1%81-%d0%be%d0%b1-%d0%b0%d0%bd%d0%ba%d0%bb%d0%b0%d0%b2%d0%b0%d1%85-%d1%8d%d0%ba%d1%81%d0%ba%d0%bb%d0%b0%d0%b2/": {
     "attempts": 1,

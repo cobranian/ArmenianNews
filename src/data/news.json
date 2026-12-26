@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:24:04.514Z",
+  "generatedAt": "2026-12-26T04:24:03.606Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -86,16 +86,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/maqueta-de-una-casa-calculadora-y-documentos-con-llaves-sobre-el-escri.jpg.avif?itok=jSHdrHuf"
         },
         {
-          "title": "Une enfance et toute une vie dans un \"domik\"",
-          "url": "https://courrier.am/une-enfance-et-toute-une-vie-dans-un-domik",
-          "date": "2026-12-15T09:33:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261203_131025506.RAW-01.COVER_.jpg.avif?itok=RjiFO88r"
-        },
-        {
           "title": "Human Rights Watch appelle le Parlement à revoir le projet d’enregistrement obligatoire des téléphones portables",
           "url": "https://courrier.am/human-rights-watch-appelle-le-parlement-revoir-le-projet-denregistrement-obligatoire-des-telephones",
           "date": "2026-12-15T05:02:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/shutterstock_1674860833-min-scaled.jpg.avif?itok=82vAtK1g"
+        },
+        {
+          "title": "Une enfance et toute une vie dans un \"domik\"",
+          "url": "https://courrier.am/une-enfance-et-toute-une-vie-dans-un-domik",
+          "date": "2026-12-15T09:33:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261203_131025506.RAW-01.COVER_.jpg.avif?itok=RjiFO88r"
         },
         {
           "title": "La patinoire du Lac des Cygnes ouvre aujourd'hui à Erevan",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-15T12:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-15T12:24:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -3132,13 +3132,13 @@
         {
           "title": "Sur les routes d’Arménie, le danger se lit aussi dans ce qu’on ne voit pas",
           "url": "https://armenieinfo.tv/sur-les-routes-darmenie-le-danger-se-lit-aussi-dans-ce-quon-ne-voit-pas/",
-          "date": "2026-09-18T17:00:00.000Z",
+          "date": null,
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/09/ChatGPT-Image-23-aout-2026-21_42_13.png"
         },
         {
           "title": "L’enfant n’est pas une story de famille",
           "url": "https://armenieinfo.tv/lenfant-nest-pas-une-story-de-famille/",
-          "date": "2026-09-11T17:00:00.000Z",
+          "date": null,
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/09/ChatGPT-Image-7-sept.-2026-23_47_17.png"
         },
         {
@@ -10851,6 +10851,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Robotic Third Thumb Let People Tell Textures Apart Even When Switched Off",
+            "url": "https://med.news.am/en/news/43469",
+            "date": "2026-12-26T04:15:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/25/lATBbrckNexHbslH.webp"
+          },
+          {
             "title": "Study: People are living longer, but they aren't getting healthier",
             "url": "https://med.news.am/en/news/43468",
             "date": "2026-12-25T23:12:00.000Z",
@@ -10903,12 +10909,6 @@
             "url": "https://med.news.am/en/news/43457",
             "date": "2026-12-24T18:39:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/24/5gmxWcYI68V15ilG.webp"
-          },
-          {
-            "title": "JIM: SGLT2 diabetes drugs may cause tightening of the foreskin",
-            "url": "https://med.news.am/en/news/43456",
-            "date": "2026-12-24T16:28:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/24/CGKhPmIvSYu5MczX.webp"
           }
         ]
       },
@@ -11117,6 +11117,36 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "«Հրապարակ»․Կապանում խախտվում է 30 տարվա ավանդույթը․ Փարսյանը երրորդ անգամ է ստանձնում համայնքապետի պաշտոնը",
+            "url": "https://news.am/hy/news/1083691",
+            "date": "2026-12-26T04:32:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/GxbSCgqmcdbyM9TB.webp"
+          },
+          {
+            "title": "«Հրապարակ»․ Դատախազները 16,6 միլիոնի քեֆ են անելու",
+            "url": "https://news.am/hy/news/1083693",
+            "date": "2026-12-26T04:14:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/SXirIT26oNOgdMV6.webp"
+          },
+          {
+            "title": "«Հրապարակ»․ Ի՞նչ է խոստացել Փաշինյանը Պուտինին",
+            "url": "https://news.am/hy/news/1083689",
+            "date": "2026-12-26T03:46:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/RObQvODKFEEZNcXP.webp"
+          },
+          {
+            "title": "«Ժողովուրդ». ԱԺ աշխատակազմի արարողակարգի վարչության պետը կփոխվի",
+            "url": "https://news.am/hy/news/1083684",
+            "date": "2026-12-26T03:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/uQNaRhJjv1jgJ0Kb.webp"
+          },
+          {
+            "title": "«Փաստ». ՀԷՑ-ը՝ քաղաքական պատանդ. ինչպես համակարգը դարձավ իշխանության քաղաքական վրեժխնդրության զոհը",
+            "url": "https://news.am/hy/news/1083683",
+            "date": "2026-12-26T03:34:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/KsWgTfUguQv8weut.webp"
+          },
+          {
             "title": "Ռուսաստանի և Ուկրաինայի միջև Սուրբ Ծննդյան հրադադարն ավարտվել է",
             "url": "https://news.am/hy/news/1083681",
             "date": "2026-12-25T21:10:58.000Z",
@@ -11145,36 +11175,6 @@
             "url": "https://news.am/hy/news/1083676",
             "date": "2026-12-25T19:14:26.000Z",
             "image": "https://news.am/storage/media/26/12/20/mCvy6QH4kmgYTtee.webp"
-          },
-          {
-            "title": "Թուրքիան սահմանի բացմանն է պատրաստվում․ ԹՐԻՓՓ-ի հռչակագրում ֆիքսված է ճանապարհները բացելու հանձնառությունը․ Կոստանյան. Factor",
-            "url": "https://news.am/hy/news/1083675",
-            "date": "2026-12-25T18:41:39.000Z",
-            "image": "https://news.am/storage/media/26/11/24/LQuEfA7QLGeRUqEe.webp"
-          },
-          {
-            "title": "Իսրայելի նոր կառավարությանը կոչ են արել փոխել հայերի նկատմամբ քաղաքականությունը",
-            "url": "https://news.am/hy/news/1083647",
-            "date": "2026-12-25T18:01:00.000Z",
-            "image": "https://news.am/storage/media/26/11/30/poQGWhvisR1zqM6d.webp"
-          },
-          {
-            "title": "Իրանը սպառնացել է մոխրի վերածել տարածաշրջանում արհեստական բանականության ոլորտում ԱՄՆ ներդրումները",
-            "url": "https://news.am/hy/news/1083674",
-            "date": "2026-12-25T17:45:46.000Z",
-            "image": "https://news.am/storage/media/26/05/08/mcA0gGBkc7Gozm85.webp"
-          },
-          {
-            "title": "Փաշինյանի «հեքիաթները» և Իրանի դժգոհությունը․ «Օրվա ամփոփում»՝ ռուսերեն",
-            "url": "https://news.am/hy/news/1083673",
-            "date": "2026-12-25T17:35:02.000Z",
-            "image": "https://img.youtube.com/vi/-T6H_1R0Kaw/maxresdefault.jpg"
-          },
-          {
-            "title": "Ռուբեն Ռուբինյանի կարգադրությամբ ԱԺ-ում պարգևատրում են ստացել",
-            "url": "https://news.am/hy/news/1083672",
-            "date": "2026-12-25T17:29:24.000Z",
-            "image": "https://news.am/storage/media/26/12/15/176dQhlezcb7vD1S.webp"
           }
         ]
       },
@@ -11315,6 +11315,18 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "«Փաստ». Էժանացած վարդերն ու թանկացած պաշտոնյաները. ո՞ւմ «ոտերին» են սահմանափակումները",
+            "url": "https://news.am/hy/news/1083687",
+            "date": "2026-12-26T04:20:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/8hMjY1JxKqepbaTT.webp"
+          },
+          {
+            "title": "«Հրապարակ»․ Դատախազները 16,6 միլիոնի քեֆ են անելու",
+            "url": "https://news.am/hy/news/1083693",
+            "date": "2026-12-26T04:14:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/SXirIT26oNOgdMV6.webp"
+          },
+          {
             "title": "Սուրբծննդյան մթերքների գները Եվրոպայում․ ի՞նչն է թանկացել, ի՞նչն՝ էժանացել",
             "url": "https://news.am/hy/news/1083634",
             "date": "2026-12-25T20:27:00.000Z",
@@ -11361,18 +11373,6 @@
             "url": "https://news.am/hy/news/1083611",
             "date": "2026-12-25T12:44:00.000Z",
             "image": "https://news.am/storage/media/26/12/25/2jrYhSrRgMzrMSAz.webp"
-          },
-          {
-            "title": "Դոլարի ու եվրոյի փոխարժեքները կայուն են",
-            "url": "https://news.am/hy/news/1083605",
-            "date": "2026-12-25T12:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/25/ia9L9zNwGtFLznO3.webp"
-          },
-          {
-            "title": "Օվերչուկ. ԵԱՏՄ բոլոր երկրներն առանց բացառության ցանկանում են, որ Հայաստանը մնա միությունում",
-            "url": "https://news.am/hy/news/1083594",
-            "date": "2026-12-25T11:41:27.000Z",
-            "image": "https://news.am/storage/media/26/12/25/vOT9X1Ee04wzWFs1.webp"
           }
         ]
       },
@@ -11579,6 +11579,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "«Ժողովուրդ». Տնային կալանքի տակ գտնվող «քրեական հեղինակությունը» մասնակցել է զինված «ռազբորկայի»",
+            "url": "https://news.am/hy/news/1083686",
+            "date": "2026-12-26T03:58:00.000Z",
+            "image": "https://news.am/storage/media/26/12/26/pYfd5BvlfFiJUg58.webp"
+          },
+          {
             "title": "Քուվեյթում ամերիկյան ռազմաբազային հարված է հասցվել",
             "url": "https://news.am/hy/news/1083682",
             "date": "2026-12-25T21:15:26.000Z",
@@ -11631,12 +11637,6 @@
             "url": "https://news.am/hy/news/1083572",
             "date": "2026-12-25T10:42:00.000Z",
             "image": "https://news.am/storage/media/26/12/25/nXj31v4jKnz5LfAx.webp"
-          },
-          {
-            "title": "Պռոշյանում՝ դպրոցի հարակից տարածքում դեմքը հnշոտված տղամարդnւ մшրմին է հայտնաբերվել",
-            "url": "https://news.am/hy/news/1083568",
-            "date": "2026-12-25T09:23:00.000Z",
-            "image": "https://news.am/storage/media/26/12/25/n0yA06Umbjx0qRsD.webp"
           }
         ]
       },
@@ -12175,6 +12175,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Роботизированный третий палец позволил людям различать фактуру даже в выключенном состоянии",
+            "url": "https://med.news.am/ru/news/43469",
+            "date": "2026-12-26T04:15:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/25/lATBbrckNexHbslH.webp"
+          },
+          {
             "title": "Исследование: Люди живут дольше, но не становятся здоровее",
             "url": "https://med.news.am/ru/news/43468",
             "date": "2026-12-25T23:12:00.000Z",
@@ -12227,12 +12233,6 @@
             "url": "https://med.news.am/ru/news/43458",
             "date": "2026-12-25T04:28:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/24/d6mKeQaQzcSBMT4x.webp"
-          },
-          {
-            "title": "У агрессивного рака груди нашли уязвимость, связанную с ростом метастазов",
-            "url": "https://med.news.am/ru/news/43457",
-            "date": "2026-12-24T18:39:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/24/5gmxWcYI68V15ilG.webp"
           }
         ]
       },
