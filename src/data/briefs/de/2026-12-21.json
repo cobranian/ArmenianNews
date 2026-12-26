@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-21",
+  "lang": "de",
+  "generatedAt": "2026-12-21T03:33:23.613Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Heute stehen die jüngsten Entwicklungen um die Unabhängigkeitserklärung und die internationale Reaktion im Mittelpunkt.",
+  "topics": [
+    {
+      "title": "Unabhängigkeitserklärung: Journalist bestreitet Verteidigung durch obersten Rat",
+      "text": "Der Journalist Vahram Atanessian hinterfragt die „Verteidigung“ der Unabhängigkeitserklärung durch den obersten Rat. Dies geschieht im Kontext der Erklärung von Miami, die von verschiedenen Seiten bewertet wird.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36729/",
+          "title": "Déclaration d’indépendance : le journaliste Vahram Atanessian conteste sa « défense » par le Conseil suprême"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/comment-guevorg-ghazarian-envisage-son-independance-vis-a-vis-de-samvel-karapetian-et-arman-sahakian-video/",
+          "title": "Comment Guevorg Ghazarian envisage son indépendance vis-à-vis de Samvel Karapetian et Arman Sahakian : vidéo"
+        }
+      ]
+    },
+    {
+      "title": "Miamideklaration: Strategische Perspektiven für Armenien",
+      "text": "Nach Angaben von Vigen Hovsepian eröffnet die Erklärung von Miami neue strategische Möglichkeiten für Armenien. Auch D. Petrossian sieht darin einen Stärkungseffekt für die Abschreckung, weist jedoch auf fehlende totale Stabilität hin.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36750/",
+          "title": "Selon Vigen Hovsepian, la déclaration de Miami ouvre des perspectives stratégiques à l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36710/",
+          "title": "Selon D. Petrossian, la déclaration de Miami renforce la dissuasion de l’Arménie, mais n’apporte pas une stabilité totale"
+        }
+      ]
+    },
+    {
+      "title": "UN-Fonds unterstützt Armenien mit Millionenbetrag",
+      "text": "Der UN-Fonds für Verluste und Schäden hat Armenie eine Beihilfe in Höhe von 6,4 Millionen US-Dollar bewilligt. Dies unterstreicht die internationale Unterstützung für das Land.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1268754",
+          "title": "Le Fonds des Nations unies pour la réponse aux pertes et préjudices a accordé à l’Arménie une subvention de 6,4 millions de dollars"
+        }
+      ]
+    },
+    {
+      "title": "TRIPP-Ausweitung: Chancen für den Südkaukasus und Zentralasien",
+      "text": "Die Expansion von TRIPP soll nach Angabe von Pigott unprecedented Chancen für den Südkaukasus und Zentralasien schaffen. Dies dürfte wirtschaftliche Kooperationen fördern.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lexpansion-de-tripp-creera-des-opportunites-sans-precedent-pour-le-caucase-du-sud-et-lasie-centrale-selon-pigott/",
+          "title": "L’expansion de TRIPP créera des opportunités sans précédent pour le Caucase du Sud et l’Asie centrale, selon Pigott"
+        }
+      ]
+    },
+    {
+      "title": "US-Abgeordneter unterstützt Schutz armenischen Viertels in Jerusalem",
+      "text": "Ein US-Abgeordneter hat zugesagt, Unterstützung zu leisten, um das armenische Viertel in Jerusalem zu schützen. Dies zeigt das anhaltende Engagement in der Region.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/un-legislateur-americain-promet-son-soutien-pour-proteger-le-quartier-armenien-de-jerusalem/",
+          "title": "Un législateur américain promet son soutien pour protéger le quartier arménien de Jérusalem"
+        }
+      ]
+    },
+    {
+      "title": "Unabhängigkeitsvision von Guevorg Ghazarian",
+      "text": "Guevorg Ghazarian skizziert in einem Video seinen Weg zur Unabhängigkeit von Samvel Karapetian und Arman Sahakian. Dies thematisiert interne politische Dynamiken.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/comment-guevorg-ghazarian-envisage-son-independance-vis-a-vis-de-samvel-karapetian-et-arman-sahakian-video/",
+          "title": "Comment Guevorg Ghazarian envisage son indépendance vis-à-vis de Samvel Karapetian et Arman Sahakian : vidéo"
+        }
+      ]
+    }
+  ]
+}

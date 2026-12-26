@@ -18,4 +18,5 @@ export type ShortData = { slug: string } & Record<Lang, ShortLangData>
 
 // Une entrée par image du Short, la photo de l'article en tête
 // (credits.json, écrit par scripts/sync.mjs).
-export type Credit = { author: string; license: string; commonsUrl: string; width?: number; height?: number }
+// `manual` : image fournie à la main, hors de Commons (culture-short-credits.mjs).
+export type Credit = { author: string; license: string; commonsUrl?: string; manual?: boolean; width?: number; height?: number }

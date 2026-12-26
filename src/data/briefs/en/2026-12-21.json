@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-21",
+  "lang": "en",
+  "generatedAt": "2026-12-21T03:33:23.613Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Armenian and international media report on political tensions, health updates, and economic shifts shaping the region and the world.",
+  "topics": [
+    {
+      "title": "ARF Bureau Representative on State Survival",
+      "text": "Armen Rustamyan of the ARF Bureau emphasizes that a strong and viable state is essential for the survival of the Armenian people, linking state stability to national security.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/arf-bureau-representative-armen-rustamyan-a-strong-and-viable-state-is-the-key-to-our-survival/",
+          "title": "ARF Bureau Representative Armen Rustamyan: A Strong and Viable State Is the Key to Our Survival"
+        }
+      ]
+    },
+    {
+      "title": "Lilit Galstyan Hospitalization",
+      "text": "Journalist Lilit Galstyan reports that Robert Kocharyan has been taken to hospital in critical condition, drawing attention to his health status.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1082527",
+          "title": "Lilit Galstyan: Robert Kocharyan Taken to Hospital in Critical Condition"
+        }
+      ]
+    },
+    {
+      "title": "US Senate Surveillance Extension",
+      "text": "The US Senate approves an extension of a controversial foreign surveillance program, continuing debate over privacy and national security measures.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1082499",
+          "title": "US Senate approves extension of controversial foreign surveillance program"
+        }
+      ]
+    },
+    {
+      "title": "Egypt Trade Corridor",
+      "text": "Egypt is building a trade corridor aimed at linking Europe with Jordan, Iraq, and Syria, seeking to enhance regional trade routes.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1082495",
+          "title": "Egypt is building a trade corridor to link Europe with Jordan, Iraq and Syria"
+        }
+      ]
+    },
+    {
+      "title": "China GDP Forecast",
+      "text": "China forecasts record GDP growth for 2026, indicating strong economic performance and optimistic projections for the coming years.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1082507",
+          "title": "China forecasts record GDP in 2026"
+        }
+      ]
+    },
+    {
+      "title": "Armenians Return to Karabakh",
+      "text": "The Swiss government faces accusations of inaction regarding the return of more than 100,000 Armenians to Karabakh, highlighting a humanitarian and political issue.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1082526",
+          "title": "Swiss government accused of inaction over the return of more than 100,000 Armenians to Karabakh"
+        }
+      ]
+    },
+    {
+      "title": "AGBU Spain Expansion",
+      "text": "The Armenian General Benevolent Union (AGBU) expands its chapter network to Spain, strengthening the diaspora's organizational presence in Europe.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/agbu-expands-its-chapter-network-to-spain/",
+          "title": "AGBU Expands its Chapter Network to Spain"
+        }
+      ]
+    }
+  ]
+}

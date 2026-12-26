@@ -40,7 +40,7 @@ import { parseArgs } from 'node:util'
 import { parseFrontMatter, serializeFrontMatter, bodyHash } from './lib/culture-markdown.mjs'
 import { TRANSLATED, OPTIONAL, chosenImage } from './lib/culture-validate.mjs'
 import { setTopicStatus } from './lib/culture-topic.mjs'
-import { chatResilient, explain } from './lib/culture-llm.mjs'
+import { chatResilient, chatTranslate, explain } from './lib/culture-llm.mjs'
 import { translationScriptProblem } from './lib/brief-script.mjs'
 import { buildTranslateMessages, parseArticleJson, plainName } from './lib/culture-prompts.mjs'
 import { downloadImage, translationOverlap } from './lib/culture-sources.mjs'
@@ -216,7 +216,7 @@ for (const lang of values['short-only'] ? [] : langs) {
       lines.push(`- ⚠️ ${lang} — titre de la Wikipédia ${lang} écarté (pas un simple nom) : traduit sans nom en usage ; vérifiez cette source dans meta.json`)
       console.warn(`  ⚠️ ${slug}/${lang} : titre Wikipédia écarté (pas un simple nom)`)
     }
-    const res = await chatResilient({
+    const res = await chatTranslate({
       sticky,
       temperature: 0.2,
       messages: buildTranslateMessages({ lang, title: fr.data.title, description: fr.data.description, body: fr.body, nameHint }),

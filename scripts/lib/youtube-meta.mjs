@@ -90,7 +90,13 @@ export function highestBySa(licenses) {
 
 // `same` : la licence imposée (shareAlikeLicense). Sous le crédit de la photo
 // quand c'est elle qui l'impose : le texte des Shorts déjà envoyés ne change pas.
+// Le début de PHOTO[lang], sans « via Wikimedia Commons ».
+const PHOTO_BY = { fr: 'Photo : ', en: 'Photo: ', hy: 'Լուսանկարը՝ ', ru: 'Фото: ', de: 'Foto: ', it: 'Foto: ', es: 'Foto: ' }
+// Seule une adresse http(s) part dans la description : sourceUrl est écrit à la main.
+const httpUrl = (u) => (/^https?:\/\/[^\s]+$/.test(u ?? '') ? u : null)
 function photoLines(lang, credit, same) {
+  // Fournie à la main (hors Commons) : son crédit, et sa source s'il y en a une.
+  if (credit.manual) return [`${PHOTO_BY[lang]}${[credit.author, credit.license].filter(Boolean).join(', ')}`, ...(httpUrl(credit.sourceUrl) ? [credit.sourceUrl] : [])]
   const lic = PD[lang] && /^public domain$/i.test(credit.license) ? PD[lang] : credit.license
   const lines = [PHOTO[lang](credit.author, lic), credit.commonsUrl]
   if (same && same === credit.license) lines.push(SAME[lang](same))
@@ -108,12 +114,17 @@ export function youtubeMeta({ slug, lang, short, credit, music }) {
   // `credit` : une photo, ou toutes celles du Short (une par fait),
   // dédoublonnées par page Commons.
   // Auteur et licence nettoyés (cleanCredit) : texte Commons, éditable par tous.
-  const credits = [...new Map((Array.isArray(credit) ? credit : [credit]).map((c) => [c.commonsUrl, { ...c, author: cleanCredit(c.author), license: cleanCredit(c.license) }])).values()]
+  // Une image fournie à la main n'a pas de page Commons : sa source, sinon son crédit.
+  const credits = [...new Map((Array.isArray(credit) ? credit : [credit]).map((c) => ({ ...c, author: cleanCredit(c.author), license: cleanCredit(c.license) })).map((c) => [c.commonsUrl ?? `manual:${c.sourceUrl ?? c.author}`, c])).values()]
+  // Une image hors Commons n'est pas sous licence libre : la vidéo ne peut
+  // pas se dire « sous la même licence » que ses autres photos.
+  const closed = credits.some((c) => c.manual)
   // Une piste CC BY-SA (mazia, otar) oblige elle aussi la vidéo à la même
   // licence, quelle que soit la photo : la ligne suit alors son crédit. Une
   // seule photo garde la règle d'origine (texte des Shorts déjà publiés).
-  const same =
-    credits.length === 1
+  const same = closed
+    ? null
+    : credits.length === 1
       ? shareAlikeLicense(credits[0].license, TRACKS[music].license)
       : highestBySa([...credits.map((c) => c.license), TRACKS[music].license])
   // La ligne de même licence, une seule fois : sous la première photo qui

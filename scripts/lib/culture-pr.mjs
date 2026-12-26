@@ -5,6 +5,7 @@ import { OVERLAP_THRESHOLD } from './culture-overlap.mjs'
 import { AUTO_START, AUTO_END, FACTS_CHECKED, factsChecked } from './culture-checkbox.mjs'
 import { contentProblems } from './culture-markdown.mjs'
 import { QUESTION_FALLBACK } from './culture-short.mjs'
+import { isManual, shortImageFile } from './culture-short-credits.mjs'
 
 const pct = (x) => `${(x * 100).toFixed(1)} %`
 
@@ -140,6 +141,10 @@ export function buildAutoSection({ title, description, frBody = '', meta, unsupp
   if (meta.shortImages?.length) {
     lines.push('1. photo de l’article (ci-dessus)')
     meta.shortImages.forEach((c, i) => {
+      if (isManual(c)) {
+        lines.push(`${i + 2}. **fournie à la main** (\`${shortImageFile(c)}\`) : ${mdEscape(c.file ?? c.manual)} — ${inlineCode(c.author)}${c.license ? `, ${inlineCode(c.license)}` : ''}`)
+        return
+      }
       lines.push(`${i + 2}. [${mdEscape(c.file)}](${c.commonsUrl}) — ${inlineCode(c.author)}, ${inlineCode(c.license)}`, `   <img src="${attr(c.thumbUrl)}" width="160">`)
     })
     lines.push('', 'Pour en remplacer une : changez son `"file"` dans `meta.json` → `shortImages` par un autre fichier Commons (`File:…`), **avant** de cocher la case.')

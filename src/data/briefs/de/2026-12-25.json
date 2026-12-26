@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-25",
+  "lang": "de",
+  "generatedAt": "2026-12-25T03:30:10.281Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Die armenische Nachrichtenlage am Tag umfasst politische Entwicklungen, diplomatische Aktivitäten und wirtschaftliche Themen.",
+  "topics": [
+    {
+      "title": "Armenische Regierung betont Bildungszugänglichkeit",
+      "text": "Die Regierung habe das strategische Ziel, die Zugänglichkeit von Bildung zu garantieren und deren höchste Qualität sicherzustellen. Zudem führt die Exekutive künstliche Intelligenz und neue Regeln im öffentlichen Beschaffungswesen ein.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269232",
+          "title": "Premier ministre։ l’objectif stratégique du gouvernement est de garantir l’accessibilité de l’éducation et d’en assurer la plus haute qualité"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269182",
+          "title": "Le gouvernement introduit l’intelligence artificielle et de nouvelles règles dans le système de passation des marchés publics"
+        }
+      ]
+    },
+    {
+      "title": "Diplomatische Aktivitäten und Grenzfragen",
+      "text": "Der armenische Außenminister besuche Georgien zu einem offiziellen Besuch. Der azerbaidschanische Außenminister Bayramov betonte, dass die Frage der Enklaven und Exklaven zwischen Armenien und Aserbaidschan im Rahmen der Grenzziehung gelöst werden müsse. Auch ein Abkommen für die nächsten ministeriellen Sitzungen des Formats „3+3“ stehe bevor.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269239",
+          "title": "Le ministre arménien des Affaires étrangères et du Commerce international sera en visite officielle en Géorgie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269211",
+          "title": "Bayramov affirme que la question des enclaves et des exclaves entre l’Arménie et l’Azerbaïdjan doit être réglée dans le cadre de la délimitation de la frontière"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269206",
+          "title": "Un accord a été trouvé pour tenir les deux prochaines réunions ministérielles du format « 3+3 » en Azerbaïdjan et en Arménie"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269202",
+          "title": "Baïramov fait état d’un élargissement des relations commerciales entre l’Arménie et l’Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Namensappointments im diplomatischen Dienst",
+      "text": "Arman Hovhannisyan wurde zum Leiter der armenischen Mission bei der NATO ernannt. Zudem überreichte der neue japanische Botschafter in Armenien seine Akkreditierung. Auch Arman Israelyan wurde als Botschafter in den Niederlanden und Karine Sujayan als Botschafterin in Griechenland akkreditiert.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269223",
+          "title": "Arman Hovhannisyan nommé chef de la mission de l’Arménie auprès de l’OTAN"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269222",
+          "title": "Le nouvel ambassadeur du Japon en Arménie a présenté ses lettres de créance à Vahagn Khatchatourian"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269220",
+          "title": "Arman Israelyan nommé ambassadeur de la République d’Arménie aux Pays-Bas"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269217",
+          "title": "Karine Sujayan nommée ambassadrice de la République d’Arménie en Grèce"
+        }
+      ]
+    },
+    {
+      "title": "Todesfall in der armenischen Presse",
+      "text": "Vahram Atanessian, ehemaliger Journalist und Deputierter von Armenien und Artsach, ist im Alter von 67 Jahren verstorben.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36776/",
+          "title": "Décès de Vahram Atanessian, journaliste et ancien député arménien et artsakhiote, à 67 ans"
+        }
+      ]
+    },
+    {
+      "title": "Sportliche Entwicklungen",
+      "text": "Die Verbände für Judo und traditionelles Wushu unterstützen die Kandidatur von Arayik Harutyunyan zum Präsidenten des armenischen Nationalen Olympischen Komitees.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269236",
+          "title": "Les fédérations de judo et de wushu traditionnel soutiennent la candidature d’Arayik Harutyunyan à la présidence du Comité national olympique arménien"
+        }
+      ]
+    }
+  ]
+}

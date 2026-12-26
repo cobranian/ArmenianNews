@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-24",
+  "lang": "de",
+  "generatedAt": "2026-12-24T04:30:18.822Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Die armenische Nachrichtenlage am heutigen Tag wird von politischen Entwicklungen und gesellschaftlichen Debatten bestimmt.",
+  "topics": [
+    {
+      "title": "Pachinian nach Miami-Reise: Triumph oder Verlust für Armenien?",
+      "text": "Nach einem Auftritt in Miami feiert Premierminister Nikol Pashinyan einen Erfolg. Ob er dabei die Interessen Armeniens vollständig wahrnehmen kann, bleibt jedoch umstritten. Es wird diskutiert, ob der politische Gewinn vor Ort auf die innere Situation Rücksicht nimmt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/podcast-pachinian-triomphe-a-miami-mais-perd-il-larmenie/",
+          "title": "Podcast | Pachinian triomphe à Miami, mais perd-il l’Arménie ?"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-preside-la-10e-reunion-du-comite-dinvestissement-public/",
+          "title": "Le Premier ministre Pachinian préside la 10e réunion du Comité d’investissement public"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016150",
+          "title": "Entre l'UE et l'Union eurasiatique, Pachinian promet de laisser le dernier mot aux Arméniens"
+        }
+      ]
+    },
+    {
+      "title": "Yuri Avagyan kritisiert Machtanspruch großer Parteien",
+      "text": "Bei lokalen Wahlen zieht Yuri Avagyan scharfe Kritik an den etablierten Parteien. Er wirft diesen vor, Notable gezielt auszuschalten. Stattdessen fordert er mehr Bürgerlisten und eine Öffnung des politischen Systems für neue Kräfte.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36736/",
+          "title": "Locales : Yuri Avagyan dénonce la « chasse » des grands partis aux notables et plaide pour des listes citoyennes"
+        }
+      ]
+    },
+    {
+      "title": "Lil Pump erobert Erevan: Rap-Kultur im Zentrum",
+      "text": "Die internationale Rap-Legende Lil Pump hat eine zentrale Straße in Jerewan unsicher gemacht. Das Ereignis steht im Zeichen der modernen Popkultur in Armenien und zieht große Aufmerksamkeit auf sich. Es zeigt das wachsende Interesse an internationalen Künstlerauftritten im Land.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269089",
+          "title": "Le rappeur de renommée mondiale Lil Pump a balayé une rue du centre d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Goldsuche in Lori: Heftige Diskussionen um Umweltrisiken",
+      "text": "In der Provinz Lori sorgt die Rohstoffexploration für große Unruhe. Die Bevölkerung und Experten führen hitzige Debatten über die ökologischen und sozialen Folgen des Goldabbaus. Es geht um ein sensibles Gleichgewicht zwischen Wirtschaft und Natur.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lexploration-aurifere-suscite-un-debat-houleux-dans-la-province-de-lori-en-armenie/",
+          "title": "L’exploration aurifère suscite un débat houleux dans la province de Lori en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Rapper Lil Pump sorgt für Aufsehen in Jerewan",
+      "text": "Der weltweit bekannte Rapper Lil Pump hat in Jerewan für Schlagzeilen gesorgt. Sein Auftritt in der Innenstadt zieht zahlreiche Fans an und thematisiert die zeitgenössische Musikszene des Landes. Es ist ein Zeichen für die Öffnung der armenischen Kulturszene nach außen.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269089",
+          "title": "Le rappeur de renommée mondiale Lil Pump a balayé une rue du centre d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Rüstung und Sicherheit: Neue Impulse für das Olympische Komitee",
+      "text": "Die armenische Hantelverbände kandidiert Arayik Harutyunyan für das Amt des Präsidenten des nationalen Olympischen Komitees. Die Präsentation der Kandidatur steht im Fokus sportlicher Neuausrichtung. Es geht um die Zukunft des Sports und der Verbandsstrukturen im Land.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269059",
+          "title": "La Fédération arménienne d’haltérophilie présentera la candidature d’Arayik Harutyunyan à la présidence du Comité national olympique d’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Verfassungsreform und Justizabhängigkeit",
+      "text": "Mit der neuen Verfassung könnten Richter künftig stärker von der Regierungsmehrheit abhängig werden. Dies wirft Fragen nach der Unabhängigkeit der Justiz auf. Kritiker befürchten einen Einflussnahmepotenzial auf Gerichtsentscheidungen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016159",
+          "title": "Avec la nouvelle Constitution, les juges pourraient dépendre de la majorité au pouvoir"
+        }
+      ]
+    }
+  ]
+}

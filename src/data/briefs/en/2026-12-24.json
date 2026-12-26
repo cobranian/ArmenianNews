@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-24",
+  "lang": "en",
+  "generatedAt": "2026-12-24T03:36:25.709Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Daily overview of Armenian and international news.",
+  "topics": [
+    {
+      "title": "Armenian-American museum and cultural events",
+      "text": "The Armenian American Museum announced a limited-edition Glenmorangie whisky release, while author Mary Balian released an Armenian Christmas album and Raffi Joe Wartanian brought the oud into Americana with \"Makam Delta.\"",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/armenian-american-museum-announces-exclusive-limited-edition-glenmorangie-whisky-release/",
+          "title": "Armenian American Museum Announces Exclusive Limited-Edition Glenmorangie Whisky Release"
+        },
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/mary-balian-releases-armenian-christmas-album/",
+          "title": "Mary Balian Releases Armenian Christmas Album"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/23/with-makam-delta-raffi-joe-wartanian-brings-the-oud-into-americana/",
+          "title": "With “Makam Delta,” Raffi Joe Wartanian brings the oud into Americana"
+        }
+      ]
+    },
+    {
+      "title": "Political developments and international relations",
+      "text": "Over 70 U.S. senators and representatives challenged Trump's reversal on Azerbaijan aid, while the ANCA-WR renewed board leadership. The European treaty body urged Armenia to halt the Amulsar gold mine, and opposition figures visited former President Kocharyan. Armenia's stance on Eurasian Union membership and constitutional changes were also discussed.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/anca-wr-announces-renewed-board-leadership-and-welcomes-three-new-members-2/",
+          "title": "ANCA-WR Announces Renewed Board Leadership and Welcomes Three New Members"
+        },
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/70-u-s-senators-representatives-challenge-trumps-reckless-reversal-to-allow-u-s-aid-to-azerbaijan/",
+          "title": "70+ U.S. Senators, Representatives Challenge Trump’s Reckless Reversal to Allow U.S. Aid to Azerbaijan"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/23/european-treaty-body-asks-armenian-authorities-to-halt-amulsar-gold-mine/",
+          "title": "European treaty body asks Armenian authorities to halt Amulsar gold mine"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016170",
+          "title": "Armenia to decide on Eurasian Union membership in 2027"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/23/over-70-senators-and-representatives-call-for-enforcement-of-section-907/",
+          "title": "Over 70 senators and representatives call for enforcement of Section 907"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016169",
+          "title": "Press freedom trend in Armenia is negative, Nouneh Sarkissian says"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016159",
+          "title": "Armenia's new constitution could make judges dependent on the ruling majority"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083117",
+          "title": "Court considering preventive measures of Armenia ex-President Robert Kocharyan and his son"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083120",
+          "title": "Georgian legislature head explains why Armenia and Azerbaijan were invited to G20 summit, but Georgia was not"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083108",
+          "title": "Opposition \"Armenia\" parliamentary faction leader visits former President Robert Kocharyan in hospital, says there is no significant positive change in his health"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083103",
+          "title": "Armenia former President Robert Kocharyan's office chief on justice minister's statement: They don't tell such ugly lies with such beautiful face"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083101",
+          "title": "Armenia 2nd President Robert Kocharyan's health condition was already sufficient for his preventive measure of detention to be commuted, his lawyer states"
+        }
+      ]
+    },
+    {
+      "title": "Economy and finance",
+      "text": "The Central Bank of Armenia reported exchange rates and precious metal prices. News outlets discussed the potential end of liquid gas supplies in Armenia and the impact of domestic political shifts linked to Russian approval. US dollar rates were steady while the euro declined.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269078",
+          "title": "Central Bank of Armenia: exchange rates and prices of precious metals - 23-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269076",
+          "title": "Asian Stocks up - 23-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269074",
+          "title": "Pashinyan chairs regular Security Council meeting"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083155",
+          "title": "Armenia Security Council holds regular meeting (VIDEO)"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269014",
+          "title": "European Stocks up - 22-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269013",
+          "title": "US stocks down - 22-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269012",
+          "title": "NYMEX: Precious Metals Prices Down - 22-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269011",
+          "title": "Oil Prices Up - 22-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269069",
+          "title": "Arayik Harutyunyan comments on “turning point” developments at National Olympic Committee"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083152",
+          "title": "US dollar exchange rate steady, euro down in Armenia"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083040",
+          "title": "Newspaper: Armenia’s Pashinyan will turn on domestic political “meat grinder” if he gets “approval” from Russia’s Putin, source says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083036",
+          "title": "Newspaper: There may be no liquid gas at all in Armenia by year’s end"
+        }
+      ]
+    },
+    {
+      "title": "Society and health",
+      "text": "Scientists mapped cancer cell vulnerabilities, while research linked disrupted circadian rhythms to depression. In Armenia, children account for most respiratory infection cases, and Yerevan ended free electric car parking. Globally, protests in Lebanon and legal cases involving former officials featured prominently.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43450",
+          "title": "Scientists map cancer cell vulnerabilities that could help guide the development of new treatments"
+        },
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/lapd-investigates-death-of-arman-vardanyan-brought-to-hospital-with-gunshot-wound/",
+          "title": "LAPD investigates death of Arman Vardanyan brought to hospital with gunshot wound"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43449",
+          "title": "Estrogen creams for younger-looking skin: Do they work?"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43448",
+          "title": "Vomiting minutes or hours after feeding: Researchers explain how to recognize cow’s milk allergy in infants"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269067",
+          "title": "Children and adolescents account for 78% of respiratory infection cases in Armenia, hospitalizations decline"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269066",
+          "title": "Yerevan to end free parking for electric cars as vehicle numbers grow"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43446",
+          "title": "BMC Psychiatry: Disrupted circadian rhythms predict new depressive episodes"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43445",
+          "title": "Brain: Some patients in a vegetative state retain covert consciousness"
+        },
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43442",
+          "title": "Three cups of coffee a day: Study finds an unexpected link to aging"
+        }
+      ]
+    },
+    {
+      "title": "Sports",
+      "text": "Al-Nassr won the Saudi Super Cup with Ronaldo scoring his 992th goal. Armenian karateka Yura Zalyan won a people's choice award, and Arayik Harutyunyan commented on National Olympic Committee developments. Hoksen Mirzoyan was appointed acting president ahead of January elections.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/171099/",
+          "title": "Al-Nassr win Saudi Super Cup, Ronaldo scored his 992nd goal, and Spertsyan took part in the match (video)"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083155",
+          "title": "Armenia Security Council holds regular meeting (VIDEO)"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/23/hoksen-mirzoyan-appointed-acting-president-of-armenian-national-olympic-committee-elections-set-for-january-23/",
+          "title": "Hoksen Mirzoyan appointed acting President of Armenian National Olympic Committee, elections set for January 23"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269059",
+          "title": "Arayik Harutyunyan named as candidate for National Olympic Committee of Armenia presidency"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269051",
+          "title": "Oksen Mirzoyan appointed ARMNOC acting president until January 23 elections"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269024",
+          "title": "Karateka Yura Zalyan wins 2026 People's Choice Award in Armenia's annual sports accolades"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/171085/",
+          "title": "The strongest football leagues in the world"
+        },
+        {
+          "source": "newsam",
+          "url": "https://sport.news.am/eng/news/171084/",
+          "title": "Vinicius: I’m going through a difficult period right now"
+        }
+      ]
+    },
+    {
+      "title": "World news",
+      "text": "London tasked its ambassador to Spain with resetting EU relations. France announced presidential elections for April. Israel's position on Ukraine was reassured to Russia. Hezbollah supporters protested in Lebanon and Seoul. Turkish leader Erdogan commented on regional conflicts and cinema.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269102",
+          "title": "London tasks British ambassador to Spain with resetting relations with EU"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269097",
+          "title": "France to hold presidential election on 11 and 25 April"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269092",
+          "title": "5,000 people protest against impeachment of Supreme Court chief justice in Seoul"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269083",
+          "title": "Israel has assured Russia its position on Ukraine will remain unchanged, Russian Foreign Ministry says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083171",
+          "title": "Israel arrests man who threatened to kill new PM Eisenkot"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269081",
+          "title": "Hezbollah supporters block roads in Lebanon"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/23/rapper-50-cent-pardoned-of-drug-related-crimes-he-committed-at-19/",
+          "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269009",
+          "title": "Clint Eastwood dead at 96"
+        }
+      ]
+    }
+  ]
+}

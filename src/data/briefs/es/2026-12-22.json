@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-22",
+  "lang": "es",
+  "generatedAt": "2026-12-22T03:31:07.061Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa destaca la actividad diplomática de Armenia en torno a la Declaración de Miami, la situación sísmica en la región, la salud del expresidente Kocharyan y los avances en infraestructura aeroportuaria.",
+  "topics": [
+    {
+      "title": "Acuerdos y reacciones tras la Declaración de Miami",
+      "text": "Armenia abrió la puerta a la adhesión de Rusia a la Declaración de Miami mientras se difunden opiniones a favor y en contra del acuerdo firmado. El primer ministro Pashinyan realizó declaraciones sobre los entendimientos alcanzados y se confirmó la invitación armenia a la Cumbre del G20 en Miami.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-abre-puerta-rusia-declaracion-miami/",
+          "title": "Armenia abre la puerta a que Rusia adhiera a la Declaración de Miami"
+        },
+        {
+          "source": "norsevan",
+          "url": "https://www.norsevan.com/post/opiniones-a-favor-y-en-contra-del-acuerdo-firmado-en-miami",
+          "title": "Opiniones a favor y en contra del acuerdo firmado en Miami"
+        },
+        {
+          "source": "norsevan",
+          "url": "https://www.norsevan.com/post/texto-completo-del-acuerdo-firmado-en-miami",
+          "title": "Texto completo del acuerdo firmado en Miami"
+        },
+        {
+          "source": "norsevan",
+          "url": "https://www.norsevan.com/post/declaraciones-de-pashinyan-sobre-los-acuerdos-alcanzados-en-miami",
+          "title": "Declaraciones de Pashinyan sobre los acuerdos alcanzados en Miami"
+        },
+        {
+          "source": "norsevan",
+          "url": "https://www.norsevan.com/post/armenia-estuvo-invitada-a-la-cumbre-del-g20-en-miami",
+          "title": "Armenia estuvo invitada a la Cumbre del G20 en Miami"
+        }
+      ]
+    },
+    {
+      "title": "Actividad sísmica en Armenia y Turquía",
+      "text": "Continúan los movimientos sísmicos en la zona fronteriza entre Armenia y Turquía. El terremoto registrado en territorio turco también se sintió en Armenia, según confirmaron fuentes oficiales.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "norsevan",
+          "url": "https://www.norsevan.com/post/siguen-los-movimientos-sismicos-en-armenia-y-turquia",
+          "title": "Siguen los movimientos sísmicos en Armenia y Turquía"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268873",
+          "title": "El terremoto registrado en Turquía también se sintió en Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Estado de salud del expresidente Robert Kocharyan",
+      "text": "Robert Kocharyan ingresó en cuidados intensivos en Ereván, lo que reaviva la tensión política con la oposición. Posteriormente, fuentes oficiales indicaron que su estado de salud es estable.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/robert-kocharyan-hospitalizado-erevan-2026/",
+          "title": "Robert Kocharyan ingresa a cuidados intensivos en Ereván y reaviva el pulso opositor"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268814",
+          "title": "El estado de salud de Robert Kocharyan es estable"
+        }
+      ]
+    },
+    {
+      "title": "Nueva terminal del aeropuerto de Zvartnots",
+      "text": "Armenia anunció que la construcción de la nueva terminal del aeropuerto de Zvartnots entrará en su fase activa en 2028. El proyecto fue presentado con un diseño a cargo del estudio Herzog & de Meuron.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/armenia-anuncio-que-la-construccion-de-la-nueva-terminal-del-aeropuerto-de-zvartnots-comenzara-su-fase-activa-en-2028/",
+          "title": "Armenia anunció que la construcción de la nueva terminal del aeropuerto de Zvartnots comenzará su fase activa en 2028"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/zvartnots-nueva-terminal-armenia-herzog-de-meuron/",
+          "title": "Zvartnots presenta su nueva terminal en Armenia con diseño de Herzog & de Meuron"
+        }
+      ]
+    },
+    {
+      "title": "Visita oficial del primer ministro a Rusia",
+      "text": "El primer ministro de Armenia viajó a Rusia en visita oficial. Desde Moscú, Peskov señaló que, por el momento, parten de la premisa de que Armenia no se retira de ninguna organización.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268867",
+          "title": "Peskov: “«Por el momento, partimos de la premisa de que Armenia no se retira de ninguna organización”"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268850",
+          "title": "El primer ministro de Armenia viajó a Rusia en visita oficial"
+        }
+      ]
+    },
+    {
+      "title": "Inversiones euroasiáticas y comercio con Irán",
+      "text": "Las inversiones euroasiáticas en Armenia alcanzaron los 5.700 millones de dólares. Paralelamente, Washington cuestiona el comercio de Armenia con Irán.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/inversiones-euroasiaticas-armenia-2026/",
+          "title": "Inversiones euroasiáticas en Armenia alcanzan US$5.700 millones"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/washington-cuestiona-comercio-armenia-iran-sanciones/",
+          "title": "Washington cuestiona el comercio de Armenia con Irán"
+        }
+      ]
+    },
+    {
+      "title": "Armenia será sede de Eurovisión Junior 2025",
+      "text": "Armenia acogerá la 25ª edición aniversario de Eurovisión Junior, consolidándose como anfitriona del certamen infantil europeo.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1268744",
+          "title": "Armenia será sede de la 25ª edición aniversario de Eurovisión Junior"
+        }
+      ]
+    }
+  ]
+}

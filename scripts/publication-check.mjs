@@ -6,7 +6,7 @@
 //
 //   node scripts/publication-check.mjs --body <issue.md> --comment <comment.md> [--previous <ancien-corps.md>]
 //
-// Variables : GEMINI_API_KEY, OPENROUTER_API_KEY (et ARTICLES_*), les secrets
+// Variables : GEMINI_API_KEY, GEMINI_FREE_API_KEY, OPENROUTER_API_KEY (et ARTICLES_*), les secrets
 // des réseaux, SOCIAL_LIVE, GH_TOKEN et GITHUB_REPOSITORY (API GitHub).
 // Chaque mesure échoue seule : une API muette devient une ligne du tableau,
 // jamais un tableau absent.
@@ -21,7 +21,7 @@ import { checkPause } from './lib/culture-pause.mjs'
 import { sonderTout } from './radio-check.mjs'
 import { chat, llmConfig, explain, CULTURE_FALLBACK_MODELS, OPENROUTER_BASE_URL } from './lib/culture-llm.mjs'
 import { checkAccounts } from './lib/account-check.mjs'
-import { parseServiceAccount, jwtAssertion, listUrl, TOKEN_URL } from './lib/gsc.mjs'
+import { parseServiceAccount, jwtAssertion, listUrl, TOKEN_URL, INSPECT_URL, inspectBody, inspectionState, sitemapUrls } from './lib/gsc.mjs'
 import { SITES } from '../sites.config.js'
 import { CHANNELS, ledgerFailures, redact, reelItems } from './lib/social.mjs'
 import { readReels } from './lib/reels-add.mjs'
@@ -42,6 +42,7 @@ import {
   checkYoutubeQueue,
   checkVideoCatchup,
   checkIndexing,
+  checkIndexCoverage,
   checkScraper,
   scrapeFailures,
   lastOutcome,
@@ -87,7 +88,12 @@ async function probe(cfg) {
 async function models() {
   const cfg = llmConfig(env)
   const label = /openrouter\.ai/.test(cfg.baseUrl) ? 'OpenRouter (principal)' : 'Gemini'
-  const primary = { label, model: cfg.model, ...(await probe({ ...cfg, label })) }
+  // Deux clés Gemini : chacune est sondée SEULE. La sonde gratuite ne doit pas
+  // retomber sur la payante (elle dirait toujours « ok »), et le « principal »
+  // reste la clé payante, celle dont la panne arrête tout.
+  const { paidKey, ...freeCfg } = cfg
+  const free = paidKey ? await probe({ ...freeCfg, label: 'Gemini gratuit' }) : undefined
+  const primary = { label, model: cfg.model, ...(await probe({ ...freeCfg, ...(paidKey ? { apiKey: paidKey } : {}), label })) }
   const fallbacks = []
   for (const model of CULTURE_FALLBACK_MODELS) {
     if (!env.OPENROUTER_API_KEY) {
@@ -96,7 +102,7 @@ async function models() {
     }
     fallbacks.push({ model, ...(await probe({ baseUrl: OPENROUTER_BASE_URL, model, apiKey: env.OPENROUTER_API_KEY, label: 'OpenRouter' })) })
   }
-  return checkModels({ primary, fallbacks })
+  return checkModels({ primary, fallbacks, free })
 }
 
 // --- GitHub
@@ -159,6 +165,7 @@ async function social() {
   return checkSocial({ live: env.SOCIAL_LIVE === '1', accounts, tokens, failures: ledgerFailures(ledger), reels })
 }
 // Google : une vraie connexion, en LECTURE seule (liste des sitemaps).
+let googleToken = null
 async function googleAccess() {
   const sa = parseServiceAccount(env.GSC_SERVICE_ACCOUNT)
   if (!sa) return null
@@ -170,6 +177,7 @@ async function googleAccess() {
   })
   const t = await tok.json().catch(() => ({}))
   if (!t.access_token) return Object.keys(SITES).map((site) => ({ site, ok: false, error: `clé refusée par Google (HTTP ${tok.status} ${t.error ?? ''})` }))
+  googleToken = t.access_token
   const out = []
   for (const [site, cfg] of Object.entries(SITES)) {
     const res = await fetch(listUrl(cfg.host), { headers: { authorization: `Bearer ${t.access_token}` }, signal: AbortSignal.timeout(30_000) })
@@ -178,6 +186,64 @@ async function googleAccess() {
     else out.push({ site, ok: true, lastSubmitted: (body.sitemap ?? []).map((m) => m.lastSubmitted).filter(Boolean).sort().at(-1) ?? null })
   }
   return out
+}
+
+// Ce que Google a indexé : chaque URL du sitemap EN LIGNE passée à l'API
+// d'inspection (lecture seule). ~1 000 appels pour les deux vitrines, par 6 à
+// la fois. Le quota (2 000 par jour et par propriété) tient deux passages
+// planifiés et un passage sur échec ; au-delà Google répond 429, et la ligne
+// dit « non mesurée » au lieu de mentir.
+const INSPECT_PARALLEL = 6
+async function inspect(host, url) {
+  const res = await fetch(INSPECT_URL, {
+    method: 'POST',
+    headers: { authorization: `Bearer ${googleToken}`, 'content-type': 'application/json' },
+    body: JSON.stringify(inspectBody(host, url)),
+    signal: AbortSignal.timeout(60_000),
+  })
+  if (!res.ok) throw new Error(res.status === 429 ? 'quota du jour atteint' : `HTTP ${res.status}`)
+  return inspectionState(await res.json())
+}
+async function googleCoverage(access) {
+  if (!access || !googleToken) return null
+  const out = []
+  for (const [site, cfg] of Object.entries(SITES)) {
+    if (!access.find((a) => a.site === site)?.ok) continue
+    try {
+      const sm = await fetch(`${new URL(cfg.host).origin}/sitemap.xml`, { signal: AbortSignal.timeout(30_000) })
+      if (!sm.ok) throw new Error(`sitemap HTTP ${sm.status}`)
+      const urls = sitemapUrls(await sm.text())
+      if (!urls.length) throw new Error('sitemap vide')
+      const missing = []
+      let next = 0
+      let failed = null
+      await Promise.all(
+        Array.from({ length: INSPECT_PARALLEL }, async () => {
+          while (next < urls.length && !failed) {
+            const url = urls[next++]
+            try {
+              const r = await inspect(cfg.host, url)
+              if (!r.indexed) missing.push({ url, state: r.state })
+            } catch (e) {
+              failed = e
+            }
+          }
+        }),
+      )
+      if (failed) throw failed
+      missing.sort((a, b) => a.url.localeCompare(b.url))
+      out.push({ site, total: urls.length, missing })
+    } catch (e) {
+      out.push({ site, error: e.name === 'TimeoutError' ? 'délai dépassé' : e.message })
+    }
+  }
+  return out
+}
+async function indexing() {
+  const access = await googleAccess()
+  const coverage = await googleCoverage(access)
+  for (const c of coverage ?? []) for (const m of c.missing ?? []) console.log(`hors index  ${m.url}  (${m.state})`)
+  return [...checkIndexing({ google: access }), ...checkIndexCoverage(coverage, now)]
 }
 
 // --- Le scrape horaire : les données du dépôt (le checkout est `main`, où le
@@ -289,7 +355,7 @@ const sections = [
   await guarded('📻 Radios', radios),
   await guarded('🎬 Vidéos', videos),
   await guarded('✋ Publication à la main', manual),
-  await guarded('🔎 Référencement', async () => checkIndexing({ google: await googleAccess() })),
+  await guarded('🔎 Référencement', indexing),
   await guarded('📅 Échéances', async () => checkDeadlines(now)),
 ]
 

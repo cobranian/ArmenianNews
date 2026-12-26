@@ -106,19 +106,14 @@
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
         "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "facebook-org": {
@@ -227,19 +222,14 @@
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
         "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "instagram-org": {
@@ -317,14 +307,12 @@
         "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
         "reel:royaume-armenien-de-cilicie": "2026-12-18T20:34:59.348Z",
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
-        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "instagram-reel/media : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-23T20:35:57.408Z",
+        "reel:art-du-tapis-armenien": "2026-12-24T20:35:41.965Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "bluesky-ch": {
@@ -392,7 +380,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "bluesky-org": {
@@ -460,7 +450,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "telegram-ch": {
@@ -528,7 +520,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "telegram-org": {
@@ -596,7 +590,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "telegram-de": {
@@ -660,7 +656,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "telegram-it": {
@@ -724,7 +722,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "telegram-es": {
@@ -780,7 +780,9 @@
         "culture:momik-architecte-et-sculpteur-medieval": "2026-12-17T18:03:44.813Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "telegram-hy": {
@@ -850,7 +852,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T18:03:44.813Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "telegram-ru": {
@@ -921,7 +925,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "facebook-de": {
@@ -1028,19 +1034,14 @@
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
         "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "facebook-it": {
@@ -1147,19 +1148,14 @@
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
         "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "facebook-es": {
@@ -1258,19 +1254,14 @@
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
         "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "instagram-es": {
@@ -1337,19 +1328,12 @@
         "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
         "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z",
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
-        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "instagram-reel/media : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "instagram-reel/media : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "facebook-hy": {
@@ -1462,19 +1446,14 @@
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
         "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "instagram-de": {
@@ -1550,14 +1529,12 @@
         "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
         "reel:royaume-armenien-de-cilicie": "2026-12-18T20:34:59.348Z",
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
-        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "instagram-reel/media : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-23T20:35:57.408Z",
+        "reel:art-du-tapis-armenien": "2026-12-24T20:35:41.965Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "bluesky-de": {
@@ -1621,7 +1598,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "bluesky-it": {
@@ -1685,7 +1664,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "bluesky-es": {
@@ -1741,7 +1722,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "bluesky-hy": {
@@ -1811,7 +1794,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "facebook-ru": {
@@ -1925,19 +1910,14 @@
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
         "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
-      },
-      "failed": {
-        "reel:royaume-armenien-de-cilicie": {
-          "attempts": 3,
-          "last": "2026-11-10T15:33:26.933Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        },
-        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": {
-          "attempts": 3,
-          "last": "2026-11-10T18:32:20.209Z",
-          "error": "facebook-reel/start : HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-        }
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "bluesky-ru": {
@@ -2008,7 +1988,9 @@
         "culture:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T15:11:41.214Z",
         "culture:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-18T22:50:19.461Z",
         "culture:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-19T21:40:19.257Z",
-        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z"
+        "culture:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-20T20:14:26.550Z",
+        "culture:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T08:34:14.588Z",
+        "culture:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T17:36:10.420Z"
       }
     },
     "instagram-it": {
@@ -2114,7 +2096,12 @@
         "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
         "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z",
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
-        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z"
+        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "instagram-hy": {
@@ -2220,7 +2207,12 @@
         "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
         "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z",
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
-        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z"
+        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "instagram-ru": {
@@ -2326,7 +2318,12 @@
         "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
         "reel:bataille-d-avarayr-et-vardan-mamikonian": "2026-12-18T20:34:59.348Z",
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
-        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z"
+        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:royaume-armenien-de-cilicie": "2026-12-23T20:35:57.408Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-24T20:35:41.965Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     },
     "instagram-ch": {
@@ -2439,7 +2436,12 @@
         "reel:mkhitar-goch-et-la-codification-du-droit-armenien": "2026-12-17T20:50:32.294Z",
         "reel:royaume-armenien-de-cilicie": "2026-12-18T20:34:59.348Z",
         "reel:achot-ier-d-armenie-et-la-renaissance-bagratide": "2026-12-19T20:38:10.995Z",
-        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z"
+        "reel:tigran-mansourian-et-l-ame-de-la-musique-savante-armenienne-contemporaine": "2026-12-20T20:14:26.550Z",
+        "reel:parouir-sevak-voix-majeure-de-la-poesie-armenienne-du-xxe-siecle": "2026-12-21T20:13:43.838Z",
+        "reel:minas-avetissian-maitre-des-couleurs-vives-et-de-la-terre-armenienne": "2026-12-22T20:34:52.981Z",
+        "reel:monastere-de-khor-virap-au-pied-du-mont-ararat": "2026-12-23T20:35:57.408Z",
+        "reel:art-du-tapis-armenien": "2026-12-24T20:35:41.965Z",
+        "reel:ivan-aivazovski-le-maitre-de-la-marine-d-origine-armenienne": "2026-12-25T20:34:53.608Z"
       }
     }
   }

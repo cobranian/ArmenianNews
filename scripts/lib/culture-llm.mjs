@@ -6,6 +6,21 @@
 export const DEFAULT_BASE_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/'
 export const DEFAULT_MODEL = 'gemini-flash-latest'
 export const LLM_TIMEOUT_MS = 180000
+// L'API Claude, par son point d'accès compatible OpenAI. Payée par le crédit
+// API de l'abonnement Max (100 $/mois, perdu s'il n'est pas dépensé) : aucun
+// moyen de paiement n'est enregistré, un crédit épuisé REFUSE, il ne facture pas.
+// Haiku : titres de/it seulement — en hy/ru il mêle les alphabets
+// (« կosmopolitism », « Чанаghчи », banc du 21 déc. 2026).
+export const CLAUDE_BASE_URL = 'https://api.anthropic.com/v1/'
+export const CLAUDE_TITLE_MODEL = 'claude-haiku-5-5'
+// Opus : traductions Culture. Banc du 21 déc. 2026, 3 articles en hy et ru :
+// 6 sur 6 passent la garde d'alphabet, « Չանախչի » restitué (Sonnet écrivait
+// « Շանաղչի »), ponctuation arménienne. ~0,12 $ la traduction.
+export const CLAUDE_TRANSLATE_MODEL = 'claude-opus-5-5'
+export function claudeConfig(env = process.env) {
+  const apiKey = (env.ANTHROPIC_API_KEY ?? '').trim()
+  return apiKey ? { apiKey, model: CLAUDE_TITLE_MODEL, baseUrl: CLAUDE_BASE_URL } : null
+}
 
 // La clé suit le point d'accès : pointé sur OpenRouter (ARTICLES_BASE_URL), le
 // job prend OPENROUTER_API_KEY, le secret que la brève utilise déjà — sinon
@@ -30,18 +45,77 @@ function providerOf(baseUrl) {
   return null
 }
 
+//
+// DEUX clés Gemini (21 déc. 2026) : GEMINI_FREE_API_KEY vient d'un projet
+// Google SANS facturation (offre gratuite, même modèle), GEMINI_API_KEY du
+// projet payant. La gratuite est essayée d'abord ; `paidKey` n'existe que
+// lorsque les deux sont là, et `chat` s'en sert si la gratuite est refusée.
+// Le piège : quota gratuit épuisé, rien ne casse — la facture remonte.
 export function llmConfig(env = process.env) {
   const baseUrl = env.ARTICLES_BASE_URL || DEFAULT_BASE_URL
   const provider = providerOf(baseUrl)
-  const providerKey = provider === 'openrouter' ? env.OPENROUTER_API_KEY : provider === 'gemini' ? env.GEMINI_API_KEY : ''
+  const gemini = provider === 'gemini' && !env.ARTICLES_API_KEY
+  // trim : un secret collé avec un saut de ligne fait lever fetch (en-tête
+  // invalide) AVANT tout appel — la clé gratuite aurait coupé tout le texte.
+  const free = gemini ? (env.GEMINI_FREE_API_KEY ?? '').trim() : ''
+  const providerKey = (provider === 'openrouter' ? env.OPENROUTER_API_KEY : provider === 'gemini' ? env.GEMINI_API_KEY : '')?.trim()
   return {
     baseUrl,
     model: env.ARTICLES_MODEL || DEFAULT_MODEL,
-    apiKey: env.ARTICLES_API_KEY || providerKey || '',
+    apiKey: env.ARTICLES_API_KEY || free || providerKey || '',
+    ...(free && providerKey ? { paidKey: providerKey } : {}),
   }
 }
 
-export async function chat({
+// La clé gratuite écartée, et jusqu'à quand. Un 429 peut n'être qu'un quota
+// À LA MINUTE : 60 s, puis on la réessaie — l'écarter pour tout le passage
+// ferait payer un scrape entier pour une rafale. Une clé REFUSÉE (401, 403, ou
+// tout 4xx que la payante, elle, n'a pas rendu) l'est pour le processus.
+export const FREE_COOLDOWN_MS = 60_000
+let freeOffUntil = 0
+const counts = { free: 0, paid: 0 }
+let warned = false
+export const resetFreeKeyState = () => { freeOffUntil = 0; counts.free = 0; counts.paid = 0; warned = false }
+export const geminiKeyCounts = () => ({ ...counts })
+// La part payante, une ligne par processus : c'est elle qu'on lit au log pour
+// savoir si le quota gratuit tient (gh run view <id> --log | grep "gemini :").
+process.on('exit', () => {
+  if (counts.free + counts.paid) console.warn(`gemini : ${counts.free} appels gratuits, ${counts.paid} payants`)
+})
+
+export async function chat({ paidKey, now = Date.now, ...opts }) {
+  if (!paidKey) return chatOnce(opts)
+  let refusal = null
+  if (now() >= freeOffUntil) {
+    try {
+      const r = await chatOnce(opts)
+      counts.free++
+      return { ...r, key: 'free' }
+    } catch (e) {
+      // Tout statut HTTP change de clé ; un délai ou une réponse vide, non
+      // (ils seraient les mêmes sur la payante, et le délai doublerait le
+      // budget de l'appelant). Un 400 : Google refuse parfois ainsi un projet
+      // sans facturation — c'est la payante qui tranche. Un 5xx : l'offre
+      // gratuite passe après les clients payants ; le 21 déc. 2026 elle a
+      // rendu 503 « high demand » 12 fois sur 12 pendant que la payante
+      // répondait.
+      if (typeof e?.status !== 'number') throw e
+      refusal = e
+      if (e.status === 429 || e.status >= 500) freeOffUntil = now() + FREE_COOLDOWN_MS
+      else if (isKeyRefused(e)) freeOffUntil = Infinity
+      if (!warned) console.warn(`gemini : clé gratuite refusée (HTTP ${e.status}) → clé payante`)
+      warned = true
+    }
+  }
+  const r = await chatOnce({ ...opts, apiKey: paidKey })
+  // La payante répond là où la gratuite rendait un 4xx : la requête était
+  // bonne, c'est la clé gratuite qui est refusée.
+  if (refusal && refusal.status !== 429 && refusal.status < 500) freeOffUntil = Infinity
+  counts.paid++
+  return { ...r, key: 'paid' }
+}
+
+async function chatOnce({
   messages, baseUrl, model, apiKey, fetchImpl = fetch, timeoutMs = LLM_TIMEOUT_MS, temperature = 0.4,
 }) {
   if (!apiKey) throw new Error('clé API absente (GEMINI_API_KEY ou OPENROUTER_API_KEY selon ARTICLES_BASE_URL, ARTICLES_API_KEY pour tout autre point d’accès)')
@@ -52,7 +126,13 @@ export async function chat({
     // Sur OpenRouter, le raisonnement est coupé comme pour la brève et le
     // classement : allumé, nemotron-3-ultra dépassait le délai de 180 s même
     // sur un paragraphe (mesuré le 2 nov. 2026). Gemini ne reçoit rien de plus.
-    body: JSON.stringify({ model, temperature, messages, ...(/openrouter\.ai/.test(baseUrl) ? { reasoning: { enabled: false } } : {}) }),
+    // L'API Claude refuse `temperature` (HTTP 400, « deprecated for this model »).
+    body: JSON.stringify({
+      model,
+      ...(/api\.anthropic\.com/.test(baseUrl) ? {} : { temperature }),
+      messages,
+      ...(/openrouter\.ai/.test(baseUrl) ? { reasoning: { enabled: false } } : {}),
+    }),
     signal: AbortSignal.timeout(timeoutMs),
   })
   if (!res.ok) {
@@ -192,6 +272,30 @@ export async function chatResilient({ messages, temperature, env = process.env, 
   }
   throw Object.assign(last, { primaryError: first })
 }
+
+// Les traductions Culture : Claude Opus d'abord, puis chatResilient (Gemini,
+// puis le secours :free). Opus est un modèle PRINCIPAL, pas un repli :
+// `fellBack` reste faux et l'article se fusionne d'office. Refusé une fois
+// (crédit du mois épuisé, clé expirée, panne), il est écarté pour le reste du
+// run — `sticky.claudeOff` — et le signe est « ✗ claude » au log. Une fois le
+// run replié sur le secours (`sticky.model`), il n'est plus tenté : un seul
+// ton par run.
+export async function chatClaudeFirst({ messages, temperature, env = process.env, fetchImpl, sticky = null, log = console } = {}) {
+  const key = (env.ANTHROPIC_API_KEY ?? '').trim()
+  if (key && !sticky?.model && !sticky?.claudeOff) {
+    try {
+      const r = await chat({ messages, temperature, fetchImpl, baseUrl: CLAUDE_BASE_URL, model: CLAUDE_TRANSLATE_MODEL, apiKey: key })
+      return { ...r, model: CLAUDE_TRANSLATE_MODEL, fellBack: false, primaryError: null }
+    } catch (err) {
+      log.warn(`  ✗ claude: ${explain(err, 'Claude')} — Gemini prend la relève`)
+      if (sticky) sticky.claudeOff = true
+    }
+  }
+  return chatResilient({ messages, temperature, env, fetchImpl, sticky })
+}
+
+// Les traductions Culture l’appellent sous ce nom ; le brouillon, sous l’autre.
+export const chatTranslate = chatClaudeFirst
 
 // Nom historique, gardé pour les appelants de la rédaction.
 export const chatDraft = (opts) => chatResilient(opts)

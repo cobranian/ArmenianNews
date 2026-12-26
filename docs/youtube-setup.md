@@ -75,3 +75,23 @@ Texte à coller :
 ```
 ! gh variable set YOUTUBE_AUTO --body 1
 ```
+
+## 8. Après chaque envoi : la miniature d'un Short sur une personne
+
+**Pourquoi** : sur la page d'une chaîne, YouTube affiche par défaut une image prise au **milieu** de la vidéo. Pour un Short qui parle d'une personne, c'est souvent un bâtiment ou un lieu (la maison de Sévak, l'église de Grégoire). La vignette doit montrer la personne. Ni l'envoi à la main ni `scripts/youtube-post.mjs` ne règlent la miniature : rien ne signale l'oubli.
+
+Dans Studio, sur la chaîne de la langue, pour chaque Short dont le sujet est une personne :
+
+1. Détails de la vidéo → **Miniature** → « Sélectionner dans la vidéo ».
+2. YouTube propose **trois images qu'il choisit lui-même**. Ce sont souvent le début, le milieu et la fin, mais pas toujours : la première peut être un bâtiment ou un fondu entre deux images. **Regarder les trois** et prendre celle qui montre la personne (portrait, statue, timbre, billet).
+3. OK, puis **Enregistrer**, et vérifier l'aperçu en haut à gauche.
+
+Pour revenir sur un choix : survoler la miniature → ⋮ → « Sélectionner à nouveau ».
+
+« Importer un fichier » (une image choisie librement) ne fonctionne que sur une chaîne **validée par téléphone** : aujourd'hui la chaîne française seule. Ailleurs le fichier est ignoré sans message. Sur la chaîne française, le premier écran du Short s'obtient ainsi :
+
+```
+ffmpeg -ss 2 -i https://pub-ba8640b1997b4284bc49adf922c5b398.r2.dev/reels/<lang>-<slug>.mp4 -frames:v 1 premier-ecran.jpg
+```
+
+Changer la miniature ne touche ni à la vidéo ni à son adresse : vues, mentions « J'aime » et commentaires restent.

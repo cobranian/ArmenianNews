@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "lang": "es",
+  "generatedAt": "2026-12-26T03:31:57.571Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las principales noticias de la jornada en Armenia se centran en la remodelación del aeropuerto, tensiones institucionales internas y la actividad diplomática con vecinos y socios internacionales.",
+  "topics": [
+    {
+      "title": "Remodelación del aeropuerto de Zvartnots",
+      "text": "Finalmente, la terminal soviética del aeropuerto de Zvartnots será remodelada para preservar la identidad arquitectónica, según informan las fuentes.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "norsevan",
+          "url": "https://www.norsevan.com/post/finalmente-la-terminal-sovietica-del-aeropuerto-de-zvartnots-sera-remodelada",
+          "title": "Finalmente, la terminal soviética del aeropuerto de Zvartnots será remodelada \"para preservar la identidad arquitectónica\""
+        }
+      ]
+    },
+    {
+      "title": "Referéndum sobre la UEEA vs UE",
+      "text": "Se pregunta si Pashinyan está dispuesto a celebrar un referéndum sobre la elección entre la Unión Económica Euroasiática y la Unión Europea.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "norsevan",
+          "url": "https://www.norsevan.com/post/pashinyan-entre-la-ueea-y-la-ue",
+          "title": "¿Está Pashinyan dispuesto a celebrar un referéndum sobre la elección entre la Unión Económica Euroasiática (UEEA) y la Unión Europea (UE)?"
+        }
+      ]
+    },
+    {
+      "title": "Convenio de Berna y mina de Amulsar",
+      "text": "El Convenio de Berna insta a Armenia a detener las obras en la mina de oro de Amulsar, según la información política del día.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/convenio-berna-armenia-mina-oro-amulsar/",
+          "title": "El Convenio de Berna insta a Armenia a detener las obras en la mina de oro de Amulsar"
+        }
+      ]
+    },
+    {
+      "title": "Reunión Ararat Mirzoyan-Georgia",
+      "text": "El canciller armenio se reunió con el presidente de Georgia para analizar la simplificación de procedimientos aduaneros y mejorar las condiciones de tránsito.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269330",
+          "title": "Ararat Mirzoyan se reunió con el presidente de Georgia"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269293",
+          "title": "Armenia y Georgia analizaron la simplificación de los procedimientos aduaneros y la mejora de las condiciones de tránsito"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269292",
+          "title": "Mirzoyan: “Los proyectos de transporte de Armenia y Georgia pueden complementarse entre sí”"
+        }
+      ]
+    },
+    {
+      "title": "Armenia recurrirá al Tribunal de la UEE",
+      "text": "Armenia recurrirá al Tribunal de la Unión Económica Euroasiática en enero de 2027 por las restricciones comerciales de Rusia.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-tribunal-uee-restricciones-comerciales-rusia/",
+          "title": "Armenia recurrirá al Tribunal de la UEE en enero de 2027 por las restricciones comerciales de Rusia"
+        }
+      ]
+    },
+    {
+      "title": "Acuerdo Turquía-Irak",
+      "text": "Turquía e Irak firman acuerdo de 17.000 millones de dólares para financiar el corredor “Carretera del Desarrollo”, con posibles implicaciones para la región.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/turquia-irak-acuerdo-corredor-carretera-desarrollo/",
+          "title": "Turquía e Irak firman acuerdo de US$17.000 millones para financiar el corredor “Carretera del Desarrollo”"
+        }
+      ]
+    },
+    {
+      "title": "Avance de la carretera Alican",
+      "text": "Avanzan las obras de la carretera de Alican en Turquía ante una eventual apertura de la frontera con Armenia.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/carretera-alican-turquia-apertura-frontera-armenia/",
+          "title": "Avanzan las obras de la carretera de Alican en Turquía ante una eventual apertura de la frontera con Armenia"
+        }
+      ]
+    }
+  ]
+}

@@ -87,7 +87,7 @@ if (!article.meta.image) throw new Error(`${slug} : l'article n'a pas d'image, p
 // Toutes les photos du Short (une par fait), dans l'ordre de l'écran : la
 // même liste que video/scripts/sync.mjs (usableShortImages).
 const credit = [article.meta.image, ...usableShortImages(path.join(DIR, slug), article.meta).map((u) => u.entry)].map(
-  ({ author, license, commonsUrl }) => ({ author, license, commonsUrl }),
+  ({ author, license, commonsUrl, sourceUrl, manual }) => ({ author, license, commonsUrl, ...(manual && !commonsUrl ? { manual: true, sourceUrl } : {}) }),
 )
 // La vraie durée du rendu, pour le VideoObject. Sans ffprobe on publie quand
 // même : la durée par défaut s'applique, et l'avertissement le dit.
