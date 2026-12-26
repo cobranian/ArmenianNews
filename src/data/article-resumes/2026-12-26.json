@@ -955,7 +955,7 @@
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
   "https://hy.armradio.am/archives/779392": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779392",
     "lang": "hy",
@@ -964,7 +964,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6783-768x579.jpeg",
     "rubric": "politique",
     "date": "2026-12-26T04:56:00.000Z",
-    "checkedAt": "2026-12-26T05:30:56.759Z"
+    "checkedAt": "2026-12-26T06:31:43.905Z"
   },
   "https://med.news.am/en/news/43469": {
     "attempts": 1,
@@ -982,6 +982,22 @@
     "hash": "a3ca6ea309ac",
     "lastCallAt": "2026-12-26T04:33:54.971Z"
   },
+  "https://med.news.am/en/news/43470": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Scientists at the University of Pennsylvania’s Perelman School of Medicine mapped cells in the human brainstem to aid obesity drug development. The study analyzed over 370,000 cells from the dorsal vagal complex, identifying neuron populations that carry GLP-1 and GIP receptors targeted by current medications like Ozempic and Zepbound. Researchers found these receptors are mostly on different cell types and that not all GLP-1 receptor neurons carry GDF15 receptors, which are linked to nausea. The authors suggest that targeting neurons promoting weight loss while avoiding GDF15 receptors could lead to more effective drugs with fewer side effects. The cell map is freely available online to support further brain research and drug development."
+    },
+    "url": "https://med.news.am/en/news/43470",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Weight Loss Without Nausea: Scientists Find a New Target for Obesity Drugs",
+    "image": "https://med.news.am/storage/media/26/12/25/5wy9Hy37jmsnr09W.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T06:27:00.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "467188f780eb",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
   "https://med.news.am/ru/news/43469": {
     "attempts": 1,
     "resumes": {
@@ -997,6 +1013,22 @@
     "checkedAt": "2026-12-26T04:33:54.971Z",
     "hash": "153cc6b36662",
     "lastCallAt": "2026-12-26T04:33:54.971Z"
+  },
+  "https://med.news.am/ru/news/43470": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Учёные из Perelman School of Medicine при Пенсильванском университете составили подробную карту клеток человеческого ствола мозга, охватившую более 370 тысяч клеток дорсального вагального комплекса. Исследование, опубликованное в Molecular Metabolism, определило расположение рецепторов GLP-1 и GIP, на которые действуют препараты Ozempic и Zepbound, выявив, что они преимущественно находятся на разных популяциях клеток. Авторы указывают, что избирательное воздействие на нейроны, не несущие рецепторы GDF15, может способствовать созданию препаратов от ожирения с меньшим риском побочных эффектов, таких как тошнота."
+    },
+    "url": "https://med.news.am/ru/news/43470",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Похудение без тошноты: Учёные нашли новую мишень для препаратов от ожирения",
+    "image": "https://med.news.am/storage/media/26/12/25/5wy9Hy37jmsnr09W.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T06:27:00.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "1e84d6c4bca2",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
   },
   "https://news.am/hy/news/1083683": {
     "attempts": 2,
@@ -1070,9 +1102,9 @@
     "image": "https://news.am/storage/media/26/12/26/RObQvODKFEEZNcXP.webp",
     "rubric": "politique",
     "date": "2026-12-26T03:46:00.000Z",
-    "checkedAt": "2026-12-26T05:30:56.759Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
     "hash": "d5084fbdb094",
-    "lastCallAt": "2026-12-26T05:30:56.759Z"
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
   },
   "https://news.am/hy/news/1083690": {
     "attempts": 1,
@@ -1084,9 +1116,9 @@
     "image": "https://news.am/storage/media/26/12/26/bLhRCF7ljPazasis.webp",
     "rubric": "politique",
     "date": "2026-12-26T04:28:00.000Z",
-    "checkedAt": "2026-12-26T05:30:56.759Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
     "hash": "b8482d373949",
-    "lastCallAt": "2026-12-26T05:30:56.759Z"
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
   },
   "https://news.am/hy/news/1083691": {
     "attempts": 2,
@@ -1154,6 +1186,20 @@
     "hash": "86ebaf6823e1",
     "lastCallAt": "2026-12-26T05:30:56.759Z",
     "geminiAt": "2026-12-26T05:30:56.759Z"
+  },
+  "https://news.am/hy/news/1083713": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083713",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Խոշոր հրդեհ Գավառում. բնակարանում հայտնաբերվել է քաղաքացու դի",
+    "image": "https://news.am/storage/media/26/12/26/JEsFUevTtUpSpJYZ.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T06:10:32.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "1f5657b0f71b",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
   },
   "https://news.am/ru/news/1083690": {
     "attempts": 1,
@@ -1235,6 +1281,66 @@
     "hash": "04cb1f4e44b7",
     "lastCallAt": "2026-12-26T05:30:56.759Z"
   },
+  "https://news.am/ru/news/1083701": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1083701",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Нидерландах пациенты психиатрической клиники захватили заложников",
+    "image": "https://news.am/storage/media/26/12/26/9zoiGbdP2iEYAPDD.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T05:48:00.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "c91656c5be07",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://news.am/ru/news/1083702": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Иран объявил военно-морские силы Австралии террористической организацией в ответ на решение Канберры признать Корпус стражей исламской революции Ирана террористической группой. В пятницу, 25 декабря, министерство иностранных дел Ирана назвало это решение нарушением международного права и проявлением антииранского подхода, сославшись на закон 2019 года о контрмерах. Тегеран подчеркнул, что австралийское правительство несет ответственность за все последствия этого решения."
+    },
+    "url": "https://news.am/ru/news/1083702",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Иран признал ВМС Австралии террористической организацией",
+    "image": "https://news.am/storage/media/26/12/26/dTmxneA0dkv2xgOv.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T06:04:00.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "eb85188d17cc",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://news.am/ru/news/1083705": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Согласно аналитикам Lookonchain, с криптобиржи Coinbase вывели более 86 миллионов долларов через 40 связанных криптокошельков. Средства преимущественно переводили в стейблкоине USDC и токене cbBTC, после чего быстро конвертировали в ETH и DAI. Служба поддержки Coinbase подтвердила инцидент, заявив, что из-за программной ошибки была выведена лишь небольшая часть корпоративных средств компании, и что работа платформы и аккаунтов пользователей не пострадала."
+    },
+    "url": "https://news.am/ru/news/1083705",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "С криптобиржи Coinbase вывели более $86 млн из-за ошибки в системе",
+    "image": "https://images.unsplash.com/photo-1718157584151-df31653e1cd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw2fHxjb2luYmFzZXxlbnwwfHx8fDE3OTgyNjMxMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "rubric": "societe",
+    "date": "2026-12-26T06:19:00.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "2c99f6b4d770",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://news.am/ru/news/1083713": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1083713",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Крупный пожар в Гаваре: в квартире обнаружено тело человека",
+    "image": "https://news.am/storage/media/26/12/26/JEsFUevTtUpSpJYZ.webp",
+    "rubric": "societe",
+    "date": "2026-12-26T06:10:32.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "e47f5b75e44f",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
   "https://sport.news.am/arm/news/171138/": {
     "attempts": 2,
     "resumes": {
@@ -1251,5 +1357,165 @@
     "hash": "d1252ea45680",
     "lastCallAt": "2026-12-26T05:30:56.759Z",
     "geminiAt": "2026-12-26T05:30:56.759Z"
+  },
+  "https://www.oragark.com/hy/actually-it-was-pashinyan-apologizing-to-eaeu-not-lukashenko-to-armenia-vartan-oskanian/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ըստ ՀՀ նախկին արտգործնախարար Վարդան Օսկանեանի՝ Սանկտ Պետերբուրգում ոչ թէ Լուկաշենկոն է ներողութիւն խնդրել Հայաստանից, այլ Փաշինեանը՝ Եւրասիական տնտեսական միութիւնից։ Նա նշել է, որ Փաշինեանն ըստ էութեան ներողութիւն է խնդրել որդեգրած ուղուց շեղուելու համար, քանի որ Եւրոպական միութեանն ընդառաջ է գնացել Լուկաշենկոյի վիրաւորանքի պատճառով։ Օսկանեանը յայտարարել է, որ Փաշինեանը պարտուել է յունիսի 7-ի ընտրութիւններում, Եկեղեցուն եւ Եւրասիական տնտեսական միութեանը։ Նա նաեւ մատնանշել է Հայաստանում քաղբանտարկեալների առկայութիւնը եւ Բաքուի բանտերում գտնուող հայրենակիցների վիճակը։"
+    },
+    "url": "https://www.oragark.com/hy/actually-it-was-pashinyan-apologizing-to-eaeu-not-lukashenko-to-armenia-vartan-oskanian/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Իրականում ներողութիւն խնդրողը ոչ թէ Լուկաշենկոն էր՝ Հայաստանից, այլ Փաշինեանը՝ Եւրասիական տնտեսական միութիւնից",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/01-actually-it-was-pashinyan-apologizing-to-eaeu-not-lukashenko-to-armenia-vartan-oskanian.jpg",
+    "rubric": "economie",
+    "date": "2026-12-26T06:13:02.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "c27c0c8699ce",
+    "lastCallAt": "2026-12-26T06:31:43.905Z",
+    "geminiAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/crescenta-valley-armenian-youth-center-holiday-toy-drive/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Քրէսենթա Հովիտի Հայ Կեդրոնի Համայնքային Յարաբերութեանց Յանձնախումբը 18 Դեկտեմբեր 2026-ին կազմակերպել է տոնական խաղալիքների հավաք: Միջոցառմանը մասնակցել են հանձնախմբի անդամներ Վահագ Չոպանեանը, Թալին Փանոսեանը, Հարի Լէոնը, Կլենտէյլի քաղաքապետ Արտի Գասախեանը, Հռիփսիկ Շաթիկեանը, Լեւոն Գէորգեանը և այլք: Հավաքված հարյուրավոր նվերները պատանիները Քրէսենթա Հովիտի Հայ Կեդրոնից տարել և հանձնել են Կլենտէյլի Հրշէջ Կայան թիւ 29-ին: Կայանում հրշեջները երեխաներին ծանոթացրել են իրենց աշխատանքին ու մեքենաներին, իսկ երեխաները երգել են նրանց համար:"
+    },
+    "url": "https://www.oragark.com/hy/crescenta-valley-armenian-youth-center-holiday-toy-drive/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Քրէսենթա Հովիտի Հայ Կեդրոնի Ամանորեայ նուէրներու հաւաք",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/afe9d77c-dbcd-44e0-afa5-e945938b36e4-768x576.jpg",
+    "rubric": "diaspora",
+    "date": "2026-12-26T06:09:49.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "88875d2a2408",
+    "lastCallAt": "2026-12-26T06:31:43.905Z",
+    "geminiAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/hrant-dinks-family-files-new-criminal-complaint-over-assassination/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Հրանդ Տինքի ընտանիքը և փաստաբանները Պոլսոյ գլխավոր դատախազությանը նոր քրեական բողոք են ներկայացրել՝ կցելով Forensic Architecture-ի և Earshot-ի պատրաստած անկախ փորձագիտական զեկույցները: Դեկտեմբերի 16-ին հրապարակված այդ եզրակացությունները կասկածի տակ են դնում «Ակօս»-ի գլխավոր խմբագրի սպանության պաշտոնական վարկածը՝ մատնանշելով երկրորդ զինյալի հնարավոր մասնակցությունը: Դեկտեմբերի 21-ին թուրքական լրատվամիջոցները հայտնել են, որ Պոլսոյ դատախազությունը նոր քննություն է սկսել այս գործով: 2007 թվականի հունվարի 19-ին սպանված լրագրողի գործով դատապարտված Օկիւն Սամասթը բանտից ազատ էր արձակվել 2023 թվականի նոյեմբերին:"
+    },
+    "url": "https://www.oragark.com/hy/hrant-dinks-family-files-new-criminal-complaint-over-assassination/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Հրանդ Տինքի ընտանիքը նոր քրէական գանգատ ներկայացուց անոր սպանութեան գործով",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/01-hrant-dinks-family-files-new-criminal-complaint-over-assassination-768x341.jpg",
+    "rubric": "societe",
+    "date": "2026-12-26T06:13:55.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "fe5cc025f738",
+    "lastCallAt": "2026-12-26T06:31:43.905Z",
+    "geminiAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/in-loving-memory-of-y-rouben-gourjian/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://www.oragark.com/hy/in-loving-memory-of-y-rouben-gourjian/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Ռուբէն Գուրճեանի անմոռաց յիշատակին",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/08-in-loving-memory-of-y-rouben-gourjian-768x961.png",
+    "rubric": "culture",
+    "date": "2026-12-26T06:05:04.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "f6249fd4aa9b",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/lapd-investigating-fatal-shooting-of-37-year-old-armenian-man/": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Լոս Անճելըսի ոստիկանութեան վարչութիւնը (LAPD) կը քննէ 37-ամեայ Արման Վարդանեանի մահացու գնդակահարութեան դէպքը, որ Դեկտեմբեր 21-ի վաղ առաւօտեան տեղափոխուած էր Վան Նայսի Valley Presbyterian հիւանդանոց։ Ոստիկանութեան տուեալներով՝ Վարդանեանը շտապ օգնութեան բաժանմունք տեղափոխած է անձնական ինքնաշիղով տղամարդ մը, որ ինքզինք ներկայացուցած է որպէս անոր եղբայրը։ Անձերը, որոնք զայն հիւանդանոց բերած էին, հեռացած են մինչեւ ոստիկաններու ժամանումը՝ չտրամադրելով կապի տուեալներ կամ ցուցմունքներ։"
+    },
+    "url": "https://www.oragark.com/hy/lapd-investigating-fatal-shooting-of-37-year-old-armenian-man/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Լոս Անճելըսի ոստիկանութիւնը կը քննէ 37-ամեայ հայ տղամարդու մահացու գնդակահարութեան դէպքը",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-lapd-investigating-fatal-shooting-of-37-year-old-armenian-man-768x960.jpg",
+    "rubric": "societe",
+    "date": "2026-12-26T06:13:32.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "2865a0a3d613",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/premarital-counseling-working-session-at-western-prelacy/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "17 Դեկտեմբեր 2026-ի առավոտյան Ազգ. Առաջնորդարանի «Տիգրան եւ Զարուհի Տէր Ղազարեան» սրահում Գերշ. Տ. Գեղամ Ս. Արք. Խաչերեանի գլխավորությամբ տեղի է ունեցել նիստ՝ նվիրված նախամուսնական խորհրդատվության ծրագրի մեկնարկին: Առաջնորդը նշել է, որ ծրագրի նպատակն է զույգերին իրազեկել ամուսնական կյանքի հայ-քրիստոնեական արժեքների և պարտավորությունների մասին: Ծրագրի պատասխանատուներ Արժ. Տ. Մկրտիչ Աւ. Քհնյ. Քէշիշեանը և հոգեբան Նորա Շիթիլեանը ներկայացրել են դրա հոգևոր հիմքն ու բովանդակությունը: Թեմի քահանաներին հանձնարարվել է պսակվող զույգերին նախապես հրավիրել խորհրդատվության:"
+    },
+    "url": "https://www.oragark.com/hy/premarital-counseling-working-session-at-western-prelacy/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Նախամուսնական խորհրդատուութեան նուիրուած աշխատանքային նիստ՝ Արեւմտեան Թեմի Ազգային Առաջնորդարանի մէջ",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-premarital-counseling-working-session-at-western-prelacy-768x482.png",
+    "rubric": "politique",
+    "date": "2026-12-26T06:20:26.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "2188e35068e8",
+    "lastCallAt": "2026-12-26T06:31:43.905Z",
+    "geminiAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/salam-blocking-beirut-roads-and-burning-trees-will-only-sow-provocation/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://www.oragark.com/hy/salam-blocking-beirut-roads-and-burning-trees-will-only-sow-provocation/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Սալամ. «Պէյրութի ճամբաները փակելն ու անոր ծառերը հրկիզելը բռնագրաւուած հողերէն թիզ մը պիտի չվերադարձնէ, այլ սադրանքի հունտեր պիտի ցանէ»",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/05-salam-blocking-beirut-roads-and-burning-trees-will-only-sow-provocation-768x448.jpg",
+    "rubric": "societe",
+    "date": "2026-12-26T06:10:00.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "a03e54f4f029",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/the-year-of-artificial-unintelligence-and-uncertainty-hairenik-editorial/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ըստ «Հայրենիք»-ի խմբագրականի՝ Հայաստանում Յունիս 7-ի խորհրդարանական ընտրութիւններում Նիկոլ Փաշինեանի գլխաւորած «Քաղաքացիական Պայմանագիր» կուսակցութիւնն ստացել է քուէների շուրջ 49 տոկոսը: Ընտրութիւններից յետոյ Ռուսիա արտածումների արգելքն ու տարանցման խնդիրները բացայայտել են մէկ շուկայից երկրի ունեցած տնտեսական կախուածութիւնը: Միաժամանակ, Արցախից տեղահանուած 120 հազար հայերի մօտ 25 տոկոսը գաղթել է Ռուսիա, իսկ Պաքւում պահուող գերիների ճակատագիրը մնում է չլուծուած: Յօդուածը նաեւ անդրադառնում է Ատրպէյճանի ու Թուրքիոյ հետ բանակցութիւններին, Սիւնիքի միջանցքի խնդրին եւ Հայաստանի դէպի Արեւմուտք քաղաքական թեքմանը:"
+    },
+    "url": "https://www.oragark.com/hy/the-year-of-artificial-unintelligence-and-uncertainty-hairenik-editorial/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Արհեստական (Ան)Բանականութեան եւ Անորոշութեան Տարին",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/04-the-year-of-artificial-unintelligence-and-uncertainty-hairenik-editorial-768x502.jpg",
+    "rubric": "culture",
+    "date": "2026-12-26T06:10:43.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "b52f6068bb56",
+    "lastCallAt": "2026-12-26T06:31:43.905Z",
+    "geminiAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/this-charge-is-a-political-order-robert-kocharyans-remarks/": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "ՀՀ երկրորդ նախագահ Ռոբերտ Քոչարեանի գրասենեակը հրապարակել է նրա դիտարկումները նախորդ դատական նիստի վերաբերյալ։ Քոչարեանի պնդմամբ՝ իրեն առաջադրված մեղադրական եզրակացությունը ոչ թե իրավական փաստաթուղթ է, այլ քաղաքական պատվեր։ Նա նաև նշել է, որ դեռևս չի ծանոթացել կալանքի ժամկետի երկարացման վերաբերյալ դատարանի որոշման հիմնավորումներին։ Ըստ նրա՝ նպատակն է Արցախի բոլոր ընտրված նախագահներին Բաքվում կամ Երևանում կալանքի տակ պահելը։"
+    },
+    "url": "https://www.oragark.com/hy/this-charge-is-a-political-order-robert-kocharyans-remarks/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "Այս մեղադրանքը քաղաքական պատուէր է․ այն աւելի շատ նման է հիւանդ երեւակայութեան, քան իրաւական փաստաթղթի․ Ռոբերտ Քոչարեանի դիտարկումները",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-this-charge-is-a-political-order-robert-kocharyans-remarks.jpg",
+    "rubric": "opinion",
+    "date": "2026-12-26T06:10:57.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "4758172af338",
+    "lastCallAt": "2026-12-26T06:31:43.905Z",
+    "geminiAt": "2026-12-26T06:31:43.905Z"
+  },
+  "https://www.oragark.com/hy/tripp-russia-and-armenias-unsecured-opportunity-hrayr-balian/": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://www.oragark.com/hy/tripp-russia-and-armenias-unsecured-opportunity-hrayr-balian/",
+    "lang": "hy",
+    "source": "oragark",
+    "title": "TRIPP-ը, Ռուսաստանը եւ Հայաստանի չամրագրուած հնարաւորութիւնը",
+    "image": "https://www.oragark.com/wp-content/uploads/2026/03/hrair-balian-767x633-1.jpg",
+    "rubric": "politique",
+    "date": "2026-12-26T06:12:11.000Z",
+    "checkedAt": "2026-12-26T06:31:43.905Z",
+    "hash": "dde9021dcc25",
+    "lastCallAt": "2026-12-26T06:31:43.905Z"
   }
 }
