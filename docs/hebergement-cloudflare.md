@@ -60,9 +60,22 @@ enregistrements hors SOA et NS de l'apex** (le .ch a un jeton nu de plus, le
   quels (les clés DKIM restent servies par Infomaniak) ;
 - les SRV.
 
-**DNSSEC éteint le 26 décembre 2026 sur les deux domaines** (armenianews.org
-à 11 h 40, armenieinfo.ch vers 12 h ; Manager → tableau de bord du domaine →
-Options). Les serveurs de noms, eux, changent un domaine après l'autre.
+**DNSSEC éteint sur armenianews.org le 26 décembre 2026 à 11 h 40, sur
+armenieinfo.ch le 27 seulement** (Manager → tableau de bord du domaine →
+Options). L'extinction du .ch faite le 26 n'avait pas tenu : l'interrupteur
+était resté sur « Activé » et le DS au registre. Recharger la page après avoir
+basculé l'interrupteur, et contrôler le DS le lendemain. Les serveurs de noms,
+eux, changent un domaine après l'autre.
+
+## Journal
+
+**27 décembre 2026, armenianews.org.** Zone ajoutée à Cloudflare, 21
+enregistrements en nuage gris, réglages posés. L'import avait oublié les
+`_atproto` des sous-domaines (`es`, `hy`, `ru`) et le SRV
+`_submissions._tcp`, et mis l'apex et les trois CNAME en nuage orange.
+Serveurs de noms changés chez Infomaniak vers 11 h pour
+`henry.ns.cloudflare.com` et `ryleigh.ns.cloudflare.com`. Restent les
+étapes 7 et 8.
 
 ## Phase A : les zones passent chez Cloudflare, nuage gris
 
@@ -81,13 +94,27 @@ lecteurs).
    ```bash
    curl -s -H 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?name=armenianews.org&type=DS'
    ```
-4. **Ajouter le domaine dans Cloudflare** (offre gratuite). Comparer la zone
+4. **Ajouter le domaine dans Cloudflare** (offre gratuite). Sur l'écran
+   d'ajout, décocher « Bot Preference Sync » (il réécrit le début de
+   `robots.txt`) et « Share site and page insights ». Comparer la zone
    importée au relevé de l'étape 1, ligne à ligne : l'import ne devine pas les
-   sélecteurs DKIM. Tous les enregistrements en **« DNS only »** (nuage gris),
-   courrier compris.
+   sélecteurs DKIM, et il met d'office l'apex et les CNAME en nuage orange.
+   Tous les enregistrements en **« DNS only »** (nuage gris), courrier compris.
 5. **Régler la zone avant qu'elle serve** (voir « Réglages »).
 6. **Changer les serveurs de noms chez Infomaniak** (Domaines → Serveurs DNS →
    Modifier → serveurs personnalisés) pour les deux noms donnés par Cloudflare.
+
+   **Si « DNS Fast Anycast » est activé sur le domaine, le Manager exige de le
+   désactiver d'abord, et cela déplace les clés DKIM.** La zone et la
+   sous-zone `_domainkey` quittent alors `nsany1` / `nsany2.infomaniak.com`
+   pour `ns11` / `ns12.infomaniak.ch`. La délégation `_domainkey` recopiée
+   dans Cloudflare pointe encore sur les anciens : la corriger **avant** de
+   saisir les serveurs Cloudflare, sinon les courriels du domaine échouent en
+   DKIM et `p=reject` les fait refuser. Contrôle :
+   ```bash
+   nslookup -type=SOA _domainkey.armenianews.org ns11.infomaniak.ch
+   ```
+   L'option se réactive sans frais pendant la période déjà payée.
 7. **Vérifier** : la zone passe « Active » ; le site répond dans toutes ses
    langues ; un courriel envoyé à une adresse du domaine arrive, un courriel
    envoyé depuis elle n'est pas classé indésirable ; la console Firebase
@@ -98,7 +125,8 @@ lecteurs).
    Le .org : recopier le DS donné par Cloudflare dans le Manager Infomaniak.
 
 Retour arrière : remettre les serveurs de noms d'Infomaniak (la zone y est
-restée), DNSSEC éteint.
+restée), DNSSEC éteint. Si l'anycast a été coupé, ce sont `ns11` / `ns12` qui
+reviennent, pas `nsany1` / `nsany2`.
 
 ## Réglages de chaque zone
 
