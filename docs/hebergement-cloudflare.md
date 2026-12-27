@@ -74,8 +74,25 @@ enregistrements en nuage gris, réglages posés. L'import avait oublié les
 `_atproto` des sous-domaines (`es`, `hy`, `ru`) et le SRV
 `_submissions._tcp`, et mis l'apex et les trois CNAME en nuage orange.
 Serveurs de noms changés chez Infomaniak vers 11 h pour
-`henry.ns.cloudflare.com` et `ryleigh.ns.cloudflare.com`. Restent les
-étapes 7 et 8.
+`henry.ns.cloudflare.com` et `ryleigh.ns.cloudflare.com`.
+
+Étape 7 vérifiée le même jour : le registre .org a publié les nouveaux
+serveurs en une à deux heures, la zone est « Active », le site répond dans
+ses langues, un courriel envoyé à `contact@armenianews.org` arrive (l'adresse
+redirige vers une boîte externe ; aucun envoi ne part du domaine, donc pas de
+test DKIM en envoi), Firebase affiche l'apex et `www` « Connected », Search
+Console garde sa propriété.
+
+Étape 8 à moitié faite : DNSSEC est activé dans Cloudflare, qui signe la zone
+et attend le DS. **Le DS n'est saisi chez Infomaniak que le lendemain.** Deux
+heures après la bascule, Google et Quad9 répondaient encore les anciens
+serveurs de noms, que ces serveurs continuent d'annoncer eux-mêmes ; un DS
+publié à ce moment-là ferait rejeter le domaine par ces résolveurs, les
+anciens serveurs ne signant rien. Contrôle avant de saisir le DS :
+```bash
+nslookup -type=NS armenianews.org 8.8.8.8
+nslookup -type=NS armenianews.org 9.9.9.9
+```
 
 ## Phase A : les zones passent chez Cloudflare, nuage gris
 
