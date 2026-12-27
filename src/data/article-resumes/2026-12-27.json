@@ -38,7 +38,9 @@
   "https://armenieinfo.tv/le-president-bielorusse-presente-ses-excuses-aux-armeniens-lors-du-conseil-economique-eurasiatique/": {
     "attempts": 1,
     "resumes": {
-      "fr": "Le président biélorusse Alexandre Loukachenko a présenté ses excuses aux Arméniens lors du Conseil économique suprême de l'Union économique eurasiatique, réagissant aux remarques du Premier ministre arménien Nikol Pachinian. Loukachenko a déclaré que si des déclarations inappropriées avaient été faites par la Biélorussie, il présentait ses excuses à ses amis arméniens, ses frères de longue date. Après des remarques offensantes de Loukachenko en été 2024, l'ambassadeur d'Arménie en Biélorussie avait été rappelé à Erevan et Nikol Pachinian avait déclaré qu'il ne se rendrait jamais en Biélorussie tant que Loukachenko serait président."
+      "fr": "Le président biélorusse Alexandre Loukachenko a présenté ses excuses aux Arméniens lors du Conseil économique suprême de l'Union économique eurasiatique, réagissant aux remarques du Premier ministre arménien Nikol Pachinian. Loukachenko a déclaré que si des déclarations inappropriées avaient été faites par la Biélorussie, il présentait ses excuses à ses amis arméniens, ses frères de longue date. Après des remarques offensantes de Loukachenko en été 2024, l'ambassadeur d'Arménie en Biélorussie avait été rappelé à Erevan et Nikol Pachinian avait déclaré qu'il ne se rendrait jamais en Biélorussie tant que Loukachenko serait président.",
+      "de": "Der belarussische Präsident Alexandre Loukachenko hat sich beim Obersten Eurasischen Wirtschaftsrat der Eurasischen Wirtschaftsunion bei den Armeniern entschuldigt und damit auf Äußerungen des armenischen Premierministers Nikol Pachinian reagiert. Loukachenko erklärte, falls unangebrachte Aussagen von Belarus gemacht worden seien, entschuldige er sich bei seinen armenischen Freunden, seinen langjährigen Brüdern. Nach beleidigenden Bemerkungen Loukachenkos im Sommer 2024 war der Botschafter Armeniens in Belarus nach Eriwan zurückgerufen worden, und Nikol Pachinian hatte erklärt, niemals nach Belarus zu reisen, solange Loukachenko Präsident ist.",
+      "it": "Il presidente bielorusso Alexandre Loukachenko si è scusato con gli armeni durante il Consiglio economico supremo dell'Unione economica eurasiatica, reagendo alle osservazioni del primo ministro armeno Nikol Pachinian. Loukachenko ha dichiarato che, se fossero state rilasciate dichiarazioni inappropriate da parte della Bielorussia, porgeva le sue scuse ai suoi amici armeni, suoi fratelli di lunga data. Dopo alcune osservazioni offensive di Loukachenko nell'estate 2024, l'ambasciatore d'Armenia in Bielorussia era stato richiamato a Erevan e Nikol Pachinian aveva dichiarato che non si sarebbe mai recato in Bielorussia finché Loukachenko fosse stato presidente."
     },
     "url": "https://armenieinfo.tv/le-president-bielorusse-presente-ses-excuses-aux-armeniens-lors-du-conseil-economique-eurasiatique/",
     "lang": "fr",
@@ -49,7 +51,8 @@
     "date": "2026-12-27T19:30:00.000Z",
     "checkedAt": "2026-12-27T20:31:39.971Z",
     "hash": "4c7de42851c8",
-    "lastCallAt": "2026-12-27T20:31:39.971Z"
+    "lastCallAt": "2026-12-27T21:31:39.193Z",
+    "trAttempts": 1
   },
   "https://armenieinfo.tv/lenfant-nest-pas-une-story-de-famille/": {
     "attempts": 1,
@@ -1710,7 +1713,7 @@
     "geminiAt": "2026-12-27T15:34:53.667Z"
   },
   "https://hy.armradio.am/archives/779620": {
-    "attempts": 7,
+    "attempts": 8,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779620",
     "lang": "hy",
@@ -1719,7 +1722,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3955-768x395.png",
     "rubric": "societe",
     "date": "2026-12-27T15:00:14.000Z",
-    "checkedAt": "2026-12-27T20:31:39.971Z"
+    "checkedAt": "2026-12-27T21:31:39.193Z"
   },
   "https://med.news.am/en/news/43471": {
     "attempts": 1,
@@ -2867,6 +2870,20 @@
     "hash": "fd085fa196cd",
     "lastCallAt": "2026-12-27T19:32:33.915Z"
   },
+  "https://news.am/hy/news/1083901": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083901",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բիշքեկի առանձնատներից մեկում 22 նորածին են հայտնաբերել․ Ղրղզստանի նախագահը նկատողություն է հայտարարել գլխավոր դատախազին",
+    "image": "https://images.unsplash.com/photo-1733599156610-4f1c10a8fdcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw4fHwlRDElODAlRDAlQjUlRDAlQjElRDAlQjUlRDAlQkQlRDAlQkUlRDAlQkF8ZW58MHx8fHwxNzk4MzkwOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "rubric": "societe",
+    "date": "2026-12-27T20:40:00.000Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
+    "hash": "dd0e14c025fc",
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
+  },
   "https://news.am/hy/news/1083902": {
     "attempts": 1,
     "resumes": {},
@@ -2877,12 +2894,12 @@
     "image": "https://news.am/storage/media/26/12/27/BUVaVwuE9JeYqRb4.webp",
     "rubric": "politique",
     "date": "2026-12-27T19:24:00.000Z",
-    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
     "hash": "d046a4ecafbe",
-    "lastCallAt": "2026-12-27T20:31:39.971Z"
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
   },
   "https://news.am/hy/news/1083905": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083905",
     "lang": "hy",
@@ -2891,12 +2908,12 @@
     "image": "https://news.am/storage/media/26/12/27/GwjiyHn6ROMq63c5.webp",
     "rubric": "politique",
     "date": "2026-12-27T19:54:00.000Z",
-    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
     "hash": "82c5927f4c2d",
-    "lastCallAt": "2026-12-27T20:31:39.971Z"
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
   },
   "https://news.am/hy/news/1083906": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083906",
     "lang": "hy",
@@ -2905,9 +2922,9 @@
     "image": "https://news.am/storage/media/26/12/27/0EsdbdMVUQxmCuX7.webp",
     "rubric": "societe",
     "date": "2026-12-27T20:10:00.000Z",
-    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
     "hash": "8d0100b76ec0",
-    "lastCallAt": "2026-12-27T20:31:39.971Z"
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
   },
   "https://news.am/hy/news/1083907": {
     "attempts": 3,
@@ -2924,7 +2941,7 @@
     "lastCallAt": "2026-12-27T19:32:33.915Z"
   },
   "https://news.am/hy/news/1083908": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083908",
     "lang": "hy",
@@ -2933,9 +2950,9 @@
     "image": "https://news.am/storage/media/26/12/23/tbJrl76hxaUskWQp.webp",
     "rubric": "politique",
     "date": "2026-12-27T20:25:00.000Z",
-    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
     "hash": "2561d1baf5e3",
-    "lastCallAt": "2026-12-27T20:31:39.971Z"
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
   },
   "https://news.am/hy/news/1083909": {
     "attempts": 3,
@@ -2952,7 +2969,7 @@
     "lastCallAt": "2026-12-27T19:32:33.915Z"
   },
   "https://news.am/hy/news/1083910": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083910",
     "lang": "hy",
@@ -2961,12 +2978,26 @@
     "image": "https://news.am/storage/media/26/12/27/ziRWryQtTdnXII7H.webp",
     "rubric": "politique",
     "date": "2026-12-27T19:09:00.000Z",
-    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
     "hash": "1d595f803499",
-    "lastCallAt": "2026-12-27T20:31:39.971Z"
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
+  },
+  "https://news.am/hy/news/1083911": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083911",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԶԼՄ-ներ․ Իսրայելի 136 նախկին պաշտոնյաներ զգուշացրել են քաղաքացիական պատերազմի սպառնալիքի մասին",
+    "image": "https://news.am/storage/media/26/12/10/5M00EVuFV91FDsBd.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T20:55:00.000Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
+    "hash": "9d23fc33a226",
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
   },
   "https://news.am/hy/news/1083912": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083912",
     "lang": "hy",
@@ -2975,9 +3006,9 @@
     "image": "https://news.am/storage/media/26/11/26/msjuTILvt3bwPRWT.webp",
     "rubric": "economie",
     "date": "2026-12-27T19:23:31.000Z",
-    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
     "hash": "9a0932190963",
-    "lastCallAt": "2026-12-27T20:31:39.971Z"
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
   },
   "https://news.am/hy/news/1083913": {
     "attempts": 1,
@@ -2994,6 +3025,20 @@
     "checkedAt": "2026-12-27T20:31:39.971Z",
     "hash": "e0436d64edc5",
     "lastCallAt": "2026-12-27T20:31:39.971Z"
+  },
+  "https://news.am/hy/news/1083914": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083914",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ուսանողական շարժման թեկնածու Սաիչիչը Սերբիայի նախագահական ընտրություններում առաջատար է՝ ձայների 86,6%-ով",
+    "image": "https://news.am/storage/media/26/12/26/DYTvrTpgYTk7qr00.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T21:02:17.000Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
+    "hash": "96bc3aa8f9c7",
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
   },
   "https://news.am/ru/news/1083815": {
     "attempts": 1,
@@ -3779,6 +3824,22 @@
     "hash": "04ad76548bf5",
     "lastCallAt": "2026-12-27T18:35:03.652Z"
   },
+  "https://news.am/ru/news/1083901": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент Кыргызстана Садыр Жапаров объявил выговор генеральному прокурору Малику Бектурганову из-за ненадлежащего надзором за суррогатным материнством. 24 декабря в частном доме Бишкека обнаружили 22 младенца от рождения до пяти месяцев. По факту возбуждено уголовное дело по статье 262 УК КР о создании преступного сообщества, директор Кыргызско-Американского репродуктивного центра задержан."
+    },
+    "url": "https://news.am/ru/news/1083901",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Бишкеке в частном доме нашли 22 младенцев: президент Кыргызстана объявил выговор генпрокурору",
+    "image": "https://images.unsplash.com/photo-1733599156610-4f1c10a8fdcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw4fHwlRDElODAlRDAlQjUlRDAlQjElRDAlQjUlRDAlQkQlRDAlQkUlRDAlQkF8ZW58MHx8fHwxNzk4MzkwOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "rubric": "societe",
+    "date": "2026-12-27T20:40:00.000Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
+    "hash": "9c3796e98d27",
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
+  },
   "https://news.am/ru/news/1083902": {
     "attempts": 1,
     "resumes": {
@@ -3891,6 +3952,20 @@
     "hash": "31c0851361b4",
     "lastCallAt": "2026-12-27T19:32:33.915Z"
   },
+  "https://news.am/ru/news/1083911": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1083911",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "СМИ: 136 бывших израильских чиновников предупредили об угрозе гражданской войны",
+    "image": "https://news.am/storage/media/26/12/10/5M00EVuFV91FDsBd.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T20:55:00.000Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
+    "hash": "dae8334d4252",
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
+  },
   "https://news.am/ru/news/1083912": {
     "attempts": 1,
     "resumes": {
@@ -3922,6 +3997,38 @@
     "checkedAt": "2026-12-27T20:31:39.971Z",
     "hash": "47fd0747833c",
     "lastCallAt": "2026-12-27T20:31:39.971Z"
+  },
+  "https://news.am/ru/news/1083914": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Кандидат, поддерживаемый студенческим движением «Студенты снова побеждают», Радомир Саичич лидирует на досрочных президентских выборах в Сербии, набрав 86,6% голосов по предварительным данным. По данным CRTA, его поддержка оценивается в 83,7%. Ивица Дачич, представитель Социалистической партии Сербии, показал результат в 9%."
+    },
+    "url": "https://news.am/ru/news/1083914",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Кандидат студенческого движения Саичич лидирует на выборах президента Сербии с 86,6% голосов",
+    "image": "https://news.am/storage/media/26/12/26/DYTvrTpgYTk7qr00.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T21:02:17.000Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
+    "hash": "9f16fee4e36b",
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
+  },
+  "https://news.am/ru/news/1083915": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент США Дональд Трамп считает, что премьер-министр Израиля Гади Айзенкот и бывший глава правительства Биньямин Нетаньяху придерживаются схожих взглядов по целому ряду вопросов, включая Иран. Трэй Йингст передал слова лидера, что Айзенкот и Нетаньяху — близнецы по целому ряду вопросов, в том числе по Ирану. Трамп одобрил израильский удар, в результате которого был убит начальник штаба «Хезболлы» Билал Абу Исса, сообщив о операции заранее и дав согласие."
+    },
+    "url": "https://news.am/ru/news/1083915",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Трамп назвал Айзенкота и Нетаньяху «близнецами» по вопросу Ирана",
+    "image": "https://news.am/storage/media/26/11/29/AeG3Qora40rhfoxC.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T21:26:54.000Z",
+    "checkedAt": "2026-12-27T21:31:39.193Z",
+    "hash": "6d0bca07209e",
+    "lastCallAt": "2026-12-27T21:31:39.193Z"
   },
   "https://soyarmenio.com/armenia-centro-regional-produccion-uee/": {
     "attempts": 1,
