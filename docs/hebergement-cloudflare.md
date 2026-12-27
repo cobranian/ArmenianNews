@@ -106,7 +106,9 @@ curl -s -H 'accept: application/dns-json' 'https://dns.google/resolve?name=armen
 Le registre .org a publié le DS en dix minutes environ. Reste à confirmer la
 validation : `"AD":true` dans la réponse de
 `https://dns.google/resolve?name=armenianews.org&type=A`. Elle ne vient qu'une
-fois expiré le cache de l'ancienne absence de DS, une heure au plus.
+fois expiré le cache de l'ancienne absence de DS, une heure au plus. À
+14 h 20, Cloudflare affichait « protected with DNSSEC » et son résolveur
+validait ; Google pas encore.
 
 **27 décembre 2026, armenieinfo.ch.** DS disparu du registre le matin. Zone
 ajoutée à Cloudflare vers 13 h 40, sur les mêmes serveurs que le .org
@@ -116,7 +118,22 @@ réglages posés. L'import avait oublié `_atproto.de`, `_atproto.it` et le SRV
 mêmes oublis que sur le .org. Pas de piège DKIM ici, l'anycast étant déjà
 désactivé et la délégation `_domainkey` déjà sur `ns11` / `ns12`. Serveurs de
 noms changés chez Infomaniak vers 13 h 48, sans attendre le jour de marge
-prévu à l'étape 3. Restent les étapes 7 et 8.
+prévu à l'étape 3.
+
+Étape 7 vérifiée à 14 h 20 : le registre .ch a publié les nouveaux serveurs en
+une demi-heure, la zone est « Active », le site répond dans ses langues, un
+courriel envoyé à `contact@armenieinfo.ch` arrive, Firebase affiche l'apex et
+`www` « Connected », Search Console garde sa propriété, la mesure automatique
+est désactivée.
+
+Étape 8 lancée : DNSSEC activé dans Cloudflare à 14 h 25, en attente. Rien
+n'est saisi chez Infomaniak : SWITCH doit lire le CDS et publier le DS après
+environ trois jours, soit vers le 30 ou le 31 décembre. Contrôle :
+```bash
+curl -s -H 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?name=armenieinfo.ch&type=DS'
+```
+Si rien n'est publié au bout d'une semaine, saisir le DS à la main dans le
+Manager, comme pour le .org.
 
 Deux contrôles qui épargnent une relecture à l'œil. Après l'import,
 interroger un serveur Cloudflare sur chaque nom du relevé avant que la zone
