@@ -431,9 +431,9 @@
     "image": "https://civilnet.am/storage/media/26/12/27/5sKoHOvOHugJ9nmI.webp",
     "rubric": "politique",
     "date": "2026-12-27T12:04:44.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "4ec575e08a48",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
     "attempts": 1,
@@ -1430,7 +1430,7 @@
     "geminiAt": "2026-12-27T11:30:57.426Z"
   },
   "https://hy.armradio.am/archives/779596": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779596",
     "lang": "hy",
@@ -1439,9 +1439,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/w5tk3OCFY9OV0S7x-768x512.webp",
     "rubric": "societe",
     "date": "2026-12-27T11:01:43.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "b460af7684fa",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://hy.armradio.am/archives/779599": {
     "attempts": 2,
@@ -1478,8 +1478,10 @@
     "geminiAt": "2026-12-27T12:31:15.066Z"
   },
   "https://hy.armradio.am/archives/779606": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Կյանքի 80-րդ տարում մահացել է գեղասահքի ԽՍՀՄ վաստակավոր մարզիչ Տատյանա Տարասովան։ Նրա զարմիկը՝ Ալեքսեյ Տարասովը՝ ՏԱՍՍ գործակալությանը հայտնել է, որ մահը պատճառել է հոկտեմբերի 31-ին տեղի ունեցած սրտի վիրահատություն։ Տարասովան 2026թ. հոկտեմբերի սկզբից հիվանդանոցում բժիշկների հսկողության տակ էր, և ԽՍՀՄ միջազգային կարգի սպորտի վարպետ էր, որի համար 1975թ. շնորհվել է ԽՍՀՄ վաստակավոր մարզչի կոչում։"
+    },
     "url": "https://hy.armradio.am/archives/779606",
     "lang": "hy",
     "source": "armradio",
@@ -1487,9 +1489,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/1798372817990440__Ky_u2gB-768x489.jpg",
     "rubric": "monde",
     "date": "2026-12-27T12:54:48.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "ae6d6d85096d",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://hy.armradio.am/archives/779609": {
     "attempts": 2,
@@ -1589,7 +1591,7 @@
     "lastCallAt": "2026-12-27T11:30:57.426Z"
   },
   "https://med.news.am/hy/news/43473": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43473",
     "lang": "hy",
@@ -1598,9 +1600,9 @@
     "image": "https://med.news.am/static/news/b/2024/09/36903.jpg",
     "rubric": "societe",
     "date": "2026-12-27T12:42:00.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "8c1832289bcc",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://med.news.am/hy/news/43476": {
     "attempts": 2,
@@ -1987,9 +1989,9 @@
     "image": "https://news.am/storage/media/26/12/27/NKFlpNrUjG7YAsAW.webp",
     "rubric": "societe",
     "date": "2026-12-27T09:06:00.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "b3160c58ab44",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://news.am/hy/news/1083834": {
     "attempts": 1,
@@ -2081,7 +2083,7 @@
     "lastCallAt": "2026-12-27T11:30:57.426Z"
   },
   "https://news.am/hy/news/1083846": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083846",
     "lang": "hy",
@@ -2090,9 +2092,9 @@
     "image": "https://news.am/storage/media/26/10/16/Pr5pYks45Btib0Tt.webp",
     "rubric": "societe",
     "date": "2026-12-27T10:37:00.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "d196ec44d863",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://news.am/hy/news/1083848": {
     "attempts": 2,
@@ -2157,7 +2159,7 @@
     "geminiAt": "2026-12-27T11:30:57.426Z"
   },
   "https://news.am/hy/news/1083856": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083856",
     "lang": "hy",
@@ -2166,9 +2168,9 @@
     "image": "https://news.am/storage/media/26/12/23/pQAyjTYuBihuyD4T.webp",
     "rubric": "politique",
     "date": "2026-12-27T11:53:00.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "620bda4b2472",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://news.am/hy/news/1083858": {
     "attempts": 2,
@@ -2256,7 +2258,7 @@
     "geminiAt": "2026-12-27T13:51:34.013Z"
   },
   "https://news.am/hy/news/1083866": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083866",
     "lang": "hy",
@@ -2265,9 +2267,9 @@
     "image": "https://news.am/storage/media/26/04/29/pYmqddOPbfhzX3jp.webp",
     "rubric": "politique",
     "date": "2026-12-27T11:38:50.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "6f65cd7503bc",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://news.am/hy/news/1083867": {
     "attempts": 2,
@@ -2287,7 +2289,7 @@
     "geminiAt": "2026-12-27T13:51:34.013Z"
   },
   "https://news.am/hy/news/1083868": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083868",
     "lang": "hy",
@@ -2296,12 +2298,29 @@
     "image": "https://news.am/storage/media/26/12/24/EZTzpbq8qnzhbMOH.webp",
     "rubric": "politique",
     "date": "2026-12-27T11:55:30.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "d87b670a68c5",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
+  },
+  "https://news.am/hy/news/1083871": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Սիրիայի հարավի Կունեյտրա նահանգում իսրայելական հրետակոծության հետևանքով շարքից դուրս է եկել Ալ-Ասբահի ջրհան կայանը, իսկ երեք բնակավայր մնացել է առանց էլեկտրամատակարարման: Կայանը խմելու ջրով էր ապահովում շուրջ 15 հազար մարդու, իսկ դրա վերականգնումն ավարտվել էր այս ամսվա սկզբին: Սիրիայի էներգետիկայի նախարարության պնդմամբ՝ իսրայելցի զինվորականները թույլ չեն տվել վերանորոգող խմբերին հասնել կայան՝ վնասը գնահատելու և աշխատանքները սկսելու համար:"
+    },
+    "url": "https://news.am/hy/news/1083871",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսրայելական հրետակոծության հետևանքով Սիրիայի հարավում ջրհան կայանը շարքից դուրս է եկել․ շուրջ 15 հազար մարդ մնացել է առանց ջրի",
+    "image": "https://news.am/storage/media/26/12/03/lulpjtjlq7NK8pQc.webp",
+    "rubric": "societe",
+    "date": "2026-12-27T13:55:00.000Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
+    "hash": "719ab1ed1719",
+    "lastCallAt": "2026-12-27T14:32:16.455Z",
+    "geminiAt": "2026-12-27T14:32:16.455Z"
   },
   "https://news.am/hy/news/1083872": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083872",
     "lang": "hy",
@@ -2310,9 +2329,40 @@
     "image": "https://news.am/storage/media/26/09/27/K8ZeG7XEc4C60zkJ.webp",
     "rubric": "politique",
     "date": "2026-12-27T12:29:03.000Z",
-    "checkedAt": "2026-12-27T13:51:34.013Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
     "hash": "3a0e89d63549",
-    "lastCallAt": "2026-12-27T13:51:34.013Z"
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
+  },
+  "https://news.am/hy/news/1083873": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083873",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Էսլամի. Իրանը մտադիր չէ կասեցնել միջուկային գործունեությունը ԱՄՆ-ի և Իսրայելի հարվածներից հետո",
+    "image": "https://news.am/storage/media/26/12/14/JZt7moPlXJhHpkGP.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T14:11:00.000Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
+    "hash": "d8f6793f0525",
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
+  },
+  "https://news.am/hy/news/1083874": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Politico-ի պատվերով PF Global ընկերության անցկացրած հարցման համաձայն՝ ամերիկացիների 40%-ը 2028 թվականի ընտրություններում կնախընտրեր ԱՄՆ նախագահի այնպիսի թեկնածուի, որը չի օգտվում արհեստական բանականությունից: Հարցվածների 31%-ը նախապատվությունը կտար տեխնոլոգիան պարբերաբար կիրառող գործչին, իսկ 29%-ը դժվարացել է պատասխանել: Տեխնոլոգիայից չօգտվող թեկնածուին կողմ է արտահայտվել Դեմոկրատական կուսակցության կողմնակիցների 44%-ը և հանրապետականների 40%-ը, ինչպես նաև 18-ից 24 տարեկանների 52%-ը: Հետազոտությունն անցկացվել է դեկտեմբերի 6-ից 8-ը՝ ԱՄՆ շուրջ 2017 չափահաս բնակչի շրջանում:"
+    },
+    "url": "https://news.am/hy/news/1083874",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հարցում․ ամերիկացիների 40%-ը կնախընտրեր ԱԲ չօգտագործող նախագահի",
+    "image": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwyMXx8JUQwJUI3JUQwJUIwJUQwJUJGJUQxJTgwJUQwJUI1JUQxJTgyJTIwJUQwJUJEJUQwJUIwJTIwJUQwJUI4JUQxJTgxJUQwJUJBJUQxJTgzJUQxJTgxJUQxJTgxJUQxJTgyJUQwJUIyJUQwJUI1JUQwJUJEJUQwJUJEJUQxJThCJUQwJUI5JTIwJUQwJUI4JUQwJUJEJUQxJTgyJUQwJUI1JUQwJUJCJUQwJUJCJUQwJUI1JUQwJUJBJUQxJTgyfGVufDB8fHx8MTc5ODM3NjEyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "rubric": "politique",
+    "date": "2026-12-27T14:26:00.000Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
+    "hash": "7ed3aeb212e9",
+    "lastCallAt": "2026-12-27T14:32:16.455Z",
+    "geminiAt": "2026-12-27T14:32:16.455Z"
   },
   "https://news.am/ru/news/1083815": {
     "attempts": 1,
@@ -2873,6 +2923,22 @@
     "hash": "69553073a47c",
     "lastCallAt": "2026-12-27T12:31:15.066Z"
   },
+  "https://news.am/ru/news/1083871": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Израильский артиллерийский обстрел вывел из строя водонасосную станцию Аль-Асбах в сирийской провинции Кунейтра на юге Сирии. Объект обеспечивал питьевой водой около 15 000 человек. По данным сирийского министерства энергетики, израильские силы не допустили ремонтных бригад к станции для оценки ущерба."
+    },
+    "url": "https://news.am/ru/news/1083871",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Израильский обстрел вывел из строя водонасосную станцию на юге Сирии: без воды остались около 15 тыс. человек",
+    "image": "https://news.am/storage/media/26/12/03/lulpjtjlq7NK8pQc.webp",
+    "rubric": "societe",
+    "date": "2026-12-27T13:55:00.000Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
+    "hash": "72f6f91fc271",
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
+  },
   "https://news.am/ru/news/1083872": {
     "attempts": 2,
     "resumes": {
@@ -2889,6 +2955,38 @@
     "hash": "3bb51528cb46",
     "lastCallAt": "2026-12-27T12:31:15.066Z",
     "geminiAt": "2026-12-27T12:31:15.066Z"
+  },
+  "https://news.am/ru/news/1083873": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Вице-президент Ирана и глава Организации по атомной энергии Мохаммад Эслами заявил, что деятельность Организации по атомной энергии Ирана продолжится без остановок и замедления. Эслами раскритиковал ООН за выражение удовлетворения успешностью военной атаки на иранские ядерные объекты США и Израиля, отметив, что структура должна способствовать мирному развитию технологий. Глава организации подчеркнул, что атаки не повлияют на работу иранской атомной отрасли."
+    },
+    "url": "https://news.am/ru/news/1083873",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Эслами: Иран не намерен приостанавливать ядерную деятельность после ударов США и Израиля",
+    "image": "https://news.am/storage/media/26/12/14/JZt7moPlXJhHpkGP.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T14:11:00.000Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
+    "hash": "2d2c999b3db0",
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
+  },
+  "https://news.am/ru/news/1083874": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По результатам опроса Politico, 40% американцев предпочли бы президента, который не пользуется искусственным интеллектом, против 31%, поддерживающих регулярного пользователя. 29% респондентов не смогли дать ответ. Отношение к ИИ различается по партийной принадлежности: 40% республиканцев и 44% демократов выбрали бы кандидата без опыта в ИИ, тогда как 37% республиканцев и 32% демократов — кандидата, регулярно использующего технологию. Возраст также влияет на предпочтения: среди молодых респондентов 18–24 лет 52% предпочли бы президента без ИИ, а в группе 25–34 лет — 48%. Опрос проводился компанией PF Global с 6 по 8 декабря 2024 года среди 2017 взрослых США с погрешностью 2%."
+    },
+    "url": "https://news.am/ru/news/1083874",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Опрос: 40% американцев предпочли бы президента, который не пользуется ИИ",
+    "image": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwyMXx8JUQwJUI3JUQwJUIwJUQwJUJGJUQxJTgwJUQwJUI1JUQxJTgyJTIwJUQwJUJEJUQwJUIwJTIwJUQwJUI4JUQxJTgxJUQwJUJBJUQxJTgzJUQxJTgxJUQxJTgxJUQxJTgyJUQwJUIyJUQwJUI1JUQwJUJEJUQwJUJEJUQxJThCJUQwJUI5JTIwJUQwJUI4JUQwJUJEJUQxJTgyJUQwJUI1JUQwJUJCJUQwJUJCJUQwJUI1JUQwJUJBJUQxJTgyfGVufDB8fHx8MTc5ODM3NjEyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "rubric": "politique",
+    "date": "2026-12-27T14:26:00.000Z",
+    "checkedAt": "2026-12-27T14:32:16.455Z",
+    "hash": "4f48e84abd17",
+    "lastCallAt": "2026-12-27T14:32:16.455Z"
   },
   "https://soyarmenio.com/armenia-crea-centro-nacional-ciberdefensa/": {
     "attempts": 1,
