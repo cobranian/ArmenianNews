@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:24:07.434Z",
+  "generatedAt": "2026-12-27T15:23:56.762Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
-          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
-          "date": "2026-12-11T13:50:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
-        },
-        {
           "title": "Le dram arménien atteint un niveau historique face à l’euro",
           "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
           "date": "2026-12-15T12:24:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
+        },
+        {
+          "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
+          "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
+          "date": "2026-12-11T13:50:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Հունվարի 1-ից դեկտեմբերի 25-ը «Զվարթնոց» օդանավակայանում կանխվել է կեղծ փաստաթղթերով սահմանը հատելու 161 փորձ․ ԱԱԾ",
+            "url": "https://hy.armradio.am/archives/779620",
+            "date": "2026-12-27T15:00:14.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3955-768x395.png",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Քարաթափում Վանաձոր-Ալավերդի ավտոճանապարհին․ փրկարարները վերականգնել են երթևեկությունը",
             "url": "https://hy.armradio.am/archives/779599",
             "date": "2026-12-27T11:07:10.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-12-26T11:02:10.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2023/08/qnnchakan-shenq-nor-scaled-1-768x429.jpg",
             "category": "Հասարակություն"
-          },
-          {
-            "title": "Ինչպես ընտանիքի անդամին ներառել առողջության համընդհանուր ապահովագրության համակարգում. ԱՆ",
-            "url": "https://hy.armradio.am/archives/779433",
-            "date": "2026-12-26T09:31:11.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6792.jpeg",
-            "category": "Կարևոր"
           }
         ]
       },
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Իրանը միջուկային գործունեությունը կշարունակի «ավելի մեծ թափով, քան նախկինում»․ Էսլամի",
+            "url": "https://hy.armradio.am/archives/779617",
+            "date": "2026-12-27T14:53:49.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/EP2UZIILMNK7LJ4WUPQFCY5XYY.avif",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Խոշոր գործողության նախապատրաստությո՞ւն, թե՞ ճնշում. ԱՄՆ-ն Կուբայից ոչ հեռու 22 լիցքավորող ինքնաթիռ է տեղակայել",
             "url": "https://hy.armradio.am/archives/779609",
             "date": "2026-12-27T13:28:52.000Z",
@@ -1436,13 +1443,6 @@
             "date": "2026-12-26T06:37:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6785-768x576.jpeg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Պուտինը 2027 թվականին 286 հազար մարդու զորակոչելու հրամանագիր է ստորագրել",
-            "url": "https://hy.armradio.am/archives/779385",
-            "date": "2026-12-25T16:57:22.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/64780942_1004-e1798217817685-768x392.webp",
-            "category": "Միջազգային"
           }
         ]
       },
@@ -4185,6 +4185,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Հունվարի 1-ից՝ ճանապարհային երթևեկության ոլորտի նոր կարգավորումներ․ ուժի մեջ կմտնեն ՆԳՆ օրենսդրական փոփոխությունները",
+            "url": "https://armenpress.am/hy/article/1269387",
+            "date": "2026-12-27T14:42:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/27/SBkTMQoTqEkW9dYKURorK7uv0bmHiTCu5np25YjO.webp"
+          },
+          {
             "title": "Քարաթափում Վանաձոր-Ալավերդի ավտոճանապարհին․ փրկարարները վերականգնել են երթևեկությունը",
             "url": "https://armenpress.am/hy/article/1269386",
             "date": "2026-12-27T10:43:00.000Z",
@@ -4237,12 +4243,6 @@
             "url": "https://armenpress.am/hy/article/1269377",
             "date": "2026-12-26T13:35:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/26/QFoeJObXhLdRRfae14HAoqs8b0YntuwxloX3oaDE.webp"
-          },
-          {
-            "title": "Կայացել է Վարդենիս համայնքի ղեկավար Ահարոն Խաչատրյանի երդմնակալության արարողությունը",
-            "url": "https://armenpress.am/hy/article/1269362",
-            "date": "2026-12-26T13:15:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/26/oBBtPdsCndphc7e63kYssJdXZQ8bopwyEhJ33Uvv.webp"
           }
         ]
       },
@@ -6891,6 +6891,20 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Saldo migratorio histórico: Armenia suma cerca de 45.000 retornos en 2026",
+          "url": "https://soyarmenio.com/saldo-migratorio-armenia-2026-pashinyan/",
+          "date": "2026-12-27T15:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/10/migrar-armenia-768x512.jpg",
+          "rubric": "economie"
+        },
+        {
+          "title": "Armenia podría convertirse en un centro regional de producción y procesamiento de la UEE, según ministra de la CEE",
+          "url": "https://soyarmenio.com/armenia-centro-regional-produccion-uee/",
+          "date": "2026-12-27T14:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/09/uee-mercancias-extranjeras-768x512.jpg",
+          "rubric": "economie"
+        },
+        {
           "title": "Armenia crea su Centro Nacional de Ciberdefensa bajo la órbita del Servicio Nacional de Seguridad",
           "url": "https://soyarmenio.com/armenia-crea-centro-nacional-ciberdefensa/",
           "date": "2026-12-27T12:00:00.000Z",
@@ -6944,20 +6958,6 @@
           "url": "https://soyarmenio.com/armenia-principal-socio-comercial-georgia-bojorishvili/",
           "date": "2026-12-26T13:27:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/bojorishvili-tripp-georgia-768x512.jpg",
-          "rubric": "economie"
-        },
-        {
-          "title": "Mirzoyan afirma que no existen obstáculos políticos para cooperar con Rusia y otros socios en una nueva central nuclear",
-          "url": "https://soyarmenio.com/mirzoyan-cooperacion-rusia-central-nuclear-armenia/",
-          "date": "2026-12-26T13:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/central-nuclear-armenia-767x429.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Armenia y Georgia buscan alinear sus proyectos de transporte y aduanas en plena reconfiguración del Cáucaso Meridional",
-          "url": "https://soyarmenio.com/armenia-georgia-alinean-proyectos-transporte-aduana/",
-          "date": "2026-12-26T12:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-georgia-aduana-767x430.jpg",
           "rubric": "economie"
         }
       ]
@@ -7165,6 +7165,12 @@
       "label": "Economía",
       "articles": [
         {
+          "title": "Armenia podría convertirse en un centro regional de producción y procesamiento de la UEE, según ministra de la CEE",
+          "url": "https://soyarmenio.com/armenia-centro-regional-produccion-uee/",
+          "date": "2026-12-27T14:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/09/uee-mercancias-extranjeras-768x512.jpg"
+        },
+        {
           "title": "Armenia reintegrará 20% por la compra de vehículos eléctricos en 2027 y proyecta un polo automotriz regional",
           "url": "https://soyarmenio.com/armenia-reintegrara-20-por-ciento-vehiculos-electricos-2027/",
           "date": "2026-12-26T15:00:00.000Z",
@@ -7217,12 +7223,6 @@
           "url": "https://soyarmenio.com/estados-unidos-armenia-candidato-pax-silica/",
           "date": "2026-12-24T17:05:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-pax-silica-768x512.jpg"
-        },
-        {
-          "title": "Armenia marca un nuevo récord histórico con más de 858.00 empleos registrados",
-          "url": "https://soyarmenio.com/armenia-record-historico-858-mil-empleos-registrados/",
-          "date": "2026-12-24T14:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/09/construccion-768x448.jpg"
         }
       ]
     },
@@ -9087,6 +9087,12 @@
         "label": "Economy",
         "articles": [
           {
+            "title": "Armenia's Central Bank governor rejects weakening dram to help exporters",
+            "url": "https://civilnet.am/en/news/1016258",
+            "date": "2026-12-27T15:13:50.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/27/ZBuSilE8Z2k6sNXW.webp"
+          },
+          {
             "title": "Armenia’s Zvartnots Airport unveils $330 million expansion plan: THIS WEEK IN BUSINESS",
             "url": "https://civilnet.am/en/news/1016215",
             "date": "2026-12-26T15:05:00.000Z",
@@ -9139,12 +9145,6 @@
             "url": "https://civilnet.am/en/news/1016009",
             "date": "2026-12-16T10:56:37.000Z",
             "image": "https://civilnet.am/storage/media/26/12/16/JRtNQ8LahLOmzPl5.webp"
-          },
-          {
-            "title": "Armenia, U.S., Azerbaijan, Turkey, Kazakhstan, Uzbekistan sign ‘TRIPP Accords’",
-            "url": "https://civilnet.am/en/news/1015994",
-            "date": "2026-12-15T17:34:57.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/15/HaVf8leb0vWcjwIH.webp"
           }
         ]
       },
@@ -9571,6 +9571,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Հայ-ճապոնական բանակցություններում քննարկվել է «ԹՐԻՓՓ» ծրագիրը",
+            "url": "https://civilnet.am/hy/news/1016255",
+            "date": "2026-12-27T14:46:04.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/27/ufL39r7569RqvuVH.webp"
+          },
+          {
             "title": "Միրզոյան. սահմանազատման հաջորդ փուլը կլինի հաղորդակցության ուղիների հատվածներում",
             "url": "https://civilnet.am/hy/news/1016251",
             "date": "2026-12-27T12:04:44.000Z",
@@ -9623,12 +9629,6 @@
             "url": "https://civilnet.am/hy/news/1016213",
             "date": "2026-12-25T09:58:38.000Z",
             "image": "https://civilnet.am/storage/media/26/12/25/8mZJze1V4FAAhEL8.webp"
-          },
-          {
-            "title": "Թրամփը չի բացառում Կուբայի դեմ ռազմական գործողություններ սկսելու հնարավորությունը",
-            "url": "https://civilnet.am/hy/news/1016211",
-            "date": "2026-12-25T08:26:57.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/25/3Bh8ayonym5lTHCt.webp"
           }
         ]
       },
@@ -9636,6 +9636,12 @@
         "categoryKey": "economy",
         "label": "Տնտեսություն",
         "articles": [
+          {
+            "title": "Հայաստանի տնտեսության «ժամանակավոր» աճի հինգ տարին",
+            "url": "https://civilnet.am/hy/news/1016256",
+            "date": "2026-12-27T14:50:18.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/27/XwNGcBn1w0vyHAzz.webp"
+          },
           {
             "title": "Ինչո՞ւ է տավարի միսը թանկանում",
             "url": "https://civilnet.am/hy/news/1016225",
@@ -9689,12 +9695,6 @@
             "url": "https://civilnet.am/hy/news/1016139",
             "date": "2026-12-22T12:29:59.000Z",
             "image": "https://civilnet.am/storage/media/26/12/22/adJwJBQh3F6FuU9H.webp"
-          },
-          {
-            "title": "ԵԱՏՄ երկրների ղեկավարներն այսօր կքննարկեն միությանը Հայաստանի մասնակցության հարցը․ Պեսկով",
-            "url": "https://civilnet.am/hy/news/1016138",
-            "date": "2026-12-22T12:10:24.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/22/mD5tbEpFZDIGyL96.webp"
           }
         ]
       },
@@ -9977,6 +9977,12 @@
         "label": "Կարծիք",
         "articles": [
           {
+            "title": "Հայաստանի տնտեսության «ժամանակավոր» աճի հինգ տարին",
+            "url": "https://civilnet.am/hy/news/1016256",
+            "date": "2026-12-27T14:50:18.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/27/XwNGcBn1w0vyHAzz.webp"
+          },
+          {
             "title": "Խաղաղության մասին խոսակցությունը որևէ մեկի մենաշնորհը չէ",
             "url": "https://civilnet.am/hy/news/1016184",
             "date": "2026-12-24T05:32:15.000Z",
@@ -10029,12 +10035,6 @@
             "url": "https://civilnet.am/hy/news/1015696",
             "date": "2026-11-28T16:45:55.000Z",
             "image": "https://civilnet.am/storage/media/26/11/28/hJ4KQJJimw0HM08T.webp"
-          },
-          {
-            "title": "Մյանմարից մինչև Արցախ. ի՞նչ է փոխում Միջազգային դատարանի պատմական վճիռը",
-            "url": "https://civilnet.am/hy/news/1015538",
-            "date": "2026-11-20T14:31:16.000Z",
-            "image": "https://civilnet.am/storage/media/26/11/20/ZJcluipUaT1Cv9sy.webp"
           }
         ]
       }
@@ -10851,6 +10851,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Parental anxiety is linked to later sleep and mental health problems in children",
+            "url": "https://med.news.am/en/news/43482",
+            "date": "2026-12-27T14:37:00.000Z",
+            "image": "https://med.news.am/static/news/b/2024/08/36658.jpg"
+          },
+          {
             "title": "Nature Communications: A virus carried by 95% of people may trigger multiple sclerosis",
             "url": "https://med.news.am/en/news/43473",
             "date": "2026-12-27T12:42:00.000Z",
@@ -10903,12 +10909,6 @@
             "url": "https://med.news.am/en/news/43472",
             "date": "2026-12-26T10:19:00.000Z",
             "image": "https://med.news.am/static/news/b/2022/09/32808.jpg"
-          },
-          {
-            "title": "Weight Loss Without Nausea: Scientists Find a New Target for Obesity Drugs",
-            "url": "https://med.news.am/en/news/43470",
-            "date": "2026-12-26T06:27:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/25/5wy9Hy37jmsnr09W.webp"
           }
         ]
       },
@@ -11117,6 +11117,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Իսրայելը նոր կառավարության իշխանության գալուց հետո ամենախոշոր հարվածն է հասցրել․ թիրախը Լիբանանն էր, սպանվել է «Հեզբոլլահի» հրամանատարը",
+            "url": "https://news.am/hy/news/1083889",
+            "date": "2026-12-27T15:02:11.000Z",
+            "image": "https://news.am/storage/media/26/05/30/hpRm3B8LhfTMGN3x.webp"
+          },
+          {
+            "title": "Իռլանդիան 2027 թվականին նոր քայլեր է նախատեսում Հյուսիսային Իռլանդիայի հետ միավորմանը նախապատրաստվելու համար",
+            "url": "https://news.am/hy/news/1083876",
+            "date": "2026-12-27T14:41:00.000Z",
+            "image": "https://news.am/storage/media/26/12/27/SrUlAgibCrMkyXvE.webp"
+          },
+          {
             "title": "Հարցում․ ամերիկացիների 40%-ը կնախընտրեր ԱԲ չօգտագործող նախագահի",
             "url": "https://news.am/hy/news/1083874",
             "date": "2026-12-27T14:26:00.000Z",
@@ -11163,18 +11175,6 @@
             "url": "https://news.am/hy/news/1083866",
             "date": "2026-12-27T11:38:50.000Z",
             "image": "https://news.am/storage/media/26/04/29/pYmqddOPbfhzX3jp.webp"
-          },
-          {
-            "title": "Դավիթը գերեվարված է, բայց հոգով ազատ է, ի տարբերություն նրանց, ովքեր վախենում են անգամ Արցախ բառն օգտագործել. Խաչատրյան",
-            "url": "https://news.am/hy/news/1083863",
-            "date": "2026-12-27T10:52:58.000Z",
-            "image": "https://news.am/storage/media/26/12/27/Dqq2U5JMccW1vX37.webp"
-          },
-          {
-            "title": "Axios. Ամերիկացիներն ավելի շատ զենք են գնում քաղաքական անորոշության և ԱԲ-ի շուրջ մտահոգությունների պատճառով",
-            "url": "https://news.am/hy/news/1083840",
-            "date": "2026-12-27T10:22:00.000Z",
-            "image": "https://images.unsplash.com/photo-1539164497212-44b208124bbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw1fHwlRDAlQjAlRDAlQjIlRDElODIlRDAlQkUlRDAlQkMlRDAlQjAlRDElODJ8ZW58MHx8fHwxNzk4MzYwMzg2fDA&ixlib=rb-4.1.0&q=80&w=1080"
           }
         ]
       },
@@ -11513,6 +11513,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Ծնողների տագնապայնությունը կապված է երեխաների քնի և հոգեկան առողջության հետագա խնդիրների հետ",
+            "url": "https://med.news.am/hy/news/43482",
+            "date": "2026-12-27T14:37:00.000Z",
+            "image": "https://med.news.am/static/news/b/2024/08/36658.jpg"
+          },
+          {
             "title": "Nature Communications․ Մարդկանց 95 տոկոսի օրգանիզմում առկա վիրուսը կարող է ցրված սկլերոզի առաջացման պատճառ դառնալ",
             "url": "https://med.news.am/hy/news/43473",
             "date": "2026-12-27T12:42:00.000Z",
@@ -11565,12 +11571,6 @@
             "url": "https://med.news.am/hy/news/43472",
             "date": "2026-12-26T10:19:00.000Z",
             "image": "https://med.news.am/static/news/b/2022/09/32808.jpg"
-          },
-          {
-            "title": "Ամանորյա հրաշք «Շենգավիթ» ԲԿ-ում․ «Մի բուռ երջանկություն»՝ Ձմեռ Պապի հագուստով",
-            "url": "https://med.news.am/hy/news/43479",
-            "date": "2026-12-26T08:41:56.000Z",
-            "image": "https://img.youtube.com/vi/RUi2UiBVLaw/maxresdefault.jpg"
           }
         ]
       },
@@ -11578,6 +11578,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Պայթյուն–հրդեհ Տաշիրում․ 6-ամյա զույգ եղբայրները և նրանց պապիկը տարբեր աստիճանի այրվածքներով տեղափոխվել են Երևան",
+            "url": "https://news.am/hy/news/1083890",
+            "date": "2026-12-27T15:06:40.000Z",
+            "image": "https://news.am/storage/media/26/12/27/5lP4A8Cdr4gQKdzN.webp"
+          },
           {
             "title": "Իսրայելական հրետակոծության հետևանքով Սիրիայի հարավում ջրհան կայանը շարքից դուրս է եկել․ շուրջ 15 հազար մարդ մնացել է առանց ջրի",
             "url": "https://news.am/hy/news/1083871",
@@ -11631,12 +11637,6 @@
             "url": "https://news.am/hy/news/1083800",
             "date": "2026-12-26T17:43:29.000Z",
             "image": "https://news.am/storage/media/26/12/26/7rSsFfEvvP1AfFpQ.webp"
-          },
-          {
-            "title": "Էր Ռիադում հութիների հրթիռի խոցումից հետո զոհվել է երկու կին, 24 մարդ վիրավորվել է",
-            "url": "https://news.am/hy/news/1083797",
-            "date": "2026-12-26T17:17:05.000Z",
-            "image": "https://news.am/storage/media/26/10/18/MLF1xq1moEgOyOjl.webp"
           }
         ]
       },
@@ -11644,6 +11644,12 @@
         "categoryKey": "society",
         "label": "Հասարակություն",
         "articles": [
+          {
+            "title": "«Մահ արաբներին». Իսրայելում ավտոբուսի վարորդների 86%-ը հարձակումների պատճառով վախենում է աշխատանքի գնալ",
+            "url": "https://news.am/hy/news/1083878",
+            "date": "2026-12-27T14:56:00.000Z",
+            "image": "https://news.am/storage/media/26/12/27/FPGpuvXFrEwheucj.webp"
+          },
           {
             "title": "Հայաստանը՝ մարդկային ներուժի զարգացման «վտանգավոր գոտում». «Լույս» հիմնադրամ",
             "url": "https://news.am/hy/news/1083643",
@@ -11697,12 +11703,6 @@
             "url": "https://news.am/hy/news/1083082",
             "date": "2026-12-23T07:59:03.000Z",
             "image": "https://i.ytimg.com/vi/nNKD9m0FREo/maxresdefault.jpg"
-          },
-          {
-            "title": "Լոռիում քույրերը դասարանում այլ աշակերտների մասնակցությամբ վիճաբանել և ծեծել են համադասարանցուն",
-            "url": "https://news.am/hy/news/1083069",
-            "date": "2026-12-23T07:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/23/IKvYltloyrAyx5uD.webp"
           }
         ]
       },
@@ -11779,6 +11779,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Израиль нанес крупнейший удар с момента прихода нового правительства: атакован Ливан, ликвидирован командир «Хезболлы»",
+            "url": "https://news.am/ru/news/1083889",
+            "date": "2026-12-27T15:02:11.000Z",
+            "image": "https://news.am/storage/media/26/05/30/hpRm3B8LhfTMGN3x.webp"
+          },
+          {
+            "title": "Ирландия планирует новые шаги по подготовке к объединению с Северной Ирландией в 2027 году",
+            "url": "https://news.am/ru/news/1083876",
+            "date": "2026-12-27T14:41:00.000Z",
+            "image": "https://news.am/storage/media/26/12/27/SrUlAgibCrMkyXvE.webp"
+          },
+          {
             "title": "Опрос: 40% американцев предпочли бы президента, который не пользуется ИИ",
             "url": "https://news.am/ru/news/1083874",
             "date": "2026-12-27T14:26:00.000Z",
@@ -11825,18 +11837,6 @@
             "url": "https://news.am/ru/news/1083866",
             "date": "2026-12-27T11:38:50.000Z",
             "image": "https://news.am/storage/media/26/04/29/pYmqddOPbfhzX3jp.webp"
-          },
-          {
-            "title": "Хачатрян: Давид в плену, но свободен духом, в отличие от тех, кто боится даже произнести слово «Арцах»",
-            "url": "https://news.am/ru/news/1083863",
-            "date": "2026-12-27T10:52:58.000Z",
-            "image": "https://news.am/storage/media/26/12/27/Dqq2U5JMccW1vX37.webp"
-          },
-          {
-            "title": "Axios: Американцы стали активнее покупать оружие на фоне политической неопределённости и страхов перед ИИ",
-            "url": "https://news.am/ru/news/1083840",
-            "date": "2026-12-27T10:22:00.000Z",
-            "image": "https://images.unsplash.com/photo-1539164497212-44b208124bbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHw1fHwlRDAlQjAlRDAlQjIlRDElODIlRDAlQkUlRDAlQkMlRDAlQjAlRDElODJ8ZW58MHx8fHwxNzk4MzYwMzg2fDA&ixlib=rb-4.1.0&q=80&w=1080"
           }
         ]
       },
@@ -12175,6 +12175,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Тревожность родителей связана с последующими проблемами сна и психического здоровья детей",
+            "url": "https://med.news.am/ru/news/43482",
+            "date": "2026-12-27T14:37:00.000Z",
+            "image": "https://med.news.am/static/news/b/2024/08/36658.jpg"
+          },
+          {
             "title": "Nature Communications: Вирус, который есть у 95% людей, может запускать рассеянный склероз",
             "url": "https://med.news.am/ru/news/43473",
             "date": "2026-12-27T12:42:00.000Z",
@@ -12227,12 +12233,6 @@
             "url": "https://med.news.am/ru/news/43472",
             "date": "2026-12-26T10:19:00.000Z",
             "image": "https://med.news.am/static/news/b/2022/09/32808.jpg"
-          },
-          {
-            "title": "Похудение без тошноты: Учёные нашли новую мишень для препаратов от ожирения",
-            "url": "https://med.news.am/ru/news/43470",
-            "date": "2026-12-26T06:27:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/25/5wy9Hy37jmsnr09W.webp"
           }
         ]
       },
@@ -12240,6 +12240,12 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "Взрыв и пожар в Ташире: 6-летних братьев-близнецов и их дедушку с ожогами разной степени доставили в Ереван",
+            "url": "https://news.am/ru/news/1083890",
+            "date": "2026-12-27T15:06:40.000Z",
+            "image": "https://news.am/storage/media/26/12/27/5lP4A8Cdr4gQKdzN.webp"
+          },
           {
             "title": "Израильский обстрел вывел из строя водонасосную станцию на юге Сирии: без воды остались около 15 тыс. человек",
             "url": "https://news.am/ru/news/1083871",
@@ -12293,12 +12299,6 @@
             "url": "https://news.am/ru/news/1083800",
             "date": "2026-12-26T17:43:29.000Z",
             "image": "https://news.am/storage/media/26/12/26/7rSsFfEvvP1AfFpQ.webp"
-          },
-          {
-            "title": "В Эр-Рияде две женщины погибли после перехвата ракеты хуситов: 24 человека ранены",
-            "url": "https://news.am/ru/news/1083797",
-            "date": "2026-12-26T17:17:05.000Z",
-            "image": "https://news.am/storage/media/26/10/18/MLF1xq1moEgOyOjl.webp"
           }
         ]
       },
@@ -12306,6 +12306,12 @@
         "categoryKey": "society",
         "label": "Общество",
         "articles": [
+          {
+            "title": "«Смерть арабам»: 86% водителей автобусов в Израиле боятся выходить на работу из-за нападений",
+            "url": "https://news.am/ru/news/1083878",
+            "date": "2026-12-27T14:56:00.000Z",
+            "image": "https://news.am/storage/media/26/12/27/FPGpuvXFrEwheucj.webp"
+          },
           {
             "title": "Фонд «Луйс»: Армения оказалась в «опасной зоне» по уровню человеческого развития",
             "url": "https://news.am/ru/news/1083643",
@@ -12359,12 +12365,6 @@
             "url": "https://news.am/ru/news/1083082",
             "date": "2026-12-23T07:59:03.000Z",
             "image": "https://i.ytimg.com/vi/nNKD9m0FREo/maxresdefault.jpg"
-          },
-          {
-            "title": "В Лорийской области две сестры поссорились с одноклассником и избили его",
-            "url": "https://news.am/ru/news/1083069",
-            "date": "2026-12-23T07:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/23/IKvYltloyrAyx5uD.webp"
           }
         ]
       },
