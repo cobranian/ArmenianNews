@@ -35,6 +35,22 @@
     "hash": "1800c33de962",
     "lastCallAt": "2026-12-27T07:31:08.208Z"
   },
+  "https://armenieinfo.tv/le-president-bielorusse-presente-ses-excuses-aux-armeniens-lors-du-conseil-economique-eurasiatique/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Le président biélorusse Alexandre Loukachenko a présenté ses excuses aux Arméniens lors du Conseil économique suprême de l'Union économique eurasiatique, réagissant aux remarques du Premier ministre arménien Nikol Pachinian. Loukachenko a déclaré que si des déclarations inappropriées avaient été faites par la Biélorussie, il présentait ses excuses à ses amis arméniens, ses frères de longue date. Après des remarques offensantes de Loukachenko en été 2024, l'ambassadeur d'Arménie en Biélorussie avait été rappelé à Erevan et Nikol Pachinian avait déclaré qu'il ne se rendrait jamais en Biélorussie tant que Loukachenko serait président."
+    },
+    "url": "https://armenieinfo.tv/le-president-bielorusse-presente-ses-excuses-aux-armeniens-lors-du-conseil-economique-eurasiatique/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Le président biélorusse présente ses excuses aux Arméniens lors du Conseil économique eurasiatique",
+    "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-loukachenko-excuses.jpg",
+    "rubric": "politique",
+    "date": "2026-12-27T19:30:00.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "4c7de42851c8",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
+  },
   "https://armenieinfo.tv/lenfant-nest-pas-une-story-de-famille/": {
     "attempts": 1,
     "resumes": {
@@ -1694,7 +1710,7 @@
     "geminiAt": "2026-12-27T15:34:53.667Z"
   },
   "https://hy.armradio.am/archives/779620": {
-    "attempts": 6,
+    "attempts": 7,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779620",
     "lang": "hy",
@@ -1703,7 +1719,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3955-768x395.png",
     "rubric": "societe",
     "date": "2026-12-27T15:00:14.000Z",
-    "checkedAt": "2026-12-27T19:32:33.915Z"
+    "checkedAt": "2026-12-27T20:31:39.971Z"
   },
   "https://med.news.am/en/news/43471": {
     "attempts": 1,
@@ -1834,7 +1850,7 @@
     "lastCallAt": "2026-12-27T17:34:12.937Z"
   },
   "https://med.news.am/hy/news/43471": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43471",
     "lang": "hy",
@@ -1843,9 +1859,9 @@
     "image": "https://med.news.am/static/news/b/2025/12/40252.jpg",
     "rubric": "societe",
     "date": "2026-12-27T18:34:00.000Z",
-    "checkedAt": "2026-12-27T19:32:33.915Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
     "hash": "d17f1e543e00",
-    "lastCallAt": "2026-12-27T19:32:33.915Z"
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
   },
   "https://med.news.am/hy/news/43473": {
     "attempts": 3,
@@ -2852,7 +2868,7 @@
     "lastCallAt": "2026-12-27T19:32:33.915Z"
   },
   "https://news.am/hy/news/1083902": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/hy/news/1083902",
     "lang": "hy",
@@ -2861,9 +2877,37 @@
     "image": "https://news.am/storage/media/26/12/27/BUVaVwuE9JeYqRb4.webp",
     "rubric": "politique",
     "date": "2026-12-27T19:24:00.000Z",
-    "checkedAt": "2026-12-27T19:32:33.915Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
     "hash": "d046a4ecafbe",
-    "lastCallAt": "2026-12-27T19:32:33.915Z"
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
+  },
+  "https://news.am/hy/news/1083905": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083905",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Կարիբյան ավազանի երկրներն աճող լարվածության պայմաններում առաջարկել են միջնորդ դառնալ Կուբայի և ԱՄՆ-ի միջև",
+    "image": "https://news.am/storage/media/26/12/27/GwjiyHn6ROMq63c5.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T19:54:00.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "82c5927f4c2d",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
+  },
+  "https://news.am/hy/news/1083906": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083906",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ-ի խոշորագույն առևտրի կենտրոններից մեկում հրաձգության հետևանքով զանգվածային տարհանում է իրականացվել",
+    "image": "https://news.am/storage/media/26/12/27/0EsdbdMVUQxmCuX7.webp",
+    "rubric": "societe",
+    "date": "2026-12-27T20:10:00.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "8d0100b76ec0",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
   },
   "https://news.am/hy/news/1083907": {
     "attempts": 3,
@@ -2878,6 +2922,20 @@
     "checkedAt": "2026-12-27T19:32:33.915Z",
     "hash": "24da4f9a2b9c",
     "lastCallAt": "2026-12-27T19:32:33.915Z"
+  },
+  "https://news.am/hy/news/1083908": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083908",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բանգլադեշը Հնդկաստանից պահանջել է արտահանձնել նախկին վարչապետ Շեյխ Հասինային",
+    "image": "https://news.am/storage/media/26/12/23/tbJrl76hxaUskWQp.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T20:25:00.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "2561d1baf5e3",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
   },
   "https://news.am/hy/news/1083909": {
     "attempts": 3,
@@ -2894,7 +2952,7 @@
     "lastCallAt": "2026-12-27T19:32:33.915Z"
   },
   "https://news.am/hy/news/1083910": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/hy/news/1083910",
     "lang": "hy",
@@ -2903,12 +2961,12 @@
     "image": "https://news.am/storage/media/26/12/27/ziRWryQtTdnXII7H.webp",
     "rubric": "politique",
     "date": "2026-12-27T19:09:00.000Z",
-    "checkedAt": "2026-12-27T19:32:33.915Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
     "hash": "1d595f803499",
-    "lastCallAt": "2026-12-27T19:32:33.915Z"
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
   },
   "https://news.am/hy/news/1083912": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083912",
     "lang": "hy",
@@ -2917,9 +2975,25 @@
     "image": "https://news.am/storage/media/26/11/26/msjuTILvt3bwPRWT.webp",
     "rubric": "economie",
     "date": "2026-12-27T19:23:31.000Z",
-    "checkedAt": "2026-12-27T19:32:33.915Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
     "hash": "9a0932190963",
-    "lastCallAt": "2026-12-27T19:32:33.915Z"
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
+  },
+  "https://news.am/hy/news/1083913": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայաստանի վարչապետ Նիկոլ Փաշինյանն ինքն է առաջարկել ԵԱՏՄ-ում Հայաստանի ապագայի վերաբերյալ հանրաքվեի անցկացման ժամկետները. Այս մասին ՌԻԱ Նովոստիքի հարցազրույցում հայտարարել է Ռուսաստանի արտաքին գործերի փոխնախարար Ալեքսանդր Պանկինը. Նրա խոսքով՝ հաջորդ տարի համազգային հանրաքվե անցկացնելու Հայաստանի առաջարկին հավանություն է տրվել դեկտեմբերի 22-ին Սանկտ Պետերբուրգում կայացած ԵԱՏՄ բարձրագույն խորհրդի նիստում։"
+    },
+    "url": "https://news.am/hy/news/1083913",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՌԴ ԱԳՆ․ Փաշինյանն ինքն է առաջարկել ԵԱՏՄ-ում Հայաստանի ապագայի վերաբերյալ հանրաքվեի անցկացման ժամկետները",
+    "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T20:00:23.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "e0436d64edc5",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
   },
   "https://news.am/ru/news/1083815": {
     "attempts": 1,
@@ -3721,6 +3795,38 @@
     "hash": "65529920cc4f",
     "lastCallAt": "2026-12-27T19:32:33.915Z"
   },
+  "https://news.am/ru/news/1083905": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Объединение карибских государств CARICOM предложило выступить посредником между Кубой и США из-за усиления давления администрации Дональда Трампа и опасений военного вмешательства. Лидеры организации готовы содействовать дипломатическому диалогу для снижения напряжённости и нормализации отношений, при этом призвали внешние силы воздерживаться от дестабилизирующих действий. Некоторые члены CARICOM, включая Тринидад и Тобаго, отдали предпочтение сближению с Вашингтоном, в то время как другие, например Гайана, занимают сдержанную позицию."
+    },
+    "url": "https://news.am/ru/news/1083905",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Страны Карибского бассейна предложили посредничество между Кубой и США на фоне роста напряжённости",
+    "image": "https://news.am/storage/media/26/12/27/GwjiyHn6ROMq63c5.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T19:54:00.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "53eab0a4b0ca",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
+  },
+  "https://news.am/ru/news/1083906": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Вечером в субботу в торговом центре American Dream в штате Нью-Джерси (США) произошла стрельба. По данным полиции, один из трех мужчин, находившихся рядом с магазином спортивных товаров, выстрелил из огнестрельного оружия, после чего все трое скрылись. Пострадавших не зафиксировано, комплекс разрешили открыть снова в 00:37 ночью."
+    },
+    "url": "https://news.am/ru/news/1083906",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Стрельба в одном из крупнейших торговых центров США вызвала массовую эвакуацию",
+    "image": "https://news.am/storage/media/26/12/27/0EsdbdMVUQxmCuX7.webp",
+    "rubric": "societe",
+    "date": "2026-12-27T20:10:00.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "cadccd421a4e",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
+  },
   "https://news.am/ru/news/1083907": {
     "attempts": 1,
     "resumes": {
@@ -3736,6 +3842,22 @@
     "checkedAt": "2026-12-27T18:35:03.652Z",
     "hash": "a7cf50c687ec",
     "lastCallAt": "2026-12-27T18:35:03.652Z"
+  },
+  "https://news.am/ru/news/1083908": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Власти Бангладеш потребовали от Индии экстрадировать бывшего премьера Шейха Хасину. Дакка передала эту позицию Нью-Дели в дипломатическом письме 24 декабря после того, как Хасина выразила готовность вернуться домой. Бангладеш настаивает, что возвращение должно происходить исключительно в рамках процедуры экстрадиции в соответствии с двусторонним договором."
+    },
+    "url": "https://news.am/ru/news/1083908",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Бангладеш потребовал от Индии экстрадировать бывшего премьера Шейх Хасину",
+    "image": "https://news.am/storage/media/26/12/23/tbJrl76hxaUskWQp.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T20:25:00.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "e840e1e4da26",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
   },
   "https://news.am/ru/news/1083909": {
     "attempts": 1,
@@ -3784,6 +3906,22 @@
     "checkedAt": "2026-12-27T19:32:33.915Z",
     "hash": "f87c6492572c",
     "lastCallAt": "2026-12-27T19:32:33.915Z"
+  },
+  "https://news.am/ru/news/1083913": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Премьер-министр Армении Никол Пашинян предложил провести референдум о будущем страны в ЕАЭС и сближении с ЕС в следующем году. Предложение поддержано на заседании Высшего Евразийского экономического совета 22 декабря в Санкт-Петербурге. Лидеры ЕАЭС ожидают, что референдум состоится до 1 декабря 2027 года. В марте 2025 года парламент Армении принял закон о начале процесса вступления в Европейский союз."
+    },
+    "url": "https://news.am/ru/news/1083913",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "МИД России: Пашинян сам предложил сроки референдума о будущем Армении в ЕАЭС",
+    "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T20:00:23.000Z",
+    "checkedAt": "2026-12-27T20:31:39.971Z",
+    "hash": "47fd0747833c",
+    "lastCallAt": "2026-12-27T20:31:39.971Z"
   },
   "https://soyarmenio.com/armenia-centro-regional-produccion-uee/": {
     "attempts": 1,
