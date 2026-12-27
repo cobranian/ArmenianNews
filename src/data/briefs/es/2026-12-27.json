@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-27",
+  "lang": "es",
+  "generatedAt": "2026-12-27T03:30:57.713Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las noticias de hoy desde Armenia destacan la reconfiguración económica y política en el Cáucaso Meridional, con especial atención a los acuerdos comerciales, proyectos de infraestructura y tensiones geopolíticas regionales.",
+  "topics": [
+    {
+      "title": "Armenia y Georgia alinean proyectos de transporte y aduanas",
+      "text": "Armenia y Georgia buscan alinear sus proyectos de transporte y aduanas en plena reconfiguración del Cáucaso Meridional, según informa la fuente. Este movimiento busca mejorar la cooperación logística entre ambos países.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-georgia-alinean-proyectos-transporte-aduana/",
+          "title": "Armenia y Georgia buscan alinear sus proyectos de transporte y aduanas en plena reconfiguración del Cáucaso Meridional"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/situacion-iran-retrasa-paso-fronterizo-meghri-armenia/",
+          "title": "La tensión en torno a Irán frena las obras del paso fronterizo de Meghri y Armenia busca extender el plazo financiero"
+        }
+      ]
+    },
+    {
+      "title": "Armenia reintegra incentivos para la compra de vehículos eléctricos",
+      "text": "Armenia reintegrará un 20% por la compra de vehículos eléctricos en 2027 y proyecta la creación de un polo automotriz regional, según detalla la fuente. La medida forma parte de una estrategia de desarrollo industrial a largo plazo.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-reintegrara-20-por-ciento-vehiculos-electricos-2027/",
+          "title": "Armenia reintegrará 20% por la compra de vehículos eléctricos en 2027 y proyecta un polo automotriz regional"
+        }
+      ]
+    },
+    {
+      "title": "Regreso de manuscritos medievales al Matenadaran",
+      "text": "El regreso de dos joyas medievales: Armenia entrega manuscritos únicos al Matenadaran, según relata la fuente. La devolución de estos documentos históricos refuerza el patrimonio cultural del país.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/regreso-manuscritos-armenia-matenadaran/",
+          "title": "El regreso de dos joyas medievales: Armenia entrega manuscritos únicos al Matenadaran"
+        }
+      ]
+    },
+    {
+      "title": "Kazajistán oferta construir el tramo de Armenia del TRIPP",
+      "text": "Kazajistán ofrece construir el tramo de Armenia del TRIPP y reaviva el debate sobre la concesión ferroviaria rusa, según informa la fuente. La propuesta reintroduce la discusión sobre las concesiones de infraestructura en la región.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/kazajistan-ofrece-construir-tramo-armenia-trip/",
+          "title": "Kazajistán ofrece construir el tramo de Armenia del TRIPP y reaviva el debate sobre la concesión ferroviaria rusa"
+        }
+      ]
+    },
+    {
+      "title": "Maka Bojorishvili destaca el rol comercial de Armenia con Georgia",
+      "text": "Maka Bojorishvili destaca que Armenia es el principal socio comercial de Georgia y prioriza los lazos logísticos, según detalla la fuente. La declaración subraya la importancia de la relación económica bilateral.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-principal-socio-comercial-georgia-bojorishvili/",
+          "title": "Maka Bojorishvili destaca que Armenia es el principal socio comercial de Georgia y prioriza los lazos logísticos"
+        }
+      ]
+    },
+    {
+      "title": "Legisladores de EE. UU. instan a restablecer la Sección 907",
+      "text": "Legisladores de Estados Unidos instan a Donald Trump a restablecer la Sección 907 contra Azerbaiyán, según informa la fuente. La medida busca presionar a Azerbaiyán sobre cuestiones de derechos humanos y conflicto regional.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/congresistas-trump-restablecer-seccion-907-azerbaiyan/",
+          "title": "Legisladores de Estados Unidos instan a Donald Trump a restablecer la Sección 907 contra Azerbaiyán"
+        }
+      ]
+    },
+    {
+      "title": "Tensión con Irán frena obras en el paso fronterizo de Meghri",
+      "text": "La tensión en torno a Irán frena las obras del paso fronterizo de Meghri y Armenia busca extender el plazo financiero, según relata la fuente. La situación geopolítica afecta directamente proyectos de infraestructura fronteriza.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/situacion-iran-retrasa-paso-fronterizo-meghri-armenia/",
+          "title": "La tensión en torno a Irán frena las obras del paso fronterizo de Meghri y Armenia busca extender el plazo financiero"
+        }
+      ]
+    }
+  ]
+}

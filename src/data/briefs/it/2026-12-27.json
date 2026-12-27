@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-27",
+  "lang": "it",
+  "generatedAt": "2026-12-27T03:30:57.713Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Le panorama politico-armeno si arricchisce oggi di nuovi sviluppi, con particolare attenzione alle dinamiche internazionali e alle questioni interne.",
+  "topics": [
+    {
+      "title": "Nessuna trattativa seria per il cessate il fuoco tra Iran e USA",
+      "text": "Secondo il ministro degli Esteri iraniano Araghchi, al momento non sono in corso negoziati seri per un cessate il fuoco tra Teheran e Washington. La notizia fa il giro dei media internazionali, confermando uno stallo nelle relazioni bilaterali.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269352",
+          "title": "Aucune négociation sérieuse sur un cessez-le-feu n’est en cours entre l’Iran et les États-Unis, selon Araghchi"
+        }
+      ]
+    },
+    {
+      "title": "Pachinian a San Pietroburgo: visita riuscita",
+      "text": "Il primo ministro Nikol Pashinian ha definito la sua visita a San Pietroburgo un successo. L'incontro ha rafforzato i legami tra Erevan e Mosca, in un periodo cruciale per la stabilità regionale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-nikol-pachinian-qualifie-sa-visite-a-saint-petersbourg-de-reussie/",
+          "title": "Le Premier ministre Nikol Pachinian qualifie sa visite à Saint-Pétersbourg de réussie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/explication-quelle-est-loffre-de-pachinian-pour-convaincre-lopposition/",
+          "title": "Explication | Quelle est l’offre de Pachinian pour convaincre l’opposition ?"
+        }
+      ]
+    },
+    {
+      "title": "Georgia pronta a sostenere la pace tra Armenia e Azerbaigian",
+      "text": "La Georgia ha espresso la propria disponibilità a sostenere il processo di pace tra Armenia e Azerbaigian. La mossa mira a de-escalare le tensioni lungo il confine meridionale del Caucaso.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-georgie-prete-a-soutenir-le-processus-de-paix-armenie-azerbaidjan/",
+          "title": "La Géorgie prête à soutenir le processus de paix Arménie-Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "La minaccia del 'Grande Turan' secondo Achot Nersissian",
+      "text": "Per l storico Achot Nersissian, il concetto di 'Grande Turan' sarebbe uno strumento utilizzato dalla Russia per intimidire gli armeni. La ricostruzione storica alimenta così il dibattito sulle influenze esterne nella regione.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36804/",
+          "title": "Pour l’historien Achot Nersissian, la menace du « Grand Touran » est un outil russe pour effrayer les Arméniens"
+        }
+      ]
+    },
+    {
+      "title": "Gabrielyan: decisione UE e UEEA nelle mani dei cittadini",
+      "text": "L'analista Gabrielyan sottolinea che le decisioni sull'adesione dell'Armenia all'UE e all'UEEA devono essere prese dai cittadini, senza fretta. La posizione riflette la necessità di un consenso popolare su grandi cambiamenti politici.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36838/",
+          "title": "Gabrielyan : l’UE et l’UEEA doivent être tranchées par les citoyens, sans précipitation"
+        }
+      ]
+    },
+    {
+      "title": "Accuse di abuso d'autorità all'ex ministro della Difesa",
+      "text": "L'ex ministro della Difesa armeno è stato accusato di abuso d'autorità in una vicenda legata a questioni abitative. La vicenda torna a sollevare questioni di trasparenza e governance nel governo locale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lancien-ministre-de-la-defense-armenien-accuse-dabus-dautorite-dans-une-affaire-de-logement/",
+          "title": "L’ancien ministre de la Défense arménien accusé d’abus d’autorité dans une affaire de logement"
+        }
+      ]
+    }
+  ]
+}

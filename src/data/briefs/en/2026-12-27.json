@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-27",
+  "lang": "en",
+  "generatedAt": "2026-12-27T03:30:57.713Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Daily roundup of Armenian and international news.",
+  "topics": [
+    {
+      "title": "Armenia’s Zvartnots Airport unveils $330 million expansion plan",
+      "text": "Armenia’s Zvartnots Airport has unveiled a $330 million expansion plan. This week in business, the project aims to enhance the airport's capacity and infrastructure. (IDs: 1)",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016215",
+          "title": "Armenia’s Zvartnots Airport unveils $330 million expansion plan: THIS WEEK IN BUSINESS"
+        }
+      ]
+    },
+    {
+      "title": "Deputy minister meets with award-winning Gyumri robotics team",
+      "text": "The Deputy Minister met with an award-winning robotics team from Gyumri. The meeting highlights support for technological education and innovation in Armenia. (IDs: 4)",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269369",
+          "title": "Deputy minister meets with award-winning Gyumri robotics team"
+        }
+      ]
+    },
+    {
+      "title": "Temperatures to remain largely unchanged across Armenia next week",
+      "text": "Weather forecasts indicate temperatures will remain largely unchanged across Armenia next week. The meteorological outlook provides stability for the upcoming period. (IDs: 6)",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269365",
+          "title": "Temperatures to remain largely unchanged across Armenia next week"
+        }
+      ]
+    },
+    {
+      "title": "Shipment from Germany leads to drug trafficking syndicate probe in Armenia",
+      "text": "A shipment from Germany led to a drug trafficking syndicate probe in Armenia. Three Vietnamese suspects were arrested in connection with the case. (IDs: 14)",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269346",
+          "title": "Shipment from Germany leads to drug trafficking syndicate probe in Armenia; three Vietnamese suspects arrested"
+        }
+      ]
+    },
+    {
+      "title": "No serious US-Iran ceasefire talks currently under way — top diplomat",
+      "text": "A top diplomat stated that no serious US-Iran ceasefire talks are currently under way. The remarks address ongoing regional tensions and diplomatic efforts. (IDs: 11)",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269352",
+          "title": "No serious US-Iran ceasefire talks currently under way — top diplomat"
+        }
+      ]
+    },
+    {
+      "title": "El Nino-linked flooding, landslides kill 17 in Ecuador",
+      "text": "El Nino-linked flooding and landslides have killed 17 people in Ecuador. The natural disasters highlight the regional impact of the climate phenomenon. (IDs: 12)",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269350",
+          "title": "El Nino-linked flooding, landslides kill 17 in Ecuador"
+        }
+      ]
+    },
+    {
+      "title": "US warship spotted off Cuba as fears of military strike mount",
+      "text": "A US warship was spotted off Cuba, with fears of a military strike mounting. The naval presence adds to geopolitical tensions in the region. (IDs: 7)",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269359",
+          "title": "US warship spotted off Cuba as fears of military strike mount"
+        }
+      ]
+    }
+  ]
+}
