@@ -107,6 +107,24 @@
     "hash": "f712a0f81a0a",
     "lastCallAt": "2026-12-27T18:35:03.652Z"
   },
+  "https://armenieinfo.tv/mer-oughin-36796/": {
+    "attempts": 1,
+    "resumes": {
+      "fr": "Interrogé par 1inTV, Levon Barseghian, président du conseil du club des journalistes de Gyumri «Asparez», a estimé que Robert Kotcharian, comme tout détenu, devait recevoir des soins médicaux appropriés et pouvoir répondre de ses actes dans le cadre d’un procès équitable. Il a jugé naturelles les déclarations de ses proches collaborateurs politiques, chacun ayant le droit de s’exprimer et de saisir les instances juridiques. Il a souligné que la justice ne devait pas se limiter à quelques affaires pénales visant Kotcharian, mais devait aussi examiner d’autres infractions possibles, notamment les attestations de citoyenneté et de résidence permanente présentées à la Commission électorale centrale en 1998 et en 2003.",
+      "de": "Nach einem Interview mit 1inTV erklärte Levon Barseghian, Vorsitzender des Rats des Journalisten-Clubs Gyumri «Asparez», dass Robert Kotcharian, wie jeder Gefangene, angemessene medizinische Versorgung erhalten und seine Taten in einem fairen Prozess beantworten müsse. Er hielt es für natürlich, dass seine politischen Weggenossen Aussagen machen und sich an juristische und internationale Instanzen wenden dürften. Er betonte jedoch, dass die Justiz nicht nur auf einige Strafverfahren gegen Kotcharian beschränkt sein dürfe, sondern auch andere mögliche Delikte prüfen solle, etwa die 1998 und 2003 der Zentralen Wahlkommission vorgelegten Staatsbürgerschafts- und Wohnsitznachweise.",
+      "it": "Intervistato da 1inTV, Levon Barseghian, presidente del consiglio del club dei giornalisti di Gyumri «Asparez», ha affermato che Robert Kotcharian, come qualsiasi detenuto, doveva ricevere cure mediche appropriate e poter rispondere dei suoi atti in un processo equo. Ha giudicato naturali le dichiarazioni dei suoi collaboratori politici vicini, ciascuno dei quali ha il diritto di esprimersi e di rivolgersi a istanze giudiziarie e internazionali. Ha inoltre sottolineato che la giustizia non dovrebbe limitarsi a poche cause penali che riguardano Kotcharian, ma dovrebbe esaminare anche altre possibili infrazioni, come le attestazioni di cittadinanza e residenza permanente presentate alla Commissione elettorale centrale nel 1998 e nel 2003."
+    },
+    "url": "https://armenieinfo.tv/mer-oughin-36796/",
+    "lang": "fr",
+    "source": "armenieinfotv",
+    "title": "Barseghian : Kotcharian doit être soigné et répondre de ses actes dans un procès équitable",
+    "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36796.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-27T18:30:00.000Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
+    "hash": "1e7855b19d8e",
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
+  },
   "https://armenieinfo.tv/mer-oughin-36813/": {
     "attempts": 1,
     "resumes": {
@@ -317,7 +335,7 @@
     "geminiAt": "2026-12-27T15:34:53.667Z"
   },
   "https://armenpress.am/hy/article/1269388": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269388",
     "lang": "hy",
@@ -326,9 +344,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/27/WGJXAXD6bxcMdY4W3pPqNXT73TQBlHPWtTdIKRfJ.webp",
     "rubric": "armenie",
     "date": "2026-12-27T16:56:00.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "860328afdd92",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://armenpress.am/ru/article/1269379": {
     "attempts": 1,
@@ -1658,7 +1676,7 @@
     "geminiAt": "2026-12-27T15:34:53.667Z"
   },
   "https://hy.armradio.am/archives/779620": {
-    "attempts": 4,
+    "attempts": 5,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779620",
     "lang": "hy",
@@ -1667,7 +1685,23 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3955-768x395.png",
     "rubric": "societe",
     "date": "2026-12-27T15:00:14.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z"
+    "checkedAt": "2026-12-27T19:07:06.122Z"
+  },
+  "https://med.news.am/en/news/43471": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Researchers at Umeå University in Sweden developed an experimental vaccine that fully protected mice against stomach cancer. The vaccine stimulates production of antibodies that prevent Helicobacter pylori bacteria from attaching to stomach lining cells. The findings, published in Science Translational Medicine and Science, show the vaccine reduced inflammation and completely prevented cancer development in mice, though human effectiveness remains to be determined."
+    },
+    "url": "https://med.news.am/en/news/43471",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Swedish researchers move closer to developing a vaccine against stomach cancer",
+    "image": "https://med.news.am/static/news/b/2025/12/40252.jpg",
+    "rubric": "societe",
+    "date": "2026-12-27T18:34:00.000Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
+    "hash": "87bceec76203",
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://med.news.am/en/news/43473": {
     "attempts": 1,
@@ -1781,6 +1815,20 @@
     "hash": "47af6147828b",
     "lastCallAt": "2026-12-27T17:34:12.937Z"
   },
+  "https://med.news.am/hy/news/43471": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://med.news.am/hy/news/43471",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Շվեդ հետազոտողները մեկ քայլով մոտեցել են ստամոքսի քաղցկեղի դեմ պատվաստանյութի ստեղծմանը",
+    "image": "https://med.news.am/static/news/b/2025/12/40252.jpg",
+    "rubric": "societe",
+    "date": "2026-12-27T18:34:00.000Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
+    "hash": "d17f1e543e00",
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
+  },
   "https://med.news.am/hy/news/43473": {
     "attempts": 3,
     "resumes": {},
@@ -1881,9 +1929,25 @@
     "image": "https://med.news.am/static/news/b/2025/10/39763.jpg",
     "rubric": "societe",
     "date": "2026-12-27T16:49:00.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "aad1d7979aa6",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
+  },
+  "https://med.news.am/ru/news/43471": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Исследователи Университета Умео в Швеции разработали экспериментальную вакцину против рака желудка. Вакцина полностью защищала мышей от болезни, стимулируя выработку антител, блокирующих прикрепление бактерии Helicobacter pylori к клеткам желудка. Ученые считают, что это открытие может привести к новым методам профилактики, связанных с хроническим воспалением."
+    },
+    "url": "https://med.news.am/ru/news/43471",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Шведские исследователи приблизились к созданию вакцины против рака желудка",
+    "image": "https://med.news.am/static/news/b/2025/12/40252.jpg",
+    "rubric": "societe",
+    "date": "2026-12-27T18:34:00.000Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
+    "hash": "2255604421ba",
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://med.news.am/ru/news/43473": {
     "attempts": 1,
@@ -2641,9 +2705,9 @@
     "image": "https://news.am/storage/media/26/12/27/FPGpuvXFrEwheucj.webp",
     "rubric": "societe",
     "date": "2026-12-27T14:56:00.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "88f723bedded",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://news.am/hy/news/1083884": {
     "attempts": 2,
@@ -2663,7 +2727,7 @@
     "geminiAt": "2026-12-27T16:31:38.286Z"
   },
   "https://news.am/hy/news/1083887": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083887",
     "lang": "hy",
@@ -2672,9 +2736,9 @@
     "image": "https://news.am/storage/media/26/09/22/P3mWMLvYvuIBs9LV.webp",
     "rubric": "politique",
     "date": "2026-12-27T16:36:00.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "aa5197e7c649",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://news.am/hy/news/1083889": {
     "attempts": 2,
@@ -2711,7 +2775,7 @@
     "geminiAt": "2026-12-27T15:34:53.667Z"
   },
   "https://news.am/hy/news/1083891": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1083891",
     "lang": "hy",
@@ -2720,9 +2784,9 @@
     "image": "https://news.am/storage/media/26/12/27/kpGjmZx9by3yVcqM.webp",
     "rubric": "economie",
     "date": "2026-12-27T16:51:00.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "73f20f7a7d88",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://news.am/hy/news/1083892": {
     "attempts": 2,
@@ -2742,7 +2806,7 @@
     "geminiAt": "2026-12-27T17:34:12.937Z"
   },
   "https://news.am/hy/news/1083896": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083896",
     "lang": "hy",
@@ -2751,12 +2815,12 @@
     "image": "https://news.am/storage/media/26/12/27/ohMM6NgHuVZeJGLN.webp",
     "rubric": "politique",
     "date": "2026-12-27T17:52:00.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "90161a7f9221",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://news.am/hy/news/1083898": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083898",
     "lang": "hy",
@@ -2765,12 +2829,12 @@
     "image": "https://news.am/storage/media/26/12/27/WTbFL0rbQOvb35hH.webp",
     "rubric": "economie",
     "date": "2026-12-27T18:23:00.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "fd085fa196cd",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://news.am/hy/news/1083907": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083907",
     "lang": "hy",
@@ -2779,12 +2843,12 @@
     "image": "https://news.am/storage/media/26/10/17/8cCd2T5htFXs8Tr7.webp",
     "rubric": "politique",
     "date": "2026-12-27T17:54:49.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "24da4f9a2b9c",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://news.am/hy/news/1083909": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1083909",
     "lang": "hy",
@@ -2793,9 +2857,9 @@
     "image": "https://news.am/storage/media/26/11/24/KvKtLLvXG4JoniPN.webp",
     "rubric": "politique",
     "date": "2026-12-27T18:13:30.000Z",
-    "checkedAt": "2026-12-27T18:35:03.652Z",
+    "checkedAt": "2026-12-27T19:07:06.122Z",
     "hash": "d4cc73755528",
-    "lastCallAt": "2026-12-27T18:35:03.652Z"
+    "lastCallAt": "2026-12-27T19:07:06.122Z"
   },
   "https://news.am/ru/news/1083815": {
     "attempts": 1,
