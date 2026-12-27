@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-27",
+  "lang": "fr",
+  "generatedAt": "2026-12-27T03:30:57.713Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "L'actualité arménienne du jour est marquée par des développements politiques significatifs, notamment autour du processus de paix avec l'Azerbaïdjan et la visite du Premier ministre à Saint-Pétersbourg, tandis que des questions internes et des analyses géopolitiques occupent également le débat.",
+  "topics": [
+    {
+      "title": "Visite de Nikol Pachinian à Saint-Pétersbourg",
+      "text": "Le Premier ministre Nikol Pachinian a qualifié sa visite à Saint-Pétersbourg de réussie, soulignant les échanges avec les autorités russes. Cette visite s'inscrit dans le contexte des relations bilatérales et du processus de paix en cours.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-nikol-pachinian-qualifie-sa-visite-a-saint-petersbourg-de-reussie/",
+          "title": "Le Premier ministre Nikol Pachinian qualifie sa visite à Saint-Pétersbourg de réussie"
+        }
+      ]
+    },
+    {
+      "title": "Processus de paix Arménie-Azerbaïdjan : soutien géorgien",
+      "text": "La Géorgie a exprimé sa volonté de soutenir le processus de paix entre l'Arménie et l'Azerbaïdjan, ouvrant ainsi une nouvelle dynamique régionale impliquant ses voisins du Caucase.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-georgie-prete-a-soutenir-le-processus-de-paix-armenie-azerbaidjan/",
+          "title": "La Géorgie prête à soutenir le processus de paix Arménie-Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Affaire d'abus d'autorité contre l'ancien ministre de la Défense",
+      "text": "L'ancien ministre de la Défense arménien fait l'objet de poursuites pour abus d'autorité dans une affaire concernant un logement, marquant une nouvelle étape dans les enquêtes internes sur la gestion publique.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lancien-ministre-de-la-defense-armenien-accuse-dabus-dautorite-dans-une-affaire-de-logement/",
+          "title": "L’ancien ministre de la Défense arménien accusé d’abus d’autorité dans une affaire de logement"
+        }
+      ]
+    },
+    {
+      "title": "Abandon des poursuites contre l'ancien maire d'Erevan",
+      "text": "Les poursuites pénales contre l'ancien maire d'Erevan, Yervand Zakharyan, ont été abandonnées, mettant fin à une procédure judiciaire qui avait retenu l'attention ces derniers mois.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/poursuites-penales-contre-lancien-maire-derevan-yervand-zakharyan-abandonnees/",
+          "title": "Poursuites pénales contre l’ancien maire d’Erevan Yervand Zakharyan abandonnées"
+        }
+      ]
+    },
+    {
+      "title": "Analyse géopolitique : les perspectives arméniennes face à la Russie",
+      "text": "Selon l'analyste Khourchoudian, l'Arménie pourrait doubler ses chances de s'affranchir de la Russie d'ici 2027, offrant ainsi une perspective d'évolution significative de sa politique étrangère et de sa souveraineté.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36834/",
+          "title": "Selon l’analyste Khourchoudian, l’Arménie pourrait doubler ses chances de s’affranchir de la Russie en 2027"
+        }
+      ]
+    },
+    {
+      "title": "Commentaire sur le Parti Arménie Prospère et le Comité Olympique",
+      "text": "Le leader du Parti Arménie Prospère a commenté les récents développements au sein du Comité National Olympique Arménien, apportant un éclairage sur la situation actuelle de l'instance sportive nationale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-leader-du-parti-armenie-prospere-commente-les-developpements-recents-au-sein-du-comite-national-olympique-armenien/",
+          "title": "Le leader du Parti Arménie Prospère commente les développements récents au sein du Comité National Olympique Arménien"
+        }
+      ]
+    },
+    {
+      "title": "Analyse de l'historien Achot Nersissian sur la menace du Grand Touran",
+      "text": "Pour l'historien Achot Nersissian, la menace du « Grand Touran » serait un outil utilisé par la Russie pour effrayer les Arméniens, apportant un regard historique et analytique sur cette allégation géopolitique.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36804/",
+          "title": "Pour l’historien Achot Nersissian, la menace du « Grand Touran » est un outil russe pour effrayer les Arméniens"
+        }
+      ]
+    }
+  ]
+}

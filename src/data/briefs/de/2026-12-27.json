@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "lang": "de",
+  "generatedAt": "2026-12-27T03:30:57.713Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Die armenische Nachrichtenlandschaft am heutigen Tag bietet einen Mix aus politischen Entwicklungen, gesellschaftlichen Themen und außenpolitischen Perspektiven.",
+  "topics": [
+    {
+      "title": "Keine ernsthaften Iran-US-Friedensgespräche",
+      "text": "Nach Angaben des iranischen Außenministers Araghchi sind derzeit keine ernsthaften Verhandlungen über einen Waffenstillstand zwischen Iran und den USA im Gange. Dies wurde von der armenischen Nachrichtenagentur armenpress berichtet.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269352",
+          "title": "Aucune négociation sérieuse sur un cessez-le-feu n’est en cours entre l’Iran et les États-Unis, selon Araghchi"
+        }
+      ]
+    },
+    {
+      "title": "Nikol Pachinian besucht Sankt Petersburg erfolgreich",
+      "text": "Der armenische Premierminister Nikol Pachinian hat seinen Besuch in Sankt Petersburg als erfolgreich bewertet. Die Reise wurde von armenieinfotv als positive Entwicklung in der Außenpolitik gewertet.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-nikol-pachinian-qualifie-sa-visite-a-saint-petersbourg-de-reussie/",
+          "title": "Le Premier ministre Nikol Pachinian qualifie sa visite à Saint-Pétersbourg de réussie"
+        }
+      ]
+    },
+    {
+      "title": "Georgien unterstützt Armenien-Aserbaidschan Friedensprozess",
+      "text": "Georgien signalisiert seine Bereitschaft, den Friedensprozess zwischen Armenien und Aserbaidschan aktiv zu unterstützen. Dies wurde als Signal für regionale Stabilität von armenieinfotv aufgegriffen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-georgie-prete-a-soutenir-le-processus-de-paix-armenie-azerbaidjan/",
+          "title": "La Géorgie prête à soutenir le processus de paix Arménie-Azerbaïdjan"
+        }
+      ]
+    },
+    {
+      "title": "Historiker warnt vor „Groß-Turan“-Bedrohung",
+      "text": "Der Historiker Achot Nersissian stuft die Bedrohung durch den Begriff „Groß-Turan“ als Instrument russischer Einflussnahme ein, um die armenische Bevölkerung zu ängstigen. Dies wurde in der Berichterstattung von armenieinfotv thematisiert.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36804/",
+          "title": "Pour l’historien Achot Nersissian, la menace du « Grand Touran » est un outil russe pour effrayer les Arméniens"
+        }
+      ]
+    },
+    {
+      "title": "Gabrielyan zur Rolle von EU und EUEEA",
+      "text": "Gabrielyan fordert, dass Entscheidungen über die Zukunft der EU und der EUEEA direkt von den Bürgern getroffen werden sollten, ohne überhastete Schritte. Die Meinungsexperte wurde von armenieinfotv zitiert.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36838/",
+          "title": "Gabrielyan : l’UE et l’UEEA doivent être tranchées par les citoyens, sans précipitation"
+        }
+      ]
+    },
+    {
+      "title": "Ex-Minister Verteidigungsrecht angeklagt",
+      "text": "Der ehemalige armenische Verteidigungsminister steht wegen Vorwürfen der Amtsmissbrauchs in einem Fall rund um Wohnraum vor strafrechtlichen Konsequenzen. Die Anklage wurde von armenieinfotv berichtet.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/lancien-ministre-de-la-defense-armenien-accuse-dabus-dautorite-dans-une-affaire-de-logement/",
+          "title": "L’ancien ministre de la Défense arménien accusé d’abus d’autorité dans une affaire de logement"
+        }
+      ]
+    }
+  ]
+}
