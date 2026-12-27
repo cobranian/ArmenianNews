@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:23:52.711Z",
+  "generatedAt": "2026-12-27T12:23:56.683Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,16 +145,16 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-15T12:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-15T12:24:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -439,16 +439,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
-          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
-          "date": "2026-11-12T07:03:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
-        },
-        {
           "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
           "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
           "date": "2026-11-12T06:46:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
+        },
+        {
+          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
+          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
+          "date": "2026-11-12T07:03:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Հրադադարի ավարտից մինչև ամանորյա նոր դադար․ Ռուսաստանն ու Ուկրաինան վերսկսել են հարվածները",
+            "url": "https://hy.armradio.am/archives/779602",
+            "date": "2026-12-27T12:04:06.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/c85a714f-8fa9-4c33-91f6-a230146f0160.jpg-768x406.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "«32-ժամյա օր»՝ 24 ժամվա համար նախատեսված ուղեղով. ինչպես են ԱԲ-ն ու մեդիաբովանդակությունը ազդում մարդու վրա",
             "url": "https://hy.armradio.am/archives/779593",
             "date": "2026-12-27T10:56:34.000Z",
@@ -1436,13 +1443,6 @@
             "date": "2026-12-25T09:41:33.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/b2bbe740-ffad-11f1-83aa-1be806eb3ef7.jpg.webp",
             "category": "Կարևոր"
-          },
-          {
-            "title": "ԱՄՆ-ը Ուկրաինայի համար Եվրոպա կուղարկի Patriot հակաօդային պաշտպանության համակարգերի հրթիռներ",
-            "url": "https://hy.armradio.am/archives/779175",
-            "date": "2026-12-25T06:09:16.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/tramp_gettyimages_2201662836_cf8a593125c151fc7231de07b2259350_650x410.jpg",
-            "category": "Միջազգային"
           }
         ]
       },
@@ -3153,6 +3153,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Les relations entre l’Arménie et la France atteignent un niveau sans précédent sous la présidence de Macron, selon Pachinian",
+          "url": "https://armenieinfo.tv/les-relations-entre-larmenie-et-la-france-atteignent-un-niveau-sans-precedent-sous-la-presidence-de-macron-selon-pachinian/",
+          "date": "2026-12-27T11:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797913923-9061.jpg",
+          "rubric": "politique"
+        },
+        {
           "title": "Opinion | Après le déplacement, réapprendre à se sentir chez soi",
           "url": "https://armenieinfo.tv/opinion-apres-le-deplacement-reapprendre-a-se-sentir-chez-soi/",
           "date": "2026-12-27T10:30:00.000Z",
@@ -3213,13 +3220,6 @@
           "url": "https://armenieinfo.tv/explication-quelle-est-loffre-de-pachinian-pour-convaincre-lopposition/",
           "date": "2026-12-26T06:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1797993314-5328.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "Le tribunal prolonge la détention de Robert et Sedrak Kotcharian d’un mois",
-          "url": "https://armenieinfo.tv/le-tribunal-prolonge-la-detention-de-robert-et-sedrak-kotcharian-dun-mois/",
-          "date": "2026-12-25T19:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-kotcharian-detention-prolongee.jpg",
           "rubric": "politique"
         }
       ]
@@ -6891,6 +6891,20 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Armenia crea su Centro Nacional de Ciberdefensa bajo la órbita del Servicio Nacional de Seguridad",
+          "url": "https://soyarmenio.com/armenia-crea-centro-nacional-ciberdefensa/",
+          "date": "2026-12-27T12:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/nss.jpg",
+          "rubric": "monde"
+        },
+        {
+          "title": "Descubren en Armenia una panadería urartiana de 2.700 años con hornos similares al tradicional tonir",
+          "url": "https://soyarmenio.com/excavaciones-argishtikhinili-panaderia-urartiana-armenia/",
+          "date": "2026-12-27T11:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/panaderia-urartiana-armenia-767x552.jpg",
+          "rubric": "societe"
+        },
+        {
           "title": "Quién es Bera Ivanishvili: el rapero e hijo del hombre más poderoso de Georgia cuyo chiste lleva a la cárcel",
           "url": "https://soyarmenio.com/quien-es-bera-ivanishvili-chiste-carcel-georgia/",
           "date": "2026-12-27T10:00:00.000Z",
@@ -6945,20 +6959,6 @@
           "date": "2026-12-26T12:30:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-georgia-aduana-767x430.jpg",
           "rubric": "economie"
-        },
-        {
-          "title": "Armenia amplía su presencia industrial en la UEE con cinco proyectos de cooperación y foco en robótica",
-          "url": "https://soyarmenio.com/armenia-cinco-proyectos-cooperacion-industrial-uee/",
-          "date": "2026-12-26T10:53:55.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2024/12/produccion-industrial-.jpeg",
-          "rubric": "economie"
-        },
-        {
-          "title": "La tensión en torno a Irán frena las obras del paso fronterizo de Meghri y Armenia busca extender el plazo financiero",
-          "url": "https://soyarmenio.com/situacion-iran-retrasa-paso-fronterizo-meghri-armenia/",
-          "date": "2026-12-26T10:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/03/Meghri-iran-armenia-puesto.jpg",
-          "rubric": "monde"
         }
       ]
     },
@@ -9021,6 +9021,12 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "Armenia has no plans for now to revise core treaties with Russia, foreign minister says",
+            "url": "https://civilnet.am/en/news/1016252",
+            "date": "2026-12-27T12:20:54.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/27/8mtQ5xvkE0dkccZ4.webp"
+          },
+          {
             "title": "OPINION: Russia's loss is not yet Armenia's gain",
             "url": "https://civilnet.am/en/news/1016227",
             "date": "2026-12-25T19:03:09.000Z",
@@ -9073,12 +9079,6 @@
             "url": "https://civilnet.am/en/news/1016164",
             "date": "2026-12-23T12:11:32.000Z",
             "image": "https://civilnet.am/storage/media/26/12/23/XC2HpzUgaLy0Ajhe.webp"
-          },
-          {
-            "title": "Armenia's new constitution could make judges dependent on the ruling majority",
-            "url": "https://civilnet.am/en/news/1016159",
-            "date": "2026-12-23T10:12:55.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/23/sunpuT4mNnO25dZS.webp"
           }
         ]
       },
@@ -9571,6 +9571,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Միրզոյան. սահմանազատման հաջորդ փուլը կլինի հաղորդակցության ուղիների հատվածներում",
+            "url": "https://civilnet.am/hy/news/1016251",
+            "date": "2026-12-27T12:04:44.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/27/5sKoHOvOHugJ9nmI.webp"
+          },
+          {
             "title": "Հայաստանն առաջին անգամ կստանձնի ԵԱՀԿ նախագահությունը",
             "url": "https://civilnet.am/hy/news/1016246",
             "date": "2026-12-27T07:57:06.000Z",
@@ -9623,12 +9629,6 @@
             "url": "https://civilnet.am/hy/news/1016211",
             "date": "2026-12-25T08:26:57.000Z",
             "image": "https://civilnet.am/storage/media/26/12/25/3Bh8ayonym5lTHCt.webp"
-          },
-          {
-            "title": "Նոր Սահմանադրությունը չի հերքում հայ ժողովրդի իղձերը․ Փաշինյան",
-            "url": "https://civilnet.am/hy/news/1016207",
-            "date": "2026-12-25T06:59:19.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/25/j9wWKUsl4H1yAp07.webp"
           }
         ]
       },
@@ -11117,6 +11117,30 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "The Guardian. Միլիարդատեր Ռուպերտ Մերդոկը առաջ է մղում Ռուբիոյի թեկնածությունը ԱՄՆ նախագահի 2028 թվականի ընտրություններում",
+            "url": "https://news.am/hy/news/1083861",
+            "date": "2026-12-27T12:24:00.000Z",
+            "image": "https://news.am/storage/media/26/12/18/TGqA61yGOnHkICqA.webp"
+          },
+          {
+            "title": "Պուտինը հույս է հայտնել, որ Ուկրաինայում շուտով խաղաղություն կհաստատվի, իսկ Եվրոպայի հետ հարաբերությունները կվերականգնվեն",
+            "url": "https://news.am/hy/news/1083868",
+            "date": "2026-12-27T11:55:30.000Z",
+            "image": "https://news.am/storage/media/26/12/24/EZTzpbq8qnzhbMOH.webp"
+          },
+          {
+            "title": "Սեուլում ավելի քան երկու հազար դպրոցական երթի է դուրս եկել Գերագույն դատարանի նախագահի իմպիչմենտի դեմ",
+            "url": "https://news.am/hy/news/1083856",
+            "date": "2026-12-27T11:53:00.000Z",
+            "image": "https://news.am/storage/media/26/12/23/pQAyjTYuBihuyD4T.webp"
+          },
+          {
+            "title": "Պուտինը պատմել է Թրամփի հետ հարաբերություններում «քիմիայի» մասին",
+            "url": "https://news.am/hy/news/1083866",
+            "date": "2026-12-27T11:38:50.000Z",
+            "image": "https://news.am/storage/media/26/04/29/pYmqddOPbfhzX3jp.webp"
+          },
+          {
             "title": "Դավիթը գերեվարված է, բայց հոգով ազատ է, ի տարբերություն նրանց, ովքեր վախենում են անգամ Արցախ բառն օգտագործել. Խաչատրյան",
             "url": "https://news.am/hy/news/1083863",
             "date": "2026-12-27T10:52:58.000Z",
@@ -11151,30 +11175,6 @@
             "url": "https://news.am/hy/news/1083848",
             "date": "2026-12-27T09:30:33.000Z",
             "image": "https://news.am/storage/media/26/06/10/utlP8s4Xihd49C7H.webp"
-          },
-          {
-            "title": "Փեզեշքիան․ Իրանն ու Ադրբեջանը թույլ չեն տա արտաքին ուժերին խաթարել երկու երկրների հարաբերությունները",
-            "url": "https://news.am/hy/news/1083844",
-            "date": "2026-12-27T08:57:41.000Z",
-            "image": "https://news.am/storage/media/26/05/18/gB9sZmN8y5IR3mbh.webp"
-          },
-          {
-            "title": "Արաղչի․ Իրանի միջուկային քաղաքականությունը չի փոխվել ԱՄՆ-ի և Իսրայելի հարվածներից հետո",
-            "url": "https://news.am/hy/news/1083832",
-            "date": "2026-12-27T08:50:00.000Z",
-            "image": "https://news.am/storage/media/26/05/17/BsLqzhyz04dUjvCl.webp"
-          },
-          {
-            "title": "Գիորգի Շերվաշիձեն վերանշանակվել է Հայաստանում Վրաստանի դեսպանի պաշտոնում",
-            "url": "https://news.am/hy/news/1083843",
-            "date": "2026-12-27T08:42:33.000Z",
-            "image": "https://news.am/storage/media/26/12/27/725R1E4aYSO5lSyv.webp"
-          },
-          {
-            "title": "Սերբիայում բացվել են արտահերթ նախագահական ընտրությունների ընտրատեղամասերը",
-            "url": "https://news.am/hy/news/1083830",
-            "date": "2026-12-27T08:35:00.000Z",
-            "image": "https://news.am/storage/media/26/12/27/I1kqfTsvikm4Ig8o.jfif"
           }
         ]
       },
@@ -11711,6 +11711,12 @@
         "label": "Մշակույթ",
         "articles": [
           {
+            "title": "«Մոսկվան արցունքներին չի հավատում» և «Ճակատագրի հեգնանքը». Ռուսաստանում քննարկում են ծխելու և ալկոհոլ օգտագործելու տեսարաններ պարունակող հին ֆիլմերի ցուցադրման կանոնները",
+            "url": "https://news.am/hy/news/1083860",
+            "date": "2026-12-27T12:09:00.000Z",
+            "image": "https://news.am/storage/media/26/12/27/h2pYD9gWTUN44u1z.webp"
+          },
+          {
             "title": "Գերմանիայում երիտասարդներն անսպասելիորեն հետաքրքրվել են Անգելա Մերկելով․ նրա դիմանկարը կրկնապատկել է թանգարանի այցելուների թիվը",
             "url": "https://news.am/hy/news/1083851",
             "date": "2026-12-27T11:08:00.000Z",
@@ -11763,12 +11769,6 @@
             "url": "https://news.am/hy/news/1083485",
             "date": "2026-12-24T19:57:00.000Z",
             "image": "https://news.am/storage/media/26/12/24/sAGEw8jsOYkx5l1R.webp"
-          },
-          {
-            "title": "Հնդկաստանում 13,5 միլիոն դոլար արժողությամբ թանկարժեք քարերից պատրաստված տոնածառ են տեղադրել",
-            "url": "https://news.am/hy/news/1083431",
-            "date": "2026-12-24T14:21:00.000Z",
-            "image": "https://news.am/storage/media/26/12/24/bVLsRboWqCvHZlwZ.webp"
           }
         ]
       }
@@ -11778,6 +11778,36 @@
         "categoryKey": "politics",
         "label": "Политика",
         "articles": [
+          {
+            "title": "Генерал Шекарчи: Все страны НАТО в регионе перехватывали иранские ракеты",
+            "url": "https://news.am/ru/news/1083872",
+            "date": "2026-12-27T12:29:03.000Z",
+            "image": "https://news.am/storage/media/26/09/27/K8ZeG7XEc4C60zkJ.webp"
+          },
+          {
+            "title": "The Guardian: Миллиардер Руперт Мердок продвигает кандидатуру Рубио на выборах президента США в 2028 году",
+            "url": "https://news.am/ru/news/1083861",
+            "date": "2026-12-27T12:24:00.000Z",
+            "image": "https://news.am/storage/media/26/12/18/TGqA61yGOnHkICqA.webp"
+          },
+          {
+            "title": "Путин выразил надежду на скорый мир в Украине и восстановление отношений с Европой",
+            "url": "https://news.am/ru/news/1083868",
+            "date": "2026-12-27T11:55:30.000Z",
+            "image": "https://news.am/storage/media/26/12/24/EZTzpbq8qnzhbMOH.webp"
+          },
+          {
+            "title": "В Сеуле более двух тысяч школьников вышли на марш против импичмента главы Верховного суда",
+            "url": "https://news.am/ru/news/1083856",
+            "date": "2026-12-27T11:53:00.000Z",
+            "image": "https://news.am/storage/media/26/12/23/pQAyjTYuBihuyD4T.webp"
+          },
+          {
+            "title": "Путин рассказал о «химии отношений» с Трампом",
+            "url": "https://news.am/ru/news/1083866",
+            "date": "2026-12-27T11:38:50.000Z",
+            "image": "https://news.am/storage/media/26/04/29/pYmqddOPbfhzX3jp.webp"
+          },
           {
             "title": "Хачатрян: Давид в плену, но свободен духом, в отличие от тех, кто боится даже произнести слово «Арцах»",
             "url": "https://news.am/ru/news/1083863",
@@ -11807,36 +11837,6 @@
             "url": "https://news.am/ru/news/1083836",
             "date": "2026-12-27T09:36:00.000Z",
             "image": "https://news.am/storage/media/26/12/27/p5VhUABXIMmLhK9A.webp"
-          },
-          {
-            "title": "Радио Свобода: Армения и Азербайджан вошли в план председательства в ОБСЕ после уступки Грузии",
-            "url": "https://news.am/ru/news/1083848",
-            "date": "2026-12-27T09:30:33.000Z",
-            "image": "https://news.am/storage/media/26/06/10/utlP8s4Xihd49C7H.webp"
-          },
-          {
-            "title": "Пезешкиан: Иран и Азербайджан не позволят внешним силам подорвать отношения двух стран",
-            "url": "https://news.am/ru/news/1083844",
-            "date": "2026-12-27T08:57:41.000Z",
-            "image": "https://news.am/storage/media/26/05/18/gB9sZmN8y5IR3mbh.webp"
-          },
-          {
-            "title": "Арагчи: Ядерная политика Ирана не изменилась после ударов США и Израиля",
-            "url": "https://news.am/ru/news/1083832",
-            "date": "2026-12-27T08:50:00.000Z",
-            "image": "https://news.am/storage/media/26/05/17/BsLqzhyz04dUjvCl.webp"
-          },
-          {
-            "title": "Георгий Шервашидзе переназначен послом Грузии в Армении",
-            "url": "https://news.am/ru/news/1083843",
-            "date": "2026-12-27T08:42:33.000Z",
-            "image": "https://news.am/storage/media/26/12/27/725R1E4aYSO5lSyv.webp"
-          },
-          {
-            "title": "В Сербии открылись избирательные участки на досрочных президентских выборах",
-            "url": "https://news.am/ru/news/1083830",
-            "date": "2026-12-27T08:35:00.000Z",
-            "image": "https://news.am/storage/media/26/12/27/I1kqfTsvikm4Ig8o.jfif"
           }
         ]
       },
@@ -12373,6 +12373,12 @@
         "label": "Культура",
         "articles": [
           {
+            "title": "«Москва слезам не верит» и «Ирония судьбы»: в России задумались о правилах показа старого кино со сценами курения и алкоголя",
+            "url": "https://news.am/ru/news/1083860",
+            "date": "2026-12-27T12:09:00.000Z",
+            "image": "https://news.am/storage/media/26/12/27/h2pYD9gWTUN44u1z.webp"
+          },
+          {
             "title": "В Германии молодёжь неожиданно увлеклась Ангелой Меркель: её портрет удвоил посещаемость музея",
             "url": "https://news.am/ru/news/1083851",
             "date": "2026-12-27T11:08:00.000Z",
@@ -12425,12 +12431,6 @@
             "url": "https://news.am/ru/news/1083431",
             "date": "2026-12-24T14:21:00.000Z",
             "image": "https://news.am/storage/media/26/12/24/bVLsRboWqCvHZlwZ.webp"
-          },
-          {
-            "title": "Эрдоган: Как представить турецкое кино без Нубара Терзяна, а музыку - без Тадевоса эфенди",
-            "url": "https://news.am/ru/news/1083178",
-            "date": "2026-12-23T13:27:35.000Z",
-            "image": "https://news.am/storage/media/26/12/23/Jj52yrB8DpdkAOWq.webp"
           }
         ]
       }
