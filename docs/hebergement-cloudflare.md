@@ -84,15 +84,48 @@ test DKIM en envoi), Firebase affiche l'apex et `www` « Connected », Search
 Console garde sa propriété.
 
 Étape 8 à moitié faite : DNSSEC est activé dans Cloudflare, qui signe la zone
-et attend le DS. **Le DS n'est saisi chez Infomaniak que le lendemain.** Deux
-heures après la bascule, Google et Quad9 répondaient encore les anciens
-serveurs de noms, que ces serveurs continuent d'annoncer eux-mêmes ; un DS
-publié à ce moment-là ferait rejeter le domaine par ces résolveurs, les
-anciens serveurs ne signant rien. Contrôle avant de saisir le DS :
+et attend le DS. **Le DS ne se saisit chez Infomaniak qu'une fois les
+résolveurs publics passés sur les nouveaux serveurs de noms.** Deux heures
+après la bascule, Google et Quad9 répondaient encore les anciens, que ces
+serveurs continuent d'annoncer eux-mêmes ; un DS publié à ce moment-là ferait
+rejeter le domaine par ces résolveurs, les anciens serveurs ne signant rien.
+Contrôle avant de saisir le DS :
 ```bash
 nslookup -type=NS armenianews.org 8.8.8.8
 nslookup -type=NS armenianews.org 9.9.9.9
 ```
+
+Le contrôle a passé vers 13 h 35 sur neuf résolveurs publics, et le DS a été
+saisi dans la foulée (fiche du domaine → Options → DNSSEC : clé `2371`,
+algorithme 13, type de hash 2, l'empreinte donnée par Cloudflare). La valeur
+se recoupe sans le tableau de bord, par l'enregistrement CDS que Cloudflare
+publie :
+```bash
+curl -s -H 'accept: application/dns-json' 'https://dns.google/resolve?name=armenianews.org&type=CDS'
+```
+Le registre .org a publié le DS en dix minutes environ. Reste à confirmer la
+validation : `"AD":true` dans la réponse de
+`https://dns.google/resolve?name=armenianews.org&type=A`. Elle ne vient qu'une
+fois expiré le cache de l'ancienne absence de DS, une heure au plus.
+
+**27 décembre 2026, armenieinfo.ch.** DS disparu du registre le matin. Zone
+ajoutée à Cloudflare vers 13 h 40, sur les mêmes serveurs que le .org
+(`henry` et `ryleigh.ns.cloudflare.com`), 21 enregistrements en nuage gris,
+réglages posés. L'import avait oublié `_atproto.de`, `_atproto.it` et le SRV
+`_submissions._tcp`, et mis l'apex et les trois CNAME en nuage orange : les
+mêmes oublis que sur le .org. Pas de piège DKIM ici, l'anycast étant déjà
+désactivé et la délégation `_domainkey` déjà sur `ns11` / `ns12`. Serveurs de
+noms changés chez Infomaniak vers 13 h 48, sans attendre le jour de marge
+prévu à l'étape 3. Restent les étapes 7 et 8.
+
+Deux contrôles qui épargnent une relecture à l'œil. Après l'import,
+interroger un serveur Cloudflare sur chaque nom du relevé avant que la zone
+serve :
+```bash
+nslookup -type=TXT _atproto.de.armenieinfo.ch henry.ns.cloudflare.com
+```
+Et la mesure automatique (Speed → Settings, RUM) ne se règle pas tant que la
+zone est « pending » : la contrôler après l'activation.
 
 ## Phase A : les zones passent chez Cloudflare, nuage gris
 
@@ -139,7 +172,9 @@ lecteurs).
    propriété.
 8. **Rallumer DNSSEC** dans Cloudflare (DNS → Settings). Le .ch : SWITCH lit
    l'enregistrement CDS et publie le DS seul, après trois jours stables.
-   Le .org : recopier le DS donné par Cloudflare dans le Manager Infomaniak.
+   Le .org : recopier le DS donné par Cloudflare dans le Manager Infomaniak,
+   pas avant que les résolveurs publics aient quitté les anciens serveurs de
+   noms (voir le journal).
 
 Retour arrière : remettre les serveurs de noms d'Infomaniak (la zone y est
 restée), DNSSEC éteint. Si l'anycast a été coupé, ce sont `ns11` / `ns12` qui
