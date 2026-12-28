@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:23:50.570Z",
+  "generatedAt": "2026-12-28T11:58:08.107Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -445,16 +445,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
-          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
-          "date": "2026-11-12T06:46:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
-        },
-        {
           "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
           "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
           "date": "2026-11-12T07:03:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
+        },
+        {
+          "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
+          "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
+          "date": "2026-11-12T06:46:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Մաշտոցի համայնքային ոստիկանները թմրամիջոցի 33 փաթեթ են հայտնաբերել",
+            "url": "https://hy.armradio.am/archives/779840",
+            "date": "2026-12-28T11:47:52.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/N0FCwm67irAdq6wz.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Գազի սակագների վերանայման նախաձեռնություն այս պահին չկա․ ՀԾԿՀ նախագահ",
             "url": "https://hy.armradio.am/archives/779818",
             "date": "2026-12-28T11:10:04.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/779620",
             "date": "2026-12-27T15:00:14.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3955-768x395.png",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Քարաթափում Վանաձոր-Ալավերդի ավտոճանապարհին․ փրկարարները վերականգնել են երթևեկությունը",
-            "url": "https://hy.armradio.am/archives/779599",
-            "date": "2026-12-27T11:07:10.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/979245662_1564955223365109_8626471691790046285_n-768x512.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -2735,6 +2735,12 @@
       "categoryKey": "armenie",
       "articles": [
         {
+          "title": "Un député du Parti du contrat civil juge l’adhésion à l’UEEA dictée par des pressions extérieures",
+          "url": "https://armenieinfo.tv/mer-oughin-36860/",
+          "date": "2026-12-28T11:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36860.jpg"
+        },
+        {
           "title": "Khurshudyan: Erevan doit sortir les chemins de fer de la concession russe et viser l’UE en 2027",
           "url": "https://armenieinfo.tv/mer-oughin-36846/",
           "date": "2026-12-28T10:30:00.000Z",
@@ -2787,12 +2793,6 @@
           "url": "https://armenieinfo.tv/mer-oughin-36838/",
           "date": "2026-12-26T11:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-gabrielyan-ue-ueea-citoyens.jpg"
-        },
-        {
-          "title": "Selon l’analyste Khourchoudian, l’Arménie pourrait doubler ses chances de s’affranchir de la Russie en 2027",
-          "url": "https://armenieinfo.tv/mer-oughin-36834/",
-          "date": "2026-12-26T07:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-khourchoudian-armenie-russie-2027.jpg"
         }
       ]
     },
@@ -3153,6 +3153,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "TRIPP : les idiots utiles de Moscou agitent le spectre du pantouranisme",
+          "url": "https://armenieinfo.tv/tripp-les-idiots-utiles-de-moscou-agitent-le-spectre-du-pantouranisme/",
+          "date": "2026-12-28T10:54:50.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/tripp-pantouranisme-bulle-7.jpg",
+          "rubric": "opinion"
+        },
+        {
           "title": "Figure arménienne — Mort du catholicos Lucas Ier d’Erzeroum",
           "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-28/",
           "date": "2026-12-28T09:00:00.000Z",
@@ -3213,13 +3220,6 @@
           "url": "https://armenieinfo.tv/le-leader-du-parti-armenie-prospere-commente-les-developpements-recents-au-sein-du-comite-national-olympique-armenien/",
           "date": "2026-12-26T18:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798203724-8625.jpg",
-          "rubric": "politique"
-        },
-        {
-          "title": "La Géorgie prête à soutenir le processus de paix Arménie-Azerbaïdjan",
-          "url": "https://armenieinfo.tv/la-georgie-prete-a-soutenir-le-processus-de-paix-armenie-azerbaidjan/",
-          "date": "2026-12-26T17:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798203718-3233.jpg",
           "rubric": "politique"
         }
       ]
@@ -3708,6 +3708,24 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "This week’s Cabinet meeting rescheduled for Wednesday",
+            "url": "https://armenpress.am/en/article/1269456",
+            "date": "2026-12-28T11:55:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/ZY9fuvUG7d8VgGS07mQEf1RUlyrMK5SaUI3CCzKC.webp"
+          },
+          {
+            "title": "Davit Arakelyan appointed Secretary General of Ministry of Labor and Welfare",
+            "url": "https://armenpress.am/en/article/1269452",
+            "date": "2026-12-28T11:48:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/7zzsnOcjqvTQ4aUf5E52QEt4oS0NO4TfOnd6kXlK.webp"
+          },
+          {
+            "title": "Suren Tadevosyan elected president of Armenian Cinematographers Guild",
+            "url": "https://armenpress.am/en/article/1269443",
+            "date": "2026-12-28T11:26:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/JrtqsiKs02g3YzGBQ9tPFD6HXEOoCIpweujc28fJ.webp"
+          },
+          {
             "title": "Armenia interested in Russian proposal for new nuclear power plant, but no decision made yet – minister",
             "url": "https://armenpress.am/en/article/1269438",
             "date": "2026-12-28T10:53:00.000Z",
@@ -3748,24 +3766,6 @@
             "url": "https://armenpress.am/en/article/1269420",
             "date": "2026-12-28T08:42:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/28/Gaw71Og8cXn5Eof0UTzpV93bQGfpBTGq14zFRkTU.webp"
-          },
-          {
-            "title": "Lawmaker describes car incident as minor, says he was not injured",
-            "url": "https://armenpress.am/en/article/1269412",
-            "date": "2026-12-28T08:06:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/aexIIzRmYD4S6sPyDwRIa14mqEdKjn8M2D9eaDqu.webp"
-          },
-          {
-            "title": "No plans to further reduce staff at Armenia’s regional administrations – minister",
-            "url": "https://armenpress.am/en/article/1269410",
-            "date": "2026-12-28T08:05:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/lNknrXgMhaG3I4J0qxG3NKTW6f46WZm2eSH1J1Cu.webp"
-          },
-          {
-            "title": "Armenia carries out construction on 841 km of roads in 2026",
-            "url": "https://armenpress.am/en/article/1269409",
-            "date": "2026-12-28T07:35:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/7CNF31NltLQg2JSDZXSpYEkmegqv6XYyHoXMnpYT.webp"
           }
         ]
       },
@@ -3838,6 +3838,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Cuba says it poses no threat to US",
+            "url": "https://armenpress.am/en/article/1269445",
+            "date": "2026-12-28T11:43:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/hYZr3jWJA28MAf8PxDP3qzbbDU5cWBI15sBXwlC0.webp"
+          },
+          {
             "title": "Cuba says US 'unprovoked' attack violates international law and UN Charter",
             "url": "https://armenpress.am/en/article/1269440",
             "date": "2026-12-28T11:11:00.000Z",
@@ -3890,12 +3896,6 @@
             "url": "https://armenpress.am/en/article/1269390",
             "date": "2026-12-28T05:36:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/23/LhbYuKHuYhfNf8Zi9ED7lxNLr571AzpHgHqphsRt.webp"
-          },
-          {
-            "title": "Companies from Qatar, Türkiye and Egypt to develop $26bn Damascus Gateway project",
-            "url": "https://armenpress.am/en/article/1269375",
-            "date": "2026-12-26T13:32:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/26/dUGVeGdhGtNmt0IG7OEy8BQMJYuUalJwGINCCFTa.webp"
           }
         ]
       },
@@ -4185,6 +4185,54 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Գեղարքունիքի հանրակրթական 16 դպրոցի հատկացվել է մարզական գույք",
+            "url": "https://armenpress.am/hy/article/1269457",
+            "date": "2026-12-28T11:59:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/Wdyw6ZUDKmrTP5gIhmRj5Yyy6KZs5lKOEBq1Le0p.webp"
+          },
+          {
+            "title": "Հայաստանն ու Թուրքիան քննարկում են Մարգարայի հատվածում սահմանին երկրորդ կամրջի կառուցման հարցը",
+            "url": "https://armenpress.am/hy/article/1269459",
+            "date": "2026-12-28T11:59:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/Q5hosbUeeyIP3UgCwmSDlUzKo8sQKq4nBbDqdnlq.webp"
+          },
+          {
+            "title": "ՀՀ կառավարության նիստն ու վարչապետի ճեպազրույցը տեղի կունենան դեկտեմբերի 30-ին",
+            "url": "https://armenpress.am/hy/article/1269456",
+            "date": "2026-12-28T11:52:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/ZY9fuvUG7d8VgGS07mQEf1RUlyrMK5SaUI3CCzKC.webp"
+          },
+          {
+            "title": "2026-ին պետբյուջեից Գեղարքունիքի մարզին 39 ծրագրով հատկացվել է 20 միլիարդ 561 միլիոն 794,9 հազար դրամ",
+            "url": "https://armenpress.am/hy/article/1269454",
+            "date": "2026-12-28T11:51:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/BlgE42MI8X3TlYe4aVTyeEV1gZV7Z2yBxNoBGdUk.webp"
+          },
+          {
+            "title": "Գեղարքունիքում 2026-ին հիմնվել է 172,9 հեկտար ինտենսիվ այգի",
+            "url": "https://armenpress.am/hy/article/1269451",
+            "date": "2026-12-28T11:50:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/sCFpqgW4WHnMJYVlf0dwLeTelSDQkqvP8IF1zE7i.webp"
+          },
+          {
+            "title": "Դավիթ Առաքելյանը նշանակվել է Աշխատանքի և բարեկեցության նախարարության գլխավոր քարտուղար",
+            "url": "https://armenpress.am/hy/article/1269452",
+            "date": "2026-12-28T11:42:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/7zzsnOcjqvTQ4aUf5E52QEt4oS0NO4TfOnd6kXlK.webp"
+          },
+          {
+            "title": "Գեղարքունիքում 2026 թվականին հիմնանորոգվել և միջին նորոգման է ենթարկվել 108 կմ ընդհանուր երկարության ճանապարհ",
+            "url": "https://armenpress.am/hy/article/1269448",
+            "date": "2026-12-28T11:38:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/tJH6MznHOeQDxOrsAV0lGbfjf2nfXXC0J5qgeJux.webp"
+          },
+          {
+            "title": "Շիրակի մարզի մարզիկները 2026-ին միջազգային մրցասպարեզներում նվաճել են 105 մեդալ",
+            "url": "https://armenpress.am/hy/article/1269446",
+            "date": "2026-12-28T11:34:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/1vdrEBnbPAIXTTsoB9vwWqkOoQ0C0FuhleDaP8wj.webp"
+          },
+          {
             "title": "Սուրեն Թադևոսյանն ընտրվել է Հայաստանի կինոօպերատորների գիլդիայի նախագահ",
             "url": "https://armenpress.am/hy/article/1269443",
             "date": "2026-12-28T11:20:00.000Z",
@@ -4195,54 +4243,6 @@
             "url": "https://armenpress.am/hy/article/1269438",
             "date": "2026-12-28T10:46:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/28/X8fdDGe0rOraa0krhy9YRk72LMowi4mD8s7SuJRT.webp"
-          },
-          {
-            "title": "Վանաձոր համայնքի նախկին ղեկավարի եղբոր կողմից 28.7 մլն դրամի հարկեր վճարելուց խուսափելու վերաբերյալ վարույթի նախաքննությունն ավարտվել է",
-            "url": "https://armenpress.am/hy/article/1269435",
-            "date": "2026-12-28T10:00:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/l28lpWjvqh9KlDm8hlVSYFds3TbS9lLn0bqMDLoW.webp"
-          },
-          {
-            "title": "Ախուրյանում ամփոփվել են «Լավագույն ամանորյա ձևավորում» մրցույթի արդյունքները․ հայտնի են հաղթողները",
-            "url": "https://armenpress.am/hy/article/1269434",
-            "date": "2026-12-28T09:59:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/nDrjMVzN4Oftwhn76zGhiAY8ZBeM1f1ljoGmVJor.webp"
-          },
-          {
-            "title": "Գազի սակագների վերանայման նախաձեռնություն այս պահին չկա․ ՀԾԿՀ նախագահ",
-            "url": "https://armenpress.am/hy/article/1269432",
-            "date": "2026-12-28T09:29:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/34iIj5q4DOe5tZLfOZ5r4Nus4pTDT9Qkbl4E89ue.webp"
-          },
-          {
-            "title": "TRIPP-ի շրջանակում շինարարական աշխատանքների մեկնարկը նախատեսվում է 2027 թվականին. Խուդաթյան",
-            "url": "https://armenpress.am/hy/article/1269430",
-            "date": "2026-12-28T09:26:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/G6k31Kq7KpYtNiRdMkjkhlcpSI5heqMZNhvXUuqq.webp"
-          },
-          {
-            "title": "Էլեկտրաէներգիայի սակագինը Հայաստանում 2027 թվականին կմնա անփոփոխ",
-            "url": "https://armenpress.am/hy/article/1269427",
-            "date": "2026-12-28T08:56:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/36LNULrWtsTSCDAgs2YlEcbjmz1nwNy66foPslsR.webp"
-          },
-          {
-            "title": "Կովկասյան էլեկտրահաղորդման ցանցի շինարարական աշխատանքները նախատեսվում է սկսել 2027 թվականին",
-            "url": "https://armenpress.am/hy/article/1269424",
-            "date": "2026-12-28T08:48:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/UTUbQXnF9xPnYZArbW413uU0LXGst3JjLm7yL0nZ.webp"
-          },
-          {
-            "title": "Անցնող տարին կարևոր էր Հայաստանի և Ադրբեջանի հարաբերությունների կարգավորման պրոցեսով և խաղաղության խորացմամբ. Արմեն Պետրոսյան",
-            "url": "https://armenpress.am/hy/article/1269422",
-            "date": "2026-12-28T08:43:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/ZBjOPwmfrQMOYlIhufvqIicACKo6ANf3k8n7lZYl.webp"
-          },
-          {
-            "title": "ՏԿԵ նախարարը ներկայացրել է «Զվարթնոց» օդանավակայանի նոր տերմինալի կառուցման մանրամասները",
-            "url": "https://armenpress.am/hy/article/1269420",
-            "date": "2026-12-28T08:32:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/Gaw71Og8cXn5Eof0UTzpV93bQGfpBTGq14zFRkTU.webp"
           }
         ]
       },
@@ -4315,6 +4315,30 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Բրազիլիան մտահոգություն է հայտնել Կուբայի դեմ ԱՄՆ-ի հարվածների մարդասիրական հետևանքների առնչությամբ",
+            "url": "https://armenpress.am/hy/article/1269455",
+            "date": "2026-12-28T11:55:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/5w7tZg4ETyDpBkKAw1Z5nFmeRTupgwNfKFU5zoFD.webp"
+          },
+          {
+            "title": "Կուբայի դեմ ԱՄՆ-ի ռազմական գործողությունն իրականացվել է միջազգային իրավունքի խախտմամբ. Մակրոն",
+            "url": "https://armenpress.am/hy/article/1269460",
+            "date": "2026-12-28T11:55:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/UItFUEXjAjxGG1au94UxESWOkX1ULkzZzHpqQKro.webp"
+          },
+          {
+            "title": "ԱՄՆ-ն լուրջ և հրատապ սպառնալիք է միջազգային խաղաղությանն ու անվտանգությանը․ Արաղչի",
+            "url": "https://armenpress.am/hy/article/1269450",
+            "date": "2026-12-28T11:39:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/25bUzgAiZY0frEL3bEv4bEQnvqzVVW9TwCGVJjw7.webp"
+          },
+          {
+            "title": "Կուբան չի հրաժարվի ինքնապաշտպանության իր ինքնիշխան իրավունքից․ երկրի նախագահը դատապարտել է ԱՄՆ գործողությունները",
+            "url": "https://armenpress.am/hy/article/1269447",
+            "date": "2026-12-28T11:37:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/JZhT1LUgHWdmxqqhpyQ1RO0MWPCSr6IglLoy4dLx.webp"
+          },
+          {
             "title": "Կուբան բացարձակապես որևէ սպառնալիք չի ներկայացնում ԱՄՆ-ի համար. ՄԱԿ-ում Կուբայի ներկայացուցիչ",
             "url": "https://armenpress.am/hy/article/1269445",
             "date": "2026-12-28T11:25:00.000Z",
@@ -4349,30 +4373,6 @@
             "url": "https://armenpress.am/hy/article/1269436",
             "date": "2026-12-28T10:20:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/28/DXGmpOHLxZe2uxfX5ISSmzroAfFyOKc1uhe4U5Rz.webp"
-          },
-          {
-            "title": "Չհրահրված ագրեսիա. Ռուսաստանը դատապարտել է ԱՄՆ-ի հարվածները Կուբային",
-            "url": "https://armenpress.am/hy/article/1269433",
-            "date": "2026-12-28T09:45:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/E0fViBBW7pms3U9gPbYq3OJFrIx9VGWfZaG9DQAH.webp"
-          },
-          {
-            "title": "Պարագվայում ջրհեղեղների զոհ է դարձել 28 մարդ",
-            "url": "https://armenpress.am/hy/article/1269431",
-            "date": "2026-12-28T09:27:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/x6fGNUMxSl5mD0JFCz43MEfCmDWgkx0nKaRvTI32.webp"
-          },
-          {
-            "title": "Այս ագրեսիան միջազգային իրավունքի խախտում է. Կուբայի կապի նախարարության հայտարարությունը",
-            "url": "https://armenpress.am/hy/article/1269429",
-            "date": "2026-12-28T09:14:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/aGFFBZjOpFiBjl3EqswlF3HuOG7Ki0mnlPv02zbx.webp"
-          },
-          {
-            "title": "Թրամփը հայտարարել է, որ Կուբայի դեմ նոր հարվածներ չեն նախատեսվում",
-            "url": "https://armenpress.am/hy/article/1269428",
-            "date": "2026-12-28T09:01:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/wGZQk0iKZVW6i1O0lTeZASENqV04RGnO9QvQELw4.webp"
           }
         ]
       },
@@ -4445,6 +4445,12 @@
         "categoryKey": "sports",
         "articles": [
           {
+            "title": "Գևորգ Ղազարյանի թիմը ՀՖՖ նախագահի պաշտոնում Դենիս Ջորկաեֆի ընտրությունը կվիճարկի Լոզանի դատարանում",
+            "url": "https://armenpress.am/hy/article/1269449",
+            "date": "2026-12-28T11:38:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/8qDLd4vOS89zXW4WoKTy4chDlIkr4ePpk5PlnPvL.webp"
+          },
+          {
             "title": "Նիկոլ Փաշինյանն Իջևանում մասնակցել է ՈՒԵՖԱ-ի չափանիշներին համապատասխանող մարզադաշտի հիմնարկեքի արարողությանը",
             "url": "https://armenpress.am/hy/article/1269397",
             "date": "2026-12-28T06:30:00.000Z",
@@ -4497,12 +4503,6 @@
             "url": "https://armenpress.am/hy/article/1269121",
             "date": "2026-12-24T06:27:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/24/nIg0folXRAQNYPRwe8YqEUTYmaoBZP0Dia9r0dn7.webp"
-          },
-          {
-            "title": "Հայաստանի մեծ սպորտում տեղի է ունեցել շրջադարձային իրադարձություն. Արայիկ Հարությունյանը՝ ՀԱՕԿ-ում զարգացումների մասին",
-            "url": "https://armenpress.am/hy/article/1269069",
-            "date": "2026-12-23T12:01:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/23/A6Ufl31PKsKV8D5H3mctSxKTQcicfS5xrkihJDFp.webp"
           }
         ]
       },
@@ -4792,6 +4792,24 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "США представляют собой “значительную и непосредственную” угрозу международному миру и безопасности: Аббас Арагчи",
+            "url": "https://armenpress.am/ru/article/1269450",
+            "date": "2026-12-28T11:47:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/25bUzgAiZY0frEL3bEv4bEQnvqzVVW9TwCGVJjw7.webp"
+          },
+          {
+            "title": "Швейцария с тревогой следит за развитием событий на Кубе",
+            "url": "https://armenpress.am/ru/article/1269444",
+            "date": "2026-12-28T11:30:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/fX1CPRYlGX0uKQh7QlhoR5OhOK7OPFItb3hI7RgA.webp"
+          },
+          {
+            "title": "Куба не представляет абсолютно никакой угрозы США: постоянный представитель Кубы в ООН",
+            "url": "https://armenpress.am/ru/article/1269445",
+            "date": "2026-12-28T11:29:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/28/hYZr3jWJA28MAf8PxDP3qzbbDU5cWBI15sBXwlC0.webp"
+          },
+          {
             "title": "Мексика призвала к немедленному прекращению военных действий против Кубы",
             "url": "https://armenpress.am/ru/article/1269441",
             "date": "2026-12-28T11:16:00.000Z",
@@ -4832,24 +4850,6 @@
             "url": "https://armenpress.am/ru/article/1269429",
             "date": "2026-12-28T09:19:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/28/aGFFBZjOpFiBjl3EqswlF3HuOG7Ki0mnlPv02zbx.webp"
-          },
-          {
-            "title": "Трамп заявляет, что новых ударов по Кубе не планируется",
-            "url": "https://armenpress.am/ru/article/1269428",
-            "date": "2026-12-28T09:13:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/wGZQk0iKZVW6i1O0lTeZASENqV04RGnO9QvQELw4.webp"
-          },
-          {
-            "title": "Родина или смерть: ответ заместителя министра иностранных дел Кубы на удары США",
-            "url": "https://armenpress.am/ru/article/1269425",
-            "date": "2026-12-28T09:07:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/2JH6OWpPMkB4t5cL8fPtPPAWhqvM9vyufCJLZqdR.webp"
-          },
-          {
-            "title": "Кубинский народ заслуживает свободы: Марко Рубио",
-            "url": "https://armenpress.am/ru/article/1269421",
-            "date": "2026-12-28T09:05:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/28/KOLUVyxYKSqTYdNKUHKgcl2mPatrCdK294rwwVZt.webp"
           }
         ]
       },
@@ -6891,6 +6891,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "“Parto Seguro”: el proyecto periodístico que expone la violencia obstétrica en las maternidades de Armenia",
+          "url": "https://soyarmenio.com/parto-seguro-violencia-obstetrica-armenia/",
+          "date": "2026-12-28T12:00:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/violencia-obstetrica-armenia-767x511.jpg",
+          "rubric": "societe"
+        },
+        {
           "title": "El programa TRIP invertirá 120 millones de euros en clústeres turísticos de siete ciudades de Armenia",
           "url": "https://soyarmenio.com/programa-trip-invertira-turismo-armenia/",
           "date": "2026-12-28T11:00:00.000Z",
@@ -6951,13 +6958,6 @@
           "url": "https://soyarmenio.com/armenia-reintegrara-20-por-ciento-vehiculos-electricos-2027/",
           "date": "2026-12-26T15:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2024/11/vehiculos-electricos.jpeg",
-          "rubric": "economie"
-        },
-        {
-          "title": "El regreso de dos joyas medievales: Armenia entrega manuscritos únicos al Matenadaran",
-          "url": "https://soyarmenio.com/regreso-manuscritos-armenia-matenadaran/",
-          "date": "2026-12-26T14:26:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/manuscritos-armenia-matenadaran-768x512.jpg",
           "rubric": "economie"
         }
       ]
@@ -10045,6 +10045,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Лишение гражданства как политическое наказание",
+            "url": "https://civilnet.am/ru/news/1016275",
+            "date": "2026-12-28T11:43:14.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/28/4HUgCI5wo9MQiJmq.webp"
+          },
+          {
             "title": "Лукашенко извинился, Ереван подаст в суд на Россию и проведет два референдума",
             "url": "https://civilnet.am/ru/news/1016223",
             "date": "2026-12-25T15:07:31.000Z",
@@ -10097,12 +10103,6 @@
             "url": "https://civilnet.am/ru/news/1016003",
             "date": "2026-12-16T08:00:57.000Z",
             "image": "https://civilnet.am/storage/media/26/12/16/hnoROIBsuBSo8Mql.webp"
-          },
-          {
-            "title": "Армения, США, Азербайджан, Турция, Казахстан и Узбекистан подписали соглашения по TRIPP",
-            "url": "https://civilnet.am/ru/news/1015994",
-            "date": "2026-12-15T17:34:57.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/15/HaVf8leb0vWcjwIH.webp"
           }
         ]
       },
@@ -10455,6 +10455,12 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "Armenia minister: We are discussing building 2nd bridge with Turkey, Margara border checkpoint ready",
+            "url": "https://news.am/en/news/1083987",
+            "date": "2026-12-28T09:15:00.000Z",
+            "image": "https://news.am/storage/media/26/12/28/GJvo2wZ2O7ysAt0X.webp"
+          },
+          {
             "title": "RFE/RL: Armenia authorities considering relocating Margara checkpoint on Turkey border",
             "url": "https://news.am/en/news/1083984",
             "date": "2026-12-28T08:58:00.000Z",
@@ -10507,12 +10513,6 @@
             "url": "https://news.am/en/news/1083916",
             "date": "2026-12-27T21:51:00.000Z",
             "image": "https://news.am/storage/media/26/09/22/LF5OJQdh82EYJHoW.webp"
-          },
-          {
-            "title": "Russia MFA: PM Pashinyan himself proposed timeframes for holding referendum on Armenia's future in EAEU",
-            "url": "https://news.am/en/news/1083913",
-            "date": "2026-12-27T20:00:00.000Z",
-            "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp"
           }
         ]
       },
@@ -11049,6 +11049,12 @@
         "label": "Culture",
         "articles": [
           {
+            "title": "Euronews: Iran is home to centuries-old Christian communities, predominantly Armenians and Assyrians",
+            "url": "https://news.am/en/news/1083931",
+            "date": "2026-12-28T11:22:00.000Z",
+            "image": "https://news.am/storage/media/26/12/14/JZt7moPlXJhHpkGP.webp"
+          },
+          {
             "title": "Traditions Founded by Ruben Vardanyan Live On: Annual Holiday Events Since 2015 Have Shaped a New Urban Culture in Dilijan",
             "url": "https://news.am/en/news/1083433",
             "date": "2026-12-25T06:00:00.000Z",
@@ -11101,12 +11107,6 @@
             "url": "https://news.am/en/news/1080057",
             "date": "2026-12-09T09:42:25.000Z",
             "image": "https://news.am/storage/media/26/12/09/NysKgXHDOB6Pz9Jv.webp"
-          },
-          {
-            "title": "Moroccan man damages 17th-century painting in Italian gallery",
-            "url": "https://news.am/en/news/1079601",
-            "date": "2026-12-07T13:00:16.000Z",
-            "image": "https://news.am/storage/media/26/12/07/4niji1FFhLPvL8Bj.webp"
           }
         ]
       }
@@ -11116,6 +11116,24 @@
         "categoryKey": "politics",
         "label": "Քաղաքականություն",
         "articles": [
+          {
+            "title": "Նույն հաջողությամբ կարող ես քեզ համեմատել Չերչիլի կամ Ռուզվելտի ընտանիքների հետ. Մանթաշյանը՝ Խուդաթյանի մասին",
+            "url": "https://news.am/hy/news/1084020",
+            "date": "2026-12-28T11:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/28/TNwP1JowpJSG7pjJ.webp"
+          },
+          {
+            "title": "Դավիթ Առաքելյանը կրկին պաշտոն է ստացել. նշանակվել է աշխատանքի և բարեկեցության նախարարության գլխավոր քարտուղար",
+            "url": "https://news.am/hy/news/1084018",
+            "date": "2026-12-28T11:29:00.000Z",
+            "image": "https://news.am/storage/media/26/12/28/BiFuX3de02GHaBsn.webp"
+          },
+          {
+            "title": "Կուբան հայտարարել է, որ չի վախենում ԱՄՆ-ի հետ պատերազմից",
+            "url": "https://news.am/hy/news/1084016",
+            "date": "2026-12-28T11:27:30.000Z",
+            "image": "https://news.am/storage/media/26/08/14/qbJs6b88uvUbFT0j.webp"
+          },
           {
             "title": "2026–ը Հայաստանի և Իրանի հարաբերություններում փոխադարձ վստահության ամրապնդման և նոր ձեռքբերումների տարի էր. ՀՀ դեսպանություն (վիդեո)",
             "url": "https://news.am/hy/news/1084015",
@@ -11157,24 +11175,6 @@
             "url": "https://news.am/hy/news/1084006",
             "date": "2026-12-28T10:29:00.000Z",
             "image": "https://news.am/storage/media/26/12/28/JaUcCDEwEgAgsqDR.webp"
-          },
-          {
-            "title": "Թրամփը հայտարարել է, որ ԱՄՆ-ը նախապես տեղեկացրել էր Կուբային ծրագրվող հարվածների մասին",
-            "url": "https://news.am/hy/news/1084002",
-            "date": "2026-12-28T10:28:56.000Z",
-            "image": "https://news.am/storage/media/26/12/24/X9C4f4Ru4T5bZfnp.webp"
-          },
-          {
-            "title": "Սլովակիայի վարչապետը հանդիպել է Պուտինին և առաջարկել քննարկել Կուբային ԱՄՆ-ի հասցրած հարվածները",
-            "url": "https://news.am/hy/news/1083996",
-            "date": "2026-12-28T09:57:15.000Z",
-            "image": "https://news.am/storage/media/26/12/28/SnHxxDtDll1us4UY.webp"
-          },
-          {
-            "title": "Ռուսաստանը դատապարտել է Կուբային հասցված ԱՄՆ-ի հարվածները",
-            "url": "https://news.am/hy/news/1083993",
-            "date": "2026-12-28T09:51:48.000Z",
-            "image": "https://news.am/storage/media/26/12/10/mYHb7oqhVeOMFhzb.webp"
           }
         ]
       },
@@ -11315,6 +11315,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Դոլարի ու եվրոյի փոխարժեքները մի փոքր նվազել են",
+            "url": "https://news.am/hy/news/1084024",
+            "date": "2026-12-28T12:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/28/oMvl7jmJEBE4Qsjs.webp"
+          },
+          {
             "title": "Մի քանի երկրների հետ գազ ներմուծելու մասին հարց ենք քննարկում. Խուդաթյան",
             "url": "https://news.am/hy/news/1084012",
             "date": "2026-12-28T10:58:00.000Z",
@@ -11367,12 +11373,6 @@
             "url": "https://news.am/hy/news/1083977",
             "date": "2026-12-28T08:42:00.000Z",
             "image": "https://news.am/storage/media/26/12/28/iar3rpvO8RYuMPIk.webp"
-          },
-          {
-            "title": "Նախագծի ծավալից է կախված, թե քանի տարի կտևի TRIPP-ի շինարարությունը. Խուդաթյանը մանրամասներ հայտնեց",
-            "url": "https://news.am/hy/news/1083955",
-            "date": "2026-12-28T07:36:23.000Z",
-            "image": "https://i.ytimg.com/vi/S4lUb10sjtA/maxresdefault.jpg"
           }
         ]
       },
@@ -11779,10 +11779,34 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "«Мы готовы к боевым действиям»: Президент Кубы сообщил об одном пострадавшем после удара США",
+            "url": "https://news.am/ru/news/1084021",
+            "date": "2026-12-28T11:48:14.000Z",
+            "image": "https://news.am/storage/media/26/12/28/Iw3HIbXb1h86wIfW.webp"
+          },
+          {
+            "title": "Манташян о Худатяне: С тем же успехом можешь сравнить себя с семьями Черчилля или Рузвельта",
+            "url": "https://news.am/ru/news/1084020",
+            "date": "2026-12-28T11:40:00.000Z",
+            "image": "https://news.am/storage/media/26/12/28/TNwP1JowpJSG7pjJ.webp"
+          },
+          {
+            "title": "Давид Аракелян назначен генеральным секретарём Министерства труда и благосостояния Армении",
+            "url": "https://news.am/ru/news/1084018",
+            "date": "2026-12-28T11:29:00.000Z",
+            "image": "https://news.am/storage/media/26/12/28/BiFuX3de02GHaBsn.webp"
+          },
+          {
             "title": "Куба заявила, что не боится войны с США",
             "url": "https://news.am/ru/news/1084016",
             "date": "2026-12-28T11:27:30.000Z",
             "image": "https://news.am/storage/media/26/08/14/qbJs6b88uvUbFT0j.webp"
+          },
+          {
+            "title": "Посольство: 2026 год стал годом укрепления взаимного доверия и новых достижений в отношениях Армении и Ирана",
+            "url": "https://news.am/ru/news/1084015",
+            "date": "2026-12-28T11:17:00.000Z",
+            "image": "https://news.am/storage/media/26/12/28/Bey6HMB8kjQp9cwg.webp"
           },
           {
             "title": "Власти Кубы отреагировали на удары США",
@@ -11813,30 +11837,6 @@
             "url": "https://news.am/ru/news/1083936",
             "date": "2026-12-28T10:30:00.000Z",
             "image": "https://news.am/storage/media/26/11/12/yIZzKxEKp2lw58VR.webp"
-          },
-          {
-            "title": "Худатян: В январе я не получу больше зарплаты - просто раньше часть выплачивалась в виде премии",
-            "url": "https://news.am/ru/news/1084006",
-            "date": "2026-12-28T10:29:00.000Z",
-            "image": "https://news.am/storage/media/26/12/28/JaUcCDEwEgAgsqDR.webp"
-          },
-          {
-            "title": "Трамп заявил, что США заранее уведомили Кубу о готовившихся ударах",
-            "url": "https://news.am/ru/news/1084002",
-            "date": "2026-12-28T10:28:56.000Z",
-            "image": "https://news.am/storage/media/26/12/24/X9C4f4Ru4T5bZfnp.webp"
-          },
-          {
-            "title": "Премьер-министр Словакии приехал к Путину и предложил обсудить удары США по Кубе",
-            "url": "https://news.am/ru/news/1083996",
-            "date": "2026-12-28T09:57:15.000Z",
-            "image": "https://news.am/storage/media/26/12/28/SnHxxDtDll1us4UY.webp"
-          },
-          {
-            "title": "Россия осудила удары США по Кубе",
-            "url": "https://news.am/ru/news/1083993",
-            "date": "2026-12-28T09:51:48.000Z",
-            "image": "https://news.am/storage/media/26/12/10/mYHb7oqhVeOMFhzb.webp"
           }
         ]
       },
@@ -12241,6 +12241,12 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "«Мы готовы к боевым действиям»: Президент Кубы сообщил об одном пострадавшем после удара США",
+            "url": "https://news.am/ru/news/1084021",
+            "date": "2026-12-28T11:48:14.000Z",
+            "image": "https://news.am/storage/media/26/12/28/Iw3HIbXb1h86wIfW.webp"
+          },
+          {
             "title": "У монастыря «Србоц Акопянц» в Армянском квартале Иерусалима еврей плюнул в сторону двух коптских монахов",
             "url": "https://news.am/ru/news/1084008",
             "date": "2026-12-28T10:41:00.000Z",
@@ -12293,12 +12299,6 @@
             "url": "https://news.am/ru/news/1083884",
             "date": "2026-12-27T16:21:00.000Z",
             "image": "https://news.am/storage/media/26/12/27/PRi94cuNdBcowcJD.webp"
-          },
-          {
-            "title": "Взрыв и пожар в Ташире: 6-летних братьев-близнецов и их дедушку с ожогами разной степени доставили в Ереван",
-            "url": "https://news.am/ru/news/1083890",
-            "date": "2026-12-27T15:06:40.000Z",
-            "image": "https://news.am/storage/media/26/12/27/5lP4A8Cdr4gQKdzN.webp"
           }
         ]
       },
