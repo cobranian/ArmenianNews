@@ -63,22 +63,6 @@
     "hash": "79f1fb2db86a",
     "lastCallAt": "2026-12-07T01:30:43.383Z"
   },
-  "https://med.news.am/en/news/43241": {
-    "attempts": 1,
-    "resumes": {
-      "en": "The Conversation reports a surge in raw milk popularity driven by influencers claiming health benefits, but scientific evidence does not support these claims. Raw milk, unpasteurized milk from various animals, can contain dangerous bacteria like Listeria and Salmonella, posing severe risks especially to vulnerable groups. In Australia, its sale for human consumption is prohibited; a 2009 review upheld the pasteurization requirement due to health risks. Research shows pasteurization does not significantly reduce nutritional value, protein quality, or mineral content, and raw milk does not alleviate lactose intolerance or reduce allergy risks."
-    },
-    "url": "https://med.news.am/en/news/43241",
-    "lang": "en",
-    "source": "newsam",
-    "title": "The raw milk trend: does it have any advantages over regular milk?",
-    "image": "https://med.news.am/static/news/b/2024/12/37477.jpg",
-    "rubric": "societe",
-    "date": "2026-11-28T16:36:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "d3817603295b",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
   "https://med.news.am/en/news/43242": {
     "attempts": 1,
     "resumes": {
@@ -95,22 +79,6 @@
     "hash": "96af155149d1",
     "lastCallAt": "2026-11-28T19:29:47.170Z"
   },
-  "https://med.news.am/hy/news/43241": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "The Conversation-ի հոդվածը նշում է, որ վերջին տասը տարում հում կաթի ժողովրդականությունը սոցցանցերում կտրուկ աճել է, սակայն գիտական տվյալները չեն հաստատում դրա առավելությունների մասին պնդումները։ Հում կաթը ոչ պաստերիզացված կաթ է, որտեղ կարող են լինել լիստերիաներ և սալմոնելաներ վտանգավոր բակտերիաներ, որոնք պատճառում են ծանր հիվանդություններ և մահվան դեպքեր։ Ավստրալիայում հում կաթի վաճառքը սննդի համար արգելված է, բացառությամբ որոշ պանիրների և կոսմետիկ նպատակներով վաճառվող կաթի։ Պաստերիզացումը չի վատթարացնում սպիտակուցի որակը և էապես չի ազդում հանքանյութերի պարունակության վրա, իսկ հում կաթը չի նվազեցնում ալերգիայի, ասթմայի կամ լակտոզայի անմարսելիության ռիսկը։"
-    },
-    "url": "https://med.news.am/hy/news/43241",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Հում կաթի մոդան. արդյո՞ք այն առավելություններ ունի սովորական կաթի նկատմամբ",
-    "image": "https://med.news.am/static/news/b/2024/12/37477.jpg",
-    "rubric": "societe",
-    "date": "2026-11-28T16:36:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "c873c673d6a2",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
   "https://med.news.am/hy/news/43242": {
     "attempts": 1,
     "resumes": {
@@ -126,22 +94,6 @@
     "checkedAt": "2026-11-28T19:29:47.170Z",
     "hash": "59dc45f67699",
     "lastCallAt": "2026-11-28T19:29:47.170Z"
-  },
-  "https://med.news.am/ru/news/43241": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Статья The Conversation сообщает о росте популярности сырого молока в интернете за последние десять лет благодаря блогерам. Ученые не подтверждают заявления о его преимуществах перед пастеризованным, тогда как риск заражения листерией и сальмонеллой хорошо изучен. В Австралии продажа сырого молока для еды запрещена с 2009 года, сделаны исключения только для некоторых сыров и косметических целей. Пастеризация не ухудшает качество белка и минералов, а сырое молоко не помогает при непереносимости лактозы и аллергии."
-    },
-    "url": "https://med.news.am/ru/news/43241",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Мода на сырое молоко: есть ли у него преимущества перед обычным?",
-    "image": "https://med.news.am/static/news/b/2024/12/37477.jpg",
-    "rubric": "societe",
-    "date": "2026-11-28T16:36:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "6ba564075544",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
   },
   "https://med.news.am/ru/news/43242": {
     "attempts": 1,
@@ -174,70 +126,6 @@
     "checkedAt": "2026-11-28T15:29:34.349Z",
     "hash": "235a209e1337",
     "lastCallAt": "2026-11-28T15:29:34.349Z"
-  },
-  "https://news.am/hy/news/1077820": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Բանգլադեշի նախկին վարչապետ Շեյխ Հասինայի հայրենի քաղաք Գոպալգանջում բռնություն է ծավալվել դեկտեմբերին սպասվող նրա վերադարձի նախաշեմին։ Նոյեմբերին Հասինան հեռակա կարգով մահապատժի է դատապարտվել 2024 թվականի ապստամբության ժամանակ կատարված մարդկության դեմ հանցագործությունների համար։ Կիրակի օրվա նախատեսված հանրահավաքի նախաշեմին իշխանությունները ուժեղացրել են անվտանգության միջոցառումները և քաղաք ուղարկել հարյուրավոր ուժային կառույցների աշխատակիցների։ Բնակիչները պնդում են, որ վերջին ամիսների սահմանափակումները բարդացրել են առօրյա կյանքը, իսկ հարյուրավոր «Ավամի լիգա» կուսակցության կողմնակիցներ են ձերբակալվել։ Բռնության արդյունքում հրկիզվել են ոստիկանության երկու բաժանմունք, դադարեցրել է բանկային բջջային ծառայությունները և երկաթուղային հաղորդակցությունը Դաքքայի հետ։ Grameen Bank-ը հայտնել է, որ իր ավելի քան 100 մասնաճյուղեր հարձակումների են ենթարկվել։ Ներքին գործերի նախարար Սալահուդին Ահմեդը դեպքերը որակել է դիվերսիոն գործողություններ։"
-    },
-    "url": "https://news.am/hy/news/1077820",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Բանգլադեշի նախկին վարչապետ Շեյխ Հասինայի հայրենի քաղաքում բռնություն է ծավալվել նրա սպասվող վերադարձից առաջ",
-    "image": "https://news.am/storage/media/26/11/28/SyKiKsQsSW140XzZ.webp",
-    "rubric": "politique",
-    "date": "2026-11-28T16:36:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "03fbac239436",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
-  "https://news.am/hy/news/1077821": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Շաբաթ վաղ առավոտից Կրետեի հարավային ափերի մոտ ծովում փրկվել է ավելի քան 1 000 միգրանտի։ Cretalive պարբերականը հաղորդել է, որ կեսգիշերից հետո Գավդոս կղզու մոտ, Կալի Լիմենես նավահանգստի շրջանում և Սֆակիա համայնքի Տրիպիտի լողափում փրկվել է շուրջ 583 օտարերկրյա քաղաքացի։ Frontex-ի անօդաչու թռչող սարքը Կալի Լիմենեսից հարավ չորս նավակ է հայտնաբերել, որոնցից մեկի գործողությունների ընթացքում փրկվել է շուրջ 274 միգրանտի։ Հունաստանի առափնյա պահպանության պարեկային նավը Իերապետրայից հարավ-արևմուտք փրկել է մոտ 46 մարդու։"
-    },
-    "url": "https://news.am/hy/news/1077821",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Կրետեի ափերի մոտ մի քանի ժամում ավելի քան 1 000 միգրանտի են փրկել",
-    "image": "https://news.am/storage/media/26/11/28/lkd9HgspIskXUqIF.webp",
-    "rubric": "societe",
-    "date": "2026-11-28T16:51:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "b3128d9d2f6b",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
-  "https://news.am/hy/news/1077822": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Թուրքիայի նախագահ Ռեջեփ Թայիփ Էրդողանը շաբաթ օրը Ստամբուլի Դոլմաբահչեի նախագահական գրասենյակում փակ հանդիպում է ունեցել Հունաստանի նախագահ Կոնստանտինոս Թասուլասի հետ, որը տևել է մոտ 35 րոպե։ Բանակցություններին մասնակցել են նաև Թուրքիայի արտաքին գործերի նախարար Հաքան Ֆիդանը, Հաղորդակցության վարչության ղեկավար Բուրհանեթին Դուրանը և նախագահի գլխավոր խորհրդական Աքիֆ Չաղաթայ Քըլըչը։ Հանդիպման ավարտից հետո Թասուլասը և նրա պատվիրակությունը հեռացել են գրասենյակից։"
-    },
-    "url": "https://news.am/hy/news/1077822",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Էրդողանը Ստամբուլում փակ բանակցություններ է անցկացրել Հունաստանի նախագահի հետ",
-    "image": "https://news.am/storage/media/26/11/28/ykHABw8W7qwnHRJD.webp",
-    "rubric": "politique",
-    "date": "2026-11-28T17:07:00.000Z",
-    "checkedAt": "2026-11-28T17:29:49.233Z",
-    "hash": "29f2f433d892",
-    "lastCallAt": "2026-11-28T17:29:49.233Z"
-  },
-  "https://news.am/hy/news/1077825": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Իրանի գերագույն առաջնորդի խորհրդական Մոհամմադ Մոհբերը Բաղդադում զգուշացրել է Իրաքին սահմանային անվտանգության հարցերում ԱՄՆ նախագահ Դոնալդ Թրամփի քաղաքականությանը հետևելուց։ Նա ընդգծել է երկու երկրների միջև առանձնահատուկ և անքակտելի կապերը, նշելով, որ Իրանն ամենամռայլ օրերին աջակցել է Իրաքին։ Մոհբերը գրել է X-ում, որ Բաղդադը պետք է զգոնություն ցուցաբերի, որպեսզի սահմանային հարցերը չդառնան իսլամի թշնամիների գործիք և Թրամփի քաղաքականության իրականացման միջոց։"
-    },
-    "url": "https://news.am/hy/news/1077825",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Իրանի գերագույն առաջնորդի խորհրդականը Իրաքին զգուշացրել է սահմանային հարցերում Թրամփի քաղաքականությանը հետևելուց",
-    "image": "https://news.am/storage/media/26/11/28/zoihbOZ5BZFG06wH.webp",
-    "rubric": "politique",
-    "date": "2026-11-28T17:22:00.000Z",
-    "checkedAt": "2026-11-28T17:29:49.233Z",
-    "hash": "3b659231bc3a",
-    "lastCallAt": "2026-11-28T17:29:49.233Z"
   },
   "https://news.am/hy/news/1077826": {
     "attempts": 1,
@@ -453,68 +341,6 @@
     "hash": "45f3103b36c5",
     "lastCallAt": "2026-11-28T15:29:34.349Z"
   },
-  "https://news.am/ru/news/1077820": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://news.am/ru/news/1077820",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Родной город экс-премьера Бангладеш Шейх Хасины охвачен насилием перед её ожидаемым возвращением",
-    "image": "https://news.am/storage/media/26/11/28/SyKiKsQsSW140XzZ.webp",
-    "rubric": "politique",
-    "date": "2026-11-28T16:36:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "7dd6c40a3513",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
-  "https://news.am/ru/news/1077821": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "У южного побережья острова Крит с раннего утра в субботу греческая береговая охрана и Frontex спасли более 1000 мигрантов за несколько часов. По данным Cretalive, после полуночи около 583 человек обнаружили у острова Гавдос, в порту Кали-Лименес и на пляже Трипити в муниципалитете Сфакия. Позже дрон Frontex зафиксировал четыре лодки к югу от Кали-Лименес, где спасли около 274 человек, а патрульный катер под Иерапетрой — еще 46. Греция входит в число пяти стран ЕС, планирующих создать в Руанде центр возвращения мигрантов, которым отказали в убежище."
-    },
-    "url": "https://news.am/ru/news/1077821",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "У берегов Крита спасли более 1000 мигрантов за несколько часов",
-    "image": "https://news.am/storage/media/26/11/28/lkd9HgspIskXUqIF.webp",
-    "rubric": "societe",
-    "date": "2026-11-28T16:51:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "57fa1c556880",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
-  "https://news.am/ru/news/1077822": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Президент Турции Реджеп Тайип Эрдоган провёл закрытые переговоры с президентом Греции Константиносом Тасуласом в Стамбуле в субботу. Встреча состоялась в президентском офисе Долмабахче и длилась около 35 минут. Участвовали министр иностранных дел Хакан Фидан, глава управления по коммуникациям Бурханеттин Дуран и советник Акиф Чагатай Кылыч. После окончания Тасулас с делегацией покинули офис."
-    },
-    "url": "https://news.am/ru/news/1077822",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Эрдоган провёл закрытые переговоры с президентом Греции в Стамбуле",
-    "image": "https://news.am/storage/media/26/11/28/ykHABw8W7qwnHRJD.webp",
-    "rubric": "politique",
-    "date": "2026-11-28T17:07:00.000Z",
-    "checkedAt": "2026-11-28T17:29:49.233Z",
-    "hash": "3e4713c849fc",
-    "lastCallAt": "2026-11-28T17:29:49.233Z"
-  },
-  "https://news.am/ru/news/1077825": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Советник верховного лидера Ирана Мохаммад Мохбер в соцсети X предостерег Ирак от следования политике президента США Дональда Трампа в вопросах граничной безопасности. Мохбер подчеркнул особые и нерушимые отношения между странами, напомнив об поддержке Ирана в трудные периоды. Он призвал Багдад проявлять бдительность, чтобы не стать инструментом в руках «врагов ислама» и орудием политики Трампа."
-    },
-    "url": "https://news.am/ru/news/1077825",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Советник верховного лидера Ирана предостерёг Ирак от следования политике Трампа в вопросах границы",
-    "image": "https://news.am/storage/media/26/11/28/zoihbOZ5BZFG06wH.webp",
-    "rubric": "politique",
-    "date": "2026-11-28T17:22:00.000Z",
-    "checkedAt": "2026-11-28T17:29:49.233Z",
-    "hash": "7a539edd299c",
-    "lastCallAt": "2026-11-28T17:29:49.233Z"
-  },
   "https://news.am/ru/news/1077826": {
     "attempts": 1,
     "resumes": {
@@ -719,86 +545,6 @@
     "hash": "0919dca96eba",
     "lastCallAt": "2026-11-28T21:29:36.383Z"
   },
-  "https://soyarmenio.com/pashinyan-estreno-pelicula-monte-melkonian/": {
-    "attempts": 1,
-    "resumes": {
-      "es": "El primer ministro Nikol Pashinyan criticó una actuación con fusiles de asalto en el balcón del cine Moscow de Ereván durante el estreno de la película \"Monte\" el 25 de noviembre, natalicio de Monte Melkonian. Pashinyan calificó el acto de absurdo, cuestionó quién lo autorizó y lo comparó con bailar junto a Nairi Hunanyan, autor del ataque al Parlamento de 1999. La cadena Cinema Moscow negó participación en la presentación, aclarando que solo alquiló el local a la productora Genetik Production, aunque prometió mayor diligencia tras las declaraciones oficiales. La diputada opositora Kristinne Vardanyan y el cineasta Mher Mkrtchyan criticaron la reacción gubernamental, denunciando censura y restricción a la libertad creativa."
-    },
-    "url": "https://soyarmenio.com/pashinyan-estreno-pelicula-monte-melkonian/",
-    "lang": "es",
-    "source": "soyarmenio",
-    "title": "Pashinyan critica actuación con fusiles en estreno de película sobre Monte Melkonian en Ereván",
-    "image": "https://soyarmenio.com/wp-content/uploads/2026/11/pashinyan-Monte-Melkonian-768x512.jpg",
-    "rubric": "politique",
-    "date": "2026-11-28T17:00:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "d3876428c458",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
-  "https://soyarmenio.com/pashinyan-seleccion-nueva-unidad-nuclear-2027/": {
-    "attempts": 1,
-    "resumes": {
-      "es": "El primer ministro Nikol Pashinyan anunció que Armenia espera tomar una decisión definitiva en 2027 para seleccionar una nueva unidad nuclear, tras presidir una sesión del Consejo de Seguridad de la Energía Atómica. La extensión de la vida útil de la segunda unidad de la central actual hasta 2036 ha completado cerca del 60 % de las obras previstas con una inversión de 160 millones de drams. Pashinyan calificó el proyecto como urgente y prioritario para garantizar la seguridad energética nacional tras el desmantelamiento de la planta actual. En la reunión participaron miembros del Gobierno y especialistas nucleares de Rusia, EE. UU., Francia, República Checa y Finlandia."
-    },
-    "url": "https://soyarmenio.com/pashinyan-seleccion-nueva-unidad-nuclear-2027/",
-    "lang": "es",
-    "source": "soyarmenio",
-    "title": "Pashinyan prevé definir en 2027 una nueva unidad nuclear y extiende hasta 2036 la vida útil de la actual en Armenia",
-    "image": "https://soyarmenio.com/wp-content/uploads/2024/09/central-nuclear.jpeg",
-    "rubric": "armenie",
-    "date": "2026-11-28T17:30:00.000Z",
-    "checkedAt": "2026-11-28T18:29:48.851Z",
-    "hash": "00be893fd380",
-    "lastCallAt": "2026-11-28T18:29:48.851Z"
-  },
-  "https://sport.news.am/arm/news/170542/": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Անգլիայի Պրեմիեր լիգայի 12-րդ տուրում «Մանչեսթեր Յունայթեդը» «Օլդ Տրաֆորդում» ընդունեց «Բրենթֆորդին» և պարտվեց 0:4 հաշվով։ Հյուրերի համար դուբլի հեղինակ դարձավ Կալում Ուիլսոնը (19, 32), իսկ գոլեր գրանցեցին նաև Քրիստոֆեր Այերը (82) և Քեւին Շադեն (90+1)։ «Բրենթֆորդը» 20 միավորով 5-րդ է, իսկ «Մանչեսթեր Յունայթեդը» 8 միավորով նախավերջին տեղում է։"
-    },
-    "url": "https://sport.news.am/arm/news/170542/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "«Մանչեսթեր Յունայթեդն» «Օլդ Տրաֆորդում» պարտվեց խոշոր հաշվով (տեսանյութ)",
-    "image": "https://sport.news.am/static/news/s/2026/11/170542.jpg",
-    "rubric": "sports",
-    "date": "2026-11-28T16:53:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "544da068b97b",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
-  "https://sport.news.am/arm/news/170543/": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Գերմանիայի Բունդեսլիգայի 11-րդ տուրում Մյունխենի «Բավարիան» հյուրընկալվեց «Համբուրգին» և խաղը ավարտվեց 0:0 հաշվով։ Վենսան Կոմպանիի գլխավորած թիմը երկրորդ անընդմեջ հանդիպումն ավարտեց ոչ ոքի և 23 միավորով երկրորդն է, իսկ «Համբուրգը» 13-րդն է՝ 13 միավոր։ Չեմպիոնների լիգայի նախորդ խաղում էլ «Բավարիան» պարտություն էր կրել ֆրանսիական «Լիլից» 1:2 հաշվով։"
-    },
-    "url": "https://sport.news.am/arm/news/170543/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "«Բավարիան» դարձյալ չհաղթեց",
-    "image": "https://sport.news.am/static/news/s/2026/11/170543.jpg",
-    "rubric": "sports",
-    "date": "2026-11-28T17:05:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "120fc98b8501",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
-  "https://sport.news.am/arm/news/170544/": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Բահրեյնում, 28 նոյեմբերին, պարածանրամարտի աշխարհի առաջնության ժամանակ Հայաստանի հավաքականը նվաճեց երկու ոսկե մեդալ։ Գավառի Աննա Խաչատրյանը (մարզիչ Ժոռա Հովհաննիսյան) մինչև 55 կգ քաշային կարգում բարձրացնելով 39 կգ՝ դարձավ աշխարհի պատանիների չեմպիոն։ Գյումրեցի Խորեն Ծատուրյանը (մարզիչ Քրիստինե Պետրոսյան) մինչև 65 կգ կարգում կատարեց երեք հաջող փորձեր՝ 145, 148 և 149 կգ, և նվաճեց երիտասարդների աշխարհի չեմպիոնի տիտղոսը։"
-    },
-    "url": "https://sport.news.am/arm/news/170544/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Պարածանրամարտի ԱԱ․ Հայաստանը նվաճեց 2 ոսկե մեդալ",
-    "image": "https://sport.news.am/static/news/s/2026/11/170544.jpg",
-    "rubric": "sports",
-    "date": "2026-11-28T17:23:00.000Z",
-    "checkedAt": "2026-11-28T17:29:49.233Z",
-    "hash": "f2972b3da482",
-    "lastCallAt": "2026-11-28T17:29:49.233Z"
-  },
   "https://sport.news.am/arm/news/170545/": {
     "attempts": 1,
     "resumes": {},
@@ -925,22 +671,6 @@
     "hash": "72e763431dd4",
     "lastCallAt": "2026-11-28T22:29:40.855Z"
   },
-  "https://sport.news.am/eng/news/170544/": {
-    "attempts": 1,
-    "resumes": {
-      "en": "At the World Para Powerlifting Championships in Bahrain, Armenia won two gold medals. Anna Khachatryan debuted internationally, lifting 39 kg to win the junior world title in the under-55 kg category. Khoren Tsaturyan from Gyumri became youth world champion in the under-65 kg category with successful lifts of 145, 148, and 149 kg. Artur Babayan and Rafael Hamazaspyan each earned silver medals in their respective divisions."
-    },
-    "url": "https://sport.news.am/eng/news/170544/",
-    "lang": "en",
-    "source": "newsam",
-    "title": "Para-weightlifting World Championships: Armenia wins 2 gold medals",
-    "image": "https://sport.news.am/static/news/s/2026/11/170544.jpg",
-    "rubric": "sports",
-    "date": "2026-11-28T17:23:00.000Z",
-    "checkedAt": "2026-11-28T19:29:47.170Z",
-    "hash": "17a674612d59",
-    "lastCallAt": "2026-11-28T19:29:47.170Z"
-  },
   "https://sport.news.am/eng/news/170545/": {
     "attempts": 1,
     "resumes": {
@@ -988,38 +718,6 @@
     "checkedAt": "2026-11-28T22:29:40.855Z",
     "hash": "96a2c426e287",
     "lastCallAt": "2026-11-28T22:29:40.855Z"
-  },
-  "https://sport.news.am/rus/news/170542/": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "В 12-м туре английской Премьер-лиги «Манчестер Юнайтед» проиграл «Брентфорду» на стадионе «Олд Траффорд» со счётом 0:4. За гостей забили Каллум Уилсон (19-я, 32-я минуты), Кристоффер Аер (82-я) и Кевин Шаде (90+1). После поражения «Манчестер Юнайтед» с 8 очками занимает предпоследнее место, а «Брентфорд» с 20 очками — пятое."
-    },
-    "url": "https://sport.news.am/rus/news/170542/",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "«Манчестер Юнайтед» крупно проиграл на «Олд Траффорд» (видео)",
-    "image": "https://sport.news.am/static/news/s/2026/11/170542.jpg",
-    "rubric": "sports",
-    "date": "2026-11-28T16:53:00.000Z",
-    "checkedAt": "2026-11-28T17:06:09.759Z",
-    "hash": "30845fe421f6",
-    "lastCallAt": "2026-11-28T17:06:09.759Z"
-  },
-  "https://sport.news.am/rus/news/170543/": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "В 11-м туре немецкой Бундеслиги мюнхенская «Бавария» на выезде сыграла вничью с «Гамбургом» — 0:0. Матч прошел 28 ноября. У «Баварии» 23 очка, команда занимает второе место в турнирной таблице. «Гамбург» имеет 13 очков и находится на 13-й строчке."
-    },
-    "url": "https://sport.news.am/rus/news/170543/",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "«Бавария» снова потеряла очки",
-    "image": "https://sport.news.am/static/news/s/2026/11/170543.jpg",
-    "rubric": "sports",
-    "date": "2026-11-28T17:05:00.000Z",
-    "checkedAt": "2026-11-28T17:29:49.233Z",
-    "hash": "6c9b17b42257",
-    "lastCallAt": "2026-11-28T17:29:49.233Z"
   },
   "https://sport.news.am/rus/news/170545/": {
     "attempts": 1,
@@ -1148,40 +846,6 @@
     "checkedAt": "2026-11-28T22:29:40.855Z",
     "hash": "6ff5516ed5c5",
     "lastCallAt": "2026-11-28T22:29:40.855Z"
-  },
-  "https://style.news.am/arm/news/117359/": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Դեկտեմբերի 23-ին ժամը 19:00-ին Ալեքսանդր Սպենդիարյանի անվան օպերայի և բալետի ազգային ակադեմիական թատրոնում կկայանա Հովհ. Չեքիջյանի անվան Հայաստանի ազգային ակադեմիական երգչախմբի համերգը։ Այն նվիրված է պրոֆեսոր Հովհաննես Չեքիջյանի 98-ամյակին, ով պետական մրցանակների դափնեկիր, ԽՍՀՄ Ժողովրդական արտիստ և Հայաստանի ազգային հերոս է։ Բեմում հանդես կգան երգչախումբը և թատրոնի նվագախումբը Չեքիջյանի ղեկավարությամբ։ Մենակատարներ են տենոր Լիպարիտ Ավետիսյան, սոպրանո Արծվիկ Դեմուրչյան և Սոֆյա Սայադյան, մեցցո-սոպրանո Քրիստինե Սահակյան, բաս Ռոլանդ Սոֆոյան և բարիտոն Գրիգոր Աբրահամյան։"
-    },
-    "url": "https://style.news.am/arm/news/117359/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Հովհ. Չեքիջյանի անվան Հայաստանի ազգային ակադեմիական երգչախումբը ելույթ կունենա Ա. Սպենդիարյանի անվան օպերայի և բալետի ազգային ակադեմիական թատրոնում",
-    "image": "https://style.news.am/static/news/s/2026/11/117359.jpg",
-    "rubric": "culture",
-    "date": "2026-11-28T17:07:00.000Z",
-    "checkedAt": "2026-11-28T17:29:49.233Z",
-    "hash": "5d35191459a4",
-    "lastCallAt": "2026-11-28T17:29:49.233Z"
-  },
-  "https://www.armenews.com/consommons-armenien-les-produits-armeniens-devraient-etre-particulierement-presents-sur-les-tables-des-fetes-en-armenie-et-dans-la-diaspora-affirme-arayik-harutyunyan/": {
-    "attempts": 1,
-    "resumes": {
-      "fr": "Le député Arayik Harutyunyan, du groupe « Contrat civil » à l'Assemblée nationale d'Arménie, a appelé sur les réseaux sociaux à consommer des produits arméniens pour les fêtes. Il cite les fruits, légumes, viandes et boissons alcoolisées comme le vin, la vodka et le cognac. Selon lui, ce geste atténuerait les restrictions économiques et soutiendrait les entreprises locales. Une économie forte renforcerait l'indépendance et la souveraineté du pays.",
-      "de": "Der Abgeordnete Arayik Harutyunyan von der Fraktion „Zivilvertrag“ in der Nationalversammlung Armeniens rief in sozialen Medien dazu auf, armenische Produkte auf den Festtafeln zu bevorzugen. Er nannte Obst, Gemüse, Fleisch und alkoholische Getränke wie Wein, Wodka und Cognac. Dies würde die wirtschaftlichen Beschränkungen abmildern und heimische Unternehmen stärken. Eine starke Wirtschaft festige Unabhängigkeit und Souveränität.",
-      "it": "Il deputato Arayik Harutyunyan, del gruppo «Contratto civile» all'Assemblea nazionale d'Armenia, ha esortato sui social a consumare prodotti armeni durante le festività. Ha elencato frutta, verdura, carne e bevande alcoliche come vino, vodka e cognac. Secondo lui, tale comportamento attenuerebbe le restrizioni economiche e sosterrebbe le imprese locali. Un'economia forte rafforzerebbe indipendenza e sovranità."
-    },
-    "url": "https://www.armenews.com/consommons-armenien-les-produits-armeniens-devraient-etre-particulierement-presents-sur-les-tables-des-fetes-en-armenie-et-dans-la-diaspora-affirme-arayik-harutyunyan/",
-    "lang": "fr",
-    "source": "armenews",
-    "title": "« Consommons arménien ! » : Les produits arméniens devraient être particulièrement présents sur les tables des fêtes, en Arménie et dans la diaspora affirme Arayik Harutyunyan",
-    "image": "https://www.armenews.com/wp-content/uploads/2026/11/9903.jpeg",
-    "rubric": "economie",
-    "date": "2026-11-28T17:18:31.000Z",
-    "checkedAt": "2026-11-28T17:29:49.233Z",
-    "hash": "d7f204abdbf2",
-    "lastCallAt": "2026-11-28T17:29:49.233Z"
   },
   "https://www.armenews.com/journee-detude-de-lorganisation-terre-et-culture-a-paris-le-29-novembre/": {
     "attempts": 1,
