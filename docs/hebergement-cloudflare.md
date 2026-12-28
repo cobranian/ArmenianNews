@@ -146,6 +146,11 @@ jours annoncés. Google et Cloudflare valident la signature des deux domaines
 (`"AD":true`), les deux sites répondent. La phase A est terminée ; la suite
 est la phase B, à la bascule vers le VPS.
 
+Le même jour, armenieinfo.ch a été renouvelé pour cinq ans chez Infomaniak :
+il expire le 10 juillet 2036, le même mois qu'armenianews.org. Le
+renouvellement se fait dans le Manager (fiche du domaine → Gérer → Renouveler)
+et ne touche ni aux serveurs de noms ni à DNSSEC.
+
 Deux contrôles qui épargnent une relecture à l'œil. Après l'import,
 interroger un serveur Cloudflare sur chaque nom du relevé avant que la zone
 serve :
