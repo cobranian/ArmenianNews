@@ -910,12 +910,6 @@
     "de": "Armenischer Premierminister versichert Berücksichtigung der Sensibilitäten Armeniens und des Iran beim TRIPP-Projekt",
     "it": "Il Primo ministro armeno assicura che le sensibilità di Armenia e Iran saranno tenute in considerazione nel progetto TRIPP"
   },
-  "https://armenieinfo.tv/le-premier-ministre-armenien-et-le-president-russe-discuteront-de-la-base-militaire-russe-en-armenie/": {
-    "src": "Le Premier ministre arménien et le président russe discuteront de la base militaire russe en Arménie",
-    "n": 1,
-    "de": "Armenischer Premierminister und russischer Präsident beraten über russischen Militärstützpunkt in Armenien",
-    "it": "Il Primo ministro armeno e il presidente russo discuteranno della base militare russa in Armenia"
-  },
   "https://armenieinfo.tv/le-premier-ministre-armenien-nikol-pachinian-arrive-en-jordanie-pour-un-sommet-mondial-sur-le-droit-humanitaire/": {
     "src": "Le Premier ministre arménien Nikol Pachinian arrive en Jordanie pour un sommet mondial sur le droit humanitaire",
     "n": 1,
@@ -1732,6 +1726,12 @@
     "de": "Gabrielyan: EU und EWR müssen von den Bürgern entschieden werden, ohne Eile",
     "it": "Gabrielyan: l'UE e l'UEEA devono essere decise dai cittadini, senza fretta"
   },
+  "https://armenieinfo.tv/mer-oughin-36853/": {
+    "src": "Selon le journaliste Bagrat Estoukian, Ankara reste guidée par les intérêts de Bakou envers l’Arménie",
+    "n": 1,
+    "de": "Laut dem Journalisten Bagrat Estoukian bleibt Ankara bei Armenien von den Interessen Bakus geleitet",
+    "it": "Secondo il giornalista Bagrat Estoukian, Ankara rimane guidata dagli interessi di Baku verso l'Armenia"
+  },
   "https://armenieinfo.tv/militaire-deplace-dartsakh-prive-de-renouvellement-de-contrat-a-cause-de-labsence-de-citoyennete-armenienne-de-sa-famille/": {
     "src": "Militaire déplacé d’Artsakh privé de renouvellement de contrat à cause de l’absence de citoyenneté arménienne de sa famille",
     "n": 1,
@@ -2210,12 +2210,6 @@
     "n": 1,
     "de": "Konsulardienste sollen umgehend modernisiert werden und Anträge auf Pässe sowie Personalausweise annehmen, so die Behörden",
     "it": "I servizi consolari saranno aggiornati tempestivamente e accetteranno le richieste di passaporti e carte d'identità, affermano le autorità"
-  },
-  "https://armenpress.am/en/article/1266890": {
-    "src": "Harutyun Khachatryan re-elected UFPA president",
-    "n": 1,
-    "de": "Harutyun Khachatryan als UFPA-Präsident wiedergewählt",
-    "it": "Harutyun Khachatryan rieletto presidente dell'UFPA"
   },
   "https://armenpress.am/en/article/1266894": {
     "src": "Armenia expects clarity on new nuclear power unit selection in 2027",
@@ -8450,6 +8444,18 @@
     "de": "Kuba verurteilt US-Angriff in Havanna und fordert Respekt für die Souveränität",
     "it": "Cuba condanna l'attacco statunitense all'Avana, chiede rispetto per la sovranità"
   },
+  "https://armenpress.am/en/article/1269432": {
+    "src": "No initiative to revise gas tariffs currently, PSRC chairman says",
+    "n": 1,
+    "de": "Derzeit keine Initiative zur Überarbeitung der Gaspreise, so der Vorsitzende der PSRC",
+    "it": "Al momento nessuna iniziativa per rivedere le tariffe del gas, afferma il presidente del PSRC"
+  },
+  "https://armenpress.am/en/article/1269433": {
+    "src": "Russia condemns US 'unprovoked aggression' against Cuba",
+    "n": 1,
+    "de": "Russland verurteilt die von den USA begangene „unprovozierte Aggression“ gegen Kuba",
+    "it": "La Russia condanna l'«aggressione non provocata» degli Stati Uniti contro Cuba"
+  },
   "https://armenpress.am/fr/article/1200174": {
     "src": "Les autorités vérifient les informations relatives à l'attaque contre la base de données du Bureau du Premier ministre arménien",
     "n": 1,
@@ -9630,6 +9636,24 @@
     "de": "Das Galakonzert des Festivals-Wettbewerbs „Varchafest 2026“ fand statt",
     "it": "Il concerto di gala del festival-concorso « Varchafest 2026 » si è tenuto"
   },
+  "https://armenpress.am/fr/article/1269414": {
+    "src": "Les États-Unis ont lancé \"une frappe de précision contre Cuba\", annonce Donald Trump",
+    "n": 1,
+    "de": "Die USA haben einen „präzisen Schlag gegen Kuba“ geführt, kündigt Donald Trump an",
+    "it": "Gli Stati Uniti hanno lanciato «un attacco di precisione contro Cuba», annuncia Donald Trump"
+  },
+  "https://armenpress.am/fr/article/1269429": {
+    "src": "Cette agression constitue une violation du droit international : déclaration du ministère cubain des Communications",
+    "n": 1,
+    "de": "Diese Aggression stellt eine Verletzung des Völkerrechts dar: Erklärung des kubanischen Kommunikationsministeriums",
+    "it": "Questa aggressione costituisce una violazione del diritto internazionale: dichiarazione del ministero cubano delle Comunicazioni"
+  },
+  "https://armenpress.am/fr/article/1269430": {
+    "src": "Le lancement des travaux de construction dans le cadre du projet TRIPP est prévu pour 2027, selon Khudatyan",
+    "n": 1,
+    "de": "Der Baubeginn im Rahmen des TRIPP-Projekts ist für 2027 geplant, so Khudatyan",
+    "it": "L'avvio dei lavori di costruzione nell'ambito del progetto TRIPP è previsto per il 2027, secondo Khudatyan"
+  },
   "https://artzakank-echo.ch/2014/03/15/larmenien-occidental-un-inestimable-heritage-en-peril/": {
     "src": "L’ARMÉNIEN OCCIDENTAL: UN INESTIMABLE HÉRITAGE EN PÉRIL",
     "n": 1,
@@ -10097,6 +10121,12 @@
     "n": 1,
     "de": "« Ein Knüppel gegen die Medien »: In Armenien nimmt die Pressefreiheit ab",
     "it": "« Un manganello contro i media »: in Armenia, la libertà di stampa arretra"
+  },
+  "https://civilnet.am/fr/news/1016259": {
+    "src": "La ministre de la Justice ouverte à ce que la déchéance de nationalité soit limitée aux binationaux",
+    "n": 1,
+    "de": "Justizministerin offen dafür, den Entzug der Staatsbürgerschaft auf Doppelstaatsbürger zu beschränken",
+    "it": "La ministra della Giustizia è aperta a che la decadenza della cittadinanza sia limitata ai binazionali"
   },
   "https://civilnet.am/fr/news/380003": {
     "src": "Guerre du Haut-Karabakh: l&#039;Azerbaïdjan attaque Berdzor, le point de contact Arménie-Artsakh",
