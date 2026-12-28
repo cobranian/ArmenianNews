@@ -11,6 +11,8 @@
 //
 // Module plat, sans React ni DOM : `store` (localStorage par défaut) se
 // remplace dans test/music-now.test.mjs.
+import { debrouiller } from './brouillage.js'
+
 export const KEY = 'music-now'
 export const FRESH_MS = 30 * 60 * 1000 // au-delà, on ne reprend pas tout seul
 
@@ -130,7 +132,8 @@ export function readReprise(search) {
 // La file à reprendre, depuis le fichier de l'artiste du catalogue : la
 // chanson demandée, les 5 d'avant (pour « précédente ») et les suivantes,
 // 50 en tout, au format de la page Musique.
-export function queueFrom(artist, rep) {
+export function queueFrom(fichier, rep) {
+  const artist = debrouiller(fichier) // fichier scellé par la Musique : rendu en clair, entrées cachées retirées
   if (!artist || !Array.isArray(artist.songs)) return null
   // par son identifiant d'abord, le rang en secours
   const byId = rep.id ? artist.songs.findIndex((s) => s.id === rep.id) : -1

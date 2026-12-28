@@ -130,3 +130,16 @@ test('reprise : identifiant stable et service choisi voyagent, le rang ne sert q
   assert.equal(readReprise('?reprise=x/1&s=evil&id=<x>').service, '')
   assert.equal(readReprise('?reprise=x/1&s=evil&id=<x>').id, '')
 })
+
+// Fichier d'artiste scellé par la Musique (identifiants codés, entrées cachées) : la barre lit les deux formes.
+test('reprise : un fichier d artiste scellé donne la même file que le fichier en clair', () => {
+  const clair = { slug: 'a', name: 'A', cover: 'https://i.ytimg.com/vi/dQw4w9WgXcQ/mqdefault.jpg', songs: [
+    { t: 'Ov sirun', id: 'yt:dQw4w9WgXcQ', c: 'yt', l: { youtube: 'dQw4w9WgXcQ', deezer: '3135556' } },
+    { t: 'Dle yaman', id: 'sp:4uLU6hMCjMI75M1A2tKUQC', c: '', l: { spotify: '4uLU6hMCjMI75M1A2tKUQC', soundcloud: 'sirusho/pregomesh' } }] }
+  const scelle = JSON.parse('{"~b":"cle-essai","v":["5mjujl","18f7cgd"],"d":{"slug":"a","name":"A","cover":"~HO-4Nv6tyRrZarckpaZ8wMfEGf-7X0ZZ3yj6eR70hRRsJvj-BGcbK6Gok9DVNBCk","songs":[{"t":"Ov sirun","id":"~De_2Itzg0kKJE6kIr5o","c":"yt","l":{"youtube":"~EMq7cvqusVLoJ58","deezer":"~R6r_c7ii0A"}},{"t":"Dle yaman","id":"~B-v2cvjbswPYCY06gYIs2-maNeK5fTxszQ","c":"","l":{"spotify":"~QO6AE7v_q3baCYdn-YYqr5bfP4WcdQ","soundcloud":"~B_K-M_7_iRrANqs3o6Z-ncw"}},{"t":"Faux titre","id":"~De_2Itzg0kKJE6kIr5plmpU","c":"yt","l":{"youtube":"~EMq7cvqusVLoJ58","deezer":"~R6r_c7ii0A"}},{"t":"Vidéo témoin","id":"~De_2EsjaqXz-dP5g_Po","c":"","l":{"youtube":"~IN6BCcTZ1gWAdP8"}}]}}')
+  const rep = { slug: 'a', k: 0, pos: 12, id: 'yt:dQw4w9WgXcQ', service: '' }
+  const q = queueFrom(scelle, rep)
+  assert.deepEqual(q, queueFrom(clair, rep))
+  assert.equal(q.songs.length, 2)
+  assert.equal(q.songs[0].links.youtube, 'dQw4w9WgXcQ')
+})
