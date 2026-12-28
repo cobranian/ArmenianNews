@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-28",
+  "lang": "it",
+  "generatedAt": "2026-12-28T03:06:31.613Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Le panorama informativo armeno odierno si concentra su temi politici, diplomatici e sociali, con particolare attenzione alle dinamiche interne e alle relazioni internazionali.",
+  "topics": [
+    {
+      "title": "Le scuse del presidente bielorusso agli armeni",
+      "text": "Il presidente della Bielorussia ha presentato scuse al popolo armeno in occasione del Consiglio economico eurasiatico. L'evento ha destato attenzione sui media armeni come segnale di distensione nelle relazioni regionali.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-bielorusse-presente-ses-excuses-aux-armeniens-lors-du-conseil-economique-eurasiatique/",
+          "title": "Le président biélorusse présente ses excuses aux Arméniens lors du Conseil économique eurasiatique"
+        }
+      ]
+    },
+    {
+      "title": "Le condizioni di salute di Kotcharian e la richiesta di processo equo",
+      "text": "Secondo Barseghian, Kotcharian necessita di cure mediche appropriate e deve essere processato in un quadro di equità giudiziaria. La vicenda rimane al centro del dibattito politico interno.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36796/",
+          "title": "Barseghian : Kotcharian doit être soigné et répondre de ses actes dans un procès équitable"
+        }
+      ]
+    },
+    {
+      "title": "La posizione di Vilen Gabriélian sul ritorno dei prigionieri",
+      "text": "Vilen Gabriélian ha affermato che il ritorno dei prigionieri deve essere trattato come questione a parte rispetto al processo di pace complessivo. La separazione dei due aspetti è vista come necessaria per una soluzione concreta.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36791/",
+          "title": "Vilen Gabriélian : le retour des prisonniers doit être traité séparément du processus de paix"
+        }
+      ]
+    },
+    {
+      "title": "L'appello di Mgr Gevorg Saroyan per il rinnovamento della Chiesa",
+      "text": "Mgr Gevorg Saroyan ha chiamato a una riforma dell'Armenian Church, criticando la direzione attuale. L'iniziativa mira a rinnovare le strutture religiose e amministrative.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36786/",
+          "title": "Mgr Gevorg Saroyan appelle à réformer l’Église arménienne et critique sa direction actuelle"
+        }
+      ]
+    },
+    {
+      "title": "Relazioni Armenia-Francia ai massimi livelli",
+      "text": "Pachinian ha dichiarato che le relazioni tra Armenia e Francia hanno raggiunto un livello senza precedenti sotto la presidenza di Macron. Il rafforzamento dei legami bilaterali è un punto focale della politica estera armena.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-relations-entre-larmenie-et-la-france-atteignent-un-niveau-sans-precedent-sous-la-presidence-de-macron-selon-pachinian/",
+          "title": "Les relations entre l’Arménie et la France atteignent un niveau sans précédent sous la présidence de Macron, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "L'apertura della frontiera con la Turchia",
+      "text": "Yuri Movsesyan ha suggerito che il confine con la Turchia potrebbe aprirsi senza la necessità di un trattato di pace con Bakou. La proposta apre scenari nuovi nelle relazioni regionali.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36813/",
+          "title": "Yuri Movsesyan : la frontière avec la Turquie pourrait s’ouvrir sans traité de paix avec Bakou"
+        }
+      ]
+    },
+    {
+      "title": "La trasformazione delle classi in lingue straniere ad Erevan",
+      "text": "Il sindaco di Erevan ha annunciato che le classi in lingue straniere saranno trasformate in classi di adattamento. La misura mira a rispondere alle esigenze educative attuali della città.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/erevan-les-classes-en-langues-etrangeres-seront-transformees-en-classes-dadaptation-annonce-le-maire/",
+          "title": "Erevan : les classes en langues étrangères seront transformées en classes d’adaptation, annonce le maire"
+        }
+      ]
+    }
+  ]
+}

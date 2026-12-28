@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-28",
+  "lang": "de",
+  "generatedAt": "2026-12-28T03:06:31.613Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Die armenische Nachrichtenlage am Tag ist geprägt von politischen Entwicklungen und gesellschaftlichen Veränderungen.",
+  "topics": [
+    {
+      "title": "Belarusischer Präsident entschuldigt sich bei Armeniern",
+      "text": "Der Präsident von Belarus hat sich während des Eurasischen Wirtschaftsgipfels bei den Armeniern entschuldigt. Dies geschah im Kontext der bilateralen Beziehungen, die aktuell im Fokus stehen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-president-bielorusse-presente-ses-excuses-aux-armeniens-lors-du-conseil-economique-eurasiatique/",
+          "title": "Le président biélorusse présente ses excuses aux Arméniens lors du Conseil économique eurasiatique"
+        }
+      ]
+    },
+    {
+      "title": "Forderung nach fairem Prozess für Kotscharian",
+      "text": "Medienvertreter Barseghian fordert, dass Kotscharian medizinisch versorgt und in einem fairen Prozess vor Gericht gestellt werden muss. Dies sei notwendig, um Rechtsstaatlichkeit zu gewährleisten.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36796/",
+          "title": "Barseghian : Kotcharian doit être soigné et répondre de ses actes dans un procès équitable"
+        }
+      ]
+    },
+    {
+      "title": "Rückkehr von Gefangenen getrennt von Friedensprozess",
+      "text": "Politiker Vilen Gabriélian betont, dass die Rückführung von Gefangenen eigenständig vom laufenden Friedensprozess behandelt werden muss. Eine Verknüpfung beider Themen sei aus seiner Sicht nicht ratsam.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36791/",
+          "title": "Vilen Gabriélian : le retour des prisonniers doit être traité séparément du processus de paix"
+        }
+      ]
+    },
+    {
+      "title": "Appell zur Reform der armenischen Kirche",
+      "text": "Mgr Gevorg Saroyan hat eine Reform der armenischen Kirche gefordert und kritisiert die aktuelle Führung. Er sieht notwendige Veränderungen, um den Anforderungen der Zeit gerecht zu werden.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36786/",
+          "title": "Mgr Gevorg Saroyan appelle à réformer l’Église arménienne et critique sa direction actuelle"
+        }
+      ]
+    },
+    {
+      "title": "Arménien-Frankreich-Beziehungen auf Rekordniveau",
+      "text": "Premierminister Pachinian berichtet, dass die Beziehungen zwischen Armenien und Frankreich unter Präsident Macron ein nie dagewesenes Niveau erreicht haben. Dies zeige die gestiegene Bedeutung der Partnerschaft.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-relations-entre-larmenie-et-la-france-atteignent-un-niveau-sans-precedent-sous-la-presidence-de-macron-selon-pachinian/",
+          "title": "Les relations entre l’Arménie et la France atteignent un niveau sans précédent sous la présidence de Macron, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Strategische Chance für Armenien nach Miami-Erklärung",
+      "text": "Anna Ohanian sieht in der aktuellen Situation nach der Miami-Erklärung eine strategische Chance für Armenien. Es gelte, diese Fenster der Gelegenheit zu nutzen, um eigene Interessen zu stärken.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36820/",
+          "title": "Anna Ohanian: l’Arménie doit saisir une fenêtre stratégique après la Déclaration de Miami"
+        }
+      ]
+    },
+    {
+      "title": "Grenze zu Türkei ohne Friedensabkommen mit Aserbaidschan öffnen",
+      "text": "Experte Yuri Movsesyan geht davon aus, dass die Grenze zu der Türkei möglicherweise ohne vorheriges Friedensabkommen mit Aserbaidschan geöffnet werden könnte. Dies würde die regionale Mobilität erhöhen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36813/",
+          "title": "Yuri Movsesyan : la frontière avec la Turquie pourrait s’ouvrir sans traité de paix avec Bakou"
+        }
+      ]
+    }
+  ]
+}

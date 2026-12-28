@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-28",
+  "lang": "fr",
+  "generatedAt": "2026-12-28T03:06:31.613Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Le paysage médiatique arménien du jour fait état de tensions diplomatiques, de réformes internes et d'événements culturels.",
+  "topics": [
+    {
+      "title": "Relations Arménie-France",
+      "text": "Le Premier ministre arménien Pashinian indique que les relations entre l'Arménie et la France n'ont jamais atteint un niveau aussi élevé sous la présidence de Macron.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-relations-entre-larmenie-et-la-france-atteignent-un-niveau-sans-precedent-sous-la-presidence-de-macron-selon-pachinian/",
+          "title": "Les relations entre l’Arménie et la France atteignent un niveau sans précédent sous la présidence de Macron, selon Pachinian"
+        }
+      ]
+    },
+    {
+      "title": "Situation des prisonniers et processus de paix",
+      "text": "Le député Vilen Gabriélian plaide pour que le retour des prisonniers soit traité séparément des négociations de paix en cours.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36791/",
+          "title": "Vilen Gabriélian : le retour des prisonniers doit être traité séparément du processus de paix"
+        }
+      ]
+    },
+    {
+      "title": "Frontière arméniote-turque",
+      "text": "L'expert Yuri Movsesyan estime que la frontière avec la Turquie pourrait s'ouvrir indépendamment d'un traité de paix avec Bakou.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36813/",
+          "title": "Yuri Movsesyan : la frontière avec la Turquie pourrait s’ouvrir sans traité de paix avec Bakou"
+        }
+      ]
+    },
+    {
+      "title": "Église arménienne",
+      "text": "Mgr Gevorg Saroyan appelle à une réforme de l'Église arménienne et critique la direction actuelle de l'institution.",
+      "rubric": null,
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36786/",
+          "title": "Mgr Gevorg Saroyan appelle à réformer l’Église arménienne et critique sa direction actuelle"
+        }
+      ]
+    },
+    {
+      "title": "Justice pour Kotcharian",
+      "text": "Le député Barseghian réclame un procès équitable pour Kotcharian, soulignant la nécessité de ses soins médicaux avant toute procédure.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36796/",
+          "title": "Barseghian : Kotcharian doit être soigné et répondre de ses actes dans un procès équitable"
+        }
+      ]
+    },
+    {
+      "title": "Fenêtre stratégique pour l'Arménie",
+      "text": "Anna Ohanian affirme que l'Arménie doit saisir une fenêtre stratégique ouverte après la Déclaration de Miami.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36820/",
+          "title": "Anna Ohanian: l’Arménie doit saisir une fenêtre stratégique après la Déclaration de Miami"
+        }
+      ]
+    },
+    {
+      "title": "Éducation à Erevan",
+      "text": "Le maire d'Erevan annonce la transformation des classes en langues étrangères en classes d'adaptation pour les élèves.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/erevan-les-classes-en-langues-etrangeres-seront-transformees-en-classes-dadaptation-annonce-le-maire/",
+          "title": "Erevan : les classes en langues étrangères seront transformées en classes d’adaptation, annonce le maire"
+        }
+      ]
+    }
+  ]
+}

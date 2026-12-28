@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-28",
+  "lang": "es",
+  "generatedAt": "2026-12-28T03:06:31.613Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las principales noticias de hoy en Armenia y la región incluyen avances económicos, hitos históricos y desarrollos de seguridad.",
+  "topics": [
+    {
+      "title": "Saldo migratorio histórico en Armenia",
+      "text": "Armenia ha registrado cerca de 45.000 retornos en 2026, marcando un saldo migratorio histórico según informan las fuentes locales.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/saldo-migratorio-armenia-2026-pashinyan/",
+          "title": "Saldo migratorio histórico: Armenia suma cerca de 45.000 retornos en 2026"
+        }
+      ]
+    },
+    {
+      "title": "Armenia como centro regional de producción UEE",
+      "text": "La ministra de la CEE sugiere que Armenia podría convertirse en un centro regional de producción y procesamiento de la Unión Económica Euroasiática.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-centro-regional-produccion-uee/",
+          "title": "Armenia podría convertirse en un centro regional de producción y procesamiento de la UEE, según ministra de la CEE"
+        }
+      ]
+    },
+    {
+      "title": "Corredor Norte-Sur ampliado",
+      "text": "Irán, Omán y Uzbekistán han sumado a Turkmenistán al corredor de transporte Norte-Sur, integrando más a la región.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/iran-oman-uzbekistan-corredor-norte-sur/",
+          "title": "Corredor Norte-Sur: Irán, Omán y Uzbekistán suman a Turkmenistán"
+        }
+      ]
+    },
+    {
+      "title": "Creación del Centro Nacional de Ciberdefensa",
+      "text": "Armenia ha establecido su Centro Nacional de Ciberdefensa, que estará bajo la órbita del Servicio Nacional de Seguridad.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-crea-centro-nacional-ciberdefensa/",
+          "title": "Armenia crea su Centro Nacional de Ciberdefensa bajo la órbita del Servicio Nacional de Seguridad"
+        }
+      ]
+    },
+    {
+      "title": "Hallazgo arqueológico de una panadería urartiana",
+      "text": "En Armenia se ha descubierto una panadería urartiana de 2.700 años de antigüedad, con hornos similares al tradicional tonir.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/excavaciones-argishtikhinili-panaderia-urartiana-armenia/",
+          "title": "Descubren en Armenia una panadería urartiana de 2.700 años con hornos similares al tradicional tonir"
+        }
+      ]
+    }
+  ]
+}
