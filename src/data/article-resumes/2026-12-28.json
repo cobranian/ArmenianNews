@@ -3723,7 +3723,7 @@
     "lastCallAt": "2026-12-28T21:32:58.575Z"
   },
   "https://asbarez.am/archives/515238": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/515238",
     "lang": "hy",
@@ -3732,7 +3732,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28130325/1228Rouben-Gourjian.jpg",
     "rubric": "societe",
     "date": "2026-12-28T21:04:14.000Z",
-    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z",
     "hash": "c3f5d67c25b3",
     "lastCallAt": "2026-12-28T21:32:58.575Z"
   },
@@ -3760,6 +3760,51 @@
     "checkedAt": "2026-12-28T21:32:58.575Z",
     "hash": "22c85f0eecce",
     "lastCallAt": "2026-12-28T21:32:58.575Z"
+  },
+  "https://asbarez.am/archives/515266": {
+    "url": "https://asbarez.am/archives/515266",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Մահացաւ Ողիմպիական Ախոյեան Լեւոն Ջուլֆալակեանը",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28133006/1229Levon.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-28T21:30:58.000Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/515273": {
+    "url": "https://asbarez.am/archives/515273",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Կաթողիկոսին Եւ Միւս Բարձրաստիճան Հոգեւորականներուն Դատական Նիստը Յետաձգուեցաւ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28133552/1229NISD.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-28T21:36:24.000Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/515276": {
+    "url": "https://asbarez.am/archives/515276",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Իրանի Պաշտպանութեան Մէջ Հայերը Կարեւոր Ներդրում Ունին",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28133716/1229Iran-1.png",
+    "rubric": "armenie",
+    "date": "2026-12-28T21:37:45.000Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/515279": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/515279",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "Հայաստանի Իշխանութիւնները Կը Սերտեն Մարգարայի Անցակէտը Տեղափոխելու Կարելիութիւնը",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/06/11151014/0612margara.jpeg",
+    "rubric": "armenie",
+    "date": "2026-12-28T21:39:46.000Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z"
   },
   "https://asbarez.com/haigazian-universitys-armenian-diaspora-research-center-publishes-book-on-armenians-of-greece/": {
     "url": "https://asbarez.com/haigazian-universitys-armenian-diaspora-research-center-publishes-book-on-armenians-of-greece/",
@@ -7836,7 +7881,7 @@
     "stub": true
   },
   "https://news.am/hy/news/1084091": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1084091",
     "lang": "hy",
@@ -7845,9 +7890,9 @@
     "image": "https://news.am/storage/media/26/12/28/idovLTgPyhU72l25.webp",
     "rubric": "politique",
     "date": "2026-12-28T21:28:00.000Z",
-    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z",
     "hash": "31046c502517",
-    "lastCallAt": "2026-12-28T21:32:58.575Z"
+    "lastCallAt": "2026-12-28T22:30:53.629Z"
   },
   "https://news.am/hy/news/1084093": {
     "attempts": 0,
@@ -9435,8 +9480,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1084091": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "Президент Украины Владимир Зеленский поздравил Радомира Саичича с победой на президентских выборах в Сербии и заявил о готовности Киева расширять двусторонние отношения. Об этом украинский лидер написал вечером 28 декабря в соцсети X. Зеленский отметил, что наши страны сотрудничают в различных сферах, и важно, что Сербия поддерживает суверенитет и независимость Украины, добавив, что Киев готов расширять двусторонние связи."
+    },
     "url": "https://news.am/ru/news/1084091",
     "lang": "ru",
     "source": "newsam",
@@ -9444,9 +9491,9 @@
     "image": "https://news.am/storage/media/26/12/28/idovLTgPyhU72l25.webp",
     "rubric": "politique",
     "date": "2026-12-28T21:28:00.000Z",
-    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z",
     "hash": "8bdb16265388",
-    "lastCallAt": "2026-12-28T21:32:58.575Z"
+    "lastCallAt": "2026-12-28T22:30:53.629Z"
   },
   "https://news.am/ru/news/1084093": {
     "attempts": 1,
@@ -9790,6 +9837,20 @@
     "checkedAt": "2026-12-28T15:32:06.554Z",
     "stub": true
   },
+  "https://www.norsevan.com/post/defender-a-cuba-es-defender-a-la-humanidad": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://www.norsevan.com/post/defender-a-cuba-es-defender-a-la-humanidad",
+    "lang": "es",
+    "source": "norsevan",
+    "title": "Defender a Cuba es defender a la humanidad",
+    "image": "https://static.wixstatic.com/media/5902e4_72fd25bb73c54f919c4b738ddfbc04c1~mv2.jpg",
+    "rubric": "diaspora",
+    "date": "2026-12-28T22:21:23.000Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z",
+    "hash": "9ad0a0e5a896",
+    "lastCallAt": "2026-12-28T22:30:53.629Z"
+  },
   "https://www.norsevan.com/post/estados-unidos-ataca-instalaciones-en-el-puerto-de-la-habana": {
     "attempts": 0,
     "resumes": {},
@@ -9833,6 +9894,22 @@
     "checkedAt": "2026-12-28T14:30:32.898Z",
     "hash": "f7c2e8424c81",
     "lastCallAt": "2026-12-28T14:30:32.898Z"
+  },
+  "https://www.norsevan.com/post/se-convertira-armenia-en-un-campo-de-pruebas-de-drones-para-los-opositores-rusos": {
+    "attempts": 1,
+    "resumes": {
+      "es": "La Federación Armenia de Drones y la Academia Tecnológica Tsiran, establecida en 2024, desarrollan programas de producción, educación y competencias en el contexto del crecimiento tecnológico de drones en Armenia. El país posiciona su producción de UAV para las necesidades de Ucrania mientras construye su propia infraestructura institucional, apoyada por la diáspora ucraniana y diplomáticos occidentales. El 26 de agosto de 2026 se celebró la competición MultiGP FPV Race 5 FPV en Ereván, y el 25 de septiembre de 2025 se firmó un memorando para crear el centro tecnológico 'Tsiran' con la Fundación Green Rock, orientado a enseñar aviación no tripulada y IA a diferentes grupos de edad."
+    },
+    "url": "https://www.norsevan.com/post/se-convertira-armenia-en-un-campo-de-pruebas-de-drones-para-los-opositores-rusos",
+    "lang": "es",
+    "source": "norsevan",
+    "title": "¿Se convertirá Armenia en un campo de pruebas de drones para los opositores rusos?",
+    "image": "https://static.wixstatic.com/media/5902e4_e2661e69b8284de4afea6bcb7ce29a6b~mv2.jpg",
+    "rubric": "monde",
+    "date": "2026-12-28T22:07:09.000Z",
+    "checkedAt": "2026-12-28T22:30:53.629Z",
+    "hash": "b1b277bdc10f",
+    "lastCallAt": "2026-12-28T22:30:53.629Z"
   },
   "https://www.norsevan.com/post/tserkere-heru-kubaits": {
     "url": "https://www.norsevan.com/post/tserkere-heru-kubaits",
