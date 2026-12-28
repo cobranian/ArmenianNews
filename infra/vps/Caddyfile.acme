@@ -1,5 +1,13 @@
 # GÉNÉRÉ par `npm run caddy:gen` depuis firebase.json — ne pas éditer.
 
+{
+	servers {
+		trusted_proxies static 173.245.48.0/20 103.21.244.0/22 103.22.200.0/22 103.31.4.0/22 141.101.64.0/18 108.162.192.0/18 190.93.240.0/20 188.114.96.0/20 197.234.240.0/22 198.41.128.0/17 162.158.0.0/15 104.16.0.0/13 104.24.0.0/14 172.64.0.0/13 131.0.72.0/22 2400:cb00::/32 2606:4700::/32 2803:f800::/32 2405:b500::/32 2405:8100::/32 2a06:98c0::/29 2c0f:f248::/32
+		trusted_proxies_strict
+		client_ip_headers CF-Connecting-IP
+	}
+}
+
 http://armenieinfo.ch, http://www.armenieinfo.ch {
 	redir https://{host}{uri} 301
 }
@@ -11,6 +19,13 @@ www.armenieinfo.ch {
 armenieinfo.ch {
 	root * /srv/site/ch/current
 	encode zstd gzip
+	log {
+		output file /var/log/caddy/access-ch.log {
+			roll_size 50mb
+			roll_keep 14
+			roll_keep_for 336h
+		}
+	}
 	@h1 path_regexp `^(?:.*/|[^.]*|.*\.html)$`
 	@h2 path /assets/*
 	@h3 path /fonts/*
@@ -57,12 +72,14 @@ armenieinfo.ch {
 		redir @r9 https://armenianews.org/es/{?query} 301
 		redir @r10 https://armenianews.org/es/{re.r.rest}{?query} 301
 		redir @dir {re.dir.0}/{?query} 301
+		header ?Cache-Control "max-age=3600"
 		file_server {
 			disable_canonical_uris
 		}
 	}
 	handle_errors {
 		route {
+			rewrite * /404.html
 			header X-Content-Type-Options "nosniff"
 			header Strict-Transport-Security "max-age=63072000; includeSubDomains"
 			header X-Frame-Options "DENY"
@@ -74,7 +91,6 @@ armenieinfo.ch {
 			header @h3 Cache-Control "public, max-age=31536000, immutable"
 			header @h4 Cache-Control "no-cache"
 			header @h4 X-Robots-Tag "noindex"
-			rewrite * /404.html
 			file_server
 		}
 	}
@@ -91,6 +107,13 @@ www.armenianews.org {
 armenianews.org {
 	root * /srv/site/org/current
 	encode zstd gzip
+	log {
+		output file /var/log/caddy/access-org.log {
+			roll_size 50mb
+			roll_keep 14
+			roll_keep_for 336h
+		}
+	}
 	@h1 path_regexp `^(?:.*/|[^.]*|.*\.html)$`
 	@h2 path /assets/*
 	@h3 path /fonts/*
@@ -133,12 +156,14 @@ armenianews.org {
 		redir @r7 https://armenieinfo.ch/{re.r.lang}/{?query} 301
 		redir @r8 https://armenieinfo.ch/{re.r.lang}/{re.r.rest}{?query} 301
 		redir @dir {re.dir.0}/{?query} 301
+		header ?Cache-Control "max-age=3600"
 		file_server {
 			disable_canonical_uris
 		}
 	}
 	handle_errors {
 		route {
+			rewrite * /404.html
 			header X-Content-Type-Options "nosniff"
 			header Strict-Transport-Security "max-age=63072000; includeSubDomains"
 			header X-Frame-Options "DENY"
@@ -150,7 +175,6 @@ armenianews.org {
 			header @h3 Cache-Control "public, max-age=31536000, immutable"
 			header @h4 Cache-Control "no-cache"
 			header @h4 X-Robots-Tag "noindex"
-			rewrite * /404.html
 			file_server
 		}
 	}

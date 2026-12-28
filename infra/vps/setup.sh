@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
-# Installation du VPS Lite Infomaniak (Ubuntu 24.04), en root, relançable.
+# Installation du VPS OVHcloud VPS-1 (Ubuntu 24.04), relançable.
 #   sudo bash setup.sh internal   # pendant l'essai, avant le DNS (certificat local)
 #   sudo bash setup.sh acme       # le jour de la bascule DNS (Let's Encrypt)
+# À lancer par `sudo` depuis le compte d'administration (« ubuntu » sur
+# l'image d'OVHcloud), pas depuis une session root : c'est ce qui permet de
+# fermer la connexion SSH de root sans s'enfermer dehors.
 # Lancé depuis une copie de infra/vps/ (Caddyfile.*, robot-gate.sh).
 # Ne contient ni ne lit aucun secret : la clé du robot est générée ici et
 # Nareg la verse lui-même dans les secrets GitHub (voir README.md).
@@ -13,7 +16,7 @@ MODE="${1:?usage : setup.sh internal|acme}"
 
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -q
-apt-get install -yq unattended-upgrades ufw rsync curl debian-keyring debian-archive-keyring apt-transport-https gnupg
+apt-get install -yq unattended-upgrades ufw rsync curl debian-keyring debian-archive-keyring apt-transport-https gnupg lynis
 
 # Mises à jour de sécurité automatiques, redémarrage la nuit si le noyau l'exige.
 cat > /etc/apt/apt.conf.d/52robot-upgrades <<'EOF'
@@ -41,6 +44,8 @@ InaccessiblePaths=/etc/ssh /root
 NoNewPrivileges=yes
 EOF
 systemctl daemon-reload
+# Journaux d'accès (Caddyfile généré : /var/log/caddy/access-<vitrine>.log).
+install -d -o caddy -g caddy -m 0750 /var/log/caddy
 
 # Pare-feu : SSH et web, rien d'autre.
 ufw default deny incoming
@@ -50,13 +55,43 @@ ufw allow 80/tcp
 ufw allow 443/tcp
 ufw --force enable
 
-# SSH par clé seulement.
-cat > /etc/ssh/sshd_config.d/50-robot.conf <<'EOF'
+# SSH par clé seulement, et plus de root dès qu'un compte d'administration
+# avec sa clé existe (celui qui a lancé sudo). sshd garde la PREMIÈRE valeur
+# lue : le fichier s'appelle 00-… pour passer avant 50-cloud-init.conf, qui
+# peut rouvrir les mots de passe sur une image d'hébergeur. La configuration
+# est testée avant le rechargement, puis relue telle que sshd l'applique.
+ADMIN="${SUDO_USER:-}"
+ROOT_LOGIN=prohibit-password
+if [ -n "$ADMIN" ] && [ "$ADMIN" != root ]; then
+  ADMIN_HOME="$(getent passwd "$ADMIN" | cut -d: -f6)"
+  if [ -s "$ADMIN_HOME/.ssh/authorized_keys" ]; then ROOT_LOGIN=no; fi
+fi
+rm -f /etc/ssh/sshd_config.d/50-robot.conf
+cat > /etc/ssh/sshd_config.d/00-armenie-info.conf <<EOF
 PasswordAuthentication no
 KbdInteractiveAuthentication no
-PermitRootLogin prohibit-password
+PermitRootLogin $ROOT_LOGIN
+MaxAuthTries 3
+X11Forwarding no
 EOF
+sshd -t
 systemctl reload ssh
+sshd -T | grep -qx 'passwordauthentication no' || { echo "✗ sshd accepte encore les mots de passe" >&2; exit 1; }
+[ "$ROOT_LOGIN" = no ] || echo "⚠ root peut encore se connecter par clé : relancer par sudo depuis le compte d'administration" >&2
+
+# CrowdSec : bannit les adresses qui essaient des mots de passe sur SSH. Sans
+# son « bouncer » pare-feu il détecte sans rien bannir. Il ne lit PAS les
+# journaux de Caddy, et ne doit pas les lire : derrière Cloudflare les paquets
+# web viennent de Cloudflare, bannir une de ses adresses couperait tous les
+# lecteurs. Le web se défend dans Cloudflare.
+if ! command -v cscli >/dev/null; then
+  curl -s https://install.crowdsec.net | sh
+  apt-get install -yq crowdsec
+fi
+apt-get install -yq crowdsec-firewall-bouncer-nftables
+cscli collections install crowdsecurity/sshd >/dev/null
+systemctl reload crowdsec
+systemctl is-active --quiet crowdsec-firewall-bouncer || { echo "✗ le bouncer CrowdSec ne tourne pas : rien ne serait banni" >&2; exit 1; }
 
 # L'utilisateur du robot : sa seule clé est bornée à robot-gate.
 id robot >/dev/null 2>&1 || useradd --create-home --shell /bin/bash robot
