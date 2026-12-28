@@ -758,7 +758,7 @@
     "geminiAt": "2026-12-27T15:34:53.667Z"
   },
   "https://hy.armradio.am/archives/779620": {
-    "attempts": 17,
+    "attempts": 18,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779620",
     "lang": "hy",
@@ -767,7 +767,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3955-768x395.png",
     "rubric": "societe",
     "date": "2026-12-27T15:00:14.000Z",
-    "checkedAt": "2026-12-28T04:31:01.343Z"
+    "checkedAt": "2026-12-28T05:31:21.877Z"
   },
   "https://med.news.am/en/news/43471": {
     "attempts": 1,
@@ -1143,6 +1143,20 @@
     "hash": "968ef3c89820",
     "lastCallAt": "2026-12-27T17:34:12.937Z"
   },
+  "https://news.am/en/news/1083822": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/en/news/1083822",
+    "lang": "en",
+    "source": "newsam",
+    "title": "MFA: Russia expects to continue cooperation with Armenia within Eurasian Economic Union framework",
+    "image": "https://news.am/storage/media/26/09/25/oIPHid8V46WVayL5.webp",
+    "rubric": "economie",
+    "date": "2026-12-27T06:06:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "8b918c7a9a2a",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
   "https://news.am/en/news/1083825": {
     "attempts": 1,
     "resumes": {
@@ -1158,6 +1172,20 @@
     "checkedAt": "2026-12-27T07:31:08.208Z",
     "hash": "30293b1ecf3a",
     "lastCallAt": "2026-12-27T07:31:08.208Z"
+  },
+  "https://news.am/en/news/1083850": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/en/news/1083850",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Iran parliament speaker highlights Iranian Armenians’ contribution to country’s defense",
+    "image": "https://news.am/storage/media/26/05/11/c90T0674kSfYlcqJ.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T09:38:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "8563e31ab106",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
   },
   "https://news.am/hy/news/1083815": {
     "attempts": 3,

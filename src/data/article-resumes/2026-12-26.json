@@ -1511,7 +1511,7 @@
     "lastCallAt": "2026-12-26T11:30:22.807Z"
   },
   "https://hy.armradio.am/archives/779392": {
-    "attempts": 37,
+    "attempts": 38,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779392",
     "lang": "hy",
@@ -1520,7 +1520,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6783-768x579.jpeg",
     "rubric": "politique",
     "date": "2026-12-26T04:56:00.000Z",
-    "checkedAt": "2026-12-28T04:31:01.343Z"
+    "checkedAt": "2026-12-28T05:31:21.877Z"
   },
   "https://hy.armradio.am/archives/779400": {
     "attempts": 2,
@@ -2092,6 +2092,20 @@
     "checkedAt": "2026-12-26T13:30:15.632Z",
     "hash": "edb0776308d6",
     "lastCallAt": "2026-12-26T13:30:15.632Z"
+  },
+  "https://news.am/en/news/1083813": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/en/news/1083813",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Armenia may chair OSCE in 2030, Russia permanent representative says",
+    "image": "https://news.am/storage/media/26/06/08/F7RgN9bD4cKAcjF1.webp",
+    "rubric": "politique",
+    "date": "2026-12-26T21:04:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "29d75d5943d6",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
   },
   "https://news.am/hy/news/1083683": {
     "attempts": 3,
