@@ -112,14 +112,15 @@ export function creerCoffre({ base, gardien, jour, lire, relireJour, maintenant 
     try {
       // contexte non sûr ou très vieux navigateur : rien à demander, on ne pourrait pas déchiffrer
       if (!globalThis.crypto?.subtle) throw new CoffreFerme('pas de crypto.subtle')
+      // le jour de CETTE tentative : une autre ouverture peut relire le jour pendant qu'on attend
+      const avant = courant
       try {
-        return await tenter(nom, courant)
+        return await tenter(nom, avant)
       } catch (e) {
         if (!(e instanceof Perime)) throw e
-        // une seule reprise, avec le jour relu
-        gardees.delete(`${courant}|${nom}`)
-        const avant = courant
-        courant = await relireJour()
+        // une seule reprise, avec le jour relu (déjà relu par une autre ouverture : on prend le sien)
+        gardees.delete(`${avant}|${nom}`)
+        if (courant === avant) courant = await relireJour()
         if (e instanceof SansSecours && courant === avant) throw e // le même jour donnerait la même réponse
         return await tenter(nom, courant, true)
       }
