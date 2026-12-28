@@ -70,6 +70,39 @@
     "lastCallAt": "2026-12-28T04:31:01.343Z",
     "geminiAt": "2026-12-28T04:31:01.343Z"
   },
+  "https://armenpress.am/hy/article/1269390": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ռուսաստանի արտգործնախարար Սերգեյ Լավրովը ՏԱՍՍ գործակալությանը տված հարցազրույցում անդրադարձել է ուկրաինական հակամարտության կարգավորմանն ու Եվրասիայում անվտանգության ճարտարապետության ձևավորմանը։ Նա հայտարարել է, որ Ռուսաստանը բաց է դիվանագիտական երկխոսության համար և ձգտում է հաստատել կայուն խաղաղություն, սակայն մինչև պայմանավորվածությունների ձեռքբերումը ռուսական զինված ուժերը շարունակելու են գործողությունները։ Լավրովի խոսքով՝ քաղաքական կարգավորման համար Կիևն ու նրա արևմտյան հովանավորները պետք է ընդունեն ռազմական, տարածքային և քաղաքական իրողությունները, ինչպես նաև հարգեն Ռուսաստանի օրինական շահերը։"
+    },
+    "url": "https://armenpress.am/hy/article/1269390",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Ռուսաստանը ձգտում է հաստատել կայուն և հավերժական խաղաղություն․ Լավրով",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/23/LhbYuKHuYhfNf8Zi9ED7lxNLr571AzpHgHqphsRt.webp",
+    "rubric": "monde",
+    "date": "2026-12-28T05:24:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "56055200736b",
+    "lastCallAt": "2026-12-28T05:31:21.877Z",
+    "geminiAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://armenpress.am/ru/article/1269389": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В ночь на 28 декабря 2026 года израильские силы нанесли три авиаудара в квартале Мади южного пригорода Бейрута (Дахия). По сообщениям, прогремели сильные взрывы и появилось задымление, при этом сообщалось, что целью были объекты «Хезболлы». Однако израильские военные опровергли сообщения об ударах, заявив, что в эту ночь не было ни одного удара по Бейруту."
+    },
+    "url": "https://armenpress.am/ru/article/1269389",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Израиль нанёс удары по пригороду Бейрута",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/28/6oRUj0DqOZ1P44pT0oADZ76Zxh5dOir9rxg8Ej0k.webp",
+    "rubric": "monde",
+    "date": "2026-12-28T04:33:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "cadcef5b8358",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
     "attempts": 1,
     "resumes": {
@@ -972,7 +1005,7 @@
     "lastCallAt": "2026-12-02T06:31:08.159Z"
   },
   "https://hy.armradio.am/archives/779700": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779700",
     "lang": "hy",
@@ -981,9 +1014,37 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/03/chanapar01-e1797483329356-768x440.jpg",
     "rubric": "societe",
     "date": "2026-12-28T04:11:03.000Z",
-    "checkedAt": "2026-12-28T04:31:01.343Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
     "hash": "69553b992ec8",
-    "lastCallAt": "2026-12-28T04:31:01.343Z"
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://hy.armradio.am/archives/779702": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779702",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Թրամփը հրաժարվել է ստորագրել Չինաստան չիպերի արտահանումը սահմանափակող օրինագիծը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6808-768x512.jpeg",
+    "rubric": "monde",
+    "date": "2026-12-28T04:36:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "49868524c189",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://hy.armradio.am/archives/779705": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/779705",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Սերբիայի նախագահական ընտրություններում ուսանողական շարժման թեկնածուն ստացել է ձայների 83.7 տոկոսը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6810-768x432.jpeg",
+    "rubric": "monde",
+    "date": "2026-12-28T05:02:14.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "74d9fc9f6a7d",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
   },
   "https://med.news.am/en/news/43484": {
     "attempts": 1,
@@ -1051,6 +1112,109 @@
     "lastCallAt": "2026-12-28T02:30:39.690Z",
     "geminiAt": "2026-12-28T02:30:39.690Z"
   },
+  "https://news.am/hy/news/1083917": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083917",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Լավրով․ Արևմուտքը Հայաստանին վերածում է մանրադրամի՝ ՌԴ-ի դեմ խաչակրաց արշավանքում",
+    "image": "https://news.am/storage/media/26/05/15/BB4hvHOiKSsNexBs.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T04:14:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "76e3320f464c",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://news.am/hy/news/1083919": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հայաստանի իշխանությունները գիտեն, որ Ռուսաստանը երկրի տնտեսության գլխավոր ներդրողն է։ Այս մասին հայտարարել է ՌԴ արտգործնախարար Սերգեյ Լավրովը 2026‑րդու արդյունքներին նվիրված ՏԱՍՍ‑ի հարցազրույցում։ Համոզված եմ նաև, որ Երևանի իշխանությունները և հայ ժողովուրդը գիտեն, որ այսօր Ռուսաստանը Հայաստանի գլխավոր առևտրային գործընկերն է և երկրի տնտեսության գլխավոր ներդրողը։"
+    },
+    "url": "https://news.am/hy/news/1083919",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՌԴ ԱԳ նախարարը համոզված է՝ Երևանում գիտեն, որ Ռուսաստանը Հայաստանի գլխավոր առևտրային գործընկերն է",
+    "image": "https://news.am/storage/media/26/11/03/fqQlagzdIDz2Bker.webp",
+    "rubric": "economie",
+    "date": "2026-12-28T04:27:46.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "dbe83ab98ff7",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://news.am/hy/news/1083920": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083920",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Լավրով․ ԵԱՏՄ-ից դուրս գալը Հայաստանին կզրկի բոլոր այն օգուտներից, որոնք նա ստանում է Ռուսաստանի հետ սերտ հարաբերություններից",
+    "image": "https://news.am/storage/media/26/12/10/JD2JduRfhxzsdnB5.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T04:30:27.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "00df3c67f4e5",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://news.am/hy/news/1083921": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083921",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Լավրով․ Հայաստանի զարգացման ուղղության ընտրության պատասխանատվությունը կրում են իշխանությունները",
+    "image": "https://news.am/storage/media/26/11/10/PJq009PtSqmmQDW1.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T04:34:10.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "d846e0d3a108",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://news.am/hy/news/1083922": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "ԱՄՆ նախագահ Դոնալդ Թրամփը հայտարարել է, որ հրաժարվում է ստորագրել «Արտահանման վերահսկողության արդիականացման մասին» 2026 թվականի օրենքը։ Նրա խոսքով՝ այդ նախաձեռնության կարիքը չկա, և այն լուրջ վնաս է հասցնում Չինաստանի հետ հարաբերություններին ու ամերիկացի ֆերմերներին։ Թրամփը նշել է, որ Միացյալ Նահանգներն արդեն ունի անհրաժեշտ օրենսդրություն միկրոսխեմաներ արտադրողներին պաշտպանելու համար։ Նա հավելել է, որ թույլ կտա օրինագծին առաջ գնալ, սակայն չի ստորագրի այն, քանի որ այն վտանգավոր է երկրի ազգային անվտանգության համար։"
+    },
+    "url": "https://news.am/hy/news/1083922",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփը հրաժարվել է ստորագրել Չինաստանի նկատմամբ արտահանման վերահսկողությունը խստացնող օրինագիծը",
+    "image": "https://news.am/storage/media/26/12/25/z7kjlkaidKS0DVIQ.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T05:30:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "43c426442ae9",
+    "lastCallAt": "2026-12-28T05:31:21.877Z",
+    "geminiAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://news.am/hy/news/1083923": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083923",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփ․ ԱՄՆ-ն «Կուբան ազատագրելու հնարավորություն» ունի",
+    "image": "https://news.am/storage/media/26/12/26/Qx8SrHT1mPZpywyv.jfif",
+    "rubric": "politique",
+    "date": "2026-12-28T05:02:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "afd387f94436",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://news.am/hy/news/1083924": {
+    "attempts": 0,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1083924",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփ․ Իրանը «շատ վտանգավոր ուղի է բռնում»",
+    "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T05:29:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "2cc0bed4a6c5",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
   "https://news.am/ru/news/1083877": {
     "attempts": 1,
     "resumes": {
@@ -1115,8 +1279,56 @@
     "hash": "0e8c6045c127",
     "lastCallAt": "2026-12-28T04:31:01.343Z"
   },
-  "https://www.oragark.com/hy/aharonian-gomideh-ruben-gourjian/": {
+  "https://news.am/ru/news/1083921": {
     "attempts": 1,
+    "resumes": {
+      "ru": "Глава МИД РФ Сергей Лавров заявил, что ответственность за определение вектора развития Армении перед населением несут власти страны. Министр подчеркнул, что Россия уважает суверенное право Армении выбирать международных партнеров, но отметил, что членство в Еврсоюзе несовместимо с пребыванием в ЕАЭС."
+    },
+    "url": "https://news.am/ru/news/1083921",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Лавров: Ответственность за выбор вектора Армении несут власти",
+    "image": "https://news.am/storage/media/26/11/10/PJq009PtSqmmQDW1.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T04:34:10.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "6e0e1f2770f8",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://news.am/ru/news/1083923": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент США Дональд Трамп заявил, что у Вашингтона есть шанс «освободить Кубу». Трамп предупредил, что на острове, которым управляют коммунисты, строят ракеты и беспилотники на фоне эскалации напряженности в Карибском бассейне. Он отказался уточнять детали и сроки возможной военной операции против кубинского режима."
+    },
+    "url": "https://news.am/ru/news/1083923",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Трамп: У США есть «шанс освободить Кубу»",
+    "image": "https://news.am/storage/media/26/12/26/Qx8SrHT1mPZpywyv.jfif",
+    "rubric": "politique",
+    "date": "2026-12-28T05:02:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "cedaca47e3a5",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://news.am/ru/news/1083924": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент США Дональд Трамп заявил, что Иран «ступает на очень опасную тропу». Его комментарии прозвучали на фоне обеспокоенности Вашингтона усилением военной активности Ирана. Трамп назвал иранцев «ненадежными» и заявил, что непрямые переговоры с Тегераном продолжаются."
+    },
+    "url": "https://news.am/ru/news/1083924",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Трамп: Иран «ступает на очень опасную тропу»",
+    "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T05:29:00.000Z",
+    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "hash": "96ce987ccae7",
+    "lastCallAt": "2026-12-28T05:31:21.877Z"
+  },
+  "https://www.oragark.com/hy/aharonian-gomideh-ruben-gourjian/": {
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.oragark.com/hy/aharonian-gomideh-ruben-gourjian/",
     "lang": "hy",
@@ -1125,10 +1337,10 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/12/Rooben-Gourjian.png",
     "rubric": "opinion",
     "date": "2026-12-28T04:24:30.000Z",
-    "checkedAt": "2026-12-28T04:31:01.343Z"
+    "checkedAt": "2026-12-28T05:31:21.877Z"
   },
   "https://www.oragark.com/rouben-gourjian/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://www.oragark.com/rouben-gourjian/",
     "lang": "en",
@@ -1137,6 +1349,6 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/12/Rooben-Gourjian.png",
     "rubric": "opinion",
     "date": "2026-12-28T04:16:47.000Z",
-    "checkedAt": "2026-12-28T04:31:01.343Z"
+    "checkedAt": "2026-12-28T05:31:21.877Z"
   }
 }
