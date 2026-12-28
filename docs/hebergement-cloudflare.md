@@ -108,7 +108,8 @@ validation : `"AD":true` dans la réponse de
 `https://dns.google/resolve?name=armenianews.org&type=A`. Elle ne vient qu'une
 fois expiré le cache de l'ancienne absence de DS, une heure au plus. À
 14 h 20, Cloudflare affichait « protected with DNSSEC » et son résolveur
-validait ; Google pas encore.
+validait ; Google pas encore. À 16 h 23, Google validait aussi : la phase A
+est terminée pour le .org.
 
 **27 décembre 2026, armenieinfo.ch.** DS disparu du registre le matin. Zone
 ajoutée à Cloudflare vers 13 h 40, sur les mêmes serveurs que le .org
@@ -134,6 +135,16 @@ curl -s -H 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?
 ```
 Si rien n'est publié au bout d'une semaine, saisir le DS à la main dans le
 Manager, comme pour le .org.
+
+À 16 h 23, les résolveurs publics répondaient tous les serveurs Cloudflare et
+le CDS était publié (clé `2371`, algorithme 13, type de hash 2) ; le DS n'était
+pas encore au registre, comme attendu.
+
+**28 décembre 2026.** Le DS d'armenieinfo.ch est au registre dès le matin,
+identique au CDS : SWITCH l'a posé en moins d'un jour, sans attendre les trois
+jours annoncés. Google et Cloudflare valident la signature des deux domaines
+(`"AD":true`), les deux sites répondent. La phase A est terminée ; la suite
+est la phase B, à la bascule vers le VPS.
 
 Deux contrôles qui épargnent une relecture à l'œil. Après l'import,
 interroger un serveur Cloudflare sur chaque nom du relevé avant que la zone
