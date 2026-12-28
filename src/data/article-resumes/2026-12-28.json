@@ -3674,7 +3674,7 @@
     "lastCallAt": "2026-12-28T19:33:07.198Z"
   },
   "https://asbarez.am/archives/515202": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://asbarez.am/archives/515202",
     "lang": "hy",
@@ -3683,7 +3683,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28111736/1228Aram.jpg",
     "rubric": "diaspora",
     "date": "2026-12-28T19:18:54.000Z",
-    "checkedAt": "2026-12-28T22:54:44.865Z",
+    "checkedAt": "2026-12-28T23:31:35.092Z",
     "hash": "d65c3393e2b9",
     "lastCallAt": "2026-12-28T22:54:44.865Z"
   },
@@ -3711,7 +3711,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/515235": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/515235",
     "lang": "hy",
@@ -3720,7 +3720,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28125658/0000RJ-Film.jpg",
     "rubric": "culture",
     "date": "2026-12-28T20:58:04.000Z",
-    "checkedAt": "2026-12-28T22:54:44.865Z",
+    "checkedAt": "2026-12-28T23:31:35.092Z",
     "hash": "88ffaf9d3a92",
     "lastCallAt": "2026-12-28T22:54:44.865Z"
   },
@@ -3750,7 +3750,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/515256": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/515256",
     "lang": "hy",
@@ -3759,7 +3759,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28135902/lavrov.webp",
     "rubric": "armenie",
     "date": "2026-12-28T22:42:07.000Z",
-    "checkedAt": "2026-12-28T22:54:44.865Z",
+    "checkedAt": "2026-12-28T23:31:35.092Z",
     "hash": "22c85f0eecce",
     "lastCallAt": "2026-12-28T22:54:44.865Z"
   },
@@ -7931,9 +7931,9 @@
     "image": "https://news.am/storage/media/26/12/28/2bLCoCEryeJV5ayK.webp",
     "rubric": "politique",
     "date": "2026-12-28T22:35:00.000Z",
-    "checkedAt": "2026-12-28T22:54:44.865Z",
+    "checkedAt": "2026-12-28T23:31:35.092Z",
     "hash": "18d5019219c7",
-    "lastCallAt": "2026-12-28T22:54:44.865Z"
+    "lastCallAt": "2026-12-28T23:31:35.092Z"
   },
   "https://news.am/hy/news/1084096": {
     "attempts": 1,
@@ -9539,8 +9539,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1084095": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "Разведывательное сообщество США не располагает данными, указывающими на возможное падение нынешнего руководства Кубы, сообщает The Washington Post. По словам источника в администрации, свидетельств готовности к смене власти в Гаване не больше, чем в отношении иранского руководства. Эта оценка расходится с публичными заявлениями президента США Дональда Трампа, который 28 декабря заявил, что Куба «близка к падению», а Вашингтон готов «пойти до конца». Трамп также объявил о нанесении удара по военному объекту и верфи в порту Гаваны, где, по утверждению Белого дома, производились ударные беспилотники; по данным Кубы, пострадал один человек."
+    },
     "url": "https://news.am/ru/news/1084095",
     "lang": "ru",
     "source": "newsam",
@@ -9548,9 +9550,9 @@
     "image": "https://news.am/storage/media/26/12/28/2bLCoCEryeJV5ayK.webp",
     "rubric": "politique",
     "date": "2026-12-28T22:35:00.000Z",
-    "checkedAt": "2026-12-28T22:54:44.865Z",
+    "checkedAt": "2026-12-28T23:31:35.092Z",
     "hash": "d0dac56aa75c",
-    "lastCallAt": "2026-12-28T22:54:44.865Z"
+    "lastCallAt": "2026-12-28T23:31:35.092Z"
   },
   "https://news.am/ru/news/1084096": {
     "attempts": 1,
