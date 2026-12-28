@@ -8,7 +8,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { caddyfileFrom, HOSTS, siteBlock } from '../scripts/lib/caddy-config.mjs'
+import { caddyfileFrom, HOSTS, siteBlock, CLOUDFLARE_RANGES, DEFAULT_CACHE } from '../scripts/lib/caddy-config.mjs'
 
 const fb = JSON.parse(readFileSync(new URL('../firebase.json', import.meta.url), 'utf8'))
 const cf = caddyfileFrom(fb, { hosts: HOSTS, tls: 'acme' })
@@ -58,6 +58,56 @@ test('dossier sans slash → 301 vers le chemin + slash, requête gardée, pas 3
 
 test('404 par vitrine servie avec sa page 404.html', () => {
   assert.match(siteBlock(cf, 'armenianews.org'), /handle_errors \{[\s\S]*rewrite \* \/404\.html[\s\S]*file_server/)
+})
+
+// Firebase pose les en-têtes de la page SERVIE : un 404 sur /assets/x.js
+// répond avec le cache de 404.html, pas « immutable » (mesuré le 28 déc. 2026).
+test('404 : la réécriture vers 404.html précède les en-têtes', () => {
+  const b = siteBlock(cf, 'armenieinfo.ch')
+  const err = b.slice(b.indexOf('handle_errors {'))
+  assert.ok(err.indexOf('rewrite * /404.html') < err.indexOf('header '), 'rewrite avant header')
+})
+
+test('un fichier sans règle de cache reçoit celui de Firebase, sans écraser les autres', () => {
+  for (const site of ['armenieinfo.ch', 'armenianews.org']) {
+    const b = siteBlock(cf, site)
+    assert.ok(b.includes(`header ?Cache-Control "${DEFAULT_CACHE}"`), site)
+    assert.ok(!/header Cache-Control /.test(b), 'jamais de Cache-Control sans matcher : il écraserait les règles')
+  }
+})
+
+// Derrière Cloudflare, l'adresse du lecteur vient de CF-Connecting-IP, crue
+// seulement d'une plage Cloudflare. Sans `trusted_proxies`, le journal ne
+// contiendrait que des adresses Cloudflare ; sans `strict`, un lecteur qui
+// joint l'origine en direct y écrirait l'adresse de son choix.
+test('bloc global : adresse du lecteur lue chez Cloudflare seulement', () => {
+  for (const tls of ['acme', 'internal']) {
+    const c = caddyfileFrom(fb, { hosts: HOSTS, tls })
+    const g = c.slice(c.indexOf('\n{\n'), c.indexOf('\n}\n') + 3)
+    assert.ok(c.indexOf('\n{\n') < c.indexOf('http://'), 'le bloc global précède tout site')
+    assert.ok(g.includes(`trusted_proxies static ${CLOUDFLARE_RANGES.join(' ')}`))
+    assert.ok(g.includes('trusted_proxies_strict'))
+    assert.ok(g.includes('client_ip_headers CF-Connecting-IP'))
+  }
+  assert.ok(CLOUDFLARE_RANGES.length >= 20)
+  for (const r of CLOUDFLARE_RANGES) assert.match(r, /^[0-9a-f:.]+\/\d+$/)
+  // Une plage privée ou « tout Internet » rendrait l'en-tête falsifiable.
+  for (const r of CLOUDFLARE_RANGES) assert.ok(!/^(10\.|192\.168\.|127\.|0\.0\.0\.0|::\/)/.test(r) && !r.endsWith('/0'), r)
+})
+
+test('journal d’accès par vitrine, borné, sans liste de dossier', () => {
+  for (const [site, id] of [['armenieinfo.ch', 'ch'], ['armenianews.org', 'org']]) {
+    const b = siteBlock(cf, site)
+    assert.ok(b.includes(`output file /var/log/caddy/access-${id}.log {`), site)
+    assert.match(b, /roll_keep_for 336h/)
+    // `browse` afficherait le contenu d'un dossier sans index.html.
+    assert.ok(!/\bbrowse\b/.test(b))
+  }
+})
+
+test('cloudflare-ips.txt (lu par origine-fermee.sh) suit CLOUDFLARE_RANGES', () => {
+  const onDisk = readFileSync(new URL('../infra/vps/cloudflare-ips.txt', import.meta.url), 'utf8')
+  assert.equal(onDisk.replace(/\r/g, ''), CLOUDFLARE_RANGES.join('\n') + '\n')
 })
 
 test('fichiers cachés (ignore: **/.*) → 404', () => {

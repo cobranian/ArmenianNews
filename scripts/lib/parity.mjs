@@ -38,6 +38,11 @@ export function parityUrls(siteId) {
   for (const f of readdirSync(new URL('public/', root))) if (/^[0-9a-f]{32}\.txt$/.test(f)) urls.add(`/${f}`)
   for (const u of ['/robots.txt', '/sitemap.xml', site.ogImage, '/og-image.jpg', '/play/echecs/']) urls.add(u)
   for (const r of fbSite.redirects) urls.add(sampleFor(r.regex))
+  // Un fichier sans règle de cache dans firebase.json, et un 404 sous
+  // /assets/ : Firebase y répond « max-age=3600 » et le cache de 404.html
+  // (mesuré le 28 déc. 2026), deux cas où Caddy différait sans rien dire.
+  urls.add('/theme-init.js')
+  urls.add('/assets/parite-absent.js')
   urls.add(`/parite-404-${Date.now()}/`)
   return [...urls]
 }
