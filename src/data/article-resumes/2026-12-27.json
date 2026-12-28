@@ -758,7 +758,7 @@
     "geminiAt": "2026-12-27T15:34:53.667Z"
   },
   "https://hy.armradio.am/archives/779620": {
-    "attempts": 18,
+    "attempts": 19,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779620",
     "lang": "hy",
@@ -767,7 +767,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/QIP-Shot-Screen-3955-768x395.png",
     "rubric": "societe",
     "date": "2026-12-27T15:00:14.000Z",
-    "checkedAt": "2026-12-28T05:31:21.877Z"
+    "checkedAt": "2026-12-28T06:30:31.076Z"
   },
   "https://med.news.am/en/news/43471": {
     "attempts": 1,
@@ -1174,8 +1174,10 @@
     "lastCallAt": "2026-12-27T07:31:08.208Z"
   },
   "https://news.am/en/news/1083850": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Iran's Parliament Speaker Mohammad Bagher Ghalibaf addressed Armenian and other Christian citizens, highlighting their contributions to national security and territorial integrity. He stated all Iranians stand together when the country's security is at stake, specifically noting the sacrifices of Armenian, Assyrian, and Chaldean citizens during the eight-year Iran-Iraq war and the recent 40-day war. Ghalibaf emphasized that foreign aggression strengthens national unity."
+    },
     "url": "https://news.am/en/news/1083850",
     "lang": "en",
     "source": "newsam",
@@ -1183,9 +1185,41 @@
     "image": "https://news.am/storage/media/26/05/11/c90T0674kSfYlcqJ.webp",
     "rubric": "politique",
     "date": "2026-12-27T09:38:00.000Z",
-    "checkedAt": "2026-12-28T05:31:21.877Z",
+    "checkedAt": "2026-12-28T06:30:31.076Z",
     "hash": "8563e31ab106",
-    "lastCallAt": "2026-12-28T05:31:21.877Z"
+    "lastCallAt": "2026-12-28T06:30:31.076Z"
+  },
+  "https://news.am/en/news/1083913": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian Deputy Foreign Minister Alexander Pankin stated that Armenian Prime Minister Nikol Pashinyan proposed timeframes for a referendum on Armenia's future in the Eurasian Economic Union and its possible rapprochement with the European Union. The proposal to hold the referendum next year was approved at the Supreme Eurasian Economic Council meeting in Saint Petersburg on December 22. Earlier, EAEU leaders had stated their expectation that the referendum would be held by December 1, 2027. In March 2025, Armenia's National Assembly passed a law launching the country's accession process to the EU."
+    },
+    "url": "https://news.am/en/news/1083913",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Russia MFA: PM Pashinyan himself proposed timeframes for holding referendum on Armenia's future in EAEU",
+    "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T20:00:00.000Z",
+    "checkedAt": "2026-12-28T06:30:31.076Z",
+    "hash": "e5f904307dfe",
+    "lastCallAt": "2026-12-28T06:30:31.076Z"
+  },
+  "https://news.am/en/news/1083916": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian Deputy Foreign Minister Alexander Pankin stated that the people of Armenia must decide themselves whether to join the Eurasian Economic Union or the European Union. He said the Russian side has supported this approach from the beginning and that future actions will depend on the Armenian people's choice. In March 2025, the Armenian parliament passed a law to start the process of joining the EU, while EAEU leaders expect a referendum on Armenia's future within the union by December 1, 2027."
+    },
+    "url": "https://news.am/en/news/1083916",
+    "lang": "en",
+    "source": "newsam",
+    "title": "People of Armenia must make their own choice between Eurasian Economic Union and European Union, Russia deputy FM says",
+    "image": "https://news.am/storage/media/26/09/22/LF5OJQdh82EYJHoW.webp",
+    "rubric": "politique",
+    "date": "2026-12-27T21:51:00.000Z",
+    "checkedAt": "2026-12-28T06:30:31.076Z",
+    "hash": "d20f34620380",
+    "lastCallAt": "2026-12-28T06:30:31.076Z"
   },
   "https://news.am/hy/news/1083815": {
     "attempts": 3,
