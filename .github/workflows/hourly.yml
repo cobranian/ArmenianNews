@@ -464,8 +464,8 @@ jobs:
       # slug jumeau de l'autre langue doit rediriger. Quelques essais espacés,
       # parce que le CDN met parfois une dizaine de secondes à servir la
       # nouvelle version.
-      # Le VPS Infomaniak (docs/superpowers/specs/2026-12-18-hebergement-maison-
-      # infomaniak-design.md). Une version neuve par passage, activée seulement
+      # Le VPS (conception : voir docs/hebergement.md). Une version neuve par
+      # passage, activée seulement
       # si l'envoi a réussi (scripts/lib/releases.mjs) ; la clé n'ouvre sur le
       # VPS que robot-gate (infra/vps/robot-gate.sh). Le runner de la maison
       # seul a rsync et le chemin réseau : ne pas poser DEPLOY_TARGET tant que

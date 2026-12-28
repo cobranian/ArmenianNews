@@ -5,7 +5,7 @@ VPS Lite 2 vCPU / 2 Go / 40 Go, Ubuntu 24.04, en Suisse. Il ne fait que
 du runner de la maison par `scripts/deploy-vps.mjs` (étape « Déployer sur le
 VPS » de `hourly.yml`, quand `DEPLOY_TARGET` vaut `both` ou `vps`).
 
-Conception : `docs/superpowers/specs/2026-12-18-hebergement-maison-infomaniak-design.md`.
+Conception : dépôt privé `armenie-info-securite`, dossier `hebergement/` (voir `docs/hebergement.md`).
 
 ## Ce qu'il y a dessus
 
@@ -39,7 +39,7 @@ Conception : `docs/superpowers/specs/2026-12-18-hebergement-maison-infomaniak-de
    ```
 4. Le jour de la bascule DNS : `ssh root@<IP> 'bash /root/vps/setup.sh acme'`,
    enregistrements en **nuage gris** à ce moment-là, orange ensuite
-   (`docs/hebergement-cloudflare.md`, phase B, et « Ce que le proxy change sur
+   (guide Cloudflare du dépôt privé, phase B, et « Ce que le proxy change sur
    le VPS » pour ce qui reste à écrire dans `caddy:gen` et `setup.sh`).
 
 ## Mettre à jour la configuration

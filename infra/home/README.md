@@ -5,7 +5,7 @@ Il fait tourner **deux runners GitHub Actions** (étiquette `maison`) : les
 workflows du robot y vont quand la variable de dépôt `ROBOT_RUNNER` vaut
 `maison`. Les secrets restent chez GitHub.
 
-Conception : `docs/superpowers/specs/2026-12-18-hebergement-maison-infomaniak-design.md`.
+Conception : dépôt privé `armenie-info-securite`, dossier `hebergement/` (voir `docs/hebergement.md`).
 
 ## Installation (une fois)
 
