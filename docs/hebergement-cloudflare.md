@@ -140,6 +140,12 @@ Manager, comme pour le .org.
 le CDS était publié (clé `2371`, algorithme 13, type de hash 2) ; le DS n'était
 pas encore au registre, comme attendu.
 
+**28 décembre 2026.** Le DS d'armenieinfo.ch est au registre dès le matin,
+identique au CDS : SWITCH l'a posé en moins d'un jour, sans attendre les trois
+jours annoncés. Google et Cloudflare valident la signature des deux domaines
+(`"AD":true`), les deux sites répondent. La phase A est terminée ; la suite
+est la phase B, à la bascule vers le VPS.
+
 Deux contrôles qui épargnent une relecture à l'œil. Après l'import,
 interroger un serveur Cloudflare sur chaque nom du relevé avant que la zone
 serve :
