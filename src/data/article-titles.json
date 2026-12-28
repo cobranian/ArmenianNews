@@ -329,12 +329,6 @@
     "de": "Armenische und aserbaidschanische Vertreter führen Friedensgespräche und besuchen Gandscha",
     "it": "Funzionari armeni e azerbaigiani tengono colloqui di pace e visitano Ganja"
   },
-  "https://armenieinfo.tv/deux-evenements-majeurs-a-erevan-expo-internationale-de-la-sante-et-congres-sur-la-medecine-de-la-douleur/": {
-    "src": "Deux événements majeurs à Erevan : Expo Internationale de la Santé et Congrès sur la Médecine de la Douleur",
-    "n": 1,
-    "de": "Zwei Grossveranstaltungen in Eriwan: Internationale Gesundheitsmesse und Kongress für Schmerzmedizin",
-    "it": "Due grandi eventi a Erevan: Expo Internazionale della Salute e Congresso sulla Medicina del Dolore"
-  },
   "https://armenieinfo.tv/disparition-de-vahram-atanessian-figure-politique-et-intellectuelle-de-lartsakh/": {
     "src": "Disparition de Vahram Atanessian, figure politique et intellectuelle de l’Artsakh",
     "n": 1,
@@ -1726,6 +1720,12 @@
     "de": "Gabrielyan: EU und EWR müssen von den Bürgern entschieden werden, ohne Eile",
     "it": "Gabrielyan: l'UE e l'UEEA devono essere decise dai cittadini, senza fretta"
   },
+  "https://armenieinfo.tv/mer-oughin-36846/": {
+    "src": "Khurshudyan: Erevan doit sortir les chemins de fer de la concession russe et viser l’UE en 2027",
+    "n": 1,
+    "de": "Churschudjan: Eriwan soll die Eisenbahnen aus der russischen Konzession nehmen und bis 2027 auf die EU zielen",
+    "it": "Khurshudyan: Erevan deve togliere le ferrovie dalla concessione russa e puntare all'UE entro il 2027"
+  },
   "https://armenieinfo.tv/mer-oughin-36853/": {
     "src": "Selon le journaliste Bagrat Estoukian, Ankara reste guidée par les intérêts de Bakou envers l’Arménie",
     "n": 1,
@@ -2210,24 +2210,6 @@
     "n": 1,
     "de": "Konsulardienste sollen umgehend modernisiert werden und Anträge auf Pässe sowie Personalausweise annehmen, so die Behörden",
     "it": "I servizi consolari saranno aggiornati tempestivamente e accetteranno le richieste di passaporti e carte d'identità, affermano le autorità"
-  },
-  "https://armenpress.am/en/article/1266894": {
-    "src": "Armenia expects clarity on new nuclear power unit selection in 2027",
-    "n": 1,
-    "de": "Armenien erwartet 2027 Klarheit über Auswahl des neuen Kernkraftwerkblocks",
-    "it": "L'Armenia attende chiarezza sulla scelta della nuova unità nucleare nel 2027"
-  },
-  "https://armenpress.am/en/article/1266896": {
-    "src": "Deputy defense minister visits troops at military bases",
-    "n": 1,
-    "de": "Vize-Verteidigungsminister besucht Truppen auf Militärstützpunkten",
-    "it": "Il viceministro della Difesa visita le truppe nelle basi militari"
-  },
-  "https://armenpress.am/en/article/1266897": {
-    "src": "ISU Grand Prix 2026 NHK Trophy: Armenia’s Akopova-Rakhmanin pair take bronze",
-    "n": 1,
-    "de": "ISU Grand Prix 2026 NHK Trophy: Armeniens Paar Akopova-Rakhmanin gewinnt Bronze",
-    "it": "ISU Grand Prix 2026 NHK Trophy: la coppia armena Akopova-Rakhmanin vince il bronzo"
   },
   "https://armenpress.am/en/article/1266899": {
     "src": "U.S. fund supports preservation of rare manuscripts at Matenadaran",
@@ -8444,6 +8426,12 @@
     "de": "Kuba verurteilt US-Angriff in Havanna und fordert Respekt für die Souveränität",
     "it": "Cuba condanna l'attacco statunitense all'Avana, chiede rispetto per la sovranità"
   },
+  "https://armenpress.am/en/article/1269430": {
+    "src": "TRIPP construction work planned to begin in 2027, minister says",
+    "n": 1,
+    "de": "TRIPP-Bauarbeiten sollen laut Minister 2027 beginnen",
+    "it": "I lavori di costruzione del TRIPP dovrebbero iniziare nel 2027, ha dichiarato il ministro"
+  },
   "https://armenpress.am/en/article/1269432": {
     "src": "No initiative to revise gas tariffs currently, PSRC chairman says",
     "n": 1,
@@ -8455,6 +8443,18 @@
     "n": 1,
     "de": "Russland verurteilt die von den USA begangene „unprovozierte Aggression“ gegen Kuba",
     "it": "La Russia condanna l'«aggressione non provocata» degli Stati Uniti contro Cuba"
+  },
+  "https://armenpress.am/en/article/1269438": {
+    "src": "Armenia interested in Russian proposal for new nuclear power plant, but no decision made yet – minister",
+    "n": 1,
+    "de": "Armenien ist an russischem Vorschlag für neues Kernkraftwerk interessiert, aber noch keine Entscheidung getroffen – Minister",
+    "it": "L'Armenia è interessata alla proposta russa per una nuova centrale nucleare, ma nessuna decisione è stata ancora presa – ministro"
+  },
+  "https://armenpress.am/en/article/1269440": {
+    "src": "Cuba says US 'unprovoked' attack violates international law and UN Charter",
+    "n": 1,
+    "de": "Kuba sagt, der US-Angriff ohne Provokation verstosse gegen Völkerrecht und UN-Charta",
+    "it": "Cuba dice che l'attacco 'non provocato' degli Stati Uniti viola il diritto internazionale e la Carta delle Nazioni Unite"
   },
   "https://armenpress.am/fr/article/1200174": {
     "src": "Les autorités vérifient les informations relatives à l'attaque contre la base de données du Bureau du Premier ministre arménien",
@@ -9635,6 +9635,12 @@
     "n": 1,
     "de": "Das Galakonzert des Festivals-Wettbewerbs „Varchafest 2026“ fand statt",
     "it": "Il concerto di gala del festival-concorso « Varchafest 2026 » si è tenuto"
+  },
+  "https://armenpress.am/fr/article/1269381": {
+    "src": "L’Arménie assurera la présidence de l’OSCE en 2030",
+    "n": 1,
+    "de": "Armenien übernimmt 2030 den Vorsitz der OSZE",
+    "it": "L'Armenia assumerà la presidenza dell'OSCE nel 2030"
   },
   "https://armenpress.am/fr/article/1269414": {
     "src": "Les États-Unis ont lancé \"une frappe de précision contre Cuba\", annonce Donald Trump",
@@ -11311,12 +11317,6 @@
     "n": 1,
     "de": "Das Medizinische Zentrum Gjumri (Armenien) ist nun mit einem digitalen Mammographiegerät der neuesten Generation ausgestattet",
     "it": "Il Centro medico di Gyumri (Armenia) è ora dotato di un mammografo digitale di ultima generazione"
-  },
-  "https://www.armenews.com/le-couple-karina-akopova-nikita-rakhmani-armenie-remporte-la-medaille-de-bronze-lors-dune-competition-internationale-de-patinage-artistique-trophee-nhk-au-japon/": {
-    "src": "Le couple Karina Akopova/Nikita Rakhmani (Arménie) remporte la médaille de bronze lors d’une compétition internationale de patinage artistique Trophée NHK au Japon",
-    "n": 1,
-    "de": "Paar Karina Akopova/Nikita Rakhmani (Armenien) gewinnt Bronzemedaille beim internationalen Eiskunstlaufwettbewerb NHK Trophy in Japan",
-    "it": "La coppia Karina Akopova/Nikita Rakhmani (Armenia) vince la medaglia di bronzo nella competizione internazionale di pattinaggio di figura Trofeo NHK in Giappone"
   },
   "https://www.armenews.com/le-festival-international-khatchatourian-propose-20-jours-de-musique-a-erevan/": {
     "src": "Le Festival international Khatchatourian propose 20 jours de musique à Erevan",
