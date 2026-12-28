@@ -1512,7 +1512,8 @@
     "attempts": 1,
     "resumes": {
       "fr": "Le président américain Donald Trump a déclaré que Washington était prêt à négocier avec Cuba, mais n'entendait pas attendre longtemps. Il a affirmé que le secrétaire d'État Marco Rubio s'était entretenu avec les dirigeants cubains la veille et leur avait exposé la vision américaine, ajoutant que les conditions étaient claires et que les dirigeants cubains devaient comprendre la sérieux des intentions américaines. Le ministre cubain des Affaires étrangères Bruno Rodríguez avait précédemment nié toute négociation avec Washington, alors que les États-Unis avaient mené des frappes aériennes contre le port de La Havane le 28 décembre, blessant une personne, ce qui avait conduit Cuba à rompre ses relations diplomatiques avec les États-Unis.",
-      "de": "Der amerikanische Präsident Donald Trump erklärte, dass Washington bereit sei, mit den kubanischen Behörden zu verhandeln, aber nicht lange warten wolle. Er sagte, der US-Außenminister Marco Rubio habe sich am Vorabend mit kubanischen Führern getroffen und die US-Sicht auf die Zukunft der Insel dargelegt. Trump betonte, die Bedingungen seien klar und die Geduld habe Grenzen; Kuba müsse die Seriosität der US-Intentionen verstehen. Nach US-Luftangriffen auf den Hafen von Havanna am 28. Dezember, bei denen nach kubanischen Behördenangaben eine Person verletzt wurde, habe Kuba die diplomatischen Beziehungen zu den USA abgebrochen."
+      "de": "Der amerikanische Präsident Donald Trump erklärte, dass Washington bereit sei, mit den kubanischen Behörden zu verhandeln, aber nicht lange warten wolle. Er sagte, der US-Außenminister Marco Rubio habe sich am Vorabend mit kubanischen Führern getroffen und die US-Sicht auf die Zukunft der Insel dargelegt. Trump betonte, die Bedingungen seien klar und die Geduld habe Grenzen; Kuba müsse die Seriosität der US-Intentionen verstehen. Nach US-Luftangriffen auf den Hafen von Havanna am 28. Dezember, bei denen nach kubanischen Behördenangaben eine Person verletzt wurde, habe Kuba die diplomatischen Beziehungen zu den USA abgebrochen.",
+      "it": "Il presidente americano Donald Trump ha dichiarato che Washington era pronta a negoziare con Cuba, ma non intendeva aspettare a lungo. Ha affermato che il segretario di Stato Marco Rubio si era intrattenuto con i dirigenti cubani il giorno prima esponendo loro la visione americana, aggiungendo che le condizioni erano chiare e che i leader cubani dovevano comprendere la serietà delle intenzioni americane. Il ministro cubano degli Esteri Bruno Rodríguez aveva in precedenza negato qualsiasi negoziato con Washington, mentre gli Stati Uniti avevano condotto raid aerei contro il porto dell'Avana il 28 dicembre, ferendo una persona, spingendo Cuba a rompere le relazioni diplomatiche con gli Stati Uniti."
     },
     "url": "https://armenpress.am/fr/article/1269487",
     "lang": "fr",
@@ -1523,7 +1524,8 @@
     "date": "2026-12-28T15:54:00.000Z",
     "checkedAt": "2026-12-28T20:31:32.588Z",
     "hash": "b49103df0fd6",
-    "lastCallAt": "2026-12-28T20:31:32.588Z"
+    "lastCallAt": "2026-12-28T21:32:58.575Z",
+    "trAttempts": 1
   },
   "https://armenpress.am/fr/article/1269493": {
     "attempts": 1,
@@ -3706,6 +3708,59 @@
     "checkedAt": "2026-12-28T20:31:32.588Z",
     "stub": true
   },
+  "https://asbarez.am/archives/515235": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/515235",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "«Ահա՛ Վայրը» Ուր Արուեստը Ապաստան Կը Գտնէ",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28125658/0000RJ-Film.jpg",
+    "rubric": "culture",
+    "date": "2026-12-28T20:58:04.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "hash": "88ffaf9d3a92",
+    "lastCallAt": "2026-12-28T21:32:58.575Z"
+  },
+  "https://asbarez.am/archives/515238": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/515238",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "ՀՄԸՄի Վաստակաւոր Ղեկավար Եւ Կրթական Մշակ Ռուբէն Գիւրջեան Ոչ Եւս Է",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28130325/1228Rouben-Gourjian.jpg",
+    "rubric": "societe",
+    "date": "2026-12-28T21:04:14.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "hash": "c3f5d67c25b3",
+    "lastCallAt": "2026-12-28T21:32:58.575Z"
+  },
+  "https://asbarez.am/archives/515250": {
+    "url": "https://asbarez.am/archives/515250",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "2030ին Հայաստան Պիտի Ստանձնէ ԵԱՀԿի Նախագահութիւնը",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28131623/1229OSCE.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-28T21:16:36.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "stub": true
+  },
+  "https://asbarez.am/archives/515256": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://asbarez.am/archives/515256",
+    "lang": "hy",
+    "source": "asbarez",
+    "title": "ԵԱՏՄէն Դուրս Գալու Պարագային Հայաստան Պիտի Զրկուի Շարք Մը Արտօնութիւններէ. Լաւրով",
+    "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28132257/1229EU-1-1.jpg",
+    "rubric": "armenie",
+    "date": "2026-12-28T21:19:49.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "hash": "22c85f0eecce",
+    "lastCallAt": "2026-12-28T21:32:58.575Z"
+  },
   "https://asbarez.com/haigazian-universitys-armenian-diaspora-research-center-publishes-book-on-armenians-of-greece/": {
     "url": "https://asbarez.com/haigazian-universitys-armenian-diaspora-research-center-publishes-book-on-armenians-of-greece/",
     "lang": "en",
@@ -5591,7 +5646,7 @@
     "lastCallAt": "2026-12-28T18:31:51.750Z"
   },
   "https://hy.armradio.am/archives/779930": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779930",
     "lang": "hy",
@@ -5600,9 +5655,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/4a44850a-1f5a-435a-f5c3-08df5c40fe43_w1023_r1_s-768x432.avif",
     "rubric": "monde",
     "date": "2026-12-28T18:55:00.000Z",
-    "checkedAt": "2026-12-28T20:31:32.588Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
     "hash": "150b6d570607",
-    "lastCallAt": "2026-12-28T20:31:32.588Z"
+    "lastCallAt": "2026-12-28T21:32:58.575Z"
   },
   "https://hy.armradio.am/archives/779934": {
     "url": "https://hy.armradio.am/archives/779934",
@@ -5716,8 +5771,10 @@
     "lastCallAt": "2026-12-28T18:31:51.750Z"
   },
   "https://med.news.am/en/news/43490": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "en": "Researchers from US and Kenyan institutions found that each additional year of average livestock life expectancy in Kenya is associated with 1.6 more new Brucella infections per 1,000 residents annually. The study analyzed blood samples from 1,480 residents and 5,627 animals across 15 villages in Marsabit and Kajiado counties in 2022–2023. Brucella antibodies were detected in about one in ten participants, indicating exposure but not confirming active disease. The link is attributed to drought adaptation, as herders increasingly keep camels, which live an average of 16 years—longer than cattle, sheep, or goats—allowing chronically infected animals to shed bacteria for extended periods."
+    },
     "url": "https://med.news.am/en/news/43490",
     "lang": "en",
     "source": "newsam",
@@ -5725,9 +5782,9 @@
     "image": "https://images.unsplash.com/photo-1510952267577-fc96d5ca660a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxN3x8Y2FtZWx8ZW58MHx8fHwxNzk4NDczMzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "rubric": "societe",
     "date": "2026-12-28T19:56:00.000Z",
-    "checkedAt": "2026-12-28T20:31:32.588Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
     "hash": "65c6ecf111bc",
-    "lastCallAt": "2026-12-28T20:31:32.588Z"
+    "lastCallAt": "2026-12-28T21:32:58.575Z"
   },
   "https://med.news.am/hy/news/43484": {
     "attempts": 2,
@@ -7727,9 +7784,9 @@
     "image": "https://news.am/storage/media/26/12/28/0oD83ViDzpNvRLV4.webp",
     "rubric": "economie",
     "date": "2026-12-28T18:52:00.000Z",
-    "checkedAt": "2026-12-28T20:31:32.588Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
     "hash": "77683b66bc51",
-    "lastCallAt": "2026-12-28T20:31:32.588Z"
+    "lastCallAt": "2026-12-28T21:32:58.575Z"
   },
   "https://news.am/hy/news/1084087": {
     "url": "https://news.am/hy/news/1084087",
@@ -7755,6 +7812,42 @@
     "checkedAt": "2026-12-28T20:31:32.588Z",
     "hash": "2dc6bf93a48e",
     "lastCallAt": "2026-12-28T20:31:32.588Z"
+  },
+  "https://news.am/hy/news/1084089": {
+    "url": "https://news.am/hy/news/1084089",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Վենսը չի մասնակցել Կուբային հարվածելու ծրագրի մշակմանը, առանցքային դեր է խաղացել Մարկո Ռուբիոն. CBS News",
+    "image": "https://news.am/storage/media/26/12/28/o6pXFp5YVyeuQ4qI.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T20:41:00.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084090": {
+    "url": "https://news.am/hy/news/1084090",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Կալլասը կասկածի տակ է դրել Կուբային ԱՄՆ-ի հասցրած հարվածի իրավական հիմքը և կողմերին դիվանագիտության դիմելու կոչ արել",
+    "image": "https://news.am/storage/media/26/12/28/bTk5X3slsxMjK2wQ.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T20:58:00.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084091": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1084091",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Զելենսկին շնորհավորել է Ռադոմիր Սաիչիչին Սերբիայի նախագահ ընտրվելու առթիվ և առաջարկել ընդլայնել համագործակցությունը",
+    "image": "https://news.am/storage/media/26/12/28/idovLTgPyhU72l25.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T21:28:00.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "hash": "31046c502517",
+    "lastCallAt": "2026-12-28T21:32:58.575Z"
   },
   "https://news.am/hy/news/1084093": {
     "attempts": 0,
@@ -7815,6 +7908,17 @@
     "rubric": "politique",
     "date": "2026-12-28T19:34:27.000Z",
     "checkedAt": "2026-12-28T20:31:32.588Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084106": {
+    "url": "https://news.am/hy/news/1084106",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Տաշիր» բարեգործական ընկերության նվերներն այսօր հասան Հացավանի և Դաստակերտի փոքրիկներին․ Յոլյան",
+    "image": "https://news.am/storage/media/26/12/29/uz2VnHQ0hzLbXVyY.webp",
+    "rubric": "societe",
+    "date": "2026-12-28T20:47:04.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
     "stub": true
   },
   "https://news.am/ru/news/1083877": {
@@ -9307,6 +9411,42 @@
     "checkedAt": "2026-12-28T20:31:32.588Z",
     "hash": "c55ccbf41832",
     "lastCallAt": "2026-12-28T20:31:32.588Z"
+  },
+  "https://news.am/ru/news/1084089": {
+    "url": "https://news.am/ru/news/1084089",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "CBS News: Вэнс остался в стороне от планирования удара по Кубе — ключевую роль сыграл Марко Рубио",
+    "image": "https://news.am/storage/media/26/12/28/o6pXFp5YVyeuQ4qI.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T20:41:00.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084090": {
+    "url": "https://news.am/ru/news/1084090",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Каллас усомнилась в правовой основе удара США по Кубе и призвала стороны к дипломатии",
+    "image": "https://news.am/storage/media/26/12/28/bTk5X3slsxMjK2wQ.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T20:58:00.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084091": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1084091",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Зеленский поздравил Радомира Саичича с победой на выборах президента Сербии и предложил расширить сотрудничество",
+    "image": "https://news.am/storage/media/26/12/28/idovLTgPyhU72l25.webp",
+    "rubric": "politique",
+    "date": "2026-12-28T21:28:00.000Z",
+    "checkedAt": "2026-12-28T21:32:58.575Z",
+    "hash": "8bdb16265388",
+    "lastCallAt": "2026-12-28T21:32:58.575Z"
   },
   "https://news.am/ru/news/1084093": {
     "attempts": 1,
