@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-28",
+  "lang": "en",
+  "generatedAt": "2026-12-28T03:06:31.613Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Daily briefing of Armenian news highlights.",
+  "topics": [
+    {
+      "title": "Armenia to chair OSCE in 2030",
+      "text": "Armenia is expected to assume the Chairpersonship of the Organization for Security and Co-operation in Europe (OSCE) in 2030, according to recent reports.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083825",
+          "title": "Armenia expected to assume the Chairpersonship of the OSCE in 2030"
+        }
+      ]
+    },
+    {
+      "title": "Justice minister open to limiting citizenship revocation",
+      "text": "The Justice minister has expressed openness to limiting the revocation of citizenship exclusively to dual nationals.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016259",
+          "title": "Justice minister open to limiting citizenship revocation to dual nationals"
+        }
+      ]
+    },
+    {
+      "title": "Armenia rejects weakening dram for exporters",
+      "text": "The Governor of Armenia's Central Bank has rejected proposals to weaken the national currency, the dram, arguing it would not help exporters.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016258",
+          "title": "Armenia's Central Bank governor rejects weakening dram to help exporters"
+        }
+      ]
+    },
+    {
+      "title": "Virus linked to multiple sclerosis",
+      "text": "A virus carried by approximately 95% of the population may trigger multiple sclerosis, according to a study published in Nature Communications.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43473",
+          "title": "Nature Communications: A virus carried by 95% of people may trigger multiple sclerosis"
+        }
+      ]
+    },
+    {
+      "title": "Blood test for early breast cancer detection",
+      "text": "Scientists are exploring a new approach using blood tests to detect breast cancer before a tumor becomes visible.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://med.news.am/en/news/43480",
+          "title": "Could a blood test detect breast cancer before a tumor is visible? Scientists explore a new approach"
+        }
+      ]
+    }
+  ]
+}
