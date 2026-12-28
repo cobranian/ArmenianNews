@@ -12,6 +12,7 @@
 // Module plat, sans React ni DOM : `store` (localStorage par défaut) se
 // remplace dans test/music-now.test.mjs.
 import { debrouiller } from './brouillage.js'
+import { creerCoffre } from './coffre.js'
 
 export const KEY = 'music-now'
 export const FRESH_MS = 30 * 60 * 1000 // au-delà, on ne reprend pas tout seul
@@ -129,6 +130,36 @@ export function readReprise(search) {
   const s = q.get('s') ?? ''
   return { slug: m[1], k: Number(m[2]), pos: Math.max(0, parseInt(q.get('t'), 10) || 0), id: ID.test(id) ? id : '', service: SERVICE.test(s) ? s : '' }
 }
+// Le fichier d'un artiste, quel que soit l'état du paquet servi par la page
+// Musique : en clair, scellé (brouillage.js) ou sous enveloppe (28 déc. 2026 :
+// fichier chiffré, à une adresse que seul le gardien donne, avec un fichier de
+// secours quand il se tait — coffre.js). C'est index.json qui le dit : `env`
+// présent = sous enveloppe. Sans index lisible, on lit le fichier comme avant.
+// Rend le fichier (encore scellé ou déjà en clair : queueFrom lit les deux),
+// ou null — jamais d'exception : sans file, la barre ne reprend pas, c'est tout.
+// `lire` : fetch. Sous enveloppe, un artiste absent de l'index n'est pas
+// demandé au gardien, qui donnerait une adresse à tout nom bien formé.
+const MUSIC_DATA = '/musique-app/music/'
+export async function loadArtistFile(slug, { lire, base = MUSIC_DATA, delaiMs } = {}) {
+  const json = (url, options) => lire(url, options).then((r) => (r.ok ? r.json() : null))
+  try {
+    const index = debrouiller(await json(`${base}index.json`).catch(() => null))
+    if (!index?.env?.g) return await json(`${base}artists/${slug}.json`)
+    if (!index.artists?.some((a) => a.slug === slug)) return null
+    const coffre = creerCoffre({
+      base,
+      gardien: index.env.g,
+      jour: index.built,
+      lire,
+      relireJour: () => json(`${base}index.json`, { cache: 'no-store' }).then((i) => debrouiller(i).built),
+      ...(delaiMs ? { delaiMs } : {}),
+    })
+    return await coffre.ouvrir(`artists/${slug}`)
+  } catch {
+    return null
+  }
+}
+
 // La file à reprendre, depuis le fichier de l'artiste du catalogue : la
 // chanson demandée, les 5 d'avant (pour « précédente ») et les suivantes,
 // 50 en tout, au format de la page Musique.

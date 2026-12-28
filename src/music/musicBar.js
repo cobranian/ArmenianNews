@@ -20,7 +20,7 @@
 // le son (aucun geste du visiteur sur cette page) : `blocked` le signale, et
 // un appui sur ▶ dans le lecteur suffit ensuite.
 import { engine } from '../radio/engine.js'
-import { readNow, writeNow, consented, withReprise, readReprise, queueFrom, allow, keepService, fromSister, onTestHost } from './musicNow.js'
+import { readNow, writeNow, consented, withReprise, readReprise, queueFrom, allow, keepService, fromSister, onTestHost, loadArtistFile } from './musicNow.js'
 import { SITES } from '../../sites.config.js'
 
 // Les deux vitrines en ligne, et leurs canaux d'essai quand le site est bâti
@@ -127,9 +127,8 @@ export function createMusicBar({ win = window, doc = document, host = null, radi
       if (sister) keepService(rep.service)
       if (!consented() && sister) allow()
       if (!consented()) return false
-      win
-        .fetch(`/musique-app/music/artists/${rep.slug}.json`)
-        .then((r) => (r.ok ? r.json() : null))
+      // paquet en clair, scellé ou sous enveloppe : loadArtistFile lit les trois
+      loadArtistFile(rep.slug, { lire: (url, options) => win.fetch(url, options) })
         .then((a) => {
           const queue = queueFrom(a, rep)
           if (!queue || state.active) return

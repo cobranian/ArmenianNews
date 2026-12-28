@@ -1,6 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { KEY, FRESH_MS, readNow, writeNow, ytOf, nextPlayable, coverOf, consented, withReprise, readReprise, queueFrom, fromSister, onTestHost } from '../src/music/musicNow.js'
+import { existsSync, readFileSync } from 'node:fs'
+import { KEY, FRESH_MS, readNow, writeNow, ytOf, nextPlayable, coverOf, consented, withReprise, readReprise, queueFrom, fromSister, onTestHost, loadArtistFile } from '../src/music/musicNow.js'
+import { brouiller } from '../src/music/brouillage.js'
+import { cleDuJour, adresse, cleFichier, chiffrer, vers64 } from '../src/music/enveloppe.js'
 import { fold, findArtist, pickDays } from '../src/music/musicUne.js'
 import { MUSIC_STRINGS } from '../src/music/musicStrings.js'
 
@@ -142,4 +145,101 @@ test('reprise : un fichier d artiste scellé donne la même file que le fichier 
   assert.deepEqual(q, queueFrom(clair, rep))
   assert.equal(q.songs.length, 2)
   assert.equal(q.songs[0].links.youtube, 'dQw4w9WgXcQ')
+})
+
+// Paquet sous enveloppe (anti-copie, plan 2) : le fichier d'artiste est chiffré, rangé à une adresse que seul le
+// gardien donne, avec un fichier de secours quand il se tait. La barre doit reconstituer la MÊME file dans les
+// trois états du paquet : en clair, scellé, sous enveloppe.
+const CLAIR = { slug: 'a', name: 'A', cover: '', songs: [
+  { t: 'Ov sirun', id: 'yt:dQw4w9WgXcQ', c: 'yt', l: { youtube: 'dQw4w9WgXcQ', deezer: '3135556' } },
+  { t: 'Dle yaman', id: 'sp:4uLU6hMCjMI75M1A2tKUQC', c: '', l: { spotify: '4uLU6hMCjMI75M1A2tKUQC' } }] }
+const REP = { slug: 'a', k: 0, pos: 12, id: 'yt:dQw4w9WgXcQ', service: '' }
+const BASE = '/musique-app/music/'
+const GARDIEN = 'https://gardien.exemple'
+const reponse = (status, corps) => ({
+  ok: status >= 200 && status < 300, status,
+  json: async () => JSON.parse(new TextDecoder().decode(corps)),
+  arrayBuffer: async () => corps.buffer.slice(corps.byteOffset, corps.byteOffset + corps.byteLength),
+})
+const texte = (o) => new TextEncoder().encode(JSON.stringify(o))
+// Un faux hébergeur : les fichiers du paquet par adresse, le gardien selon `gardien(url)`.
+async function paquet({ enveloppe, secours, gardien }) {
+  const jour = '2026-12-28'
+  const cleJour = await cleDuJour('essai', jour)
+  const scelle = brouiller(CLAIR, 'cle-essai')
+  const fichiers = new Map()
+  const index = { built: jour, artists: [{ slug: 'a', name: 'A' }] }
+  if (enveloppe) {
+    index.env = { g: GARDIEN }
+    const a = await adresse(cleJour, 'artists/a')
+    fichiers.set(`${BASE}s/${a}.bin`, await chiffrer(texte(scelle), await cleFichier(cleJour, 'artists/a')))
+    if (secours) fichiers.set(`${BASE}secours.json`, texte({ j: jour, k: vers64(cleJour) }))
+  } else {
+    fichiers.set(`${BASE}artists/a.json`, texte(scelle))
+  }
+  fichiers.set(`${BASE}index.json`, texte(index))
+  const vus = []
+  const lire = async (url, options) => {
+    vus.push(url)
+    if (url.startsWith(GARDIEN)) {
+      if (gardien === 'muet') return new Promise((_, rejeter) => options.signal.addEventListener('abort', () => rejeter(new Error('abandon'))))
+      if (gardien === 'panne') return reponse(503, texte({}))
+      const nom = new URL(url).searchParams.get('n')
+      return reponse(200, texte({ a: await adresse(cleJour, nom), k: vers64(await cleFichier(cleJour, nom)), x: 14400 }))
+    }
+    return fichiers.has(url) ? reponse(200, fichiers.get(url)) : reponse(404, texte({}))
+  }
+  return { lire, vus }
+}
+
+test('reprise : paquet sous enveloppe, la file est celle du fichier en clair', async () => {
+  const { lire, vus } = await paquet({ enveloppe: true, gardien: 'ok' })
+  const fichier = await loadArtistFile('a', { lire })
+  assert.deepEqual(queueFrom(fichier, REP), queueFrom(CLAIR, REP))
+  assert.ok(vus.some((u) => u.startsWith(`${GARDIEN}/c?n=artists%2Fa&j=2026-12-28`)), 'le gardien est interrogé')
+  assert.ok(!vus.includes(`${BASE}artists/a.json`), 'le fichier en clair n est pas demandé')
+})
+
+test('reprise : gardien muet ou en panne, le fichier de secours suffit', async () => {
+  for (const gardien of ['muet', 'panne']) {
+    const { lire, vus } = await paquet({ enveloppe: true, secours: true, gardien })
+    const fichier = await loadArtistFile('a', { lire, delaiMs: 20 })
+    assert.deepEqual(queueFrom(fichier, REP), queueFrom(CLAIR, REP), gardien)
+    assert.ok(vus.includes(`${BASE}secours.json`), gardien)
+  }
+})
+
+test('reprise : ni gardien ni secours, pas de file et pas d exception', async () => {
+  const { lire } = await paquet({ enveloppe: true, gardien: 'panne' })
+  assert.equal(await loadArtistFile('a', { lire, delaiMs: 20 }), null)
+})
+
+test('reprise : paquet seulement scellé, ou index illisible, lecture directe comme avant', async () => {
+  const { lire, vus } = await paquet({ enveloppe: false })
+  assert.deepEqual(queueFrom(await loadArtistFile('a', { lire }), REP), queueFrom(CLAIR, REP))
+  assert.ok(!vus.some((u) => u.startsWith(GARDIEN)))
+  // index.json absent (paquet d'avant, panne) : le fichier d'artiste se lit quand même
+  const sansIndex = async (url) => (url.endsWith('index.json') ? reponse(404, texte({})) : lire(url))
+  assert.deepEqual(queueFrom(await loadArtistFile('a', { lire: sansIndex }), REP), queueFrom(CLAIR, REP))
+})
+
+test('reprise : sous enveloppe, un artiste absent de l index n est pas demandé au gardien', async () => {
+  const { lire, vus } = await paquet({ enveloppe: true, gardien: 'ok' })
+  assert.equal(await loadArtistFile('inconnu', { lire }), null)
+  assert.ok(!vus.some((u) => u.startsWith(GARDIEN)))
+})
+
+// Les trois modules viennent du catalogue : une retouche ici divergerait en silence du gardien et de la page.
+test('modules du catalogue : copies marquées, et identiques à l original quand le dossier voisin existe', () => {
+  for (const nom of ['enveloppe.js', 'coffre.js', 'brouillage.js']) {
+    const copie = readFileSync(new URL(`../src/music/${nom}`, import.meta.url), 'utf8').replace(/\r/g, '')
+    const [entete, ...reste] = copie.split('\n')
+    assert.equal(entete, `// Copie exacte de armenianmusicapp/maquette/src/${nom} (dépôt du catalogue) : ne pas modifier ici.`)
+    for (const voisin of ['armenianmusicapp-anti-copie', 'armenianmusicapp']) {
+      const original = new URL(`../../${voisin}/maquette/src/${nom}`, import.meta.url)
+      if (!existsSync(original)) continue
+      assert.equal(reste.join('\n'), readFileSync(original, 'utf8').replace(/\r/g, ''), `${nom} diffère de ${voisin}`)
+      break
+    }
+  }
 })
