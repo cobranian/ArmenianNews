@@ -71,7 +71,7 @@ test('rewrites : la page de destination seulement quand aucun fichier ne répond
 })
 
 test('rewrites : sans `rewrites`, rien ne change ; une forme inconnue est refusée', () => {
-  const sans = { hosting: fb.hosting.map(({ rewrites, ...h }) => h) }
+  const sans = { hosting: fb.hosting.map((h) => Object.fromEntries(Object.entries(h).filter(([k]) => k !== 'rewrites'))) }
   assert.ok(!caddyfileFrom(sans, { hosts: HOSTS, tls: 'acme' }).includes('rewrite @w'))
   const glob = { hosting: [{ ...fb.hosting[0], rewrites: [{ source: '**', destination: '/index.html' }] }] }
   assert.throws(() => caddyfileFrom(glob, { hosts: HOSTS, tls: 'acme' }), /réécriture non prise en charge/)

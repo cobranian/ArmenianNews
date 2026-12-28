@@ -73,7 +73,7 @@ function httpsBlock(site, { host, root }, tls) {
   // le fichier lui-même. La requête et l'adresse affichée ne changent pas.
   const rewrites = site.rewrites || []
   rewrites.forEach((r, i) => {
-    if (!r.regex || !/^\/[A-Za-z0-9_\/.-]+$/.test(r.destination || '')) throw new Error(`réécriture non prise en charge : ${JSON.stringify(r)}`)
+    if (!r.regex || !/^\/[A-Za-z0-9_/.-]+$/.test(r.destination || '')) throw new Error(`réécriture non prise en charge : ${JSON.stringify(r)}`)
     lines.push(
       `${t}@w${i}s {`, `${t}${t}path_regexp ${raw(r.regex)}`, `${t}${t}path */`, `${t}${t}not file {path}index.html`, `${t}}`,
       `${t}@w${i}f {`, `${t}${t}path_regexp ${raw(r.regex)}`, `${t}${t}not path */`, `${t}${t}not file {path}`, `${t}}`,
