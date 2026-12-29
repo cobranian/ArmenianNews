@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-29",
+  "lang": "de",
+  "generatedAt": "2026-12-29T03:31:59.584Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Die armenische Nachrichtenlage am heutigen Tag wird von innenpolitischen Entwicklungen, regionalen Beziehungen und internationalen Themen bestimmt.",
+  "topics": [
+    {
+      "title": "Armenien: Politische Ernennung und Sicherheit",
+      "text": "Der Physiker Sargis Hakobyan wurde zum Leiter des Komitees für höhere Bildung und Wissenschaft in Armenien ernannt. Gleichzeitig warnt ein Forscher vor ernsthaften wirtschaftlichen und sicherheitspolitischen Bedrohungen durch Russland. Auch der Abgeordnete des Zivilen Vertragspartei kritisiert, dass der EU-Beitritt unter äußeren Druck erfolgt.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36827/",
+          "title": "Selon un chercheur, l’Arménie doit évaluer sérieusement les menaces économiques et sécuritaires russes"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-physicien-sargis-hakobyan-nomme-a-la-tete-du-comite-de-lenseignement-superieur-et-de-la-science-en-armenie/",
+          "title": "Le physicien Sargis Hakobyan nommé à la tête du Comité de l’enseignement supérieur et de la science en Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36860/",
+          "title": "Un député du Parti du contrat civil juge l’adhésion à l’UEEA dictée par des pressions extérieures"
+        }
+      ]
+    },
+    {
+      "title": "Armenien und Türkei: Infrastruktur und Grenzübergänge",
+      "text": "In Margara soll ein zweiter Grenzübergang für den Bau vorbereitet werden. In Idjevan legte der Premierminister den Grundstein für ein Fußballstadion, das nach UEFA-Standards errichtet werden soll. Diese Projekte unterstreichen den Ausbau der Infrastruktur.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269459",
+          "title": "L’Arménie et la Turquie discutent de la construction d’un second pont frontalier dans le secteur de Margara"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269397",
+          "title": "À Idjevan, le Premier ministre a assisté à la cérémonie de pose de la première pierre d’un stade de football conforme aux normes de l’UEFA"
+        }
+      ]
+    },
+    {
+      "title": "Armenien und Russland: Wirtschaftliche Entwicklungen",
+      "text": "Nach Angaben aus Moskau ist der Handel zwischen Armenien und Russland in diesem Jahr gesunken. Der Gouverneur der Zentralbank Armeniens lehnt eine Schwächung des Dram ab, um Exporteure zu unterstützen.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/fr/news/1016258",
+          "title": "Le gouverneur de la Banque centrale d’Arménie s’oppose à un affaiblissement du dram pour soutenir les exportateurs"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/selon-moscou-le-commerce-entre-larmenie-et-la-russie-a-recule-cette-annee/",
+          "title": "Selon Moscou, le commerce entre l’Arménie et la Russie a reculé cette année"
+        }
+      ]
+    },
+    {
+      "title": "Kaukasus und internationale Beziehungen",
+      "text": "Armenien und Georgien wollen ihr strategisches Partnerschaftsverhältnis vertiefen. Der Journalist Bagrat Estoukian beobachtet, dass Ankara weiterhin die Interessen Bakus gegenüber Armeniens verfolgt. Zudem plant Armenien, die Eisenbahnen aus russischem Konzessionsbereich bis 2027 für die EU zu gewinnen.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36846/",
+          "title": "Khurshudyan: Erevan doit sortir les chemins de fer de la concession russe et viser l’UE en 2027"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269430",
+          "title": "Le lancement des travaux de construction dans le cadre du projet TRIPP est prévu pour 2027, selon Khudatyan"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/armenie-georgie-erevan-et-tbilissi-veulent-approfondir-leur-partenariat-strategique",
+          "title": "Arménie-Géorgie : Erevan et Tbilissi veulent approfondir leur partenariat stratégique"
+        }
+      ]
+    },
+    {
+      "title": "Kulturentwicklung und Gedenken",
+      "text": "Die Nationale Galerie Armenien eröffnet einen Shop, ein Café und eine Bibliothek. Gleichzeitig gedenkt die armenische Gemeinschaft des Todes des Katholikos Lukas I. von Erzerum. Im kulturellen Bereich wird zudem das Werk „Monte“ zwischen historischer Erinnerung und cineastischer Narration bewertet.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-28/",
+          "title": "Figure arménienne — Mort du catholicos Lucas Ier d’Erzeroum"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/la-galerie-nationale-darmenie-ouvre-une-boutique-un-cafe-et-une-bibliotheque",
+          "title": "La Galerie nationale d’Arménie ouvre une boutique, un café et une bibliothèque"
+        }
+      ]
+    },
+    {
+      "title": "Internationale Themen: Kuba und Nahost",
+      "text": "Die UNO-Generalversammlung hat die US-Schläge gegen Kuba verurteilt. Auch Kuba selbst reagiert mit Forderungen nach sofortigem Stopp militärischer Operationen. Die USA signalisieren jedoch Verhandlungsbereitschaft, wollen aber nicht lange warten.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269493",
+          "title": "Le secrétaire général de l’ONU a condamné les frappes américaines contre Cuba"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269487",
+          "title": "Les États-Unis sont prêts à négocier avec Cuba, mais n’entendent pas attendre longtemps"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269441",
+          "title": "Le Mexique a appelé à l’arrêt immédiat des opérations militaires contre Cuba"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269429",
+          "title": "Cette agression constitue une violation du droit international : déclaration du ministère cubain des Communications"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269414",
+          "title": "Les États-Unis ont lancé \"une frappe de précision contre Cuba\", annonce Donald Trump"
+        }
+      ]
+    }
+  ]
+}

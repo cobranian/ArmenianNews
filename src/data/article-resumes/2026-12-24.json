@@ -5695,6 +5695,8 @@
     "lastCallAt": "2026-12-27T19:32:33.915Z"
   },
   "https://hy.armradio.am/archives/779138": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779138",
     "lang": "hy",
     "source": "armradio",
@@ -5702,8 +5704,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/4G3A0870-768x512.webp",
     "rubric": "sports",
     "date": "2026-12-24T17:56:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "400deb199f12",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://hy.armradio.am/archives/779141": {
     "attempts": 1,
