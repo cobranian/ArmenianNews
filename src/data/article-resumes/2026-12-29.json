@@ -198,7 +198,7 @@
     "lastCallAt": "2026-12-29T05:31:12.476Z"
   },
   "https://armenpress.am/en/article/1269501": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {
       "it": "I prezzi del petrolio sono saliti il 28 dicembre. Il prezzo del WTI Crude Oil alla NYMEX è salito dello 0,36% a 80,92 dollari al barile. Il prezzo del Brent Crude Oil all'ICE è salito dello 0,83% a 91,34 dollari al barile."
     },
@@ -209,9 +209,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/NvTDa0DVuRfLXb9Y5OIa0Txl6kc6qM3EdcdhoP9H.webp",
     "rubric": "economie",
     "date": "2026-12-29T04:56:00.000Z",
-    "checkedAt": "2026-12-29T13:31:25.105Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
     "hash": "090c97b22ac8",
-    "lastCallAt": "2026-12-29T13:31:25.105Z"
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
   "https://armenpress.am/en/article/1269502": {
     "attempts": 1,
@@ -691,7 +691,7 @@
     "lastCallAt": "2026-12-29T13:31:25.105Z"
   },
   "https://armenpress.am/en/article/1269557": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/en/article/1269557",
     "lang": "en",
@@ -700,7 +700,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/gWiTlqMV0m7roGMAai5sk0oS7OOaZHucxzdetmVb.webp",
     "rubric": "armenie",
     "date": "2026-12-29T12:33:00.000Z",
-    "checkedAt": "2026-12-29T13:31:25.105Z"
+    "checkedAt": "2026-12-29T13:54:10.743Z"
   },
   "https://armenpress.am/en/article/1269559": {
     "attempts": 1,
@@ -1720,7 +1720,7 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1269562": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269562",
     "lang": "hy",
@@ -1729,9 +1729,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/t75KZ5o3BHjTWOSXbhwYlPaRLcQu96r5kLQPQdA1.webp",
     "rubric": "armenie",
     "date": "2026-12-29T13:09:00.000Z",
-    "checkedAt": "2026-12-29T13:31:25.105Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
     "hash": "096b8c5a9bb1",
-    "lastCallAt": "2026-12-29T13:31:25.105Z"
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
   "https://armenpress.am/hy/article/1269563": {
     "url": "https://armenpress.am/hy/article/1269563",
@@ -1757,6 +1757,20 @@
     "checkedAt": "2026-12-29T13:31:25.105Z",
     "hash": "ee4f4589cb04",
     "lastCallAt": "2026-12-29T13:31:25.105Z"
+  },
+  "https://armenpress.am/hy/article/1269566": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269566",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Լեհաստանի վարչապետը զգուշացրել է ՆԱՏՕ-ի դաշնակիցներին պառակտելու Ռուսաստանի փորձերի մասին",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/dMyRdWBAFq9ZIT9yzpugnbEXuGrFVfaptFi2lPe9.webp",
+    "rubric": "monde",
+    "date": "2026-12-29T13:44:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "hash": "0b33ac9348ca",
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
   "https://armenpress.am/ru/article/1269496": {
     "attempts": 1,
@@ -2257,6 +2271,18 @@
     "checkedAt": "2026-12-29T13:31:25.105Z",
     "stub": true
   },
+  "https://armenpress.am/ru/article/1269557": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/ru/article/1269557",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Руководитель Инспекционного органа по безопасности пищевых продуктов и его заместитель освобождены от занимаемых должностей",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/gWiTlqMV0m7roGMAai5sk0oS7OOaZHucxzdetmVb.webp",
+    "rubric": "armenie",
+    "date": "2026-12-29T13:38:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z"
+  },
   "https://armenpress.am/ru/article/1269558": {
     "attempts": 1,
     "resumes": {
@@ -2299,8 +2325,10 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1269564": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "Центробанк Армении сообщил, что 29 декабря курс доллара США вырос на 0.29 драм и составил 357.23 драм, евро — на 0.1 драм до 381.38 драм, российский рубль — на 0.0009 драм до 4.3385 драм, а британский фунт — на 0.83 драм до 456.68 драм. ЦБ также установил цену золота, которая выросла на 33 драм и составила 41137 драм."
+    },
     "url": "https://armenpress.am/ru/article/1269564",
     "lang": "ru",
     "source": "armenpress",
@@ -2308,9 +2336,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/28/htivT7hHujateuc6JF5pBzlNYIAtuCkAQEqKeSX0.webp",
     "rubric": "economie",
     "date": "2026-12-29T13:16:00.000Z",
-    "checkedAt": "2026-12-29T13:31:25.105Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
     "hash": "4bcbc3b48eb7",
-    "lastCallAt": "2026-12-29T13:31:25.105Z"
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
   "https://civilnet.am/en/news/1016294": {
     "attempts": 1,
@@ -3302,7 +3330,7 @@
     "lastCallAt": "2026-12-19T00:31:58.903Z"
   },
   "https://courrier.am/serguei-lavrov-larmenie-nest-quun-pion-dans-la-croisade-de-loccident-contre-la-russie": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://courrier.am/serguei-lavrov-larmenie-nest-quun-pion-dans-la-croisade-de-loccident-contre-la-russie",
     "lang": "fr",
@@ -3311,9 +3339,9 @@
     "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_17.png.avif?itok=j1qM9_-p",
     "rubric": "politique",
     "date": "2026-12-29T06:07:00.000Z",
-    "checkedAt": "2026-12-29T13:31:25.105Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
     "hash": "dc909ac4b8d3",
-    "lastCallAt": "2026-12-29T13:31:25.105Z"
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
   "https://courrier.am/simon-abgarian-invite-dhonneur-des-rencontres-theatrales-francophones-erevan": {
     "attempts": 1,
@@ -3933,6 +3961,20 @@
     "checkedAt": "2026-12-29T13:31:25.105Z",
     "stub": true
   },
+  "https://hy.armradio.am/archives/780156": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/780156",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Մինչև 200 հազար դրամ աշխատավարձ ստացողները դեկտեմբերից դառնում են ապահովագրավճար վճարողներ․ ՊԵԿ",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/OfXTWWh9wD0aVLng-768x619.webp",
+    "rubric": "societe",
+    "date": "2026-12-29T13:36:56.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "hash": "6ed813b9c66a",
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
+  },
   "https://med.news.am/hy/news/43491": {
     "attempts": 1,
     "resumes": {},
@@ -4305,6 +4347,17 @@
     "hash": "b78cea1606a2",
     "lastCallAt": "2026-12-29T11:34:08.319Z"
   },
+  "https://news.am/en/news/1084217": {
+    "url": "https://news.am/en/news/1084217",
+    "lang": "en",
+    "source": "newsam",
+    "title": "US dollar, euro exchange rates slightly increase in Armenia",
+    "image": "https://news.am/storage/media/26/12/29/LrI9hD1mhO8ekAjw.webp",
+    "rubric": "economie",
+    "date": "2026-12-29T12:04:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1084103": {
     "attempts": 2,
     "resumes": {
@@ -4629,6 +4682,17 @@
     "checkedAt": "2026-12-29T07:31:56.434Z",
     "hash": "93dc6eb72a17",
     "lastCallAt": "2026-12-29T07:31:56.434Z"
+  },
+  "https://news.am/hy/news/1084146": {
+    "url": "https://news.am/hy/news/1084146",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սուդանը «ագրեսոր պետություն» է ճանաչել հարևան Եթովպիային",
+    "image": "https://news.am/storage/media/26/12/29/TJrJ7fAecL2rxj39.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:11:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
   },
   "https://news.am/hy/news/1084150": {
     "attempts": 2,
@@ -4993,7 +5057,7 @@
     "lastCallAt": "2026-12-29T12:30:44.198Z"
   },
   "https://news.am/hy/news/1084207": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1084207",
     "lang": "hy",
@@ -5002,9 +5066,9 @@
     "image": "https://news.am/storage/media/26/12/29/K919ag8ROJBwPScx.webp",
     "rubric": "culture",
     "date": "2026-12-29T11:47:27.000Z",
-    "checkedAt": "2026-12-29T13:31:25.105Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
     "hash": "6350a032da93",
-    "lastCallAt": "2026-12-29T13:31:25.105Z"
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
   "https://news.am/hy/news/1084208": {
     "attempts": 1,
@@ -5157,6 +5221,53 @@
     "checkedAt": "2026-12-29T13:31:25.105Z",
     "stub": true
   },
+  "https://news.am/hy/news/1084227": {
+    "url": "https://news.am/hy/news/1084227",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսրայելի ոստիկանությունը կձերբակալի «Մահ արաբներին» կարգախոսն օգտագործող անձանց",
+    "image": "https://news.am/storage/media/26/05/14/casDek1vXxBISiY4.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:23:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084228": {
+    "url": "https://news.am/hy/news/1084228",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ-ը հարձակվում է Կուբայի վրա՝ Թեհրանի հետ առճակատման ռազմավարական ձախողումները քողարկելու համար․ Ղալիբաֆ",
+    "image": "https://news.am/storage/media/26/12/04/JssULoTOGXfxM5JB.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:36:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084229": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1084229",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Արյան համն առավ»․ Axios-ը բացահայտել է Կուբային հարվածելու Թրամփի դրդապատճառներն ու ծրագիրը",
+    "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:49:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "hash": "426e22808105",
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
+  },
+  "https://news.am/hy/news/1084232": {
+    "url": "https://news.am/hy/news/1084232",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սպայկան մեր վերջնահաշվարկի 50%-ը իրեն է պահում, 350 հազար դրամի պահում են արել. ակցիա",
+    "image": "https://i.ytimg.com/vi/L27jgJ5QRaU/maxresdefault.jpg",
+    "rubric": "economie",
+    "date": "2026-12-29T13:05:44.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1084235": {
     "url": "https://news.am/hy/news/1084235",
     "lang": "hy",
@@ -5167,6 +5278,44 @@
     "date": "2026-12-29T13:15:00.000Z",
     "checkedAt": "2026-12-29T13:31:25.105Z",
     "stub": true
+  },
+  "https://news.am/hy/news/1084238": {
+    "url": "https://news.am/hy/news/1084238",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփը Պուտինին չէր զգուշացրել Կուբայի վրա ԱՄՆ-ի հասցրած հարվածի մասին․ Պեսկով",
+    "image": "https://news.am/storage/media/26/06/05/g3E4PxvPpu4lAyoq.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:31:48.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084244": {
+    "url": "https://news.am/hy/news/1084244",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հայաստանում Ռուսաստանի դեսպանության նախկին խորհրդական-դեսպանորդը դարձել է Լիխտենշտեյնում ՌԴ դեսպան",
+    "image": "https://news.am/storage/media/26/12/29/qFTZ5UVxLRFp669E.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:42:17.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084247": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Եկոնոմիկայի նախարար Գևորգ Պապոյանը ֆեյսբուքյան էջում համեմատեց 2020 և 2026թ.թ. գինու արտահանման ցուցանիշները։ 2020թ. արտահանվել է շուրջ 2.6 մլն լիտր գինի, իսկ 2026թ. առաջին 11 ամսում՝ շուրջ 3.0 մլն լիտր։ Այս տարվա 11 ամսում 15.4 տոկոսով ավել գինի է արտահանվել, քան ողջ 2020թ.ին։ Նախարարի ներկայացրած թվերը համապատասխանում են ԱՏԳ 2204 ապրանքախմբի ցուցանիշներին, որը կոչվում է «բնական խաղողի գինիներ ներառյալ թունդացված գինիները». 2020 թ. խաղողի գինու արտահանումը կազմել է 2 մլն 617 հազար լիտր, 2021-2022 թթ. արտահանումը կտրուկ աճել է 4 մլն 770 հազար լիտր, 2025թ. կազմել 4 մլն 127 հազար լիտր, իսկ 2026թ. առաջին 11 ամսում արտահանվել է շուրջ 3 մլն լիտր (դեկտեմբերի ցուցանիշներ ներառված չեն):"
+    },
+    "url": "https://news.am/hy/news/1084247",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Որքա՞ն գինի է արտահանել Հայաստանը․ էկոնոմիկայի նախարարի գրառումը մոլորեցնող է. «Հետք»",
+    "image": "https://news.am/storage/media/26/12/29/dxcHSq45yx1kO9dG.webp",
+    "rubric": "economie",
+    "date": "2026-12-29T13:42:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "hash": "9ec45166a60b",
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
   "https://news.am/ru/news/1084103": {
     "attempts": 1,
@@ -5967,6 +6116,64 @@
     "checkedAt": "2026-12-29T13:31:25.105Z",
     "hash": "a9ecf58a691a",
     "lastCallAt": "2026-12-29T13:31:25.105Z"
+  },
+  "https://news.am/ru/news/1084228": {
+    "url": "https://news.am/ru/news/1084228",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Спикер парламента Ирана: США атакуют Кубу, чтобы скрыть стратегические провалы в противостоянии с Тегераном",
+    "image": "https://news.am/storage/media/26/12/04/JssULoTOGXfxM5JB.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:36:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084229": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/ru/news/1084229",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Почувствовал вкус крови»: Axios раскрыл мотивы и план Трампа при ударах по Кубе",
+    "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:49:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "hash": "716cb6669920",
+    "lastCallAt": "2026-12-29T13:54:10.743Z"
+  },
+  "https://news.am/ru/news/1084235": {
+    "url": "https://news.am/ru/news/1084235",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Глава Союза судей Армении: Есть горький опыт - как тут не бояться?",
+    "image": "https://news.am/storage/media/26/12/29/1hEwBN3LBEUjP10N.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:15:00.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084238": {
+    "url": "https://news.am/ru/news/1084238",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Песков: Трамп не предупреждал Путина об ударе США по Кубе",
+    "image": "https://news.am/storage/media/26/06/05/g3E4PxvPpu4lAyoq.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:31:48.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084244": {
+    "url": "https://news.am/ru/news/1084244",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Бывший советник-посланник посольства России в Армении стал послом РФ в Лихтенштейне",
+    "image": "https://news.am/storage/media/26/12/29/qFTZ5UVxLRFp669E.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:42:17.000Z",
+    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "stub": true
   },
   "https://ru.armradio.am/2026/12/29/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%bd%d0%b5-%d0%bd%d0%b0%d0%bc%d0%b5%d1%80%d0%b5%d0%bd%d0%b0-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b2-%d0%bf%d1%80%d0%be/": {
     "attempts": 1,
