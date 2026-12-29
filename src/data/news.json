@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:23:50.427Z",
+  "generatedAt": "2026-12-29T13:46:15.978Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Մինչև 200 հազար դրամ աշխատավարձ ստացողները դեկտեմբերից դառնում են ապահովագրավճար վճարողներ․ ՊԵԿ",
+            "url": "https://hy.armradio.am/archives/780156",
+            "date": "2026-12-29T13:36:56.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/OfXTWWh9wD0aVLng-768x619.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Դեմ առ դեմ հանդիպում, բայց Բաքվում․ հարազատները տեսակցել են հայ գերիներին",
             "url": "https://hy.armradio.am/archives/780133",
             "date": "2026-12-29T13:00:00.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-12-29T10:49:58.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/MHM0167896-768x538.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Ավարտվել է Երևանի նախկին քաղաքապետի կողմից հողատարածքներն ապօրինի օտարելու վերաբերյալ քրեական վարույթի նախաքննությունը",
-            "url": "https://hy.armradio.am/archives/780106",
-            "date": "2026-12-29T10:43:15.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/29%E2%80%A412%E2%80%A426-768x433.jpg",
-            "category": "Հասարակություն"
           }
         ]
       },
@@ -4315,6 +4315,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Լեհաստանի վարչապետը զգուշացրել է ՆԱՏՕ-ի դաշնակիցներին պառակտելու Ռուսաստանի փորձերի մասին",
+            "url": "https://armenpress.am/hy/article/1269566",
+            "date": "2026-12-29T13:44:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/29/dMyRdWBAFq9ZIT9yzpugnbEXuGrFVfaptFi2lPe9.webp"
+          },
+          {
             "title": "Հարավային Կորեայում կիբերհարձակումների հետևանքով կարող են արտահոսած լինել շուրջ 398 հազար օտարերկրացու անձնական տվյալներ",
             "url": "https://armenpress.am/hy/article/1269558",
             "date": "2026-12-29T12:35:00.000Z",
@@ -4367,12 +4373,6 @@
             "url": "https://armenpress.am/hy/article/1269523",
             "date": "2026-12-29T07:43:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/29/RPlrzf3nt4U3yiwvh5lIRdrRm95WY6RStNUmGODZ.webp"
-          },
-          {
-            "title": "Լիբանանի նախագահը հայտարարել է, որ երկիրը չպետք է լինի հաշիվներ մաքրելու ասպարեզ",
-            "url": "https://armenpress.am/hy/article/1269517",
-            "date": "2026-12-29T06:51:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/29/ZnhNybovZa3epU3ORU1l7HWloBCvP7nboBwZy1Jd.webp"
           }
         ]
       },
@@ -4662,6 +4662,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Руководитель Инспекционного органа по безопасности пищевых продуктов и его заместитель освобождены от занимаемых должностей",
+            "url": "https://armenpress.am/ru/article/1269557",
+            "date": "2026-12-29T13:38:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/29/gWiTlqMV0m7roGMAai5sk0oS7OOaZHucxzdetmVb.webp"
+          },
+          {
             "title": "Как помочь бизнесу выгоднее обменивать валюту: Rate.Trading",
             "url": "https://armenpress.am/ru/article/1269561",
             "date": "2026-12-29T13:02:00.000Z",
@@ -4714,12 +4720,6 @@
             "url": "https://armenpress.am/ru/article/1269515",
             "date": "2026-12-29T06:48:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/29/0K6DqDYEFk4TQVxgcDQQ320fQnvocBDDILnYewWe.webp"
-          },
-          {
-            "title": "Встреча армянских пленных и их родственников состоялась в соответствии с достигнутой на высшем уровне договоренностью между Арменией и Азербайджаном",
-            "url": "https://armenpress.am/ru/article/1269514",
-            "date": "2026-12-29T06:44:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/29/0WrvtQkN4TZmTTDb5jG4SxwXwlvwFoK0arZtyNcx.webp"
           }
         ]
       },
@@ -6895,7 +6895,7 @@
           "url": "https://soyarmenio.com/oro-volver-reservas-internacionales-armenia/",
           "date": "2026-12-29T13:02:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/oro-reservas-armenia-767x526.jpg",
-          "rubric": "armenie"
+          "rubric": "economie"
         },
         {
           "title": "Ereván supera a Estambul, Tashkent y Minsk como el destino internacional favorito desde Moscú para Año Nuevo",
@@ -10651,6 +10651,12 @@
         "label": "Economics",
         "articles": [
           {
+            "title": "US dollar, euro exchange rates slightly increase in Armenia",
+            "url": "https://news.am/en/news/1084217",
+            "date": "2026-12-29T12:04:00.000Z",
+            "image": "https://news.am/storage/media/26/12/29/LrI9hD1mhO8ekAjw.webp"
+          },
+          {
             "title": "Natural gas can be imported not only from Russia, Armenia minister of economy says",
             "url": "https://news.am/en/news/1084116",
             "date": "2026-12-29T12:00:00.000Z",
@@ -10703,12 +10709,6 @@
             "url": "https://news.am/en/news/1084012",
             "date": "2026-12-28T10:58:00.000Z",
             "image": "https://news.am/storage/media/26/12/28/v0UiEdmCtpXdqvS9.webp"
-          },
-          {
-            "title": "Armenia territorial administration, infrastructure minister: How many years TRIPP construction will take depends on project’s scale",
-            "url": "https://news.am/en/news/1083955",
-            "date": "2026-12-28T07:36:00.000Z",
-            "image": "https://i.ytimg.com/vi/S4lUb10sjtA/maxresdefault.jpg"
           }
         ]
       },
@@ -11115,10 +11115,46 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "«Արյան համն առավ»․ Axios-ը բացահայտել է Կուբային հարվածելու Թրամփի դրդապատճառներն ու ծրագիրը",
+            "url": "https://news.am/hy/news/1084229",
+            "date": "2026-12-29T13:49:00.000Z",
+            "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp"
+          },
+          {
+            "title": "Հայաստանում Ռուսաստանի դեսպանության նախկին խորհրդական-դեսպանորդը դարձել է Լիխտենշտեյնում ՌԴ դեսպան",
+            "url": "https://news.am/hy/news/1084244",
+            "date": "2026-12-29T13:42:17.000Z",
+            "image": "https://news.am/storage/media/26/12/29/qFTZ5UVxLRFp669E.webp"
+          },
+          {
+            "title": "ԱՄՆ-ը հարձակվում է Կուբայի վրա՝ Թեհրանի հետ առճակատման ռազմավարական ձախողումները քողարկելու համար․ Ղալիբաֆ",
+            "url": "https://news.am/hy/news/1084228",
+            "date": "2026-12-29T13:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/04/JssULoTOGXfxM5JB.webp"
+          },
+          {
+            "title": "Թրամփը Պուտինին չէր զգուշացրել Կուբայի վրա ԱՄՆ-ի հասցրած հարվածի մասին․ Պեսկով",
+            "url": "https://news.am/hy/news/1084238",
+            "date": "2026-12-29T13:31:48.000Z",
+            "image": "https://news.am/storage/media/26/06/05/g3E4PxvPpu4lAyoq.webp"
+          },
+          {
+            "title": "Իսրայելի ոստիկանությունը կձերբակալի «Մահ արաբներին» կարգախոսն օգտագործող անձանց",
+            "url": "https://news.am/hy/news/1084227",
+            "date": "2026-12-29T13:23:00.000Z",
+            "image": "https://news.am/storage/media/26/05/14/casDek1vXxBISiY4.webp"
+          },
+          {
             "title": "Դառը փորձը կա, որ դատավորը խոսել է՝ հեռացվել է, բա չվախենա՞ն. Ալեքսանդր Ազարյան",
             "url": "https://news.am/hy/news/1084235",
             "date": "2026-12-29T13:15:00.000Z",
             "image": "https://news.am/storage/media/26/12/29/1hEwBN3LBEUjP10N.webp"
+          },
+          {
+            "title": "Սուդանը «ագրեսոր պետություն» է ճանաչել հարևան Եթովպիային",
+            "url": "https://news.am/hy/news/1084146",
+            "date": "2026-12-29T13:11:00.000Z",
+            "image": "https://news.am/storage/media/26/12/29/TJrJ7fAecL2rxj39.webp"
           },
           {
             "title": "Մեծ Բրիտանիան հայտարարել է, որ Կուբայում ԱՄՆ-ի գործողությանն աջակցելու հիմքեր չկան",
@@ -11137,42 +11173,6 @@
             "url": "https://news.am/hy/news/1084224",
             "date": "2026-12-29T12:50:00.000Z",
             "image": "https://news.am/storage/media/26/12/29/rnpRhJnFXHPrUHNp.webp"
-          },
-          {
-            "title": "«Ա1+»–ին առաջարկվել է տարածքը օգտագործել վարձակալության հիմունքներով, չեն համաձայնել. քաղաքապետարանի պարզաբանումը",
-            "url": "https://news.am/hy/news/1084222",
-            "date": "2026-12-29T12:40:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/Rhuyz30dXZSo7V20.webp"
-          },
-          {
-            "title": "Կադիրովի որդին դարձել է Չեչնիայի հերոս",
-            "url": "https://news.am/hy/news/1084214",
-            "date": "2026-12-29T12:17:00.000Z",
-            "image": "https://news.am/storage/media/26/09/06/XiCfn1GMi6G4has1.webp"
-          },
-          {
-            "title": "Կադրային առաջխաղացում՝ վարչապետի աշխատակազմում",
-            "url": "https://news.am/hy/news/1084215",
-            "date": "2026-12-29T12:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/01jhLUOqD3MFLjnw.webp"
-          },
-          {
-            "title": "Հանուն էժան գազի մեր անկախությունը կորցնելուն ես համաձայն չեմ. կարելի է գազ բերել ոչ միայն Ռուսաստանից. Պապոյան",
-            "url": "https://news.am/hy/news/1084116",
-            "date": "2026-12-29T12:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/5xIZy6dSkZxw1POo.webp"
-          },
-          {
-            "title": "Ծեծկռտուքը անհետք չի անցել. ՍԱՏՄ ղեկավար Տիգրան Պետրոսյանն ու տեղակալ Արա Եղոյանը ազատվել են պաշտոններից",
-            "url": "https://news.am/hy/news/1084211",
-            "date": "2026-12-29T11:57:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/Ps92LP8dwKPAJtJN.webp"
-          },
-          {
-            "title": "Տարոն Մարգարյանը չի ընդունել և չի ընդունում իրեն ներկայացված մեղադրանքը. փաստաբան",
-            "url": "https://news.am/hy/news/1084206",
-            "date": "2026-12-29T11:39:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/33JNEwhhxYVUTESI.webp"
           }
         ]
       },
@@ -11313,6 +11313,18 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Որքա՞ն գինի է արտահանել Հայաստանը․ էկոնոմիկայի նախարարի գրառումը մոլորեցնող է. «Հետք»",
+            "url": "https://news.am/hy/news/1084247",
+            "date": "2026-12-29T13:42:00.000Z",
+            "image": "https://news.am/storage/media/26/12/29/dxcHSq45yx1kO9dG.webp"
+          },
+          {
+            "title": "Սպայկան մեր վերջնահաշվարկի 50%-ը իրեն է պահում, 350 հազար դրամի պահում են արել. ակցիա",
+            "url": "https://news.am/hy/news/1084232",
+            "date": "2026-12-29T13:05:44.000Z",
+            "image": "https://i.ytimg.com/vi/L27jgJ5QRaU/maxresdefault.jpg"
+          },
+          {
             "title": "Դոլարի ու եվրոյի փոխարժեքները աննշան աճել են",
             "url": "https://news.am/hy/news/1084217",
             "date": "2026-12-29T12:04:00.000Z",
@@ -11359,18 +11371,6 @@
             "url": "https://news.am/hy/news/1084179",
             "date": "2026-12-29T08:54:13.000Z",
             "image": "https://news.am/storage/media/26/12/29/9m5e1XPHikCEoVOZ.webp"
-          },
-          {
-            "title": "Հայաստանը խորացնում է բիզնես կապերը Մոնակոյի հետ. նոր հնարավորություններ գործարարների համար",
-            "url": "https://news.am/hy/news/1084175",
-            "date": "2026-12-29T08:46:55.000Z",
-            "image": "https://img.youtube.com/vi/tSyDR_cr0Jw/maxresdefault.jpg"
-          },
-          {
-            "title": "Հարցազրույց Հայէկոնոմբանկի Գործադիր տնօրեն Արտակ Առաքելյանի հետ",
-            "url": "https://news.am/hy/news/1084172",
-            "date": "2026-12-29T08:41:46.000Z",
-            "image": "https://news.am/storage/media/26/12/29/T2am9krxv10t76TW.webp"
           }
         ]
       },
@@ -11777,10 +11777,40 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "«Почувствовал вкус крови»: Axios раскрыл мотивы и план Трампа при ударах по Кубе",
+            "url": "https://news.am/ru/news/1084229",
+            "date": "2026-12-29T13:49:00.000Z",
+            "image": "https://news.am/storage/media/26/12/23/BrdQghR4M4Dn4uJe.webp"
+          },
+          {
+            "title": "Бывший советник-посланник посольства России в Армении стал послом РФ в Лихтенштейне",
+            "url": "https://news.am/ru/news/1084244",
+            "date": "2026-12-29T13:42:17.000Z",
+            "image": "https://news.am/storage/media/26/12/29/qFTZ5UVxLRFp669E.webp"
+          },
+          {
+            "title": "Спикер парламента Ирана: США атакуют Кубу, чтобы скрыть стратегические провалы в противостоянии с Тегераном",
+            "url": "https://news.am/ru/news/1084228",
+            "date": "2026-12-29T13:36:00.000Z",
+            "image": "https://news.am/storage/media/26/12/04/JssULoTOGXfxM5JB.webp"
+          },
+          {
+            "title": "Песков: Трамп не предупреждал Путина об ударе США по Кубе",
+            "url": "https://news.am/ru/news/1084238",
+            "date": "2026-12-29T13:31:48.000Z",
+            "image": "https://news.am/storage/media/26/06/05/g3E4PxvPpu4lAyoq.webp"
+          },
+          {
             "title": "Полиция Израиля будет задерживать за лозунг «Смерть арабам»",
             "url": "https://news.am/ru/news/1084227",
             "date": "2026-12-29T13:23:00.000Z",
             "image": "https://news.am/storage/media/26/05/14/casDek1vXxBISiY4.webp"
+          },
+          {
+            "title": "Глава Союза судей Армении: Есть горький опыт - как тут не бояться?",
+            "url": "https://news.am/ru/news/1084235",
+            "date": "2026-12-29T13:15:00.000Z",
+            "image": "https://news.am/storage/media/26/12/29/1hEwBN3LBEUjP10N.webp"
           },
           {
             "title": "Судан объявил Эфиопию государством-агрессором после серии атак с её территории",
@@ -11805,36 +11835,6 @@
             "url": "https://news.am/ru/news/1084224",
             "date": "2026-12-29T12:50:00.000Z",
             "image": "https://news.am/storage/media/26/12/29/rnpRhJnFXHPrUHNp.webp"
-          },
-          {
-            "title": "Разъяснение мэрии Еревана: «А1+» предложили арендовать помещение, но телекомпания отказалась",
-            "url": "https://news.am/ru/news/1084222",
-            "date": "2026-12-29T12:40:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/Rhuyz30dXZSo7V20.webp"
-          },
-          {
-            "title": "Сын Кадырова стал Героем Чечни",
-            "url": "https://news.am/ru/news/1084214",
-            "date": "2026-12-29T12:17:00.000Z",
-            "image": "https://news.am/storage/media/26/09/06/XiCfn1GMi6G4has1.webp"
-          },
-          {
-            "title": "Анна Гарибян назначена заместителем руководителя Офиса гражданской службы аппарата премьер-министра Армении",
-            "url": "https://news.am/ru/news/1084215",
-            "date": "2026-12-29T12:01:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/01jhLUOqD3MFLjnw.webp"
-          },
-          {
-            "title": "Глава Минэкономики Армении: Я не согласен терять нашу независимость ради дешевого газа - его можно поставлять не только из России",
-            "url": "https://news.am/ru/news/1084116",
-            "date": "2026-12-29T12:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/5xIZy6dSkZxw1POo.webp"
-          },
-          {
-            "title": "Драка не прошла бесследно: глава Инспекционного органа по безопасности пищевых продуктов Армении и его заместитель освобождены от должностей",
-            "url": "https://news.am/ru/news/1084211",
-            "date": "2026-12-29T11:57:00.000Z",
-            "image": "https://news.am/storage/media/26/12/29/Ps92LP8dwKPAJtJN.webp"
           }
         ]
       },
