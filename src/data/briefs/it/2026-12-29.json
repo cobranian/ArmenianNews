@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-29",
+  "lang": "it",
+  "generatedAt": "2026-12-29T03:31:59.584Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Le panorama quotidiano delle notizie dall'Armenia presenta una varietà di temi, dalla politica estera all'economia interna, fino alla cultura e alle questioni sociali.",
+  "topics": [
+    {
+      "title": "Armenia e Russia: tensioni economiche e sicurezza",
+      "text": "Un ricercatore sottolinea la necessità per l'Armenia di valutare seriamente le minacce economiche e di sicurezza legate alla Russia. Secondo un altro report, il commercio tra i due paesi avrebbe subito un calo significativo nell'ultimo anno secondo fonti di Mosca.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36827/",
+          "title": "Selon un chercheur, l’Arménie doit évaluer sérieusement les menaces économiques et sécuritaires russes"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/selon-moscou-le-commerce-entre-larmenie-et-la-russie-a-recule-cette-annee/",
+          "title": "Selon Moscou, le commerce entre l’Arménie et la Russie a reculé cette année"
+        }
+      ]
+    },
+    {
+      "title": "Nuovo ponte frontiera Armenia-Turchia",
+      "text": "Le autorità armeni e turche stanno discutendo la costruzione di un secondo ponte frontale nel settore di Margara, un progetto che potrebbe rafforzare i collegamenti tra i due paesi.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269459",
+          "title": "L’Arménie et la Turquie discutent de la construction d’un second pont frontalier dans le secteur de Margara"
+        }
+      ]
+    },
+    {
+      "title": "Nomina di Sargis Hakobyan all'istruzione superiore",
+      "text": "Il fisico Sargis Hakobyan è stato nominato alla guida del Comitato per l'insegnamento superiore e la scienza in Armenia, un cambiamento di rilievo nel settore accademico nazionale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-physicien-sargis-hakobyan-nomme-a-la-tete-du-comite-de-lenseignement-superieur-et-de-la-science-en-armenie/",
+          "title": "Le physicien Sargis Hakobyan nommé à la tête du Comité de l’enseignement supérieur et de la science en Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Critica cinematografica: Monte",
+      "text": "Un'analisi critica del film 'Monte', che si colloca tra la memoria storica e la narrazione cinematografica, offrendo una riflessione sulla rappresentazione dei eventi passati.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/critique-monte-entre-memoire-historique-et-narration-cinematographique/",
+          "title": "Critique | Monte — entre mémoire historique et narration cinématographique"
+        }
+      ]
+    },
+    {
+      "title": "Partito dell'Etica Civile e adesione all'UEEA",
+      "text": "Un deputato del Partito dell'Etica Civile ritiene che la richiesta di adesione all'Unione Economica Eurasiatica sia dettata da pressioni esterne piuttosto che da una scelta sovrana.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36860/",
+          "title": "Un député du Parti du contrat civil juge l’adhésion à l’UEEA dictée par des pressions extérieures"
+        }
+      ]
+    },
+    {
+      "title": "Lancio lavori progetto TRIPP",
+      "text": "Secondo quanto riferito, i lavori di costruzione nel quadro del progetto TRIPP sono previsti per il 2027. L'iniziativa mira a sviluppare infrastrutture strategiche nel paese.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269430",
+          "title": "Le lancement des travaux de construction dans le cadre du projet TRIPP est prévu pour 2027, selon Khudatyan"
+        }
+      ]
+    },
+    {
+      "title": "Morte di Khachatur I, Catholicos di Erzeroum",
+      "text": "È deceduto il Catholicos Khachatur I di Erzeroum, una figura di spicco nella Chiesa apostolica armena, che ha lasciato un segno significativo nella comunità religiosa.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-28/",
+          "title": "Figure arménienne — Mort du catholicos Lucas Ier d’Erzeroum"
+        }
+      ]
+    }
+  ]
+}

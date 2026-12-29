@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-29",
+  "lang": "es",
+  "generatedAt": "2026-12-29T03:31:59.584Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Las noticias más relevantes del día incluyen tensiones geopolíticas, acuerdos internacionales y desarrollos internos en Armenia.",
+  "topics": [
+    {
+      "title": "Armenia y Azerbaiyán presidirán la OSCE",
+      "text": "Tras un acuerdo en Viena, Armenia y Azerbaiyán presidirán la Organización para la Seguridad y la Cooperación en Europa (OSCE) en 2028 y 2030 respectivamente, marcando un hito en las relaciones regionales.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/azerbaiyan-armenia-presidiran-osce-2028-2030/",
+          "title": "Azerbaiyán y Armenia presidirán la OSCE en 2028 y 2030 tras un acuerdo en Viena"
+        }
+      ]
+    },
+    {
+      "title": "Fallece el campeón olímpico Levon Julfalakyan",
+      "text": "El mundo del deporte armenio lamenta la muerte a los 62 años del campeón olímpico Levon Julfalakyan, dejando una profunda pérdida en la comunidad deportiva.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/fallece-levon-julfalakyan-campeon-olimpico-armenia/",
+          "title": "Luto en el deporte mundial: fallece en Armenia a los 62 años el campeón olímpico Levon Julfalakyan"
+        }
+      ]
+    },
+    {
+      "title": "Nombramiento en el Ministerio de Trabajo",
+      "text": "Davit Arakelyan fue nombrado secretario general del Ministerio de Trabajo y Bienestar, según informó Armenpress, en un movimiento administrativo clave para el Ejecutivo.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269452",
+          "title": "Davit Arakelyan fue nombrado secretario general del Ministerio de Trabajo y Bienestar"
+        }
+      ]
+    },
+    {
+      "title": "Investigación sobre Artsaj de acceso libre",
+      "text": "Ricardo Juan Torres publicó ‘Conflicto en el Cáucaso’, una investigación sobre la región de Artsaj disponible de forma gratuita, aportando análisis detallado al debate público.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/ricardo-juan-torres-publico-conflicto-en-el-caucaso-una-investigacion-sobre-artsaj-de-acceso-libre-y-gratuito/",
+          "title": "Ricardo Juan Torres publicó “Conflicto en el Cáucaso”, una investigación sobre Artsaj de acceso libre y gratuito"
+        }
+      ]
+    },
+    {
+      "title": "Análisis de frontera Armenia-Turquía",
+      "text": "Las autoridades de ambos países analizan la construcción de un segundo puente en la frontera, específicamente en el sector de Margara, como parte de los esfuerzos por mejorar la infraestructura y los lazos.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269459",
+          "title": "Armenia y Turquía analizan la construcción de un segundo puente en la frontera, en el sector de Margara"
+        }
+      ]
+    },
+    {
+      "title": "Debate sobre discurso de odio y libertad de expresión",
+      "text": "Representantes de la Defensoría de los Derechos Humanos y diputados debatieron sobre el límite entre prevenir el discurso de odio y garantizar la libertad de expresión, un tema sensible en la sociedad actual.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269464",
+          "title": "¿Dónde está el límite entre prevenir el discurso de odio y garantizar la libertad de expresión? Representantes de la Defensoría de los Derechos Humanos y diputados debatieron sobre el tema"
+        }
+      ]
+    },
+    {
+      "title": "Inversión en satélite de observación",
+      "text": "Armenia destinó 10,3 millones de dólares como anticipo para el desarrollo de un nuevo satélite de observación terrestre, fortaleciendo sus capacidades tecnológicas y espaciales.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-adquiere-nuevo-satelite-anticipo/",
+          "title": "Armenia destina US$10,3 millones como anticipo para un nuevo satélite de observación terrestre"
+        }
+      ]
+    }
+  ]
+}

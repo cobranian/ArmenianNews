@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-29",
+  "lang": "en",
+  "generatedAt": "2026-12-29T03:31:59.584Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Daily news summary from Armenian media outlets.",
+  "topics": [
+    {
+      "title": "Armenian Government Considers Moving Turkey Border Checkpoint",
+      "text": "The Armenian government is considering relocating a border checkpoint with Turkey at Margara. Discussions regarding the construction of a second bridge at the Margara checkpoint were also highlighted in multiple reports.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/armenian-government-considers-moving-turkey-border-checkpoint/",
+          "title": "Armenian Government Considers Moving Turkey Border Checkpoint"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083987",
+          "title": "Armenia minister: We are discussing building 2nd bridge with Turkey, Margara border checkpoint ready"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083984",
+          "title": "RFE/RL: Armenia authorities considering relocating Margara checkpoint on Turkey border"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083945",
+          "title": "Turkey producer wants to export Turkish bananas to Armenia after PM Pashinyan's “banana videos”"
+        }
+      ]
+    },
+    {
+      "title": "Moscow Warns Yerevan Against Leaving Eurasian Economic Union",
+      "text": "Moscow has again warned Yerevan about the perils of leaving the Eurasian Economic Union (EAEU). Officials emphasize that leaving the bloc would deprive Armenia of all benefits from its close relations with Russia.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/moscow-again-warns-yerevan-about-perils-of-leaving-eeu/",
+          "title": "Moscow Again Warns Yerevan about Perils of Leaving EEU"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083970",
+          "title": "Iran MFA spox says they discussed “3+3” format with Azerbaijan leader’s assistant"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083920",
+          "title": "Leaving EAEU will deprive Armenia of all benefits it receives from close relations with Russia, FM Lavrov says"
+        }
+      ]
+    },
+    {
+      "title": "Two Armenian POWs Held in Baku Allowed Relative Visits",
+      "text": "Two Armenian prisoners of war held in Baku were allowed to visit with their relatives. This development comes amid ongoing discussions regarding the status of captives.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/2-armenian-pows-held-in-baku-allowed-to-visit-with-relatives/",
+          "title": "2 Armenian POWs Held in Baku Allowed to Visit with Relatives"
+        }
+      ]
+    },
+    {
+      "title": "Olympic Champion Levon Julfalakyan Passes Away",
+      "text": "Olympic champion Levon Julfalakyan has died at the age of 62. His death was reported across several Armenian and international outlets, marking a loss for the sports community.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/olympic-champion-levon-julfalakyan-dies-at-62/",
+          "title": "Olympic Champion Levon Julfalakyan Dies at 62"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269482",
+          "title": "Olympic champion Levon Julfalakyan dies"
+        },
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/crescenta-valley-armenian-youth-center-holds-holiday-toy-drive/",
+          "title": "Crescenta Valley Armenian Youth Center Holds Holiday Toy Drive"
+        }
+      ]
+    },
+    {
+      "title": "Research on Armenian Architecture and Recent Passings",
+      "text": "Research on Armenian architecture offered condolences on the passing of Arthur Seredian. Additionally, Rouben Gourjian, a veteran Homenetmen leader and education advocate, has passed away.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/rouben-gourjian-veteran-homenetmen-leader-and-education-advocate-passes-away/",
+          "title": "Rouben Gourjian, Veteran Homenetmen Leader and Education Advocate, Passes Away"
+        },
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/research-on-armenian-architecture-offers-condolences-on-the-passing-of-arthur-seredian/",
+          "title": "Research on Armenian Architecture Offers Condolences on the Passing of Arthur Seredian"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269397",
+          "title": "Pashinyan attends groundbreaking ceremony for UEFA-standard stadium in Ijevan"
+        }
+      ]
+    },
+    {
+      "title": "Armenian Diaspora Mourns Ani Haroian",
+      "text": "The Armenian diaspora mourns the loss of Ani Haroian. Various organizations and leaders, including those from the ARF Eastern Region and Rhode Island, have paid tribute to her.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/28/arf-eastern-region-central-committee-mourns-ungerouhi-ani-parseghian-haroian/",
+          "title": "ARF Eastern Region Central Committee mourns Ungerouhi Ani Parseghian Haroian"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/28/armenian-american-organizations-mourn-the-loss-of-ani-haroian/",
+          "title": "Armenian American organizations mourn the loss of Ani Haroian"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/28/rhode-island-leaders-pay-tribute-to-ani-haroian/",
+          "title": "Rhode Island leaders pay tribute to Ani Haroian"
+        }
+      ]
+    },
+    {
+      "title": "Economic Updates and Trade Discussions",
+      "text": "The Central Bank of Armenia released exchange rates and precious metal prices. Armenia is exploring options to import natural gas from additional countries and discuss infrastructure projects such as the Caucasus Transmission Network. FM Lavrov commented on Armenia's economic ties with Russia.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269470",
+          "title": "Central Bank of Armenia: exchange rates and prices of precious metals - 28-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269469",
+          "title": "Asian Stocks - 28-12-26"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269467",
+          "title": "Armenia to import natural gas from additional countries in near future"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269465",
+          "title": "Trump says Cuba is ‘ready to talk’ following US military strikes"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084012",
+          "title": "Armenia official: We are discussing importing gas with several countries"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269438",
+          "title": "Armenia interested in Russian proposal for new nuclear power plant, but no decision made yet – minister"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083989",
+          "title": "Armenia official: Nothing will be done against Iran's interests regarding TRIPP project, there will be no military presence from another country"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083987",
+          "title": "Armenia minister: We are discussing building 2nd bridge with Turkey, Margara border checkpoint ready"
+        },
+        {
+          "source": "armenianweekly",
+          "url": "https://armenianweekly.com/2026/12/28/far-hosts-second-hye-collective-christmas-bazaar/",
+          "title": "FAR hosts second Hye Collective Christmas bazaar"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269424",
+          "title": "Armenia to launch construction of Caucasus Transmission Network in 2027 – minister"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083984",
+          "title": "RFE/RL: Armenia authorities considering relocating Margara checkpoint on Turkey border"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083955",
+          "title": "Armenia territorial administration, infrastructure minister: How many years TRIPP construction will take depends on project’s scale"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083956",
+          "title": "Territorial administration, infrastructure minister: 6.1 million passengers arrived in Armenia in 2026 – 10% more than in 2025, 18% more than in 2024"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1083919",
+          "title": "FM Lavrov convinced Armenia knows Russia is its main trade partner"
+        },
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/rouben-gourjian/",
+          "title": "Rouben Gourjian"
+        }
+      ]
+    }
+  ]
+}

@@ -32,6 +32,8 @@
     "lastCallAt": "2026-12-28T19:33:07.198Z"
   },
   "https://armenianweekly.com/2026/12/28/far-hosts-second-hye-collective-christmas-bazaar/": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenianweekly.com/2026/12/28/far-hosts-second-hye-collective-christmas-bazaar/",
     "lang": "en",
     "source": "armenianweekly",
@@ -39,8 +41,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/far-christmas-bazaar-feature-768x512.jpg",
     "rubric": "diaspora",
     "date": "2026-12-28T09:00:10.000Z",
-    "checkedAt": "2026-12-28T18:31:51.750Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z"
   },
   "https://armenianweekly.com/2026/12/28/pashinyan-prioritizes-fame-over-strategy-at-the-g20-summit/": {
     "attempts": 4,
@@ -2452,15 +2453,18 @@
     "stub": true
   },
   "https://armenpress.am/hy/article/1269467": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://armenpress.am/hy/article/1269467",
     "lang": "hy",
     "source": "armenpress",
     "title": "Առաջիկայում այլ երկրներից ևս գազ կներկրվի Հայաստան. Խուդաթյան",
     "image": "https://armenpress.am/storage/images/articles/2026/12/28/DiuhQ8ArhaHjWMs7oUyukwVzwrdLuphbP2aWJx66.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-28T12:38:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "aefccb96b2cc",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://armenpress.am/hy/article/1269468": {
     "url": "https://armenpress.am/hy/article/1269468",
@@ -3444,6 +3448,10 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1269467": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В ближайшем будущем газ в Армению будут импортировать и из других стран. По словам министра территориального управления и инфраструктуры Давита Худатян, диверсификация поставок обеспечит существенное изменение цен на газовом рынке. В настоящее время Армения импортирует газ из России в максимально возможном объеме и ежедневно получает около 1 миллиона кубометров из Ирана."
+    },
     "url": "https://armenpress.am/ru/article/1269467",
     "lang": "ru",
     "source": "armenpress",
@@ -3451,8 +3459,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/28/DiuhQ8ArhaHjWMs7oUyukwVzwrdLuphbP2aWJx66.webp",
     "rubric": "armenie",
     "date": "2026-12-28T12:48:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "7744cb239dd1",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://armenpress.am/ru/article/1269468": {
     "attempts": 1,
@@ -3745,6 +3754,8 @@
     "checkedAt": "2026-12-28T20:31:32.588Z"
   },
   "https://asbarez.am/archives/515215": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://asbarez.am/archives/515215",
     "lang": "hy",
     "source": "asbarez",
@@ -3752,8 +3763,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28113832/1228CV1.jpg",
     "rubric": "societe",
     "date": "2026-12-28T19:44:23.000Z",
-    "checkedAt": "2026-12-28T20:31:32.588Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z"
   },
   "https://asbarez.am/archives/515235": {
     "attempts": 3,
@@ -3822,7 +3832,7 @@
     "checkedAt": "2026-12-29T02:31:11.353Z"
   },
   "https://asbarez.am/archives/515273": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/515273",
     "lang": "hy",
@@ -3831,10 +3841,10 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28133552/1229NISD.jpg",
     "rubric": "armenie",
     "date": "2026-12-28T21:36:24.000Z",
-    "checkedAt": "2026-12-29T02:31:11.353Z"
+    "checkedAt": "2026-12-29T03:35:47.875Z"
   },
   "https://asbarez.am/archives/515276": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/515276",
     "lang": "hy",
@@ -3843,7 +3853,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28133716/1229Iran-1.png",
     "rubric": "armenie",
     "date": "2026-12-28T21:37:45.000Z",
-    "checkedAt": "2026-12-29T02:31:11.353Z"
+    "checkedAt": "2026-12-29T03:35:47.875Z"
   },
   "https://asbarez.am/archives/515279": {
     "attempts": 3,
@@ -4680,6 +4690,8 @@
     "lastCallAt": "2026-12-28T12:30:35.993Z"
   },
   "https://hy.armradio.am/archives/779844": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779844",
     "lang": "hy",
     "source": "armradio",
@@ -4687,10 +4699,13 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/65751759_1004-768x336.webp",
     "rubric": "monde",
     "date": "2026-12-28T12:20:59.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "91500a1eeaa7",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://hy.armradio.am/archives/779847": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://hy.armradio.am/archives/779847",
     "lang": "hy",
     "source": "armradio",
@@ -4698,8 +4713,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-3992-768x511.jpeg",
     "rubric": "societe",
     "date": "2026-12-28T12:31:05.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "85772a6f6684",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://hy.armradio.am/archives/779855": {
     "attempts": 0,
@@ -4956,6 +4972,8 @@
     "lastCallAt": "2026-12-28T04:31:01.343Z"
   },
   "https://med.news.am/en/news/43485": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://med.news.am/en/news/43485",
     "lang": "en",
     "source": "newsam",
@@ -4963,8 +4981,9 @@
     "image": "https://med.news.am/storage/media/26/12/28/L9oyoVmQ6cX1Lf6e.webp",
     "rubric": "societe",
     "date": "2026-12-28T07:08:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "efab8b02b499",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://med.news.am/en/news/43486": {
     "attempts": 1,
@@ -4983,6 +5002,10 @@
     "lastCallAt": "2026-12-28T13:31:01.174Z"
   },
   "https://med.news.am/en/news/43487": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Depression is linked to accelerated brain aging, with diagnosed brains appearing about two years older than those without the disorder. The gap between estimated brain age and chronological age becomes more pronounced from around age 35, and among people over 55, brains of those with depression appear nearly seven years older than healthy peers. Researchers analyzed neuroimaging data from nearly 1,300 people across 11 international centers, finding that depression disproportionately affects networks involved in reward, cognitive control, and emotion regulation."
+    },
     "url": "https://med.news.am/en/news/43487",
     "lang": "en",
     "source": "newsam",
@@ -4990,8 +5013,9 @@
     "image": "https://med.news.am/storage/media/26/12/28/AIXpZMOpDNb5vuC2.webp",
     "rubric": "societe",
     "date": "2026-12-28T10:10:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "c6fe988dc964",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://med.news.am/en/news/43488": {
     "attempts": 1,
@@ -5131,7 +5155,7 @@
     "lastCallAt": "2026-12-28T18:31:51.750Z"
   },
   "https://med.news.am/hy/news/43490": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43490",
     "lang": "hy",
@@ -5140,9 +5164,9 @@
     "image": "https://images.unsplash.com/photo-1510952267577-fc96d5ca660a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxN3x8Y2FtZWx8ZW58MHx8fHwxNzk4NDczMzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "rubric": "societe",
     "date": "2026-12-28T19:56:00.000Z",
-    "checkedAt": "2026-12-29T00:31:31.448Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "9a144bce0068",
-    "lastCallAt": "2026-12-29T00:31:31.448Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://med.news.am/ru/news/43484": {
     "attempts": 1,
@@ -5240,8 +5264,10 @@
     "lastCallAt": "2026-12-28T18:31:51.750Z"
   },
   "https://med.news.am/ru/news/43490": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "Исследователи из США и Кении установили, что каждый дополнительный год средней продолжительности жизни скота связан с 1,6 новыми случаями заражения Brucella на 1000 жителей в год. В исследовании, опубликованном в Nature Communications, проанализированы образцы крови 1480 жителей и 5627 животных в 15 селах округов Марсабит и Каджиадо за 2022–2023 годы. Авторы связали повышенный риск бруцеллеза с переходом на разведение верблюдов в засушливых районах: эти животные дольше сохраняют надои (жизненный цикл около 16 лет против 6 лет у коров) и реже идут на убой, что способствует хроническому выделению бактерий. Участники исследования выявили антитела к возбудителю у примерно каждого десятого человека, однако анализ крови фиксирует контакт с патогеном, а не подтверждает активную болезнь."
+    },
     "url": "https://med.news.am/ru/news/43490",
     "lang": "ru",
     "source": "newsam",
@@ -5249,9 +5275,9 @@
     "image": "https://images.unsplash.com/photo-1510952267577-fc96d5ca660a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxN3x8Y2FtZWx8ZW58MHx8fHwxNzk4NDczMzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "rubric": "societe",
     "date": "2026-12-28T19:56:00.000Z",
-    "checkedAt": "2026-12-29T00:31:31.448Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "b1fec6011dc1",
-    "lastCallAt": "2026-12-29T00:31:31.448Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/en/news/1083917": {
     "attempts": 1,
@@ -5498,6 +5524,10 @@
     "lastCallAt": "2026-12-28T14:30:32.898Z"
   },
   "https://news.am/en/news/1084008": {
+    "attempts": 1,
+    "resumes": {
+      "en": "An Israeli Jewish man on a scooter spat at the entrance of St. James Monastery in Jerusalem's Armenian Quarter in front of two Coptic monks. Jerusalemite Armenian journalist Kegham Balian published surveillance footage of the incident on Sunday. The Religious Freedom Data Center recorded 106 acts of harassment across 96 incidents between July and September 2026, with 45 occurring on Armenian Patriarchate Street."
+    },
     "url": "https://news.am/en/news/1084008",
     "lang": "en",
     "source": "newsam",
@@ -5505,10 +5535,15 @@
     "image": "https://news.am/storage/media/26/12/28/3B0xzh8tqwcR7Hk8.webp",
     "rubric": "societe",
     "date": "2026-12-28T10:41:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "5a6700907d93",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/en/news/1084012": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia's Minister of Territorial Administration and Infrastructure Davit Khudatyan stated on Monday that the country is discussing gas imports with several nations. Armenia currently imports 1 million cubic meters of gas daily from Iran due to high consumption, and previously imported at full pipeline capacity. Khudatyan announced that the geographical scope of imports will expand soon, which will lead to significant market price changes."
+    },
     "url": "https://news.am/en/news/1084012",
     "lang": "en",
     "source": "newsam",
@@ -5516,10 +5551,15 @@
     "image": "https://news.am/storage/media/26/12/28/v0UiEdmCtpXdqvS9.webp",
     "rubric": "economie",
     "date": "2026-12-28T10:58:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "2c5e2b0981e1",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/en/news/1084024": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The US dollar exchange rate against the Armenian dram was AMD 356.94 on Monday, down 0.19 from the previous business day. The euro exchange rate was AMD 381.28, down 0.28. The Russian ruble rate was AMD 4.33, down 0.01."
+    },
     "url": "https://news.am/en/news/1084024",
     "lang": "en",
     "source": "newsam",
@@ -5527,8 +5567,9 @@
     "image": "https://news.am/storage/media/26/12/28/oMvl7jmJEBE4Qsjs.webp",
     "rubric": "economie",
     "date": "2026-12-28T12:00:00.000Z",
-    "checkedAt": "2026-12-28T14:30:32.898Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "fefa14c0c041",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/en/news/1084035": {
     "attempts": 0,
@@ -5730,6 +5771,8 @@
     "geminiAt": "2026-12-28T06:30:31.076Z"
   },
   "https://news.am/hy/news/1083929": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://news.am/hy/news/1083929",
     "lang": "hy",
     "source": "newsam",
@@ -5737,8 +5780,9 @@
     "image": "https://news.am/storage/media/26/12/28/yCOpzV5PVughRBx5.webp",
     "rubric": "economie",
     "date": "2026-12-28T12:33:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "b22ed9dc32bd",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/hy/news/1083931": {
     "attempts": 1,
@@ -6645,6 +6689,8 @@
     "stub": true
   },
   "https://news.am/hy/news/1084033": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://news.am/hy/news/1084033",
     "lang": "hy",
     "source": "newsam",
@@ -6652,8 +6698,9 @@
     "image": "https://news.am/storage/media/26/12/28/35Bam4I316W6MOWn.webp",
     "rubric": "economie",
     "date": "2026-12-28T12:45:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "809e2dccdbba",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/hy/news/1084035": {
     "attempts": 1,
@@ -7095,7 +7142,7 @@
     "lastCallAt": "2026-12-29T00:31:31.448Z"
   },
   "https://news.am/hy/news/1084088": {
-    "attempts": 0,
+    "attempts": 1,
     "resumes": {},
     "url": "https://news.am/hy/news/1084088",
     "lang": "hy",
@@ -7104,12 +7151,12 @@
     "image": "https://news.am/storage/media/26/12/28/kCHopnYHlXpy5Dq1.webp",
     "rubric": "societe",
     "date": "2026-12-28T20:15:00.000Z",
-    "checkedAt": "2026-12-28T20:31:32.588Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "2dc6bf93a48e",
-    "lastCallAt": "2026-12-28T20:31:32.588Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/hy/news/1084089": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1084089",
     "lang": "hy",
@@ -7118,12 +7165,12 @@
     "image": "https://news.am/storage/media/26/12/28/o6pXFp5YVyeuQ4qI.webp",
     "rubric": "politique",
     "date": "2026-12-28T20:41:00.000Z",
-    "checkedAt": "2026-12-29T00:31:31.448Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "c032c3254cb4",
-    "lastCallAt": "2026-12-29T00:31:31.448Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/hy/news/1084090": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1084090",
     "lang": "hy",
@@ -7132,12 +7179,12 @@
     "image": "https://news.am/storage/media/26/12/28/bTk5X3slsxMjK2wQ.webp",
     "rubric": "politique",
     "date": "2026-12-28T20:58:00.000Z",
-    "checkedAt": "2026-12-29T00:31:31.448Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "9e277b7d6885",
-    "lastCallAt": "2026-12-29T00:31:31.448Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/hy/news/1084091": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1084091",
     "lang": "hy",
@@ -7146,9 +7193,9 @@
     "image": "https://news.am/storage/media/26/12/28/idovLTgPyhU72l25.webp",
     "rubric": "politique",
     "date": "2026-12-28T21:28:00.000Z",
-    "checkedAt": "2026-12-28T22:30:53.629Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "31046c502517",
-    "lastCallAt": "2026-12-28T22:30:53.629Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/hy/news/1084093": {
     "attempts": 0,
@@ -7196,7 +7243,7 @@
     "geminiAt": "2026-12-29T00:31:31.448Z"
   },
   "https://news.am/hy/news/1084096": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1084096",
     "lang": "hy",
@@ -7205,9 +7252,9 @@
     "image": "https://news.am/storage/media/26/12/28/gb1xuBebgs4PKypX.webp",
     "rubric": "politique",
     "date": "2026-12-28T20:01:00.000Z",
-    "checkedAt": "2026-12-28T20:31:32.588Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "b70cb0890f6b",
-    "lastCallAt": "2026-12-28T20:31:32.588Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/hy/news/1084101": {
     "attempts": 1,
@@ -7238,7 +7285,7 @@
     "lastCallAt": "2026-12-29T00:31:31.448Z"
   },
   "https://news.am/hy/news/1084106": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1084106",
     "lang": "hy",
@@ -7247,9 +7294,9 @@
     "image": "https://news.am/storage/media/26/12/29/uz2VnHQ0hzLbXVyY.webp",
     "rubric": "societe",
     "date": "2026-12-28T20:47:04.000Z",
-    "checkedAt": "2026-12-29T00:31:31.448Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "8cde9e915731",
-    "lastCallAt": "2026-12-29T00:31:31.448Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/ru/news/1083877": {
     "attempts": 1,
@@ -7395,6 +7442,10 @@
     "geminiAt": "2026-12-28T06:30:31.076Z"
   },
   "https://news.am/ru/news/1083929": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Небольшая британская заморская территория Ангилья (население около 15 000 человек) получает значительные доходы от продажи национального доменного зоны .ai. По прогнозам, к 2026 году общие поступления от товаров и услуг могут впервые превысить 100 млн долларов. Домен .ai был получен территорией случайно в 1995 году, а рост популярности искусственного интеллекта привел к тому, что компании активно регистрируют адреса с этим окончанием, например, домен you.ai был куплен за 700 000 долларов. Средства от регистрации доменов используются для финансирования развития инфраструктуры, включая расширение аэропорта и проекты по возобновляемой энергетике, однако власти отмечают риски, связанные с зависимостью от тренда на ИИ."
+    },
     "url": "https://news.am/ru/news/1083929",
     "lang": "ru",
     "source": "newsam",
@@ -7402,8 +7453,9 @@
     "image": "https://news.am/storage/media/26/12/28/yCOpzV5PVughRBx5.webp",
     "rubric": "economie",
     "date": "2026-12-28T12:33:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "2b1876b227f9",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/ru/news/1083931": {
     "attempts": 1,
@@ -8327,6 +8379,10 @@
     "stub": true
   },
   "https://news.am/ru/news/1084033": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По данным официальной статистики, в ноябре объем промышленного производства Армении сократился на 21,6% по сравнению с тем же месяцем прошлого года. В январе–октябре объем производства в горнорудной промышленности вырос на 18,8%, обеспечив около 3,2 процентного пункта общего роста промышленности. Горнорудная продукция смягчила спад экспорта, обеспечив положительный вклад в общую динамику внешней торговли."
+    },
     "url": "https://news.am/ru/news/1084033",
     "lang": "ru",
     "source": "newsam",
@@ -8334,8 +8390,9 @@
     "image": "https://news.am/storage/media/26/12/28/35Bam4I316W6MOWn.webp",
     "rubric": "economie",
     "date": "2026-12-28T12:45:00.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "3968a6ed53cc",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/ru/news/1084035": {
     "attempts": 1,
@@ -8764,8 +8821,10 @@
     "lastCallAt": "2026-12-28T20:31:32.588Z"
   },
   "https://news.am/ru/news/1084089": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "Вице-президент США Джей Ди Вэнс не принимал активного участия в планировании авиаударов по Кубе, но был полностью осведомлен об операции. По данным CBS News, курс Кубы формирует госсекретарь Марко Рубио, а Вэнс не возражал против ударов, считая их ограниченными. Во время ночного удара 28 декабря Вэнс находился в доме в Огайо, а не в Мар-а-Лаго, чтобы сохранить секретность операции."
+    },
     "url": "https://news.am/ru/news/1084089",
     "lang": "ru",
     "source": "newsam",
@@ -8773,13 +8832,15 @@
     "image": "https://news.am/storage/media/26/12/28/o6pXFp5YVyeuQ4qI.webp",
     "rubric": "politique",
     "date": "2026-12-28T20:41:00.000Z",
-    "checkedAt": "2026-12-29T00:31:31.448Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "4f2c53172217",
-    "lastCallAt": "2026-12-29T00:31:31.448Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/ru/news/1084090": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "Верховный представитель ЕС по иностранным делам Кая Каллас призвала избежать эскалации вокруг Кубы и вернуть к дипломатическим средствам урегулирования разногласий. Она выразила сомнения в правовой основании применения военной силы против острова с точки зрения международного права и Устава ООН. Каллас напомнила о позиции ЕС, требуя уважать права человека и освободить политических заключенных, при этом союзник планирует предоставить гуманитарную помощь в 2026 году."
+    },
     "url": "https://news.am/ru/news/1084090",
     "lang": "ru",
     "source": "newsam",
@@ -8787,9 +8848,9 @@
     "image": "https://news.am/storage/media/26/12/28/bTk5X3slsxMjK2wQ.webp",
     "rubric": "politique",
     "date": "2026-12-28T20:58:00.000Z",
-    "checkedAt": "2026-12-29T00:31:31.448Z",
+    "checkedAt": "2026-12-29T03:35:47.875Z",
     "hash": "e45742c1c88e",
-    "lastCallAt": "2026-12-29T00:31:31.448Z"
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://news.am/ru/news/1084091": {
     "attempts": 2,
@@ -9054,6 +9115,10 @@
     "lastCallAt": "2026-12-28T14:30:32.898Z"
   },
   "https://soyarmenio.com/armenia-estadio-uefa-ijevan-mundial-sub-20/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "Armenia inició la construcción de un estadio UEFA categoría 4 en Getahovit, cerca de Ijevan en la provincia de Tavush, para la Copa Mundial Sub-20 de la FIFA 2029. El primer ministro Nikol Pashinyan encabezó el acto junto a autoridades locales y el club Kirants. El recinto tendrá capacidad para 10.068 espectadores y formará parte de una sede conjunta con Georgia, junto con la remodelación del estadio Lori en Vanadzor."
+    },
     "url": "https://soyarmenio.com/armenia-estadio-uefa-ijevan-mundial-sub-20/",
     "lang": "es",
     "source": "soyarmenio",
@@ -9061,8 +9126,9 @@
     "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-uefa-ijevan-768x526.jpg",
     "rubric": "sports",
     "date": "2026-12-28T06:02:00.000Z",
-    "checkedAt": "2026-12-29T00:31:31.448Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "cad63f8e3640",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://soyarmenio.com/cinco-armenios-ruben-vardanyan-sanciones-eeuu/": {
     "attempts": 1,
@@ -9161,6 +9227,8 @@
     "lastCallAt": "2026-12-28T18:31:51.750Z"
   },
   "https://www.norsevan.com/post/crece-la-solidaridad-internacional-con-cuba": {
+    "attempts": 1,
+    "resumes": {},
     "url": "https://www.norsevan.com/post/crece-la-solidaridad-internacional-con-cuba",
     "lang": "es",
     "source": "norsevan",
@@ -9168,8 +9236,9 @@
     "image": "https://static.wixstatic.com/media/5902e4_289132a360844a07bb041480ba6e0f60~mv2.jpg",
     "rubric": "monde",
     "date": "2026-12-28T12:46:06.000Z",
-    "checkedAt": "2026-12-28T13:31:01.174Z",
-    "stub": true
+    "checkedAt": "2026-12-29T03:35:47.875Z",
+    "hash": "26ebfa2d4865",
+    "lastCallAt": "2026-12-29T03:35:47.875Z"
   },
   "https://www.norsevan.com/post/cuba-rompe-relaciones-diplomaticas-con-los-estados-unidos": {
     "attempts": 1,

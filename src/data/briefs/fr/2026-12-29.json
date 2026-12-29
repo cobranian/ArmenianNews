@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-29",
+  "lang": "fr",
+  "generatedAt": "2026-12-29T03:31:59.584Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Voici les sujets marquants de l'actualité arménienne du jour.",
+  "topics": [
+    {
+      "title": "Aram Sargsian : la « route Trump » réduirait le risque de guerre",
+      "text": "Aram Sargsian indique que la politique de Donald Trump pourrait significativement réduire les risques de conflit pour l'Arménie. Cette perspective intervient dans un contexte de tensions régionales persistantes.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36771/",
+          "title": "Aram Sargsian: la « route Trump » réduirait nettement le risque de guerre pour l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36853/",
+          "title": "Selon le journaliste Bagrat Estoukian, Ankara reste guidée par les intérêts de Bakou envers l’Arménie"
+        }
+      ]
+    },
+    {
+      "title": "Discussions arméno-turques sur un second pont frontalier",
+      "text": "L'Arménie et la Turquie mènent des discussions en vue de la construction d'un second pont frontalier dans le secteur de Margara, visant à renforcer les échanges entre les deux pays.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269459",
+          "title": "L’Arménie et la Turquie discutent de la construction d’un second pont frontalier dans le secteur de Margara"
+        }
+      ]
+    },
+    {
+      "title": "Khurshudyan appelle à sortir les chemins de fer de la concession russe",
+      "text": "Le journaliste Bagrat Estoukian rapporte que Khurshudyan estime qu'Erevan doit sortir les chemins de fer de la concession russe pour viser un accès à l'Union européenne d'ici 2027.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36846/",
+          "title": "Khurshudyan: Erevan doit sortir les chemins de fer de la concession russe et viser l’UE en 2027"
+        }
+      ]
+    },
+    {
+      "title": "Lancement des travaux pour le projet TRIPP",
+      "text": "Selon Khudatyan, le lancement des travaux de construction du projet TRIPP est prévu pour 2027. Ce projet figure parmi les priorités de développement infrastructural arménien.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269430",
+          "title": "Le lancement des travaux de construction dans le cadre du projet TRIPP est prévu pour 2027, selon Khudatyan"
+        }
+      ]
+    },
+    {
+      "title": "Mort du catholicos Lucas Ier d'Erzeroum",
+      "text": "La communauté arménienne commémore la mort du catholicos Lucas Ier d'Erzeroum, figure religieuse importante de l'Église apostolique arménienne.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-28/",
+          "title": "Figure arménienne — Mort du catholicos Lucas Ier d’Erzeroum"
+        }
+      ]
+    },
+    {
+      "title": "L'Arménie assurera la présidence de l'OSCE en 2030",
+      "text": "L'Arménie a annoncé qu'elle assurerait la présidence de l'Organisation pour la sécurité et la coopération en Europe (OSCE) en 2030, marquant un engagement à long terme dans cette organisation.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269381",
+          "title": "L’Arménie assurera la présidence de l’OSCE en 2030"
+        }
+      ]
+    },
+    {
+      "title": "Le commerce arménien-russe en recul selon Moscou",
+      "text": "Selon Moscou, le commerce entre l'Arménie et la Russie a connu une baisse cette année, soulignant des difficultés économiques dans les relations bilatérales.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/selon-moscou-le-commerce-entre-larmenie-et-la-russie-a-recule-cette-annee/",
+          "title": "Selon Moscou, le commerce entre l’Arménie et la Russie a reculé cette année"
+        }
+      ]
+    }
+  ]
+}
