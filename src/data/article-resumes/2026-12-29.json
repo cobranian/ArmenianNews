@@ -3023,7 +3023,7 @@
     "stub": true
   },
   "https://asbarez.am/archives/515341": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://asbarez.am/archives/515341",
     "lang": "hy",
@@ -3032,7 +3032,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/29125945/1230Youth.jpg",
     "rubric": "armenie",
     "date": "2026-12-29T21:00:31.000Z",
-    "checkedAt": "2026-12-29T21:30:47.887Z"
+    "checkedAt": "2026-12-29T22:30:34.965Z"
   },
   "https://asbarez.com/agbu-remembers-krikor-satamian-a-life-dedicated-to-theater-art-and-armenian-culture/": {
     "attempts": 1,
@@ -5913,6 +5913,22 @@
     "hash": "c9f77df4218e",
     "lastCallAt": "2026-12-29T09:32:39.924Z"
   },
+  "https://news.am/hy/news/1084160": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ճինաստանի հյուսիս-արևմուտքի Դունհուանի Մոգաոյի բուդդական քարանձավում 1900 թվականին հայտնաբերվել էին ավելի քան 60 հազար ձեռագիր և արվեստի գործեր։ Դունհուանի ակադեմիայի գիտնականները ծղոտի մնացորդների ռադիոածխածնային վերլուծությամբ որոշեցին, որ քարանձավի մուտքը փակվել է 1002–1022 թվականների միջև, ոչ ուշ 1022 թվականին։ Նոր տվյալները բացասում են 1908 թվականին Պոլ Պելիոյի վարկածը, ըստ որի գրադարանը փակվել է 1035 թվականին տանգուտական զորքերի մոտեցման ժամանակ։ Գիտնականները կապում են թաքստոցը հնարավորությամբ 1006 թվականին Խոտանի բուդդական պետության անկման հետ կամ կրոնական պատճառներով։"
+    },
+    "url": "https://news.am/hy/news/1084160",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ինչպես ծղոտը բացահայտեց չինական քարանձավում թաքցված 60 հազար հնագույն գանձերի գաղտնիքը",
+    "image": "https://news.am/storage/media/26/12/29/wGrl8cqL9cdkDVeS.webp",
+    "rubric": "culture",
+    "date": "2026-12-29T21:42:00.000Z",
+    "checkedAt": "2026-12-29T22:30:34.965Z",
+    "hash": "aed23f459a04",
+    "lastCallAt": "2026-12-29T22:30:34.965Z"
+  },
   "https://news.am/hy/news/1084168": {
     "attempts": 0,
     "resumes": {},
@@ -7043,6 +7059,22 @@
     "hash": "2daefa369a2a",
     "lastCallAt": "2026-12-29T21:30:47.887Z"
   },
+  "https://news.am/hy/news/1084329": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "ԱՄՆ-ի մշտական ներկայացուցիչ ՄԱԿ-ում և Սպիտակ տան մամուլի քարտուղար Մայք Ուոլցը CNN-ին հայտարարել է, որ Ռուսաստանը և Չինաստանը Կուբայում ունեն 18 հետախուզական հաստատություն, որոնք համարվում են տեղեկությունների հավաքման խոշորագույն կենտրոններից։ Ուոլցը նշել է, որ Վաշինգտոնը Պեկինի հետ քննարկել է երկակի նշանակության բաղադրիչների մատակարարման սահմանափակումները, որոնք կարող են օգտագործվել ռազմական նպատակներով։ Նա հավելել է, որ ամերիկյան հետախուզությունը տեղեկություններ ունի Կուբայի զենքի մատակարարների մասին, սակայն անունները չհայտնել։ Ուոլցը ասել է, որ Կուբայի ռազմական ծրագրում առկա որոշ սպառազինություն «հիշեցնում է իրանական մշակույթները»։"
+    },
+    "url": "https://news.am/hy/news/1084329",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Սպիտակ տանը հայտարարել են Կուբայում ռուսական և չինական տասնյակ հետախուզական հաստատությունների առկայության մասին",
+    "image": "https://news.am/storage/media/26/12/30/DdOpNu8jKx0vtQus.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T21:33:36.000Z",
+    "checkedAt": "2026-12-29T22:30:34.965Z",
+    "hash": "3260d7239799",
+    "lastCallAt": "2026-12-29T22:30:34.965Z"
+  },
   "https://news.am/ru/news/1084103": {
     "attempts": 1,
     "resumes": {
@@ -7429,6 +7461,22 @@
     "checkedAt": "2026-12-29T09:32:39.924Z",
     "hash": "01d6e92f7d64",
     "lastCallAt": "2026-12-29T09:32:39.924Z"
+  },
+  "https://news.am/ru/news/1084160": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Исследователи Академии Дуньхуана установили, что вход в пещеру с библиотекой в комплексе Могао на северо-западе Китая был замурован между 1002 и 1022 годами. Датировку выполнили радиоуглеродным анализом соломы из штукатурки стены с вероятностью 95,4%. Это опровергает гипотезу Поля Пеллио 1908 года о запечатывании около 1035 года из-за приближения тангутских войск. Причина скрытия более 60 тысяч рукописей и произведений искусства в 1900 году остается неизвестной; ученые рассматривают версии о падении буддийского Хотана в 1006 году или о ритуальном подношении текстов."
+    },
+    "url": "https://news.am/ru/news/1084160",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Как солома раскрыла тайну 60 тысяч древних сокровищ, спрятанных в китайской пещере",
+    "image": "https://news.am/storage/media/26/12/29/wGrl8cqL9cdkDVeS.webp",
+    "rubric": "culture",
+    "date": "2026-12-29T21:42:00.000Z",
+    "checkedAt": "2026-12-29T22:30:34.965Z",
+    "hash": "8b9b11b06264",
+    "lastCallAt": "2026-12-29T22:30:34.965Z"
   },
   "https://news.am/ru/news/1084168": {
     "attempts": 0,
@@ -8522,6 +8570,22 @@
     "hash": "996710d4ac45",
     "lastCallAt": "2026-12-29T21:30:47.887Z"
   },
+  "https://news.am/ru/news/1084329": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Постоянный представитель США при ООН и пресс-секретарь Белого дома Майк Уолтц в интервью CNN заявил, что Россия и Китай располагают в общей сложности 18 разведывательных объектов на Кубе, включая крупнейшие центры сбора информации. Уолтц сообщил, что Вашингтон обсуждал с Пекином ограничения на поставки компонентов двойного назначения и ужесточил меры в отношении поставок, связанных с Йеменом. Трамп заявил, что американская разведка располагает информацией о поставщиках оружия Кубе, но отказался раскрывать подробности на пресс-конференции в Мар-а-Лаго в понедельник. Уолтц отметил, что некоторые образцы вооружений в кубинской программе напоминают разработки Ирана."
+    },
+    "url": "https://news.am/ru/news/1084329",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Белом доме заявили о десятках российских и китайских разведывательных объектов на Кубе",
+    "image": "https://news.am/storage/media/26/12/30/DdOpNu8jKx0vtQus.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T21:33:36.000Z",
+    "checkedAt": "2026-12-29T22:30:34.965Z",
+    "hash": "8017d7168b73",
+    "lastCallAt": "2026-12-29T22:30:34.965Z"
+  },
   "https://ru.armradio.am/2026/12/29/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%bd%d0%b5-%d0%bd%d0%b0%d0%bc%d0%b5%d1%80%d0%b5%d0%bd%d0%b0-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b2-%d0%bf%d1%80%d0%be/": {
     "attempts": 1,
     "resumes": {
@@ -9027,5 +9091,35 @@
     "hash": "bdfcdf0705fb",
     "lastCallAt": "2026-12-29T06:31:24.197Z",
     "geminiAt": "2026-12-29T06:31:24.197Z"
+  },
+  "https://www.thecaliforniacourier.com/%d5%ba%d5%a1%d5%b7%d5%bf%d5%ba%d5%a1%d5%b6%d5%b8%d6%82%d5%a9%d5%b5%d5%b8%d6%82%d5%b6%d5%a8-%d5%b0%d5%a1%d5%b4%d5%a1%d5%a6%d5%a3%d5%a1%d5%b5%d5%ab%d5%b6-%d5%ba%d5%a1%d5%bf%d5%a1%d5%bd%d5%ad%d5%a1%d5%b6/": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://www.thecaliforniacourier.com/%d5%ba%d5%a1%d5%b7%d5%bf%d5%ba%d5%a1%d5%b6%d5%b8%d6%82%d5%a9%d5%b5%d5%b8%d6%82%d5%b6%d5%a8-%d5%b0%d5%a1%d5%b4%d5%a1%d5%a6%d5%a3%d5%a1%d5%b5%d5%ab%d5%b6-%d5%ba%d5%a1%d5%bf%d5%a1%d5%bd%d5%ad%d5%a1%d5%b6/",
+    "lang": "hy",
+    "source": "californiacourier",
+    "title": "Պաշտպանությունը համազգային պատասխանատվություն է, ոչ թե միայն բանակի գործը",
+    "image": "/cc/a8daad74730c6817.webp",
+    "rubric": "opinion",
+    "date": "2026-12-29T22:21:11.000Z",
+    "checkedAt": "2026-12-29T22:30:34.965Z",
+    "hash": "38f1dff1fc62",
+    "lastCallAt": "2026-12-29T22:30:34.965Z"
+  },
+  "https://www.thecaliforniacourier.com/armenia-to-assume-osce-chairmanship-in-2030/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia will assume the OSCE chairmanship in 2030, following Norway (2027), Azerbaijan (2028), and Austria (2029), according to the Ministry of Foreign Affairs. The draft decision on the four-year succession was placed under a silence procedure and will be formally adopted on December 31 by the OSCE Ministerial Council. Georgia withdrew its opposition to the compromise agreement negotiated by the United States and Switzerland. This will be Armenia's first time holding the OSCE chairmanship."
+    },
+    "url": "https://www.thecaliforniacourier.com/armenia-to-assume-osce-chairmanship-in-2030/",
+    "lang": "en",
+    "source": "californiacourier",
+    "title": "Armenia to Assume OSCE Chairmanship in 2030",
+    "image": "/cc/1e7562f0916fd56b.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T22:17:00.000Z",
+    "checkedAt": "2026-12-29T22:30:34.965Z",
+    "hash": "88e35a8f323b",
+    "lastCallAt": "2026-12-29T22:30:34.965Z"
   }
 }
