@@ -83,22 +83,6 @@
     "hash": "1c286584f0c1",
     "lastCallAt": "2026-11-30T00:31:37.924Z"
   },
-  "https://armenpress.am/hy/article/1266916": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Հանրապետության տարածքում նոյեմբերի 29-ի ուշ երեկոյան ժամերին, 30-ին, դեկտեմբերի 1-ին և 2-ի գիշերը ժամանակ առ ժամանակ սպասվում են տեղումներ, լեռնային և առանձին նախալեռնային շրջաններում՝ ձյան և թաց ձյան տեսքով։ Դեկտեմբերի 3-ի գիշերը սպասվում է առանց տեղումների եղանակ։ Քամին հարավարևմտյան է՝ 2-5 մ/վ, դեկտեմբերի 1-3-ն առանձին լեռնային շրջաններում սպասվում է քամու ուժգնացում 13-15 մ/վ արագությամբ։ Օդի ջերմաստիճանը նոյեմբերի 30-ին, դեկտեմբերի 1-3-ի ցերեկային ժամերին շրջանների զգալի մասում աստիճանաբար կնվազի 2-3, իսկ Լոռիում, Տավուշում և Սյունիքում՝ 8-12 աստիճանով։ Երևան քաղաքում նշված օրերին ժամանակ առ ժամանակ սպասվում է անձրև։"
-    },
-    "url": "https://armenpress.am/hy/article/1266916",
-    "lang": "hy",
-    "source": "armenpress",
-    "title": "Հանրապետությունում օդի ջերմաստիճանը կնվազի. սպասվում են տեղումներ",
-    "image": "https://armenpress.am/storage/images/articles/2026/11/29/vV5U2DPFM4ml5eR0iETkkWQwdA1ktS9Y8Rl5QUxS.webp",
-    "rubric": "armenie",
-    "date": "2026-11-29T12:10:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "f9e22786a5b4",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
   "https://armenpress.am/hy/article/1266917": {
     "attempts": 1,
     "resumes": {
@@ -274,18 +258,6 @@
     "checkedAt": "2026-11-30T00:31:37.924Z",
     "hash": "8e76f440035a",
     "lastCallAt": "2026-11-30T00:31:37.924Z"
-  },
-  "https://hy.armradio.am/archives/773568": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://hy.armradio.am/archives/773568",
-    "lang": "hy",
-    "source": "armradio",
-    "title": "«Հանձնառությունից դեպի գործողություն». Ֆրանսիայի Սենատում քննարկվել է Հայաստան–Ֆրանսիա–Սփյուռք եռակողմ գործակցությունը",
-    "image": "https://hy.armradio.am/wp-content/uploads/2026/11/QIP-Shot-Screen-3876-300x225.jpg",
-    "rubric": "politique",
-    "date": "2026-11-29T12:13:15.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z"
   },
   "https://hy.armradio.am/archives/773572": {
     "attempts": 1,
@@ -572,52 +544,6 @@
     "hash": "9f83d11a39e2",
     "lastCallAt": "2026-11-29T01:32:05.853Z"
   },
-  "https://news.am/hy/news/1077903": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Իսրայելում 50-ամյա տղամարդը մահակով զինված ներխուժել է 96-ամյա րաբբի Դով Լանդոյի տուն և սկսել գովաբանել վարչապետ Բենիամին Նեթանյահուին։ Ռաբբիի աշակերտները կանգնեցրել են հյուրին և դուրս բերել շենքից։ Ոստիկանությունը ձերբակալել է կասկածյալը, որի նկատմամբ դատարան կմիջնորդի կալանքի երկարաձգման հարցը։ Լանդոն րաբբի Մոշե Հիրշի հետ գլխավորում է «Միացյալ Թորա» կուսակցության «Դեգել հա-Թորա» թևը։"
-    },
-    "url": "https://news.am/hy/news/1077903",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Իսրայելում մահակով զինված տղամարդը ներխուժել է 96-ամյա րաբբիի տուն և սկսել գովաբանել Նեթանյահուին",
-    "image": "https://news.am/storage/media/26/11/29/9lKAEOiP0lfOrOrh.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T11:52:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "b4f014e68aa2",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
-  "https://news.am/hy/news/1077904": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Մյանմայում շաբաթ և կիրակի օրը զինվորականների կատարած ավիահարվածների հետևանքով զոհվածների թիվը մոտ 50-ի է հասել։ Մո Բյեի հարսանեկան արարողության վայրին հասցված հարվածի զոհերը 17-ից 21 մարդ են, իսկ Մրաուկ Ու քաղաքի շուկայում և հարակից շրջանում 29 մարդ է զոհվել։ Ռմբակոծությունների հետևանքով փայտե և աղյուսե շինություններ են ավերվել, իսկ հարազատները զոհերի մարմինները ծածկել են սավաններով։ Այս հարձակումները նախորդել է հինգշաբթի օրը Մագուեի դպրոցին և վանքին հասցված հարվածը, որի հետևանքով 20 խաղաղ բնակիչ է զոհվել։"
-    },
-    "url": "https://news.am/hy/news/1077904",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Մյանմարում հարսանիքի և շուկայի վրա ավիահարվածների զոհերի թիվը հասել է մոտ 50-ի",
-    "image": "https://news.am/storage/media/26/11/29/1NnXR4gXKZNBTDvP.webp",
-    "rubric": "societe",
-    "date": "2026-11-29T12:08:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "7bec15ebe11a",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
-  "https://news.am/hy/news/1077907": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://news.am/hy/news/1077907",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Մեթյու Մաքքոնահին և Թաքեր Կարլսոնը դիտարկում են ԱՄՆ նախագահական ընտրություններին մասնակցելու հնարավորությունը",
-    "image": "https://news.am/storage/media/26/11/29/1Bfhu6imA5fTfL6h.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T12:23:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "78830777d31b",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
   "https://news.am/hy/news/1077909": {
     "attempts": 1,
     "resumes": {
@@ -634,22 +560,6 @@
     "hash": "adab57894461",
     "lastCallAt": "2026-11-29T13:30:17.486Z"
   },
-  "https://news.am/hy/news/1077912": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Ժամը 14:00-ի դրությամբ ՏԻՄ ընտրությունների մասնակցությունը Գեղարքունիքի մարզի Սևան համայնքում կազմել է 44.27%, իսկ Սյունիքի մարզի Կապան համայնքի տվյալները տրված չեն։ Ամենաբարձր ցուցանիշը՝ 68.49%՝ գրանցվել է Արագածոտնի մարզի Մեծաձոր համայնքում, իսկ ամենածածր՝ 15.43%՝ Արմավիրի մարզի Մեծամոր համայնքում։"
-    },
-    "url": "https://news.am/hy/news/1077912",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Խոշոր համայնքներից ամենաակտիվը Սեւանն ու Կապանն են. մասնակցության արդյունքները` ժամը 14։00-ի դրությամբ",
-    "image": "https://news.am/storage/media/26/11/29/VUmk3dF1kAPsVwLg.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T11:35:30.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "32fab056052c",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
   "https://news.am/hy/news/1077913": {
     "attempts": 1,
     "resumes": {
@@ -665,22 +575,6 @@
     "checkedAt": "2026-11-29T13:30:17.486Z",
     "hash": "1b974a433ca1",
     "lastCallAt": "2026-11-29T13:30:17.486Z"
-  },
-  "https://news.am/hy/news/1077914": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Ռուսաստանի նախագահ Վլադիմիր Պուտինը հաջորդ շաբաթ կհանդիպի Հայաստանի վարչապետ Նիկոլ Փաշինյանի հետ, ինչի մասին «Вести» հաղորդման լրագրող Պավել Զարուբինը է տեղեկացել։ ՌԴ նախագահի օրակարգում ներառված են նաև տարածաշրջանային այցեր, խորհրդակցություններ կառավարության անդամների հետ և հանդիպում «Տարվա կամավոր» մրցույթի հաղթողների հետ։ Վաղ‌تر վարչապետ Փաշինյանը հայտարարել էր, որ նախատեսում է Ռուսաստան այցելել դեկտեմբերի 3-ին, 11-ին և 22-ին։"
-    },
-    "url": "https://news.am/hy/news/1077914",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Ռուսաստանում հայտարարել են հաջորդ շաբաթ Պուտինի և Փաշինյանի հանդիպման մասին",
-    "image": "https://news.am/storage/media/26/09/16/vjZWF1Z8YZXRq5Kj.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T11:50:59.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "3c8c1feb7ae4",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
   },
   "https://news.am/hy/news/1077915": {
     "attempts": 1,
@@ -711,20 +605,6 @@
     "checkedAt": "2026-11-29T13:42:42.577Z",
     "hash": "e654e7f1aeca",
     "lastCallAt": "2026-11-29T13:42:42.577Z"
-  },
-  "https://news.am/hy/news/1077919": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://news.am/hy/news/1077919",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "ժամը 16․00-ի դրությամբ ՏԻՄ ընտրությունների ընթացքում ենթադրյալ իրավախախտումների վերաբերյալ ստացվել է 11 հաղորդում",
-    "image": "https://news.am/storage/media/26/11/29/sum2YkoiHOq9t8gw.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T12:24:08.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "695dd38cc7ed",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
   },
   "https://news.am/hy/news/1077920": {
     "attempts": 1,
@@ -1280,54 +1160,6 @@
     "hash": "e1012246c379",
     "lastCallAt": "2026-11-29T01:32:05.853Z"
   },
-  "https://news.am/ru/news/1077903": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "В Израиле мужчина с дубинкой ворвался в дом 96-летнего раввина Дова Ландо, духовного лидера партии «Единая Тора», и начал восхвалять премьер-министра Биньямина Нетаньяху. Ученики раввина задержали нарушителя и вывели его из здания до прибытия полиции. Правоохранители арестовали подозреваемого примерно 50 лет и намерены ходатайствовать о продлении его ареста в суде. Инцидент произошел после того, как Ландо и раввин Моше Хирш согласились на переговоры с политическим соперником Нетаньяху Гади Айзенкотом."
-    },
-    "url": "https://news.am/ru/news/1077903",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "В Израиле мужчина с дубинкой ворвался в дом 96-летнего раввина и стал восхвалять Нетаньяху",
-    "image": "https://news.am/storage/media/26/11/29/9lKAEOiP0lfOrOrh.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T11:52:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "51e2b8d4a3c9",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
-  "https://news.am/ru/news/1077904": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "В Мьянме в выходные в результате авиаударов военных погибло около 50 человек. В районе Мо-Бье на северо-востоке страны в субботу при ударе по свадьбе погибли от 17 до 21 человек. В городе Мраук-У штата Ракхайн в тот же день на рынке и вечером в том же районе погибло 29 человек, здания разрушены. Атаки произошли спустя неделю после решения международного суда о виновности Мьянмы в геноциде рохинджа в 2017 году."
-    },
-    "url": "https://news.am/ru/news/1077904",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Число жертв ударов по свадьбе и рынку в Мьянме выросло примерно до 50",
-    "image": "https://news.am/storage/media/26/11/29/1NnXR4gXKZNBTDvP.webp",
-    "rubric": "societe",
-    "date": "2026-11-29T12:08:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "ebe3dd51bea4",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
-  "https://news.am/ru/news/1077907": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "В США обсуждают возможное участие в выборах президента 2028 года независимых кандидатов, способных бросить вызов двум ведущим партиям. The Hill называет среди претендентов актера Мэттью Макконахи, комментатора Такера Карлсона, предпринимателя Эндрю Яна, журналиста Дона Лемона и конгрессмена Томаса Масси. Официально никто из них пока не объявил о выдвижении своей кандидатуры. Карлсон разошелся во взглядах с Республиканской партией и, по Washington Examiner, может баллотироваться от третьей партии, если республиканцы выдвинут Марко Рубио. Макконахи опубликовал видео в поддержку независимых, но не прокомментировал слухи о собственной кампании. Ян основал партию Forward и готов рассмотреть участие, Лемон оценил шансы выше 50%, а Масси рассматривается как возможный кандидат от Либертарианской партии после поражения на праймериз."
-    },
-    "url": "https://news.am/ru/news/1077907",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Мэтью Макконахи и Такер Карлсон рассматривают возможность участия в выборах президента США",
-    "image": "https://news.am/storage/media/26/11/29/1Bfhu6imA5fTfL6h.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T12:23:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "6213b7153b73",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
   "https://news.am/ru/news/1077909": {
     "attempts": 1,
     "resumes": {},
@@ -1341,22 +1173,6 @@
     "checkedAt": "2026-11-29T13:30:17.486Z",
     "hash": "7ad73ff3ee81",
     "lastCallAt": "2026-11-29T13:30:17.486Z"
-  },
-  "https://news.am/ru/news/1077912": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "По состоянию на 14:00 явка на выборах в органы местного самоуправления в ряде общин Армении составила от 15,43% до 68,49%. Наиболее активны общины Севан (44,27%) и Капан (40,51%) среди крупных населенных пунктов. Лидирует община Мецадзор Арагацотнской области с показателем 68,49%. Наименьшая явка зафиксирована в общине Мецамор Армавирской области — 15,43%."
-    },
-    "url": "https://news.am/ru/news/1077912",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Данные о явке по состоянию на 14:00: среди крупных общин наиболее активны Севан и Капан",
-    "image": "https://news.am/storage/media/26/11/29/VUmk3dF1kAPsVwLg.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T11:35:30.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "0f1ee0f0a63c",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
   },
   "https://news.am/ru/news/1077913": {
     "attempts": 1,
@@ -1373,22 +1189,6 @@
     "checkedAt": "2026-11-29T13:30:17.486Z",
     "hash": "398802eed152",
     "lastCallAt": "2026-11-29T13:30:17.486Z"
-  },
-  "https://news.am/ru/news/1077914": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Президент России Владимир Путин на следующей неделе встретится с премьер-министром Армении Николом Пашиняном. Об этом в эфире программы «Вести» сообщил журналист Павел Зарубин. В графике российского лидера также запланированы региональная поездка, совещание с членами правительства и встреча с победителями конкурса «Волонтёр года». Ранее Пашинян заявлял о планах посетить Россию 3, 11 и 22 декабря."
-    },
-    "url": "https://news.am/ru/news/1077914",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "В России анонсировали встречу Путина и Пашиняна на следующей неделе",
-    "image": "https://news.am/storage/media/26/09/16/vjZWF1Z8YZXRq5Kj.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T11:50:59.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "10f638ea9f03",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
   },
   "https://news.am/ru/news/1077915": {
     "attempts": 1,
@@ -1421,22 +1221,6 @@
     "checkedAt": "2026-11-29T13:42:42.577Z",
     "hash": "72ff5592ca24",
     "lastCallAt": "2026-11-29T13:42:42.577Z"
-  },
-  "https://news.am/ru/news/1077919": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "По состоянию на 16:00 29 ноября в МВД Армении поступило 11 сообщений о предполагаемых нарушениях на выборах в ОМС. Материалы по трем случаям повторного голосования переданы в следственный орган. Полиция охраняет участки со дня перед голосованием. Служба миграции рассмотрела 148 заявлений на включение в доп. списки (89 удовлетворено, 44 отклонено), выдала 26 временных удостоверений (форма 9) и провела до 10 консультаций в мобильных офисах."
-    },
-    "url": "https://news.am/ru/news/1077919",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "По состоянию на 16:00 поступило 11 сообщений о предполагаемых правонарушениях в ходе выборов в ОМС",
-    "image": "https://news.am/storage/media/26/11/29/sum2YkoiHOq9t8gw.webp",
-    "rubric": "politique",
-    "date": "2026-11-29T12:24:08.000Z",
-    "checkedAt": "2026-11-29T13:30:17.486Z",
-    "hash": "588612501161",
-    "lastCallAt": "2026-11-29T13:30:17.486Z"
   },
   "https://news.am/ru/news/1077920": {
     "attempts": 1,
@@ -1980,20 +1764,6 @@
     "hash": "0b60afc63b1d",
     "lastCallAt": "2026-11-29T13:30:17.486Z"
   },
-  "https://sport.news.am/arm/news/170557/": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://sport.news.am/arm/news/170557/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Նարեկ Գրիգորյանի գոլը Ռումինիայի Սուպերլիգայում (տեսանյութ)",
-    "image": "https://sport.news.am/static/news/s/2026/11/170557.jpg",
-    "rubric": "sports",
-    "date": "2026-11-29T11:57:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "9bda8900c61f",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
-  },
   "https://sport.news.am/arm/news/170558/": {
     "attempts": 1,
     "resumes": {
@@ -2216,22 +1986,6 @@
     "hash": "4d199a029cd5",
     "lastCallAt": "2026-11-30T00:31:37.924Z"
   },
-  "https://sport.news.am/rus/news/170557/": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Нападающий сборной Армении и «Фарула» Нарек Григорян забил свой первый гол в текущем сезоне Суперлиги Румынии. Матч 17-го тура между «Фарулом» и «Корвинулом» прошел 29 ноября и завершился со счетом 1:2 в пользу гостей. Григорян отличился на 55-й минуте встречи. Этот мяч стал десятым в карьере футболиста за «Фарул»."
-    },
-    "url": "https://sport.news.am/rus/news/170557/",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Гол Нарека Григоряна в Суперлиге Румынии (видео)",
-    "image": "https://sport.news.am/static/news/s/2026/11/170557.jpg",
-    "rubric": "sports",
-    "date": "2026-11-29T11:57:00.000Z",
-    "checkedAt": "2026-11-29T13:30:17.486Z",
-    "hash": "10594e8f584c",
-    "lastCallAt": "2026-11-29T13:30:17.486Z"
-  },
   "https://sport.news.am/rus/news/170558/": {
     "attempts": 1,
     "resumes": {
@@ -2376,18 +2130,6 @@
     "hash": "e3dd29230dc5",
     "lastCallAt": "2026-11-29T15:29:52.731Z"
   },
-  "https://style.news.am/arm/news/117358/": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://style.news.am/arm/news/117358/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Հայկական ոճ․ անսպասելի համադրություններ և նիշային միտումներ՝ ոճային կերպարների համար",
-    "image": "https://style.news.am/static/news/s/2026/11/117358.jpg",
-    "rubric": "culture",
-    "date": "2026-11-29T11:44:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z"
-  },
   "https://style.news.am/arm/news/117362/": {
     "attempts": 2,
     "resumes": {},
@@ -2443,22 +2185,6 @@
     "checkedAt": "2026-11-29T15:29:52.731Z",
     "hash": "bff34a15414d",
     "lastCallAt": "2026-11-29T15:29:52.731Z"
-  },
-  "https://style.news.am/rus/news/117358/": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Статья на NEWS.am представляет серию подборок «Армянский стиль в лицах», посвящённых осенним трендам. Материалы демонстрируют сочетание стилей 70-х, «криминального гламура», кожи, леопарда и винтажных аксессуаров. Приводятся примеры уличных образов: Астхик Сафарян в пальто Zara цвета Butter Yellow, костюме-тройке с терракотовым галстуком, сумке Moschino и кроссовках adidas Handball Spezial по теории Wrong Shoe. Арпине Товмасян выбрала чёрное пончо-кейп с бахромой поверх белой рубашки и тёмных брюк. Также упоминаются ковбойские сапоги, бордовая кожа, шоколадная палитра и французский шик."
-    },
-    "url": "https://style.news.am/rus/news/117358/",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Армянский стиль в лицах: неожиданные сочетания и нишевые тренды для стильных выходов",
-    "image": "https://style.news.am/static/news/s/2026/11/117358.jpg",
-    "rubric": "culture",
-    "date": "2026-11-29T11:44:00.000Z",
-    "checkedAt": "2026-11-29T12:29:53.345Z",
-    "hash": "979b1ceb64a0",
-    "lastCallAt": "2026-11-29T12:29:53.345Z"
   },
   "https://www.armenews.com/ani-amiraghyan-armenie-remporte-le-tournoi-itf-w15-dantalya-en-turquie/": {
     "attempts": 1,
@@ -2585,24 +2311,6 @@
     "checkedAt": "2026-11-29T09:30:10.115Z",
     "hash": "1d64c0016887",
     "lastCallAt": "2026-11-29T09:30:10.115Z"
-  },
-  "https://www.armenews.com/si-lopposition-ne-vote-pas-pour-la-constitution-aliyev-nikol-pachinian-est-il-pret-a-demissionner-comme-il-la-affirme-sinterroge-lopposant-n/": {
-    "attempts": 1,
-    "resumes": {
-      "fr": "L'opposant Narek Karapetyan, chef du parti Arménie Forte, interroge Nikol Pachinian sur sa volonté de démissionner si l'opposition refuse de voter pour la « constitution Aliyev ». Il rappelle que le Premier ministre a affirmé à deux reprises sur Petros TV que l'opposition voterait ce texte. Karapetyan demande une réponse claire à cette question.",
-      "de": "Der Oppositionsführer Narek Karapetyan, Chef der Partei Starkes Armenien, fragt, ob Nikol Paschinjan bereit sei, zurückzutreten, falls die Opposition nicht für die „Aliyev-Verfassung“ stimme. Paschinjan habe zweimal bei Petros TV behauptet, die Opposition werde zustimmen. Karapetyan fordert eine klare Antwort auf diese Frage.",
-      "it": "L'oppositore Narek Karapetyan, leader del partito Armenia Forte, chiede se Nikol Pashinyan è pronto a dimettersi qualora l'opposizione non voti la « costituzione Aliyev ». Ricorda che il premier ha dichiarato due volte su Petros TV che l'opposizione l'avrebbe approvata. Karapetyan esige una risposta chiara."
-    },
-    "url": "https://www.armenews.com/si-lopposition-ne-vote-pas-pour-la-constitution-aliyev-nikol-pachinian-est-il-pret-a-demissionner-comme-il-la-affirme-sinterroge-lopposant-n/",
-    "lang": "fr",
-    "source": "armenews",
-    "title": "« Si l’opposition ne vote pas pour la « constitution Aliyev », Nikol Pachinian est-il prêt à démissionner comme il l’a affirmé ? » s’interroge l’opposant Narek Karapetyan",
-    "image": "https://www.armenews.com/wp-content/uploads/2026/11/8869.png",
-    "rubric": "politique",
-    "date": "2026-11-29T12:25:01.000Z",
-    "checkedAt": "2026-11-29T13:30:17.486Z",
-    "hash": "8edf06d5cc69",
-    "lastCallAt": "2026-11-29T13:30:17.486Z"
   },
   "https://www.oragark.com/the-artsakh-weekly-report-10/": {
     "attempts": 2,
