@@ -54,7 +54,7 @@
     "lastCallAt": "2026-12-26T04:33:54.971Z"
   },
   "https://armenpress.am/hy/article/1269496": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269496",
     "lang": "hy",
@@ -63,12 +63,12 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/4V9jeqHiKNZVHrKKJLjjWetfNXm4L5hGaW58Rig3.webp",
     "rubric": "monde",
     "date": "2026-12-29T04:05:00.000Z",
-    "checkedAt": "2026-12-29T04:30:55.196Z",
+    "checkedAt": "2026-12-29T04:51:52.895Z",
     "hash": "0b4d04a07b68",
-    "lastCallAt": "2026-12-29T04:30:55.196Z"
+    "lastCallAt": "2026-12-29T04:51:52.895Z"
   },
   "https://armenpress.am/hy/article/1269497": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269497",
     "lang": "hy",
@@ -77,9 +77,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/nFSet3GOpo2MW33jjHc6FfBt2MGXffh4pQhw6vK9.webp",
     "rubric": "monde",
     "date": "2026-12-29T04:09:00.000Z",
-    "checkedAt": "2026-12-29T04:30:55.196Z",
+    "checkedAt": "2026-12-29T04:51:52.895Z",
     "hash": "fc30f94ccf39",
-    "lastCallAt": "2026-12-29T04:30:55.196Z"
+    "lastCallAt": "2026-12-29T04:51:52.895Z"
   },
   "https://armenpress.am/hy/article/1269498": {
     "attempts": 2,
@@ -114,6 +114,54 @@
     "hash": "cada5ff5f89c",
     "lastCallAt": "2026-12-29T04:30:55.196Z",
     "geminiAt": "2026-12-29T04:30:55.196Z"
+  },
+  "https://armenpress.am/hy/article/1269500": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ադրբեջանում կազմակերպվել է Բաքվում պահվող հայ գերիներ Մելիքսեթ Փաշայանի և Գարիկ Մարտիրոսյանի հանդիպումը հարազատների հետ։ Գարիկ Մարտիրոսյանը հանդիպել է իր որդու, իսկ Մելիքսեթ Փաշայանը՝ կնոջ հետ։ Հանդիպումների մոնիթորինգն իրականացրել է Ադրբեջանի օմբուդսմեն Սաբինա Ալիևան, որի ընթացքում լսվել են նրանց պահման պայմանների և առողջական վիճակի վերաբերյալ դիտարկումները։ Ադրբեջանում Մելիքսեթ Փաշայանը դատապարտվել է 19, իսկ Գարիկ Մարտիրոսյանը՝ 18 տարվա ազատազրկման։"
+    },
+    "url": "https://armenpress.am/hy/article/1269500",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Բաքվում պահվող 2 հայ գերու այցելել են հարազատները",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/ypvEpCpBF2kyvNwVYYtrftCZAU41nBJNMuoRiHTN.webp",
+    "rubric": "armenie",
+    "date": "2026-12-29T04:42:00.000Z",
+    "checkedAt": "2026-12-29T04:51:52.895Z",
+    "hash": "894a51707bb4",
+    "lastCallAt": "2026-12-29T04:51:52.895Z",
+    "geminiAt": "2026-12-29T04:51:52.895Z"
+  },
+  "https://armenpress.am/hy/article/1269501": {
+    "attempts": 2,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269501",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Նավթի գներն աճել են - 28/12/26",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/NvTDa0DVuRfLXb9Y5OIa0Txl6kc6qM3EdcdhoP9H.webp",
+    "rubric": "economie",
+    "date": "2026-12-29T04:48:27.000Z",
+    "checkedAt": "2026-12-29T04:51:52.895Z",
+    "hash": "0ae0dbb8010e",
+    "lastCallAt": "2026-12-29T04:51:52.895Z",
+    "geminiAt": "2026-12-29T04:51:52.895Z"
+  },
+  "https://armenpress.am/ru/article/1269501": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В результате торгов 28 декабря на крупнейших сырьевых биржах мира цены на нефть выросли. На бирже NYMEX стоимость марки WTI увеличилась на 0.36% и составила 80.92 доллара США за баррель. На лондонской бирже ICE стоимость марки Brent выросла на 0.83% и составила 91.34 доллара США за баррель."
+    },
+    "url": "https://armenpress.am/ru/article/1269501",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Цены на нефть выросли - 28-12-26",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/NvTDa0DVuRfLXb9Y5OIa0Txl6kc6qM3EdcdhoP9H.webp",
+    "rubric": "economie",
+    "date": "2026-12-29T04:48:00.000Z",
+    "checkedAt": "2026-12-29T04:51:52.895Z",
+    "hash": "dad527cd1058",
+    "lastCallAt": "2026-12-29T04:51:52.895Z"
   },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
     "attempts": 1,
@@ -1069,6 +1117,23 @@
     "lastCallAt": "2026-12-29T04:30:55.196Z",
     "geminiAt": "2026-12-29T04:30:55.196Z"
   },
+  "https://hy.armradio.am/archives/779998": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ռուսաստանի նախագահ Վլադիմիր Պուտինը դեկտեմբերի 28-ին հեռախոսազրույց է ունեցել Ֆինլանդիայի նախագահ Ալեքսանդր Ստուբի հետ: Զրույցի ընթացքում կողմերն անդրադարձել են դեկտեմբերի 23-ի միջադեպին, երբ ռուսական մարտական հրթիռը խախտել էր Ֆինլանդիայի օդային տարածքը և ընկել երկրի տարածքում: Պուտինը նշել է, որ միջադեպը տեղի է ունեցել տեխնիկական անսարքության հետևանքով, և ռուսական կողմը մանրակրկիտ հետաքննություն է իրականացնում: Նա նաև խնդրել է Ստուբին հանգամանքները փոխանցել լեհ գործընկերներին և կոչ է արել խուսափել անհիմն մեդիա աղմուկից:"
+    },
+    "url": "https://hy.armradio.am/archives/779998",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Պուտինը Ստուբին հայտնել է, որ ռուսական հրթիռի՝ Ֆինլանդիայի օդային տարածք ներխուժումը տեխնիկական անսարքության հետևանք է եղել",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6841.jpeg",
+    "rubric": "monde",
+    "date": "2026-12-29T04:35:27.000Z",
+    "checkedAt": "2026-12-29T04:51:52.895Z",
+    "hash": "e47394c62e66",
+    "lastCallAt": "2026-12-29T04:51:52.895Z",
+    "geminiAt": "2026-12-29T04:51:52.895Z"
+  },
   "https://news.am/hy/news/1084103": {
     "attempts": 2,
     "resumes": {
@@ -1085,6 +1150,23 @@
     "hash": "fc32b2c4d98a",
     "lastCallAt": "2026-12-29T03:35:47.875Z",
     "geminiAt": "2026-12-29T03:35:47.875Z"
+  },
+  "https://news.am/hy/news/1084109": {
+    "attempts": 2,
+    "resumes": {
+      "hy": "«Ժողովուրդ» օրաթերթի փոխանցմամբ՝ Հայաստանի իշխանությունները քննարկում են Մարգարայի կամրջի վերակառուցման և անցակետի հնարավոր տեղափոխման հարցը, որի նորոգման համար 2024 թվականին ծախսվել էր ավելի քան 1 միլիարդ դրամ։ Պետական եկամուտների կոմիտեից հայտնել են, որ գործող կամուրջը բեռնատարների միաժամանակյա երթևեկություն է ապահովում միայն մեկ ուղղությամբ, ուստի անհրաժեշտ թողունակությունը կգնահատվի տեխնիկատնտեսական ուսումնասիրությամբ։ Միաժամանակ, ՏԿԵ նախարար Դավիթ Խուդաթյանը հայտարարել է, որ անցակետն ամբողջությամբ պատրաստ է շահագործման, և Թուրքիայի հետ քննարկվում է երկրորդ կամրջի կառուցումը։"
+    },
+    "url": "https://news.am/hy/news/1084109",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "«Ժողովուրդ». Մեկ միլիարդ դրամ ծախսեցին, հիմա Մարգարայի անցակետի ապագան հարցականի տակ է",
+    "image": "https://news.am/storage/media/26/12/29/FnmxIQ9NMemlUQbh.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T04:01:00.000Z",
+    "checkedAt": "2026-12-29T04:51:52.895Z",
+    "hash": "7938a088cda9",
+    "lastCallAt": "2026-12-29T04:51:52.895Z",
+    "geminiAt": "2026-12-29T04:51:52.895Z"
   },
   "https://news.am/ru/news/1084103": {
     "attempts": 1,
