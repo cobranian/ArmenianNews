@@ -691,7 +691,7 @@
     "lastCallAt": "2026-12-29T13:31:25.105Z"
   },
   "https://armenpress.am/en/article/1269557": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/en/article/1269557",
     "lang": "en",
@@ -700,7 +700,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/gWiTlqMV0m7roGMAai5sk0oS7OOaZHucxzdetmVb.webp",
     "rubric": "armenie",
     "date": "2026-12-29T12:33:00.000Z",
-    "checkedAt": "2026-12-29T13:54:10.743Z"
+    "checkedAt": "2026-12-29T14:31:59.027Z"
   },
   "https://armenpress.am/en/article/1269559": {
     "attempts": 1,
@@ -1759,7 +1759,7 @@
     "lastCallAt": "2026-12-29T13:31:25.105Z"
   },
   "https://armenpress.am/hy/article/1269566": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269566",
     "lang": "hy",
@@ -1768,9 +1768,23 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/dMyRdWBAFq9ZIT9yzpugnbEXuGrFVfaptFi2lPe9.webp",
     "rubric": "monde",
     "date": "2026-12-29T13:44:00.000Z",
-    "checkedAt": "2026-12-29T13:54:10.743Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
     "hash": "0b33ac9348ca",
-    "lastCallAt": "2026-12-29T13:54:10.743Z"
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
+  },
+  "https://armenpress.am/hy/article/1269567": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269567",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Տեղի է ունեցել Առողջության համընդհանուր ապահովագրության հիմնադրամի գլխավոր տնօրենի մրցութային հանձնաժողովի նիստը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/IDAMQCFGjyuPHy5pJjhAWQjUR3H5f8wO1ZSu7CdN.webp",
+    "rubric": "armenie",
+    "date": "2026-12-29T14:16:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "1295b8177639",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
   },
   "https://armenpress.am/ru/article/1269496": {
     "attempts": 1,
@@ -2272,7 +2286,7 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1269557": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/ru/article/1269557",
     "lang": "ru",
@@ -2281,7 +2295,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/gWiTlqMV0m7roGMAai5sk0oS7OOaZHucxzdetmVb.webp",
     "rubric": "armenie",
     "date": "2026-12-29T13:38:00.000Z",
-    "checkedAt": "2026-12-29T13:54:10.743Z"
+    "checkedAt": "2026-12-29T14:31:59.027Z"
   },
   "https://armenpress.am/ru/article/1269558": {
     "attempts": 1,
@@ -2339,6 +2353,17 @@
     "checkedAt": "2026-12-29T13:54:10.743Z",
     "hash": "4bcbc3b48eb7",
     "lastCallAt": "2026-12-29T13:54:10.743Z"
+  },
+  "https://armenpress.am/ru/article/1269567": {
+    "url": "https://armenpress.am/ru/article/1269567",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Состоялось заседание конкурсной комиссии по избранию генерального директора Фонда всеобщего медицинского страхования",
+    "image": null,
+    "rubric": "armenie",
+    "date": "2026-12-29T14:17:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
   },
   "https://civilnet.am/en/news/1016294": {
     "attempts": 1,
@@ -3975,6 +4000,17 @@
     "hash": "6ed813b9c66a",
     "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
+  "https://hy.armradio.am/archives/780159": {
+    "url": "https://hy.armradio.am/archives/780159",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Հայաստանի արտաքին քաղաքական 2026-ի «աննախադեպ»-ները․ ինչպես փոխվեց օրակարգը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2024/12/AGN-1-768x468.jpg",
+    "rubric": "politique",
+    "date": "2026-12-29T14:10:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
   "https://med.news.am/hy/news/43491": {
     "attempts": 1,
     "resumes": {},
@@ -4357,6 +4393,33 @@
     "date": "2026-12-29T12:04:00.000Z",
     "checkedAt": "2026-12-29T13:54:10.743Z",
     "stub": true
+  },
+  "https://news.am/en/news/1084238": {
+    "url": "https://news.am/en/news/1084238",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Kremlin spox: Trump did not inform Putin about US strike on Cuba",
+    "image": "https://news.am/storage/media/26/06/05/g3E4PxvPpu4lAyoq.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:31:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/en/news/1084239": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The US strike in Havana targeted a densely populated residential district with no military facilities, according to the Cuban ambassador to Russia. More than 6,000 people live in the area, which the diplomat confirmed lacks any military infrastructure. US President Donald Trump claimed the target was a military facility and shipyard where attack drones were being assembled and tested."
+    },
+    "url": "https://news.am/en/news/1084239",
+    "lang": "en",
+    "source": "newsam",
+    "title": "Cuba ambassador to Russia: US struck Havana’s densely populated district where there are no military facilities",
+    "image": "https://news.am/storage/media/26/12/29/bULivnO0pDS6Sx4Z.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:56:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "d5426c36ee16",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
   },
   "https://news.am/hy/news/1084103": {
     "attempts": 2,
@@ -4741,6 +4804,20 @@
     "checkedAt": "2026-12-29T10:37:38.971Z",
     "hash": "d78561ccf504",
     "lastCallAt": "2026-12-29T10:37:38.971Z"
+  },
+  "https://news.am/hy/news/1084154": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1084154",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ես իրատես եմ, որոշ ապրանքներ չեն ունենա կայուն տեղ դրսի շուկաներում. Գևորգ Պապոյան",
+    "image": "https://news.am/storage/media/26/12/29/32QTsZ0NSc9933ww.webp",
+    "rubric": "economie",
+    "date": "2026-12-29T14:00:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "edc11ba24d7f",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
   },
   "https://news.am/hy/news/1084156": {
     "attempts": 0,
@@ -5257,6 +5334,20 @@
     "hash": "426e22808105",
     "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
+  "https://news.am/hy/news/1084230": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1084230",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Նիգերիայում 112 ուղևոր տեղափոխող բեռնատարը վթարի է ենթարկվել․ 41 մարդ զոհվել է",
+    "image": "https://news.am/storage/media/26/11/26/VgnG7RPV2AQgIpIZ.webp",
+    "rubric": "societe",
+    "date": "2026-12-29T14:02:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "6391dffe51db",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
+  },
   "https://news.am/hy/news/1084232": {
     "url": "https://news.am/hy/news/1084232",
     "lang": "hy",
@@ -5290,6 +5381,17 @@
     "checkedAt": "2026-12-29T13:54:10.743Z",
     "stub": true
   },
+  "https://news.am/hy/news/1084239": {
+    "url": "https://news.am/hy/news/1084239",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ-ը հարված է հասցրել Հավանայի խիտ բնակեցված թաղամասին, որտեղ ռազմական օբյեկտներ չկան. Կուբայի դեսպան",
+    "image": "https://news.am/storage/media/26/12/29/bULivnO0pDS6Sx4Z.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:56:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1084244": {
     "url": "https://news.am/hy/news/1084244",
     "lang": "hy",
@@ -5300,6 +5402,20 @@
     "date": "2026-12-29T13:42:17.000Z",
     "checkedAt": "2026-12-29T13:54:10.743Z",
     "stub": true
+  },
+  "https://news.am/hy/news/1084246": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1084246",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՌԴ ՊՆ նախկին փոխնախարար Թիմուր Իվանովը կոռուպցիայի երկրորդ գործով դատապարտվել է 13,5 տարվա ազատազրկման",
+    "image": "https://news.am/storage/media/26/12/20/TjmuqqPK4vfQSvKW.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T14:17:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "d9a8f5dd08a7",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
   },
   "https://news.am/hy/news/1084247": {
     "attempts": 1,
@@ -5316,6 +5432,50 @@
     "checkedAt": "2026-12-29T13:54:10.743Z",
     "hash": "9ec45166a60b",
     "lastCallAt": "2026-12-29T13:54:10.743Z"
+  },
+  "https://news.am/hy/news/1084252": {
+    "url": "https://news.am/hy/news/1084252",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Կուբային ԱՄՆ-ի հասցրած հարվածը կարող է ազդել Մարկո Ռուբիոյի քաղաքական ապագայի վրա. NBC News",
+    "image": "https://news.am/storage/media/26/12/03/ps8Fugy5hH4OP7et.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:59:18.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084253": {
+    "url": "https://news.am/hy/news/1084253",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ՍԴ-ն քննության է ընդունել Արթուր Սարգսյանի և պատգամավորների կարգավիճակին վերաբերող դիմումը․ Արամ Վարդևանյան",
+    "image": "https://news.am/storage/media/26/12/29/s4Q0Eiuw9BjN5iBi.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:56:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084254": {
+    "url": "https://news.am/hy/news/1084254",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Երևանի գազալցակայանում ճանապարհը չզիջելու շուրջ վեճն ավարտվել է դանակահարությամբ․ 45-ամյա տղամարդը հոսպիտալացվել է",
+    "image": "https://news.am/storage/media/26/12/29/1u1cRqvwlCQURCQX.webp",
+    "rubric": "societe",
+    "date": "2026-12-29T13:59:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084255": {
+    "url": "https://news.am/hy/news/1084255",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Ամերիկացիների կեսից ավելին հավանություն չի տալիս Կուբայի դեմ ռազմական գործողությանը. YouGov-ի հարցումը",
+    "image": "https://news.am/storage/media/26/12/27/GwjiyHn6ROMq63c5.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T14:09:45.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
   },
   "https://news.am/ru/news/1084103": {
     "attempts": 1,
@@ -5657,6 +5817,22 @@
     "checkedAt": "2026-12-29T10:37:38.971Z",
     "hash": "2aef3b0b9278",
     "lastCallAt": "2026-12-29T10:37:38.971Z"
+  },
+  "https://news.am/ru/news/1084154": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Министр экономики Армении Геворк Папоян заявил, что некоторые товары не смогут закрепиться на внешних рынках из-за высокой конкуренции. Он привел пример с яблоками, которые невозможно продать в Польше из-за того, что польские производители выращивают больше и лучше яблок. При этом Папоян отметил, что абрикосы можно экспортировать, а персики — нет из-за логистических издержек и скорости доставки испанскими конкурентами. Министр подчеркнул, что Армения не будет продавать свою независимость ради увеличения объемов экспорта фруктов на открытый рынок."
+    },
+    "url": "https://news.am/ru/news/1084154",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Геворк Папоян: Я реалист - некоторые товары не смогут закрепиться на внешних рынках",
+    "image": "https://news.am/storage/media/26/12/29/32QTsZ0NSc9933ww.webp",
+    "rubric": "economie",
+    "date": "2026-12-29T14:00:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "86469712cdf1",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
   },
   "https://news.am/ru/news/1084156": {
     "attempts": 0,
@@ -6142,6 +6318,33 @@
     "hash": "716cb6669920",
     "lastCallAt": "2026-12-29T13:54:10.743Z"
   },
+  "https://news.am/ru/news/1084230": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "В результате аварии с участием перегруженного грузовика на севере Нигерии погибли не менее 41 человека, еще 71 получил травмы. Авария произошла в понедельник в районе Олд-Гаву, недалеко от границы штата Нигер и Федеральной столичной территории. Грузовик следовал ночью из штата Кацина в штат Лагос и перевозил 112 пассажиров вместе с домашним скотом и товарами."
+    },
+    "url": "https://news.am/ru/news/1084230",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Нигерии грузовик с 112 пассажирами попал в ДТП: 41 человек погиб",
+    "image": "https://news.am/storage/media/26/11/26/VgnG7RPV2AQgIpIZ.webp",
+    "rubric": "societe",
+    "date": "2026-12-29T14:02:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "c69ae454a185",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
+  },
+  "https://news.am/ru/news/1084232": {
+    "url": "https://news.am/ru/news/1084232",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Спайка» оставляет себе 50% нашего окончательного расчёта, удержали 350 тысяч драмов: акция протеста",
+    "image": "https://i.ytimg.com/vi/L27jgJ5QRaU/maxresdefault.jpg",
+    "rubric": "economie",
+    "date": "2026-12-29T13:05:44.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1084235": {
     "url": "https://news.am/ru/news/1084235",
     "lang": "ru",
@@ -6164,6 +6367,17 @@
     "checkedAt": "2026-12-29T13:54:10.743Z",
     "stub": true
   },
+  "https://news.am/ru/news/1084239": {
+    "url": "https://news.am/ru/news/1084239",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Посол Кубы: США нанесли удар по густонаселенному району Гаваны без военных объектов",
+    "image": "https://news.am/storage/media/26/12/29/bULivnO0pDS6Sx4Z.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:56:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1084244": {
     "url": "https://news.am/ru/news/1084244",
     "lang": "ru",
@@ -6174,6 +6388,88 @@
     "date": "2026-12-29T13:42:17.000Z",
     "checkedAt": "2026-12-29T13:54:10.743Z",
     "stub": true
+  },
+  "https://news.am/ru/news/1084246": {
+    "url": "https://news.am/ru/news/1084246",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Экс-замминистра обороны России Тимура Иванова приговорили к 13,5 года колонии по второму делу о коррупции",
+    "image": "https://news.am/storage/media/26/12/20/TjmuqqPK4vfQSvKW.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T14:17:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084247": {
+    "url": "https://news.am/ru/news/1084247",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "«Этк»: Сколько вина экспортировала Армения? Запись министра экономики вводит в заблуждение",
+    "image": "https://news.am/storage/media/26/12/29/dxcHSq45yx1kO9dG.webp",
+    "rubric": "economie",
+    "date": "2026-12-29T13:42:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084252": {
+    "url": "https://news.am/ru/news/1084252",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "NBC News: Удар США по Кубе может повлиять на политическое будущее Марко Рубио",
+    "image": "https://news.am/storage/media/26/12/03/ps8Fugy5hH4OP7et.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:59:18.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084253": {
+    "url": "https://news.am/ru/news/1084253",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "КС принял к рассмотрению обращение о статусе Артура Саргсяна и депутатов — Арам Вардеванян",
+    "image": "https://news.am/storage/media/26/12/29/s4Q0Eiuw9BjN5iBi.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T13:56:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084254": {
+    "url": "https://news.am/ru/news/1084254",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "На газовой заправке в Ереване спор закончился поножовщиной: 45-летний мужчина госпитализирован",
+    "image": "https://news.am/storage/media/26/12/29/1u1cRqvwlCQURCQX.webp",
+    "rubric": "societe",
+    "date": "2026-12-29T13:59:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084255": {
+    "url": "https://news.am/ru/news/1084255",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Опрос YouGov: Более половины американцев не одобряют военную операцию против Кубы",
+    "image": "https://news.am/storage/media/26/12/27/GwjiyHn6ROMq63c5.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T14:09:45.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084257": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Верховный комиссар ООН по правам человека Фолькер Тюрк осудил использование темы прав человека для оправдания военных действий против Кубы. По его словам, кубинцы и без того переживают тяжёлые времена из-за расширения американских санкций и многолетнего торгового эмбарго США. Тюрк подчеркнул, что будущее Кубы должны определять сами кубинцы, без внешнего давления и с полным соблюдением их прав человека."
+    },
+    "url": "https://news.am/ru/news/1084257",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Верховный комиссар ООН призвал не использовать права человека как предлог для ударов по Кубе",
+    "image": "https://news.am/storage/media/26/12/29/jVeYgRwYbFBf0fKd.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T14:29:10.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "14342c0ef08f",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
   },
   "https://ru.armradio.am/2026/12/29/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%bd%d0%b5-%d0%bd%d0%b0%d0%bc%d0%b5%d1%80%d0%b5%d0%bd%d0%b0-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b2-%d0%bf%d1%80%d0%be/": {
     "attempts": 1,
@@ -6284,6 +6580,28 @@
     "hash": "81c240d57c26",
     "lastCallAt": "2026-12-29T12:30:44.198Z"
   },
+  "https://ru.armradio.am/2026/12/29/%d1%80%d0%be%d1%81%d1%81%d0%b8%d1%8f-%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b0-%d1%81%d0%be%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b0%d1%80%d0%bc%d1%8f%d0%bd%d0%be/": {
+    "url": "https://ru.armradio.am/2026/12/29/%d1%80%d0%be%d1%81%d1%81%d0%b8%d1%8f-%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b0-%d1%81%d0%be%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b0%d1%80%d0%bc%d1%8f%d0%bd%d0%be/",
+    "lang": "ru",
+    "source": "armradio",
+    "title": "Россия готова содействовать армяно‑азербайджанскому урегулированию при запросе Еревана и Баку — МИД РФ",
+    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/3ak810y8ctq9etu0rc33ff4bnjxyhxam-1.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T14:13:31.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
+  "https://ru.armradio.am/2026/12/29/%d1%86%d0%b5%d0%bd%d1%82%d1%80%d0%be%d0%b1%d0%b0%d0%bd%d0%ba-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%ba%d1%83%d1%80%d1%81%d1%8b-%d0%b2%d0%b0%d0%bb%d1%8e%d1%82-%d0%b8-%d1%86%d0%b5%d0%bd%d1%8b-3/": {
+    "url": "https://ru.armradio.am/2026/12/29/%d1%86%d0%b5%d0%bd%d1%82%d1%80%d0%be%d0%b1%d0%b0%d0%bd%d0%ba-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%ba%d1%83%d1%80%d1%81%d1%8b-%d0%b2%d0%b0%d0%bb%d1%8e%d1%82-%d0%b8-%d1%86%d0%b5%d0%bd%d1%8b-3/",
+    "lang": "ru",
+    "source": "armradio",
+    "title": "Центробанк Армении: курсы валют и цены на драгоценные металлы на 29.12.2026",
+    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/75u0p3FYFZlUDDJCnJ974mBY629dZNSIJdmodmpN-768x512.webp",
+    "rubric": "economie",
+    "date": "2026-12-29T13:56:36.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "stub": true
+  },
   "https://ru.armradio.am/2026/12/29/%d1%8f%d0%bd%d0%b2%d0%b0%d1%80%d1%8c-%d0%b2-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d0%b5-%d0%b8-%d1%88%d0%b5%d1%81%d1%82%d0%b8-%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82%d1%8f%d1%85-%d0%b0%d1%80%d0%bc%d0%b5/": {
     "attempts": 1,
     "resumes": {
@@ -6315,6 +6633,22 @@
     "checkedAt": "2026-12-29T07:31:56.434Z",
     "hash": "05a33b99f25d",
     "lastCallAt": "2026-12-29T07:31:56.434Z"
+  },
+  "https://soyarmenio.com/armenia-actividad-economica-crece-2026/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "La actividad económica de Armenia creció un 5,9% entre enero y noviembre de 2026 respecto al mismo período del año anterior, según datos del Comité de Estadística. El sector de la construcción lideró el crecimiento con un aumento del 24,7% en once meses, alcanzando 814.938,6 millones de drams. El sector de servicios, excluyendo comercio, registró un crecimiento interanual del 11,2%."
+    },
+    "url": "https://soyarmenio.com/armenia-actividad-economica-crece-2026/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "La actividad económica en Armenia creció un 5,9% en los primeros 11 meses de 2026",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-actividad-economica-768x515.jpg",
+    "rubric": "economie",
+    "date": "2026-12-29T14:02:00.000Z",
+    "checkedAt": "2026-12-29T14:31:59.027Z",
+    "hash": "09668659ba25",
+    "lastCallAt": "2026-12-29T14:31:59.027Z"
   },
   "https://soyarmenio.com/armenia-garantias-agencias-viajes-turistas/": {
     "attempts": 1,
