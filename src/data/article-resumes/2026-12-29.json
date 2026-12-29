@@ -1,6 +1,17 @@
 {
+  "https://armenianweekly.com/2026/12/29/concert-presents-aram-satians-works-across-genres/": {
+    "url": "https://armenianweekly.com/2026/12/29/concert-presents-aram-satians-works-across-genres/",
+    "lang": "en",
+    "source": "armenianweekly",
+    "title": "Concert presents Aram Satian’s works across genres",
+    "image": "https://armenianweekly.com/wp-content/uploads/2026/12/aram-satian-concert-feature-768x512.jpg",
+    "rubric": "culture",
+    "date": "2026-12-29T09:00:45.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
   "https://armenianweekly.com/2026/12/29/letter-to-the-editor-2/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/29/letter-to-the-editor-2/",
     "lang": "en",
@@ -9,7 +20,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2025/12/Letter-to-the-Editor_imresizer-768x512.jpg",
     "rubric": "opinion",
     "date": "2026-12-29T14:59:52.000Z",
-    "checkedAt": "2026-12-29T15:31:18.284Z"
+    "checkedAt": "2026-12-29T16:32:12.754Z"
   },
   "https://armenieinfo.tv/a-paris-lexposition-regards-croises-celebre-dix-ans-dengagement-de-muscari-pour-la-culture-armenienne/": {
     "attempts": 1,
@@ -841,8 +852,12 @@
     "lastCallAt": "2026-12-29T15:31:18.284Z"
   },
   "https://armenpress.am/en/article/1269568": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "IDBank employees fulfilled the New Year wishes of over 200 children from the \"Machanents\" Educational Complex in partnership with the \"Cross of Armenian Unity\" NGO. This marks the 10th year of the bank's tradition of providing gifts to beneficiary children. Employees prepared presents based on letters the children sent to Santa Claus.",
+      "de": "IDBank-Mitarbeiter erfüllten zu Weihnachten die Wünsche von über 200 Kindern aus dem \"Machanents\" Bildungskomplex in Zusammenarbeit mit der NGO \"Cross of Armenian Unity\". Es ist bereits die 10. Jahrestagung der Tradition des Banken, Geschenke an beneficiäre Kinder zu verteilen. Mitarbeiter bereiteten Geschenke basierend auf Briefen an den Weihnachtsmann vor.",
+      "it": "I dipendenti di IDBank hanno realizzato i desideri di Natale di oltre 200 bambini del \"Machanents\" Educational Complex in collaborazione con l'NGO \"Cross of Armenian Unity\". È la decima edizione della tradizione della banca di donare doni ai bambini beneficiari. I dipendenti hanno preparato i regali in base alle lettere inviate a Babbo Natale."
+    },
     "url": "https://armenpress.am/en/article/1269568",
     "lang": "en",
     "source": "armenpress",
@@ -850,9 +865,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/IrPpgpjJQEcl3BuQUUILdOean7RRGpiIvGWRVQnx.webp",
     "rubric": "armenie",
     "date": "2026-12-29T14:33:00.000Z",
-    "checkedAt": "2026-12-29T15:31:18.284Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
     "hash": "909b60d74dc1",
-    "lastCallAt": "2026-12-29T15:31:18.284Z"
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
   },
   "https://armenpress.am/en/article/1269570": {
     "attempts": 1,
@@ -871,6 +886,24 @@
     "checkedAt": "2026-12-29T15:31:18.284Z",
     "hash": "9321d7f02724",
     "lastCallAt": "2026-12-29T15:31:18.284Z"
+  },
+  "https://armenpress.am/en/article/1269571": {
+    "attempts": 1,
+    "resumes": {
+      "en": "A projectile of unknown origin exploded near a tanker south of the Iraqi city of Al-Faw. UKMTO reported the incident occurred 78 km from Al-Faw. The vessel's crew reported no injuries or damage to the ship or environment.",
+      "de": "Unbekannter Projektilschlag nahe eines Tankers südlich der irakischen Stadt Al-Faw. UKMTO meldete den Vorfall 78 km südlich von Al-Faw. Die Besatzung berichtete über keine Verletzungen oder Schäden am Schiff und der Umwelt.",
+      "it": "Esplosione di un proiettile di origine sconosciuta vicino a una nave cisterna a sud della città irachena Al-Faw. UKMTO ha segnalato l'incidente a 78 km da Al-Faw. L'equipaggio ha riferito di non esserci stati feriti o danni alla nave e all'ambiente."
+    },
+    "url": "https://armenpress.am/en/article/1269571",
+    "lang": "en",
+    "source": "armenpress",
+    "title": "Projectile explodes near tanker off Iraqi coast",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/N0216zR7PVHkxBh06LvOYwwweQsxeQLlYX45MG6k.webp",
+    "rubric": "monde",
+    "date": "2026-12-29T15:50:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "hash": "d827551731f1",
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
   },
   "https://armenpress.am/es/article/1269500": {
     "attempts": 1,
@@ -1687,7 +1720,7 @@
     "lastCallAt": "2026-12-29T12:30:44.198Z"
   },
   "https://armenpress.am/hy/article/1269554": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269554",
     "lang": "hy",
@@ -1696,9 +1729,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/cZoXaRZ6hLyNX49aYWtfamiNDn5owdzSAecMxcgf.webp",
     "rubric": "culture",
     "date": "2026-12-29T12:10:00.000Z",
-    "checkedAt": "2026-12-29T15:31:18.284Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
     "hash": "cca098aaf605",
-    "lastCallAt": "2026-12-29T15:31:18.284Z"
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
   },
   "https://armenpress.am/hy/article/1269555": {
     "attempts": 1,
@@ -1897,6 +1930,45 @@
     "checkedAt": "2026-12-29T15:31:18.284Z",
     "hash": "9c9bd624d349",
     "lastCallAt": "2026-12-29T15:31:18.284Z"
+  },
+  "https://armenpress.am/hy/article/1269572": {
+    "url": "https://armenpress.am/hy/article/1269572",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Պուտինը հեռախոսազրույց է ունեցել Կուբայի նախագահի հետ",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/YHgMmglRzDiordTqs99bqh6qa2F4PfdDKWPZ0vLs.webp",
+    "rubric": "monde",
+    "date": "2026-12-29T16:00:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://armenpress.am/hy/article/1269573": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269573",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Չինաստանը ներկայացրել է աշխարհում առաջին մարդանման ռոբոտ-«կուռքին»",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/1T1EhMk0oLuxWP3VHa146GgheAUWZzOZZkWmnaIZ.webp",
+    "rubric": "monde",
+    "date": "2026-12-29T16:21:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "hash": "5e2b3a0ff049",
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
+  },
+  "https://armenpress.am/hy/article/1269574": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://armenpress.am/hy/article/1269574",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Մարգարայի սահմանային անցակետը տեղափոխելու մասին որոշում չկա․ ՊԵԿ-ի պարզաբանումը",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/tdzr6ErsxqMkZs27zxWw5JZYmgSLGgwF486SwyAP.webp",
+    "rubric": "armenie",
+    "date": "2026-12-29T16:25:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "hash": "8b17a7ed3f1b",
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
   },
   "https://armenpress.am/ru/article/1269496": {
     "attempts": 1,
@@ -2520,6 +2592,33 @@
     "hash": "a7861da1fa41",
     "lastCallAt": "2026-12-29T15:31:18.284Z"
   },
+  "https://armenpress.am/ru/article/1269572": {
+    "url": "https://armenpress.am/ru/article/1269572",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "Состоялся телефонный разговор президентов России и Кубы",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/YHgMmglRzDiordTqs99bqh6qa2F4PfdDKWPZ0vLs.webp",
+    "rubric": "monde",
+    "date": "2026-12-29T16:00:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://armenpress.am/ru/article/1269573": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Китайская компания Agibot представила первого в мире высокоинтеллектуального человекоподобного робота-айдола NORA. Согласно сообщению, робот способен петь, танцевать, играть на фортепиано и демонстрировать боевые искусства. Выход коммерческой версии ожидается в 2027 году."
+    },
+    "url": "https://armenpress.am/ru/article/1269573",
+    "lang": "ru",
+    "source": "armenpress",
+    "title": "В Китае представили первого в мире человекоподобного робота-айдола",
+    "image": "https://armenpress.am/storage/images/articles/2026/12/29/1T1EhMk0oLuxWP3VHa146GgheAUWZzOZZkWmnaIZ.webp",
+    "rubric": "monde",
+    "date": "2026-12-29T16:21:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "hash": "091e5f8d742b",
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
+  },
   "https://civilnet.am/en/news/1016294": {
     "attempts": 1,
     "resumes": {
@@ -2680,6 +2779,28 @@
     "checkedAt": "2026-12-29T13:31:25.105Z",
     "hash": "7f5d167e974c",
     "lastCallAt": "2026-12-29T13:31:25.105Z"
+  },
+  "https://civilnet.am/hy/news/1016311": {
+    "url": "https://civilnet.am/hy/news/1016311",
+    "lang": "hy",
+    "source": "civilnet",
+    "title": "«Անկախ դիտորդը» ԿԸՀ-ից պահանջում է սահմանել Վանաձորի ավագանու արտահերթ ընտրությունների օրը",
+    "image": "https://civilnet.am/wp-content/uploads/2022/08/%D5%8E%D5%A1%D5%B6%D5%A1%D5%B1%D5%B8%D6%80%E2%80%A4-%D5%A1%D5%B6%D5%A1%D5%BE%D5%A1%D6%80%D5%BF-%D5%B0%D5%A5%D5%BF%D5%A8%D5%B6%D5%BF%D6%80%D5%A1%D5%AF%D5%A1%D5%B6-%D5%B3%D5%A3%D5%B6%D5%A1%D5%AA%D5%A1%D5%B4%D5%A8.jpg",
+    "rubric": "politique",
+    "date": "2026-12-29T15:52:07.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://civilnet.am/ru/news/1016310": {
+    "url": "https://civilnet.am/ru/news/1016310",
+    "lang": "ru",
+    "source": "civilnet",
+    "title": "Что дал Армении Трамп - мир или передышку? Георгий Дерлугьян об итогах 2026 года",
+    "image": "https://civilnet.am/storage/media/26/12/29/yW2Gxxin2zIMwV46.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:42:01.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
   },
   "https://courrier.am/38-ans-apres-le-seisme-gyumri-poursuit-sa-lente-reconstruction": {
     "attempts": 1,
@@ -4187,6 +4308,31 @@
     "date": "2026-12-29T14:08:00.000Z",
     "checkedAt": "2026-12-29T15:31:18.284Z",
     "stub": true
+  },
+  "https://hy.armradio.am/archives/780196": {
+    "url": "https://hy.armradio.am/archives/780196",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Թարխունի գինը՝ անգամ 800 դրամ․ տոնական գնումները մեծացրել են գնումների ցուցակներն ու մարդկանց ծախսերը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-3999-768x421.jpeg",
+    "rubric": "societe",
+    "date": "2026-12-29T15:45:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://hy.armradio.am/archives/780208": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/780208",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Երևանի թիվ 182 դպրոցի աշակերտները Պարեկային ծառայությունում ներկայացրել են ԱԲ-ով ստեղծված «Խելացի անցում» մոդելը",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-4001-768x427.jpeg",
+    "rubric": "societe",
+    "date": "2026-12-29T15:58:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "hash": "bcbc5a46fcdf",
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
   },
   "https://med.news.am/hy/news/43491": {
     "attempts": 1,
@@ -5756,7 +5902,7 @@
     "stub": true
   },
   "https://news.am/hy/news/1084265": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1084265",
     "lang": "hy",
@@ -5765,7 +5911,7 @@
     "image": "https://img.youtube.com/vi/tSyDR_cr0Jw/maxresdefault.jpg",
     "rubric": "economie",
     "date": "2026-12-29T14:47:01.000Z",
-    "checkedAt": "2026-12-29T15:31:18.284Z"
+    "checkedAt": "2026-12-29T16:32:12.754Z"
   },
   "https://news.am/hy/news/1084266": {
     "url": "https://news.am/hy/news/1084266",
@@ -5789,6 +5935,28 @@
     "checkedAt": "2026-12-29T15:31:18.284Z",
     "stub": true
   },
+  "https://news.am/hy/news/1084268": {
+    "url": "https://news.am/hy/news/1084268",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Բանգլադեշը բողոք է հայտնել Հնդկաստանին՝ Շեյխ Հասինայի հայրենիք վերադառնալու փորձի կապակցությամբ",
+    "image": "https://news.am/storage/media/26/06/28/dNtghZAwsFLpKB6P.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:53:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084270": {
+    "url": "https://news.am/hy/news/1084270",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրքուհի Էլիֆ Էրալփը, որը կարող է դառնալ Բեռլինի առաջին քաղաքապետը «Ձախերը» կուսակցությունից, խոստացել է պաշտպանել հրեաներին և մահմեդականներին",
+    "image": "https://news.am/storage/media/26/12/29/SB8b87LqeLqj2P4H.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T16:04:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
   "https://news.am/hy/news/1084271": {
     "attempts": 1,
     "resumes": {},
@@ -5802,6 +5970,75 @@
     "checkedAt": "2026-12-29T15:31:18.284Z",
     "hash": "6b2c78edd94c",
     "lastCallAt": "2026-12-29T15:31:18.284Z"
+  },
+  "https://news.am/hy/news/1084272": {
+    "url": "https://news.am/hy/news/1084272",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսպանիայի հյուսիսում հազարավոր մարդիկ մասնակցել են Կուբայի հետ համերաշխության ցույցերին",
+    "image": "https://news.am/storage/media/26/12/29/Klt7HlpVUmHoYgdO.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:35:01.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084273": {
+    "url": "https://news.am/hy/news/1084273",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գուտերիշն Անվտանգության խորհրդի արտակարգ նիստում ԱՄՆ-ին և Կուբային ուղիղ երկխոսության կոչ է արել՝ սրման վտանգի ֆոնին",
+    "image": "https://news.am/storage/media/26/10/15/5EUOTMTwi0xR4Cp1.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:41:49.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084274": {
+    "url": "https://news.am/hy/news/1084274",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփը հայտնել է, որ դեկտեմբերի 30–31-ին ՌԴ-ի և Ուկրաինայի միջև տեղի կունենա ռազմագերիների խոշորագույն փոխանակումը՝ 1400 հազար մարդ",
+    "image": "https://news.am/storage/media/26/12/08/3y1D04DXFOEJWbni.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:48:40.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084278": {
+    "url": "https://news.am/hy/news/1084278",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսրայելի ուժայինները հայտնել են Արևմտյան ափում խուզարկությունների ընթացքում վերաբնակիչների հետ բախումների մասին",
+    "image": "https://news.am/storage/media/26/10/26/r6MGu11tYlEE0E99.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T16:19:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084280": {
+    "url": "https://news.am/hy/news/1084280",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Տնտեսագետ Ջեֆրի Սաքսը ՄԱԿ-ին կոչ է արել ԱՄՆ-ից պահանջել դադարեցնել Կուբայի դեմ հարձակումներն ու վառելիքի շրջափակումը",
+    "image": "https://news.am/storage/media/26/12/29/2dEn3iawg4ZsuFEm.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T16:04:59.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/hy/news/1084283": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1084283",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Կուբայի նախագահը շնորհակալություն է հայտնել Մեքսիկային ԱՄՆ-ի հարվածների ֆոնին ցուցաբերած աջակցության համար",
+    "image": "https://news.am/storage/media/26/06/18/yw4tB5KcEwMUwcuG.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T16:20:32.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "hash": "a512efa7388b",
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
   },
   "https://news.am/ru/news/1084103": {
     "attempts": 1,
@@ -6846,6 +7083,28 @@
     "checkedAt": "2026-12-29T15:31:18.284Z",
     "stub": true
   },
+  "https://news.am/ru/news/1084268": {
+    "url": "https://news.am/ru/news/1084268",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Бангладеш выразил протест Индии из-за попытки Шейх Хасины вернуться на родину",
+    "image": "https://news.am/storage/media/26/06/28/dNtghZAwsFLpKB6P.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:53:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084270": {
+    "url": "https://news.am/ru/news/1084270",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Турчанка Элиф Эралп, которая может стать первым мэром Берлина от «Левых», пообещала защищать евреев и мусульман",
+    "image": "https://news.am/storage/media/26/12/29/SB8b87LqeLqj2P4H.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T16:04:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
   "https://news.am/ru/news/1084271": {
     "attempts": 1,
     "resumes": {
@@ -6861,6 +7120,77 @@
     "checkedAt": "2026-12-29T15:31:18.284Z",
     "hash": "95f145502d1d",
     "lastCallAt": "2026-12-29T15:31:18.284Z"
+  },
+  "https://news.am/ru/news/1084272": {
+    "url": "https://news.am/ru/news/1084272",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Тысячи человек вышли на акции солидарности с Кубой на севере Испании",
+    "image": "https://news.am/storage/media/26/12/29/Klt7HlpVUmHoYgdO.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:35:01.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084273": {
+    "url": "https://news.am/ru/news/1084273",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Генсек ООН на экстренном заседании Совбеза призвал США и Кубу к прямому диалогу на фоне риска эскалации",
+    "image": "https://news.am/storage/media/26/10/15/5EUOTMTwi0xR4Cp1.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:41:49.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084274": {
+    "url": "https://news.am/ru/news/1084274",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Трамп заявил о крупнейшем обмене пленными между Россией и Украиной 30-31 декабря — 1,4 тыс. человек",
+    "image": "https://news.am/storage/media/26/12/08/3y1D04DXFOEJWbni.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T15:48:40.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084278": {
+    "url": "https://news.am/ru/news/1084278",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Израильские силовые ведомства сообщили о столкновениях с поселенцами во время рейдов на Западном берегу",
+    "image": "https://news.am/storage/media/26/10/26/r6MGu11tYlEE0E99.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T16:19:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084280": {
+    "url": "https://news.am/ru/news/1084280",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Экономист Джеффри Сакс призвал ООН потребовать от США прекратить атаки и топливную блокаду Кубы",
+    "image": "https://news.am/storage/media/26/12/29/2dEn3iawg4ZsuFEm.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T16:04:59.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "stub": true
+  },
+  "https://news.am/ru/news/1084283": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Президент Кубы Мигель Диас-Канель поблагодарил Мексику за поддержку на фоне неоправданной агрессии США. Об этом он сообщил после телефонного разговора с президентом Мексики Клаудией Шейнбаум. Диас-Канель также подчеркнул единство кубинского народа и руководства страны в борьбе с внешним давлением."
+    },
+    "url": "https://news.am/ru/news/1084283",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Президент Кубы поблагодарил Мексику за поддержку на фоне ударов США",
+    "image": "https://news.am/storage/media/26/06/18/yw4tB5KcEwMUwcuG.webp",
+    "rubric": "politique",
+    "date": "2026-12-29T16:20:32.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "hash": "a005dbaa6df1",
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
   },
   "https://ru.armradio.am/2026/12/29/%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%bd%d0%b5-%d0%bd%d0%b0%d0%bc%d0%b5%d1%80%d0%b5%d0%bd%d0%b0-%d1%83%d1%87%d0%b0%d1%81%d1%82%d0%b2%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b2-%d0%bf%d1%80%d0%be/": {
     "attempts": 1,
@@ -7196,6 +7526,22 @@
     "checkedAt": "2026-12-29T05:31:12.476Z",
     "hash": "787ce75f582b",
     "lastCallAt": "2026-12-29T05:31:12.476Z"
+  },
+  "https://soyarmenio.com/ley-mediterraneo-oriental-sin-turquia/": {
+    "attempts": 1,
+    "resumes": {
+      "es": "El Congreso de EE. UU. aprobó la ley bipartidista Eastern Mediterranean Gateway Act (H.R. 3307), conocida como ley del Mediterráneo Oriental, excluyendo a Turquía de la definición regional. El Senado ratificó el texto el 20 de diciembre, cuatro días después del aval de la Cámara de Representantes, quedando lista para la firma del presidente Donald Trump. La séptima sección delimita a los “países del Mediterráneo Oriental” en cuatro Estados: Israel, Grecia, la República de Chipre y Egipto, sin incluir a Turquía ni reconocer al norte de Chipre, Siria o Libia."
+    },
+    "url": "https://soyarmenio.com/ley-mediterraneo-oriental-sin-turquia/",
+    "lang": "es",
+    "source": "soyarmenio",
+    "title": "El Congreso de EE. UU. aprueba la ley del Mediterráneo Oriental y deja fuera a Turquía",
+    "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Eastern-Mediterranean-Gateway-Act-767x431.jpg",
+    "rubric": "monde",
+    "date": "2026-12-29T16:03:00.000Z",
+    "checkedAt": "2026-12-29T16:32:12.754Z",
+    "hash": "195542a43f71",
+    "lastCallAt": "2026-12-29T16:32:12.754Z"
   },
   "https://soyarmenio.com/oro-volver-reservas-internacionales-armenia/": {
     "attempts": 1,
