@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:23:48.054Z",
+  "generatedAt": "2026-12-30T18:35:31.333Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -151,16 +151,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_9.png.avif?itok=MxjJ4Jb1"
         },
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-15T12:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-15T12:24:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -252,16 +252,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/4G3A1251.JPG.avif?itok=ufZUd82w"
         },
         {
-          "title": "Un nouveau souffle pour les grandes institutions culturelles de la capitale",
-          "url": "https://courrier.am/un-nouveau-souffle-pour-les-grandes-institutions-culturelles-de-la-capitale",
-          "date": "2026-12-10T11:48:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_4.png.avif?itok=nLmr2Sg8"
-        },
-        {
           "title": "Le patrimoine de l’Arménie antique à l’honneur au musée de l’Acropole d’Athènes",
           "url": "https://courrier.am/le-patrimoine-de-larmenie-antique-lhonneur-au-musee-de-lacropole-dathenes",
           "date": "2026-12-02T13:17:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/1000108674%20%281%29.jpg.avif?itok=yZNmQEee"
+        },
+        {
+          "title": "Un nouveau souffle pour les grandes institutions culturelles de la capitale",
+          "url": "https://courrier.am/un-nouveau-souffle-pour-les-grandes-institutions-culturelles-de-la-capitale",
+          "date": "2026-12-10T11:48:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_4.png.avif?itok=nLmr2Sg8"
         },
         {
           "title": "Un fil, de broderie, tendu entre la France et l’Arménie : l’histoire de Jacqueline, volontaire AVC",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Շողակաթ բնակավայրում մանկապարտեզ կկառուցվի",
+            "url": "https://hy.armradio.am/archives/780497",
+            "date": "2026-12-30T17:42:07.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2023/10/mankapartez-768x512.jpg",
+            "category": "Հասարակություն"
+          },
+          {
             "title": "4 խոշոր միջոցառում 2026-ին. ԱԳՄԱ նախարարությունն է ամփոփել",
             "url": "https://hy.armradio.am/archives/780493",
             "date": "2026-12-30T17:11:30.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/780418",
             "date": "2026-12-30T13:28:39.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/jur-768x398.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Հայաստանը մուտք է գործում TRIPP-ի իրագործման գործնական փուլ",
-            "url": "https://hy.armradio.am/archives/780448",
-            "date": "2026-12-30T13:25:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/11/tripp-1024x683-1-768x512.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Թրամփը և Պուտինը հեռախոսազրույցի ընթացքում քննարկել են Ուկրաինայի պատերազմը",
+            "url": "https://hy.armradio.am/archives/780501",
+            "date": "2026-12-30T17:57:39.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2025/08/trump-putin-768x512.avif",
+            "category": "Կարևոր"
+          },
+          {
             "title": "ԱՄՆ-ի հարվածը Կուբային. աշխարհը դատապարտում է, Վաշինգտոնը չի բացառում շարունակությունը",
             "url": "https://hy.armradio.am/archives/780410",
             "date": "2026-12-30T14:09:48.000Z",
@@ -1436,13 +1443,6 @@
             "date": "2026-12-29T04:57:55.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6843-768x432.jpeg",
             "category": "Միջազգային"
-          },
-          {
-            "title": "Պուտինը Ստուբին հայտնել է, որ ռուսական հրթիռի՝ Ֆինլանդիայի օդային տարածք ներխուժումը տեխնիկական անսարքության հետևանք է եղել",
-            "url": "https://hy.armradio.am/archives/779998",
-            "date": "2026-12-29T04:35:27.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6841.jpeg",
-            "category": "Կարևոր"
           }
         ]
       },
@@ -3147,6 +3147,20 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Présentation des nouvelles opportunités créées par la signature de la Déclaration de la « Route de Trump » au ministre d’État japonais des Affaires étrangères",
+          "url": "https://armenieinfo.tv/presentation-des-nouvelles-opportunites-creees-par-la-signature-de-la-declaration-de-la-route-de-trump-au-ministre-detat-japonais-des-affaires-etrangeres/",
+          "date": "2026-12-30T18:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798432319-3400.jpg",
+          "rubric": "politique"
+        },
+        {
+          "title": "Le gala du concours-festival « Varchafest 2026 » a eu lieu",
+          "url": "https://armenieinfo.tv/le-gala-du-concours-festival-varchafest-2026-a-eu-lieu/",
+          "date": "2026-12-30T17:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798376529-2409.jpg",
+          "rubric": "culture"
+        },
+        {
           "title": "Retour des manuscrits : un don du gouvernement arménien",
           "url": "https://armenieinfo.tv/retour-des-manuscrits-un-don-du-gouvernement-armenien/",
           "date": "2026-12-30T10:30:00.000Z",
@@ -3201,20 +3215,6 @@
           "date": "2026-12-29T10:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/visuel-pins-sevan.jpg",
           "rubric": "economie"
-        },
-        {
-          "title": "Figure arménienne — Naissance du photographe Yousuf Karsh",
-          "url": "https://armenieinfo.tv/ce-jour-dans-lhistoire-armenienne-2026-12-23/",
-          "date": "2026-12-29T09:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/hebdo-histoire-2026-12-23.png",
-          "rubric": "culture"
-        },
-        {
-          "title": "Le Conseil municipal d’Erevan approuve le budget 2027",
-          "url": "https://armenieinfo.tv/le-conseil-municipal-derevan-approuve-le-budget-2027/",
-          "date": "2026-12-29T07:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798030933-2204.jpg",
-          "rubric": "politique"
         }
       ]
     }
@@ -4179,6 +4179,18 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "2026-ի կարևոր իրադարձությունները «Արմենպրես»-ի տեսախցիկից",
+            "url": "https://armenpress.am/hy/article/1269676",
+            "date": "2026-12-30T18:33:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/30/cC3MEBjcgTdhiCwU6b3NaiVON7ljJEPPX7QR4Nv1.webp"
+          },
+          {
+            "title": "Ռոբերտ Քոչարյանը հիվանդանոցից դուրս է գրվել սահմանված բոլոր ընթացակարգերի պահպանմամբ. Առողջապահության նախարարություն",
+            "url": "https://armenpress.am/hy/article/1269675",
+            "date": "2026-12-30T18:11:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2026/12/30/mQd0iDuK8vE6SXb9pQY6FYAcEynTncdQ42IYNKsQ.webp"
+          },
+          {
             "title": "Ռոբերտ Քոչարյանը հիվանդանոցից տեղափոխվել է քրեակատարողական հիմնարկ",
             "url": "https://armenpress.am/hy/article/1269674",
             "date": "2026-12-30T16:24:00.000Z",
@@ -4225,18 +4237,6 @@
             "url": "https://armenpress.am/hy/article/1269666",
             "date": "2026-12-30T12:00:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/30/eI8VM7mitKEGIL1uxkr7LlpTrbQJnKpbQSFgd2hJ.webp"
-          },
-          {
-            "title": "Հայ ձեռնարկատերերի վաճառքներն աճել են 49%-ով, արտահանման վաճառքները՝ 59%-ով. Wildberries",
-            "url": "https://armenpress.am/hy/article/1269663",
-            "date": "2026-12-30T11:09:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/zZZtMwSpDXFxNG75I7WQV1DDuNjiWP3X6VKnoPnb.webp"
-          },
-          {
-            "title": "Ամանորյա գնումների խելամիտ պլանավորում․ ինչպե՞ս կարող է օգնել Rocket Line-ը",
-            "url": "https://armenpress.am/hy/article/1269662",
-            "date": "2026-12-30T11:00:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/UMaYD2xXMbN8fLnoGLbu6BlejXFoGCwUNPTP4Imy.webp"
           }
         ]
       },
@@ -8223,16 +8223,16 @@
           "image": "https://armenianweekly.com/wp-content/uploads/2025/12/Letter-to-the-Editor_imresizer-768x512.jpg"
         },
         {
-          "title": "Some reflections on Armenian journalism",
-          "url": "https://armenianweekly.com/2026/12/29/some-reflections-on-armenian-journalism/",
-          "date": "2026-12-29T09:00:38.000Z",
-          "image": "https://armenianweekly.com/wp-content/uploads/2026/12/reflections-armenian-journalism-feature-768x512.jpg"
-        },
-        {
           "title": "Pashinyan prioritizes fame over strategy at the G20 summit",
           "url": "https://armenianweekly.com/2026/12/28/pashinyan-prioritizes-fame-over-strategy-at-the-g20-summit/",
           "date": "2026-12-28T15:20:13.000Z",
           "image": "https://armenianweekly.com/wp-content/uploads/2026/12/pashinyan-g20-feature-768x512.jpg"
+        },
+        {
+          "title": "Some reflections on Armenian journalism",
+          "url": "https://armenianweekly.com/2026/12/27/some-reflections-on-armenian-journalism/",
+          "date": "2026-12-27T09:00:38.000Z",
+          "image": "https://armenianweekly.com/wp-content/uploads/2026/12/reflections-armenian-journalism-feature-768x512.jpg"
         },
         {
           "title": "The “repatriation boom”: Who is returning to Armenia and why?",
@@ -11109,6 +11109,42 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "ԱՄՆ հետախուզությունը Կուբայի իշխանությունների անկման վտանգ չի տեսնում՝ չնայած Թրամփի ճնշմանը. CNN",
+            "url": "https://news.am/hy/news/1084540",
+            "date": "2026-12-30T18:38:57.000Z",
+            "image": "https://news.am/storage/media/26/12/30/3kebOXKHq2gdk3Fu.webp"
+          },
+          {
+            "title": "Այս պահին ինձ հասած տեղեկության համաձայն Նախագահ Քոչարյանի մոտ դարձյալ հիպերտոնիկ կրիզ է արձանագրվել. Լիլիթ Գալստյան",
+            "url": "https://news.am/hy/news/1084537",
+            "date": "2026-12-30T18:22:45.000Z",
+            "image": "https://news.am/storage/media/26/12/30/uic8rZzLYidN1k8Z.webp"
+          },
+          {
+            "title": "Գերմանիան կասկածի տակ է դրել Կուբային ԱՄՆ-ի հասցրած ռազմական հարվածի իրավաչափությունը",
+            "url": "https://news.am/hy/news/1084534",
+            "date": "2026-12-30T18:07:41.000Z",
+            "image": "https://news.am/storage/media/26/12/30/EePmh0LEHsgiBS8J.webp"
+          },
+          {
+            "title": "Հունաստանի վարչապետն արգելել է նախարարներին ցուցմունք տալ դատարանում. Predatorgate-ի սկանդալը",
+            "url": "https://news.am/hy/news/1084519",
+            "date": "2026-12-30T17:37:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/NYeMkQDIcAyjs4kC.webp"
+          },
+          {
+            "title": "Հիվանդանոցից ԱԱԾ մեկուսարան տեղափոխված Ռոբերտ Քոչարյանի ճնշումն այս պահին 215-126 է",
+            "url": "https://news.am/hy/news/1084532",
+            "date": "2026-12-30T17:36:15.000Z",
+            "image": "https://news.am/storage/media/26/12/30/ZXvbdSSOhnZjZIqC.webp"
+          },
+          {
+            "title": "ԱՄՆ-ը քաղաքացիությունից զրկել է Կուբայի օգտին լրտեսության համար դատապարտված նախկին դեսպանին",
+            "url": "https://news.am/hy/news/1084531",
+            "date": "2026-12-30T17:35:53.000Z",
+            "image": "https://news.am/storage/media/26/05/23/s9ED2opv1eewAuP9.webp"
+          },
+          {
             "title": "«Թշնամին վախենում է Իրանի օրինակից». ԻՀՊԿ հրամանատարը սահմանին ելույթ է ունեցել մարտիկների առջև",
             "url": "https://news.am/hy/news/1084517",
             "date": "2026-12-30T17:22:00.000Z",
@@ -11131,42 +11167,6 @@
             "url": "https://news.am/hy/news/1084520",
             "date": "2026-12-30T16:36:22.000Z",
             "image": "https://news.am/storage/media/26/12/27/GwjiyHn6ROMq63c5.webp"
-          },
-          {
-            "title": "Հորս առողջական վիճակը դեռ չէր թույլատրում դուրս գրել, բայց 2-3 րոպեում նրան տեղափոխեցին․ Գայանե Քոչարյան",
-            "url": "https://news.am/hy/news/1084512",
-            "date": "2026-12-30T15:43:28.000Z",
-            "image": "https://news.am/storage/media/26/12/21/ihzln9e1I48BGfWv.webp"
-          },
-          {
-            "title": "Մոսկվայի նախաձեռնությամբ Պուտինն ու Թրամփը 40 րոպե տևած հեռախոսազրույց են ունեցել. Կրեմլ",
-            "url": "https://news.am/hy/news/1084511",
-            "date": "2026-12-30T15:42:13.000Z",
-            "image": "https://news.am/storage/media/26/09/07/T3zsMtGDJvDG8PgV.webp"
-          },
-          {
-            "title": "Պուտինը Թրամփին է փոխանցել ԱՄՆ-ի հետ հակամարտության կարգավորման վերաբերյալ Կուբայի նախագահի առաջարկները․ Կրեմլ",
-            "url": "https://news.am/hy/news/1084509",
-            "date": "2026-12-30T15:26:32.000Z",
-            "image": "https://news.am/storage/media/26/04/29/pYmqddOPbfhzX3jp.webp"
-          },
-          {
-            "title": "Գերմանիայի ՊՆ ղեկավարը գաղտնի ռազմական պլանը ծածուկ դուրս է բերել՝ նախքան AfD կուսակցության իշխանության գալը. Der Spiegel",
-            "url": "https://news.am/hy/news/1084491",
-            "date": "2026-12-30T15:20:00.000Z",
-            "image": "https://news.am/storage/media/26/06/19/EUWQGlOcRooNvC3J.webp"
-          },
-          {
-            "title": "Էրդողանը տարվա ընթացքում ակտիվ դիվանագիտական շփումներ է ունեցել Հայաստանի և Ադրբեջանի հետ. Anadolu",
-            "url": "https://news.am/hy/news/1084504",
-            "date": "2026-12-30T15:10:34.000Z",
-            "image": "https://news.am/storage/media/26/06/22/BKdH5b5wrBwpUBJg.webp"
-          },
-          {
-            "title": "Սա չստացված մահափորձի շարունակությունն է. Ռոբերտ Քոչարյանին տեղափոխել են ՔԿՀ",
-            "url": "https://news.am/hy/news/1084495",
-            "date": "2026-12-30T14:24:20.000Z",
-            "image": "https://news.am/storage/media/26/12/22/JYuF6nUQVJNiANQ0.webp"
           }
         ]
       },
@@ -11174,6 +11174,12 @@
         "categoryKey": "business",
         "label": "Բիզնես",
         "articles": [
+          {
+            "title": "2026 թվականին ԱՄՆ-ում ռեստորանների սնանկության դեպքերի թիվը ռեկորդային մակարդակի է հասել՝ աճելով 20%-ով",
+            "url": "https://news.am/hy/news/1084522",
+            "date": "2026-12-30T17:52:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/5jmWeKm7oI1vsD7p.webp"
+          },
           {
             "title": "Մակրոնից մինչև Մայք Թայսոն, COP17 և միլիոնից ավելի հյուր․ «Երեմյան»-ն ամփոփում է 2026-ը",
             "url": "https://news.am/hy/news/1084427",
@@ -11227,12 +11233,6 @@
             "url": "https://news.am/hy/news/1083776",
             "date": "2026-12-26T17:08:00.000Z",
             "image": "https://news.am/storage/media/26/12/01/wV8YwxaD1xUu9Ebl.webp"
-          },
-          {
-            "title": "7-9 միլիոն դոլար՝ համայնքների զարգացման ծրագրերին․ «Լիդիան Արմենիան» ամփոփում է տարին",
-            "url": "https://news.am/hy/news/1083604",
-            "date": "2026-12-25T12:00:34.000Z",
-            "image": "https://i.ytimg.com/vi/MLsgHYuC0ew/maxresdefault.jpg"
           }
         ]
       },
@@ -11307,6 +11307,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "2026 թվականին ԱՄՆ-ում ռեստորանների սնանկության դեպքերի թիվը ռեկորդային մակարդակի է հասել՝ աճելով 20%-ով",
+            "url": "https://news.am/hy/news/1084522",
+            "date": "2026-12-30T17:52:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/5jmWeKm7oI1vsD7p.webp"
+          },
+          {
             "title": "Մասկն ու Բեզոսը 2026-ին կարողությունն ամենաշատն ավելացրած միլիարդատերերի թվում են",
             "url": "https://news.am/hy/news/1084501",
             "date": "2026-12-30T14:46:35.000Z",
@@ -11359,12 +11365,6 @@
             "url": "https://news.am/hy/news/1084418",
             "date": "2026-12-30T09:10:40.000Z",
             "image": "https://i.ytimg.com/vi/X2JZJGr9WMI/maxresdefault.jpg"
-          },
-          {
-            "title": "Լրատվամիջոցներ․ Հայկական արտադրանքի ներմուծման արգելքի ֆոնին ՌԴ-ն վրացական ընկերություններին թույլ է տվել ձուկ արտահանել ՌԴ",
-            "url": "https://news.am/hy/news/1084343",
-            "date": "2026-12-30T09:02:00.000Z",
-            "image": "https://news.am/storage/media/26/07/20/a4wmXUXjZcbKaZpz.webp"
           }
         ]
       },
@@ -11505,6 +11505,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Անձնագրային տարիքը կարող է խաբուսիկ լինել․ ինչո՞ւ են մարդիկ տարբեր տեմպերով ծերանում",
+            "url": "https://med.news.am/hy/news/43504",
+            "date": "2026-12-30T18:19:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/10/42086.jpg"
+          },
+          {
             "title": "Գիտնականները ստեղծել են միկրոասեղներով սպեղանի, որն ամրանում է խոնավ հյուսվածքին ծառերի արմատների սկզբունքով",
             "url": "https://med.news.am/hy/news/43503",
             "date": "2026-12-30T16:43:00.000Z",
@@ -11557,12 +11563,6 @@
             "url": "https://med.news.am/hy/news/43495",
             "date": "2026-12-29T16:46:00.000Z",
             "image": "https://med.news.am/static/news/b/2026/11/42236.jpg"
-          },
-          {
-            "title": "Օրական մեկ բաժակ խնձորի պտղահյութը փոխում է աղիներում առկա նյութերի կազմը. Nutrients",
-            "url": "https://med.news.am/hy/news/43494",
-            "date": "2026-12-29T14:37:00.000Z",
-            "image": "https://med.news.am/static/news/b/2024/09/36858.jpg"
           }
         ]
       },
@@ -11570,6 +11570,18 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Կալիֆոռնիայում կապամոնտաժեն հանրահայտ ամերիկյան բլրակները՝ ատրակցիոնի վտանգավորության մասին բողոքներից հետո",
+            "url": "https://news.am/hy/news/1084527",
+            "date": "2026-12-30T18:38:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/8aGRnmwIegz3OrYU.webp"
+          },
+          {
+            "title": "United Airlines-ի ինքնաթիռում ուղևորն այրվածքներ է ստացել լիցքավորիչի բռնկման հետևանքով",
+            "url": "https://news.am/hy/news/1084523",
+            "date": "2026-12-30T18:08:00.000Z",
+            "image": "https://news.am/storage/media/26/06/08/sMFFrrZxRxdjkZBo.webp"
+          },
           {
             "title": "Շիրակի մարզում մեկ շաբաթից ավելի է՝ ոստիկանները չեն կարողանում հայտնաբերել 32-ամյա կնոջը, ով տանից հեռացել է՝ վերցնելով իրերն ու ոսկյա զարդերը",
             "url": "https://news.am/hy/news/1084508",
@@ -11617,18 +11629,6 @@
             "url": "https://news.am/hy/news/1084435",
             "date": "2026-12-30T10:10:00.000Z",
             "image": "https://news.am/storage/media/26/12/30/T4A0LqBcEtciJ5QA.webp"
-          },
-          {
-            "title": "Գեղարքունիքում բախվել են Jeep-ը և Lexus-ը. վերջինս կողաշրջվել է. կա 3 վիրավոր",
-            "url": "https://news.am/hy/news/1084431",
-            "date": "2026-12-30T10:02:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/U1X6FgMfqEgkArBJ.webp"
-          },
-          {
-            "title": "32-ամյա տղամարդը մի քանի բնակարանից ու մեքենաներից փորձել է գողություն կատարել. ոստիկանները կանխել են (վիդեո)",
-            "url": "https://news.am/hy/news/1084430",
-            "date": "2026-12-30T10:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/k1iC70EibXbaZkFR.webp"
           }
         ]
       },
@@ -11771,6 +11771,42 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "CNN: Разведка США не видит угрозы падения властей Кубы, несмотря на давление Трампа",
+            "url": "https://news.am/ru/news/1084540",
+            "date": "2026-12-30T18:38:57.000Z",
+            "image": "https://news.am/storage/media/26/12/30/3kebOXKHq2gdk3Fu.webp"
+          },
+          {
+            "title": "Лилит Галстян: По только что поступившей ко мне информации, у президента Кочаряна вновь зафиксирован гипертонический криз",
+            "url": "https://news.am/ru/news/1084537",
+            "date": "2026-12-30T18:22:45.000Z",
+            "image": "https://news.am/storage/media/26/12/30/uic8rZzLYidN1k8Z.webp"
+          },
+          {
+            "title": "Германия усомнилась в законности военного удара США по Кубе",
+            "url": "https://news.am/ru/news/1084534",
+            "date": "2026-12-30T18:07:41.000Z",
+            "image": "https://news.am/storage/media/26/12/30/EePmh0LEHsgiBS8J.webp"
+          },
+          {
+            "title": "Скандал Predatorgate: премьер-министр Греции запретил министрам выступать в суде",
+            "url": "https://news.am/ru/news/1084519",
+            "date": "2026-12-30T17:37:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/NYeMkQDIcAyjs4kC.webp"
+          },
+          {
+            "title": "Давление Роберта Кочаряна, переведённого из больницы в изолятор СНБ, сейчас составляет 215/126",
+            "url": "https://news.am/ru/news/1084532",
+            "date": "2026-12-30T17:36:15.000Z",
+            "image": "https://news.am/storage/media/26/12/30/ZXvbdSSOhnZjZIqC.webp"
+          },
+          {
+            "title": "США лишили гражданства бывшего посла, осуждённого за шпионаж в пользу Кубы",
+            "url": "https://news.am/ru/news/1084531",
+            "date": "2026-12-30T17:35:53.000Z",
+            "image": "https://news.am/storage/media/26/05/23/s9ED2opv1eewAuP9.webp"
+          },
+          {
             "title": "«Враг боится примера Ирана»: командующий КСИР выступил перед бойцами на границе",
             "url": "https://news.am/ru/news/1084517",
             "date": "2026-12-30T17:22:00.000Z",
@@ -11793,42 +11829,6 @@
             "url": "https://news.am/ru/news/1084520",
             "date": "2026-12-30T16:36:22.000Z",
             "image": "https://news.am/storage/media/26/12/27/GwjiyHn6ROMq63c5.webp"
-          },
-          {
-            "title": "Гаяне Кочарян: Состояние здоровья моего отца ещё не предусматривало выписку, но его перевезли за 2-3 минуты",
-            "url": "https://news.am/ru/news/1084512",
-            "date": "2026-12-30T15:43:28.000Z",
-            "image": "https://news.am/storage/media/26/12/21/ihzln9e1I48BGfWv.webp"
-          },
-          {
-            "title": "Кремль: Путин и Трамп провели 40-минутный телефонный разговор по инициативе Москвы",
-            "url": "https://news.am/ru/news/1084511",
-            "date": "2026-12-30T15:42:13.000Z",
-            "image": "https://news.am/storage/media/26/09/07/T3zsMtGDJvDG8PgV.webp"
-          },
-          {
-            "title": "Кремль: Путин передал Трампу предложения президента Кубы по урегулированию конфликта с США",
-            "url": "https://news.am/ru/news/1084509",
-            "date": "2026-12-30T15:26:32.000Z",
-            "image": "https://news.am/storage/media/26/04/29/pYmqddOPbfhzX3jp.webp"
-          },
-          {
-            "title": "Der Spiegel: Министр обороны Германии тайно вывез секретный военный план из региона страны перед приходом к власти АдГ",
-            "url": "https://news.am/ru/news/1084491",
-            "date": "2026-12-30T15:20:00.000Z",
-            "image": "https://news.am/storage/media/26/06/19/EUWQGlOcRooNvC3J.webp"
-          },
-          {
-            "title": "Anadolu: Эрдоган провёл год в активных дипломатических контактах с Арменией и Азербайджаном",
-            "url": "https://news.am/ru/news/1084504",
-            "date": "2026-12-30T15:10:34.000Z",
-            "image": "https://news.am/storage/media/26/06/22/BKdH5b5wrBwpUBJg.webp"
-          },
-          {
-            "title": "Это продолжение неудавшегося покушения: Роберта Кочаряна перевели в УИУ",
-            "url": "https://news.am/ru/news/1084495",
-            "date": "2026-12-30T14:24:20.000Z",
-            "image": "https://news.am/storage/media/26/12/22/JYuF6nUQVJNiANQ0.webp"
           }
         ]
       },
@@ -11836,6 +11836,12 @@
         "categoryKey": "business",
         "label": "Бизнес",
         "articles": [
+          {
+            "title": "Банкротства ресторанов в США в 2026 году достигли рекорда: число случаев выросло на 20%",
+            "url": "https://news.am/ru/news/1084522",
+            "date": "2026-12-30T17:52:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/5jmWeKm7oI1vsD7p.webp"
+          },
           {
             "title": "«Жоговурд»: бизнесы Нарека Налбандяна рушатся один за другим, сотрудники не получают зарплату",
             "url": "https://news.am/ru/news/1084361",
@@ -11889,12 +11895,6 @@
             "url": "https://news.am/ru/news/1083345",
             "date": "2026-12-24T09:36:46.000Z",
             "image": "https://news.am/storage/media/26/12/24/ySEKGRT25dzP07PK.webp"
-          },
-          {
-            "title": "В Армении в 2027 году для бизнеса начнут вводить новое требование",
-            "url": "https://news.am/ru/news/1083321",
-            "date": "2026-12-24T08:23:30.000Z",
-            "image": "https://news.am/storage/media/26/12/24/EOb1voP4nz4FvkCz.webp"
           }
         ]
       },
@@ -11969,6 +11969,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Банкротства ресторанов в США в 2026 году достигли рекорда: число случаев выросло на 20%",
+            "url": "https://news.am/ru/news/1084522",
+            "date": "2026-12-30T17:52:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/5jmWeKm7oI1vsD7p.webp"
+          },
+          {
             "title": "Маск и Безос стали главными миллиардерами-победителями 2026 года",
             "url": "https://news.am/ru/news/1084501",
             "date": "2026-12-30T14:46:35.000Z",
@@ -12021,12 +12027,6 @@
             "url": "https://news.am/ru/news/1084411",
             "date": "2026-12-30T08:52:51.000Z",
             "image": "https://i.ytimg.com/vi/h4ZzSZ4yc-Q/hqdefault.jpg"
-          },
-          {
-            "title": "Пашинян: Международные резервы Центробанка Армении достигли 7,1 млрд. долларов",
-            "url": "https://news.am/ru/news/1084403",
-            "date": "2026-12-30T08:38:17.000Z",
-            "image": "https://news.am/storage/media/26/11/03/b9CdOmaVKVOI1Ijl.webp"
           }
         ]
       },
@@ -12167,6 +12167,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Паспортный возраст обманчив: почему люди стареют по-разному",
+            "url": "https://med.news.am/ru/news/43504",
+            "date": "2026-12-30T18:19:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/10/42086.jpg"
+          },
+          {
             "title": "Ученые создали пластырь с микроиглами, который держится на влажной ткани по принципу корней деревьев",
             "url": "https://med.news.am/ru/news/43503",
             "date": "2026-12-30T16:43:00.000Z",
@@ -12219,12 +12225,6 @@
             "url": "https://med.news.am/ru/news/43495",
             "date": "2026-12-29T16:46:00.000Z",
             "image": "https://med.news.am/static/news/b/2026/11/42236.jpg"
-          },
-          {
-            "title": "Nutrients: Стакан мутного яблочного сока в день меняет состав веществ в кишечнике",
-            "url": "https://med.news.am/ru/news/43494",
-            "date": "2026-12-29T14:37:00.000Z",
-            "image": "https://med.news.am/static/news/b/2024/09/36858.jpg"
           }
         ]
       },
@@ -12232,6 +12232,18 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "В Калифорнии демонтируют знаменитые американские горки после жалоб на опасность аттракциона",
+            "url": "https://news.am/ru/news/1084527",
+            "date": "2026-12-30T18:38:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/8aGRnmwIegz3OrYU.webp"
+          },
+          {
+            "title": "На борту самолета United Airlines пассажир получил ожоги из-за загоревшегося зарядного устройства",
+            "url": "https://news.am/ru/news/1084523",
+            "date": "2026-12-30T18:08:00.000Z",
+            "image": "https://news.am/storage/media/26/06/08/sMFFrrZxRxdjkZBo.webp"
+          },
           {
             "title": "В Ширакской области полиция больше недели не может найти 32-летнюю женщину: она ушла из дома, взяв с собой личные вещи и золотые украшения",
             "url": "https://news.am/ru/news/1084508",
@@ -12279,18 +12291,6 @@
             "url": "https://news.am/ru/news/1084435",
             "date": "2026-12-30T10:10:00.000Z",
             "image": "https://news.am/storage/media/26/12/30/T4A0LqBcEtciJ5QA.webp"
-          },
-          {
-            "title": "В Гегаркуникской области столкнулись \"Jeep\" и \"Lexus\": есть пострадавшие",
-            "url": "https://news.am/ru/news/1084431",
-            "date": "2026-12-30T10:02:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/U1X6FgMfqEgkArBJ.webp"
-          },
-          {
-            "title": "В Армении 32-летний мужчина пытался совершить кражи из нескольких квартир и автомобилей: он арестован",
-            "url": "https://news.am/ru/news/1084430",
-            "date": "2026-12-30T10:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/k1iC70EibXbaZkFR.webp"
           }
         ]
       },
