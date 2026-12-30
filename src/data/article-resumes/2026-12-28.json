@@ -2764,18 +2764,18 @@
     "lastCallAt": "2026-12-29T04:51:52.895Z"
   },
   "https://armenpress.am/hy/article/1269490": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269490",
     "lang": "hy",
     "source": "armenpress",
     "title": "Քալում Թըրները՝ հաքերի դերում. Apple TV-ն ներկայացրել է «Նեյրամոգ» սերիալի նոր պաստառը",
     "image": "https://armenpress.am/storage/images/articles/2026/12/28/zSHLk1aFVoaeKAWT3M6z7lAWGHAdrGm1rtPR0jnJ.webp",
-    "rubric": "monde",
+    "rubric": "culture",
     "date": "2026-12-28T16:30:00.000Z",
-    "checkedAt": "2026-12-29T04:51:52.895Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "f2050fec67f4",
-    "lastCallAt": "2026-12-29T04:51:52.895Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://armenpress.am/hy/article/1269491": {
     "attempts": 1,
@@ -3744,28 +3744,28 @@
     "lastCallAt": "2026-12-28T22:54:44.865Z"
   },
   "https://asbarez.am/archives/515206": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/515206",
     "lang": "hy",
     "source": "asbarez",
     "title": "ՀՄԸՄի Նախաձեռնութեամբ՝ Արցախէն Բռնի Տեղահանուած 570 Ընտանիքներու Եւ Փոքրիկներու՝ Նուէրներ",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28112830/1228HMEM1.jpg",
-    "rubric": "armenie",
+    "rubric": "diaspora",
     "date": "2026-12-28T19:31:25.000Z",
-    "checkedAt": "2026-12-29T05:31:12.476Z"
+    "checkedAt": "2026-12-30T05:30:50.399Z"
   },
   "https://asbarez.am/archives/515215": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/515215",
     "lang": "hy",
     "source": "asbarez",
     "title": "Քրեսենթա Հովիտի Հայ Կեդրոնի Ամանորեայ Նուէրներու Հաւաք",
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/28113832/1228CV1.jpg",
-    "rubric": "societe",
+    "rubric": "diaspora",
     "date": "2026-12-28T19:44:23.000Z",
-    "checkedAt": "2026-12-29T05:31:12.476Z"
+    "checkedAt": "2026-12-30T05:30:50.399Z"
   },
   "https://asbarez.am/archives/515235": {
     "attempts": 3,
@@ -4260,8 +4260,10 @@
     "lastCallAt": "2026-12-29T01:31:07.907Z"
   },
   "https://civilnet.am/hy/news/1016282": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "hy": "Դեկտեմբերի 28-ին ՀՔԱՎ Վանաձորի գրասենյակը ահազանգ է ստացել ռուսական ռազմաբազայի աշխատակիցների կողմից ՌԴ քաղաքացու առևանգման փորձի մասին։ Պայմանագրային զինծառայողը, ով սեպտեմբերին ժամանել է Հայաստան, հայտնել է, որ բազայի աշխատակիցները իրենց մեքենայով հետապնդել են նրան, պահանջելով նստել մեքենան։ Քաղաքացին հրաժարվել է և տեսանկարահանել է տեղի ունեցածը, ինչից հետո զինծառայողները հեռացել են։ Նա նաև ասել է, որ ավելի վաղ մեկ այլ ռուս զինվորական պահանջել է վերադառնալ ծառայության, ծանոթ լինելով նրա հասցեն, իսկ հարևանների միջամտությամբ հեռացել է։ ՀՔԱՎ-ը հայտարարում է, որ օտարերկրյա ռազմական կառույցի աշխատակիցները իրավունք չունեն կատարել նման գործողություններ ՀՀ տարածքում և պահանջում է հարուցել քրեական վարույթ։"
+    },
     "url": "https://civilnet.am/hy/news/1016282",
     "lang": "hy",
     "source": "civilnet",
@@ -4269,9 +4271,9 @@
     "image": "https://civilnet.am/storage/media/26/12/28/3HST2SLJUyBWN2pA.webp",
     "rubric": "societe",
     "date": "2026-12-28T17:14:34.000Z",
-    "checkedAt": "2026-12-29T05:31:12.476Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "9aabc8b6f143",
-    "lastCallAt": "2026-12-29T05:31:12.476Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://civilnet.am/ru/news/1016275": {
     "attempts": 1,
@@ -4818,7 +4820,7 @@
     "lastCallAt": "2026-12-29T01:31:07.907Z"
   },
   "https://hy.armradio.am/archives/779887": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/779887",
     "lang": "hy",
@@ -4827,9 +4829,9 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2026/12/Brickner-Wood_Harry-Potter-TV-SHOW_arabella-stanton-dominic-mclaughlin-alastair-stout-copy-768x432.webp",
     "rubric": "monde",
     "date": "2026-12-28T17:45:00.000Z",
-    "checkedAt": "2026-12-29T05:31:12.476Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "33a53439beb9",
-    "lastCallAt": "2026-12-29T05:31:12.476Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://hy.armradio.am/archives/779889": {
     "attempts": 2,
