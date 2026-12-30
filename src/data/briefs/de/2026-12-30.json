@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-30",
+  "lang": "de",
+  "generatedAt": "2026-12-30T03:30:35.135Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Die heutige Berichterstattung thematisiert innenpolitische Debatten, wirtschaftliche Vorhaben sowie aussenpolitische Spannungen rund um Armenien.",
+  "topics": [
+    {
+      "title": "Verfassungsreform und Staatsverständnis",
+      "text": "Premierminister Paschinjan betont die funktionale Mission des Staates im vorgeschlagenen Verfassungspräambel. Ein Abgeordneter der Partei Zivilvertrag bezeichnet die Opposition als zukunftslos und kritisiert ehemalige Amtsinhaber.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36879/",
+          "title": "Un député du Contrat civil juge l’opposition sans avenir et critique les anciens dirigeants"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-met-en-avant-la-mission-fonctionnelle-de-letat-dans-le-preambule-constitutionnel-propose/",
+          "title": "Pachinian met en avant la ‘mission fonctionnelle’ de l’État dans le préambule constitutionnel proposé"
+        }
+      ]
+    },
+    {
+      "title": "Russische Dissidenten in Armenien",
+      "text": "Ein Bericht beleuchtet die rechtliche Unsicherheit russischer Dissidenten in Armenien, die weiterhin unter dem Einfluss des Kremls stehen. Der russische Aussenminister Lawrow wirft dem Westen vor, Armenien als Spielball gegen Russland zu benutzen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/havre-de-paix-ou-vide-juridique-les-dissidents-russes-en-armenie-restent-sous-lombre-du-kremlin/",
+          "title": "Havre de paix ou vide juridique ? Les dissidents russes en Arménie restent sous l’ombre du Kremlin"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/serguei-lavrov-larmenie-nest-quun-pion-dans-la-croisade-de-loccident-contre-la-russie",
+          "title": "Sergueï Lavrov : « L’Arménie n’est qu’un pion dans la croisade de l’Occident contre la Russie »"
+        }
+      ]
+    },
+    {
+      "title": "Wirtschaftliche Zusammenarbeit mit Japan",
+      "text": "Paschinjan und der japanische Staatsminister erörtern die Vertiefung der Handels- und Technologiebeziehungen. Das Parlament debattiert parallel über ein Gesetz zur Festlegung der Schwelle für Kleinstunternehmen.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-et-le-ministre-detat-japonais-discutent-des-liens-commerciaux-et-technologiques/",
+          "title": "Pachinian et le ministre d’État japonais discutent des liens commerciaux et technologiques"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-parlement-armenien-debat-dun-projet-de-loi-sur-le-seuil-de-microentrepreneuriat/",
+          "title": "Le parlement arménien débat d’un projet de loi sur le seuil de microentrepreneuriat"
+        }
+      ]
+    },
+    {
+      "title": "Budget 2027 von Jerewan genehmigt",
+      "text": "Der Stadtrat von Jerewan hat den Haushaltsplan für das Jahr 2027 verabschiedet. Die Entscheidung legt die finanziellen Rahmenbedingungen der Hauptstadt für die kommenden Jahre fest.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-conseil-municipal-derevan-approuve-le-budget-2027/",
+          "title": "Le Conseil municipal d’Erevan approuve le budget 2027"
+        }
+      ]
+    },
+    {
+      "title": "Umweltprobleme am Sewansee",
+      "text": "Sowjetische Forstfehler und ein eingeschleppter Schädling gefährden die Kiefernbestände am Sewansee. Experten warnen vor langfristigen ökologischen Schäden für die armenischen Wälder.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-pins-mourants-du-lac-sevan-comment-les-erreurs-forestieres-sovietiques-et-un-ravageur-importe-menacent-les-forets-armeniennes/",
+          "title": "Les Pins Mourants du Lac Sevan : Comment les Erreurs Forestières Soviétiques et un Ravageur Importé Menacent les Forêts Arméniennes"
+        }
+      ]
+    },
+    {
+      "title": "Neuer Direktor für Krankenversicherungsfonds gesucht",
+      "text": "Eine Kommission tagt zur Auswahl des Generaldirektors des Fonds für die universelle Krankenversicherung per Ausschreibung. Das Verfahren soll die Leitung der zentralen Gesundheitseinrichtung neu besetzen.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269567",
+          "title": "Réunion de la commission chargée de la sélection par concours du directeur général du Fonds d’assurance maladie universelle"
+        }
+      ]
+    },
+    {
+      "title": "Ende der Ära Zaruikjan beim Olympischen Komitee",
+      "text": "Die langjährige Präsidentschaft von Zaruikjan beim Armenischen Olympischen Komitee geht zu Ende. Der Wechsel markiert einen personellen Einschnitt im armenischen Sportwesen.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-fin-de-lere-tsarukyan-au-comite-olympique-armenien/",
+          "title": "La fin de l’ère Tsarukyan au Comité Olympique Arménien"
+        }
+      ]
+    }
+  ]
+}

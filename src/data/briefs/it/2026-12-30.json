@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-30",
+  "lang": "it",
+  "generatedAt": "2026-12-30T03:30:35.135Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna odierna evidenzia i principali sviluppi politici, economici e sociali in Armenia, con un focus sulle riforme costituzionali, le relazioni internazionali e le questioni interne.",
+  "topics": [
+    {
+      "title": "Riforma costituzionale e ruolo dello Stato",
+      "text": "Il Primo Ministro Pashinyan ha sottolineato la 'missione funzionale' dello Stato nel preambolo costituzionale proposto. Un deputato del partito Contratto Civile ha criticato l'opposizione definendola senza futuro e ha attaccato i vecchi leader.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36879/",
+          "title": "Un député du Contrat civil juge l’opposition sans avenir et critique les anciens dirigeants"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-met-en-avant-la-mission-fonctionnelle-de-letat-dans-le-preambule-constitutionnel-propose/",
+          "title": "Pachinian met en avant la ‘mission fonctionnelle’ de l’État dans le préambule constitutionnel proposé"
+        }
+      ]
+    },
+    {
+      "title": "Relazioni commerciali e tecnologiche con il Giappone",
+      "text": "Pashinyan e il Ministro di Stato giapponese hanno discusso il rafforzamento dei legami commerciali e tecnologici tra i due paesi. L'incontro mira a promuovere la cooperazione economica bilaterale.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-et-le-ministre-detat-japonais-discutent-des-liens-commerciaux-et-technologiques/",
+          "title": "Pachinian et le ministre d’État japonais discutent des liens commerciaux et technologiques"
+        }
+      ]
+    },
+    {
+      "title": "Dissidenti russi in Armenia sotto l'influenza del Cremlino",
+      "text": "Un articolo analizza la situazione dei dissidenti russi rifugiati in Armenia, evidenziando come rimangano sotto l'ombra del Kremlin. La questione solleva interrogativi sulla loro sicurezza e autonomia.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/havre-de-paix-ou-vide-juridique-les-dissidents-russes-en-armenie-restent-sous-lombre-du-kremlin/",
+          "title": "Havre de paix ou vide juridique ? Les dissidents russes en Arménie restent sous l’ombre du Kremlin"
+        }
+      ]
+    },
+    {
+      "title": "Fine dell'era Tsarukyan al Comitato Olimpico Armeno",
+      "text": "Si conclude il mandato di Tsarukyan alla guida del Comitato Olimpico Nazionale Armeno. Il cambiamento segna una nuova fase per lo sport organizzato nel paese.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-fin-de-lere-tsarukyan-au-comite-olympique-armenien/",
+          "title": "La fin de l’ère Tsarukyan au Comité Olympique Arménien"
+        }
+      ]
+    },
+    {
+      "title": "Bilancio 2027 approvato dal Consiglio comunale di Erevan",
+      "text": "Il Consiglio municipale di Erevan ha approvato il bilancio per l'anno 2027. La decisione definisce le priorità di spesa per la capitale armena nei prossimi anni.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-conseil-municipal-derevan-approuve-le-budget-2027/",
+          "title": "Le Conseil municipal d’Erevan approuve le budget 2027"
+        }
+      ]
+    },
+    {
+      "title": "Disegno di legge sulla soglia delle microimprese in discussione",
+      "text": "Il parlamento armeno sta dibattendo un progetto di legge che modificherebbe la soglia per la definizione di microimprenditoria. La misura potrebbe influenzare il regime fiscale e regolamentare per le piccole attività.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-parlement-armenien-debat-dun-projet-de-loi-sur-le-seuil-de-microentrepreneuriat/",
+          "title": "Le parlement arménien débat d’un projet de loi sur le seuil de microentrepreneuriat"
+        }
+      ]
+    },
+    {
+      "title": "Minacce ambientali alle foreste del Lago Sevan",
+      "text": "Errori forestali dell'era sovietica e un parassita importato stanno mettendo a rischio i pini intorno al Lago Sevan. La situazione richiede interventi urgenti per preservare l'ecosistema forestale armeno.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-pins-mourants-du-lac-sevan-comment-les-erreurs-forestieres-sovietiques-et-un-ravageur-importe-menacent-les-forets-armeniennes/",
+          "title": "Les Pins Mourants du Lac Sevan : Comment les Erreurs Forestières Soviétiques et un Ravageur Importé Menacent les Forêts Arméniennes"
+        }
+      ]
+    }
+  ]
+}
