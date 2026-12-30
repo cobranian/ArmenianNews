@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-30",
+  "lang": "fr",
+  "generatedAt": "2026-12-30T03:30:35.135Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La journée est marquée par l'activité législative et gouvernementale en Arménie, ainsi que par les tensions diplomatiques persistantes avec la Russie. Plusieurs médias reviennent sur le projet de réforme constitutionnelle et les relations commerciales avec le Japon.",
+  "topics": [
+    {
+      "title": "Réforme constitutionnelle : la « mission fonctionnelle » de l'État",
+      "text": "Le Premier ministre Nikol Pachinian a présenté les grandes lignes du préambule de la nouvelle Constitution, insistant sur la « mission fonctionnelle » de l'État. Cette démarche s'inscrit dans le processus de révision constitutionnelle porté par la majorité au pouvoir.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-met-en-avant-la-mission-fonctionnelle-de-letat-dans-le-preambule-constitutionnel-propose/",
+          "title": "Pachinian met en avant la ‘mission fonctionnelle’ de l’État dans le préambule constitutionnel proposé"
+        }
+      ]
+    },
+    {
+      "title": "Relations arméno-japonaises : commerce et technologies",
+      "text": "Nikol Pachinian a reçu le ministre d'État japonais pour évoquer le développement des liens commerciaux et technologiques entre les deux pays. Les discussions portent sur le renforcement de la coopération économique bilatérale.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-et-le-ministre-detat-japonais-discutent-des-liens-commerciaux-et-technologiques/",
+          "title": "Pachinian et le ministre d’État japonais discutent des liens commerciaux et technologiques"
+        }
+      ]
+    },
+    {
+      "title": "Tensions diplomatiques avec Moscou",
+      "text": "Le ministre russe des Affaires étrangères, Sergueï Lavrov, a qualifié l'Arménie de « pion » dans la confrontation de l'Occident contre la Russie. Parallèlement, un article souligne la situation précaire des dissidents russes réfugiés en Arménie, qui resteraient sous l'influence du Kremlin.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/havre-de-paix-ou-vide-juridique-les-dissidents-russes-en-armenie-restent-sous-lombre-du-kremlin/",
+          "title": "Havre de paix ou vide juridique ? Les dissidents russes en Arménie restent sous l’ombre du Kremlin"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/serguei-lavrov-larmenie-nest-quun-pion-dans-la-croisade-de-loccident-contre-la-russie",
+          "title": "Sergueï Lavrov : « L’Arménie n’est qu’un pion dans la croisade de l’Occident contre la Russie »"
+        }
+      ]
+    },
+    {
+      "title": "Budget 2027 de la mairie d'Erevan adopté",
+      "text": "Le Conseil municipal d'Erevan a approuvé le budget pour l'année 2027. Ce vote acte les prévisions financières de la capitale pour les prochains exercices.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-conseil-municipal-derevan-approuve-le-budget-2027/",
+          "title": "Le Conseil municipal d’Erevan approuve le budget 2027"
+        }
+      ]
+    },
+    {
+      "title": "Législation sur le microentrepreneuriat débattue",
+      "text": "L'Assemblée nationale examine un projet de loi visant à modifier le seuil de définition du microentrepreneuriat. Le texte pourrait impacter la fiscalité et le régime juridique des plus petites entreprises du pays.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-parlement-armenien-debat-dun-projet-de-loi-sur-le-seuil-de-microentrepreneuriat/",
+          "title": "Le parlement arménien débat d’un projet de loi sur le seuil de microentrepreneuriat"
+        }
+      ]
+    },
+    {
+      "title": "Fin de l'ère Tsarukyan au Comité Olympique",
+      "text": "La présidence de Gagik Tsarukyan à la tête du Comité Olympique Arménien prend fin. Cette transition marque un changement à la direction de l'instance sportive nationale.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/la-fin-de-lere-tsarukyan-au-comite-olympique-armenien/",
+          "title": "La fin de l’ère Tsarukyan au Comité Olympique Arménien"
+        }
+      ]
+    },
+    {
+      "title": "Décès de Levon Julfalakyan",
+      "text": "Le Premier ministre Nikol Pachinian a adressé un message de condoléances suite au décès de Levon Julfalakyan, figure majeure de la lutte arménienne et champion olympique. La disparition de l'athlète suscite l'hommage des autorités.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269548",
+          "title": "Message de condoléances du Premier ministre Nikol Pashinyan à la suite du décès de Levon Julfalakyan"
+        }
+      ]
+    }
+  ]
+}

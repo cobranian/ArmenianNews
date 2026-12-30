@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-30",
+  "lang": "es",
+  "generatedAt": "2026-12-30T03:30:35.135Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa destaca la aprobación en el Congreso de EE. UU. de una ley que excluye a Turquía, avances en la economía armenia y la visita de familiares a prisioneros armenios en Azerbaiyán, entre otros temas.",
+  "topics": [
+    {
+      "title": "EE. UU. aprueba ley del Mediterráneo Oriental sin Turquía",
+      "text": "El Congreso de Estados Unidos aprobó la legislación sobre el Mediterráneo Oriental dejando fuera a Turquía, según informa SoyArmenio. La medida forma parte de la política regional estadounidense en el área.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/ley-mediterraneo-oriental-sin-turquia/",
+          "title": "El Congreso de EE. UU. aprueba la ley del Mediterráneo Oriental y deja fuera a Turquía"
+        }
+      ]
+    },
+    {
+      "title": "Crecimiento económico y proyectos de infraestructura en Armenia",
+      "text": "La actividad económica armenia creció un 5,9% en los primeros once meses de 2026. Además, se registró un récord de 841 kilómetros de construcción de rutas y la energía solar alcanzó el 17,8% de la matriz energética.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-actividad-economica-crece-2026/",
+          "title": "La actividad económica en Armenia creció un 5,9% en los primeros 11 meses de 2026"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/record-armenia-construccion-rutas-2026/",
+          "title": "Récord en Armenia: 841 kilómetros de construcción de rutas y la energía solar alcanza el 17,8% en 2026"
+        }
+      ]
+    },
+    {
+      "title": "Posible retorno del oro a las reservas internacionales",
+      "text": "Tras 23 años de ausencia, el oro podría volver a formar parte de las reservas internacionales de Armenia, de acuerdo con lo señalado por SoyArmenio.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/oro-volver-reservas-internacionales-armenia/",
+          "title": "El oro podría volver a las reservas internacionales de Armenia tras 23 años de ausencia"
+        }
+      ]
+    },
+    {
+      "title": "Familiares visitan a prisioneros armenios en Azerbaiyán",
+      "text": "Dos prisioneros armenios detenidos en Bakú recibieron la visita de sus familiares gracias a un acuerdo alcanzado al más alto nivel entre Armenia y Azerbaiyán. Las visitas se realizaron en el marco de dicho entendimiento bilateral.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/dos-prisioneros-armenios-encarcelados-ilegalmente-en-azerbaiyan-recibieron-visitas-de-sus-familiares/",
+          "title": "Dos prisioneros armenios encarcelados ilegalmente en Azerbaiyán recibieron visitas de sus familiares"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269514",
+          "title": "El encuentro entre los prisioneros armenios y sus familiares se realizó en virtud de un acuerdo alcanzado al más alto nivel entre Armenia y Azerbaiyán"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269500",
+          "title": "Familiares visitaron a dos prisioneros armenios detenidos en Bakú"
+        }
+      ]
+    },
+    {
+      "title": "Ereván, destino favorito desde Moscú para Año Nuevo",
+      "text": "Ereván superó a Estambul, Taskent y Minsk como el destino internacional preferido desde Moscú para las celebraciones de fin de año, según datos citados por SoyArmenio.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/erevan-vuelos-moscu-ano-nuevo-2027/",
+          "title": "Ereván supera a Estambul, Tashkent y Minsk como el destino internacional favorito desde Moscú para Año Nuevo"
+        }
+      ]
+    },
+    {
+      "title": "Nuevas garantías para proteger a turistas en Armenia",
+      "text": "Armenia exigirá garantías bancarias o de seguros a las agencias de viajes emisoras con el fin de proteger a los turistas, según lo anunciado por SoyArmenio.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-garantias-agencias-viajes-turistas/",
+          "title": "Armenia exigirá garantías bancarias o de seguros a agencias de viajes emisoras para proteger a los turistas"
+        }
+      ]
+    },
+    {
+      "title": "Negociaciones para un segundo puente fronterizo con Turquía",
+      "text": "Armenia y Turquía negocian la construcción de un segundo puente en el puesto fronterizo de Margara, de acuerdo con la información de SoyArmenio.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-turquia-segundo-puente-margara/",
+          "title": "Armenia y Turquía negocian construir un segundo puente en el puesto fronterizo de Margara"
+        }
+      ]
+    }
+  ]
+}

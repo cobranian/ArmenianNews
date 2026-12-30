@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-30",
+  "lang": "en",
+  "generatedAt": "2026-12-30T03:30:35.135Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian media focus on escalating diplomatic tensions with Russia, the death of wrestling legend Levon Julfalakyan, and family visits to detainees in Azerbaijan. Economic coverage highlights export figures and currency movements.",
+  "topics": [
+    {
+      "title": "Armenia-Russia diplomatic tensions escalate",
+      "text": "Armenian and Russian foreign ministers exchanged sharp remarks, with Russian officials describing Armenia as 'expendable' and warning that Yerevan's rapprochement with the EU could seriously alter bilateral relations. Moscow also expressed concern over what it calls the EU's 'increasing militarization' of Armenia.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/moscow-wants-yerevan-of-the-eus-increasing-militarization/",
+          "title": "Moscow Wants Yerevan of the EU’s ‘Increasing Militarization’"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016313",
+          "title": "Armenian, Russian foreign ministers exchange scathing remarks"
+        },
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016301",
+          "title": "Diplomatic tensions renew as Russian diplomacy chief calls Armenia ‘expendable’"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084189",
+          "title": "Russia FM: Armenia-Azerbaijan normalization’s main principles were established with our participation"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084188",
+          "title": "FM Galuzin: Armenia's rapprochement with EU can seriously change relations with Russia"
+        }
+      ]
+    },
+    {
+      "title": "Wrestling legend Levon Julfalakyan dies",
+      "text": "Renowned wrestler and UWW Hall of Famer Levon Julfalakyan has passed away, prompting tributes from Prime Minister Pashinyan, the sports community, and his son Arsen Julfalakyan. Funeral arrangements have been announced.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269548",
+          "title": "Pashinyan honors legacy of wrestling great Levon Julfalakyan"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/29/pm-nikol-pashinyan-extends-condolences-over-death-of-wrestling-legend-levon-julfalakyan/",
+          "title": "PM Nikol Pashinyan extends condolences over death of wrestling legend Levon Julfalakyan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269536",
+          "title": "Funeral arrangements announced for renowned wrestler and UWW Hall of Famer Levon Julfalakyan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269519",
+          "title": "“Immense and irreparable loss”: Arsen Julfalakyan on father's death"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269511",
+          "title": "Armenian sports community pays tribute to wrestling legend, UWW Hall of Famer Levon Julfalakyan"
+        }
+      ]
+    },
+    {
+      "title": "Families visit Armenian detainees in Baku",
+      "text": "Relatives who traveled to Baku to visit Armenian captives have recounted their experiences. The visits were confirmed by both Asbarez and ArmRadio.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/relatives-who-visited-captives-in-baku-recount-their-experiences/",
+          "title": "Relatives Who Visited Captives in Baku Recount Their Experiences"
+        },
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/29/family-members-visit-armenian-detainees-held-in-azerbaijan/",
+          "title": "Family members visit Armenian detainees held in Azerbaijan"
+        }
+      ]
+    },
+    {
+      "title": "Armenia to assume OSCE chairmanship in 2030",
+      "text": "California Courier reports that Armenia is slated to take on the OSCE chairmanship in 2030.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/armenia-to-assume-osce-chairmanship-in-2030/",
+          "title": "Armenia to Assume OSCE Chairmanship in 2030"
+        }
+      ]
+    },
+    {
+      "title": "Fruit and vegetable exports reach 80,800 tonnes",
+      "text": "Armenpress states that Armenia exported around 80,800 tonnes of fruit and vegetables.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269570",
+          "title": "Armenia exports around 80,800 tonnes of fruit and vegetables"
+        }
+      ]
+    },
+    {
+      "title": "Economy minister addresses trade and energy outlook",
+      "text": "The economy minister said some Armenian products may not have a stable place in foreign markets, that the government's scenario assumes Russian restrictions will not be lifted, and noted food and beverage production rose 8.3%. He also stated natural gas can be imported from sources other than Russia.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084154",
+          "title": "Some Armenia products will not have stable place in foreign markets, economy minister says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084116",
+          "title": "Natural gas can be imported not only from Russia, Armenia minister of economy says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084153",
+          "title": "Armenia economy minister: Our scenario is such that Russian restrictions will not be lifted"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084168",
+          "title": "Economy minister: Food, beverage production in Armenia up 8.3%"
+        }
+      ]
+    },
+    {
+      "title": "Pre-Christian Armenian history exhibited at Acropolis Museum",
+      "text": "Euronews coverage highlights an exhibition on the pre-Christian history of Armenia being held at the Acropolis Museum in Athens, noted by both News.am and Armenpress.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084207",
+          "title": "Euronews: Exhibition on pre-Christian history of Armenia being held at Acropolis Museum"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269512",
+          "title": "From Armenia to Athens: Ties between ancient worlds united at Acropolis Museum exhibition – Euronews"
+        }
+      ]
+    }
+  ]
+}

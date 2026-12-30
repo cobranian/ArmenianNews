@@ -14,7 +14,7 @@
     "lastCallAt": "2026-12-30T02:31:19.698Z"
   },
   "https://armenianweekly.com/2026/12/29/defense-is-the-shared-responsibility-of-the-entire-nation-not-just-the-military/": {
-    "attempts": 6,
+    "attempts": 7,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/29/defense-is-the-shared-responsibility-of-the-entire-nation-not-just-the-military/",
     "lang": "en",
@@ -23,10 +23,10 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/armenia-defense-feature-768x512.jpg",
     "rubric": "opinion",
     "date": "2026-12-29T16:34:38.000Z",
-    "checkedAt": "2026-12-30T02:56:50.191Z"
+    "checkedAt": "2026-12-30T03:31:00.267Z"
   },
   "https://armenianweekly.com/2026/12/29/letter-to-the-editor-2/": {
-    "attempts": 3,
+    "attempts": 4,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/29/letter-to-the-editor-2/",
     "lang": "en",
@@ -35,7 +35,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2025/12/Letter-to-the-Editor_imresizer-768x512.jpg",
     "rubric": "opinion",
     "date": "2026-12-29T14:59:52.000Z",
-    "checkedAt": "2026-12-30T02:56:50.191Z"
+    "checkedAt": "2026-12-30T03:31:00.267Z"
   },
   "https://armenianweekly.com/2026/12/29/some-reflections-on-armenian-journalism/": {
     "attempts": 1,
@@ -1802,8 +1802,10 @@
     "geminiAt": "2026-12-29T10:37:38.971Z"
   },
   "https://armenpress.am/hy/article/1269544": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իտալիայի արտաքին գործերի նախարար Անտոնիո Տայանին հայտարարել է, որ ԱՄՆ-ի Կուբայի հետ կապված անվտանգային մտահոգությունները հնարավոր չէ լուծել ռազմական գործողությունների միջոցով։ Նա կոչ արել է Վաշինգտոնին վերականգնել կապերը Հավանայի իշխանությունների հետ, ընդգծելով, որ խնդիրները պետք է լուծվեն միջազգային իրավունքի շրջանակներում։ Տայանին նշել է, որ Իտալիան Միացյալ Նահանգների բարեկամն ու դաշնակիցն է, սակայն անհամաձայնության դեպքում արտահայտում է դիրքորոշումը։"
+    },
     "url": "https://armenpress.am/hy/article/1269544",
     "lang": "hy",
     "source": "armenpress",
@@ -1811,9 +1813,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/jhcwMJjfJkgw4F0mb1fNfyAL5HKLSS73ICVRjSNX.webp",
     "rubric": "monde",
     "date": "2026-12-29T10:34:00.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "50b6427450cb",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://armenpress.am/hy/article/1269545": {
     "attempts": 1,
@@ -1844,22 +1846,26 @@
     "lastCallAt": "2026-12-29T11:34:08.319Z"
   },
   "https://armenpress.am/hy/article/1269548": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՀՀ վարչապետ Նիկոլ Փաշինյանը դեկտեմբերի 28-ին Երևանում մահացած, 62 տարեկան Օլիմպիական, աշխարհի և Եվրոպայի չեմպիոն Լևոն Ջուլֆալակյանի մահվան կապակցությամբ հղել է ցավակցական ուղերձ։ Ուղերձում վարչապետը նշել է, որ լեգենդար ըմբիշը որպես մարզիկ և մարզիչ անգնահատելի ներդրում է ունեցել Հայաստանի պատիվը բարձր պահելու և երկիրը հանրահռչակելու գործում։ Փաշինյանը վստահություն է հայտնել, որ Ջուլֆալակյանի մարզչական աշխատանքը դեռ նոր հաջողություններ է պարգևելու հայկական ըմբշամարտին։ Վարչապետը խոր ցավակցություն է հայտնել չեմպիոնների ընտանիքին, հարազատներին, ընկերներին և երկրպագուներին։"
+    },
     "url": "https://armenpress.am/hy/article/1269548",
     "lang": "hy",
     "source": "armenpress",
     "title": "ՀՀ վարչապետը ցավակցական ուղերձ է հղել Լևոն Ջուլֆալակյանի մահվան կապակցությամբ",
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/Yd5F56O4r9rw7vc5ylLtrvQkYjnhaAhtvx9GvJ6z.webp",
-    "rubric": "armenie",
+    "rubric": "sports",
     "date": "2026-12-29T11:00:00.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "81254df3a094",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://armenpress.am/hy/article/1269549": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Ֆինլանդիայի պաշտպանության նախարար Անտի Հաքյանենը դեկտեմբերի 29-ին հայտարարեց, որ երկիրը Նիդեռլանդների Robin Radar ընկերությունից շուրջ 80 մլն եվրոյով կձեռք բերի անօդաչու թռչող սարքերի հայտնաբերման ռադիոտեղորոշիչ համակարգ։ Նախարարը նշեց, որ սա համապարփակ միջոցառումների մի մասն է ժամանակակից օդային սպառնալիքներին հակազդելու համար։ Դեկտեմբերի 28-ին Ռուսաստանի նախագահ Վլադիմիր Պուտինը հաստատեց, որ Ֆինլանդիան խոցել է իր օդային տարածքում հայտնված զինված ռուսական թևավոր հրթիռը, վերագրելով դա տեխնիկական անսարքությանը։ Ֆինլանդիայի նախագահ Ալեքսանդր Ստուբը ասաց, որ անվտանգության հետագա միջոցառումները կընդունվեն ազգային մակարդակով, ինչպես նաև ԵՄ-ի և ՆԱՏՕ-ի դաշնակիցների հետ համատեղ։"
+    },
     "url": "https://armenpress.am/hy/article/1269549",
     "lang": "hy",
     "source": "armenpress",
@@ -1867,9 +1873,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/fWMAokUcsRCBOPL4WqrACdZhJPsQIZYDiDLiR66R.webp",
     "rubric": "monde",
     "date": "2026-12-29T11:09:00.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "542c85edece7",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://armenpress.am/hy/article/1269552": {
     "attempts": 1,
@@ -1886,7 +1892,7 @@
     "lastCallAt": "2026-12-29T12:30:44.198Z"
   },
   "https://armenpress.am/hy/article/1269553": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://armenpress.am/hy/article/1269553",
     "lang": "hy",
@@ -1895,9 +1901,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/Alr8hbfYQDU3VztfpFAQTlR4ds83VJ5c4Sp6A8fc.webp",
     "rubric": "monde",
     "date": "2026-12-29T11:43:00.000Z",
-    "checkedAt": "2026-12-29T12:30:44.198Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "929d31599a9d",
-    "lastCallAt": "2026-12-29T12:30:44.198Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://armenpress.am/hy/article/1269554": {
     "attempts": 3,
@@ -2626,22 +2632,26 @@
     "stub": true
   },
   "https://armenpress.am/ru/article/1269534": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "IDBank предупреждает о схеме мошенничества при обмене валюты, зафиксированной в Армении. В Telegram и Facebook злоумышленники предлагают выгодный курс и назначают встречу у торгового центра, отправляя посредника на дорогом авто. После получения наличных посредник исчезает через другой выход, а машина оказывается арендованной на подставное лицо. Банк призывает обменивать валюту только в лицензированных пунктах и не передавать деньги незнакомцам."
+    },
     "url": "https://armenpress.am/ru/article/1269534",
     "lang": "ru",
     "source": "armenpress",
     "title": "«Обмен по суперкурсу»: IDBank предупреждает о мошенничестве при обмене валюты",
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/Q1idfwAbcNGJ9sXd6dJqAob7x1de7UTEIaMKNFrG.webp",
-    "rubric": "armenie",
+    "rubric": "economie",
     "date": "2026-12-29T09:50:00.000Z",
-    "checkedAt": "2026-12-29T10:37:38.971Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "7afeca019717",
-    "lastCallAt": "2026-12-29T10:37:38.971Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://armenpress.am/ru/article/1269535": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "Японский министр иностранных дел Тосимицу Мотэги призвал США и Кубу избегать дальнейшей эскалации напряженности и добиться деэскалации дипломатическим путем. В заявлении, цитируемом агентством «Арменпресс», он подчеркнул приверженность Японии свободе, демократии, верховенству права и принципам международного права. Мотэги также выразил надежду на принятие мер по улучшению условий жизни кубинского народа."
+    },
     "url": "https://armenpress.am/ru/article/1269535",
     "lang": "ru",
     "source": "armenpress",
@@ -2649,9 +2659,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/pw3PVoceZYpKUhbdF5wOD6IR0yyx8XXWlolqzGcZ.webp",
     "rubric": "monde",
     "date": "2026-12-29T09:55:00.000Z",
-    "checkedAt": "2026-12-29T10:37:38.971Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "b7c1c8aca644",
-    "lastCallAt": "2026-12-29T10:37:38.971Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://armenpress.am/ru/article/1269539": {
     "attempts": 1,
@@ -3003,7 +3013,7 @@
     "lastCallAt": "2026-12-29T18:32:22.300Z"
   },
   "https://asbarez.am/archives/515298": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://asbarez.am/archives/515298",
     "lang": "hy",
@@ -3012,7 +3022,7 @@
     "image": "https://media.asbarez.am/wp-content/uploads/2026/12/29110038/0000Arda.jpg",
     "rubric": "diaspora",
     "date": "2026-12-29T19:01:53.000Z",
-    "checkedAt": "2026-12-30T02:56:50.191Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "f141f38df609",
     "lastCallAt": "2026-12-30T00:33:36.000Z"
   },
@@ -3350,8 +3360,10 @@
     "lastCallAt": "2026-12-29T09:32:39.924Z"
   },
   "https://civilnet.am/hy/news/1016300": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հոկտեմբերին 2024-ից 2026-ig ՍիվիլՆեթի զամբյուղի 15 կարևոր սննդամթերքի արժեքը Երևանում աճել է 12,3%-ով՝ 20 728-ից 23 272 դրամ։ Վիճակագրական կոմիտեի տվյալներով, 2026-ի հոկտեմբերին տարեկան գնաճը կազմել է 4,3%, իսկ սննդամթերքի գնաճը՝ 5,9%։ Կենտրոնական բանկը կապում է գնաճի արագացումն ներմուծվող ապրանքների թանկացմամբ և Մերձավոր Արևելքի հակամարտության ազդեցությամբ, որը կարող է տալ 1-1,5 տոկոսային կետ հավելյալ բեռ։ Տնտեսագետ Սուրեն Պարսյանը նշում է, որ պաշտոնական և ընկալած գնաճի տարբերությունը պայմանավորված է այնով, որ մարդիկ հիմնականում առաջին անհրաժեշտության ապրանքներ են գնում, որոնք թանկացել են ավելի ուժեղ։"
+    },
     "url": "https://civilnet.am/hy/news/1016300",
     "lang": "hy",
     "source": "civilnet",
@@ -3359,13 +3371,15 @@
     "image": "https://civilnet.am/storage/media/26/12/29/TaGwsukaI0J1gH6z.webp",
     "rubric": "economie",
     "date": "2026-12-29T10:16:11.000Z",
-    "checkedAt": "2026-12-29T10:37:38.971Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "ac3768e13a5c",
-    "lastCallAt": "2026-12-29T10:37:38.971Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://civilnet.am/hy/news/1016303": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Քննչական կոմիտեն տեղեկացնում է, որ Երևանի նախկին քաղաքապետ Տարոն Մարգարյանի և ևս երեք անձի վերաբերյալ քրեական վարույթը մեղադրական եզրակացությամբ ուղարկվել է հսկող դատախազին։ Մարգարյանը 2011–2018 թթ. քաղաքապետի պաշտոնում լինելիս՝ երեք անձի օժանդակությամբ անցել է պաշտոնական լիազորությունները, օտարելով չորս հողամաս ընդհանուր 1100 քմ մակերեսով Թոթովենցի և Կոմիտասի այգիներում, որոնք Հողային օրենսգրքի 60-րդ հոդվածի սահմանափակումների ցանկում են ներառված։ Հսկող դատախազը հարուցել է հանրային քրեական հետապնդում Քրեական օրենսգրքի 441-րդ հոդվածի 2-րդ մասի 5-րդ կետով՝ պաշտոնական լիազորությունները չարաշահելու կամ դրանք անցնելու երեք դրվագով։ Մյուս երեք անձանց նկատմամբ հետապնդում է հարուցվել օժանդակելու հոդվածով, իսկ «Քաղաքաշինություն» ՓԲԸ-ի առաջատար մասնագետի՝ երկու դրվագով։ Նախաքննության ընթացքում չորս անշարժ գույքի նկատմամբ արգելադրում է կիրառվել։"
+    },
     "url": "https://civilnet.am/hy/news/1016303",
     "lang": "hy",
     "source": "civilnet",
@@ -3373,9 +3387,9 @@
     "image": "https://civilnet.am/storage/media/26/12/29/njwj5kOwnbfUAxgp.webp",
     "rubric": "politique",
     "date": "2026-12-29T11:18:29.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "ae3512352157",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://civilnet.am/hy/news/1016307": {
     "attempts": 2,
@@ -4167,7 +4181,7 @@
     "lastCallAt": "2026-12-29T08:33:12.866Z"
   },
   "https://med.news.am/hy/news/43492": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43492",
     "lang": "hy",
@@ -4176,12 +4190,12 @@
     "image": "https://med.news.am/storage/media/26/12/29/iqTqzMmp7OsrQCOe.webp",
     "rubric": "societe",
     "date": "2026-12-29T09:49:00.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "e1258d2a438c",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://med.news.am/hy/news/43493": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43493",
     "lang": "hy",
@@ -4190,9 +4204,9 @@
     "image": "https://med.news.am/static/news/b/2026/09/41839.jpg",
     "rubric": "societe",
     "date": "2026-12-29T12:52:00.000Z",
-    "checkedAt": "2026-12-30T02:56:50.191Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "7d437ca33db4",
-    "lastCallAt": "2026-12-30T02:56:50.191Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://med.news.am/hy/news/43494": {
     "attempts": 1,
@@ -4620,8 +4634,10 @@
     "lastCallAt": "2026-12-29T11:34:08.319Z"
   },
   "https://news.am/en/news/1084188": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Russian Deputy Foreign Minister Mikhail Galuzin told Izvestia that Armenia's rapprochement with the European Union could seriously change its relations with Russia and other EAEU members. He stated EU membership is incompatible with EAEU membership and warned Armenia would lose current privileges and economic advantages. Galuzin claimed the EU is an increasingly militarized alliance aiming to strategically defeat Russia. He noted that Belarus, Russia, Kazakhstan, and Kyrgyzstan adopted a statement acknowledging Armenia's intention to hold a referendum on EAEU and EU membership in 2027."
+    },
     "url": "https://news.am/en/news/1084188",
     "lang": "en",
     "source": "newsam",
@@ -4629,9 +4645,9 @@
     "image": "https://news.am/storage/media/26/12/11/xauKuW4u117zHcV0.webp",
     "rubric": "politique",
     "date": "2026-12-29T09:46:00.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "f254a9c05d2d",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/en/news/1084189": {
     "attempts": 1,
@@ -4808,7 +4824,7 @@
     "lastCallAt": "2026-12-29T05:31:12.476Z"
   },
   "https://news.am/hy/news/1084115": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/hy/news/1084115",
     "lang": "hy",
@@ -4817,9 +4833,9 @@
     "image": "https://news.am/storage/media/26/12/29/9Jjlp2CmchKDjSj5.webp",
     "rubric": "economie",
     "date": "2026-12-29T11:00:00.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "a2be285efdca",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/hy/news/1084116": {
     "attempts": 2,
@@ -5118,18 +5134,20 @@
     "geminiAt": "2026-12-29T08:33:12.866Z"
   },
   "https://news.am/hy/news/1084153": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "Էկոնոմիկայի նախարար Գևորգ Պապոյանը հայտարարեց, որ կառավարությունը ավելի 이상 է կենտրոնանում ռուսական սահմանափակումների հանման հարցի վրա, քանի որ դրանց հետևանքները հաջողությամբ լուծվել են։ Նա նշեց, որ աշխատային սցենարը այն է, որ սահմանափակումները չեն հանվելու, և Հայաստանը պատրաստվում է ամենավատ տարբերակին՝ շարունակելով շուկաները ընդլայնել Մերձավոր Արևելքի, Կենտրոնական Ասիայի և Եվրոպայի ուղղությամբ։ Պապոյանը ընդգծեց, որ Հայաստանի անկախությունը և ինքնիշխանությունը վաճառելի չեն, և եթե որոշ արտադրանքներ չվաճառվեն, ապա արտադրությունը կձևափոխվի, օրինակ՝ նշի այգիներ տանելու։ Նա հավաստիացրեց, որ պետությունը կաջակցի տնտեսվարողներին մրցունակ ապրանք արտադրելու համար։"
+    },
     "url": "https://news.am/hy/news/1084153",
     "lang": "hy",
     "source": "newsam",
     "title": "Մեր սցենարն այնպիսին է, որ չեն հանվելու ռուսական սահմանափակումները. Կհանվեն՝ ավելի լավ, դրանք այլևս կարևոր չեն. Պապոյան",
-    "image": "https://news.am/storage/media/26/12/29/7pRYhyP935B9ADCA.webp",
+    "image": "https://news.am/storage/media/26/12/29/WAnL5FZgF4nc7vIV.webp",
     "rubric": "economie",
     "date": "2026-12-29T10:00:00.000Z",
-    "checkedAt": "2026-12-29T10:37:38.971Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "d78561ccf504",
-    "lastCallAt": "2026-12-29T10:37:38.971Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/hy/news/1084154": {
     "attempts": 2,
@@ -5366,18 +5384,20 @@
     "lastCallAt": "2026-12-29T11:34:08.319Z"
   },
   "https://news.am/hy/news/1084188": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "ՌԴ փոխարտգործնախարար Միխայիլ Գալուզինը «Իզվեստիա»-ին հայտարարել է, որ ԵՄ-ի հետ Հայաստանի մերձեցումը կարող է լուրջ փոփոխություններ բերել հայ-ռուսական և ԵԱՏՄ երկրների հետ հարաբերություններում։ Նա նշել է, որ ԵՄ-ին անդամակցելը անհամատեղելի է ԵԱՏՄ անդամակցության հետ և Հայաստանը կզրկվի ԵԱՏՄ անդամակցությունից և Ռուսաստանի հետ երկկողմ հարաբերություններից ստացված արտոնություններից։ Գալուզինը հավելել է, որ ԵՄ-ը ավելի ու ավելի ռազմականացվող դաշինք է, որը դիրքորոշում է Ռուսաստանի դեմ։ Նա նշել է, որ ԵԱՏՄ-ի չորս անդամները հոկտեմբերին հրապարակել են զեկույց՝ գնահատելով ԵԱՏՄ պայմանագրի գործողության կասեցման տնտեսական հետևանքները Հայաստանի համար։ Գալուզինը հավելել է, որ ԵԱՏՄ-ի վերջին գագաթնաժողովում Բելառուսը, Ռուսաստանը, Ղազախստանը և Ղրղզստանը հայտարարություն ընդունեցին՝ նշելով, որ ի գիտություն են ընդունում 2027 թվականին ԵԱՏՄ-ին և ԵՄ-ին անդամակցելու հարցով հանրաքվե անցկացնելու հայկական կողմի մտադրությունը, ժամկետը՝ դեկտեմբերի 1-ը։"
+    },
     "url": "https://news.am/hy/news/1084188",
     "lang": "hy",
     "source": "newsam",
     "title": "ԵՄ-ի հետ Հայաստանի մերձեցումը կարող է լրջորեն փոխել Ռուսաստանի հետ հարաբերությունները․ ՌԴ ԱԳՆ",
     "image": "https://news.am/storage/media/26/12/11/xauKuW4u117zHcV0.webp",
-    "rubric": "politique",
+    "rubric": "economie",
     "date": "2026-12-29T09:46:43.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "163564f540be",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/hy/news/1084189": {
     "attempts": 0,
@@ -5408,8 +5428,10 @@
     "lastCallAt": "2026-12-29T10:37:38.971Z"
   },
   "https://news.am/hy/news/1084193": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "Միասնական սոցիալական ծառայությունը տեղեկացնում է, որ մեկնարկել է դեկտեմբեր ամսվա անապահովության նպաստների վճարումը։ Անկանխիկ գործարքներ կատարելիս քաղաքացիները կարող են ստանալ 20% հետվճար՝ ամսական մինչև 10,000 դրամի չափով։ Հետվճարը ինքնաշխատ եղանակով փոխանցվում է՝ Հայաստանի տարածքում գործող առևտրի և ծառայությունների մատուցման կետերում քարտային վճարումներ կատարելիս։"
+    },
     "url": "https://news.am/hy/news/1084193",
     "lang": "hy",
     "source": "newsam",
@@ -5417,9 +5439,9 @@
     "image": "https://news.am/storage/media/26/12/29/Kn0rFbQHVcb7TquB.webp",
     "rubric": "societe",
     "date": "2026-12-29T10:22:00.000Z",
-    "checkedAt": "2026-12-29T10:37:38.971Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "f4c8a7792669",
-    "lastCallAt": "2026-12-29T10:37:38.971Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/hy/news/1084197": {
     "attempts": 0,
@@ -5436,8 +5458,10 @@
     "lastCallAt": "2026-12-29T12:30:44.198Z"
   },
   "https://news.am/hy/news/1084203": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Դեկտեմբերի 29-ին ժամը 11:20-ի սահմաններում Երևան-Գյումրի ավտոճանապարհի Աշտարակ քաղաքի վարչական տարածքում բախվել են 5 տրանսպորտային միջոց։ Վթարի հետևանքով տուժածներ չկան։ Պատճառները և վարորդների ինքնությունը պարզվում են կազմվող փաստաթղթերի շրջանակներում։"
+    },
     "url": "https://news.am/hy/news/1084203",
     "lang": "hy",
     "source": "newsam",
@@ -5445,13 +5469,15 @@
     "image": "https://news.am/storage/media/26/12/29/BwKGsPF3aD4bI8Tq.webp",
     "rubric": "societe",
     "date": "2026-12-29T11:24:00.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "94c1905c5565",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/hy/news/1084204": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "Դեկտեմբերի 28-ին Կենտրոնական բանկում տեղի ունեցավ տարեմուտի ընդունելությունը՝ ամփոփելու տարվա ձեռքբերումները։ Միջոցառմանը ներկա էին նախագահ Վահագն Խաչատուրյանը, փոխվարչապետները և այլ պաշտոնյաներ։ ԿԲ նախագահ Մարտին Գալստյանն ասաց, որ մակրոտնտեսական կայունությունը դարձել է Հայաստանի միջազգային այցեքարտը, իսկ 2026 թվականին գնաճը թիրախից փոքր բարձր մակարդակում է ձևավորվել՝ վերջին երեք ամիսներում 4.3%։ ԿԲ-ն տոկոսադրույքը բարձրացրել է 6.5%-ից 7.25%-ի։ Ֆինանսական համակարգի ակտիվները գերազանցել են 17 տրիլիոն դրամ՝ աճելով 12%ով, իսկ ակտիվներ/ՀՆԱ հարաբերակցությունը՝ 140%-ը։ Գալստյանն ընդգծեց, որ համակարգը կարող է ֆինանսավորել ռազմավարական ծրագրեր։"
+    },
     "url": "https://news.am/hy/news/1084204",
     "lang": "hy",
     "source": "newsam",
@@ -5459,9 +5485,9 @@
     "image": "https://news.am/storage/media/26/12/29/zV1e4VxTQwto8gdS.webp",
     "rubric": "economie",
     "date": "2026-12-29T11:33:00.000Z",
-    "checkedAt": "2026-12-29T12:30:44.198Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "fb1399f115f4",
-    "lastCallAt": "2026-12-29T12:30:44.198Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/hy/news/1084206": {
     "attempts": 1,
@@ -5522,7 +5548,7 @@
     "lastCallAt": "2026-12-29T12:30:44.198Z"
   },
   "https://news.am/hy/news/1084213": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1084213",
     "lang": "hy",
@@ -5531,7 +5557,7 @@
     "image": "https://news.am/storage/media/26/12/29/OudvAOxjOEMIgTRN.webp",
     "rubric": "societe",
     "date": "2026-12-29T12:11:01.000Z",
-    "checkedAt": "2026-12-30T02:56:50.191Z"
+    "checkedAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/hy/news/1084214": {
     "attempts": 1,
@@ -5594,7 +5620,7 @@
     "lastCallAt": "2026-12-30T02:56:50.191Z"
   },
   "https://news.am/hy/news/1084220": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1084220",
     "lang": "hy",
@@ -5603,7 +5629,7 @@
     "image": "https://i.ytimg.com/vi/SQvt0f7Qke8/maxresdefault.jpg",
     "rubric": "economie",
     "date": "2026-12-29T12:35:47.000Z",
-    "checkedAt": "2026-12-30T02:56:50.191Z"
+    "checkedAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/hy/news/1084222": {
     "url": "https://news.am/hy/news/1084222",
@@ -6727,18 +6753,20 @@
     "lastCallAt": "2026-12-29T08:33:12.866Z"
   },
   "https://news.am/ru/news/1084153": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "Министр экономики Армении Геворк Папоян заявил, что интерес к снятию российских ограничений существенно снизился, так как страна успешно переориентировала экспорт на рынки Ближнего Востока, Центральной Азии и Европы. По его словам, правительство работает по сценарию, при котором российский рынок останется закрытым, и в январе обратится в Суд ЕАЭС за заключением, хотя не ожидает реального решения проблемы этим путем. Папоян подчеркнул, что независимость и суверенитет Армении не подлежат обмену на экспорт аграрной продукции, а при сохранении ограничений производителям будет оказана государственная поддержка для замены садов на более конкурентные культуры, такие как миндаль."
+    },
     "url": "https://news.am/ru/news/1084153",
     "lang": "ru",
     "source": "newsam",
     "title": "Министр экономики Армении: Мы исходим из того, что российские ограничения не снимут, а если снимут - тем лучше, но это уже не так важно",
-    "image": "https://news.am/storage/media/26/12/29/p5VASsjV99hrNKwa.webp",
+    "image": "https://news.am/storage/media/26/12/29/WAnL5FZgF4nc7vIV.webp",
     "rubric": "economie",
     "date": "2026-12-29T10:00:00.000Z",
-    "checkedAt": "2026-12-29T10:37:38.971Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "2aef3b0b9278",
-    "lastCallAt": "2026-12-29T10:37:38.971Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/ru/news/1084154": {
     "attempts": 1,
@@ -6935,8 +6963,10 @@
     "lastCallAt": "2026-12-29T11:34:08.319Z"
   },
   "https://news.am/ru/news/1084187": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "Замглавы МИД России Михаил Галузин заявил «Известиям», что Россия была, есть и будет ключевым гарантом энергетической безопасности Армении. Он подчеркнул, что Москва ответственно исполняет международные обязательства в этой сфере, в отличие от некоторых партнеров. Галузин напомнил, что за 10 лет членства в ЕАЭС ВВП Армении вырос примерно в три раза, а Россия остается главным рынком сбыта: за 10 месяцев 2026 года товарооборот составил около 3,7 млрд долларов."
+    },
     "url": "https://news.am/ru/news/1084187",
     "lang": "ru",
     "source": "newsam",
@@ -6944,23 +6974,25 @@
     "image": "https://news.am/storage/media/26/12/11/1yQ9WG1SVbBCluWl.webp",
     "rubric": "economie",
     "date": "2026-12-29T09:42:55.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "bad644560d17",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/ru/news/1084188": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "Замглавы МИД России Михаил Галузин заявил «Известиям», что сближение Армении с ЕС может серьезно изменить отношения с Россией и странами ЕАЭС. Он подчеркнул несовместимость членства в ЕС и ЕАЭС, назвав Евросоюз милитаризирующимся блоком, ставящим целью стратегическое поражение России. Галузин предупредил, что вступление в ЕС лишит Армению льгот и преференций в рамках ЕАЭС и двусторонних связей. По его словам, четыре других члена ЕАЭС в октябре опубликовали доклад об экономических последствиях возможного приостановления действия договора в отношении Армении."
+    },
     "url": "https://news.am/ru/news/1084188",
     "lang": "ru",
     "source": "newsam",
     "title": "МИД: Сближение Армении с ЕС может серьезно изменить отношения с Россией",
     "image": "https://news.am/storage/media/26/12/11/xauKuW4u117zHcV0.webp",
-    "rubric": "politique",
+    "rubric": "economie",
     "date": "2026-12-29T09:46:43.000Z",
-    "checkedAt": "2026-12-29T11:34:08.319Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "af87cde17425",
-    "lastCallAt": "2026-12-29T11:34:08.319Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/ru/news/1084189": {
     "attempts": 0,
@@ -7009,8 +7041,10 @@
     "lastCallAt": "2026-12-29T11:34:08.319Z"
   },
   "https://news.am/ru/news/1084203": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "29 декабря в Арагацотнской области на трассе Ереван — Гюмри в районе города Аштарак произошло цепное ДТП. По данным Shamshyan.com, столкновение пяти автомобилей произошло примерно в 11:20. По предварительной информации, пострадавших нет."
+    },
     "url": "https://news.am/ru/news/1084203",
     "lang": "ru",
     "source": "newsam",
@@ -7018,13 +7052,15 @@
     "image": "https://news.am/storage/media/26/12/29/BwKGsPF3aD4bI8Tq.webp",
     "rubric": "societe",
     "date": "2026-12-29T11:24:00.000Z",
-    "checkedAt": "2026-12-29T12:30:44.198Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "aeacfef91632",
-    "lastCallAt": "2026-12-29T12:30:44.198Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/ru/news/1084204": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "В Центральном банке Армении прошел традиционный предновогодний прием с участием президента Ваагна Хачатуряна, вице-премьеров и парламентариев. Председатель ЦБ Мартин Галстян сообщил, что в 2024 году инфляция составила 4,3%, а ключевая ставка была повышена с 6,5% до 7,25%. Активы финансовой системы выросли на 12% и превысили 17 трлн драмов, а их отношение к ВВП достигло 140%. Президент подчеркнул важность сохранения независимости регулятора."
+    },
     "url": "https://news.am/ru/news/1084204",
     "lang": "ru",
     "source": "newsam",
@@ -7032,9 +7068,9 @@
     "image": "https://news.am/storage/media/26/12/29/zV1e4VxTQwto8gdS.webp",
     "rubric": "economie",
     "date": "2026-12-29T11:33:00.000Z",
-    "checkedAt": "2026-12-29T12:30:44.198Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "62b4cd9f5f18",
-    "lastCallAt": "2026-12-29T12:30:44.198Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/ru/news/1084206": {
     "attempts": 1,
@@ -7101,7 +7137,7 @@
     "lastCallAt": "2026-12-29T12:30:44.198Z"
   },
   "https://news.am/ru/news/1084213": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/ru/news/1084213",
     "lang": "ru",
@@ -7110,7 +7146,7 @@
     "image": "https://news.am/storage/media/26/12/29/OudvAOxjOEMIgTRN.webp",
     "rubric": "societe",
     "date": "2026-12-29T12:11:01.000Z",
-    "checkedAt": "2026-12-30T02:56:50.191Z"
+    "checkedAt": "2026-12-30T03:31:00.267Z"
   },
   "https://news.am/ru/news/1084214": {
     "attempts": 1,
@@ -7992,7 +8028,7 @@
     "lastCallAt": "2026-12-29T11:34:08.319Z"
   },
   "https://ru.armradio.am/2026/12/29/%d0%b0%d1%80%d0%bc%d1%8f%d0%bd%d1%81%d0%ba%d0%b8%d0%b9-%d1%81%d0%bf%d0%be%d1%80%d1%82-%d0%b2-2026-%d0%b3%d0%be%d0%b4%d1%83-%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d1%81%d0%be%d0%b1%d1%8b/": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://ru.armradio.am/2026/12/29/%d0%b0%d1%80%d0%bc%d1%8f%d0%bd%d1%81%d0%ba%d0%b8%d0%b9-%d1%81%d0%bf%d0%be%d1%80%d1%82-%d0%b2-2026-%d0%b3%d0%be%d0%b4%d1%83-%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d1%81%d0%be%d0%b1%d1%8b/",
     "lang": "ru",
@@ -8001,9 +8037,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/xRnxflQ2BILqjYioei9ZiFACNmbunSScWGM9X8Cn-768x442.jpg",
     "rubric": "sports",
     "date": "2026-12-29T11:33:00.000Z",
-    "checkedAt": "2026-12-29T12:30:44.198Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "af48168cc2b5",
-    "lastCallAt": "2026-12-29T12:30:44.198Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://ru.armradio.am/2026/12/29/%d0%bc%d0%b8%d1%80%d0%b7%d0%be%d1%8f%d0%bd-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b8-%d0%b0%d0%b7%d0%b5%d1%80%d0%b1%d0%b0%d0%b9%d0%b4%d0%b6%d0%b0%d0%bd-%d0%bf%d1%80%d0%be%d0%b4%d0%be%d0%bb/": {
     "attempts": 1,
@@ -8038,8 +8074,10 @@
     "lastCallAt": "2026-12-30T02:31:19.698Z"
   },
   "https://ru.armradio.am/2026/12/29/%d0%bf%d0%b0%d1%81%d1%81%d0%b0%d0%b6%d0%b8%d1%80%d1%8b-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d1%81%d0%ba%d0%be%d0%b3%d0%be-%d0%bc%d0%b5%d1%82%d1%80%d0%be-%d1%81%d0%bc%d0%be%d0%b3%d1%83%d1%82-%d1%83/": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "ru": "К февралю 2027 года на всех 10 станциях Ереванского метрополитена имени Карена Демирчяна установят электронные табло с информацией о времени прибытия поездов. На пяти станциях экраны уже работают, сообщает ТГ‑канал мэра Тиграна Авиняна. В марте 2027 года планируется объявить три конкурса на строительство станции «Ачапняк», также готовится станция «Сурмалу». Власти закупят 12 новых четырёхвагонных поездов и обновят сигнализацию и депо."
+    },
     "url": "https://ru.armradio.am/2026/12/29/%d0%bf%d0%b0%d1%81%d1%81%d0%b0%d0%b6%d0%b8%d1%80%d1%8b-%d0%b5%d1%80%d0%b5%d0%b2%d0%b0%d0%bd%d1%81%d0%ba%d0%be%d0%b3%d0%be-%d0%bc%d0%b5%d1%82%d1%80%d0%be-%d1%81%d0%bc%d0%be%d0%b3%d1%83%d1%82-%d1%83/",
     "lang": "ru",
     "source": "armradio",
@@ -8047,9 +8085,9 @@
     "image": "https://ru.armradio.am/wp-content/uploads/2026/12/2mrvv8e8kwhy0uy9fcx3p18iprp8erx6.webp",
     "rubric": "societe",
     "date": "2026-12-29T10:16:24.000Z",
-    "checkedAt": "2026-12-29T10:37:38.971Z",
+    "checkedAt": "2026-12-30T03:31:00.267Z",
     "hash": "5c64eabac066",
-    "lastCallAt": "2026-12-29T10:37:38.971Z"
+    "lastCallAt": "2026-12-30T03:31:00.267Z"
   },
   "https://ru.armradio.am/2026/12/29/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%b0%d1%80%d0%bc%d0%b5%d0%bd%d0%b8%d0%b8-%d0%b2%d1%8b%d1%80%d0%b0%d0%b7%d0%b8%d0%bb-%d1%81%d0%be%d0%b1/": {
     "attempts": 1,
