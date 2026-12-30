@@ -3165,30 +3165,6 @@
     "hash": "a416402a4b38",
     "lastCallAt": "2026-12-06T14:31:07.219Z"
   },
-  "https://hy.armradio.am/archives/773628": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://hy.armradio.am/archives/773628",
-    "lang": "hy",
-    "source": "armradio",
-    "title": "Իսպանիայի ընտրություններում հաղթել են պահպանողականներն ու ծայրահեղ աջերը",
-    "image": "https://hy.armradio.am/wp-content/uploads/2026/11/IMG_6321-768x432.jpeg",
-    "rubric": "monde",
-    "date": "2026-11-30T03:46:06.000Z",
-    "checkedAt": "2026-11-30T04:30:43.350Z"
-  },
-  "https://hy.armradio.am/archives/773631": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://hy.armradio.am/archives/773631",
-    "lang": "hy",
-    "source": "armradio",
-    "title": "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
-    "image": "https://hy.armradio.am/wp-content/uploads/2026/11/IMG_6323-768x512.jpeg",
-    "rubric": "societe",
-    "date": "2026-11-30T04:09:14.000Z",
-    "checkedAt": "2026-11-30T04:30:43.350Z"
-  },
   "https://hy.armradio.am/archives/773648": {
     "attempts": 1,
     "resumes": {},
@@ -3784,22 +3760,6 @@
     "hash": "2221803bba73",
     "lastCallAt": "2026-12-01T01:30:11.712Z"
   },
-  "https://news.am/en/news/1077917": {
-    "attempts": 1,
-    "resumes": {
-      "en": "An American car dealer sold part of his 40-year classic muscle car collection to dealer John Clay Wolfe. Wolfe purchased a 1985 Chevrolet Camaro IROC-Z with 200 miles for $45,000 and a Chevrolet Corvette C3 with a faulty transmission for $7,000, but declined other vehicles due to high prices or repair costs. The acquired cars will be auctioned at Manheim Dallas on December 23, with approximately 100 vehicles offered without reserve prices. Participation requires a dealer license."
-    },
-    "url": "https://news.am/en/news/1077917",
-    "lang": "en",
-    "source": "newsam",
-    "title": "Automotive time capsule: US man selling 40-year collection",
-    "image": "https://news.am/storage/media/26/11/29/AMnPwYuUBBKhr3zV.webp",
-    "rubric": "economie",
-    "date": "2026-11-30T04:05:00.000Z",
-    "checkedAt": "2026-12-06T02:32:42.029Z",
-    "hash": "7b40cd47cf48",
-    "lastCallAt": "2026-12-06T02:32:42.029Z"
-  },
   "https://news.am/en/news/1078028": {
     "attempts": 1,
     "resumes": {
@@ -3965,38 +3925,6 @@
     "hash": "69651dd832b1",
     "lastCallAt": "2026-12-01T02:30:34.291Z"
   },
-  "https://news.am/hy/news/1077917": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Ամերիկացի ավտոդիլերը մոտ 40 տարի հավաքել է դասական մասլքարեր, այդ թվում Chevrolet Camaro, Pontiac Trans Am, Buick Grand National և 2000 թվականի Ford SVT Lightning։ Դիլեր Ջոն Քլեյ Վուլֆը ուսումնասիրել է հավաքածուն և համաձայնվել է մի քանի մեքենա գնելու, այդ թվում 1985 թվականի Chevrolet Camaro IROC-Z-ն 45 հազար դոլարով և սպիտակ Chevrolet Corvette C3-ն 7 հազար դոլարով։ Ոչ բոլոր ավտոմեքենաների շուրջ է հաջողվել համաձայնության գալ՝ որոշ դեպքերում բարձր գնի կամ թանկ վերանորոգման պատճառով։ Գնված մեքենաները վաճառքի կհանվեն դեկտեմբերի 23-ին Manheim Dallas հարթակում՝ մոտ 100 ավտոմեքենա առանց նվազագույն գնի, մասնակցելու համար անհրաժեշտ է դիլերական լիցենզիա։"
-    },
-    "url": "https://news.am/hy/news/1077917",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Ավտոմոբիլային ժամանակի պատիճ․ ամերիկացին վաճառում է 40 տարի հավաքած իր հավաքածուն",
-    "image": "https://news.am/storage/media/26/11/29/AMnPwYuUBBKhr3zV.webp",
-    "rubric": "economie",
-    "date": "2026-11-30T04:05:00.000Z",
-    "checkedAt": "2026-11-30T04:30:43.350Z",
-    "hash": "2587680e7b30",
-    "lastCallAt": "2026-11-30T04:30:43.350Z"
-  },
-  "https://news.am/hy/news/1077998": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Իսպանիայի աջակողմյան Ժողովրդական կուսակցությունը երկուշաբթի գիշերը հայտարարել է խորհրդարանական ընտրություններում իր հաղթանակի մասին։ Նախնական տվյալներով՝ կուսակցությունը ստացել է 134 մանդատ, դաշնակից «Ձայն» կուսակցությունը՝ 50, իսկ «Նավառայի ժողովրդի միությունը»՝ երկու։ Խորհրդարանում մեծամասնություն ստանալու համար անհրաժեշտ է 176 մանդատ։ Սոցիալիստները, որոնց առաջնորդը վարչապետ Պեդրո Սանչեսն է, ունեն 117 մանդատ։ Իսպանական լրատվամիջոցները նույնպես հաստատում են աջերի հաղթանակը։"
-    },
-    "url": "https://news.am/hy/news/1077998",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Իսպանիայի աջակողմյան Ժողովրդական կուսակցությունը հայտարարել է խորհրդարանական ընտրություններում իր հաղթանակի մասին",
-    "image": "https://news.am/storage/media/26/11/30/R6eSFyDm8yz8ufWB.webp",
-    "rubric": "politique",
-    "date": "2026-11-30T04:20:00.000Z",
-    "checkedAt": "2026-11-30T04:30:43.350Z",
-    "hash": "18c895fca1e9",
-    "lastCallAt": "2026-11-30T04:30:43.350Z"
-  },
   "https://news.am/hy/news/1077999": {
     "attempts": 1,
     "resumes": {
@@ -4055,22 +3983,6 @@
     "hash": "2de046613f27",
     "lastCallAt": "2026-11-30T06:29:38.832Z"
   },
-  "https://news.am/hy/news/1078005": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Վարչապետ Նիկոլ Փաշինյանը մասնակցել է Հանրային հեռուստաընկերության հիմնադրման և հայկական հեռուստատեսության 70-ամյակի տոնական միջոցառմանը։ Նա ելույթ է ունեցել, շնորհավորել բոլորին և հիշել ուսանողական տարիներին կապված իր անձնական պատմությունները ընկերության հետ, շնորհակալություն հայտնելով նախկին գործընկերներին և հնաբնակներին, ինչպիսիք են Նարա Շլեպչյանը, Վարուժան Օլքինյանը և Ռուբեն Մաթևոսյանը։ Փաշինյանը ընդգծել է, որ հանրային հեռուստաընկերությունը պետք է դառնա քաղաքական և մշակութային մտածողության նոր ձևերի ձևավորման հարթակ։ Արարողությանը հետևել է համերգ-եթեր, ապա վարչապետը մասնակցել է նոր 8-րդ մասնաշենքի բացմանը, որն ունի 1000 քմ² մակերեսով տաղավար և հագեցած է ժամանակակից տեխնիկայով, նախագիծը իրականացվել է Չինաստանի աջակցությամբ 2023 թվականի երկկողմ համագործակցության շրջանակներում։"
-    },
-    "url": "https://news.am/hy/news/1078005",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Փաշինյանը մասնակցել է Հանրային հեռուստաընկերության նոր մասնաշենքի բացմանը և ելույթ ունեցել",
-    "image": "https://news.am/storage/media/26/11/30/7bw88qTbUqHsPZ8N.webp",
-    "rubric": "culture",
-    "date": "2026-11-30T04:10:00.000Z",
-    "checkedAt": "2026-11-30T05:30:10.285Z",
-    "hash": "579c2386b30b",
-    "lastCallAt": "2026-11-30T05:30:10.285Z"
-  },
   "https://news.am/hy/news/1078006": {
     "attempts": 1,
     "resumes": {
@@ -4086,20 +3998,6 @@
     "checkedAt": "2026-11-30T06:29:38.832Z",
     "hash": "5d3633ea830a",
     "lastCallAt": "2026-11-30T06:29:38.832Z"
-  },
-  "https://news.am/hy/news/1078007": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://news.am/hy/news/1078007",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "«Nissan»-ը Հնաբերդի խաչմերուկում բախվել է հողաթմբերին ու քարերին և կողաշրջված հայտնվել դաշտում. կան վիրավորներ",
-    "image": "https://news.am/storage/media/26/11/30/5m5rwW07QunfLDOX.webp",
-    "rubric": "societe",
-    "date": "2026-11-30T04:17:00.000Z",
-    "checkedAt": "2026-11-30T05:30:10.285Z",
-    "hash": "92a6451724f1",
-    "lastCallAt": "2026-11-30T05:30:10.285Z"
   },
   "https://news.am/hy/news/1078008": {
     "attempts": 1,
@@ -5183,38 +5081,6 @@
     "date": "2026-11-30T21:04:48.000Z",
     "checkedAt": "2026-11-30T21:30:29.992Z",
     "hash": "68c117283613"
-  },
-  "https://news.am/ru/news/1077917": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Американский автодилер, собиравший классические масккары около 40 лет, решил распродать коллекцию. Дилер Джон Клей Вулф осмотрел автомобили и договорился о покупке нескольких, включая Chevrolet Camaro IROC-Z 1985 года с пробегом 320 км за 45 тысяч долларов и Chevrolet Corvette C3 за 7 тысяч долларов. От части машин Вулф отказался из-за высокой цены или необходимости дорогого ремонта. Приобретенные автомобили выставят на аукцион без минимальной цены 23 декабря на площадке Manheim Dallas, где планируется предложить около 100 лотов для покупателей с дилерской лицензией."
-    },
-    "url": "https://news.am/ru/news/1077917",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Автомобильная капсула времени: американец распродаёт коллекцию, которую собирал 40 лет",
-    "image": "https://news.am/storage/media/26/11/29/AMnPwYuUBBKhr3zV.webp",
-    "rubric": "economie",
-    "date": "2026-11-30T04:05:00.000Z",
-    "checkedAt": "2026-11-30T04:30:43.350Z",
-    "hash": "6391befab08d",
-    "lastCallAt": "2026-11-30T04:30:43.350Z"
-  },
-  "https://news.am/ru/news/1077998": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Оппозиционная правая Народная партия Испании во главе с Альберто Нуньес Фейхоо объявила о победе на парламентских выборах в ночь на понедельник. После подсчета 70% бюллетеней партия получает 134 мандата в нижней палате, а вместе с союзниками — 186, что все еще меньше необходимых 176 для абсолютного большинства. У правящей социалистической партии премьера Педро Санчеса — 117 мест. Крупнейшие испанские СМИ, включая «Эль Паис» и RTVE, также заявляют о победе правых."
-    },
-    "url": "https://news.am/ru/news/1077998",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Испанская правая Народная партия заявила о победе на парламентских выборах",
-    "image": "https://news.am/storage/media/26/11/30/R6eSFyDm8yz8ufWB.webp",
-    "rubric": "politique",
-    "date": "2026-11-30T04:20:00.000Z",
-    "checkedAt": "2026-11-30T04:30:43.350Z",
-    "hash": "7ed17028b514",
-    "lastCallAt": "2026-11-30T04:30:43.350Z"
   },
   "https://news.am/ru/news/1077999": {
     "attempts": 1,
