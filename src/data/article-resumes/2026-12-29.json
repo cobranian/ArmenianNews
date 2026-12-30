@@ -16,7 +16,7 @@
     "lastCallAt": "2026-12-30T04:31:39.395Z"
   },
   "https://armenianweekly.com/2026/12/29/defense-is-the-shared-responsibility-of-the-entire-nation-not-just-the-military/": {
-    "attempts": 8,
+    "attempts": 9,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/29/defense-is-the-shared-responsibility-of-the-entire-nation-not-just-the-military/",
     "lang": "en",
@@ -25,10 +25,10 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2026/12/armenia-defense-feature-768x512.jpg",
     "rubric": "opinion",
     "date": "2026-12-29T16:34:38.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z"
+    "checkedAt": "2026-12-30T05:30:50.399Z"
   },
   "https://armenianweekly.com/2026/12/29/letter-to-the-editor-2/": {
-    "attempts": 5,
+    "attempts": 6,
     "resumes": {},
     "url": "https://armenianweekly.com/2026/12/29/letter-to-the-editor-2/",
     "lang": "en",
@@ -37,7 +37,7 @@
     "image": "https://armenianweekly.com/wp-content/uploads/2025/12/Letter-to-the-Editor_imresizer-768x512.jpg",
     "rubric": "opinion",
     "date": "2026-12-29T14:59:52.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z"
+    "checkedAt": "2026-12-30T05:30:50.399Z"
   },
   "https://armenianweekly.com/2026/12/29/some-reflections-on-armenian-journalism/": {
     "attempts": 1,
@@ -1271,8 +1271,10 @@
     "geminiAt": "2026-12-29T04:51:52.895Z"
   },
   "https://armenpress.am/hy/article/1269502": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Դեկտեմբերի 28-ին Նյու Յորքի NYMEX բորսայի առևտրային նստաշրջանի արդյունքում ոսկու գինը նվազել է 1.66%-ով, կազմելով 3588.20 դոլար տրոյական ունցիայի համար: Արծաթի գինը նվազել է 2.10%-ով՝ 41.55 դոլար, իսկ պլատինի գինը աճել է 1.79%-ով՝ 1402.20 դոլար: Չափման միավորը 1 տրոյական ունցիա (31.1 գրամ) է:"
+    },
     "url": "https://armenpress.am/hy/article/1269502",
     "lang": "hy",
     "source": "armenpress",
@@ -1280,13 +1282,15 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/0aCdChMipmcZICPIwR8KiPGi7XMaPE8PJUnPT72c.webp",
     "rubric": "economie",
     "date": "2026-12-29T04:50:15.000Z",
-    "checkedAt": "2026-12-29T05:31:12.476Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "556e95b0f09f",
-    "lastCallAt": "2026-12-29T05:31:12.476Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://armenpress.am/hy/article/1269503": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "ԱՄՆ ֆոնդային բորսան 28 դեկտեմբերի առևտրային նստաշրջանի արդյունքում նվազեց: Dow Jones ինդեքսը նվազեց 0.11%-ով, կազմելով 50481.92 կետ, S&P 500-ը նվազեց 0.16%-ով՝ 7418.97 կետ, իսկ Nasdaq ինդեքսը նվազեց 0.38%-ով՝ 25090.63 կետ:"
+    },
     "url": "https://armenpress.am/hy/article/1269503",
     "lang": "hy",
     "source": "armenpress",
@@ -1294,9 +1298,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/bewEYkJInIOnLdViKEgXK62dJ5f6h47z5PNRbi6f.webp",
     "rubric": "economie",
     "date": "2026-12-29T04:52:14.000Z",
-    "checkedAt": "2026-12-29T05:31:12.476Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "194a956610a1",
-    "lastCallAt": "2026-12-29T05:31:12.476Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://armenpress.am/hy/article/1269504": {
     "attempts": 2,
@@ -1364,8 +1368,10 @@
     "lastCallAt": "2026-12-29T06:31:24.197Z"
   },
   "https://armenpress.am/hy/article/1269509": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "2026 թվականի արագ շախմատի աշխարհի առաջնությունները ավարտվեցին Ստամբուլում։ Տղամարդկանց մրցաշարում Հնդկաստանի Պրանավ Վենկատեշը հաղթեց 10 միավորով, Լևոն Արոնյանը (ԱՄՆ) վաստակեց 9.5 միավոր և 6-րդ հորիզոնականը զբաղեցրեց։ Հայաստանի Արամ Հակոբյանը և Մանուէլ Պետրոսյանը ստացան 8 միավոր, զբաղեցնելով 31-րդ և 39-րդ հորիզոնականները։ Կանանց մրցաշարում Չինաստանի Լեյ Թինցզենը հաղթեց 9 միավորով, Էլինա Դանիելյանը 28-րդ, Մարիամ Մկրտչյանը 29-րդ, Լիլիթ Մկրտչյանը՝ 5.5 միավորով։ Դեկտեմբերի 29-ին կսկսվեն կայծակնային առաջնությունները։"
+    },
     "url": "https://armenpress.am/hy/article/1269509",
     "lang": "hy",
     "source": "armenpress",
@@ -1373,9 +1379,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/jAHjYkb9PTRzFTgqXkNXIHYNncyYVfakatvDYHLd.webp",
     "rubric": "sports",
     "date": "2026-12-29T05:28:00.000Z",
-    "checkedAt": "2026-12-29T06:31:24.197Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "c46a496712dd",
-    "lastCallAt": "2026-12-29T06:31:24.197Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://armenpress.am/hy/article/1269510": {
     "attempts": 0,
@@ -1392,8 +1398,10 @@
     "lastCallAt": "2026-12-29T06:31:24.197Z"
   },
   "https://armenpress.am/hy/article/1269511": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Հայկական մարզաշխարհի ներկայացուցիչները տոնում են լեգենդար ըմբիշ, Օլիմպիական, աշխարհի և Եվրոպայի չեմպիոն Լևոն Ջուլֆալակյանի մահվան կապակցությամբ։ Դեկտեմբերի 28-ին կյանքից հեռացել է 1988 թվականի Սեուլի Օլիմպիական խաղերի, 1986 թվականի աշխարհի և Եվրոպայի չեմպիոնը։ Ջուլֆալակյանը 1999 թվականից մարզչական գործունեություն է ծավալել և 2016 թվականին՝ Արթուր Ալեքսանյանի, 2012 թվականին՝ Արսեն Ջուլֆալակյանի (արտածաթ) և ուրիշների Օլիմպիական մեդալների ձեռք բերումով գլխավորել է հավաքականը։ 2024 թվականին նրա անունը ընդգրկվել է Ըմբշամարտի համաշխարհային ֆեդերացիայի փառքի սրահ։ Հայաստանի ԱԹՖ նախագահ Ռոբերտ Էմմիյանը, նախկին ՆԱՕԿ նախագահ Գագիկ Ծառուկյանը և ՆԱՕԿ գլխավոր քարտուղար Հրաչյա Ռոստոմյանը հղել են ցավակցական ուղերձներ, գնահատելով նրա անչափելի ներդրումը հայկական ու համաշխարհային սպորտի։"
+    },
     "url": "https://armenpress.am/hy/article/1269511",
     "lang": "hy",
     "source": "armenpress",
@@ -1401,9 +1409,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/UTuS6tTpP0mmyd1wVOxWsUKGO3De4jPVv7Xsw1tC.webp",
     "rubric": "sports",
     "date": "2026-12-29T05:54:00.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "17255df3dcfd",
-    "lastCallAt": "2026-12-30T04:31:39.395Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://armenpress.am/hy/article/1269512": {
     "attempts": 2,
@@ -2353,8 +2361,10 @@
     "lastCallAt": "2026-12-29T04:51:52.895Z"
   },
   "https://armenpress.am/ru/article/1269502": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "ru": "По итогам торгов 28 декабря на Нью-Йоркской бирже NYMEX фьючерсная цена на золото снизилась на 1,66% до 3588,20 долларов за тройскую унцию. Цена серебра упала на 2,10% и составила 41,55 долларов, а платина подорожала на 1,79% до 1402,20 долларов. Данные приводит агентство «Арменпресс». Единица измерения — тройская унция (31,1 грамма)."
+    },
     "url": "https://armenpress.am/ru/article/1269502",
     "lang": "ru",
     "source": "armenpress",
@@ -2362,9 +2372,9 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/29/0aCdChMipmcZICPIwR8KiPGi7XMaPE8PJUnPT72c.webp",
     "rubric": "economie",
     "date": "2026-12-29T04:50:00.000Z",
-    "checkedAt": "2026-12-29T05:31:12.476Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "a0688845079f",
-    "lastCallAt": "2026-12-29T05:31:12.476Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://armenpress.am/ru/article/1269503": {
     "attempts": 1,
@@ -3299,8 +3309,10 @@
     "lastCallAt": "2026-12-29T17:32:43.931Z"
   },
   "https://civilnet.am/hy/news/1016285": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ադրբեջանում պահվող հայ գերիներ Գարիկ Մարտիրոսյանին և Մելիքսեթ Փաշայանին դեկտեմբերի 28-ին տեսակցել են իրենց հարազատները։ Այցը տեղի է ունեցել Հայաստանի և Ադրբեջանի միջև քաղաքական ամենաբարձր մակարդակում ձեռք բերված պայմանավորվածության համաձայն՝ Ադրբեջանի մարդու իրավունքների հանձնակատար Սաբինա Ալիևայի մասնակցությամբ։ Ընտանիքների անդամները, Հայաստանի կողմի ներկայացուցիչների ուղեկցությամբ, հնարավորություն են ունեցել հանդիպելու գերիներին և նրանց փոխանցելու ծանրոցներ, նամակներ ու լուսանկարներ։ Անվտանգության խորհրդի գրասենյակը այցը գնահատել է որպես ընտանեկան կապերի պահպանմանն ու երկկողմ փոխվստահության ամրապնդմանն ուղղված կարևոր մարդասիրական քայլ։"
+    },
     "url": "https://civilnet.am/hy/news/1016285",
     "lang": "hy",
     "source": "civilnet",
@@ -3308,9 +3320,9 @@
     "image": "https://civilnet.am/storage/media/26/12/29/cKHKh6ggeHuPK3HM.webp",
     "rubric": "societe",
     "date": "2026-12-29T05:52:09.000Z",
-    "checkedAt": "2026-12-29T06:31:24.197Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "aaeca808905a",
-    "lastCallAt": "2026-12-29T06:31:24.197Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://civilnet.am/hy/news/1016290": {
     "attempts": 2,
@@ -3330,7 +3342,7 @@
     "geminiAt": "2026-12-29T07:31:56.434Z"
   },
   "https://civilnet.am/hy/news/1016293": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://civilnet.am/hy/news/1016293",
     "lang": "hy",
@@ -3339,13 +3351,15 @@
     "image": "https://civilnet.am/storage/media/26/12/29/mq67SUuQwfpGE4hY.webp",
     "rubric": "politique",
     "date": "2026-12-29T07:53:07.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "24cb5685529e",
-    "lastCallAt": "2026-12-30T04:31:39.395Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://civilnet.am/hy/news/1016295": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Արցախի նախկին նախագահ և նախկին մարդու իրավունքների պաշտպան Արտակ Բեգլարյանը դատարան է դիմել ՔՊ անդամ Արմեն Խաչատրյանի դեմ՝ պահանջելով 5 մլն դրամ ոչ նյութական վնասի հատուցում։ Բեգլարյանը մեղադրում է Խաչատրյանը դեկտեմբերի 1-ին և 4-ին ֆեյսբուքյան գրառումներով վիրավորելու և զրպարտելու, ինչպես նաև անհիմն կերպով KGB-ի գործակալական ցանցին պատկանելություն վերագրելու։ Բեգլարյանը պահանջում է ճանաչել խտրականությունը հաշմանդամության և արցախյան ծագման հիմքով, պարտավորեցնել Խաչատրյանը ներողություն խնդրել, հերքել զրպարտությունը և հեռացնել գրառումները։ Խաչատրյանի առաջին գրառումը կապված էր Արցախում ծնված անձանց անձնագրերի հետ կապված արշավի հետ, ավելի ուշ նա գրառումը հեռացրել և հումոր է արել ասել։ Դեկտեմբերի 3-ին մարդու իրավունքների պաշտպան Անահիտ Մանասյանը դատապարտել էր թիրախավորումը, իսկ ՔՊ վերահսկող հանձնաժողովը կարգապահական վարույթ է հարուցել։ Բեգլարյանը նաև դատարան է դիմել Թաթուլ Ասիլյանի դեմ՝ 3 մլն դրամի հատուցում պահանջելով։"
+    },
     "url": "https://civilnet.am/hy/news/1016295",
     "lang": "hy",
     "source": "civilnet",
@@ -3353,9 +3367,9 @@
     "image": "https://civilnet.am/storage/media/26/12/29/RGIiF3k9wt7RvHd6.webp",
     "rubric": "politique",
     "date": "2026-12-29T08:30:06.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "9695fa76bb88",
-    "lastCallAt": "2026-12-30T04:31:39.395Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://civilnet.am/hy/news/1016297": {
     "attempts": 1,
@@ -3564,18 +3578,20 @@
     "lastCallAt": "2026-12-29T05:31:12.476Z"
   },
   "https://hy.armradio.am/archives/780006": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Սլովակիայի վարչապետ Ռոբերտ Ֆիցոն Կրեմլում Ռուսաստանի նախագահ Վլադիմիր Պուտինի հետ հանդիպումից հետո կոչ է արել ԵՄ-ին հնարավորինս շուտ սկսել բանակցություններ Ռուսաստանի հետ Ուկրաինայի պատերազմի կարգավորման համար։ Նա առաջարկել է, որ բանակցություններին մասնակցեն Գերմանիան, Իտալիան, Լեհաստանը, Ֆրանսիան և Մեծ Բրիտանիան, ինչպես նաև ԵՀ և ԵԽ ներկայացուցիչները։ Ֆիցոնն ասել է, որ Պուտինը տվել է համաձայնություն նման երկխոսությանը, իսկ Մոսկվա այցից առաջ տեղեկացրել է ԵՀ նախագահ Ուրսուլա ֆոն դեր Լեյենին և ԵԽ նախագահ Անտոնիո Կոստային։"
+    },
     "url": "https://hy.armradio.am/archives/780006",
     "lang": "hy",
     "source": "armradio",
     "title": "Ֆիցոն կոչ է արել ԵՄ-ին հնարավորինս շուտ բանակցություններ սկսել Ռուսաստանի հետ",
-    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/c950004a-d82c-4a8d-ada3-e7c8e44ee214-768x576.jpg",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6843-768x432.jpeg",
     "rubric": "monde",
     "date": "2026-12-29T04:57:55.000Z",
-    "checkedAt": "2026-12-29T06:31:24.197Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "cb9747f397ea",
-    "lastCallAt": "2026-12-29T06:31:24.197Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://hy.armradio.am/archives/780012": {
     "attempts": 2,
@@ -4187,7 +4203,7 @@
     "lastCallAt": "2026-12-29T20:32:26.884Z"
   },
   "https://med.news.am/hy/news/43491": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43491",
     "lang": "hy",
@@ -4196,9 +4212,9 @@
     "image": "https://med.news.am/static/news/b/2025/09/39567.jpg",
     "rubric": "societe",
     "date": "2026-12-29T07:00:00.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "71c83ab7965d",
-    "lastCallAt": "2026-12-30T04:31:39.395Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://med.news.am/hy/news/43492": {
     "attempts": 3,
@@ -4373,18 +4389,20 @@
     "lastCallAt": "2026-12-30T02:31:19.698Z"
   },
   "https://news.am/en/news/1084109": {
-    "attempts": 0,
-    "resumes": {},
+    "attempts": 1,
+    "resumes": {
+      "en": "Armenia spent over 1 billion drams renovating the Margara border checkpoint in 2024, but its future is now uncertain as authorities discuss relocating it. The State Revenue Committee says the existing bridge allows freight traffic in only one direction, potentially insufficient for active cargo transport if the Armenian-Turkish border reopens. A feasibility study by the European Bank for Reconstruction and Development is assessing infrastructure needs for Margara, Akhurik, and Yeraskh checkpoints. Minister Davit Khudatyan stated the checkpoint is fully ready, yet talks on building a second bridge with Turkey are ongoing, and road studies from Vardanashen to Margara will begin in 2027. Questions remain about the effectiveness of the 2024 investment given the new infrastructure discussions."
+    },
     "url": "https://news.am/en/news/1084109",
     "lang": "en",
     "source": "newsam",
     "title": "Newspaper: Armenia authorities spent 1 billion drams, but now future of Margara checkpoint on Turkey border is questionable",
     "image": "https://news.am/storage/media/26/12/29/FnmxIQ9NMemlUQbh.webp",
-    "rubric": "politique",
+    "rubric": "economie",
     "date": "2026-12-29T04:01:00.000Z",
-    "checkedAt": "2026-12-29T08:33:12.866Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "4655026efc3e",
-    "lastCallAt": "2026-12-29T08:33:12.866Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://news.am/en/news/1084116": {
     "attempts": 1,
@@ -4587,7 +4605,7 @@
     "lastCallAt": "2026-12-30T02:31:19.698Z"
   },
   "https://news.am/en/news/1084168": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/en/news/1084168",
     "lang": "en",
@@ -4596,7 +4614,7 @@
     "image": "https://news.am/storage/media/26/12/29/I4VOHcDuop2gwPK1.webp",
     "rubric": "economie",
     "date": "2026-12-29T08:31:00.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z"
+    "checkedAt": "2026-12-30T05:30:50.399Z"
   },
   "https://news.am/en/news/1084170": {
     "url": "https://news.am/en/news/1084170",
@@ -4820,8 +4838,10 @@
     "geminiAt": "2026-12-29T04:51:52.895Z"
   },
   "https://news.am/hy/news/1084110": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "«Ժողովուրդ» օրաթերթը տեղեկացնում է, որ Հրազդանի ցեմենտի գործարանի վաճառքի պատմությունը դեկտեմբերի 3-ին անսպասելի ավարտ է գտնել։ Սեպտեմբերին հայտարարվել էր, որ գործարար Նարեկ Նալբանդյանի «Պրոյեկտ Ինտեր-Ինվեստ» ՍՊԸ-ն 11 միլիարդ 101 միլիոն դրամով հաղթել է աճուրդը, սակայն ընկերությունը չվճարեց ամբողջ գումարը, իսկ դատարանը մերժեց վարձակալության և ուղղակի վաճառքի միջնորդությունները։ Դեկտեմբերի 3-ին կայացած կրկնակի աճուրդում հաղթող է ճանաչվել «ԱՄԻՕ Բանկ» ՓԲԸ-ն՝ նույն գներով, որը 2023 թվականին էր ընկերության խոշորագույն պարտատերը 42 միլիարդ դրամի ավելի մեծ պահանջներով։ Բանկը դեկտեմբերի 8-ին վճարեց ամբողջ գումարը, իսկ դեկտեմբերի 14-ին դատարանը որոշեց արգելանքները վերացնել։ Տիգրան Խզմալյանը նշեց, որ կառավարությունը օգոստոսին մերժել է 25 միլիոն եվրոյի լեհական ներդրման առաջարկը։"
+    },
     "url": "https://news.am/hy/news/1084110",
     "lang": "hy",
     "source": "newsam",
@@ -4829,9 +4849,9 @@
     "image": "https://news.am/storage/media/26/12/29/jViJzmOgOUph3vkD.webp",
     "rubric": "economie",
     "date": "2026-12-29T04:08:00.000Z",
-    "checkedAt": "2026-12-29T05:31:12.476Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "d7652670d077",
-    "lastCallAt": "2026-12-29T05:31:12.476Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://news.am/hy/news/1084111": {
     "attempts": 0,
@@ -5014,8 +5034,10 @@
     "geminiAt": "2026-12-29T09:32:39.924Z"
   },
   "https://news.am/hy/news/1084133": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "Արամ Շահնազարյանը վերլուծում է 2026 թվականի դեկտեմբերի 28-ին ԱՄՆ-ի ավիահարվածները Կուբայի Հավանայի նավահանգստի դեմ։ Նա կապում է գործողությունը «Դոնրոյի դոկտրինայի» հետ՝ Մոնրոյի դոկտրինայի և Դոնալդ Թրամփի անվան միաձուլմամբ, որի նպատակն է Լատինական Ամերիկայում ԱՄՆ-ի բացառիկ ազդեցության գոտու վերականգնման և Չինաստանի և Ռուսաստանի ներկայության հանելը։ Վերլուծաբանը նշում է, որ ավիահարվածները նախորդած են Վենեսուելայում Նիկոլաս Մադուրոյի վարչակարգի տապալման և Կուբայի վառելիքային շրջափակման, ձևավորելով համակարգված ճնշման շղթա։ Նա նախազգուշացնում է, որ սա կարող է հանգեցնել Կուբայում վարչակարգի փոփոխությանը, տնտեսության ամերիկյան վերահսկողությանը, տարածաշրջանային ապակայունությանը, բողոքի ալիքներին և փախստականների հոսքերին։"
+    },
     "url": "https://news.am/hy/news/1084133",
     "lang": "hy",
     "source": "newsam",
@@ -5023,9 +5045,9 @@
     "image": "https://news.am/storage/media/26/12/29/7KEn35lF42ixEcaf.webp",
     "rubric": "opinion",
     "date": "2026-12-29T06:25:00.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "3b2562861148",
-    "lastCallAt": "2026-12-30T04:31:39.395Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://news.am/hy/news/1084135": {
     "attempts": 1,
@@ -5292,7 +5314,7 @@
     "lastCallAt": "2026-12-29T09:32:39.924Z"
   },
   "https://news.am/hy/news/1084175": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/hy/news/1084175",
     "lang": "hy",
@@ -5301,7 +5323,7 @@
     "image": "https://img.youtube.com/vi/tSyDR_cr0Jw/maxresdefault.jpg",
     "rubric": "economie",
     "date": "2026-12-29T08:46:55.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z"
+    "checkedAt": "2026-12-30T05:30:50.399Z"
   },
   "https://news.am/hy/news/1084178": {
     "attempts": 1,
@@ -8487,8 +8509,10 @@
     "lastCallAt": "2026-12-30T04:31:39.395Z"
   },
   "https://www.oragark.com/hy/homenetmen-artsakh-fund-food-parcels-for-210-displaced-families-and-gifts-for-360-children/": {
-    "attempts": 1,
-    "resumes": {},
+    "attempts": 2,
+    "resumes": {
+      "hy": "ՀՄԸՄի Արցախ ֆոնդի նախաձեռնությամբ և Արցախի Մեկուսի շրջանի կազմակերպությամբ, 27 դեկտեմբերի 2026-ին, Երևանի ՀՄԸՄ-ՀԱՍԿ կեդրոնում՝ Արցախից բռնությամբ տեղահանված 210 ընտանիքների (մոտավոր 1047 անձ) համար տրվեցին Ամանորի սննդեղենի ծրարներ, իսկ 360 երեխաներ ստացան նվերներ, ժպիտներ և տոնական սուրպրիզ։ Ֆոնդի նվիրատուների շնորհիվ բազմաթիվ ընտանիքների տոնը դարձավ ավելի ջերմ։"
+    },
     "url": "https://www.oragark.com/hy/homenetmen-artsakh-fund-food-parcels-for-210-displaced-families-and-gifts-for-360-children/",
     "lang": "hy",
     "source": "oragark",
@@ -8496,9 +8520,9 @@
     "image": "https://www.oragark.com/wp-content/uploads/2026/12/IMG_9411-768x576.jpg",
     "rubric": "societe",
     "date": "2026-12-29T05:55:50.000Z",
-    "checkedAt": "2026-12-30T04:31:39.395Z",
+    "checkedAt": "2026-12-30T05:30:50.399Z",
     "hash": "e91203f7728f",
-    "lastCallAt": "2026-12-30T04:31:39.395Z"
+    "lastCallAt": "2026-12-30T05:30:50.399Z"
   },
   "https://www.oragark.com/hy/lavrov-armenia-is-becoming-a-bargaining-chip-in-the-wests-crusade-against-russia/": {
     "attempts": 2,
