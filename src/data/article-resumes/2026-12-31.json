@@ -90,7 +90,7 @@
     "lastCallAt": "2026-12-26T04:33:54.971Z"
   },
   "https://armenpress.am/es/article/1269673": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/es/article/1269673",
     "lang": "es",
@@ -99,7 +99,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/30/STMso2ui2IC40FTK32Q5m5MotKSxnei4jl5Z1bnw.webp",
     "rubric": "armenie",
     "date": "2026-12-31T06:42:00.000Z",
-    "checkedAt": "2026-12-31T08:11:05.783Z"
+    "checkedAt": "2026-12-31T08:29:56.151Z"
   },
   "https://armenpress.am/es/article/1269675": {
     "attempts": 1,
@@ -118,7 +118,7 @@
     "lastCallAt": "2026-12-31T07:33:10.485Z"
   },
   "https://armenpress.am/es/article/1269676": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://armenpress.am/es/article/1269676",
     "lang": "es",
@@ -127,7 +127,7 @@
     "image": "https://armenpress.am/storage/images/articles/2026/12/30/cC3MEBjcgTdhiCwU6b3NaiVON7ljJEPPX7QR4Nv1.webp",
     "rubric": "armenie",
     "date": "2026-12-31T06:53:00.000Z",
-    "checkedAt": "2026-12-31T08:11:05.783Z"
+    "checkedAt": "2026-12-31T08:29:56.151Z"
   },
   "https://armenpress.am/es/article/1269677": {
     "attempts": 1,
@@ -1269,6 +1269,20 @@
     "hash": "af70085bc89a",
     "lastCallAt": "2026-12-31T06:30:50.201Z"
   },
+  "https://hy.armradio.am/archives/780528": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/780528",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Առատ ձյունը վնասել է էլեկտրագծերն ու հենասյուները, կան հոսանքազրկումներ․ ՀԷՑ",
+    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/984174696_122214195050790827_6177009263204892076_n-768x346.jpg",
+    "rubric": "societe",
+    "date": "2026-12-31T08:07:28.000Z",
+    "checkedAt": "2026-12-31T08:29:56.151Z",
+    "hash": "0fce5135909e",
+    "lastCallAt": "2026-12-31T08:29:56.151Z"
+  },
   "https://med.news.am/hy/news/43505": {
     "attempts": 1,
     "resumes": {
@@ -1286,7 +1300,7 @@
     "lastCallAt": "2026-12-31T04:30:59.991Z"
   },
   "https://med.news.am/hy/news/43506": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://med.news.am/hy/news/43506",
     "lang": "hy",
@@ -1295,9 +1309,9 @@
     "image": "https://med.news.am/storage/media/26/12/30/LmapqRnEcxg6Qz7j.webp",
     "rubric": "societe",
     "date": "2026-12-31T06:34:00.000Z",
-    "checkedAt": "2026-12-31T08:11:05.783Z",
+    "checkedAt": "2026-12-31T08:29:56.151Z",
     "hash": "688c3382f09e",
-    "lastCallAt": "2026-12-31T08:11:05.783Z"
+    "lastCallAt": "2026-12-31T08:29:56.151Z"
   },
   "https://med.news.am/ru/news/43505": {
     "attempts": 2,
@@ -1495,8 +1509,10 @@
     "lastCallAt": "2026-12-31T07:33:10.485Z"
   },
   "https://news.am/hy/news/1084573": {
-    "attempts": 2,
-    "resumes": {},
+    "attempts": 3,
+    "resumes": {
+      "hy": "Գյումրու քաղաքապետ Վարդան Ղուկասյանը Ամանոր և Սուրբ Ծնունդի առթիվ ուղերձ է հղել, նշելով, որ 2026-ը նշանավոր է քաղաքական ցնցումներով և ներքին մարտահրավերներով, իսկ 2027-ը էլ սպառնալիքներով լի կլինի։ Նա ընդգծեց, որ Հայաստանը պետք է ունենա առաջատար դեր նոր աշխարհակարգի ձևավորմանում և պաշտպանի ազգային սկզբունքները։ Քաղաքապետը հայտարարեց, որ 2027-ին կկարողանան կյանքի կանչել քաղաքաշինական, փողոցաշինական և ներդրումային ծրագրեր, ինչպես նաև շարունակել սոցբնակարանաշինությունը։ Պլանավոր է 10–20 տոկոսով բարձրացնել քաղաքապետարանի ենթակայությամբ գործող հաստատությունների աշխատակիցների և աշխատակազմի աշխատավարձերը, առանց պարգևավճարների օգտագործման։"
+    },
     "url": "https://news.am/hy/news/1084573",
     "lang": "hy",
     "source": "newsam",
@@ -1504,9 +1520,9 @@
     "image": "https://news.am/storage/media/26/12/31/Y4aAxsuqfmT9lcQb.webp",
     "rubric": "politique",
     "date": "2026-12-31T06:54:00.000Z",
-    "checkedAt": "2026-12-31T08:11:05.783Z",
+    "checkedAt": "2026-12-31T08:29:56.151Z",
     "hash": "c7b872b61d96",
-    "lastCallAt": "2026-12-31T08:11:05.783Z"
+    "lastCallAt": "2026-12-31T08:29:56.151Z"
   },
   "https://news.am/hy/news/1084576": {
     "attempts": 1,
@@ -1620,6 +1636,22 @@
     "checkedAt": "2026-12-31T08:11:05.783Z",
     "hash": "9ce693d7cdf2",
     "lastCallAt": "2026-12-31T08:11:05.783Z"
+  },
+  "https://news.am/hy/news/1084588": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իրանի բանակը հայտարարել է, որ Հորմուզի նեղուցից արևելք գիշերը յոթ նավթատար տանկեր են բախվել ծովային ականների, պայթել ու բռնկվել։ Բոլոր դեպքերը տեղի են ունեցել, երբ նավերը առանց Իրանի զինված ուժերի հետ նախապես համաձայնեցնելու մուտքի սահմանափակմամբ գոտի են մտել։ Իրանի բանակի տվյալներով՝ վերջին երկու օրում նեղուցի շրջանում պայթած տանկերների ընդհանուր թիվը կազմել է 13։"
+    },
+    "url": "https://news.am/hy/news/1084588",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Հորմուզի նեղուցում գիշերը յոթ տանկեր է պայթել",
+    "image": "https://news.am/storage/media/26/12/31/QC4UMGPqkueeKuMS.webp",
+    "rubric": "societe",
+    "date": "2026-12-31T08:29:00.000Z",
+    "checkedAt": "2026-12-31T08:29:56.151Z",
+    "hash": "434a64e526c3",
+    "lastCallAt": "2026-12-31T08:29:56.151Z"
   },
   "https://news.am/ru/news/1084416": {
     "attempts": 1,
@@ -1874,6 +1906,38 @@
     "checkedAt": "2026-12-31T08:11:05.783Z",
     "hash": "a20f9629862c",
     "lastCallAt": "2026-12-31T08:11:05.783Z"
+  },
+  "https://news.am/ru/news/1084583": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Адвокат Рубен Меликян в Facebook обвинил режим в грубом нарушении прав человека 30 декабря уже второй год подряд. В прошлом году в эту дату по политическим мотивам был задержан и арестован Хачик Галстян. Накануне второго президента Роберта Кочаряна перевели из больницы «Эребуни» в СИЗО «Ереван-Кентрон», хотя он не восстановился, а давление достигло 215."
+    },
+    "url": "https://news.am/ru/news/1084583",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Режим уже второй год подряд портит предновогодние дни: Рубен Меликян",
+    "image": "https://news.am/storage/media/26/12/31/GFDNvai6cTFTSwmv.webp",
+    "rubric": "politique",
+    "date": "2026-12-31T07:40:00.000Z",
+    "checkedAt": "2026-12-31T08:29:56.151Z",
+    "hash": "bba3e0fdbffb",
+    "lastCallAt": "2026-12-31T08:29:56.151Z"
+  },
+  "https://news.am/ru/news/1084588": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Иранская армия заявила, что семь нефтяных танкеров ночью подорвались на морских минах и загорелись к востоку Ормузского пролива. По данным Tasnim, инциденты произошли, когда суда вошли в зону ограниченного доступа без согласования с вооруженными силами Ирана. За последние два дни общее число подорвавшихся в этом районе танкеров достигло 13."
+    },
+    "url": "https://news.am/ru/news/1084588",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В Ормузском проливе за ночь подорвались семь танкеров",
+    "image": "https://news.am/storage/media/26/12/31/QC4UMGPqkueeKuMS.webp",
+    "rubric": "societe",
+    "date": "2026-12-31T08:29:00.000Z",
+    "checkedAt": "2026-12-31T08:29:56.151Z",
+    "hash": "8bb0856cfd92",
+    "lastCallAt": "2026-12-31T08:29:56.151Z"
   },
   "https://soyarmenio.com/armenia-reformas-legales-reglas-enero-2027/": {
     "attempts": 1,
