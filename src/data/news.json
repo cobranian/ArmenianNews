@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:23:48.653Z",
+  "generatedAt": "2026-12-31T22:23:47.718Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -698,6 +698,13 @@
         "categoryKey": "economics",
         "articles": [
           {
+            "title": "Prime Minister Nikol Pashinyan’s congratulatory message on New Year",
+            "url": "https://en.armradio.am/2027/01/01/prime-minister-nikol-pashinyans-congratulatory-message-on-new-year/",
+            "date": "2026-12-31T20:15:00.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2027/01/72937_b-768x512.webp",
+            "category": "Economics"
+          },
+          {
             "title": "Armenia to temporarily restrict exports of iron, steel, copper and aluminum",
             "url": "https://en.armradio.am/2026/12/30/armenia-to-temporarily-restrict-exports-of-iron-steel-copper-and-aluminum/",
             "date": "2026-12-30T12:02:50.000Z",
@@ -758,13 +765,6 @@
             "url": "https://en.armradio.am/2026/12/09/firebird-ai-infrastructure-project-one-of-the-most-positive-developments-in-armenias-tech-sector-minister/",
             "date": "2026-12-09T14:46:35.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2026/12/MHM0167603-768x512.jpg",
-            "category": "Economics"
-          },
-          {
-            "title": "Armenian wineries showcase their products to Swedish importers in Stockholm",
-            "url": "https://en.armradio.am/2026/12/08/armenian-wineries-showcase-their-products-to-swedish-importers-in-stockholm/",
-            "date": "2026-12-08T12:59:09.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/12/934422860_1653983716755904_3186252160785985154_n-1-768x559.jpg",
             "category": "Economics"
           }
         ]
@@ -7365,6 +7365,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "La juventud de la FRA realizó una vigilia con velas en homenaje a los mártires de Yerablur",
+          "url": "https://www.diarioarmenia.org.ar/la-juventud-de-la-fra-realizo-una-vigilia-con-velas-en-homenaje-a-los-martires-de-yerablur/",
+          "date": "2026-12-31T21:30:45.000Z",
+          "image": "/da/0f4af7388bffa20a.webp",
+          "rubric": "societe"
+        },
+        {
           "title": "Nikol Pashinyan afirmó en su mensaje de Año Nuevo que 2027 será un año “crucial y decisivo” para Armenia y anticipó nuevas votaciones",
           "url": "https://www.diarioarmenia.org.ar/nikol-pashinyan-afirmo-en-su-mensaje-de-ano-nuevo-que-2027-sera-un-ano-crucial-y-decisivo-para-armenia-y-anticipo-nuevas-votaciones/",
           "date": "2026-12-31T21:27:38.000Z",
@@ -7426,13 +7433,6 @@
           "date": "2026-12-20T18:31:34.000Z",
           "image": "/da/dd03dbacd7b02c9d.webp",
           "rubric": "politique"
-        },
-        {
-          "title": "El expresidente de Armenia Robert Kocharyan fue trasladado de urgencia a un hospital tras el deterioro de su salud en prisión",
-          "url": "https://www.diarioarmenia.org.ar/el-expresidente-de-armenia-robert-kocharyan-fue-trasladado-de-urgencia-a-un-hospital-tras-el-deterioro-de-su-salud-en-prision/",
-          "date": "2026-12-20T18:30:18.000Z",
-          "image": "/da/3d446493b14dc46a.webp",
-          "rubric": "societe"
         }
       ]
     },
