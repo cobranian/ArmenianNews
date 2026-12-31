@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-31",
+  "lang": "de",
+  "generatedAt": "2026-12-31T03:30:39.148Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Die heutige Berichterstattung behandelt innenpolitische Debatten, Infrastrukturprojekte und internationale Beziehungen Armeniens.",
+  "topics": [
+    {
+      "title": "Bevölkerungsbilanz 2026 positiv",
+      "text": "Premierminister Paschinjan teilte mit, dass Armenien im Jahr 2026 rund 45 000 mehr Einreisen als Ausreisen verzeichnete. Die Zahl deutet auf eine positive Migrationsbilanz hin.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-larmenie-compte-environ-45-000-arrivees-de-plus-que-de-departs-en-2026/",
+          "title": "Pachinian : l’Arménie compte environ 45 000 arrivées de plus que de départs en 2026"
+        }
+      ]
+    },
+    {
+      "title": "Verfassungsdebatte über Richterwahl",
+      "text": "Ministerin Galjan erklärte, die Verfassung sehe keine Wahl von Richtern durch das Parlament vor. Die Aussage erfolgte im Kontext laufender Diskussionen über Justizreformen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36864/",
+          "title": "La ministre Galyan : la Constitution ne prévoit pas que le Parlement élise les juges"
+        }
+      ]
+    },
+    {
+      "title": "Planung der sogenannten Trump-Route",
+      "text": "Armenien hat das französische Unternehmen Egis mit der Konzeption der sogenannten Trump-Route beauftragt. Das Infrastrukturprojekt wird als strategisch wichtig eingestuft.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36896/",
+          "title": "Le député Yeghoyan : l’intégration européenne ne se mesure pas qu’à l’adhésion, TRIPP est un atout"
+        }
+      ]
+    },
+    {
+      "title": "Europäische Integration und TRIPP",
+      "text": "Abgeordneter Jeghojan betonte, dass die europäische Integration nicht allein an einer Mitgliedschaft gemessen werde. Das TRIPP-Programm werde als bedeutender Vorteil angesehen.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/retour-des-manuscrits-un-don-du-gouvernement-armenien/",
+          "title": "Retour des manuscrits : un don du gouvernement arménien"
+        }
+      ]
+    },
+    {
+      "title": "Armenien bereitet OSCE-Vorsitz vor",
+      "text": "Das Land bereitet sich darauf vor, erstmals den Vorsitz der OSZE zu übernehmen. Die Übernahme markiert einen Meilenstein in der außenpolitischen Rolle Armeniens.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-se-prepare-a-presider-losce-pour-la-premiere-fois/",
+          "title": "L’Arménie se prépare à présider l’OSCE pour la première fois"
+        }
+      ]
+    },
+    {
+      "title": "Neue Verkehrsregeln ab 2027",
+      "text": "Ab Januar 2027 treten strengere Verkehrsregeln und höhere Bussgelder in Kraft. Die Massnahmen sollen die Verkehrssicherheit verbessern.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/de-nouvelles-regles-de-circulation-et-des-amendes-plus-lourdes-des-janvier-2027",
+          "title": "De nouvelles règles de circulation et des amendes plus lourdes dès janvier 2027"
+        }
+      ]
+    },
+    {
+      "title": "Moskau warnt vor EU-Annäherung",
+      "text": "Russland warnte Armenien vor negativen Folgen einer engeren Zusammenarbeit mit der Europäischen Union. Die Aussage spiegelt geopolitische Spannungen in der Region wider.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/moscou-met-en-garde-larmenie-contre-les-consequences-de-son-rapprochement-avec-lunion-europeenne",
+          "title": "Moscou met en garde l’Arménie contre les conséquences de son rapprochement avec l’Union européenne"
+        }
+      ]
+    }
+  ]
+}

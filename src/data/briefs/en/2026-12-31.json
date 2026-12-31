@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-31",
+  "lang": "en",
+  "generatedAt": "2026-12-31T03:30:39.148Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian officials mark the New Year with EU accession pledges and migration shifts, while domestic politics feature a reported brawl and the transfer of a former president. Economic coverage highlights export restrictions, cost-of-living pressures, and deepening ties with Azerbaijan.",
+  "topics": [
+    {
+      "title": "Pashinyan reiterates EU membership ambition",
+      "text": "Prime Minister Nikol Pashinyan restated his vision of Armenia joining the European Union in multiple appearances. He also commented on recent statements made during a visit to Russia and downplayed the significance of Russian trade restrictions.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269655",
+          "title": "Pashinyan reiterates vision of Armenia joining European Union"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084421",
+          "title": "Armenia premier on his statements in Russia: I decided and said"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084418",
+          "title": "Armenia PM on Russian restrictions: Does not mean it is not important"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084411",
+          "title": "PM Pashinyan: I see Armenia in European Union"
+        }
+      ]
+    },
+    {
+      "title": "Migration trends shift toward return flows",
+      "text": "Officials reported a shift from emigration to return migration, with the number of Armenian citizens seeking asylum in the EU falling by 30 percent. The data was presented as a positive demographic development.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269645",
+          "title": "Armenia records shift from emigration to return migration, Pashinyan says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084428",
+          "title": "Number of Armenia citizens seeking asylum in EU down by 30%, PM Pashinyan says"
+        }
+      ]
+    },
+    {
+      "title": "Senior officials dismissed after reported brawl",
+      "text": "Senior Armenian officials were sacked following a reported brawl, according to diaspora media. The development signals internal turbulence within the administration.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/senior-armenian-officials-sacked-after-reported-brawl/",
+          "title": "Senior Armenian Officials Sacked After Reported Brawl"
+        }
+      ]
+    },
+    {
+      "title": "Kocharyan transferred to penitentiary institution",
+      "text": "Former president Robert Kocharyan has been moved to a penitentiary institution, with his allies describing the move as a continuation of a failed assassination attempt. The transfer marks a new phase in his ongoing legal proceedings.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084495",
+          "title": "\"This is a continuation of the failed assassination attempt\": Robert Kocharyan has been transferred to a penitentiary institution"
+        }
+      ]
+    },
+    {
+      "title": "Armenia imposes temporary export restrictions on metals",
+      "text": "The government announced temporary restrictions on exports of iron, steel, copper, and aluminum. The measure aims to secure domestic supply amid global market fluctuations.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2026/12/30/armenia-to-temporarily-restrict-exports-of-iron-steel-copper-and-aluminum/",
+          "title": "Armenia to temporarily restrict exports of iron, steel, copper and aluminum"
+        }
+      ]
+    },
+    {
+      "title": "Cost of living rises as purchasing power declines",
+      "text": "CivilNet reports that the same amount of money buys less food as the cost of living climbs in Armenia. The trend underscores persistent inflationary pressures on households.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "civilnet",
+          "url": "https://civilnet.am/en/news/1016300",
+          "title": "Same money buys less food as cost of living climbs in Armenia"
+        }
+      ]
+    },
+    {
+      "title": "Economic cooperation with Azerbaijan deepens",
+      "text": "Prime Minister Pashinyan stated that economic cooperation with Azerbaijan is deepening. At the same time, the government said it will no longer refund customs duties for exporters of Armenian goods to the EU.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084394",
+          "title": "Armenia-Azerbaijan economic cooperation is deepening, Pashinyan says"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084378",
+          "title": "Government to no longer refund customs duties of exporters of Armenian goods to EU"
+        }
+      ]
+    }
+  ]
+}
