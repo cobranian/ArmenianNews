@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-31",
+  "lang": "es",
+  "generatedAt": "2026-12-31T03:30:39.148Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La jornada informativa destaca la agenda diplomática y económica de Armenia, con avances en infraestructura, negociaciones energéticas y el proceso de paz con Azerbaiyán, junto a gestos diplomáticos de fin de año.",
+  "topics": [
+    {
+      "title": "Armenia adjudica a Egis International el diseño del corredor TRIPP",
+      "text": "El Gobierno armenio encargó a la empresa francesa Egis International el diseño del ferrocarril y la autopista del proyecto TRIPP, una infraestructura estratégica para la conectividad regional. La decisión fue confirmada por ambas agencias consultadas.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-egis-international-ferrocarril-autopista-tripp/",
+          "title": "Armenia encarga a la francesa Egis International el diseño del ferrocarril y la autopista TRIPP"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269608",
+          "title": "El diseño del ferrocarril y la carretera del proyecto TRIPP será encargado a la empresa francesa Egis International"
+        }
+      ]
+    },
+    {
+      "title": "Pashinyan descarta referéndums separados sobre Constitución y adhesión internacional",
+      "text": "El primer ministro Nikol Pashinyan rechazó la celebración por separado de los referéndums sobre la nueva Constitución y la elección entre la Unión Europea y la UEEA. La postura busca unificar los procesos de decisión política interna.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269636",
+          "title": "Pashinyan descarta la realización por separado de los referéndums sobre la nueva Constitución y la elección entre la UE y la UEEA"
+        }
+      ]
+    },
+    {
+      "title": "Negociaciones para diversificar el suministro de gas con Turkmenistán y Azerbaiyán",
+      "text": "Armenia negocia diversificar sus importaciones de gas natural con Turkmenistán y Azerbaiyán, explorando un resquicio legal frente al monopolio de Gazprom. La medida apunta a reforzar la seguridad energética del país.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-negocia-gas-turkmenistan-azerbaiyan/",
+          "title": "Armenia negocia diversificar su gas con Turkmenistán y Azerbaiyán bajo un resquicio legal frente a Gazprom"
+        }
+      ]
+    },
+    {
+      "title": "Mirzoyan detalla demandas mutuas en el proceso de paz con Azerbaiyán",
+      "text": "El canciller Ararat Mirzoyan expuso las demandas mutuas entre Armenia y Azerbaiyán y las condiciones para su eventual retiro, en el marco de las negociaciones del tratado de paz. La información proviene de una fuente única.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/demandas-armenia-azerbaiyan-tribunales-internacionales/",
+          "title": "Mirzoyan detalla las demandas mutuas entre Armenia y Azerbaiyán y las condiciones para retirarlas"
+        }
+      ]
+    },
+    {
+      "title": "Putin felicita a las autoridades armenias por las fiestas de fin de año",
+      "text": "El presidente ruso Vladimir Putin envió felicitaciones de Año Nuevo y Navidad al primer ministro Nikol Pashinyan y al presidente Vahagn Khachaturyan. El gesto diplomático ocurre en un contexto de tensiones bilaterales.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269656",
+          "title": "Vladimir Putin felicitó a Nikol Pashinyan y Vahagn Khachaturyan por las fiestas de Año Nuevo y Navidad"
+        }
+      ]
+    },
+    {
+      "title": "Nuevo requisito de residencia para la ciudadanía por origen armenio",
+      "text": "El Gobierno aprobó un proyecto de ley que establece la obligación de residir en Armenia para otorgar la ciudadanía a personas de origen armenio. La medida modifica los criterios actuales de naturalización.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269633",
+          "title": "El Gobierno aprobó un proyecto de ley que establece el requisito de residencia en Armenia para otorgar la ciudadanía a personas de origen armenio"
+        }
+      ]
+    },
+    {
+      "title": "Denuncia de intento de secuestro de un desertor por tropas rusas en Gyumri",
+      "text": "Se denunció que efectivos rusos de la base de Gyumri habrían intentado secuestrar a un desertor en territorio armenio. El incidente añade fricción a la presencia militar rusa en el país.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/tropas-rusas-base-gyumri-secuestrar-desertor-armenia/",
+          "title": "Denuncian que tropas rusas de la base de Gyumri intentaron secuestrar a un desertor en Armenia"
+        }
+      ]
+    }
+  ]
+}

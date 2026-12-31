@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-31",
+  "lang": "fr",
+  "generatedAt": "2026-12-31T03:30:39.148Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La presse arménienne fait état de plusieurs annonces gouvernementales, notamment sur la démographie, les infrastructures et la présidence de l'OSCE, tandis que la Russie met en garde contre le rapprochement avec l'UE.",
+  "topics": [
+    {
+      "title": "Solde migratoire positif annoncé pour 2026",
+      "text": "Le Premier ministre Nikol Pachinian a déclaré que l'Arménie enregistrerait environ 45 000 arrivées de plus que de départs en 2026. Ce chiffre a été communiqué lors d'une intervention publique.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-larmenie-compte-environ-45-000-arrivees-de-plus-que-de-departs-en-2026/",
+          "title": "Pachinian : l’Arménie compte environ 45 000 arrivées de plus que de départs en 2026"
+        }
+      ]
+    },
+    {
+      "title": "Attribution de la conception de la « route Trump » au groupe Egis",
+      "text": "Dans le cadre du projet TRIPP, l'Arménie a confié au groupe français Egis la conception de la route stratégique baptisée « route Trump ». Le député Yeghoyan a par ailleurs souligné que ce projet constitue un atout pour l'intégration européenne du pays.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36896/",
+          "title": "Le député Yeghoyan : l’intégration européenne ne se mesure pas qu’à l’adhésion, TRIPP est un atout"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-preside-une-reunion-sur-le-projet-de-cite-academique/",
+          "title": "Le Premier ministre Pachinian préside une réunion sur le projet de Cité Académique"
+        }
+      ]
+    },
+    {
+      "title": "Présentation d'opportunités liées à la « Route de Trump » au Japon",
+      "text": "Les nouvelles opportunités créées par la signature de la Déclaration de la « Route de Trump » ont été présentées au ministre d'État japonais des Affaires étrangères. Cette démarche s'inscrit dans la promotion internationale du projet d'infrastructure.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/presentation-des-nouvelles-opportunites-creees-par-la-signature-de-la-declaration-de-la-route-de-trump-au-ministre-detat-japonais-des-affaires-etrangeres/",
+          "title": "Présentation des nouvelles opportunités créées par la signature de la Déclaration de la « Route de Trump » au ministre d’État japonais des Affaires étrangères"
+        }
+      ]
+    },
+    {
+      "title": "L'Arménie se prépare à présider l'OSCE pour la première fois",
+      "text": "Le pays s'apprête à assumer la présidence de l'Organisation pour la sécurité et la coopération en Europe (OSCE) pour la première fois de son histoire. Des préparatifs sont en cours pour cette échéance.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-se-prepare-a-presider-losce-pour-la-premiere-fois/",
+          "title": "L’Arménie se prépare à présider l’OSCE pour la première fois"
+        }
+      ]
+    },
+    {
+      "title": "Mise en garde russe sur le rapprochement avec l'UE",
+      "text": "Moscou a averti l'Arménie des conséquences potentielles de son rapprochement avec l'Union européenne. Cette déclaration intervient dans un contexte de réorientation de la politique étrangère arménienne.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/moscou-met-en-garde-larmenie-contre-les-consequences-de-son-rapprochement-avec-lunion-europeenne",
+          "title": "Moscou met en garde l’Arménie contre les conséquences de son rapprochement avec l’Union européenne"
+        }
+      ]
+    },
+    {
+      "title": "Nouvelles règles de circulation et passeports biométriques",
+      "text": "De nouvelles règles de circulation accompagnées d'amendes plus lourdes entreront en vigueur en janvier 2027. Par ailleurs, les horaires des centres HayPass pour les passeports biométriques et cartes d'identité ont été communiqués pour la période des fêtes.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/de-nouvelles-regles-de-circulation-et-des-amendes-plus-lourdes-des-janvier-2027",
+          "title": "De nouvelles règles de circulation et des amendes plus lourdes dès janvier 2027"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/passeports-biometriques-et-cartes-didentite-les-horaires-des-centres-haypass-pendant-les-fetes",
+          "title": "Passeports biométriques et cartes d’identité : les horaires des centres HayPass pendant les fêtes"
+        }
+      ]
+    },
+    {
+      "title": "Gala du festival « Varchafest 2026 »",
+      "text": "La cérémonie de gala du concours-festival « Varchafest 2026 » a eu lieu. Cet événement culturel met en avant la création artistique contemporaine.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-gala-du-concours-festival-varchafest-2026-a-eu-lieu/",
+          "title": "Le gala du concours-festival « Varchafest 2026 » a eu lieu"
+        }
+      ]
+    }
+  ]
+}

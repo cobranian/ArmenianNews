@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-31",
+  "lang": "it",
+  "generatedAt": "2026-12-31T03:30:39.148Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna stampa odierna evidenzia sviluppi politici, economici e sociali in Armenia, con particolare attenzione al progetto infrastrutturale \"Trump Route\", alle relazioni internazionali e alle novità legislative.",
+  "topics": [
+    {
+      "title": "Progetto infrastrutturale \"Trump Route\" e cooperazione internazionale",
+      "text": "L'Armenia ha affidato alla società francese Egis la progettazione della cosiddetta \"Trump Route\", presentata come parte dell'iniziativa TRIPP. Il ministro degli Esteri giapponese è stato informato sulle opportunità derivanti dalla firma della relativa dichiarazione, mentre un deputato ha sottolineato che l'integrazione europea non si limita all'adesione formale, considerando TRIPP un asset strategico.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/presentation-des-nouvelles-opportunites-creees-par-la-signature-de-la-declaration-de-la-route-de-trump-au-ministre-detat-japonais-des-affaires-etrangeres/",
+          "title": "Présentation des nouvelles opportunités créées par la signature de la Déclaration de la « Route de Trump » au ministre d’État japonais des Affaires étrangères"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36896/",
+          "title": "Le député Yeghoyan : l’intégration européenne ne se mesure pas qu’à l’adhésion, TRIPP est un atout"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-pachinian-preside-une-reunion-sur-le-projet-de-cite-academique/",
+          "title": "Le Premier ministre Pachinian préside une réunion sur le projet de Cité Académique"
+        }
+      ]
+    },
+    {
+      "title": "Bilancio migratorio positivo per il 2026 secondo Pachinian",
+      "text": "Il Primo Ministro Pachinian ha dichiarato che l'Armenia registrerebbe circa 45.000 arrivi in più rispetto alle partenze nel 2026. Il dato emerge nel contesto di una riunione presieduta dal Premier sul progetto della Città Accademica.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/pachinian-larmenie-compte-environ-45-000-arrivees-de-plus-que-de-departs-en-2026/",
+          "title": "Pachinian : l’Arménie compte environ 45 000 arrivées de plus que de départs en 2026"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/larmenie-se-prepare-a-presider-losce-pour-la-premiere-fois/",
+          "title": "L’Arménie se prépare à présider l’OSCE pour la première fois"
+        }
+      ]
+    },
+    {
+      "title": "Questioni costituzionali e nomine giudiziarie",
+      "text": "La ministra Galyan ha affermato che la Costituzione non prevede che il Parlamento elegga i giudici. La precisazione arriva in un contesto di dibattito istituzionale sulle procedure di nomina.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36864/",
+          "title": "La ministre Galyan : la Constitution ne prévoit pas que le Parlement élise les juges"
+        }
+      ]
+    },
+    {
+      "title": "Avvertimenti russi sul riavvicinamento all'Unione Europea",
+      "text": "Mosca ha messo in guardia l'Armenia sulle conseguenze del suo avvicinamento all'Unione Europea. L'avvertimento riflette le tensioni geopolitiche legate all'orientamento di politica estera di Erevan.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/de-nouvelles-regles-de-circulation-et-des-amendes-plus-lourdes-des-janvier-2027",
+          "title": "De nouvelles règles de circulation et des amendes plus lourdes dès janvier 2027"
+        }
+      ]
+    },
+    {
+      "title": "Nuove norme stradali e documenti biometrici in arrivo",
+      "text": "Dal gennaio 2027 entreranno in vigore nuove regole di circolazione con sanzioni più severe. Sono stati inoltre comunicati gli orari dei centri HayPass per il rilascio di passaporti biometrici e carte d'identità durante le festività.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36872/",
+          "title": "Robert Khatchatryan juge Ter-Petrossian à l’origine des erreurs des présidents arméniens"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/moscou-met-en-garde-larmenie-contre-les-consequences-de-son-rapprochement-avec-lunion-europeenne",
+          "title": "Moscou met en garde l’Arménie contre les conséquences de son rapprochement avec l’Union européenne"
+        }
+      ]
+    },
+    {
+      "title": "Eventi culturali e restituzione di manoscritti",
+      "text": "Si è svolta la serata di gala del concorso-festival \"Varchafest 2026\". Il governo armeno ha inoltre effettuato una donazione per la restituzione di manoscritti.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-gala-du-concours-festival-varchafest-2026-a-eu-lieu/",
+          "title": "Le gala du concours-festival « Varchafest 2026 » a eu lieu"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/retour-des-manuscrits-un-don-du-gouvernement-armenien/",
+          "title": "Retour des manuscrits : un don du gouvernement arménien"
+        }
+      ]
+    }
+  ]
+}
