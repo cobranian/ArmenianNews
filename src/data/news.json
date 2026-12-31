@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:23:47.937Z",
+  "generatedAt": "2026-12-31T16:33:43.348Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Հանրապետության նախագահի Ամանորյա ուղերձը",
+            "url": "https://hy.armradio.am/archives/780580",
+            "date": "2026-12-31T16:13:32.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/68031_b-768x512.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Եթերից առաջ, եթերում, եթերից հետո․ Հանրային ռադիոյի լրատվականի կուլիսում եթերի պես հանդարտ չէ",
             "url": "https://hy.armradio.am/archives/780558",
             "date": "2026-12-31T13:45:00.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-12-30T18:38:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2024/07/erexa-e1564489664634-768x515.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Շողակաթ բնակավայրում մանկապարտեզ կկառուցվի",
-            "url": "https://hy.armradio.am/archives/780497",
-            "date": "2026-12-30T17:42:07.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2023/10/mankapartez-768x512.jpg",
-            "category": "Հասարակություն"
           }
         ]
       },
@@ -3147,6 +3147,13 @@
       "categoryKey": "non-classe",
       "articles": [
         {
+          "title": "Les tarifs de l’électricité resteront inchangés en 2027",
+          "url": "https://armenieinfo.tv/les-tarifs-de-lelectricite-resteront-inchanges-en-2027/",
+          "date": "2026-12-31T16:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798518735-8266.jpg",
+          "rubric": "economie"
+        },
+        {
           "title": "Mort de Levon Julfalakyan, champion olympique de lutte : « une perte irréparable », selon le Comité olympique",
           "url": "https://armenieinfo.tv/mort-de-levon-julfalakyan-champion-olympique-de-lutte-une-perte-irreparable-selon-le-comite-olympique/",
           "date": "2026-12-31T11:30:00.000Z",
@@ -3208,13 +3215,6 @@
           "date": "2026-12-30T10:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798358516-5715.jpg",
           "rubric": "economie"
-        },
-        {
-          "title": "L’Arménie se prépare à présider l’OSCE pour la première fois",
-          "url": "https://armenieinfo.tv/larmenie-se-prepare-a-presider-losce-pour-la-premiere-fois/",
-          "date": "2026-12-30T09:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798358530-1733.jpg",
-          "rubric": "politique"
         }
       ]
     }
@@ -6885,6 +6885,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Armenia exportó 3 millones de litros de vino en los primeros 11 meses de 2026",
+          "url": "https://soyarmenio.com/armenia-exporto-3-millones-litros-vino/",
+          "date": "2026-12-31T15:49:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/02/exportaciones-vino-armenia.jpg",
+          "rubric": "economie"
+        },
+        {
           "title": "Las ventas de los empresarios armenios en Wildberries crecieron 49% y las exportaciones 59% durante 2026",
           "url": "https://soyarmenio.com/ventas-empresarios-armenios-wildberries-2026/",
           "date": "2026-12-31T14:49:00.000Z",
@@ -6946,13 +6953,6 @@
           "date": "2026-12-31T09:44:50.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-politica-internacional-768x524.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "¿Tienes piso, alquilas o manejas un comercio en Armenia? Cuatro reformas legales cambian las reglas desde el 1 de enero de 2027",
-          "url": "https://soyarmenio.com/armenia-reformas-legales-reglas-enero-2027/",
-          "date": "2026-12-31T08:02:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Armenia-reformas-legales-767x526.jpg",
-          "rubric": "economie"
         }
       ]
     },
@@ -7159,6 +7159,12 @@
       "label": "Economía",
       "articles": [
         {
+          "title": "Armenia exportó 3 millones de litros de vino en los primeros 11 meses de 2026",
+          "url": "https://soyarmenio.com/armenia-exporto-3-millones-litros-vino/",
+          "date": "2026-12-31T15:49:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/02/exportaciones-vino-armenia.jpg"
+        },
+        {
           "title": "Las ventas de los empresarios armenios en Wildberries crecieron 49% y las exportaciones 59% durante 2026",
           "url": "https://soyarmenio.com/ventas-empresarios-armenios-wildberries-2026/",
           "date": "2026-12-31T14:49:00.000Z",
@@ -7211,12 +7217,6 @@
           "url": "https://soyarmenio.com/armenia-actividad-economica-crece-2026/",
           "date": "2026-12-29T14:02:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-actividad-economica-768x515.jpg"
-        },
-        {
-          "title": "El oro podría volver a las reservas internacionales de Armenia tras 23 años de ausencia",
-          "url": "https://soyarmenio.com/oro-volver-reservas-internacionales-armenia/",
-          "date": "2026-12-29T13:02:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/oro-reservas-armenia-767x526.jpg"
         }
       ]
     },
@@ -8085,6 +8085,12 @@
       "label": "Diaspora",
       "articles": [
         {
+          "title": "In memory of Levon Charkoudian",
+          "url": "https://armenianweekly.com/2026/12/31/in-memory-of-levon-charkoudian/",
+          "date": "2026-12-31T15:54:43.000Z",
+          "image": "https://armenianweekly.com/wp-content/uploads/2026/12/imresizer-resize-Levon-Charkoudian-768x512.jpg"
+        },
+        {
           "title": "Armenia Artsakh Fund delivers $17.4 million in medicines in 2026",
           "url": "https://armenianweekly.com/2026/12/30/armenia-artsakh-fund-delivers-17-4-million-in-medicines-in-2026/",
           "date": "2026-12-30T17:02:12.000Z",
@@ -8137,12 +8143,6 @@
           "url": "https://armenianweekly.com/2026/12/22/inaugural-israelyan-fellowship-recipients-announced-for-summer-2027/",
           "date": "2026-12-22T17:04:12.000Z",
           "image": "https://armenianweekly.com/wp-content/uploads/2026/07/Gladstones-Library-768x512.jpeg"
-        },
-        {
-          "title": "NAASR appoints Dr. Jesse Arlen as senior fellow for academic affairs",
-          "url": "https://armenianweekly.com/2026/12/22/naasr-appoints-dr-jesse-arlen-as-senior-fellow-for-academic-affairs/",
-          "date": "2026-12-22T15:20:35.000Z",
-          "image": "https://armenianweekly.com/wp-content/uploads/2026/12/naasr-jesse-arlen-feature-768x512.jpg"
         }
       ]
     },
@@ -8283,6 +8283,12 @@
       "label": "Columns",
       "articles": [
         {
+          "title": "Favorite Things",
+          "url": "https://armenianweekly.com/2026/12/31/favorite-things/",
+          "date": "2026-12-31T15:39:22.000Z",
+          "image": "https://armenianweekly.com/wp-content/uploads/2026/12/imresizer-resize-236-768x512.jpg"
+        },
+        {
           "title": "When concessions come at the cost of dignity",
           "url": "https://armenianweekly.com/2026/12/30/when-concessions-come-at-the-cost-of-dignity/",
           "date": "2026-12-30T15:07:48.000Z",
@@ -8335,12 +8341,6 @@
           "url": "https://armenianweekly.com/2026/12/08/aliyev-gets-away-with-mass-murder-by-flattering-trump-in-the-white-house/",
           "date": "2026-12-08T15:34:47.000Z",
           "image": "https://armenianweekly.com/wp-content/uploads/2026/12/P20261201JB-0283-768x512.webp"
-        },
-        {
-          "title": "Pashinyan’s proposed constitution exceeds Aliyev’s expectations",
-          "url": "https://armenianweekly.com/2026/12/01/pashinyans-proposed-constitution-exceeds-aliyevs-expectations/",
-          "date": "2026-12-01T12:31:17.000Z",
-          "image": "https://armenianweekly.com/wp-content/uploads/2026/09/68975-768x512.jpg"
         }
       ]
     },
@@ -9013,6 +9013,12 @@
         "label": "Politics",
         "articles": [
           {
+            "title": "Armenia in 2026: Peace, Power and Political Reality",
+            "url": "https://civilnet.am/en/news/1016286",
+            "date": "2026-12-31T16:05:00.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/29/kDTgJbVj8IPqbfFw.webp"
+          },
+          {
             "title": "2026: Democracy in the shadow of geopolitics",
             "url": "https://civilnet.am/en/news/1016341",
             "date": "2026-12-30T16:08:51.000Z",
@@ -9065,12 +9071,6 @@
             "url": "https://civilnet.am/en/news/1016227",
             "date": "2026-12-25T19:03:09.000Z",
             "image": "https://civilnet.am/storage/media/26/12/25/VNasXgHPlG1lsfuH.webp"
-          },
-          {
-            "title": "Armenia, Azerbaijan announce reciprocal foreign minister visits",
-            "url": "https://civilnet.am/en/news/1016224",
-            "date": "2026-12-25T17:05:00.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/25/2lSCBZGn2wxO8Flz.webp"
           }
         ]
       },
@@ -11109,6 +11109,30 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Մաղթում եմ՝ 2027 թվականը վերադարձնի վաղուց մոռացված մի զգացողություն՝ հաղթանակի համը․ Կարապետյան",
+            "url": "https://news.am/hy/news/1084686",
+            "date": "2026-12-31T16:30:39.000Z",
+            "image": "https://i.ytimg.com/vi/K2K8-FC2tHo/maxresdefault.jpg"
+          },
+          {
+            "title": "Թող 2027 թվականը պայքարի տարի լինի, հայ ազգը վերջապես ազատվի նեռից. հերոսի հայր",
+            "url": "https://news.am/hy/news/1084684",
+            "date": "2026-12-31T16:07:31.000Z",
+            "image": "https://i.ytimg.com/vi/20th0FS_qho/maxresdefault.jpg"
+          },
+          {
+            "title": "Սի Ծինփին․ Չինաստանի, Ռուսաստանի և ԱՄՆ-ի առաջնորդների հանդիպումը Շենժենում նպաստել է կայունության ապահովմանը",
+            "url": "https://news.am/hy/news/1084656",
+            "date": "2026-12-31T15:38:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/KpKsojtfep7yx0z6.webp"
+          },
+          {
+            "title": "Փոխվեց սպшնության փորձի տեղն ու ժամը․ Արթուր Սուքոյան",
+            "url": "https://news.am/hy/news/1084677",
+            "date": "2026-12-31T15:37:55.000Z",
+            "image": "https://news.am/storage/media/26/12/31/tF1MMOlze1XppXjh.webp"
+          },
+          {
             "title": "Ֆրանսիան պատրաստ է նպաստել ԹՐԻՓՓ-ի իրականացմանը և այդ նպատակով քննարկումներ է վարում գործընկերների հետ",
             "url": "https://news.am/hy/news/1084675",
             "date": "2026-12-31T15:22:00.000Z",
@@ -11143,30 +11167,6 @@
             "url": "https://news.am/hy/news/1084659",
             "date": "2026-12-31T14:25:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/esVujMDgE91c8KGZ.webp"
-          },
-          {
-            "title": "Financial Times. Պուտինը 2027–ին ավելի շուտ կգնա Ուկրաինայում պատերազմի սրման, քան լուրջ բանակցությունների",
-            "url": "https://news.am/hy/news/1084642",
-            "date": "2026-12-31T14:22:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/G2WsuuKOILqD7OLn.webp"
-          },
-          {
-            "title": "Պուտինը Ամանորի ուղերձում շնորհակալություն է հայտնել զինվորականներին ցուցաբերվող «համաժողովրդական աջակցության» համար",
-            "url": "https://news.am/hy/news/1084648",
-            "date": "2026-12-31T13:06:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/jSPd4G0yQQELoCpo.webp"
-          },
-          {
-            "title": "Սերժ Սարգսյանի անունից ծաղկեպսակ է դրվել «Եռաբլուր» զինվորական պանթեոնում",
-            "url": "https://news.am/hy/news/1084650",
-            "date": "2026-12-31T13:04:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/Yigi29yKagwfS2om.webp"
-          },
-          {
-            "title": "Չինաստանը կոչ է արել ԱՄՆ-ին դադարեցնել Թայվանի զինումը",
-            "url": "https://news.am/hy/news/1084617",
-            "date": "2026-12-31T12:20:00.000Z",
-            "image": "https://news.am/storage/media/26/09/10/12bGiEsciWCJnYZe.webp"
           }
         ]
       },
@@ -11505,6 +11505,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Օրական 40 գրամ պինդ պանիր ուտելը նպաստում է սրտի հիվանդությունների վտանգինվազմանը. CRFSN",
+            "url": "https://med.news.am/hy/news/43511",
+            "date": "2026-12-31T16:18:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/30/SiPEClZuXOkOolcN.webp"
+          },
+          {
             "title": "Հնեցված սխտորի միացությունը մեծացրել է տարեց մկների թաթերից կառչելու ուժը. Cell Metab",
             "url": "https://med.news.am/hy/news/43510",
             "date": "2026-12-31T14:41:00.000Z",
@@ -11557,12 +11563,6 @@
             "url": "https://med.news.am/hy/news/43502",
             "date": "2026-12-30T14:37:00.000Z",
             "image": "https://med.news.am/static/news/b/2025/11/39930.jpg"
-          },
-          {
-            "title": "Հղիության ընթացքում հոգնածության պատճառը հնարավոր է՝ լինի երկաթի պակասից, նույնիսկ առանց սակավարյունության. հետազոտություն",
-            "url": "https://med.news.am/hy/news/43500",
-            "date": "2026-12-30T12:54:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/09/41968.jpg"
           }
         ]
       },
@@ -11570,6 +11570,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Լոռու մարզում ոստիկանության ծառայողը հրшզենային վնասվածքով տեղափոխվել է «Վանաձոր» բժշկական կենտրոն․ shamshyan.com",
+            "url": "https://news.am/hy/news/1084678",
+            "date": "2026-12-31T15:45:08.000Z",
+            "image": "https://news.am/storage/media/26/12/31/i5G1iYYbNm8jZL0G.webp"
+          },
           {
             "title": "Փարպիի, Արտաշավանի, Հարթավանի, Ապարանի, Նիգավանի ճանապարհներին տեղի է ունեցել մի քանի ավտովթար",
             "url": "https://news.am/hy/news/1084666",
@@ -11623,12 +11629,6 @@
             "url": "https://news.am/hy/news/1084570",
             "date": "2026-12-31T06:59:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/FndToHjuxxmkEwcR.webp"
-          },
-          {
-            "title": "Թուրքիայում զբոսաշրջային ավտոբուսն ընկել է անդունդը․ զոհվել է 23 մարդ",
-            "url": "https://news.am/hy/news/1084565",
-            "date": "2026-12-31T06:01:33.000Z",
-            "image": "https://news.am/storage/media/26/12/31/cUVJszyCwUx1GYfV.webp"
           }
         ]
       },
@@ -11771,10 +11771,34 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Канада заявила, что США следует воздержаться от новых ударов по Кубе",
+            "url": "https://news.am/ru/news/1084671",
+            "date": "2026-12-31T16:25:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/Istk6Aoed8FNcXop.webp"
+          },
+          {
+            "title": "Си Цзиньпин: встреча лидеров КНР, РФ и США в Шэньчжэне помогла стабильности",
+            "url": "https://news.am/ru/news/1084656",
+            "date": "2026-12-31T15:38:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/KpKsojtfep7yx0z6.webp"
+          },
+          {
+            "title": "Изменились место и время покушения на убийство: Артур Сукоян",
+            "url": "https://news.am/ru/news/1084677",
+            "date": "2026-12-31T15:37:55.000Z",
+            "image": "https://news.am/storage/media/26/12/31/tF1MMOlze1XppXjh.webp"
+          },
+          {
             "title": "TMZ: Клинтона обвинили в сексуальном насилии над ребенком на ранчо Эпштейна",
             "url": "https://news.am/ru/news/1084654",
             "date": "2026-12-31T15:23:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/QfgaEwakwufx2ADa.webp"
+          },
+          {
+            "title": "Франция готова содействовать реализации TRIPP и ведёт переговоры с партнёрами",
+            "url": "https://news.am/ru/news/1084675",
+            "date": "2026-12-31T15:22:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/tivV4x5WVpFisikG.webp"
           },
           {
             "title": "Мы не представляем Армению без Арцаха и будем бороться за то, чтобы вновь открыть эту страницу: представитель молодёжи АРФД в «Ераблуре»",
@@ -11805,30 +11829,6 @@
             "url": "https://news.am/ru/news/1084642",
             "date": "2026-12-31T14:22:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/G2WsuuKOILqD7OLn.webp"
-          },
-          {
-            "title": "Путин выступил с новогодним обращением: Он поблагодарил россиян за «умение отвечать на вызовы времени» и «всенародную поддержку» военных",
-            "url": "https://news.am/ru/news/1084648",
-            "date": "2026-12-31T13:06:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/jSPd4G0yQQELoCpo.webp"
-          },
-          {
-            "title": "От имени Сержа Саргсяна возложили венок в воинском пантеоне «Ераблур»",
-            "url": "https://news.am/ru/news/1084650",
-            "date": "2026-12-31T13:04:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/Yigi29yKagwfS2om.webp"
-          },
-          {
-            "title": "Китай призвал США прекратить вооружать Тайвань",
-            "url": "https://news.am/ru/news/1084617",
-            "date": "2026-12-31T12:20:00.000Z",
-            "image": "https://news.am/storage/media/26/09/10/12bGiEsciWCJnYZe.webp"
-          },
-          {
-            "title": "«Поздравляю вас»: мое новогоднее обращение готово — Пашинян (видео)",
-            "url": "https://news.am/ru/news/1084640",
-            "date": "2026-12-31T11:52:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/dDpftgviEFIswZwg.webp"
           }
         ]
       },
@@ -12167,6 +12167,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "CRFSN: 40 граммов твердого сыра в день связаны со снижением риска болезней сердца",
+            "url": "https://med.news.am/ru/news/43511",
+            "date": "2026-12-31T16:18:00.000Z",
+            "image": "https://med.news.am/storage/media/26/12/30/SiPEClZuXOkOolcN.webp"
+          },
+          {
             "title": "Cell Metab: соединение из выдержанного чеснока усилило хват у старых мышей",
             "url": "https://med.news.am/ru/news/43510",
             "date": "2026-12-31T14:41:00.000Z",
@@ -12219,12 +12225,6 @@
             "url": "https://med.news.am/ru/news/43502",
             "date": "2026-12-30T14:37:00.000Z",
             "image": "https://med.news.am/static/news/b/2025/11/39930.jpg"
-          },
-          {
-            "title": "Исследование: Усталость при беременности может быть вызвана нехваткой железа даже без анемии",
-            "url": "https://med.news.am/ru/news/43500",
-            "date": "2026-12-30T12:54:00.000Z",
-            "image": "https://med.news.am/static/news/b/2026/09/41968.jpg"
           }
         ]
       },
@@ -12232,6 +12232,18 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "В Испании задержали трех подозреваемых в нападении на Санта-Клауса",
+            "url": "https://news.am/ru/news/1084664",
+            "date": "2026-12-31T16:10:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/rpnrckZKRa8jm5Ry.webp"
+          },
+          {
+            "title": "В Лорийской области сотрудника полиции с огнестрельным ранением доставили в медцентр «Ванадзор» — shamshyan.com",
+            "url": "https://news.am/ru/news/1084678",
+            "date": "2026-12-31T15:45:08.000Z",
+            "image": "https://news.am/storage/media/26/12/31/i5G1iYYbNm8jZL0G.webp"
+          },
           {
             "title": "На дорогах в районе Парпи, Арташавана, Артавана, Апарана и Нигавана произошло несколько ДТП",
             "url": "https://news.am/ru/news/1084666",
@@ -12279,18 +12291,6 @@
             "url": "https://news.am/ru/news/1084587",
             "date": "2026-12-31T07:47:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/WC8oUrAeNNW7rIQ5.webp"
-          },
-          {
-            "title": "The Times: в Великобритании частично затопило строящийся HMS Glasgow",
-            "url": "https://news.am/ru/news/1084570",
-            "date": "2026-12-31T06:59:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/FndToHjuxxmkEwcR.webp"
-          },
-          {
-            "title": "В Турции 23 человека погибли при падении туристического автобуса в пропасть",
-            "url": "https://news.am/ru/news/1084565",
-            "date": "2026-12-31T06:01:33.000Z",
-            "image": "https://news.am/storage/media/26/12/31/cUVJszyCwUx1GYfV.webp"
           }
         ]
       },
