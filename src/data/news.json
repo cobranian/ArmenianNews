@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:23:49.984Z",
+  "generatedAt": "2026-12-31T13:24:10.855Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Փրկարարներն իրականացրել են առատ ձյան հետևանքով առաջացած վտանգների վերացման աշխատանքներ",
+            "url": "https://hy.armradio.am/archives/780561",
+            "date": "2026-12-31T13:18:14.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6881-768x512.jpeg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Ողջ Հայաստանում ձյուն է տեղում, մի շարք տարածաշրջաններում ճանապարհներին բուք է",
             "url": "https://hy.armradio.am/archives/780547",
             "date": "2026-12-31T10:53:11.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-12-30T17:11:30.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/09/MHM0166227-768x488.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Գագիկ Խաչատրյանի խափանման միջոց կալանքի ժամկետը երկարաձգվեց 2 ամսով",
-            "url": "https://hy.armradio.am/archives/780491",
-            "date": "2026-12-30T16:56:13.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2021/10/Dat.jpg",
-            "category": "Հասարակություն"
           }
         ]
       },
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Հորմուզի նեղուցում գիշերը յոթ տանկեր պայթել է ականներից",
+            "url": "https://hy.armradio.am/archives/780554",
+            "date": "2026-12-31T12:51:17.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/2024755986_0_43_800_493_1920x0_80_0_0_d768d0727ffb97fd7e6f7a26472b8d97.jpg-768x432.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Թրամփը քննարկում է Իրանի դեմ նոր հարվածների հնարավորությունը, Թեհրանը հայտարարում է, որ «պատրաստ են մարտի»",
             "url": "https://hy.armradio.am/archives/780551",
             "date": "2026-12-31T11:36:16.000Z",
@@ -1436,13 +1443,6 @@
             "date": "2026-12-29T17:51:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/tsighara-large_thumbnail-768x461.webp",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Աշխարհի տարբեր երկրներում բողոքի ցույցեր են անցկացվել՝ ի պաշտպանություն Կուբայի",
-            "url": "https://hy.armradio.am/archives/780076",
-            "date": "2026-12-29T08:51:20.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6863-768x487.jpeg",
-            "category": "Միջազգային"
           }
         ]
       },
@@ -6885,6 +6885,20 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Nikol Pashinyan define su hoja de ruta para 2027: referéndum europeo, relación con Rusia y el dilema de la “Armenia real”",
+          "url": "https://soyarmenio.com/pashinyan-hoja-ruta-2027-referendum/",
+          "date": "2026-12-31T13:10:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-hoja-ruta-767x511.jpg",
+          "rubric": "politique"
+        },
+        {
+          "title": "Bancos de Armenia generan ganancia récord desde el inicio de la guerra en Ucrania",
+          "url": "https://soyarmenio.com/bancos-armenia-ganancia-record-guerra-ucrania/",
+          "date": "2026-12-31T12:45:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/bancos-armenia.jpg",
+          "rubric": "economie"
+        },
+        {
           "title": "Armenia recupera más de US$900 millones de en bienes y fondos de origen ilegal",
           "url": "https://soyarmenio.com/armenia-recupera-millones-bienes-fondos-ilegales/",
           "date": "2026-12-31T12:10:00.000Z",
@@ -6939,20 +6953,6 @@
           "date": "2026-12-30T15:00:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/09/base-militar-rusa-767x511-1.jpg",
           "rubric": "politique"
-        },
-        {
-          "title": "Lionel Messi es inversor indirecto en Firebird, el megaproyecto de inteligencia artificial en Armenia",
-          "url": "https://soyarmenio.com/lionel-messi-inversor-indirecto-firebird-ia-armenia/",
-          "date": "2026-12-30T14:27:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/Hovagimyan-messi.jpg",
-          "rubric": "economie"
-        },
-        {
-          "title": "Arqueólogos excavan una misteriosa cueva con puertas de piedra en Aghdzk",
-          "url": "https://soyarmenio.com/excavan-cueva-puertas-piedra-aghdzk-armenia/",
-          "date": "2026-12-30T14:00:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/puertas-piedra-aghdzk-768x576.jpg",
-          "rubric": "societe"
         }
       ]
     },
@@ -6960,6 +6960,12 @@
       "categoryKey": "politica",
       "label": "Política",
       "articles": [
+        {
+          "title": "Nikol Pashinyan define su hoja de ruta para 2027: referéndum europeo, relación con Rusia y el dilema de la “Armenia real”",
+          "url": "https://soyarmenio.com/pashinyan-hoja-ruta-2027-referendum/",
+          "date": "2026-12-31T13:10:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/pashinyan-hoja-ruta-767x511.jpg"
+        },
         {
           "title": "Armenia recupera más de US$900 millones de en bienes y fondos de origen ilegal",
           "url": "https://soyarmenio.com/armenia-recupera-millones-bienes-fondos-ilegales/",
@@ -7013,12 +7019,6 @@
           "url": "https://soyarmenio.com/armenia-principal-socio-comercial-georgia-bojorishvili/",
           "date": "2026-12-26T13:27:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/bojorishvili-tripp-georgia-768x512.jpg"
-        },
-        {
-          "title": "Armenia y Georgia buscan alinear sus proyectos de transporte y aduanas en plena reconfiguración del Cáucaso Meridional",
-          "url": "https://soyarmenio.com/armenia-georgia-alinean-proyectos-transporte-aduana/",
-          "date": "2026-12-26T12:30:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/2026/12/armenia-georgia-aduana-767x430.jpg"
         }
       ]
     },
@@ -7159,6 +7159,12 @@
       "label": "Economía",
       "articles": [
         {
+          "title": "Bancos de Armenia generan ganancia récord desde el inicio de la guerra en Ucrania",
+          "url": "https://soyarmenio.com/bancos-armenia-ganancia-record-guerra-ucrania/",
+          "date": "2026-12-31T12:45:00.000Z",
+          "image": "https://soyarmenio.com/wp-content/uploads/bancos-armenia.jpg"
+        },
+        {
           "title": "¿Tienes piso, alquilas o manejas un comercio en Armenia? Cuatro reformas legales cambian las reglas desde el 1 de enero de 2027",
           "url": "https://soyarmenio.com/armenia-reformas-legales-reglas-enero-2027/",
           "date": "2026-12-31T08:02:00.000Z",
@@ -7211,12 +7217,6 @@
           "url": "https://soyarmenio.com/record-armenia-construccion-rutas-2026/",
           "date": "2026-12-29T11:02:00.000Z",
           "image": "https://soyarmenio.com/wp-content/uploads/2026/12/Armenia-construccion-rutas-768x526.jpg"
-        },
-        {
-          "title": "En Armenia hay 693 niños y jubilados por cada 1.000 personas en edad laboral",
-          "url": "https://soyarmenio.com/armenia-ninos-jubilados-edad-laboral/",
-          "date": "2026-12-29T10:02:00.000Z",
-          "image": "https://soyarmenio.com/wp-content/uploads/jubilados-ancianos.jpg"
         }
       ]
     },
@@ -11109,10 +11109,28 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Պուտին ամանորյա ուղերձում շնորհակալություն է հայտնել զինվորականներին ցուցաբերվող «համաժողովրդական աջակցության» համար",
+            "url": "https://news.am/hy/news/1084648",
+            "date": "2026-12-31T13:06:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/jSPd4G0yQQELoCpo.webp"
+          },
+          {
+            "title": "Սերժ Սարգսյանի անունից ծաղկեպսակ է դրվել «Եռաբլուր» զինվորական պանթեոնում",
+            "url": "https://news.am/hy/news/1084650",
+            "date": "2026-12-31T13:04:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/Yigi29yKagwfS2om.webp"
+          },
+          {
             "title": "Չինաստանը կոչ է արել ԱՄՆ-ին դադարեցնել Թայվանի զինումը",
             "url": "https://news.am/hy/news/1084617",
             "date": "2026-12-31T12:20:00.000Z",
             "image": "https://news.am/storage/media/26/09/10/12bGiEsciWCJnYZe.webp"
+          },
+          {
+            "title": "Ինձ տեղեկացրել են, որ մանդատը չի վերցրել. Նորայր Հակոբյանը՝ ՔՊ-ի համայնքապետի թեկնածուի մասին",
+            "url": "https://news.am/hy/news/1084641",
+            "date": "2026-12-31T12:07:59.000Z",
+            "image": "https://i.ytimg.com/vi/Wax4E5xJn8A/maxresdefault.jpg"
           },
           {
             "title": "«Աչքներդ լույս». Ամանորյա ուղերձս պատրաստ է. Փաշինյան (վիդեո)",
@@ -11149,24 +11167,6 @@
             "url": "https://news.am/hy/news/1084632",
             "date": "2026-12-31T11:21:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/Ag9ARQZanCZQm4s8.webp"
-          },
-          {
-            "title": "CNN. ԿՀՎ-ն պարզել է, որ կուբայական անօդաչուները չեն կարող հասնել ԱՄՆ",
-            "url": "https://news.am/hy/news/1084607",
-            "date": "2026-12-31T11:19:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/Yl2GyZOJg74dAEjC.webp"
-          },
-          {
-            "title": "Հայաստանն ազատ չէ, քանի դեռ Հայաստանի կառավարիչները չեն իրականացնում հայ ժողովրդի իղձերը. Սերժ Սարգսյան",
-            "url": "https://news.am/hy/news/1084630",
-            "date": "2026-12-31T11:18:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/2TVrqTrwd3uCndPr.webp"
-          },
-          {
-            "title": "Աղոթում և մաղթում ենք, որ արդարությունը վերականգնվի և Դավիթը շուտով վերադառնա հարազատ օջախ. Ռուբեն Սրբազան",
-            "url": "https://news.am/hy/news/1084623",
-            "date": "2026-12-31T10:24:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/zSLFMUPhWHU3KZg6.webp"
           }
         ]
       },
@@ -11307,6 +11307,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "FT. Հիշողության չիպերի գների պատճառով Եվրոպայում նվազել են չինական սմարթֆոնների վաճառքները",
+            "url": "https://news.am/hy/news/1084606",
+            "date": "2026-12-31T12:50:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/ynNy51iQJwyY2Com.webp"
+          },
+          {
             "title": "Հայաստանի էներգետիկ 2026-ը. ահա այսպիսի էներգետիկ «անկախացում». Վահե Դավթյան",
             "url": "https://news.am/hy/news/1084616",
             "date": "2026-12-31T10:13:00.000Z",
@@ -11359,12 +11365,6 @@
             "url": "https://news.am/hy/news/1084458",
             "date": "2026-12-30T12:00:00.000Z",
             "image": "https://news.am/storage/media/26/12/30/dtnbMsBAoAAymIh6.webp"
-          },
-          {
-            "title": "Արդշինբանկի վարչության նախագահ Արտակ Անանյանի ուղերձը. 2026 թվականի արդյունքների ամփոփում",
-            "url": "https://news.am/hy/news/1084442",
-            "date": "2026-12-30T11:15:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/kFdepnC9bn5ldcVd.webp"
           }
         ]
       },
@@ -11571,6 +11571,18 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Անօդաչու թռչող սարքը հարվածել է Սուդանի հյուրանոցներից մեկին․ զոհվել է Al Jazeera-ի օպերատորը",
+            "url": "https://news.am/hy/news/1084627",
+            "date": "2026-12-31T13:21:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/myMxbRDIlfxvE8b0.webp"
+          },
+          {
+            "title": "Կոտայքի մարզում կրակելով սատկացրել են Արցախից տեղահանվածների անասուններին հսկող 3 շներին",
+            "url": "https://news.am/hy/news/1084645",
+            "date": "2026-12-31T12:44:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/wVgCZcVlIg0dv3a1.webp"
+          },
+          {
             "title": "Կազանում հրդեհ է բռնկվել 4,3 հազար քմ մակերեսով պոլիէթիլենի պահեստում",
             "url": "https://news.am/hy/news/1084605",
             "date": "2026-12-31T10:48:00.000Z",
@@ -11617,18 +11629,6 @@
             "url": "https://news.am/hy/news/1084554",
             "date": "2026-12-31T04:19:00.000Z",
             "image": "https://news.am/storage/media/26/10/30/Nr7ZeSBKexgM4tbT.webp"
-          },
-          {
-            "title": "Թռիչք Պիզայի աշտարակից հարյուրավոր զբոսաշրջիկների աչքի առաջ և փախուստի անհաջող փորձ",
-            "url": "https://news.am/hy/news/1084416",
-            "date": "2026-12-31T01:42:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/jy8tscf4psKN8zeG.webp"
-          },
-          {
-            "title": "Կալիֆոռնիայում կապամոնտաժեն հանրահայտ ամերիկյան բլրակները՝ ատրակցիոնի վտանգավորության մասին բողոքներից հետո",
-            "url": "https://news.am/hy/news/1084527",
-            "date": "2026-12-30T18:38:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/8aGRnmwIegz3OrYU.webp"
           }
         ]
       },
@@ -11636,6 +11636,12 @@
         "categoryKey": "society",
         "label": "Հասարակություն",
         "articles": [
+          {
+            "title": "Մեր նպատակն է, որ յուրաքանչյուր սփյուռքահայ ՀՀ-ում տեսնի ապրելու, աշխատելու, կրթվելու հնարավորություն. Սինանյանի ուղերձը",
+            "url": "https://news.am/hy/news/1084651",
+            "date": "2026-12-31T13:08:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/NFwUwudBigqABjoS.webp"
+          },
           {
             "title": "«Հայաստանը անկլավի վերածելու վտանգը չի վերացել». Գառնիկ Դանիելյանն ամփոփում է 2026-ը և կոչ անում համախմբվել",
             "url": "https://news.am/hy/news/1084639",
@@ -11689,12 +11695,6 @@
             "url": "https://news.am/hy/news/1084386",
             "date": "2026-12-30T07:31:00.000Z",
             "image": "https://news.am/storage/media/26/12/30/x7fUa1vTjnlSRC7w.webp"
-          },
-          {
-            "title": "Ընտանեկան բռնության ենթարկված անձանց համար թեժ գիծ կգործարկվի",
-            "url": "https://news.am/hy/news/1084379",
-            "date": "2026-12-30T07:11:52.000Z",
-            "image": "https://news.am/storage/media/26/12/30/D0SvYMMQswwBGfNk.webp"
           }
         ]
       },
@@ -11771,6 +11771,12 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Путин выступил с новогодним обращением: Он поблагодарил россиян за «умение отвечать на вызовы времени» и «всенародную поддержку» военных",
+            "url": "https://news.am/ru/news/1084648",
+            "date": "2026-12-31T13:06:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/jSPd4G0yQQELoCpo.webp"
+          },
+          {
             "title": "Китай призвал США прекратить вооружать Тайвань",
             "url": "https://news.am/ru/news/1084617",
             "date": "2026-12-31T12:20:00.000Z",
@@ -11823,12 +11829,6 @@
             "url": "https://news.am/ru/news/1084630",
             "date": "2026-12-31T11:18:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/2TVrqTrwd3uCndPr.webp"
-          },
-          {
-            "title": "В 2027 году мы столкнёмся со следующими вызовами: прогнозы Андраника Теваняна",
-            "url": "https://news.am/ru/news/1084619",
-            "date": "2026-12-31T10:20:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/HzQxR5jlF7WIGb43.webp"
           }
         ]
       },
@@ -11969,6 +11969,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "FT: в Европе снизились продажи китайских смартфонов из-за цен на чипы памяти",
+            "url": "https://news.am/ru/news/1084606",
+            "date": "2026-12-31T12:50:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/ynNy51iQJwyY2Com.webp"
+          },
+          {
             "title": "Энергетика Армении в 2026 году: вот такая энергетическая «независимость» — Ваге Давтян",
             "url": "https://news.am/ru/news/1084616",
             "date": "2026-12-31T10:13:00.000Z",
@@ -12021,12 +12027,6 @@
             "url": "https://news.am/ru/news/1084458",
             "date": "2026-12-30T12:00:00.000Z",
             "image": "https://news.am/storage/media/26/12/30/dtnbMsBAoAAymIh6.webp"
-          },
-          {
-            "title": "Обращение председателя правления Ардшинбанка Артака Ананяна: итоги 2026 года",
-            "url": "https://news.am/ru/news/1084442",
-            "date": "2026-12-30T11:15:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/kFdepnC9bn5ldcVd.webp"
           }
         ]
       },
@@ -12233,6 +12233,18 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "Беспилотник атаковал гостиницу в Судане, погиб оператор Al Jazeera",
+            "url": "https://news.am/ru/news/1084627",
+            "date": "2026-12-31T13:21:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/myMxbRDIlfxvE8b0.webp"
+          },
+          {
+            "title": "В Котайкской области застрелили трёх собак, охранявших скот переселенцев из Арцаха",
+            "url": "https://news.am/ru/news/1084645",
+            "date": "2026-12-31T12:44:00.000Z",
+            "image": "https://news.am/storage/media/26/12/31/wVgCZcVlIg0dv3a1.webp"
+          },
+          {
             "title": "В Казани загорелся склад полиэтилена площадью 4,3 тыс. кв. м",
             "url": "https://news.am/ru/news/1084605",
             "date": "2026-12-31T10:48:00.000Z",
@@ -12279,18 +12291,6 @@
             "url": "https://news.am/ru/news/1084554",
             "date": "2026-12-31T04:19:00.000Z",
             "image": "https://news.am/storage/media/26/10/30/Nr7ZeSBKexgM4tbT.webp"
-          },
-          {
-            "title": "Прыжок с Пизанской башни на глазах у сотен туристов и неудачный побег: итальянская полиция задержала любителя острых ощущений",
-            "url": "https://news.am/ru/news/1084416",
-            "date": "2026-12-31T01:42:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/jy8tscf4psKN8zeG.webp"
-          },
-          {
-            "title": "В Калифорнии демонтируют знаменитые американские горки после жалоб на опасность аттракциона",
-            "url": "https://news.am/ru/news/1084527",
-            "date": "2026-12-30T18:38:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/8aGRnmwIegz3OrYU.webp"
           }
         ]
       },
