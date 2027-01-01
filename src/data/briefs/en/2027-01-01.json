@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-01",
+  "lang": "en",
+  "generatedAt": "2027-01-01T03:30:39.823Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Armenian media on January 1 highlight New Year messages from leadership, a planned increase in citizenship fees, the renaming of a Glendale post office, and ongoing concerns regarding Armenians held in Azerbaijan.",
+  "topics": [
+    {
+      "title": "New Year messages from Armenian leadership",
+      "text": "Prime Minister Nikol Pashinyan stated that every citizen is now in a position to make history in his New Year address. National Assembly President Ruben Rubinyan also issued a separate New Year message.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armradio",
+          "url": "https://en.armradio.am/2027/01/01/prime-minister-nikol-pashinyans-congratulatory-message-on-new-year/",
+          "title": "Prime Minister Nikol Pashinyan’s congratulatory message on New Year"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269683",
+          "title": "Every citizen is now in a position to make history – Prime Minister’s New Year message"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/en/article/1269684",
+          "title": "New Year message by RA NA President Ruben Rubinyan"
+        }
+      ]
+    },
+    {
+      "title": "Armenia plans fivefold increase in citizenship application fees",
+      "text": "The government plans to increase citizenship application fees fivefold and revise the terms for granting citizenship. The measure was reported as a significant change to the naturalization process.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/armenia-plans-to-increase-citizenship-application-fees-fivefold-and-revise-the-terms-for-granting-citizenship/",
+          "title": "Armenia plans to increase citizenship application fees fivefold and revise the terms for granting citizenship"
+        }
+      ]
+    },
+    {
+      "title": "Glendale post office renamed after Paul Ignatius",
+      "text": "A bill renaming the Glendale post office after former Navy Secretary Paul Ignatius has been signed into law. The legislation was championed by Congresswoman Friedman.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/bill-renaming-glendale-post-office-after-paul-ignatius-signed-into-law/",
+          "title": "Bill Renaming Glendale Post Office After Paul Ignatius Signed into Law"
+        },
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/congresswoman-friedman-bill-to-rename-glendale-post-office-in-honor-of-paul-ignatius-signed-into-law/",
+          "title": "Congresswoman Friedman Bill to Rename Glendale Post Office in Honor of Paul Ignatius Signed into Law"
+        }
+      ]
+    },
+    {
+      "title": "Armenians held in Azerbaijan described as captives by families",
+      "text": "Prime Minister Pashinian refuses to call Armenians held in Azerbaijan captives. Families of two detainees described surprise visits in Azerbaijan, highlighting the ongoing detention issue.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "californiacourier",
+          "url": "https://www.thecaliforniacourier.com/pashinian-refuses-to-call-armenians-held-in-azerbaijan-captives/",
+          "title": "Pashinian Refuses To Call Armenians Held In Azerbaijan Captives"
+        },
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/families-of-two-armenian-captives-describe-surprise-visits-in-azerbaijan/",
+          "title": "Families of Two Armenian Captives Describe Surprise Visits in Azerbaijan"
+        }
+      ]
+    },
+    {
+      "title": "Armenian American Museum partners with 2027 LA Art Show",
+      "text": "The Armenian American Museum has partnered with the 2027 LA Art Show for the 'Ashes and Echoes' exhibition. The collaboration was announced by multiple diaspora outlets.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "asbarez",
+          "url": "https://asbarez.com/armenian-american-museum-partners-with-2027-la-art-show-for-ashes-and-echoes-exhibition/",
+          "title": "Armenian American Museum Partners with 2027 LA Art Show for ‘Ashes and Echoes’ Exhibition"
+        },
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/armenian-american-museum-partners-with-2027-la-art-show-for-ashes-and-echoes-exhibition/",
+          "title": "Armenian American Museum Partners with 2027 LA Art Show for “Ashes and Echoes” Exhibition"
+        }
+      ]
+    },
+    {
+      "title": "Homenetmen delivers aid to displaced Artsakh families",
+      "text": "The Homenetmen Artsakh Fund delivered New Year food parcels to 210 displaced Artsakh families and gifts to 360 children. The humanitarian effort targets those displaced from Nagorno-Karabakh.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/homenetmen-artsakh-fund-delivers-new-year-food-parcels-to-210-displaced-artsakh-families-and-gifts-to-360-children/",
+          "title": "Homenetmen Artsakh Fund Delivers New Year Food Parcels to 210 Displaced Artsakh Families and Gifts to 360 Children"
+        }
+      ]
+    },
+    {
+      "title": "ARF outlines 2027 goals amid national survival rhetoric",
+      "text": "The Armenian Revolutionary Federation (ARF) entered 2027 framing the period as a matter of national survival. The party outlined its political priorities for the coming year.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "oragark",
+          "url": "https://www.oragark.com/the-arf-enters-2027-a-matter-of-national-survival/",
+          "title": "The ARF Enters 2027: A Matter of National Survival"
+        }
+      ]
+    }
+  ]
+}

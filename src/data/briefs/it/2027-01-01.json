@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "lang": "it",
+  "generatedAt": "2027-01-01T03:30:39.823Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna odierna evidenzia sviluppi politici, economici e sociali in Armenia, con attenzione anche alla diaspora e allo sport.",
+  "topics": [
+    {
+      "title": "Sovranità nella scelta dei partner internazionali",
+      "text": "Il ministro degli Esteri russo Lavrov ha ribadito che la scelta dei partner internazionali dell'Armenia è un diritto sovrano. La dichiarazione arriva in un contesto di ridefinizione degli equilibri regionali.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-choix-des-partenaires-internationaux-de-larmenie-est-un-droit-souverain-declare-lavrov/",
+          "title": "Le choix des partenaires internationaux de l’Arménie est un droit souverain, déclare Lavrov"
+        }
+      ]
+    },
+    {
+      "title": "Incontro tra prigionieri armeni a Baku e le loro famiglie",
+      "text": "Alcuni prigionieri armeni detenuti a Baku hanno potuto incontrare i propri familiari. L'evento rappresenta un raro momento di contatto umano in una situazione di forte tensione.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/des-prisonniers-armeniens-detenus-a-bakou-rencontrent-leurs-familles/",
+          "title": "Des prisonniers arméniens détenus à Bakou rencontrent leurs familles"
+        }
+      ]
+    },
+    {
+      "title": "Tariffe elettriche invariate nel 2027",
+      "text": "Le autorità hanno confermato che le tariffe dell'elettricità rimarranno stabili per il 2027. La misura mira a garantire prevedibilità per famiglie e imprese.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-tarifs-de-lelectricite-resteront-inchanges-en-2027/",
+          "title": "Les tarifs de l’électricité resteront inchangés en 2027"
+        }
+      ]
+    },
+    {
+      "title": "Record di forniture di gas da Gazprom, calo dall'Iran",
+      "text": "Gazprom ha annunciato consegne record di gas all'Armenia, mentre le importazioni dall'Iran sono in diminuzione. Il dato riflette mutamenti nelle rotte energetiche regionali.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/gazprom-annonce-des-livraisons-record-de-gaz-a-larmenie-alors-que-les-exportations-iraniennes-diminuent/",
+          "title": "Gazprom annonce des livraisons record de gaz à l’Arménie alors que les exportations iraniennes diminuent"
+        }
+      ]
+    },
+    {
+      "title": "Nuovo terminal da 330 milioni di dollari all'aeroporto di Zvartnots",
+      "text": "È in programma la costruzione di un nuovo terminal all'aeroporto di Erevan per un investimento di 330 milioni di dollari. L'opera punta a modernizzare lo scalo e aumentarne la capacità.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/zvartnots-un-nouveau-terminal-de-330-millions-de-dollars-pour-moderniser-laeroport-derevan",
+          "title": "Zvartnots : un nouveau terminal de 330 millions de dollars pour moderniser l’aéroport d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Morte del campione olimpico Levon Julfalakyan",
+      "text": "È deceduto Levon Julfalakyan, medaglia d'oro olimpica nella lotta. Il Comitato olimpico armeno ha definito la sua scomparsa una perdita irreparabile per lo sport nazionale.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mort-de-levon-julfalakyan-champion-olympique-de-lutte-une-perte-irreparable-selon-le-comite-olympique/",
+          "title": "Mort de Levon Julfalakyan, champion olympique de lutte : « une perte irréparable », selon le Comité olympique"
+        }
+      ]
+    },
+    {
+      "title": "Patrimonio armeno a Tbilisi e nel sud-est della Turchia",
+      "text": "Due reportage evidenziano la presenza storica armena a Tbilisi e nel sud-est della Turchia. Gli articoli documentano tracce architettoniche e culturali ancora visibili sul territorio.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/tbilissi-les-traces-toujours-vivantes-de-lhistoire-armenienne",
+          "title": "À Tbilissi, les traces toujours vivantes de l’histoire arménienne"
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/sur-les-traces-du-patrimoine-armenien-dans-le-sud-est-de-la-turquie",
+          "title": "Sur les traces du patrimoine arménien dans le sud-est de la Turquie"
+        }
+      ]
+    }
+  ]
+}

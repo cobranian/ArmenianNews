@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "lang": "fr",
+  "generatedAt": "2027-01-01T03:30:39.823Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "L'actualité arménienne est marquée par des développements diplomatiques, économiques et sociaux, ainsi que par le décès d'une figure sportive majeure.",
+  "topics": [
+    {
+      "title": "Relations diplomatiques et partenariats stratégiques",
+      "text": "Le ministre russe des Affaires étrangères Sergueï Lavrov a réaffirmé le droit souverain de l'Arménie à choisir ses partenaires internationaux. Parallèlement, le ministre arménien de l'Administration territoriale a évoqué l'intérêt du pays pour la proposition nucléaire de Rosatom, tandis que le poste frontière de Margara avec la Turquie est déclaré prêt à fonctionner.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-choix-des-partenaires-internationaux-de-larmenie-est-un-droit-souverain-declare-lavrov/",
+          "title": "Le choix des partenaires internationaux de l’Arménie est un droit souverain, déclare Lavrov"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-ministre-armenien-evoque-linteret-pour-la-proposition-nucleaire-de-rosatom/",
+          "title": "Le ministre arménien évoque l’intérêt pour la proposition nucléaire de Rosatom"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/margara-le-ministre-khudatyan-affirme-que-le-poste-frontiere-avec-la-turquie-est-pret-a-fonctionner/",
+          "title": "Margara : le ministre Khudatyan affirme que le poste frontière avec la Turquie est prêt à fonctionner"
+        }
+      ]
+    },
+    {
+      "title": "Évolution du secteur énergétique",
+      "text": "Gazprom a annoncé des livraisons record de gaz à l'Arménie dans un contexte de diminution des exportations iraniennes. Le gouvernement a par ailleurs confirmé que les tarifs de l'électricité resteront inchangés en 2027.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-tarifs-de-lelectricite-resteront-inchanges-en-2027/",
+          "title": "Les tarifs de l’électricité resteront inchangés en 2027"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/gazprom-annonce-des-livraisons-record-de-gaz-a-larmenie-alors-que-les-exportations-iraniennes-diminuent/",
+          "title": "Gazprom annonce des livraisons record de gaz à l’Arménie alors que les exportations iraniennes diminuent"
+        }
+      ]
+    },
+    {
+      "title": "Investissements dans les infrastructures de transport",
+      "text": "L'entreprise française Egis International a été mandatée pour réaliser les avant-projets ferroviaires et routiers. L'aéroport de Zvartnots à Erevan bénéficiera d'un nouveau terminal financé à hauteur de 330 millions de dollars.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/lentreprise-francaise-egis-international-est-chargee-des-avant-projets-ferroviaires-et-routiers-en",
+          "title": "L’entreprise française Egis International est chargée des avant-projets ferroviaires et routiers en Arménie."
+        },
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/zvartnots-un-nouveau-terminal-de-330-millions-de-dollars-pour-moderniser-laeroport-derevan",
+          "title": "Zvartnots : un nouveau terminal de 330 millions de dollars pour moderniser l’aéroport d’Erevan"
+        }
+      ]
+    },
+    {
+      "title": "Situation des prisonniers arméniens à Bakou",
+      "text": "Des détenus arméniens incarcérés à Bakou ont pu rencontrer leurs familles, selon les informations relayées par les médias arméniens.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/des-prisonniers-armeniens-detenus-a-bakou-rencontrent-leurs-familles/",
+          "title": "Des prisonniers arméniens détenus à Bakou rencontrent leurs familles"
+        }
+      ]
+    },
+    {
+      "title": "Décès du champion olympique Levon Julfalakyan",
+      "text": "Le lutteur Levon Julfalakyan, champion olympique aux Jeux de 1988, est décédé. Le Comité olympique national a qualifié cette disparition de « perte irréparable » pour le sport arménien.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mort-de-levon-julfalakyan-champion-olympique-de-lutte-une-perte-irreparable-selon-le-comite-olympique/",
+          "title": "Mort de Levon Julfalakyan, champion olympique de lutte : « une perte irréparable », selon le Comité olympique"
+        }
+      ]
+    },
+    {
+      "title": "Mesures économiques pour les petites entreprises",
+      "text": "Le seuil de chiffre d'affaires définissant les micro-entreprises a été relevé à 50 millions de drams, une mesure qui modifie le cadre fiscal et réglementaire pour ces structures.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/le-seuil-de-chiffre-daffaires-des-micro-entreprises-porte-50-millions-de-drams",
+          "title": "Le seuil de chiffre d’affaires des micro-entreprises porté à 50 millions de drams"
+        }
+      ]
+    },
+    {
+      "title": "Conditions météorologiques pour le Nouvel An",
+      "text": "Les services météorologiques prévoient de la neige, du brouillard et des vents forts sur le territoire arménien pour la période du Nouvel An.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "courrier",
+          "url": "https://courrier.am/neige-brouillard-et-vents-forts-attendus-en-armenie-pour-le-nouvel",
+          "title": "Neige, brouillard et vents forts attendus en Arménie pour le Nouvel An"
+        }
+      ]
+    }
+  ]
+}
