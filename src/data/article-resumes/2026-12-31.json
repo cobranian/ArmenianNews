@@ -917,7 +917,7 @@
     "lastCallAt": "2027-01-01T00:32:03.705Z"
   },
   "https://hy.armradio.am/archives/780591": {
-    "attempts": 8,
+    "attempts": 9,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780591",
     "lang": "hy",
@@ -926,7 +926,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2027/01/01-768x430.jpg",
     "rubric": "societe",
     "date": "2026-12-31T19:50:00.000Z",
-    "checkedAt": "2027-01-01T05:30:58.604Z"
+    "checkedAt": "2027-01-01T06:30:22.416Z"
   },
   "https://hy.armradio.am/archives/780594": {
     "attempts": 1,
@@ -2553,6 +2553,52 @@
     "hash": "33cb13be0b18",
     "lastCallAt": "2026-12-31T18:31:47.164Z"
   },
+  "https://news.am/hy/news/1084711": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1084711",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Axios․ Թրամփը դեռ չի որոշել՝ արդյոք ԱՄՆ-ն նոր հարվածներ կհասցնի Իրանին",
+    "image": "https://news.am/storage/media/26/12/31/2zlf3NmosBVrVbuO.webp",
+    "rubric": "politique",
+    "date": "2026-12-31T18:40:00.000Z",
+    "checkedAt": "2027-01-01T06:30:22.416Z",
+    "hash": "a9591bb6c29c",
+    "lastCallAt": "2027-01-01T06:30:22.416Z"
+  },
+  "https://news.am/hy/news/1084712": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ուկրաինայի նախագահ Վլադիմիր Զելենսկին դեկտեմբերի 31-ին հրապարակված հրամանագրով ազատել է Հետաքննությունների պետական բյուրոյի տնօրեն Ալեքսեյ Սուխաչևին պաշտոնից։ Սուխաչևը տնօրեն էր նշանակվել 2021 թվականի դեկտեմբերի 31-ին հինգ տարվա ժամկետով, իսկ նրա լիազորությունների ժամկետը պետք է ավարտվեր 2026 թվականի դեկտեմբերի 31-ին։ Նույն օրը Զելենսկին ազատել է նաև Վալերի Զալուժնին Մեծ Բրիտանիայում Ուկրաինայի դեսպանի պաշտոնից, ինչպես նաև Միջազգային ծովային կազմակերպությունում Ուկրաինայի մշտական ներկայացուցչի պաշտոնից, որը նա զբաղեցնում էր համատեղության կարգով։"
+    },
+    "url": "https://news.am/hy/news/1084712",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Զելենսկին պաշտոնից ազատել է Հետաքննությունների պետական բյուրոյի տնօրեն Սուխաչևին",
+    "image": "https://news.am/storage/media/26/12/31/MESjBAFi1FmjUwfN.webp",
+    "rubric": "politique",
+    "date": "2026-12-31T18:56:00.000Z",
+    "checkedAt": "2027-01-01T06:30:22.416Z",
+    "hash": "94c9e8c9ed27",
+    "lastCallAt": "2027-01-01T06:30:22.416Z"
+  },
+  "https://news.am/hy/news/1084714": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իսրայելի 12-րդ հեռուստաալիքը՝ հղումով իրազեկ աղբյուրների վրա, հաղորդեց, որ Իսրայելը պատրաստվում է իրավիճակի հնարավոր սրմանը՝ կապված արդեն առաջիկա օրերին Իրանին հարվածների վերսկսման հետ։ «Times of Israel»-ը էլ ավելի վաղ տեղեկացրել էր, որ Իսրայելի ուժային կառույցները բերվել են բարձրացված մարտական պատրաստության վիճակի՝ Իրանի և նրա դաշնակիցների հետ հակամարտության հնարավոր վերսկսման պատճառով։"
+    },
+    "url": "https://news.am/hy/news/1084714",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Իսրայելի հեռուստատեսության 12-րդ ալիք․ Իսրայելը պատրաստվում է Իրանին հնարավոր հարվածներ հասցնելուն",
+    "image": "https://news.am/storage/media/26/12/31/JIXLSqgKlSCk3qJL.webp",
+    "rubric": "politique",
+    "date": "2026-12-31T19:11:00.000Z",
+    "checkedAt": "2027-01-01T06:30:22.416Z",
+    "hash": "8152542e134d",
+    "lastCallAt": "2027-01-01T06:30:22.416Z"
+  },
   "https://news.am/hy/news/1084715": {
     "attempts": 1,
     "resumes": {
@@ -2568,6 +2614,22 @@
     "checkedAt": "2026-12-31T20:35:11.526Z",
     "hash": "bd2786949a74",
     "lastCallAt": "2026-12-31T20:35:11.526Z"
+  },
+  "https://news.am/hy/news/1084717": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Գերմանիայի ոստիկանությունը պատրաստվում է 2027 թվականի հունվարի 1-ի ամանորյա գիշերին հնարավոր անկարգությունների և հարձակումների, ներառյալ պայթուցիկ ճայթուկների կիրառմամբ։ Բերլինում կգործեն շուրջ 4000 ոստիկան և 260 ավտոպարեկախումբ, Հյուսիսային Հռենոս-Վեստֆալիայում՝ 8000 ոստիկան։ Ոստիկանությունը հատուկ վերահսկողության տակ է առել հրատեխնիկական միջոցները, քանի որ 2026 թվականին Համբուրգում ավելի հաճախ են առգրավվել 50–100 գրամ պայթուցիկ նյութ պարունակող ճայթուկներ։ Դրա հետևանքով Բերլին, Մայն, Ֆրանկֆուրտ, Քյոլն, Համբուրգ, Դյուսելդորֆ և Մյունխենի որոշ շրջաններում արգելվել է ճայթուկների օգտագործումը։"
+    },
+    "url": "https://news.am/hy/news/1084717",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Գերմանիայում ոստիկանությունը պատրաստվում է ամանորյա անկարգություններին",
+    "image": "https://news.am/storage/media/26/12/31/kAp91J1bU0rcE3I0.webp",
+    "rubric": "societe",
+    "date": "2026-12-31T19:41:00.000Z",
+    "checkedAt": "2027-01-01T06:30:22.416Z",
+    "hash": "6f575af3ba1e",
+    "lastCallAt": "2027-01-01T06:30:22.416Z"
   },
   "https://news.am/hy/news/1084719": {
     "attempts": 1,
@@ -2585,6 +2647,22 @@
     "hash": "36006bf506d1",
     "lastCallAt": "2026-12-31T19:31:36.335Z"
   },
+  "https://news.am/hy/news/1084720": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Իսրայելի մի քանի քաղաքների իշխանությունները դեկտեմբերի 31-ին հրապարակել են հանրային ապաստարանները՝ Իրանի շուրջ իրավիճակի սրման մտավախությունների պատճառով։ Kan պետական հեռուստաընկերությունը հաղորդել է, որ ապաստարանները փակ էին՝ հիմնականում վանդալիզմի դեպքերի պատճառով։ NYT թերթը գրել է, որ ԱՄՆ նախագահ Դոնալդ Թրամփը դիտարկում է Իրանի դեմ լայնածավալ հարվածներ վերսկսելու հնարավորությունը։"
+    },
+    "url": "https://news.am/hy/news/1084720",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Kan. Իսրայելի մի քանի քաղաքներում ռմբապաստարաններ են բացել",
+    "image": "https://news.am/storage/media/26/12/31/znRyKNsGgdFjMek3.webp",
+    "rubric": "politique",
+    "date": "2026-12-31T19:51:00.000Z",
+    "checkedAt": "2027-01-01T06:30:22.416Z",
+    "hash": "41e43a354c39",
+    "lastCallAt": "2027-01-01T06:30:22.416Z"
+  },
   "https://news.am/hy/news/1084724": {
     "attempts": 1,
     "resumes": {
@@ -2600,6 +2678,20 @@
     "checkedAt": "2026-12-31T19:31:36.335Z",
     "hash": "dbd81dbd40a9",
     "lastCallAt": "2026-12-31T19:31:36.335Z"
+  },
+  "https://news.am/hy/news/1084727": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://news.am/hy/news/1084727",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "Թրամփը Կուբայի կողմից Մար-ա-Լագոյին սպառնացող վտանգ չի տեսնում",
+    "image": "https://news.am/storage/media/26/12/31/Py7AWKTIaEyoEVxY.webp",
+    "rubric": "politique",
+    "date": "2026-12-31T19:57:00.000Z",
+    "checkedAt": "2027-01-01T06:30:22.416Z",
+    "hash": "4093a1bd03d6",
+    "lastCallAt": "2027-01-01T06:30:22.416Z"
   },
   "https://news.am/hy/news/1084728": {
     "attempts": 1,
@@ -4349,7 +4441,7 @@
     "lastCallAt": "2026-12-31T22:51:56.586Z"
   },
   "https://www.thecaliforniacourier.com/la-defense-est-la-responsabilite-partagee-de-toute-la-nation-et-non-pas-seulement-des-militaires/": {
-    "attempts": 8,
+    "attempts": 9,
     "resumes": {},
     "url": "https://www.thecaliforniacourier.com/la-defense-est-la-responsabilite-partagee-de-toute-la-nation-et-non-pas-seulement-des-militaires/",
     "lang": "fr",
@@ -4358,7 +4450,7 @@
     "image": "/cc/a8daad74730c6817.webp",
     "rubric": "opinion",
     "date": "2026-12-31T22:50:32.000Z",
-    "checkedAt": "2027-01-01T05:30:58.604Z"
+    "checkedAt": "2027-01-01T06:30:22.416Z"
   },
   "https://www.thecaliforniacourier.com/pashinian-refuses-to-call-armenians-held-in-azerbaijan-captives/": {
     "attempts": 1,
