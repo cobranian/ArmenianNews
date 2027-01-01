@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "History",
+      "title": "Tiridates the Great",
+      "text": "Under his reign, the Kingdom of Armenia became the first state to officially adopt Christianity.",
+      "spoken": "Under his reign, Armenia became the first Christian state in the world.",
+      "big": false
+    },
+    {
+      "eyebrow": "Childhood in Exile",
+      "title": "Raised in Rome",
+      "text": "After the murder of his father Khosrov II, the prince grew up in Rome, studying law, languages and military tactics.",
+      "spoken": "An orphan taken to Rome, he studied law and military tactics there.",
+      "big": false
+    },
+    {
+      "eyebrow": "Treaty of Nisibis",
+      "title": "298",
+      "text": "Following the Roman victory over the Persians, this treaty definitively restored Tiridates to the throne of Armenia.",
+      "spoken": "In 298, the Treaty of Nisibis definitively restored the king to his throne.",
+      "big": true
+    },
+    {
+      "eyebrow": "Khor Virap",
+      "title": "thirteen years",
+      "text": "Son of the murderer of Khosrov II, Gregory was thrown into a deep pit where he survived for thirteen years.",
+      "spoken": "Cast into a deep pit, the future saint Gregory survived there for thirteen years.",
+      "big": true
+    },
+    {
+      "eyebrow": "The Healing",
+      "title": "The Royal Baptism",
+      "text": "Stricken with madness after the martyrdom of holy virgins, Tiridates was cured by Gregory and baptized with his court.",
+      "spoken": "Stricken with madness, Tiridates was healed by Gregory and baptized with his court.",
+      "big": false
+    },
+    {
+      "eyebrow": "The Proclamation",
+      "title": "301",
+      "text": "According to tradition, the king made Christianity the state religion in 301 and destroyed the ancient pagan temples.",
+      "spoken": "According to tradition, the king made the new faith the state religion in 301.",
+      "big": true
+    },
+    {
+      "eyebrow": "Memory",
+      "title": "King and Saint",
+      "text": "Buried beside Gregory the Illuminator, Tiridates is now venerated as a saint by the Armenian Church.",
+      "spoken": "Buried beside Gregory, the king is venerated as a saint in Armenia.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Tiridates the Great",
+  "ytTitle": "Tiridates the Great, the King Who Made Armenia the First Christian State",
+  "ytLead": "Raised in Rome after the murder of his father, Tiridates the Great reclaimed the Arsacid throne of Armenia. His encounter with Gregory the Illuminator transformed the spiritual destiny of the entire nation.",
+  "ytQuestion": "Did you know the story of this Armenian king's conversion?",
+  "sourceHash": "92fe9e6bcb19e82cfb965b2a2527e403bf12b8470e1965503f38f22fbd2120d5",
+  "model": "gemini-flash-latest"
+}
