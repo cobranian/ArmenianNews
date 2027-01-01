@@ -1444,7 +1444,7 @@
     "lastCallAt": "2027-01-01T12:31:02.907Z"
   },
   "https://hy.armradio.am/archives/780598": {
-    "attempts": 20,
+    "attempts": 21,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780598",
     "lang": "hy",
@@ -1453,7 +1453,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2027/01/IMG_6882-768x576.jpeg",
     "rubric": "societe",
     "date": "2027-01-01T05:00:00.000Z",
-    "checkedAt": "2027-01-01T21:31:03.398Z"
+    "checkedAt": "2027-01-01T22:31:30.632Z"
   },
   "https://hy.armradio.am/archives/780602": {
     "attempts": 1,
@@ -1568,7 +1568,7 @@
     "lastCallAt": "2027-01-01T13:07:09.442Z"
   },
   "https://hy.armradio.am/archives/780630": {
-    "attempts": 10,
+    "attempts": 11,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780630",
     "lang": "hy",
@@ -1577,7 +1577,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2027/01/tun-768x368.jpg",
     "rubric": "societe",
     "date": "2027-01-01T13:38:00.000Z",
-    "checkedAt": "2027-01-01T21:31:03.398Z"
+    "checkedAt": "2027-01-01T22:31:30.632Z"
   },
   "https://hy.armradio.am/archives/780634": {
     "attempts": 1,
@@ -1596,7 +1596,7 @@
     "lastCallAt": "2027-01-01T15:31:17.998Z"
   },
   "https://hy.armradio.am/archives/780639": {
-    "attempts": 8,
+    "attempts": 9,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780639",
     "lang": "hy",
@@ -1605,7 +1605,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2022/01/hrdeh-768x508.png",
     "rubric": "societe",
     "date": "2027-01-01T15:21:02.000Z",
-    "checkedAt": "2027-01-01T21:31:03.398Z"
+    "checkedAt": "2027-01-01T22:31:30.632Z"
   },
   "https://med.news.am/hy/news/43513": {
     "attempts": 1,
@@ -3318,5 +3318,21 @@
     "checkedAt": "2027-01-01T17:31:28.346Z",
     "hash": "ffb33c302017",
     "lastCallAt": "2027-01-01T17:31:28.346Z"
+  },
+  "https://www.thecaliforniacourier.com/new-year-in-arabkir-turkey-a-childhood-memory-of-love-and-the-sacredness-of-creation/": {
+    "attempts": 1,
+    "resumes": {
+      "en": "The author reflects on childhood memories of New Year's Eve in Arabkir, Turkey, their town of birth. They recall the family home, the sound of a nearby spring, and the presence of their mother and grandmother. The occasion is described as a quiet, magical transition where the old year fades and the new year arrives full of hope."
+    },
+    "url": "https://www.thecaliforniacourier.com/new-year-in-arabkir-turkey-a-childhood-memory-of-love-and-the-sacredness-of-creation/",
+    "lang": "en",
+    "source": "californiacourier",
+    "title": "New Year in Arabkir, Turkey: A Childhood Memory of Love and the Sacredness of Creation",
+    "image": "/cc/5eed70de1ab25db8.webp",
+    "rubric": "societe",
+    "date": "2027-01-01T21:44:43.000Z",
+    "checkedAt": "2027-01-01T22:31:30.632Z",
+    "hash": "2095d0f9dd96",
+    "lastCallAt": "2027-01-01T22:31:30.632Z"
   }
 }
