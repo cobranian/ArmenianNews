@@ -1373,7 +1373,7 @@
     "lastCallAt": "2027-01-01T12:31:02.907Z"
   },
   "https://hy.armradio.am/archives/780598": {
-    "attempts": 12,
+    "attempts": 13,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780598",
     "lang": "hy",
@@ -1382,7 +1382,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2027/01/IMG_6882-768x576.jpeg",
     "rubric": "societe",
     "date": "2027-01-01T05:00:00.000Z",
-    "checkedAt": "2027-01-01T15:31:17.998Z"
+    "checkedAt": "2027-01-01T16:30:53.330Z"
   },
   "https://hy.armradio.am/archives/780602": {
     "attempts": 1,
@@ -1497,7 +1497,7 @@
     "lastCallAt": "2027-01-01T13:07:09.442Z"
   },
   "https://hy.armradio.am/archives/780630": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780630",
     "lang": "hy",
@@ -1506,7 +1506,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2027/01/tun-768x368.jpg",
     "rubric": "societe",
     "date": "2027-01-01T13:38:00.000Z",
-    "checkedAt": "2027-01-01T15:31:17.998Z"
+    "checkedAt": "2027-01-01T16:30:53.330Z"
   },
   "https://hy.armradio.am/archives/780634": {
     "attempts": 1,
@@ -1523,6 +1523,18 @@
     "checkedAt": "2027-01-01T15:31:17.998Z",
     "hash": "aae9b4e2840c",
     "lastCallAt": "2027-01-01T15:31:17.998Z"
+  },
+  "https://hy.armradio.am/archives/780639": {
+    "attempts": 1,
+    "resumes": {},
+    "url": "https://hy.armradio.am/archives/780639",
+    "lang": "hy",
+    "source": "armradio",
+    "title": "Հրդեհ պահեստային տարածքում․ դեպքի վայր են մեկնել ՆԳՆ ՓԾ մարտական հաշվարկներ",
+    "image": "https://hy.armradio.am/wp-content/uploads/2022/01/hrdeh-768x508.png",
+    "rubric": "societe",
+    "date": "2027-01-01T15:21:02.000Z",
+    "checkedAt": "2027-01-01T16:30:53.330Z"
   },
   "https://med.news.am/hy/news/43513": {
     "attempts": 1,
@@ -1935,6 +1947,22 @@
     "checkedAt": "2027-01-01T07:31:06.121Z",
     "hash": "e198949a58f8",
     "lastCallAt": "2027-01-01T07:31:06.121Z"
+  },
+  "https://news.am/hy/news/1084765": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Ալ Ջազեերայի հաղորդմամբ, Միացյալ Նահանգները դուրս են եկել ՅՈՒՆԵՍԿՕ-ից՝ չմարելով 757,1 մլն դոլարի պարտքը։ կազմակերպությունը հայտարարել է, որ ափսոսում է ԱՄՆ-ի դուրս գալու մասին, և նշել, որ դուռը բաց է մնացել Միացյալ Նահանգների հնարավոր վերադարձի համար։"
+    },
+    "url": "https://news.am/hy/news/1084765",
+    "lang": "hy",
+    "source": "newsam",
+    "title": "ԱՄՆ-ն դուրս է եկել ՅՈՒՆԵՍԿՕ-ից՝ չմարելով 757,1 մլն դոլարի պարտքը",
+    "image": "https://news.am/storage/media/26/11/02/GAtK8UCB6Vvw56Bo.webp",
+    "rubric": "politique",
+    "date": "2027-01-01T16:30:00.000Z",
+    "checkedAt": "2027-01-01T16:30:53.330Z",
+    "hash": "c88c425ec232",
+    "lastCallAt": "2027-01-01T16:30:53.330Z"
   },
   "https://news.am/hy/news/1084766": {
     "attempts": 1,
@@ -2537,6 +2565,22 @@
     "hash": "ab852e3fca6c",
     "lastCallAt": "2027-01-01T07:31:06.121Z"
   },
+  "https://news.am/ru/news/1084765": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Соединенные Штаты вышли из ЮНЕСКО, не погасив долг в размере 757,1 млн долларов, сообщает Al Jazeera. В заявлении организации говорится, что ЮНЕСКО сожалеет об этом решении. Агентство подчеркнуло, что дверь для возвращения США остается открытой."
+    },
+    "url": "https://news.am/ru/news/1084765",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "США покинули ЮНЕСКО, не погасив долг в размере 757,1 млн долларов",
+    "image": "https://news.am/storage/media/26/11/02/GAtK8UCB6Vvw56Bo.webp",
+    "rubric": "politique",
+    "date": "2027-01-01T16:30:00.000Z",
+    "checkedAt": "2027-01-01T16:30:53.330Z",
+    "hash": "910915ff16c3",
+    "lastCallAt": "2027-01-01T16:30:53.330Z"
+  },
   "https://news.am/ru/news/1084766": {
     "attempts": 1,
     "resumes": {
@@ -2758,7 +2802,7 @@
     "lastCallAt": "2027-01-01T14:31:12.745Z"
   },
   "https://news.am/ru/news/1084795": {
-    "attempts": 1,
+    "attempts": 2,
     "resumes": {},
     "url": "https://news.am/ru/news/1084795",
     "lang": "ru",
@@ -2767,6 +2811,22 @@
     "image": "https://news.am/storage/media/27/01/01/rD0DrTK4eAFcSKL4.webp",
     "rubric": "societe",
     "date": "2027-01-01T15:01:00.000Z",
-    "checkedAt": "2027-01-01T15:31:17.998Z"
+    "checkedAt": "2027-01-01T16:30:53.330Z"
+  },
+  "https://news.am/ru/news/1084797": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Инициатива «Мониторинг культурного наследия Арцаха» сообщила, что азербайджанские археологи в 2026 году работали в Азохской и Тагларской пещерах, Лейлатепе, Джанавартепе, Тигранакерте, Дадиванке и Шахри-Шарифане. Директор Института археологии Фархад Гулиев в интервью APA назвал Дадиванк «Худавенгом», Степанакерт — «Ханкенди», а Тигранакерт отнес к «памятникам Шахбулага», представляя армянские объекты как наследие Кавказской Албании. Эксперты указывают, что раскопки ведутся без участия армянских специалистов и переименование памятников нарушает Гаагскую конвенцию 1954 года и постановление Международного суда ООН от 7 декабря 2021 года. Парламентская ассамблея ПАСЕ в резолюции № 2391 выразила обеспокоенность судьбой Дадиванка и тенденцией «албанизации» армянского наследия."
+    },
+    "url": "https://news.am/ru/news/1084797",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Азербайджан продолжает представлять армянские памятники Арцаха как наследие Кавказской Албании",
+    "image": "https://news.am/storage/media/27/01/01/OWyV4DzsYlYuZ3Yf.webp",
+    "rubric": "politique",
+    "date": "2027-01-01T15:15:00.000Z",
+    "checkedAt": "2027-01-01T16:30:53.330Z",
+    "hash": "a2dda679abf4",
+    "lastCallAt": "2027-01-01T16:30:53.330Z"
   }
 }
