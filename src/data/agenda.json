@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:23:40.322Z",
+  "generatedAt": "2027-01-01T14:23:43.877Z",
   "switzerland": [
     {
       "title": "Western Armenian Courses",
@@ -246,6 +246,24 @@
       "rawDate": "JAN 3 11:00",
       "image": "https://armenopole.com/images/events/w2bjv5xd.jpg?v=102213",
       "country": "argentina",
+      "resumeLangs": [
+        "fr",
+        "de",
+        "it",
+        "en",
+        "es",
+        "hy",
+        "ru"
+      ]
+    },
+    {
+      "title": "Ontbijt",
+      "url": "https://armenopole.com/ontbijt-netherlands.html",
+      "location": "Overijssel",
+      "date": "2027-01-03T11:00",
+      "rawDate": "JAN 3 11:00",
+      "image": "https://armenopole.com/images/events/ontbijt-netherlands.jpg?v=116767",
+      "country": "netherlands",
       "resumeLangs": [
         "fr",
         "de",
@@ -1561,6 +1579,23 @@
       ]
     },
     {
+      "title": "Deux peuples, des montagnes. Chine et Arménie en bande dessinée",
+      "url": "https://armenopole.com/deux-peuples-des-montagnes-chine-et-armenie-en-bande-dessinee.html",
+      "location": "Île-de-France",
+      "date": "2027-01-11T18:00",
+      "rawDate": "JAN 11 18:00",
+      "image": "https://armenopole.com/images/events/deux-peuples-des-montagnes-chine-et-armenie-en-bande-dessinee.jpg?v=158655",
+      "country": "france",
+      "resumeLangs": [
+        "fr",
+        "de",
+        "it",
+        "en",
+        "es",
+        "ru"
+      ]
+    },
+    {
       "title": "Conférence - Rencontre : \"D’un régime autoritaire à la commission d’un génocide : les cas arménien et rwandais\"",
       "url": "https://armenopole.com/conference-rencontre-d-un-regime-autoritaire-a-la-commission-d-un-genocide-les-cas-armenien-et-rwandais.html",
       "location": "Nouvelle-Aquitaine",
@@ -1731,23 +1766,6 @@
         "en",
         "es",
         "hy",
-        "ru"
-      ]
-    },
-    {
-      "title": "Repas arménien du Nouvel An",
-      "url": "https://armenopole.com/repas-armenien-du-nouvel-an.html",
-      "location": "Nouvelle-Aquitaine",
-      "date": "2027-01-16T12:30",
-      "rawDate": "JAN 16 12:30",
-      "image": "https://armenopole.com/images/events/repas-armenien-du-nouvel-an.jpg?v=117242",
-      "country": "france",
-      "resumeLangs": [
-        "fr",
-        "de",
-        "it",
-        "en",
-        "es",
         "ru"
       ]
     },
