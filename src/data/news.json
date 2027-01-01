@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:23:43.368Z",
+  "generatedAt": "2027-01-01T09:23:46.694Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -240,16 +240,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/938003774_1121047257634793_807233878652298481_n.jpg.avif?itok=V7oHIIxO"
         },
         {
-          "title": "L’Arménie prépare la candidature des « Pierres du Dragon » et du sanctuaire de Tirinkatar au patrimoine mondial de l’UNESCO",
-          "url": "https://courrier.am/larmenie-prepare-la-candidature-des-pierres-du-dragon-et-du-sanctuaire-de-tirinkatar-au-patrimoine",
-          "date": "2026-12-10T12:07:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/4G3A1251.JPG.avif?itok=ufZUd82w"
-        },
-        {
           "title": "Des trésors de la librairie H. Samuelian au Matenadaran : le destin retrouvé de manuscrits arméniens",
           "url": "https://courrier.am/des-tresors-de-la-librairie-h-samuelian-au-matenadaran-le-destin-retrouve-de-manuscrits-armeniens",
           "date": "2026-12-04T10:49:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1.png.avif?itok=zJpc-YI7"
+        },
+        {
+          "title": "L’Arménie prépare la candidature des « Pierres du Dragon » et du sanctuaire de Tirinkatar au patrimoine mondial de l’UNESCO",
+          "url": "https://courrier.am/larmenie-prepare-la-candidature-des-pierres-du-dragon-et-du-sanctuaire-de-tirinkatar-au-patrimoine",
+          "date": "2026-12-10T12:07:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/4G3A1251.JPG.avif?itok=ufZUd82w"
         },
         {
           "title": "Un nouveau souffle pour les grandes institutions culturelles de la capitale",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ",
+            "url": "https://hy.armradio.am/archives/780617",
+            "date": "2027-01-01T09:15:32.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/03/chanapar01-e1797483329356-768x440.jpg",
+            "category": "Հասարակություն"
+          },
+          {
             "title": "Մայր Աթոռում կատարվել է Հանրապետական մաղթանք և նռնօրհնեքի արարողություն",
             "url": "https://hy.armradio.am/archives/780598",
             "date": "2027-01-01T05:00:00.000Z",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/780338",
             "date": "2026-12-31T10:30:14.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-4002-768x427.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Առատ ձյունը վնասել է էլեկտրագծերն ու հենասյուները, կան հոսանքազրկումներ․ ՀԷՑ",
-            "url": "https://hy.armradio.am/archives/780528",
-            "date": "2026-12-31T08:07:28.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/984174696_122214195050790827_6177009263204892076_n-768x346.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -11121,6 +11121,18 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Զելենսկի․ Այժմ հենց Ուկրաինան է որոշում՝ մայիսի 9-ին Կարմիր հրապարակում զորահանդես կլինի՞, թե՞ ոչ",
+            "url": "https://news.am/hy/news/1084767",
+            "date": "2027-01-01T09:03:00.000Z",
+            "image": "https://news.am/storage/media/26/11/30/apNcFD6frcV3QT0q.webp"
+          },
+          {
+            "title": "Իրանը հայտարարել է Պակիստանի, Թուրքիայի, Եգիպտոսի, Սաուդյան Արաբիայի և Կատարի ԱԳ նախարարների հանդիպման մասին",
+            "url": "https://news.am/hy/news/1084766",
+            "date": "2027-01-01T08:33:00.000Z",
+            "image": "https://news.am/storage/media/26/11/23/aSpjYk9rWIaYnCnv.webp"
+          },
+          {
             "title": "Թրամփը նոր հայտարարություններ է արել Իրանի և Կուբայի վերաբերյալ",
             "url": "https://news.am/hy/news/1084761",
             "date": "2027-01-01T07:23:00.000Z",
@@ -11167,18 +11179,6 @@
             "url": "https://news.am/hy/news/1084720",
             "date": "2026-12-31T19:51:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/znRyKNsGgdFjMek3.webp"
-          },
-          {
-            "title": "Ազատություն բոլոր քաղբանտարկյալներին՝ Երևանում և Բաքվում․ Գագիկ Ծառուկյան",
-            "url": "https://news.am/hy/news/1084724",
-            "date": "2026-12-31T19:17:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/20cUkTlqQhkraHfl.webp"
-          },
-          {
-            "title": "Իսրայելի հեռուստատեսության 12-րդ ալիք․ Իսրայելը պատրաստվում է Իրանին հնարավոր հարվածներ հասցնելուն",
-            "url": "https://news.am/hy/news/1084714",
-            "date": "2026-12-31T19:11:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/JIXLSqgKlSCk3qJL.webp"
           }
         ]
       },
@@ -11319,6 +11319,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Եվս մեկ տարի քաղաքացիները ԱՐՔԱ քարտերով անկանխիկ վճարումների դիմաց 2% հետվճար կստանան",
+            "url": "https://news.am/hy/news/1084499",
+            "date": "2027-01-01T08:50:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/Elu6CIljzJjqTnta.webp"
+          },
+          {
             "title": "Այսուհետ թոշակառուները կարող են իրենց բնակարանից ստանալ ամսական եկամուտ. ուժի մեջ մտավ հետադարձ հիփոթեքի կարգավորումը",
             "url": "https://news.am/hy/news/1084490",
             "date": "2027-01-01T07:20:00.000Z",
@@ -11371,12 +11377,6 @@
             "url": "https://news.am/hy/news/1084616",
             "date": "2026-12-31T10:13:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/rd0FoBMNXUQzk3mM.webp"
-          },
-          {
-            "title": "Վստահ եմ, որ 2027 թվականը մեր պետության համար թռիչքի տարի է լինելու. ՊԵԿ նախագահ",
-            "url": "https://news.am/hy/news/1084611",
-            "date": "2026-12-31T09:59:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/oKoYExKB2RWQLHds.webp"
           }
         ]
       },
@@ -11783,6 +11783,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Зеленский: Теперь именно Украина решает, будет ли на Красной площади парад 9 мая",
+            "url": "https://news.am/ru/news/1084767",
+            "date": "2027-01-01T09:03:00.000Z",
+            "image": "https://news.am/storage/media/26/11/30/apNcFD6frcV3QT0q.webp"
+          },
+          {
+            "title": "Иран анонсировал встречу глав МИД Пакистана, Турции, Египта, Саудовской Аравии и Катара",
+            "url": "https://news.am/ru/news/1084766",
+            "date": "2027-01-01T08:33:00.000Z",
+            "image": "https://news.am/storage/media/26/11/23/aSpjYk9rWIaYnCnv.webp"
+          },
+          {
             "title": "Трамп сделал новые заявления по Ирану и Кубе",
             "url": "https://news.am/ru/news/1084761",
             "date": "2027-01-01T07:23:00.000Z",
@@ -11829,18 +11841,6 @@
             "url": "https://news.am/ru/news/1084720",
             "date": "2026-12-31T19:51:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/znRyKNsGgdFjMek3.webp"
-          },
-          {
-            "title": "Гагик Царукян: свободу всем политзаключённым в Ереване и Баку",
-            "url": "https://news.am/ru/news/1084724",
-            "date": "2026-12-31T19:17:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/20cUkTlqQhkraHfl.webp"
-          },
-          {
-            "title": "12-й канал израильского телевидения: Израиль готовится к возможным ударам по ИРИ",
-            "url": "https://news.am/ru/news/1084714",
-            "date": "2026-12-31T19:11:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/JIXLSqgKlSCk3qJL.webp"
           }
         ]
       },
@@ -11981,16 +11981,16 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Граждане ещё год будут получать кешбэк в размере 2% за безналичную оплату картами ArCa",
+            "url": "https://news.am/ru/news/1084499",
+            "date": "2027-01-01T08:50:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/Elu6CIljzJjqTnta.webp"
+          },
+          {
             "title": "Пенсионеры теперь могут получать ежемесячный доход от своей квартиры: Вступили в силу правила обратной ипотеки",
             "url": "https://news.am/ru/news/1084490",
             "date": "2027-01-01T07:20:00.000Z",
             "image": "https://news.am/storage/media/26/12/30/BetUrivUwL5YkaJZ.webp"
-          },
-          {
-            "title": "С сегодняшнего дня пенсии повышаются на 500–1 000 драмов",
-            "url": "https://news.am/ru/news/1084463",
-            "date": "2027-01-01T06:00:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/LO6TYT4dYoUSMgj2.webp"
           },
           {
             "title": "Составлен мировой рейтинг реальных процентных ставок",
@@ -12311,6 +12311,12 @@
         "label": "Общество",
         "articles": [
           {
+            "title": "С сегодняшнего дня повышается порог для получения пособия по малообеспеченности",
+            "url": "https://news.am/ru/news/1084498",
+            "date": "2027-01-01T08:20:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/D156oFKjAoJ3rpMM.webp"
+          },
+          {
             "title": "С 1 января ряд услуг Министерства труда и благосостояния доступен только через систему «Ес ем» (видео)",
             "url": "https://news.am/ru/news/1083569",
             "date": "2027-01-01T08:00:00.000Z",
@@ -12363,12 +12369,6 @@
             "url": "https://news.am/ru/news/1084472",
             "date": "2026-12-30T13:00:00.000Z",
             "image": "https://news.am/storage/media/26/12/30/TfkD7Trh1QIr67ba.webp"
-          },
-          {
-            "title": "В Японии казнили мужчину, убившего 19 человек в учреждении для людей с инвалидностью",
-            "url": "https://news.am/ru/news/1084340",
-            "date": "2026-12-30T10:30:00.000Z",
-            "image": "https://news.am/storage/media/26/12/30/fFCbdrx3bm7k3jj6.webp"
           }
         ]
       },
