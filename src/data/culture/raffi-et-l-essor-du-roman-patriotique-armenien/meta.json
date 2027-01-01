@@ -1,0 +1,181 @@
+{
+  "slug": "raffi-et-l-essor-du-roman-patriotique-armenien",
+  "qid": "Q2610362",
+  "rubrique": "litterature",
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "lang": "fr",
+      "title": "Raffi",
+      "url": "https://fr.wikipedia.org/wiki/Raffi",
+      "revision": 242444598,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "en",
+      "title": "Raffi (novelist)",
+      "url": "https://en.wikipedia.org/wiki/Raffi_(novelist)",
+      "revision": 1371540738,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "hy",
+      "title": "Րաֆֆի",
+      "url": "https://hy.wikipedia.org/wiki/%D5%90%D5%A1%D6%86%D6%86%D5%AB",
+      "revision": 10985566,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "ru",
+      "title": "Раффи",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%84%D1%84%D0%B8",
+      "revision": 153680569,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "de",
+      "title": "Raffi",
+      "url": "https://de.wikipedia.org/wiki/Raffi",
+      "revision": 273052276,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "it",
+      "title": "Raffi",
+      "url": "https://it.wikipedia.org/wiki/Raffi",
+      "revision": 148480187,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "kind": "wikipedia",
+      "lang": "es",
+      "title": "Raffi",
+      "url": "https://es.wikipedia.org/wiki/Raffi",
+      "revision": 162750532,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "candidates": [
+    {
+      "file": "File:Խենթը (page 1 crop).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%D4%BD%D5%A5%D5%B6%D5%A9%D5%A8_%28page_1_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1456,
+      "height": 3511,
+      "mime": "image/jpeg",
+      "author": "Raffi, Րաֆֆի (scanned works of Armenian writer Raffi)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D4%BD%D5%A5%D5%B6%D5%A9%D5%A8_(page_1_crop).jpg"
+    },
+    {
+      "file": "File:Khachagoghi hishatakarane title page 1884.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Khachagoghi_hishatakarane_title_page_1884.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1066,
+      "height": 1529,
+      "mime": "image/png",
+      "author": "Raffi (novelist)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Khachagoghi_hishatakarane_title_page_1884.png"
+    },
+    {
+      "file": "File:Monument to Raffi, Armenian Pantheon of Tbilisi.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Monument_to_Raffi%2C_Armenian_Pantheon_of_Tbilisi.JPG/1920px-Monument_to_Raffi%2C_Armenian_Pantheon_of_Tbilisi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "mime": "image/jpeg",
+      "author": "Serouj",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Monument_to_Raffi,_Armenian_Pantheon_of_Tbilisi.JPG"
+    }
+  ],
+  "imageChoice": 0,
+  "image": {
+    "file": "File:Խենթը (page 1 crop).jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%D4%BD%D5%A5%D5%B6%D5%A9%D5%A8_%28page_1_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2894,
+    "mime": "image/jpeg",
+    "author": "Raffi, Րաֆֆի (scanned works of Armenian writer Raffi)",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "commonsUrl": "https://commons.wikimedia.org/wiki/File:%D4%BD%D5%A5%D5%B6%D5%A9%D5%A8_(page_1_crop).jpg"
+  },
+  "agendaEvent": null,
+  "overlap": 0.005,
+  "model": "gemini-flash-latest",
+  "shortImages": [
+    {
+      "file": "File:Khachagoghi hishatakarane title page 1884.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Khachagoghi_hishatakarane_title_page_1884.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1066,
+      "height": 1529,
+      "mime": "image/png",
+      "author": "Raffi (novelist)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Khachagoghi_hishatakarane_title_page_1884.png"
+    },
+    {
+      "file": "File:Monument to Raffi, Armenian Pantheon of Tbilisi.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Monument_to_Raffi%2C_Armenian_Pantheon_of_Tbilisi.JPG/1920px-Monument_to_Raffi%2C_Armenian_Pantheon_of_Tbilisi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168,
+      "mime": "image/jpeg",
+      "author": "Serouj",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Monument_to_Raffi,_Armenian_Pantheon_of_Tbilisi.JPG"
+    },
+    {
+      "file": "File:AM 10000 dram Au 2010 Raffi a.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/AM_10000_dram_Au_2010_Raffi_a.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1800,
+      "height": 1800,
+      "mime": "image/png",
+      "author": "Central Bank of Armenia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:AM_10000_dram_Au_2010_Raffi_a.png"
+    },
+    {
+      "file": "File:Gedenktafel für Raffi.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Gedenktafel_f%C3%BCr_Raffi.jpg/1920px-Gedenktafel_f%C3%BCr_Raffi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3888,
+      "height": 5184,
+      "mime": "image/jpeg",
+      "author": "Giftzwerg 88",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Gedenktafel_f%C3%BCr_Raffi.jpg"
+    },
+    {
+      "file": "File:Raffi kojian-Raffi-110225568.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Raffi_kojian-Raffi-110225568.jpg/1920px-Raffi_kojian-Raffi-110225568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "mime": "image/jpeg",
+      "author": "RaffiKojian",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Raffi_kojian-Raffi-110225568.jpg"
+    },
+    {
+      "file": "File:Portrait of the writer Raffi.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Portrait_of_the_writer_Raffi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1243,
+      "height": 1747,
+      "mime": "image/jpeg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_writer_Raffi.jpg"
+    }
+  ]
+}
