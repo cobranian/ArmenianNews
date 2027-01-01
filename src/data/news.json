@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:23:40.322Z",
+  "generatedAt": "2027-01-01T14:23:43.877Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1150,6 +1150,13 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Նոր տարին՝ նոր տանը. երեք ընտանիքի պատմություն",
+            "url": "https://hy.armradio.am/archives/780630",
+            "date": "2027-01-01T13:38:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/tun-768x368.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Հայտնի է 2027-ի 1-ին քննաշրջանի էքստեռն քննությունների ժամանակացույցը",
             "url": "https://hy.armradio.am/archives/780625",
             "date": "2027-01-01T11:52:00.000Z",
@@ -1211,13 +1218,6 @@
             "date": "2026-12-31T16:13:32.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/68031_b-768x512.jpg",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Եթերից առաջ, եթերում, եթերից հետո․ Հանրային ռադիոյի լրատվականի կուլիսում եթերի պես հանդարտ չէ",
-            "url": "https://hy.armradio.am/archives/780558",
-            "date": "2026-12-31T13:45:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/%D0%A1%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BE%D1%84%D0%B8%D1%81%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BB%D0%BB-%D1%86%D0%B5%D0%BD%D1%82%D1%80-%D1%81-%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-768x432.jpg",
-            "category": "Հասարակություն"
           }
         ]
       },
@@ -1379,7 +1379,7 @@
             "url": "https://hy.armradio.am/archives/780627",
             "date": "2027-01-01T12:30:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2027/01/867987847163497.webp",
-            "category": "Կարևոր"
+            "category": "Միջազգային"
           },
           {
             "title": "Անվտանգությունն ու տնտեսական խնդիրները՝ Եվրոպացի առաջնորդների ամանորյա ուղերձների առանցքում",
@@ -11127,6 +11127,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Լիտվան ձգտում է հասնել ՌԴ-ի դեմ պատժամիջոցների նոր փաթեթի ընդունմանը",
+            "url": "https://news.am/hy/news/1084769",
+            "date": "2027-01-01T13:32:00.000Z",
+            "image": "https://news.am/storage/media/26/09/12/bDHI2PMrB4iBovGF.webp"
+          },
+          {
             "title": "Պարտավոր ենք անել հնարավորն ու անհնարինը, որպեսզի հաջորդ Ամանորները դիմավորենք ուղիղ մեջքով. Ռոբերտ Քոչարյան",
             "url": "https://news.am/hy/news/1084787",
             "date": "2027-01-01T11:50:00.000Z",
@@ -11179,12 +11185,6 @@
             "url": "https://news.am/hy/news/1084728",
             "date": "2026-12-31T20:02:00.000Z",
             "image": "https://news.am/storage/media/27/01/01/eKVDbL2jGJ5fWXze.webp"
-          },
-          {
-            "title": "Թրամփը Կուբայի կողմից Մար-ա-Լագոյին սպառնացող վտանգ չի տեսնում",
-            "url": "https://news.am/hy/news/1084727",
-            "date": "2026-12-31T19:57:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/Py7AWKTIaEyoEVxY.webp"
           }
         ]
       },
@@ -11325,6 +11325,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Ռուսաստանը կպահպանի արևածաղկի ձեթի խոշորագույն արտահանողի կարգավիճակը",
+            "url": "https://news.am/hy/news/1084742",
+            "date": "2027-01-01T14:01:00.000Z",
+            "image": "https://news.am/storage/media/27/01/01/DyVQvm36E27t1RBb.webp"
+          },
+          {
             "title": "Ձիթապտղի յուղի համաշխարհային արտադրությունը կաճի 6,4%-ով",
             "url": "https://news.am/hy/news/1084741",
             "date": "2027-01-01T13:03:00.000Z",
@@ -11373,16 +11379,10 @@
             "image": "https://news.am/storage/media/26/12/30/BetUrivUwL5YkaJZ.webp"
           },
           {
-            "title": "Կազմվել է իրական տոկոսադրույքների համաշխարհային վարկանիշը",
-            "url": "https://news.am/hy/news/1084732",
-            "date": "2027-01-01T05:30:00.000Z",
-            "image": "https://news.am/storage/media/26/05/05/BVHrUwfhO5r7QW1G.webp"
-          },
-          {
-            "title": "«Եկել է ապրելու ժամանակը»․ Ռուբեն Ռուբինյան",
-            "url": "https://news.am/hy/news/1084707",
-            "date": "2026-12-31T17:51:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/HYn4GOF2rWEwS9Ms.webp"
+            "title": "Այսօրվանից կենսաթոշակի բարձրանում է 500–1000 դրամով. թե որքան կավելանա, կախված է ստաժից",
+            "url": "https://news.am/hy/news/1084463",
+            "date": "2027-01-01T06:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/LO6TYT4dYoUSMgj2.webp"
           }
         ]
       },
@@ -11789,6 +11789,18 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Во время столкновений со сторонниками «Хезболлы» 24 военнослужащих армии Ливана получили ранения",
+            "url": "https://news.am/ru/news/1084794",
+            "date": "2027-01-01T14:03:53.000Z",
+            "image": "https://news.am/storage/media/27/01/01/GlAriN2jybm1YbmG.webp"
+          },
+          {
+            "title": "Литва добивается нового пакета санкций против РФ",
+            "url": "https://news.am/ru/news/1084769",
+            "date": "2027-01-01T13:32:00.000Z",
+            "image": "https://news.am/storage/media/26/09/12/bDHI2PMrB4iBovGF.webp"
+          },
+          {
             "title": "Роберт Кочарян: Завершился ещё один год, который мы проводили в условиях попрания национального достоинства",
             "url": "https://news.am/ru/news/1084787",
             "date": "2027-01-01T11:50:00.000Z",
@@ -11835,18 +11847,6 @@
             "url": "https://news.am/ru/news/1084730",
             "date": "2027-01-01T05:01:00.000Z",
             "image": "https://news.am/storage/media/26/05/04/QotA2AdMYzqVeRwV.webp"
-          },
-          {
-            "title": "Новогоднее обращение Никола Пашиняна",
-            "url": "https://news.am/ru/news/1084728",
-            "date": "2026-12-31T20:02:00.000Z",
-            "image": "https://news.am/storage/media/27/01/01/eKVDbL2jGJ5fWXze.webp"
-          },
-          {
-            "title": "Трамп не видит угрозы для Мар-а-Лаго со стороны Кубы",
-            "url": "https://news.am/ru/news/1084727",
-            "date": "2026-12-31T19:57:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/Py7AWKTIaEyoEVxY.webp"
           }
         ]
       },
@@ -11987,6 +11987,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Россия сохранит статус крупнейшего экспортёра подсолнечного масла",
+            "url": "https://news.am/ru/news/1084742",
+            "date": "2027-01-01T14:01:00.000Z",
+            "image": "https://news.am/storage/media/27/01/01/DyVQvm36E27t1RBb.webp"
+          },
+          {
             "title": "Производство оливкового масла в мире увеличится на 6,4%",
             "url": "https://news.am/ru/news/1084741",
             "date": "2027-01-01T13:03:00.000Z",
@@ -12035,16 +12041,10 @@
             "image": "https://news.am/storage/media/26/12/30/BetUrivUwL5YkaJZ.webp"
           },
           {
-            "title": "Составлен мировой рейтинг реальных процентных ставок",
-            "url": "https://news.am/ru/news/1084732",
-            "date": "2027-01-01T05:30:00.000Z",
-            "image": "https://news.am/storage/media/26/05/05/BVHrUwfhO5r7QW1G.webp"
-          },
-          {
-            "title": "«Пришло время жить»: Рубен Рубинян",
-            "url": "https://news.am/ru/news/1084707",
-            "date": "2026-12-31T17:51:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/HYn4GOF2rWEwS9Ms.webp"
+            "title": "С сегодняшнего дня пенсии повышаются на 500–1 000 драмов",
+            "url": "https://news.am/ru/news/1084463",
+            "date": "2027-01-01T06:00:00.000Z",
+            "image": "https://news.am/storage/media/26/12/30/LO6TYT4dYoUSMgj2.webp"
           }
         ]
       },
@@ -12251,6 +12251,18 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "Во время столкновений со сторонниками «Хезболлы» 24 военнослужащих армии Ливана получили ранения",
+            "url": "https://news.am/ru/news/1084794",
+            "date": "2027-01-01T14:03:53.000Z",
+            "image": "https://news.am/storage/media/27/01/01/GlAriN2jybm1YbmG.webp"
+          },
+          {
+            "title": "В новогоднюю ночь в Германии и Бельгии произошли массовые беспорядки",
+            "url": "https://news.am/ru/news/1084792",
+            "date": "2027-01-01T13:38:17.000Z",
+            "image": "https://news.am/storage/media/27/01/01/7IJRbxd1RjlGZAg7.webp"
+          },
+          {
             "title": "В Армении произошло очередное крупное ДТП",
             "url": "https://news.am/ru/news/1084782",
             "date": "2027-01-01T11:28:00.000Z",
@@ -12297,18 +12309,6 @@
             "url": "https://news.am/ru/news/1084664",
             "date": "2026-12-31T16:10:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/rpnrckZKRa8jm5Ry.webp"
-          },
-          {
-            "title": "В Лорийской области сотрудника полиции с огнестрельным ранением доставили в медцентр «Ванадзор» — shamshyan.com",
-            "url": "https://news.am/ru/news/1084678",
-            "date": "2026-12-31T15:45:08.000Z",
-            "image": "https://news.am/storage/media/26/12/31/i5G1iYYbNm8jZL0G.webp"
-          },
-          {
-            "title": "На дорогах в районе Парпи, Арташавана, Артавана, Апарана и Нигавана произошло несколько ДТП",
-            "url": "https://news.am/ru/news/1084666",
-            "date": "2026-12-31T14:48:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/EzNfoE7JbaDdrHPy.webp"
           }
         ]
       },
@@ -12316,6 +12316,12 @@
         "categoryKey": "society",
         "label": "Общество",
         "articles": [
+          {
+            "title": "В новогоднюю ночь в Германии и Бельгии произошли массовые беспорядки",
+            "url": "https://news.am/ru/news/1084792",
+            "date": "2027-01-01T13:38:17.000Z",
+            "image": "https://news.am/storage/media/27/01/01/7IJRbxd1RjlGZAg7.webp"
+          },
           {
             "title": "В селе Норабац общины Масис более 150 домов по несколько дней остались без света",
             "url": "https://news.am/ru/news/1084791",
@@ -12369,12 +12375,6 @@
             "url": "https://news.am/ru/news/1084507",
             "date": "2026-12-30T16:36:00.000Z",
             "image": "https://images.unsplash.com/photo-1721095623668-733bda52ae79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjU2NDZ8MHwxfHNlYXJjaHwxODB8fCVEMSU4MCVEMCVCNSVEMCVCMSVEMCVCNSVEMCVCRCVEMCVCRSVEMCVCQXxlbnwwfHx8fDE3OTg2NDM3Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080"
-          },
-          {
-            "title": "Сострадать могут люди, сорадоваться — только ангелы: новогоднее послание Рубена Варданяна",
-            "url": "https://news.am/ru/news/1084515",
-            "date": "2026-12-30T16:01:29.000Z",
-            "image": "https://news.am/storage/media/26/12/30/vhjmWnIxcAtpF8vQ.webp"
           }
         ]
       },
