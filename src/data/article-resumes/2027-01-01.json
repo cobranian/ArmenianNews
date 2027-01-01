@@ -105,6 +105,22 @@
     "hash": "ba3bc8f57254",
     "lastCallAt": "2027-01-01T08:30:30.324Z"
   },
+  "https://armenpress.am/hy/article/1269687": {
+    "attempts": 1,
+    "resumes": {
+      "hy": "Հանրապետության տարածքում հունվարի 1-ի ցերեկը սպասվում է թույլ ձյուն, այդ թվում Երևանում։ Հունվարի 2-ից 6-ը սպասվում է առանց տեղումների եղանակ, քամին հյուսիս-արևմտյան՝ 2-5 մ/վ։ Շնորհ «Հիդրոօդերևութաբանության և մոնիտորինգի կենտրոն» ՊՈԱԿ-ի տեղեկատվությամբ, հունվարի 2-ի գիշերը օդի ջերմաստիճանը կնվազի ևս 2-4 աստիճանով։"
+    },
+    "url": "https://armenpress.am/hy/article/1269687",
+    "lang": "hy",
+    "source": "armenpress",
+    "title": "Օդի ջերմաստիճանը կնվազի ևս 2-4 աստիճանով",
+    "image": "https://armenpress.am/storage/images/articles/2027/01/01/SBa4Z3hx8hgbh3OYwYRu1L62Ph9dGXAomXpNFZ7K.webp",
+    "rubric": "armenie",
+    "date": "2027-01-01T13:04:00.000Z",
+    "checkedAt": "2027-01-01T13:31:12.766Z",
+    "hash": "b9daf4904c29",
+    "lastCallAt": "2027-01-01T13:31:12.766Z"
+  },
   "https://civilnet.am/hy/news/1016357": {
     "attempts": 1,
     "resumes": {
@@ -1357,7 +1373,7 @@
     "lastCallAt": "2027-01-01T12:31:02.907Z"
   },
   "https://hy.armradio.am/archives/780598": {
-    "attempts": 9,
+    "attempts": 10,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780598",
     "lang": "hy",
@@ -1366,7 +1382,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2027/01/IMG_6882-768x576.jpeg",
     "rubric": "societe",
     "date": "2027-01-01T05:00:00.000Z",
-    "checkedAt": "2027-01-01T13:07:09.442Z"
+    "checkedAt": "2027-01-01T13:31:12.766Z"
   },
   "https://hy.armradio.am/archives/780602": {
     "attempts": 1,
@@ -2365,7 +2381,7 @@
     "lastCallAt": "2027-01-01T12:31:02.907Z"
   },
   "https://news.am/ru/news/1084783": {
-    "attempts": 2,
+    "attempts": 3,
     "resumes": {},
     "url": "https://news.am/ru/news/1084783",
     "lang": "ru",
@@ -2374,7 +2390,7 @@
     "image": "https://news.am/storage/media/27/01/01/yG15bzxwspMNWdYj.webp",
     "rubric": "culture",
     "date": "2027-01-01T11:40:31.000Z",
-    "checkedAt": "2027-01-01T13:07:09.442Z"
+    "checkedAt": "2027-01-01T13:31:12.766Z"
   },
   "https://news.am/ru/news/1084786": {
     "attempts": 1,
@@ -2423,5 +2439,21 @@
     "checkedAt": "2027-01-01T12:31:02.907Z",
     "hash": "a911a57d3ec5",
     "lastCallAt": "2027-01-01T12:31:02.907Z"
+  },
+  "https://news.am/ru/news/1084791": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "31 декабря жители более 150 домов села Норабац общины Масис в Араратской области собрались у питающей их электроподстанции. Они требовали восстановить стабильное электроснабжение, которое пропадает на часы и дни при любых погодных явлениях. По словам жителей, проблема сохраняется уже несколько лет, а от «Электросетей Масиса» помощи не добились."
+    },
+    "url": "https://news.am/ru/news/1084791",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "В селе Норабац общины Масис более 150 домов по несколько дней остались без света",
+    "image": "https://news.am/storage/media/27/01/01/kcL2bBOXwgCWerkf.webp",
+    "rubric": "societe",
+    "date": "2027-01-01T12:32:00.000Z",
+    "checkedAt": "2027-01-01T13:31:12.766Z",
+    "hash": "a895c140a397",
+    "lastCallAt": "2027-01-01T13:31:12.766Z"
   }
 }
