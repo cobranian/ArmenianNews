@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:23:48.804Z",
+  "generatedAt": "2027-01-01T12:23:45.947Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -7,7 +7,7 @@
         {
           "title": "Bonne et heureuse année 2027 !",
           "url": "https://courrier.am/bonne-et-heureuse-annee-2027",
-          "date": null,
+          "date": "2027-01-01T09:55:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2027-01/BonneAnnee2027.Courrier.png.avif?itok=JW44e9aU",
           "rubric": "opinion"
         },
@@ -98,16 +98,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/maqueta-de-una-casa-calculadora-y-documentos-con-llaves-sobre-el-escri.jpg.avif?itok=jSHdrHuf"
         },
         {
-          "title": "Human Rights Watch appelle le Parlement à revoir le projet d’enregistrement obligatoire des téléphones portables",
-          "url": "https://courrier.am/human-rights-watch-appelle-le-parlement-revoir-le-projet-denregistrement-obligatoire-des-telephones",
-          "date": "2026-12-15T05:02:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/shutterstock_1674860833-min-scaled.jpg.avif?itok=82vAtK1g"
-        },
-        {
           "title": "Une enfance et toute une vie dans un \"domik\"",
           "url": "https://courrier.am/une-enfance-et-toute-une-vie-dans-un-domik",
           "date": "2026-12-15T09:33:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261203_131025506.RAW-01.COVER_.jpg.avif?itok=RjiFO88r"
+        },
+        {
+          "title": "Human Rights Watch appelle le Parlement à revoir le projet d’enregistrement obligatoire des téléphones portables",
+          "url": "https://courrier.am/human-rights-watch-appelle-le-parlement-revoir-le-projet-denregistrement-obligatoire-des-telephones",
+          "date": "2026-12-15T05:02:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/shutterstock_1674860833-min-scaled.jpg.avif?itok=82vAtK1g"
         },
         {
           "title": "La patinoire du Lac des Cygnes ouvre aujourd'hui à Erevan",
@@ -122,16 +122,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Elsa.jpg.avif?itok=5cue4Rqx"
         },
         {
-          "title": "Faire converger les énergies pour relever les défis environnementaux",
-          "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
-          "date": "2026-12-08T15:58:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_3.png.avif?itok=_3B5MO9H"
-        },
-        {
           "title": "Anna, 9 ans au moment du séisme: «Ce jour-là, j’ai perdu mon enfance»",
           "url": "https://courrier.am/anna-9-ans-au-moment-du-seisme-ce-jour-la-jai-perdu-mon-enfance",
           "date": "2026-12-08T15:58:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/PXL_20261204_073204467.RAW-01.COVER_.jpg.avif?itok=_4X8tx-j"
+        },
+        {
+          "title": "Faire converger les énergies pour relever les défis environnementaux",
+          "url": "https://courrier.am/faire-converger-les-energies-pour-relever-les-defis-environnementaux",
+          "date": "2026-12-08T15:58:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_3.png.avif?itok=_3B5MO9H"
         },
         {
           "title": "38 ans après le séisme, Gyumri poursuit sa lente reconstruction",
@@ -145,6 +145,12 @@
       "sectionKey": "economie",
       "articles": [
         {
+          "title": "Zvartnots : un nouveau terminal de 330 millions de dollars pour moderniser l’aéroport d’Erevan",
+          "url": "https://courrier.am/zvartnots-un-nouveau-terminal-de-330-millions-de-dollars-pour-moderniser-laeroport-derevan",
+          "date": "2026-12-31T05:59:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/937566942_1497318309211834_7177425773554031419_n.jpg.avif?itok=8mvDOU_P"
+        },
+        {
           "title": "Le seuil de chiffre d’affaires des micro-entreprises porté à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-de-chiffre-daffaires-des-micro-entreprises-porte-50-millions-de-drams",
           "date": "2026-12-31T10:18:00.000Z",
@@ -155,12 +161,6 @@
           "url": "https://courrier.am/lentreprise-francaise-egis-international-est-chargee-des-avant-projets-ferroviaires-et-routiers-en",
           "date": "2026-12-31T10:48:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_20.png.avif?itok=HcW-Ea3v"
-        },
-        {
-          "title": "Zvartnots : un nouveau terminal de 330 millions de dollars pour moderniser l’aéroport d’Erevan",
-          "url": "https://courrier.am/zvartnots-un-nouveau-terminal-de-330-millions-de-dollars-pour-moderniser-laeroport-derevan",
-          "date": "2026-12-31T05:59:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/937566942_1497318309211834_7177425773554031419_n.jpg.avif?itok=8mvDOU_P"
         },
         {
           "title": "Moscou met en garde l’Arménie contre les conséquences de son rapprochement avec l’Union européenne",
@@ -1150,6 +1150,20 @@
         "categoryKey": "society",
         "articles": [
           {
+            "title": "Հայտնի է 2027-ի 1-ին քննաշրջանի էքստեռն քննությունների ժամանակացույցը",
+            "url": "https://hy.armradio.am/archives/780625",
+            "date": "2027-01-01T11:52:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2023/06/exam-768x384.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "«Հաջորդ Ամանորին՝ տանը»․ 2027-ի մարդասիրական ակնկալիքները՝ Բաքվից վերադարձից մինչև անհետ կորածների ճակատագրի պարզում",
+            "url": "https://hy.armradio.am/archives/780480",
+            "date": "2027-01-01T11:30:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/geriner-768x407.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Ձյան առատ տեղումների պատճառով «Զվարթնոց» օդանավակայանում չվերթերի ուշացումներ են գրանցվում",
             "url": "https://hy.armradio.am/archives/780622",
             "date": "2027-01-01T11:07:00.000Z",
@@ -1204,20 +1218,6 @@
             "date": "2026-12-31T13:45:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/%D0%A1%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BE%D1%84%D0%B8%D1%81%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BB%D0%BB-%D1%86%D0%B5%D0%BD%D1%82%D1%80-%D1%81-%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-768x432.jpg",
             "category": "Հասարակություն"
-          },
-          {
-            "title": "Փրկարարներն իրականացրել են առատ ձյան հետևանքով առաջացած վտանգների վերացման աշխատանքներ",
-            "url": "https://hy.armradio.am/archives/780561",
-            "date": "2026-12-31T13:18:14.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6881-768x512.jpeg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Ողջ Հայաստանում ձյուն է տեղում, մի շարք տարածաշրջաններում ճանապարհներին բուք է",
-            "url": "https://hy.armradio.am/archives/780547",
-            "date": "2026-12-31T10:53:11.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/990582245_2076125779736018_3012501521931404011_n-768x576.jpg",
-            "category": "Կարևոր"
           }
         ]
       },
@@ -9581,6 +9581,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Մեծ Բրիտանիայում արգելվել է 2009-ից ծնված անձանց ծխախոտ վաճառելը",
+            "url": "https://civilnet.am/hy/news/1016358",
+            "date": "2027-01-01T12:19:25.000Z",
+            "image": "https://civilnet.am/storage/media/27/01/01/RoRYWddoibHWBhAm.webp"
+          },
+          {
             "title": "Քոչարյանին տեղափոխել են ավելի մեծ խուց",
             "url": "https://civilnet.am/hy/news/1016353",
             "date": "2026-12-31T15:05:30.000Z",
@@ -9633,12 +9639,6 @@
             "url": "https://civilnet.am/hy/news/1016321",
             "date": "2026-12-30T07:23:01.000Z",
             "image": "https://civilnet.am/storage/media/26/12/30/nKYBvBSIP8DE7qiF.webp"
-          },
-          {
-            "title": "«Անկախ դիտորդը» ԿԸՀ-ից պահանջում է սահմանել Վանաձորի ավագանու արտահերթ ընտրությունների օրը",
-            "url": "https://civilnet.am/hy/news/1016311",
-            "date": "2026-12-29T15:52:07.000Z",
-            "image": "https://civilnet.am/wp-content/uploads/2022/08/%D5%8E%D5%A1%D5%B6%D5%A1%D5%B1%D5%B8%D6%80%E2%80%A4-%D5%A1%D5%B6%D5%A1%D5%BE%D5%A1%D6%80%D5%BF-%D5%B0%D5%A5%D5%BF%D5%A8%D5%B6%D5%BF%D6%80%D5%A1%D5%AF%D5%A1%D5%B6-%D5%B3%D5%A3%D5%B6%D5%A1%D5%AA%D5%A1%D5%B4%D5%A8.jpg"
           }
         ]
       },
@@ -9921,6 +9921,12 @@
         "label": "Աշխարհ",
         "articles": [
           {
+            "title": "Մեծ Բրիտանիայում արգելվել է 2009-ից ծնված անձանց ծխախոտ վաճառելը",
+            "url": "https://civilnet.am/hy/news/1016358",
+            "date": "2027-01-01T12:19:25.000Z",
+            "image": "https://civilnet.am/storage/media/27/01/01/RoRYWddoibHWBhAm.webp"
+          },
+          {
             "title": "Մոտ ապագայում Իրանին նոր հարվածներ հասցնել չենք նախատեսում․ Թրամփ",
             "url": "https://civilnet.am/hy/news/1016357",
             "date": "2027-01-01T09:49:54.000Z",
@@ -9973,12 +9979,6 @@
             "url": "https://civilnet.am/hy/news/1015941",
             "date": "2026-12-12T08:00:35.000Z",
             "image": "https://civilnet.am/storage/media/26/12/12/o0dHw3VTIUNXkf29.webp"
-          },
-          {
-            "title": "Պուտինն ու Թրամփը պայմանավորվել են Ուկրաինայում ամանորյա և սուրբծննդյան հրադադարի շուրջ",
-            "url": "https://civilnet.am/hy/news/1015929",
-            "date": "2026-12-11T18:05:55.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/11/ArWn2arkSOiSX1Fg.webp"
           }
         ]
       },
@@ -11127,6 +11127,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Պարտավոր ենք անել հնարավորն ու անհնարինը, որպեսզի հաջորդ Ամանորները դիմավորենք ուղիղ մեջքով. Ռոբերտ Քոչարյան",
+            "url": "https://news.am/hy/news/1084787",
+            "date": "2027-01-01T11:50:00.000Z",
+            "image": "https://news.am/storage/media/27/01/01/aaOOTn2lUk6DpG2g.webp"
+          },
+          {
             "title": "Զելենսկի․ Այժմ հենց Ուկրաինան է որոշում՝ մայիսի 9-ին Կարմիր հրապարակում զորահանդես կլինի՞, թե՞ ոչ",
             "url": "https://news.am/hy/news/1084767",
             "date": "2027-01-01T09:03:00.000Z",
@@ -11179,12 +11185,6 @@
             "url": "https://news.am/hy/news/1084727",
             "date": "2026-12-31T19:57:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/Py7AWKTIaEyoEVxY.webp"
-          },
-          {
-            "title": "Kan. Իսրայելի մի քանի քաղաքներում ռմբապաստարաններ են բացել",
-            "url": "https://news.am/hy/news/1084720",
-            "date": "2026-12-31T19:51:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/znRyKNsGgdFjMek3.webp"
           }
         ]
       },
@@ -11325,6 +11325,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "2026-ին սուբվենցիոն ծրագրերի արժեքը կազմել է 64,4 մլրդ դրամ՝ նախորդ տարվա համեմատ աճելով 5,6 տոկոսով. Խուդաթյան",
+            "url": "https://news.am/hy/news/1084788",
+            "date": "2027-01-01T11:55:00.000Z",
+            "image": "https://news.am/storage/media/27/01/01/b9Z3ltJILSowPIZz.webp"
+          },
+          {
             "title": "Որքա՞ն մանդարին է Վրաստանից Հայաստան ներմուծվել հոկտեմբերին և նոյեմբերին",
             "url": "https://news.am/hy/news/1084771",
             "date": "2027-01-01T11:30:00.000Z",
@@ -11377,12 +11383,6 @@
             "url": "https://news.am/hy/news/1084649",
             "date": "2026-12-31T15:08:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/a3EeCBWjn2xpQiVf.webp"
-          },
-          {
-            "title": "Գերմանիայի խորհրդարանում էներգետիկայի նախարարին մեղադրել են գազի պաշարները սպառելու մեջ",
-            "url": "https://news.am/hy/news/1084643",
-            "date": "2026-12-31T14:37:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/Dz57Ts9sYzagUEf7.webp"
           }
         ]
       },
@@ -11523,6 +11523,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Գտնվել է «ճիշտ» հակաբիոտիկները տասնյակ անգամ ավելի արագ ընտրելու միջոց",
+            "url": "https://med.news.am/hy/news/43516",
+            "date": "2027-01-01T12:00:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/06/41359.jpg"
+          },
+          {
             "title": "Խումհարի դեմ նախաճաշ. սննդաբանը խորհուրդ է տալիս կծու լապշա և աղի կարտոֆիլ ֆրի",
             "url": "https://med.news.am/hy/news/43514",
             "date": "2027-01-01T07:55:00.000Z",
@@ -11575,12 +11581,6 @@
             "url": "https://med.news.am/hy/news/43506",
             "date": "2026-12-31T06:34:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/30/LmapqRnEcxg6Qz7j.webp"
-          },
-          {
-            "title": "Միդիաների մզվածքը լյարդի բջիջների կենսունակությունը 20%-ից բարձրացնում է մինչև 73%. Food Innovation and Advances",
-            "url": "https://med.news.am/hy/news/43505",
-            "date": "2026-12-31T04:26:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/30/bPheFSfnvgV7F9uW.webp"
           }
         ]
       },
@@ -11588,6 +11588,12 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Խոշոր ավտովթար՝ Կոտայքի մարզում. Մայակովսկի գյուղում բախվել են 3 «Nissan»-ներ. կան վիրավորներ",
+            "url": "https://news.am/hy/news/1084782",
+            "date": "2027-01-01T11:28:00.000Z",
+            "image": "https://news.am/storage/media/27/01/01/jQjwVMpYiYJh85fS.webp"
+          },
           {
             "title": "Մալիշկայում «Lada Priora»-ն բախվել է արգելապատնեշներին․ մահացածի մարմինը հայտնաբերվել է ձորակում․ կան վիրավորներ",
             "url": "https://news.am/hy/news/1084763",
@@ -11641,12 +11647,6 @@
             "url": "https://news.am/hy/news/1084678",
             "date": "2026-12-31T15:45:08.000Z",
             "image": "https://news.am/storage/media/26/12/31/i5G1iYYbNm8jZL0G.webp"
-          },
-          {
-            "title": "Փարպիի, Արտաշավանի, Հարթավանի, Ապարանի, Նիգավանի ճանապարհներին տեղի է ունեցել մի քանի ավտովթար",
-            "url": "https://news.am/hy/news/1084666",
-            "date": "2026-12-31T14:48:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/EzNfoE7JbaDdrHPy.webp"
           }
         ]
       },
@@ -11721,6 +11721,12 @@
         "label": "Մշակույթ",
         "articles": [
           {
+            "title": "Չինաստանում անօդաչու սարքերի լայնածավալ շոուներ են անցկացվել",
+            "url": "https://news.am/hy/news/1084783",
+            "date": "2027-01-01T11:40:31.000Z",
+            "image": "https://news.am/storage/media/27/01/01/yG15bzxwspMNWdYj.webp"
+          },
+          {
             "title": "Թող կատարվի հրաշքը. Գագիկ Ծառուկյանի թոռնիկների կատարումը",
             "url": "https://news.am/hy/news/1084655",
             "date": "2026-12-31T13:35:00.000Z",
@@ -11773,12 +11779,6 @@
             "url": "https://news.am/hy/news/1084141",
             "date": "2026-12-29T07:14:00.000Z",
             "image": "https://news.am/storage/media/26/12/29/EGbREy0W7EWH4zwD.webp"
-          },
-          {
-            "title": "Տեղի է ունեցել «Հայաստան-Սփյուռք» առաջին համահայկական մրցանակաբաշխությունը",
-            "url": "https://news.am/hy/news/1084051",
-            "date": "2026-12-28T14:26:14.000Z",
-            "image": "https://news.am/storage/media/26/12/28/Z9Fm0jFnCF4gLZ66.webp"
           }
         ]
       }
@@ -11788,6 +11788,12 @@
         "categoryKey": "politics",
         "label": "Политика",
         "articles": [
+          {
+            "title": "Роберт Кочарян: Завершился ещё один год, который мы проводили в условиях попрания национального достоинства",
+            "url": "https://news.am/ru/news/1084787",
+            "date": "2027-01-01T11:50:00.000Z",
+            "image": "https://news.am/storage/media/27/01/01/aaOOTn2lUk6DpG2g.webp"
+          },
           {
             "title": "Зеленский: Теперь именно Украина решает, будет ли на Красной площади парад 9 мая",
             "url": "https://news.am/ru/news/1084767",
@@ -11841,12 +11847,6 @@
             "url": "https://news.am/ru/news/1084727",
             "date": "2026-12-31T19:57:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/Py7AWKTIaEyoEVxY.webp"
-          },
-          {
-            "title": "Kan: в Израиле в нескольких городах открыли бомбоубежища",
-            "url": "https://news.am/ru/news/1084720",
-            "date": "2026-12-31T19:51:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/znRyKNsGgdFjMek3.webp"
           }
         ]
       },
@@ -11987,6 +11987,18 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Худатян: В 2026 году стоимость субвенционных программ составила 64,4 млрд драмов",
+            "url": "https://news.am/ru/news/1084788",
+            "date": "2027-01-01T11:55:00.000Z",
+            "image": "https://news.am/storage/media/27/01/01/b9Z3ltJILSowPIZz.webp"
+          },
+          {
+            "title": "Трамп обостряет торговый конфликт с Канадой: Пошлины на автомобили повышаются до 35%",
+            "url": "https://news.am/ru/news/1084786",
+            "date": "2027-01-01T11:50:42.000Z",
+            "image": "https://news.am/storage/media/26/12/31/eJJTEb68SkyaffN9.webp"
+          },
+          {
             "title": "Сколько мандаринов было импортировано из Грузии в Армению в октябре и ноябре?",
             "url": "https://news.am/ru/news/1084771",
             "date": "2027-01-01T11:30:00.000Z",
@@ -12033,18 +12045,6 @@
             "url": "https://news.am/ru/news/1084687",
             "date": "2026-12-31T16:40:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/KBCc9OWboaDJB8Hy.webp"
-          },
-          {
-            "title": "Цены на золото продемонстрируют крупнейшее годовое падение с 2013 года",
-            "url": "https://news.am/ru/news/1084649",
-            "date": "2026-12-31T15:08:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/a3EeCBWjn2xpQiVf.webp"
-          },
-          {
-            "title": "В парламенте Германии обвинили министра энергетики в истощении запасов газа",
-            "url": "https://news.am/ru/news/1084643",
-            "date": "2026-12-31T14:37:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/Dz57Ts9sYzagUEf7.webp"
           }
         ]
       },
@@ -12185,6 +12185,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Найден способ подбирать «правильные» антибиотики в десятки раз быстрее",
+            "url": "https://med.news.am/ru/news/43516",
+            "date": "2027-01-01T12:00:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/06/41359.jpg"
+          },
+          {
             "title": "Похмельный завтрак: Диетолог советует острую лапшу и солёный картофель фри",
             "url": "https://med.news.am/ru/news/43514",
             "date": "2027-01-01T07:55:00.000Z",
@@ -12237,12 +12243,6 @@
             "url": "https://med.news.am/ru/news/43506",
             "date": "2026-12-31T06:34:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/30/LmapqRnEcxg6Qz7j.webp"
-          },
-          {
-            "title": "Food Innovation and Advances: Экстракт мидий повышает выживаемость клеток печени с 20% до 73%",
-            "url": "https://med.news.am/ru/news/43505",
-            "date": "2026-12-31T04:26:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/30/bPheFSfnvgV7F9uW.webp"
           }
         ]
       },
@@ -12250,6 +12250,12 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "В Армении произошло очередное крупное ДТП",
+            "url": "https://news.am/ru/news/1084782",
+            "date": "2027-01-01T11:28:00.000Z",
+            "image": "https://news.am/storage/media/27/01/01/jQjwVMpYiYJh85fS.webp"
+          },
           {
             "title": "В Армении произошло ДТП со смертельным исходом",
             "url": "https://news.am/ru/news/1084763",
@@ -12303,12 +12309,6 @@
             "url": "https://news.am/ru/news/1084666",
             "date": "2026-12-31T14:48:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/EzNfoE7JbaDdrHPy.webp"
-          },
-          {
-            "title": "Беспилотник атаковал гостиницу в Судане, погиб оператор Al Jazeera",
-            "url": "https://news.am/ru/news/1084627",
-            "date": "2026-12-31T13:21:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/myMxbRDIlfxvE8b0.webp"
           }
         ]
       },
@@ -12383,6 +12383,12 @@
         "label": "Культура",
         "articles": [
           {
+            "title": "В Китае прошли масштабные шоу дронов",
+            "url": "https://news.am/ru/news/1084783",
+            "date": "2027-01-01T11:40:31.000Z",
+            "image": "https://news.am/storage/media/27/01/01/yG15bzxwspMNWdYj.webp"
+          },
+          {
             "title": "«Пусть случится чудо»: выступление внучек Гагика Царукяна",
             "url": "https://news.am/ru/news/1084655",
             "date": "2026-12-31T13:35:00.000Z",
@@ -12435,12 +12441,6 @@
             "url": "https://news.am/ru/news/1084141",
             "date": "2026-12-29T07:14:00.000Z",
             "image": "https://news.am/storage/media/26/12/29/EGbREy0W7EWH4zwD.webp"
-          },
-          {
-            "title": "Euronews: Иран — родина христианских общин с многовековой историей, состоящих преимущественно из армян и ассирийцев",
-            "url": "https://news.am/ru/news/1083931",
-            "date": "2026-12-28T11:22:00.000Z",
-            "image": "https://news.am/storage/media/26/12/14/JZt7moPlXJhHpkGP.webp"
           }
         ]
       }
