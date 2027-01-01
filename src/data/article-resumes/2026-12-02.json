@@ -4037,20 +4037,6 @@
     "hash": "bd16e818db68",
     "lastCallAt": "2026-12-05T06:29:48.507Z"
   },
-  "https://hy.armradio.am/archives/774142": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://hy.armradio.am/archives/774142",
-    "lang": "hy",
-    "source": "armradio",
-    "title": "Մահացել է միլիարդատեր Ուորեն Բաֆեթը",
-    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/gettyimages-472140962-768x511.webp",
-    "rubric": "monde",
-    "date": "2026-12-02T04:00:00.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "a190a2d6e4d9",
-    "lastCallAt": "2026-12-02T04:31:49.195Z"
-  },
   "https://hy.armradio.am/archives/774145": {
     "attempts": 2,
     "resumes": {
@@ -4921,28 +4907,6 @@
     "hash": "cdae37fe9c2e",
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
-  "https://news.am/en/news/1078484": {
-    "url": "https://news.am/en/news/1078484",
-    "lang": "en",
-    "source": "newsam",
-    "title": "Newspaper: Suspicion begins to torture opposition Strong Armenia faction from within",
-    "image": "https://news.am/storage/media/26/12/02/SPp07W66Me8bIzu4.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T03:47:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "stub": true
-  },
-  "https://news.am/en/news/1078487": {
-    "url": "https://news.am/en/news/1078487",
-    "lang": "en",
-    "source": "newsam",
-    "title": "Newspaper: Unprecedented situation arises at Armenia embassy in Russia",
-    "image": "https://news.am/storage/media/26/12/02/frjvBrZcEsEs2rhv.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T03:54:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "stub": true
-  },
   "https://news.am/en/news/1078490": {
     "url": "https://news.am/en/news/1078490",
     "lang": "en",
@@ -5403,53 +5367,6 @@
     "date": "2026-12-02T18:26:00.000Z",
     "checkedAt": "2026-12-03T07:30:35.750Z",
     "stub": true
-  },
-  "https://news.am/hy/news/1078483": {
-    "attempts": 2,
-    "resumes": {
-      "hy": "«Ժողովուրդ» օրաթերթը հայտնում է, որ Հանրային ծառայությունները կարգավորող հանձնաժողովն առաջարկում է քաղաքացիներին ինքնուրույն գրանցել ջրաչափի ցուցմունքները: Ըստ ՀԾԿՀ-ի՝ արդեն շուրջ երկու տարի գործում է առցանց հարթակ, որտեղ բաժանորդները կարող են ամսվա 1-ից 5-ը մուտքագրել տվյալները՝ առանց «Վեոլիա ջրի» տեսուչի այցելության: Թերթի փորձարկման ժամանակ այդ հարթակում գրանցվել չի հաջողվել, իսկ համակարգը տեղեկացրել է չափազանց շատ փորձերի մասին:"
-    },
-    "url": "https://news.am/hy/news/1078483",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "«Ժողովուրդ». Կառավարությունը քաղաքացիներին առաջարկում է դառնալ «Վեոլիա ջրի» անվճար աշխատակիցներ",
-    "image": "https://news.am/storage/media/26/12/02/u8PjoKBA1qDtkDAW.webp",
-    "rubric": "societe",
-    "date": "2026-12-02T03:40:00.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "547ef44785e4",
-    "lastCallAt": "2026-12-02T04:31:49.195Z",
-    "geminiAt": "2026-12-02T04:31:49.195Z"
-  },
-  "https://news.am/hy/news/1078484": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Իրավունք թերթի հաղորդագրությամբ, ուժեղները սկսել են իրար մի այլ կարգի կասկածել։ Հավատարմության թեստեր ենք անցնում ախպեր, սաղիս տարբեր ձևերով իբր ստուգում են՝ կողքներն ենք մինչև վերջ, թե չէ։ ՔՊ-ին տվել են իրենց կասկածամտությամբ, խոսում են ուժեղները. Ասում են, թիրախում սուսիկ-փուսիկ պատգամավորներ են, որոնցից ամենաշատն է վախենում Նարեկ Կարապետյանը։"
-    },
-    "url": "https://news.am/hy/news/1078484",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "«Իրավունք». Ուժեղներին սկսել է ներսից խոշտանգել կասկածի որդը",
-    "image": "https://news.am/storage/media/26/12/02/SPp07W66Me8bIzu4.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T03:47:00.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "9de47acac07c",
-    "lastCallAt": "2026-12-02T04:31:49.195Z"
-  },
-  "https://news.am/hy/news/1078487": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://news.am/hy/news/1078487",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "«Հրապարակ»․ Աննախադեպ իրավիճակ՝ Ռուսաստանում ՀՀ դեսպանությունում",
-    "image": "https://news.am/storage/media/26/12/02/frjvBrZcEsEs2rhv.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T03:54:00.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "c2797b22592f",
-    "lastCallAt": "2026-12-02T04:31:49.195Z"
   },
   "https://news.am/hy/news/1078489": {
     "attempts": 1,
@@ -11136,37 +11053,6 @@
     "hash": "2e1861b8ce4c",
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
-  "https://www.oragark.com/hy/anca-mobilizes-congress-against-trumps-reward-for-azerbaijans-ethnic-cleansing-of-armenians/": {
-    "attempts": 0,
-    "resumes": {},
-    "url": "https://www.oragark.com/hy/anca-mobilizes-congress-against-trumps-reward-for-azerbaijans-ethnic-cleansing-of-armenians/",
-    "lang": "hy",
-    "source": "oragark",
-    "title": "Հայ դատի Ամերիկայի յանձնախումբը համախմբում է Կոնգրեսին՝ ընդդէմ Արցախի հայերի էթնիկ զտման համար Ադրբեջանին Թրամփի տրամադրած պարգեւի",
-    "image": "https://www.oragark.com/wp-content/uploads/2026/12/120126_Trump_Aliyev_friend-768x576.jpg",
-    "rubric": "politique",
-    "date": "2026-12-02T03:34:44.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "0008747e3d85",
-    "lastCallAt": "2026-12-02T04:31:49.195Z"
-  },
-  "https://www.oragark.com/hy/artificial-morality/": {
-    "attempts": 2,
-    "resumes": {
-      "hy": "«Այլընտրանքային նախագծեր» խմբի ներկայացուցիչ Վահէ Յովհաննիսեանն իր հոդվածում անդրադարձել է պարտությունից հետո Հայաստանում ձևավորված հանրային մթնոլորտին՝ այն որակելով որպես «արհեստական բարոյականություն»։ Ըստ նրա՝ այս միջավայրը բնութագրվում է ապրումակցման ցածր շեմով, համատարած անտարբերությամբ, պատասխանատվության մերժմամբ և արհեստական խավերի առաջացմամբ։ Հեղինակը նշել է, որ նման պայմաններում են կայացվելու առաջիկա ճակատագրական որոշումները, և նախատեսում է հաջորդիվ ներկայացնել այդ շերտերի ազդեցությունը։"
-    },
-    "url": "https://www.oragark.com/hy/artificial-morality/",
-    "lang": "hy",
-    "source": "oragark",
-    "title": "Արհեստական բարոյականութիւն",
-    "image": "https://www.oragark.com/wp-content/uploads/2026/03/Vahe-Hovanesyan-300x171.jpg",
-    "rubric": "culture",
-    "date": "2026-12-02T03:52:52.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "45c2a7d73955",
-    "lastCallAt": "2026-12-02T04:31:49.195Z",
-    "geminiAt": "2026-12-02T04:31:49.195Z"
-  },
   "https://www.oragark.com/hy/iwasnotborninazerbaijan-initiative/": {
     "attempts": 1,
     "resumes": {},
@@ -11179,48 +11065,6 @@
     "date": "2026-12-02T04:01:06.000Z",
     "checkedAt": "2026-12-02T04:31:49.195Z",
     "hash": "147c2ab1d7b3",
-    "lastCallAt": "2026-12-02T04:31:49.195Z"
-  },
-  "https://www.oragark.com/hy/legal-acrobatics-discussions-on-a-draft-new-constitution-have-begun-in-armenia/": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://www.oragark.com/hy/legal-acrobatics-discussions-on-a-draft-new-constitution-have-begun-in-armenia/",
-    "lang": "hy",
-    "source": "oragark",
-    "title": "Իրաւական ակրոբատիկա. Հայաստանում սկսել են քննարկել նոր Սահմանադրութեան նախագիծը",
-    "image": "https://www.oragark.com/wp-content/uploads/2026/12/pashinyan-constitution-291126-300x200.jpg",
-    "rubric": "politique",
-    "date": "2026-12-02T03:44:22.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "534953fc9b65",
-    "lastCallAt": "2026-12-02T04:31:49.195Z"
-  },
-  "https://www.oragark.com/hy/pashinyan-should-not-resign-and-leave-he-should-be-sentenced-to-life-imprisonment/": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://www.oragark.com/hy/pashinyan-should-not-resign-and-leave-he-should-be-sentenced-to-life-imprisonment/",
-    "lang": "hy",
-    "source": "oragark",
-    "title": "Փաշինեանը պէտք չէ հրաժարական տայ ու հեռանայ. Ան պէտք է դատապարտուի ցմահ բանտարկութեան",
-    "image": "https://www.oragark.com/wp-content/uploads/2026/09/sassounian1-a--259x300.jpg",
-    "rubric": "politique",
-    "date": "2026-12-02T03:38:46.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "60c39ec730f0",
-    "lastCallAt": "2026-12-02T04:31:49.195Z"
-  },
-  "https://www.oragark.com/hy/the-11th-issue-of-2026-of-the-arf-dashnaktsutyuns-official-newspaper-droshak-has-been-published/": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://www.oragark.com/hy/the-11th-issue-of-2026-of-the-arf-dashnaktsutyuns-official-newspaper-droshak-has-been-published/",
-    "lang": "hy",
-    "source": "oragark",
-    "title": "Լոյս է տեսել ՀՅԴ պաշտoնաթերթ «Դրօշակ»-ի 2026 թ․ 11-րդ համարը",
-    "image": "https://www.oragark.com/wp-content/uploads/2026/12/November-1-560x767-1-219x300.jpg",
-    "rubric": "monde",
-    "date": "2026-12-02T03:47:13.000Z",
-    "checkedAt": "2026-12-02T04:31:49.195Z",
-    "hash": "fc8d75ae3864",
     "lastCallAt": "2026-12-02T04:31:49.195Z"
   },
   "https://www.thecaliforniacourier.com/anca-mobilizes-congress-against-trumps-reward-for-azerbaijans-ethnic-cleansing-of-armenians/": {
