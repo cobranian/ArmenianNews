@@ -210,18 +210,6 @@
     "hash": "8af3ddf7f5f7",
     "lastCallAt": "2026-12-03T10:31:54.529Z"
   },
-  "https://armenpress.am/en/article/1267156": {
-    "attempts": 3,
-    "resumes": {},
-    "url": "https://armenpress.am/en/article/1267156",
-    "lang": "en",
-    "source": "armenpress",
-    "title": "Pashinyan departs for Russia to meet Putin",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/02/jq20WNmGOfoxr9T7GXovvTTgws9VYnem1ECuC1od.webp",
-    "rubric": "armenie",
-    "date": "2026-12-02T07:32:00.000Z",
-    "checkedAt": "2026-12-02T10:30:33.351Z"
-  },
   "https://armenpress.am/en/article/1267163": {
     "attempts": 1,
     "resumes": {
@@ -842,18 +830,6 @@
     "lastCallAt": "2026-12-02T14:31:15.389Z",
     "geminiAt": "2026-12-02T14:31:15.389Z"
   },
-  "https://armenpress.am/fr/article/1267156": {
-    "attempts": 3,
-    "resumes": {},
-    "url": "https://armenpress.am/fr/article/1267156",
-    "lang": "fr",
-    "source": "armenpress",
-    "title": "Le Premier ministre Nikol Pashinyan s’est rendu en Russie",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/02/jq20WNmGOfoxr9T7GXovvTTgws9VYnem1ECuC1od.webp",
-    "rubric": "armenie",
-    "date": "2026-12-02T08:09:00.000Z",
-    "checkedAt": "2026-12-03T11:55:01.337Z"
-  },
   "https://armenpress.am/fr/article/1267163": {
     "attempts": 1,
     "resumes": {
@@ -979,33 +955,6 @@
     "checkedAt": "2026-12-03T10:31:54.529Z",
     "hash": "4447385171fb",
     "lastCallAt": "2026-12-03T10:31:54.529Z"
-  },
-  "https://armenpress.am/hy/article/1267159": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "ԱՄՆ պետքարտուղար Մարկո Ռուբիոն Էնդրյուս ռազմաբազայում հայտարարել է, որ Վաշինգտոնը մտահոգված է ռուս-ուկրաինական հակամարտության տարածման ռիսկով։ Նա նշել է, որ ձգձգվող հակամարտությունները կարող են մետաստազներ տալ և հասնել այլ տարածքներ, հղելով Լիբիան և Էստոնիան։ Ռուբիոն հավելել է, որ տարբեր երկրներում կանխվել են դիվերսիոն փորձեր, ինչը նույնպես մտահոգում է։ Իտալիայի վարչապետ Ջորջիա Մելոնին նոյեմբերի 22-ին Բենղազիի նավահանգստում ռուսական ռազմանավի վրա Ուկրաինայի հարվածի կապակցությամբ նման մտահոգություն էր հայտնել։"
-    },
-    "url": "https://armenpress.am/hy/article/1267159",
-    "lang": "hy",
-    "source": "armenpress",
-    "title": "Ռուբիոն մտահոգություն է հայտնել ռուս-ուկրաինական հակամարտության տարածման սպառնալիքի վերաբերյալ",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/02/bAnB2sj1mRkDgEzrvihG4mmYCEwroM8zKMhqjUW6.webp",
-    "rubric": "monde",
-    "date": "2026-12-02T07:44:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "7343e533af22",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://armenpress.am/hy/article/1267162": {
-    "url": "https://armenpress.am/hy/article/1267162",
-    "lang": "hy",
-    "source": "armenpress",
-    "title": "Մակրոնը կողմ է արտահայտվել ԱԲ մոդելների վտանգի գնահատման միջազգային մեխանիզմի ստեղծմանը",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/02/JU74panB9W5ONovgIQOw9lnleTkS3LZcqQ5pZcO7.webp",
-    "rubric": "monde",
-    "date": "2026-12-02T08:26:00.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
   },
   "https://armenpress.am/hy/article/1267163": {
     "url": "https://armenpress.am/hy/article/1267163",
@@ -1932,65 +1881,6 @@
     "date": "2026-12-02T17:56:00.000Z",
     "checkedAt": "2026-12-02T18:30:41.507Z",
     "hash": "9cc03f19393a"
-  },
-  "https://armenpress.am/ru/article/1267151": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Спецпосланник Трампа Джаред Кушнер заявил, что между Россией и Европой сохраняется взаимное недоверие после четырех лет отсутствия общения. По его словам, сейчас стороны начали больше диалога и говорят «правильные вещи», что является важным первым этапом. Кушнер работает с Европой и Украиной над выработкой общей позиции по урегулированию конфликта для представления российским переговорщикам."
-    },
-    "url": "https://armenpress.am/ru/article/1267151",
-    "lang": "ru",
-    "source": "armenpress",
-    "title": "Кушнер отметил, что между Россией и Европой сохраняется недоверие",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/02/d0Ih7QI3ab0ddDqujMFWeOk0kj1XNH0XB8nDB7iv.webp",
-    "rubric": "monde",
-    "date": "2026-12-02T07:59:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "361aed96978e",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://armenpress.am/ru/article/1267155": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Французский регулятор Arcom потребовал от Telegram, X и Facebook заблокировать на территории страны аккаунты ряда российских СМИ и общественных деятелей, находящихся под санкциями ЕС. Платформам предоставлено 72 часа после получения уведомления для исполнения распоряжения, в частности X предложено заблокировать пять аккаунтов RT и «Спутника». Arcom отметил, что с начала боевых действий в Украине агентство приостановило вещание 6 российских каналов и потребовал блокировку 54 официальных сайтов. Ранее запросы, направленные в мае и июле 2026 года, остались без ответа или привели лишь к отключению монетизации."
-    },
-    "url": "https://armenpress.am/ru/article/1267155",
-    "lang": "ru",
-    "source": "armenpress",
-    "title": "Франция потребовала от некоторых социальных сетей заблокировать аккаунты российских СМИ, попавших под санкции",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/02/kOEY7unXP9JJM3ZqomvlvAiI52nHbY8hmQEpIpLn.webp",
-    "rubric": "monde",
-    "date": "2026-12-02T07:40:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "8513bfb08074",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://armenpress.am/ru/article/1267159": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Госсекретарь США Марко Рубио на базе Эндрюс заявил об обеспокоенности Вашингтона риском расширения российско-украинского конфликта за пределы границ сторон. По его словам, затянувшиеся тупиковые конфликты имеют тенденцию метастазировать и достигать других территорий, в том числе Ливии и Эстонии. Рубио также упомянул предотвращенные попытки саботажа в разных странах. Премьер-министр Италии Джорджа Мелони поддержала эту позицию, напомнив об атаке Украины на российский корабль в порту Бенгази 22 ноября."
-    },
-    "url": "https://armenpress.am/ru/article/1267159",
-    "lang": "ru",
-    "source": "armenpress",
-    "title": "Рубио выразил обеспокоенность по поводу угрозы расширения российско-украинского конфликта",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/02/bAnB2sj1mRkDgEzrvihG4mmYCEwroM8zKMhqjUW6.webp",
-    "rubric": "monde",
-    "date": "2026-12-02T07:50:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "4f30593aab51",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://armenpress.am/ru/article/1267162": {
-    "url": "https://armenpress.am/ru/article/1267162",
-    "lang": "ru",
-    "source": "armenpress",
-    "title": "Макрон выступил за создание международного механизма оценки опасности моделей ИИ",
-    "image": "https://armenpress.am/storage/images/articles/2026/12/02/JU74panB9W5ONovgIQOw9lnleTkS3LZcqQ5pZcO7.webp",
-    "rubric": "monde",
-    "date": "2026-12-02T08:27:00.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
   },
   "https://armenpress.am/ru/article/1267163": {
     "attempts": 1,
@@ -3055,38 +2945,6 @@
     "hash": "2c5e3f22386c",
     "lastCallAt": "2026-12-06T04:29:36.546Z"
   },
-  "https://en.armradio.am/2026/12/02/armenian-pm-congratulates-uae-president-on-national-day/": {
-    "attempts": 1,
-    "resumes": {
-      "en": "Armenian Prime Minister Nikol Pashinyan sent a congratulatory message to UAE President Sheikh Mohamed bin Zayed Al Nahyan on the United Arab Emirates' National Day. Pashinyan congratulated the UAE President and people, expressing confidence that expanding bilateral relations would benefit both nations. He wished the UAE President good health and success, and the Emirati people prosperity and lasting peace."
-    },
-    "url": "https://en.armradio.am/2026/12/02/armenian-pm-congratulates-uae-president-on-national-day/",
-    "lang": "en",
-    "source": "armradio",
-    "title": "Armenian PM congratulates UAE President on National Day",
-    "image": "https://en.armradio.am/wp-content/uploads/2026/12/Nikol-Pashinyan-Mohamed-bin-Zayed-Al-Nahyan-768x512.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T07:54:52.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "6f94efd7d90a",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://en.armradio.am/2026/12/02/armenias-new-ambassador-presents-copies-of-credentials-to-russian-deputy-fm/": {
-    "attempts": 1,
-    "resumes": {
-      "en": "On December 1, Russian Deputy Foreign Minister Mikhail Galuzin received newly appointed Armenian Ambassador to Russia Sargis Mkrtchyan, who presented copies of his credentials. During the meeting, the sides discussed current issues on the agenda of Russian-Armenian relations. Galuzin wished Mkrtchyan success in carrying out his diplomatic mission in Moscow."
-    },
-    "url": "https://en.armradio.am/2026/12/02/armenias-new-ambassador-presents-copies-of-credentials-to-russian-deputy-fm/",
-    "lang": "en",
-    "source": "armradio",
-    "title": "Armenia’s new Ambassador presents copies of credentials to Russian Deputy FM",
-    "image": null,
-    "rubric": "politique",
-    "date": "2026-12-02T08:01:11.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "8e242ca7a9a0",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
   "https://en.armradio.am/2026/12/02/chinese-cuisine-gains-unesco-cultural-heritage-status/": {
     "attempts": 1,
     "resumes": {
@@ -3163,18 +3021,6 @@
     "date": "2026-12-02T12:32:16.000Z",
     "checkedAt": "2026-12-07T04:30:31.210Z"
   },
-  "https://en.armradio.am/2026/12/02/pashinyan-putin-set-to-meet-in-moscow/": {
-    "attempts": 19,
-    "resumes": {},
-    "url": "https://en.armradio.am/2026/12/02/pashinyan-putin-set-to-meet-in-moscow/",
-    "lang": "en",
-    "source": "armradio",
-    "title": "Pashinyan, Putin set to meet in Moscow",
-    "image": "https://en.armradio.am/wp-content/uploads/2026/12/Nikol-Pashinyan-Putin-22-768x512.jpg",
-    "rubric": "politique",
-    "date": "2026-12-02T07:37:26.000Z",
-    "checkedAt": "2026-12-07T04:30:31.210Z"
-  },
   "https://en.armradio.am/2026/12/02/vardavar-and-winemaking-in-areni-two-armenian-traditions-added-to-unesco-list/": {
     "attempts": 1,
     "resumes": {
@@ -3190,61 +3036,6 @@
     "checkedAt": "2026-12-05T06:29:48.507Z",
     "hash": "bd16e818db68",
     "lastCallAt": "2026-12-05T06:29:48.507Z"
-  },
-  "https://hy.armradio.am/archives/774168": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://hy.armradio.am/archives/774168",
-    "lang": "hy",
-    "source": "armradio",
-    "title": "Վարչապետ Փաշինյանը մեկնել է ՌԴ",
-    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/91322365_0_165_1600_1066_1920x0_80_0_0_82beee66f6ff500d0f0308fdf95c5efb.jpg-768x432.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T07:34:13.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://hy.armradio.am/archives/774171": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Վարչապետ Նիկոլ Փաշինյանը շնորհավորական ուղերձ է հղել Արաբական Միացյալ Էմիրությունների նախագահ շեյխ Մուհամմադ բին Զայեդ Ալ Նահյանին՝ Ազգային օրվա առթիվ: Ուղերձում վարչապետը կարևորել է երկու երկրների միջև հարաբերությունները և հայտնել վստահություն, որ օրակարգի ընդլայնումը կծառայի ժողովուրդների բարօրությանը: Փաշինյանը մաղթել է նախագահին քաջառողջություն ու հաջողություն, իսկ ԷՄԻ ժողովրդին՝ բարգավաճում և խաղաղություն:"
-    },
-    "url": "https://hy.armradio.am/archives/774171",
-    "lang": "hy",
-    "source": "armradio",
-    "title": "Փաշինյանը շնորհավորել է Արաբական Միացյալ Էմիրությունների Ազգային օրը",
-    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/56701_b-768x512.jpg",
-    "rubric": "politique",
-    "date": "2026-12-02T07:39:43.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "669f15bd3bcf",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://hy.armradio.am/archives/774177": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "ՄԱԿ-ի Գլխավոր ասամբլեան ընդունել է «Սիրիական Գոլանի բարձունքներ» վերնագրով բանաձեւ, որը դատապարտում է Իսրայելի կողմից Սիրիային պատկանող Գոլանի բարձունքների բռնազավթումը։ Բանաձեւի նախագիծը ներկայացրել էր Եգիպտոսը։ Հայաստանը կողմ է քվեարկել փաստաթղթի օգտին։ Բանաձեւին կողմ է եղել 138, դեմ՝ 7 երկիր։"
-    },
-    "url": "https://hy.armradio.am/archives/774177",
-    "lang": "hy",
-    "source": "armradio",
-    "title": "Հայաստանը կողմ է քվեարկել Գոլանի բարձունքների բռնազավթումը դատապարտող բանաձեւին",
-    "image": "https://hy.armradio.am/wp-content/uploads/2026/12/724114.jpg-768x432.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T07:54:19.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "9e1472bbc54b",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://hy.armradio.am/archives/774184": {
-    "url": "https://hy.armradio.am/archives/774184",
-    "lang": "hy",
-    "source": "armradio",
-    "title": "Դեմոկրատ կոնգրեսականները դատապարտել են Ադրբեջանի դեմ ամերիկյան սահմանափակումները վերացնելու Թրամփի հայտարարությունը",
-    "image": "https://hy.armradio.am/wp-content/uploads/2025/10/US-Congress-56-768x432.jpg",
-    "rubric": "politique",
-    "date": "2026-12-02T08:27:55.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
   },
   "https://hy.armradio.am/archives/774186": {
     "url": "https://hy.armradio.am/archives/774186",
@@ -4265,39 +4056,6 @@
     "checkedAt": "2026-12-03T07:30:35.750Z",
     "stub": true
   },
-  "https://news.am/hy/news/1078500": {
-    "attempts": 2,
-    "resumes": {
-      "hy": "Սաուդյան Արաբիան Կատարի հետ պաշտպանական համագործակցության համաձայնագիր է ստորագրել: Թագավորության պաշտպանության նախարար Խալիդ բին Սալման Ալ Սաուդի փոխանցմամբ՝ համաձայնությունը ձեռք է բերվել Կատարի պաշտպանության նախարար Սաուդ բին Աբդուլռահման բին Հասան Ալ Թանիի այցի ընթացքում: Կողմերը քննարկել են ռազմական և պաշտպանական ոլորտներում գործակցության հեռանկարները, սակայն փաստաթղթի այլ մանրամասներ չեն հաղորդվում: Փաստաթղթի ստորագրումը տեղի է ունեցել թագավորության դեմ եմենցի հութիների հարձակումների ֆոնին:"
-    },
-    "url": "https://news.am/hy/news/1078500",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Սաուդյան Արաբիան և Կատարը պաշտպանական դաշնագիր են ստորագրել",
-    "image": "https://news.am/storage/media/26/12/02/iJPoIFVfLtBR4uxa.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T08:05:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "1a28d907b9f7",
-    "lastCallAt": "2026-12-02T08:30:00.970Z",
-    "geminiAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://news.am/hy/news/1078510": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "The Washington Post-ի տպագրության մեջ ասվում է, որ ամերիկյան հակաօդային պաշտպանության համակարգերը չեն կարողացել հայտնաբերել իրանական անօդաչու թռչող սարքը, որը հարձակվել է Քուվեյթում գտնվող ռազմակայանի վրա։ Հարձակումի հետևանքով վեց ամերիկյան զինծառայող է զոհվել։ Պատրաստվող զեկույցում նշվում է, որ «Շահեդ» անօդաչուն աննկատ է անցել բոլոր հայտնաբերման միջոցների համար։ Սարքի տեխնիկական բնութագրերը և պաշտպանական համակարգերը հաղթահարելու մանրամասները չեն բացահայտվել։"
-    },
-    "url": "https://news.am/hy/news/1078510",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "WP. ԱՄՆ ՀՕՊ-ը չի հայտնաբերել ԱԹՍ-ն, որի հարձակման հետևանքով Քուվեյթում վեց զինծառայող է զոհվել",
-    "image": "https://news.am/storage/media/26/12/02/Bkn0bL5h1pWvSJWh.webp",
-    "rubric": "societe",
-    "date": "2026-12-02T07:51:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "5c1c52e389b1",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
   "https://news.am/hy/news/1078531": {
     "url": "https://news.am/hy/news/1078531",
     "lang": "hy",
@@ -4335,33 +4093,6 @@
     "date": "2026-12-02T09:38:00.000Z",
     "checkedAt": "2026-12-02T10:30:33.351Z",
     "stub": true
-  },
-  "https://news.am/hy/news/1078546": {
-    "url": "https://news.am/hy/news/1078546",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Կասպից ծովում իրանական նավ է խորտակվել. 15 մարդ անհետ կորել է",
-    "image": "https://news.am/storage/media/26/12/02/scO80UUz8iATj0FH.webp",
-    "rubric": "societe",
-    "date": "2026-12-02T07:47:19.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
-  },
-  "https://news.am/hy/news/1078547": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Նոյեմբերի 30-ից դեկտեմբերի 2-ն ընկած ժամանակահատվածում ՆԳՆ 112 օպերատիվ կառավարման կենտրոնում ստացվել են տրանսպորտային միջոցների արգելափակումների մասին բազմաթիվ ահազանգեր։ Արգելափակումները առաջացել են ձյան, մերկասառույցի, ցեխակույտերի և ճանապարհից դուրս գալու հետևանքով։ Փրկարար ծառայության ստորաբաժանումները իրականացրել են քարշակման և արգելափակումից դուրսբերման աշխատանքներ։ Արդյունքում 72 տրանսպորտային միջոց է դուրս բերվել և 32 քաղաքացի է ստացել օգնություն։"
-    },
-    "url": "https://news.am/hy/news/1078547",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Փրկարարներն արգելափակումից դուրս են բերել 72 տրանսպորտային միջոց և օգնել 32 քաղաքացու",
-    "image": "https://news.am/storage/media/26/12/02/kbfDEgVGyZm4OqUK.webp",
-    "rubric": "societe",
-    "date": "2026-12-02T07:40:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "eb97bb7f7df4",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
   },
   "https://news.am/hy/news/1078548": {
     "url": "https://news.am/hy/news/1078548",
@@ -4406,17 +4137,6 @@
     "hash": "13f5bf798c00",
     "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
-  "https://news.am/hy/news/1078552": {
-    "url": "https://news.am/hy/news/1078552",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Տեսե՞լ եք, որ բերդից մարդուն հանեն, բերեն վարչական շրջանի ղեկավար. Վալոդյա Գրիգորյանի հայր",
-    "image": "https://i.ytimg.com/vi/EmoRtYsTUtA/hqdefault.jpg",
-    "rubric": "societe",
-    "date": "2026-12-02T07:48:09.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
-  },
   "https://news.am/hy/news/1078554": {
     "url": "https://news.am/hy/news/1078554",
     "lang": "hy",
@@ -4436,17 +4156,6 @@
     "image": "https://news.am/storage/media/26/11/19/NYwzTcXw81qIZNZK.webp",
     "rubric": "politique",
     "date": "2026-12-02T11:08:00.000Z",
-    "checkedAt": "2026-12-02T11:32:37.785Z",
-    "stub": true
-  },
-  "https://news.am/hy/news/1078557": {
-    "url": "https://news.am/hy/news/1078557",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Անձամբ տեսել եմ՝ Ախտոյանները իրենց ցուցումներ էին տալիս. Գրիգորյանի հայրը՝ մեղադրյալների մասին",
-    "image": "https://i.ytimg.com/vi/Ilrmp9ARgbY/hqdefault.jpg",
-    "rubric": "societe",
-    "date": "2026-12-02T08:15:15.000Z",
     "checkedAt": "2026-12-02T11:32:37.785Z",
     "stub": true
   },
@@ -5450,38 +5159,6 @@
     "hash": "b173b16d6a3a",
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
-  "https://news.am/ru/news/1078500": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Саудовская Аравия и Катар подписали соглашение об оборонном сотрудничестве. Документ был оформлен в Эр-Рияде во время визита катарского министра обороны Сауда бин Абдулрахмана бин Хасана Аль Тани. Саудовский министр обороны Халид бин Салман Аль Сауд сообщил об этом в соцсети X, отметив обсуждение перспектив военного взаимодействия. Детали пакта не раскрываются; подписание произошло на фоне атак хуситов на королевство и после Мекканского соглашения о совместной обороне."
-    },
-    "url": "https://news.am/ru/news/1078500",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Саудовская Аравия и Катар подписали оборонный пакт",
-    "image": "https://news.am/storage/media/26/12/02/iJPoIFVfLtBR4uxa.webp",
-    "rubric": "politique",
-    "date": "2026-12-02T08:05:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "da86e58dd2e4",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://news.am/ru/news/1078510": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "По данным The Washington Post, американские системы ПВО не обнаружили иранский беспилотник «Шахед», атаковавший базу в Кувейте. В результате удара погибли шесть военнослужащих США. Источники утверждают, что аппарат прошел незамеченным для всех средств обнаружения. В готовящемся отчете армии технические детали инцидента раскрываться не будут."
-    },
-    "url": "https://news.am/ru/news/1078510",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "WP: ПВО США пропустила БПЛА, при атаке которого в Кувейте погибли шесть военных",
-    "image": "https://news.am/storage/media/26/12/02/Bkn0bL5h1pWvSJWh.webp",
-    "rubric": "societe",
-    "date": "2026-12-02T07:51:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "67b190c607f8",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
   "https://news.am/ru/news/1078531": {
     "url": "https://news.am/ru/news/1078531",
     "lang": "ru",
@@ -5514,38 +5191,6 @@
     "date": "2026-12-02T09:38:00.000Z",
     "checkedAt": "2026-12-02T10:30:33.351Z",
     "stub": true
-  },
-  "https://news.am/ru/news/1078546": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Иранское судно «Морварид-е Дарья» с грузом в 2,8 тыс. тонн российского зерна затонуло на рейде порта Бендер-Энзели в Каспийском море. Причиной аварии стали шторм и технические неисправности. В результате инцидента пропали без вести 15 членов экипажа."
-    },
-    "url": "https://news.am/ru/news/1078546",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "В Каспийском море затонуло иранское судно: 15 человек пропали без вести",
-    "image": "https://news.am/storage/media/26/12/02/scO80UUz8iATj0FH.webp",
-    "rubric": "societe",
-    "date": "2026-12-02T07:47:19.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "3a596e8d27b6",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://news.am/ru/news/1078547": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "С 30 ноября по 2 декабря в Центр 112 МВД Армении поступило множество сообщений о застрявших автомобилях из-за снега, гололеда и грязи. Подразделения СС МВД оперативно отреагировали на вызовы и провели работы по буксировке. В итоге были освобождены 72 транспортных средства, а 32 гражданам оказана помощь. Напоминается, что с 15 ноября обязательно использование зимних шин."
-    },
-    "url": "https://news.am/ru/news/1078547",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "СС МВД: В Армении спасатели вызволили 72 застрявших транспортных средства и помогли 32 гражданам",
-    "image": "https://news.am/storage/media/26/12/02/kbfDEgVGyZm4OqUK.webp",
-    "rubric": "societe",
-    "date": "2026-12-02T07:40:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "580f8b234bf2",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
   },
   "https://news.am/ru/news/1078548": {
     "url": "https://news.am/ru/news/1078548",
@@ -6710,34 +6355,6 @@
     "hash": "c3a73dfbcb95",
     "lastCallAt": "2026-12-03T05:30:02.321Z"
   },
-  "https://ru.armradio.am/2026/12/02/%d0%bd%d0%b8%d0%ba%d0%be%d0%bb-%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%be%d1%82%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb%d1%81%d1%8f-%d1%81-%d1%80%d0%b0%d0%b1%d0%be%d1%87%d0%b8%d0%bc-%d0%b2%d0%b8-3/": {
-    "attempts": 1,
-    "resumes": {},
-    "url": "https://ru.armradio.am/2026/12/02/%d0%bd%d0%b8%d0%ba%d0%be%d0%bb-%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%be%d1%82%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb%d1%81%d1%8f-%d1%81-%d1%80%d0%b0%d0%b1%d0%be%d1%87%d0%b8%d0%bc-%d0%b2%d0%b8-3/",
-    "lang": "ru",
-    "source": "armradio",
-    "title": "Никол Пашинян отправился с рабочим визитом в Россию",
-    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/l-94x125wh-1482x863z-05305-768x447.jpeg",
-    "rubric": "politique",
-    "date": "2026-12-02T08:03:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://ru.armradio.am/2026/12/02/%d0%bd%d0%be%d0%b2%d0%b0%d1%8f-%d0%b6%d0%b8%d0%bb%d0%b8%d1%89%d0%bd%d0%b0%d1%8f-%d0%bf%d1%80%d0%be%d0%b3%d1%80%d0%b0%d0%bc%d0%bc%d0%b0-%d0%b4%d0%bb%d1%8f-%d1%81%d0%b5%d0%bc%d0%b5%d0%b9-%d1%81-6-%d0%b8/": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Министерство труда и социального обеспечения Армении объявило о запуске новой жилищной программы для семей с шестью и более несовершеннолетними детьми. Старт программы запланирован на 1 июля 2027 года. Детали инициативы представила советник министерства Гаяне Карагёзян."
-    },
-    "url": "https://ru.armradio.am/2026/12/02/%d0%bd%d0%be%d0%b2%d0%b0%d1%8f-%d0%b6%d0%b8%d0%bb%d0%b8%d1%89%d0%bd%d0%b0%d1%8f-%d0%bf%d1%80%d0%be%d0%b3%d1%80%d0%b0%d0%bc%d0%bc%d0%b0-%d0%b4%d0%bb%d1%8f-%d1%81%d0%b5%d0%bc%d0%b5%d0%b9-%d1%81-6-%d0%b8/",
-    "lang": "ru",
-    "source": "armradio",
-    "title": "Новая жилищная программа для семей с 6 и более несовершеннолетними детьми стартует 1 июля",
-    "image": "https://ru.armradio.am/wp-content/uploads/2026/12/v8Mh7Ihwh8CxkZ99-768x448.webp",
-    "rubric": "societe",
-    "date": "2026-12-02T07:42:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "6b9fbca05efe",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
   "https://ru.armradio.am/2026/12/02/%d0%bf%d0%b0%d1%88%d0%b8%d0%bd%d1%8f%d0%bd-%d0%bf%d1%80%d0%b8%d0%b1%d1%8b%d0%bb-%d0%b2-%d1%80%d0%be%d1%81%d1%81%d0%b8%d1%8e-%d1%81-%d1%80%d0%b0%d0%b1%d0%be%d1%87%d0%b8%d0%bc-%d0%b2%d0%b8%d0%b7%d0%b8/": {
     "attempts": 1,
     "resumes": {},
@@ -6776,17 +6393,6 @@
     "checkedAt": "2026-12-02T14:31:15.389Z",
     "hash": "ae0ce5207cd4",
     "lastCallAt": "2026-12-02T14:31:15.389Z"
-  },
-  "https://ru.armradio.am/2026/12/02/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%bd%d0%b0%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb-%d0%bf%d0%be%d0%b7%d0%b4%d1%80%d0%b0%d0%b2%d0%b8%d1%82%d0%b5-32/": {
-    "url": "https://ru.armradio.am/2026/12/02/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d1%80-%d0%bd%d0%b0%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb-%d0%bf%d0%be%d0%b7%d0%b4%d1%80%d0%b0%d0%b2%d0%b8%d1%82%d0%b5-32/",
-    "lang": "ru",
-    "source": "armradio",
-    "title": "Премьер-министр направил поздравительное послание президенту Объединенных Арабских Эмиратов",
-    "image": "https://ru.armradio.am/wp-content/uploads/2026/06/nikol-pashinyan-1536x1024-1-768x512.jpg",
-    "rubric": "politique",
-    "date": "2026-12-02T08:25:00.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
   },
   "https://ru.armradio.am/2026/12/02/%d1%81-12-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f-%d0%bf%d0%be-14-%d1%8f%d0%bd%d0%b2%d0%b0%d1%80%d1%8f-%d0%b2-%d1%81%d0%ba%d0%b2%d0%b5%d1%80%d0%b5-%d1%88%d0%b0%d1%83%d0%bc%d1%8f%d0%bd%d0%b0-%d0%be/": {
     "attempts": 1,
@@ -7019,22 +6625,6 @@
     "checkedAt": "2026-12-02T09:30:09.668Z",
     "hash": "59de2d91353e",
     "lastCallAt": "2026-12-02T09:30:09.668Z"
-  },
-  "https://sport.news.am/arm/news/170625/": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Դեկտեմբերի 2-ին NBA-ի կանոնավոր առաջնությունում վեց հանդիպումներ են տեղի ունեցել։ «Քլիվլենդ Քավալիերս»-ը տուն է կորցրել «Ինդիանա Փեյսերս»-ին 107:124, իսկ «Ֆիլադելֆիա Սիքսերս»-ը հաղթել է «Մեմֆիս Գրիզլիզ»-ին 103:97։ «Մայամի Հիթ» հաղթեց «Ատլանտա Հոուքս»-ին 105:100, «Չիկագո Բուլզ»՝ «Նյու Յորք Նիքս»-ին 123:117։ «Հյուսթոն Ռոքեթս» հաղթեց «Տորոնտո Ռեփթորս»-ին 119:114, իսկ «Ֆինիքս Սանզ» կորցավ «Լոս Անջելես Քլիփերս»-ին 94:104։ «Գոլդեն Սթեյթ Ուորիորզ»-ը տուն է կորցրել «Յուտա Ջազ»-ին 110:114, «Պորտլենդ Թրեյլ Բլեյզերս»-ը՝ «Մինեստոա Թիմբերվուլվզ»-ին 104:113։"
-    },
-    "url": "https://sport.news.am/arm/news/170625/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "NBA. Օրվա արդյունքներն ու լավագույն դրվագները (տեսանյութ)",
-    "image": "https://sport.news.am/static/news/s/2026/12/170625.jpg",
-    "rubric": "sports",
-    "date": "2026-12-02T08:02:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "8ba1c28f543c",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
   },
   "https://sport.news.am/arm/news/170626/": {
     "url": "https://sport.news.am/arm/news/170626/",
@@ -7303,22 +6893,6 @@
     "lastCallAt": "2026-12-03T00:32:44.231Z",
     "geminiAt": "2026-12-03T00:32:44.231Z"
   },
-  "https://sport.news.am/eng/news/170625/": {
-    "attempts": 1,
-    "resumes": {
-      "en": "The latest NBA regular season games took place on December 2. The Indiana Pacers defeated the Cleveland Cavaliers 124-107, while the Philadelphia 76ers beat the Memphis Grizzlies 103-97. The Chicago Bulls overcame the New York Knicks 123-117, and the Houston Rockets edged the Toronto Raptors 119-114. The Los Angeles Clippers won against the Phoenix Suns 104-94, the Utah Jazz topped the Golden State Warriors 114-110, and the Minnesota Timberwolves beat the Portland Trail Blazers 113-104."
-    },
-    "url": "https://sport.news.am/eng/news/170625/",
-    "lang": "en",
-    "source": "newsam",
-    "title": "NBA: Game results, highlights of the day",
-    "image": "https://sport.news.am/static/news/s/2026/12/170625.jpg",
-    "rubric": "sports",
-    "date": "2026-12-02T08:02:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "20b5799fe19c",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
   "https://sport.news.am/eng/news/170626/": {
     "url": "https://sport.news.am/eng/news/170626/",
     "lang": "en",
@@ -7454,22 +7028,6 @@
     "checkedAt": "2026-12-03T00:32:44.231Z",
     "hash": "80f2282f2939",
     "lastCallAt": "2026-12-03T00:32:44.231Z"
-  },
-  "https://sport.news.am/rus/news/170625/": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "2 декабря в рамках регулярного чемпионата NBA прошли восемь матчей. «Индиана Пэйсерс» на выезде разгромил «Кливленд Кавальерс» со счетом 124:107. «Филадельфия Сиксерс» (103:97), «Майами Хит» (105:100), «Чикаго Буллз» (123:117) и «Хьюстон Рокетс» (119:114) одержали победы на своих полях. «Лос-Анджелес Клипперс», «Юта Джаз» и «Миннесота Тимбервулвз» выиграли встречи в гостях."
-    },
-    "url": "https://sport.news.am/rus/news/170625/",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "NBA: Результаты и лучшие эпизоды дня (видео)",
-    "image": "https://sport.news.am/static/news/s/2026/12/170625.jpg",
-    "rubric": "sports",
-    "date": "2026-12-02T08:02:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "959934057d82",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
   },
   "https://sport.news.am/rus/news/170626/": {
     "url": "https://sport.news.am/rus/news/170626/",
@@ -7673,38 +7231,6 @@
     "hash": "ae6a0e208e46",
     "lastCallAt": "2026-12-03T00:32:44.231Z"
   },
-  "https://style.news.am/arm/news/117408/": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Հոլիվուդյան դերասանուհի Մեգ Ռայանը հայտնվել է իրավական սկանդալի կենտրոնում՝ նրա նախկին անձնական օգնական Քայլ Ստաուդնորը ներկայացրել է դատական հայց: Ստաուդնորը մեղադրում է «Անքունը Սիեթլում» ֆիլմի աստղին նվաստացուցիչ վերաբերմունքի, խտրականության, չվճարված արտաժամյա աշխատանքի և անտանելի աշխատանքային պայմաններ ստեղծելու մեջ: Հայցի մանրամասները և ներկայացման ամսաթիվը տեքստում նշված չեն:"
-    },
-    "url": "https://style.news.am/arm/news/117408/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Հոլիվուդը նվաճել չի ստացվի. Մասնագետները վերջ են դրել Մեգան Մարքլի ամբիցիաներին",
-    "image": "https://style.news.am/static/news/s/2026/12/117408.jpg",
-    "rubric": "culture",
-    "date": "2026-12-02T07:32:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "ffc7fb9a22fe",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://style.news.am/arm/news/117409/": {
-    "attempts": 1,
-    "resumes": {
-      "hy": "Ամերիկացի Բերգինի Քալդուել-Ուոլլերը և նրա ամուսինը՝ Մայքը, իրենց ափերի մաշկի տակ տեղադրել են 14 միլիմետր չափով RFID չիպեր՝ տան դռներ և սարքեր կառավարելու համար։ Գաղափարը ծագել է 2019 թվականին, երբ զույգը գնել է բարդ անվտանգության համակարգով տուն, որտեղ յուրաքանչյուր դռան վրա կար RFID ընթերցողներ։ Բերգինին հաճախ կորցնում էր բանալիները, իսկ Մայքը, տեխնոլոգիական բիզնես փորձով, առաջարկել է չիպեր տեղադրել։ Պիրսինգի մասնագետը կատարել է պրոցեդուրան, քանի որ մի քանի բժիշկներ հրաժարվել էին։ Այս լուծումն է բերում Chip Girl մականունը և սոցցանցերում հայտնիություն։"
-    },
-    "url": "https://style.news.am/arm/news/117409/",
-    "lang": "hy",
-    "source": "newsam",
-    "title": "Կորցրել է բանալիները, տեղադրել չիպ. Ամերիկացի կինը սեփական ձեռքը վերածել է տան հեռակառավարման վահանակի",
-    "image": "https://style.news.am/static/news/s/2026/12/117409.jpg",
-    "rubric": "culture",
-    "date": "2026-12-02T08:20:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "24d9514d32f7",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
   "https://style.news.am/arm/news/117410/": {
     "url": "https://style.news.am/arm/news/117410/",
     "lang": "hy",
@@ -7889,28 +7415,6 @@
     "checkedAt": "2026-12-03T02:30:09.041Z",
     "hash": "d6725186e56b",
     "lastCallAt": "2026-12-03T02:30:09.041Z"
-  },
-  "https://style.news.am/eng/news/117408/": {
-    "url": "https://style.news.am/eng/news/117408/",
-    "lang": "en",
-    "source": "newsam",
-    "title": "Hollywood Dreams Fading: Experts Deliver a Harsh Verdict on Meghan Markle's Ambitions",
-    "image": "https://style.news.am/static/news/s/2026/12/117408.jpg",
-    "rubric": "culture",
-    "date": "2026-12-02T07:32:00.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
-  },
-  "https://style.news.am/eng/news/117409/": {
-    "url": "https://style.news.am/eng/news/117409/",
-    "lang": "en",
-    "source": "newsam",
-    "title": "She Lost Her Keys and Got a Chip Implanted: American Woman Turns Her Hand Into a Remote Control for Her Home",
-    "image": "https://style.news.am/static/news/s/2026/12/117409.jpg",
-    "rubric": "culture",
-    "date": "2026-12-02T08:20:00.000Z",
-    "checkedAt": "2026-12-02T09:30:09.668Z",
-    "stub": true
   },
   "https://style.news.am/eng/news/117410/": {
     "attempts": 1,
@@ -8106,39 +7610,6 @@
     "checkedAt": "2026-12-03T02:30:09.041Z",
     "hash": "4d6ab06c262d",
     "lastCallAt": "2026-12-03T02:30:09.041Z"
-  },
-  "https://style.news.am/rus/news/117408/": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Заголовок статьи гласит, что эксперты поставили крест на амбициях Меган Маркл покорить Голливуд. Однако в предоставленном тексте отсутствует какой-либо материал, касающийся герцогини Сассекс или мнения экспертов по этому поводу. Публикация представляет собой подборку новостей о знаменитостях: скандал с Полом Абраамяном, покупки Ким Кардашьян, смерть Майкла Кейна и другие события. Информации о Меган Маркл в тексте нет."
-    },
-    "url": "https://style.news.am/rus/news/117408/",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Покорить Голливуд не получится: эксперты поставили крест на амбициях Меган Маркл",
-    "image": "https://style.news.am/static/news/s/2026/12/117408.jpg",
-    "rubric": "culture",
-    "date": "2026-12-02T07:32:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "552da7432f66",
-    "lastCallAt": "2026-12-02T08:30:00.970Z"
-  },
-  "https://style.news.am/rus/news/117409/": {
-    "attempts": 1,
-    "resumes": {
-      "ru": "Американка Берджини Колдуэлл-Уоллер и ее муж Майк вживили себе под кожу ладоней микрочипы для управления умным домом. С помощью имплантов супруги открывают двери, шкафы и управляют различными бытовыми устройствами. Идея возникла в 2019 году после покупки дома с RFID-считывателями, когда Берджини пожаловалась на частую потерю ключей. Благодаря этому решению женщина получила прозвище Chip Girl и стала популярной в социальных сетях."
-    },
-    "url": "https://style.news.am/rus/news/117409/",
-    "lang": "ru",
-    "source": "newsam",
-    "title": "Потеряла ключи — вживила чип: американка превратила собственную руку в пульт управления домом",
-    "image": "https://style.news.am/static/news/s/2026/12/117409.jpg",
-    "rubric": "culture",
-    "date": "2026-12-02T08:20:00.000Z",
-    "checkedAt": "2026-12-02T08:30:00.970Z",
-    "hash": "c99df0661390",
-    "lastCallAt": "2026-12-02T08:30:00.970Z",
-    "geminiAt": "2026-12-02T08:30:00.970Z"
   },
   "https://style.news.am/rus/news/117410/": {
     "url": "https://style.news.am/rus/news/117410/",
@@ -8448,18 +7919,6 @@
     "hash": "580c811c9a22",
     "lastCallAt": "2026-12-02T10:30:33.351Z"
   },
-  "https://www.armenews.com/la-turquie-espere-avancer-sur-les-f-35-pendant-la-visite-de-son-ministre-de-la-defense-a-washington/": {
-    "attempts": 3,
-    "resumes": {},
-    "url": "https://www.armenews.com/la-turquie-espere-avancer-sur-les-f-35-pendant-la-visite-de-son-ministre-de-la-defense-a-washington/",
-    "lang": "fr",
-    "source": "armenews",
-    "title": "La Turquie espère avancer sur les F-35 pendant la visite de son ministre de la Défense à Washington",
-    "image": "https://www.armenews.com/wp-content/uploads/2026/12/F-35A_flight_cropped.jpg",
-    "rubric": "politique",
-    "date": "2026-12-02T07:34:24.000Z",
-    "checkedAt": "2026-12-02T10:30:33.351Z"
-  },
   "https://www.armenews.com/le-premier-ministre-armenien-dit-a-poutine-vouloir-surmonter-les-divergences/": {
     "attempts": 1,
     "resumes": {},
@@ -8519,18 +7978,6 @@
     "checkedAt": "2026-12-02T10:30:33.351Z",
     "hash": "e4632339c7cf",
     "lastCallAt": "2026-12-02T10:30:33.351Z"
-  },
-  "https://www.armenews.com/visite-a-moscou-du-premier-ministre-armenien-son-virage-europeen-au-menu/": {
-    "attempts": 3,
-    "resumes": {},
-    "url": "https://www.armenews.com/visite-a-moscou-du-premier-ministre-armenien-son-virage-europeen-au-menu/",
-    "lang": "fr",
-    "source": "armenews",
-    "title": "Visite à Moscou du Premier ministre arménien, son virage européen au menu",
-    "image": "https://www.armenews.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-08-19-38-What-will-Armenia-Russia-leaders-discuss-at-Moscow-meeting-NEWS.am_.png",
-    "rubric": "politique",
-    "date": "2026-12-02T07:31:33.000Z",
-    "checkedAt": "2026-12-02T10:30:33.351Z"
   },
   "https://www.armenews.com/vladimir-poutine-a-pachinian-les-projets-dadhesion-de-larmenie-a-lue-representent-un-defi-pour-la-russie/": {
     "attempts": 1,
