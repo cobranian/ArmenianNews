@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2027-01-01T09:23:46.694Z",
+  "generatedAt": "2027-01-01T10:23:45.826Z",
   "courrier": [
     {
       "sectionKey": "actualite",
       "articles": [
+        {
+          "title": "Bonne et heureuse année 2027 !",
+          "url": "https://courrier.am/bonne-et-heureuse-annee-2027",
+          "date": null,
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2027-01/BonneAnnee2027.Courrier.png.avif?itok=JW44e9aU",
+          "rubric": "opinion"
+        },
         {
           "title": "Neige, brouillard et vents forts attendus en Arménie pour le Nouvel An",
           "url": "https://courrier.am/neige-brouillard-et-vents-forts-attendus-en-armenie-pour-le-nouvel",
@@ -65,13 +72,6 @@
           "url": "https://courrier.am/armenie-turquie-la-feuille-de-route-pour-louverture-de-la-frontiere-aurait-deja-ete-convenue-affirme",
           "date": "2026-12-18T05:24:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/images_2.jpg.avif?itok=gg5UdK_m",
-          "rubric": "politique"
-        },
-        {
-          "title": "À Miami, Nikol Pachinian et Emmanuel Macron évoquent l’élargissement du projet TRIPP",
-          "url": "https://courrier.am/miami-nikol-pachinian-et-emmanuel-macron-evoquent-lelargissement-du-projet-tripp",
-          "date": "2026-12-16T05:42:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/byc53eec38fvbku24cmxbqg4vl33spzg.jpg.avif?itok=vV7ulouX",
           "rubric": "politique"
         }
       ]
@@ -145,12 +145,6 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "Zvartnots : un nouveau terminal de 330 millions de dollars pour moderniser l’aéroport d’Erevan",
-          "url": "https://courrier.am/zvartnots-un-nouveau-terminal-de-330-millions-de-dollars-pour-moderniser-laeroport-derevan",
-          "date": "2026-12-31T05:59:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/937566942_1497318309211834_7177425773554031419_n.jpg.avif?itok=8mvDOU_P"
-        },
-        {
           "title": "Le seuil de chiffre d’affaires des micro-entreprises porté à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-de-chiffre-daffaires-des-micro-entreprises-porte-50-millions-de-drams",
           "date": "2026-12-31T10:18:00.000Z",
@@ -161,6 +155,12 @@
           "url": "https://courrier.am/lentreprise-francaise-egis-international-est-chargee-des-avant-projets-ferroviaires-et-routiers-en",
           "date": "2026-12-31T10:48:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_20.png.avif?itok=HcW-Ea3v"
+        },
+        {
+          "title": "Zvartnots : un nouveau terminal de 330 millions de dollars pour moderniser l’aéroport d’Erevan",
+          "url": "https://courrier.am/zvartnots-un-nouveau-terminal-de-330-millions-de-dollars-pour-moderniser-laeroport-derevan",
+          "date": "2026-12-31T05:59:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/937566942_1497318309211834_7177425773554031419_n.jpg.avif?itok=8mvDOU_P"
         },
         {
           "title": "Moscou met en garde l’Arménie contre les conséquences de son rapprochement avec l’Union européenne",
@@ -1075,6 +1075,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Անավարտ առևտուր․ 2026-ի քաղաքական գործարքներն ու 6 ձայնի գինը",
+            "url": "https://hy.armradio.am/archives/780382",
+            "date": "2027-01-01T10:12:00.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-4013-768x453.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Վալերիանկան, բանանը, փորացավն ու «ՏԵՑ-ի կռուգը»․ հումորը՝ 2026-ի քաղաքականության մեջ",
             "url": "https://hy.armradio.am/archives/779806",
             "date": "2026-12-31T12:15:00.000Z",
@@ -1135,13 +1142,6 @@
             "url": "https://hy.armradio.am/archives/779463",
             "date": "2026-12-26T16:20:08.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-3991-768x399.jpeg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Արարատ Միրզոյանը ծաղկեպսակ է զետեղել Թբիլիսիի «Հերոսների հուշահամալիրի» մոտ",
-            "url": "https://hy.armradio.am/archives/779392",
-            "date": "2026-12-26T04:56:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6783-768x579.jpeg",
             "category": "Կարևոր"
           }
         ]
@@ -3088,6 +3088,12 @@
     {
       "categoryKey": "politique",
       "articles": [
+        {
+          "title": "Aucune décision de déplacer le poste frontière de Margara, selon le SRC",
+          "url": "https://armenieinfo.tv/aucune-decision-de-deplacer-le-poste-frontiere-de-margara-selon-le-src/",
+          "date": "2027-01-01T09:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/visual-1798605135-5765.jpg"
+        },
         {
           "title": "Moscou prête à soutenir le règlement Arménie-Azerbaïdjan si Erevan et Bakou le demandent, selon Galouzine",
           "url": "https://armenieinfo.tv/moscou-prete-a-soutenir-le-reglement-armenie-azerbaidjan-si-erevan-et-bakou-le-demandent-selon-galouzine/",
@@ -9915,6 +9921,12 @@
         "label": "Աշխարհ",
         "articles": [
           {
+            "title": "Մոտ ապագայում Իրանին նոր հարվածներ հասցնել չենք նախատեսում․ Թրամփ",
+            "url": "https://civilnet.am/hy/news/1016357",
+            "date": "2027-01-01T09:49:54.000Z",
+            "image": "https://civilnet.am/storage/media/27/01/01/dVNFwkrJZAvo3fYm.webp"
+          },
+          {
             "title": "ԱՄՆ-ի հարվածից հետո Կուբան ցանկանում է բանակցել Վաշինգտոնի հետ․ Թրամփ",
             "url": "https://civilnet.am/hy/news/1016273",
             "date": "2026-12-28T10:43:11.000Z",
@@ -9967,12 +9979,6 @@
             "url": "https://civilnet.am/hy/news/1015929",
             "date": "2026-12-11T18:05:55.000Z",
             "image": "https://civilnet.am/storage/media/26/12/11/ArWn2arkSOiSX1Fg.webp"
-          },
-          {
-            "title": "Ճապոնիան, Ավստրալիան և Հնդկաստանը խորացնում են գործակցությունը Հնդկախաղաղօվկիանոսյան աշխարհամասում",
-            "url": "https://civilnet.am/hy/news/1015883",
-            "date": "2026-12-09T19:39:59.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/09/SlRVksGdJuLVS56I.webp"
           }
         ]
       },
@@ -11319,6 +11325,12 @@
         "label": "Տնտեսություն",
         "articles": [
           {
+            "title": "Ինչպիսի՞ն կլինեն տնտեսական աճը, գնաճն ու դոլարի փոխարժեքը դրամի նկատմամբ․ կանխատեսում",
+            "url": "https://news.am/hy/news/1084738",
+            "date": "2027-01-01T10:02:00.000Z",
+            "image": "https://news.am/storage/media/26/11/30/ADONqEq9aK8a9yF0.webp"
+          },
+          {
             "title": "Եվս մեկ տարի քաղաքացիները ԱՐՔԱ քարտերով անկանխիկ վճարումների դիմաց 2% հետվճար կստանան",
             "url": "https://news.am/hy/news/1084499",
             "date": "2027-01-01T08:50:00.000Z",
@@ -11371,12 +11383,6 @@
             "url": "https://news.am/hy/news/1084606",
             "date": "2026-12-31T12:50:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/ynNy51iQJwyY2Com.webp"
-          },
-          {
-            "title": "Հայաստանի էներգետիկ 2026-ը. ահա այսպիսի էներգետիկ «անկախացում». Վահե Դավթյան",
-            "url": "https://news.am/hy/news/1084616",
-            "date": "2026-12-31T10:13:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/rd0FoBMNXUQzk3mM.webp"
           }
         ]
       },
@@ -11981,6 +11987,12 @@
         "label": "Экономика",
         "articles": [
           {
+            "title": "Какими будут экономический рост, инфляция и курс доллара к драму? Прогноз",
+            "url": "https://news.am/ru/news/1084738",
+            "date": "2027-01-01T10:02:00.000Z",
+            "image": "https://news.am/storage/media/26/11/30/ADONqEq9aK8a9yF0.webp"
+          },
+          {
             "title": "Граждане ещё год будут получать кешбэк в размере 2% за безналичную оплату картами ArCa",
             "url": "https://news.am/ru/news/1084499",
             "date": "2027-01-01T08:50:00.000Z",
@@ -12033,12 +12045,6 @@
             "url": "https://news.am/ru/news/1084606",
             "date": "2026-12-31T12:50:00.000Z",
             "image": "https://news.am/storage/media/26/12/31/ynNy51iQJwyY2Com.webp"
-          },
-          {
-            "title": "Энергетика Армении в 2026 году: вот такая энергетическая «независимость» — Ваге Давтян",
-            "url": "https://news.am/ru/news/1084616",
-            "date": "2026-12-31T10:13:00.000Z",
-            "image": "https://news.am/storage/media/26/12/31/rd0FoBMNXUQzk3mM.webp"
           }
         ]
       },
