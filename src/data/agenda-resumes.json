@@ -1767,18 +1767,6 @@
     "es": "La asociación Sourires d'Arménie organiza una conferencia-debate con el historiador Jean-Christophe Buisson y el filósofo Ulysse Manhes, moderada por Gérard Hovakimian. Buisson repasa tres décadas de reportajes en Europa del Este, mientras Manhes presenta una correspondencia sobre el exilio y la memoria de Artsaj. Un intercambio intelectual y memorial, con el apoyo de la ciudad de Clamart.",
     "ru": "Ассоциация Sourires d'Arménie проводит конференцию-дебаты с историком Жан-Кристофом Бюиссоном и философом Улиссом Манэсом под модерацией Жерара Ховакимяна. Бюиссон вспоминает три десятилетия репортажей в Восточной Европе, Манэс представляет переписку об изгнании и памяти Арцаха. Интеллектуальный и мемуарный обмен, при поддержке города Кламар."
   },
-  "https://armenopole.com/noel-armenien-2027.html": {
-    "attempts": 1,
-    "checkedAt": "2027-01-01T00:30:51.026Z",
-    "hash": "b8dcdcdd613c",
-    "fr": "L'Amicale Arménienne de Montpellier organise une célébration du Noël arménien le 16 janvier 2027. Au programme : messe au Couvent des Dominicains, repas convivial et assemblée générale dans une ambiance chaleureuse et communautaire.",
-    "de": "Die Amicale Arménienne de Montpellier lädt am 16. Januar 2027 zur Feier des armenischen Weihnachtsfestes ein. Auf dem Programm stehen ein Gottesdienst im Couvent des Dominicains, ein gemeinsames Mittagessen und eine Generalversammlung in herzlicher Atmosphäre.",
-    "it": "L'Amicale Arménienne de Montpellier organizza la celebrazione del Natale armeno il 16 gennaio 2027. Prevista una messa al Couvent des Dominicains, un pranzo conviviale e un'assemblea generale in un clima di gioia e condivisione comunitaria.",
-    "en": "The Amicale Arménienne de Montpellier hosts an Armenian Christmas celebration on January 16, 2027. The event features a mass at the Couvent des Dominicains, a communal meal, and a general assembly in a warm, festive atmosphere.",
-    "es": "La Amicale Arménienne de Montpellier organiza una celebración de la Navidad armenia el 16 de enero de 2027. Incluye misa en el Couvent des Dominicains, comida comunitaria y asamblea general en un ambiente cálido y festivo.",
-    "hy": "Ամիկալ Արմենիան դե Մոնպելիե կազմակերպում է հայկական Սուրբ Ծնունդի տոնակատարություն 2027 թվականի հունվարի 16-ին։ Ծրագիրը ներառում է մս Կուվենտ դե Դոմինիկանսում, համայնկական ուտելիք և ընդհանուր ժողով՝ տաք և տոնական վայրում։",
-    "ru": "Amicale Arménienne de Montpellier организует празднование армянского Рождества 16 января 2027 года. Программа включает мессу в Couvent des Dominicains, общий обед и генеральное собрание в теплой и дружеской атмосфере."
-  },
   "https://armenopole.com/strings-plus-the-lady-with-the-hammer.html": {
     "attempts": 3,
     "checkedAt": "2027-01-01T02:30:45.998Z",
@@ -1836,5 +1824,28 @@
     "es": "La exposición \"Deux peuples, des montagnes\" presenta cómics y libros ilustrados que exploran las conexiones entre China y Armenia. Exhibe obras de Gorune Aprikian, Maria Nigna Riccio, Maran Hrachyan, Nie Chongrui y Laureen Topalian.",
     "ru": "Выставка \"Deux peuples, des montagnes\" представляет комиксы и иллюстрированные книги, исследующие связи между Китаем и Арменией. Экспонируются работы Горун Априкян, Мария Нинья Риччо, Маран Храчян, Ни Чжунжуй и Лорен Топалиан.",
     "hy": "«Deux peuples, des montagnes» ցուցահանդեսը ներկայացնում է Չինաստանի և Հայաստանի մասին պատկերած հեքիաթներ և պատկերավորված գրքեր: Գորուն Ապրիկյան, Մարիա Նինյա Ռիչչո, Մարան Հրաչյան, Նի Չոնգրուի և Լորին Թոփալյանի գործերը։ Գրաֆիկ և փաստաթղթական մշակութային իրադարձություն։"
+  },
+  "https://armenopole.com/armenischer-heiligabend-gottesdienst.html": {
+    "attempts": 1,
+    "checkedAt": "2027-01-01T21:04:18.973Z",
+    "hash": "1a94a5f29141",
+    "fr": "La communauté arménienne du Bade-Wurtemberg invite à la messe de la veille de Noël arménienne. Une célébration liturgique traditionnelle pour les fidèles de la région.",
+    "de": "Die Armenische Gemeinde Baden lädt zum traditionellen Heiligabend-Gottesdienst ein. Eine feierliche liturgische Feier für die Gläubigen der Region.",
+    "it": "La comunità armena del Baden-Württemberg invita alla messa della vigilia di Natale armena. Una celebrazione liturgica tradizionale per i fedeli della regione.",
+    "en": "The Armenian Community of Baden-Württemberg invites you to the Armenian Christmas Eve service. A traditional liturgical celebration for the faithful of the region.",
+    "es": "La Comunidad Armenia de Baden-Württemberg invita al servicio de Nochebuena armenio. Una celebración litúrgica tradicional para los fieles de la región.",
+    "ru": "Армянская община Баден-Вюртемберг приглашает на армянский рождественский вечерний богослужение. Традиционная литургическая церемония для верующих региона."
+  },
+  "https://armenopole.com/celebration-de-noel-armenien.html": {
+    "attempts": 1,
+    "checkedAt": "2027-01-01T21:04:18.973Z",
+    "hash": "2b5a68e71da9",
+    "fr": "Une célébration de Noël en arménien est suivie d'un buffet convivial avec animation musicale, organisée par la communauté arménienne d'Île-de-France dans une ambiance festive et chaleureuse.",
+    "de": "Eine armenische Weihnachtsfeier wird von einem geselligen Buffet mit musikalischer Unterhaltung begleitet, organisiert von der armenischen Gemeinschaft in Île-de-France in festlicher und herzlicher Atmosphäre.",
+    "it": "Una celebrazione del Natale in armeno è seguita da un buffet conviviale con animazione musicale, organizzata dalla comunità armena dell'Île-de-France in un'atmosfera festosa e calorosa.",
+    "en": "An Armenian-language Christmas celebration is followed by a friendly buffet with musical entertainment, organized by the Armenian community of Île-de-France in a festive and warm atmosphere.",
+    "es": "Una celebración de Navidad en armenio es seguida por un bufé ameno con animación musical, organizada por la comunidad armenia de Isla de Francia en un ambiente festivo y cálido.",
+    "hy": "Հայերենով Սուրբ Ծնունդ տոնակատարություն է կազմակերպվում, որին հետևում է բարեկամական բուֆե երաժշտական ծրագրով, Իլ-դե-Ֆրանսիայի հայ համայնքի կողմից՝ տոնական և տաք տոնումով։",
+    "ru": "Армянское рождественское торжество на армянском языке сопровождается дружеским буфетом с музыкальной программой, организованным армянской общиной Иль-де-Франс в праздничной и теплой атмосфере."
   }
 }
