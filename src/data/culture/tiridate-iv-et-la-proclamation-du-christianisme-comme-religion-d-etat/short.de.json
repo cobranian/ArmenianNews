@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Geschichte",
+      "title": "Trdat der Grosse",
+      "text": "Unter seiner Herrschaft wurde Armenien zum ersten Staat der Welt, der das Christentum zur Staatsreligion erhob.",
+      "spoken": "Unter Trdat wurde Armenien zum ersten christlichen Staat der Welt.",
+      "big": false
+    },
+    {
+      "eyebrow": "Kindheit im Exil",
+      "title": "In Rom erzogen",
+      "text": "Nach dem Mord an Chosrau II. wuchs Trdat in Rom auf und lernte Recht, Sprachen und Taktik.",
+      "spoken": "Als Waisenkind kam er nach Rom und lernte dort Recht sowie Militärtaktik.",
+      "big": false
+    },
+    {
+      "eyebrow": "Frieden von Nisibis",
+      "title": "298",
+      "text": "Nach dem römischen Sieg setzte dieser Vertrag Trdat endgültig wieder auf den Thron.",
+      "spoken": "298 setzte der Frieden von Nisibis den König wieder auf den Thron.",
+      "big": true
+    },
+    {
+      "eyebrow": "Chor Virap",
+      "title": "dreizehn Jahre",
+      "text": "Gregor, der Sohn des Mörders von Chosrau II., überlebte dreizehn Jahre in Chor Virap.",
+      "spoken": "In die tiefe Grube geworfen, überlebte Gregor dort dreizehn Jahre.",
+      "big": true
+    },
+    {
+      "eyebrow": "Die Heilung",
+      "title": "Taufe des Königs",
+      "text": "Vom Wahnsinn befallen, wurde Trdat von Gregor geheilt und liess sich mit dem Hof taufen.",
+      "spoken": "Vom Wahnsinn befallen, wurde Trdat von Gregor mit dem Hof getauft.",
+      "big": false
+    },
+    {
+      "eyebrow": "Die Proklamation",
+      "title": "301",
+      "text": "Nach der Überlieferung machte der König den Glauben 301 zur Staatsreligion und liess Tempel zerstören.",
+      "spoken": "Nach der Überlieferung erhob der König den Glauben 301 zur Staatsreligion.",
+      "big": true
+    },
+    {
+      "eyebrow": "Gedenken",
+      "title": "König und Heiliger",
+      "text": "An der Seite Gregors des Erleuchters beigesetzt, wird Trdat von der Kirche als Heiliger verehrt.",
+      "spoken": "An Gregors Seite beigesetzt, wird der König als Heiliger verehrt.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Trdat der Grosse",
+  "ytTitle": "Trdat der Grosse: Wie Armenien zum ersten christlichen Staat wurde",
+  "ytLead": "In Rom erzogen, kehrte Trdat der Grosse auf den Thron zurück. Seine Begegnung mit Gregor dem Erleuchter veränderte das Schicksal der Nation.",
+  "ytQuestion": "Kanntet ihr die Geschichte der Bekehrung dieses armenischen Herrschers?",
+  "sourceHash": "92fe9e6bcb19e82cfb965b2a2527e403bf12b8470e1965503f38f22fbd2120d5",
+  "model": "gemini-flash-latest"
+}

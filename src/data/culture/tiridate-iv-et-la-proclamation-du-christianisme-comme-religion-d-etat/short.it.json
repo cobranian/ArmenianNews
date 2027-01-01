@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Storia",
+      "title": "Tiridate il Grande",
+      "text": "Sotto il suo regno, l'Armenia divenne il primo Stato ad adottare ufficialmente il cristianesimo come religione di Stato.",
+      "spoken": "Sotto Tiridate, l'Armenia divenne il primo Stato cristiano al mondo.",
+      "big": false
+    },
+    {
+      "eyebrow": "Infanzia in esilio",
+      "title": "Cresciuto a Roma",
+      "text": "Dopo l'assassinio del padre Cosroe II, il principe crebbe a Roma studiando le lingue, la tattica militare e il diritto romano.",
+      "spoken": "Orfano condotto a Roma, vi apprese il diritto romano e la tattica militare.",
+      "big": false
+    },
+    {
+      "eyebrow": "Trattato di Nisibi",
+      "title": "298",
+      "text": "Nel 298 il trattato di Nisibi, concluso tra Galerio e Narsete dopo la vittoria sui Persiani, ristabilì Tiridate sul trono.",
+      "spoken": "Nel 298, il trattato di Nisibi ristabilì definitivamente il re sul suo trono.",
+      "big": true
+    },
+    {
+      "eyebrow": "Khor Virap",
+      "title": "tredici anni",
+      "text": "Figlio dell'assassino di Cosroe II, Gregorio fu gettato a Khor Virap, una fossa profonda dove rimase tredici anni.",
+      "spoken": "Gettato in una fossa profonda, il futuro san Gregorio vi sopravvisse tredici anni.",
+      "big": true
+    },
+    {
+      "eyebrow": "La guarigione",
+      "title": "Il battesimo reale",
+      "text": "Colpito dalla follia dopo il martirio delle vergini, Tiridate fu guarito da Gregorio e battezzato con la sua corte.",
+      "spoken": "Colpito dalla follia, Tiridate fu guarito da Gregorio e battezzato con la corte.",
+      "big": false
+    },
+    {
+      "eyebrow": "La proclamazione",
+      "title": "301",
+      "text": "Secondo la tradizione, nel 301 il re proclamò il cristianesimo religione di Stato e distrusse gli antichi templi.",
+      "spoken": "Secondo la tradizione, il sovrano proclamò la fede religione di Stato nel 301.",
+      "big": true
+    },
+    {
+      "eyebrow": "Memoria",
+      "title": "Re e santo",
+      "text": "Sepolto accanto a Gregorio Illuminatore, Tiridate è oggi venerato come santo dalla Chiesa apostolica armena.",
+      "spoken": "Sepolto accanto a Gregorio, il sovrano è venerato come santo dalla Chiesa armena.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Tiridate il Grande",
+  "ytTitle": "Tiridate il Grande, il re che fece dell'Armenia il primo Stato cristiano",
+  "ytLead": "Cresciuto a Roma dopo l'assassinio del padre, Tiridate il Grande riconquistò il trono arsacide d'Armenia. Il suo incontro con Gregorio Illuminatore cambiò per sempre il destino spirituale dell'intera nazione.",
+  "ytQuestion": "Conoscevate la storia della conversione di questo sovrano armeno?",
+  "sourceHash": "92fe9e6bcb19e82cfb965b2a2527e403bf12b8470e1965503f38f22fbd2120d5",
+  "model": "gemini-flash-latest"
+}

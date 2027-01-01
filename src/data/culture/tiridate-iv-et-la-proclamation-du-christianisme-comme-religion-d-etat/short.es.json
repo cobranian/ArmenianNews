@@ -1,0 +1,59 @@
+{
+  "facts": [
+    {
+      "eyebrow": "Historia · Siglo IV",
+      "title": "Tiridates el Grande",
+      "text": "Bajo su reinado, el reino de Armenia fue el primer Estado del mundo en adoptar el cristianismo como religión oficial.",
+      "spoken": "Bajo el reinado de Tiridates, Armenia fue el primer Estado cristiano del mundo.",
+      "big": false
+    },
+    {
+      "eyebrow": "Infancia en el exilio",
+      "title": "Criado en Roma",
+      "text": "Tras el asesinato de su padre Cosroes II, el príncipe creció en Roma, donde aprendió derecho, lenguas y táctica militar.",
+      "spoken": "Huérfano llevado a Roma, allí aprendió derecho y táctica militar.",
+      "big": false
+    },
+    {
+      "eyebrow": "Tratado de Nísibis",
+      "title": "298",
+      "text": "Tras la victoria romana sobre los persas, este tratado restableció definitivamente a Tiridates en el trono de Armenia.",
+      "spoken": "En 298, el tratado de Nísibis restableció definitivamente al rey en su trono.",
+      "big": true
+    },
+    {
+      "eyebrow": "Khor Virap",
+      "title": "trece años",
+      "text": "Hijo del asesino de Cosroes II, Gregorio fue arrojado a una fosa profunda donde sobrevivió trece años.",
+      "spoken": "Arrojado a una fosa profunda, el futuro san Gregorio sobrevivió allí trece años.",
+      "big": true
+    },
+    {
+      "eyebrow": "La curación",
+      "title": "El bautismo real",
+      "text": "Atacado por la demencia tras matar a santas vírgenes, Tiridates fue curado por Gregorio y bautizado con su corte.",
+      "spoken": "Atacado por la demencia, Tiridates fue curado por Gregorio y bautizado con su corte.",
+      "big": false
+    },
+    {
+      "eyebrow": "La proclamación",
+      "title": "301",
+      "text": "Según la tradición, el rey proclamó el cristianismo religión de Estado en 301 y mandó destruir los templos paganos.",
+      "spoken": "Según la tradición, el rey hizo de la nueva fe la religión de Estado en 301.",
+      "big": true
+    },
+    {
+      "eyebrow": "Memoria",
+      "title": "Rey y santo",
+      "text": "Sepultado junto a Gregorio el Iluminador, Tiridates es venerado hoy como santo por la Iglesia armenia.",
+      "spoken": "Sepultado junto a Gregorio, el rey es venerado como santo en Armenia.",
+      "big": false
+    }
+  ],
+  "outroTitle": "Tiridates el Grande",
+  "ytTitle": "Tiridates el Grande, el rey que hizo de Armenia el primer Estado cristiano",
+  "ytLead": "Criado en Roma tras el asesinato de su padre, Tiridates el Grande reconquistó el trono arsácida de Armenia. Su encuentro con Gregorio el Iluminador transformó el destino espiritual de toda la nación.",
+  "ytQuestion": "¿Conocían la historia de la conversión de este soberano armenio?",
+  "sourceHash": "92fe9e6bcb19e82cfb965b2a2527e403bf12b8470e1965503f38f22fbd2120d5",
+  "model": "gemini-flash-latest"
+}
