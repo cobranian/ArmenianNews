@@ -1444,7 +1444,7 @@
     "lastCallAt": "2027-01-01T12:31:02.907Z"
   },
   "https://hy.armradio.am/archives/780598": {
-    "attempts": 19,
+    "attempts": 20,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780598",
     "lang": "hy",
@@ -1453,7 +1453,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2027/01/IMG_6882-768x576.jpeg",
     "rubric": "societe",
     "date": "2027-01-01T05:00:00.000Z",
-    "checkedAt": "2027-01-01T21:04:25.696Z"
+    "checkedAt": "2027-01-01T21:31:03.398Z"
   },
   "https://hy.armradio.am/archives/780602": {
     "attempts": 1,
@@ -1568,7 +1568,7 @@
     "lastCallAt": "2027-01-01T13:07:09.442Z"
   },
   "https://hy.armradio.am/archives/780630": {
-    "attempts": 9,
+    "attempts": 10,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780630",
     "lang": "hy",
@@ -1577,7 +1577,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2027/01/tun-768x368.jpg",
     "rubric": "societe",
     "date": "2027-01-01T13:38:00.000Z",
-    "checkedAt": "2027-01-01T21:04:25.696Z"
+    "checkedAt": "2027-01-01T21:31:03.398Z"
   },
   "https://hy.armradio.am/archives/780634": {
     "attempts": 1,
@@ -1596,7 +1596,7 @@
     "lastCallAt": "2027-01-01T15:31:17.998Z"
   },
   "https://hy.armradio.am/archives/780639": {
-    "attempts": 7,
+    "attempts": 8,
     "resumes": {},
     "url": "https://hy.armradio.am/archives/780639",
     "lang": "hy",
@@ -1605,7 +1605,7 @@
     "image": "https://hy.armradio.am/wp-content/uploads/2022/01/hrdeh-768x508.png",
     "rubric": "societe",
     "date": "2027-01-01T15:21:02.000Z",
-    "checkedAt": "2027-01-01T21:04:25.696Z"
+    "checkedAt": "2027-01-01T21:31:03.398Z"
   },
   "https://med.news.am/hy/news/43513": {
     "attempts": 1,
@@ -3254,6 +3254,54 @@
     "checkedAt": "2027-01-01T21:04:25.696Z",
     "hash": "5fce32648df7",
     "lastCallAt": "2027-01-01T21:04:25.696Z"
+  },
+  "https://news.am/ru/news/1084810": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "Секретарь Совета национальной безопасности Ирана Мохсен Резаи заявил, что любая новая агрессия против страны встретит ответ с невиданным ранее уровнем мощи. Он предупредил, что в таком случае противник понесет ответственность за беспрецедентный глобальный экономический кризис."
+    },
+    "url": "https://news.am/ru/news/1084810",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "Иран пригрозил США невиданными последствиями в случае новой агрессии",
+    "image": "https://news.am/storage/media/26/08/23/8XhdJL7yWhwQysIO.webp",
+    "rubric": "politique",
+    "date": "2027-01-01T21:06:29.000Z",
+    "checkedAt": "2027-01-01T21:31:03.398Z",
+    "hash": "21b8457a0c0e",
+    "lastCallAt": "2027-01-01T21:31:03.398Z"
+  },
+  "https://news.am/ru/news/1084811": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "The New York Post со ссылкой на источники сообщает, что президент США Дональд Трамп склонен санкционировать новые авиаудары по Ирану. По данным двух источников, Трамп принял решение о воздушных операциях, а третий подтвердил, что он склоняется к ударам из-за тупика в переговорах. Более агрессивную позицию поддержали глава администрации Белого дома Стивен Миллер и госсекретарь Марко Рубио. Пока неясно, когда именно могут быть нанесены удары."
+    },
+    "url": "https://news.am/ru/news/1084811",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "The New York Post: Трамп склонен отдать приказ о новых ударах по Ирану",
+    "image": "https://news.am/storage/media/26/12/31/tP331Pgiix33KZf3.webp",
+    "rubric": "politique",
+    "date": "2027-01-01T21:11:58.000Z",
+    "checkedAt": "2027-01-01T21:31:03.398Z",
+    "hash": "432d16cbf310",
+    "lastCallAt": "2027-01-01T21:31:03.398Z"
+  },
+  "https://news.am/ru/news/1084813": {
+    "attempts": 1,
+    "resumes": {
+      "ru": "По данным The Wall Street Journal со ссылкой на американских чиновников, США перемещают наступательное вооружение для возможных новых ударов по Кубе по приказу Дональда Трампа. Администрация выдвигает масштабные требования к руководству острова. Трамп пока не принял окончательного решения, сохраняя возможность дипломатического урегулирования. Предыдущие удары по объекту, связанному с беспилотниками, не привели к началу официальных переговоров."
+    },
+    "url": "https://news.am/ru/news/1084813",
+    "lang": "ru",
+    "source": "newsam",
+    "title": "The Wall Street Journal: Американские военные готовы нанести по Кубе новые удары",
+    "image": "https://news.am/storage/media/26/12/30/RsjPZ262eWVuKnAl.webp",
+    "rubric": "politique",
+    "date": "2027-01-01T21:29:17.000Z",
+    "checkedAt": "2027-01-01T21:31:03.398Z",
+    "hash": "724e93aa971c",
+    "lastCallAt": "2027-01-01T21:31:03.398Z"
   },
   "https://www.diarioarmenia.org.ar/ilham-aliyev-reivindico-el-corredor-de-zangezur-anuncio-un-presupuesto-militar-record-y-volvio-a-lanzar-advertencias-en-su-mensaje-de-ano-nuevo/": {
     "attempts": 1,
