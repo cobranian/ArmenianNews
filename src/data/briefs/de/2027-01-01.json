@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "lang": "de",
+  "generatedAt": "2027-01-01T03:30:39.823Z",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "intro": "Heute stehen die Beziehungen zu internationalen Partnern und interne Entwicklungen im Fokus.",
+  "topics": [
+    {
+      "title": "Souveränität in der Partnerwahl",
+      "text": "Außenminister Lawrow betonte, dass die Auswahl internationaler Partner ein souveränes Recht Armeniens sei. Dies unterstreicht die Bestrebungen der Regierung, die eigene Außenpolitik unabhängig zu gestalten.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-choix-des-partenaires-internationaux-de-larmenie-est-un-droit-souverain-declare-lavrov/",
+          "title": "Le choix des partenaires internationaux de l’Arménie est un droit souverain, déclare Lavrov"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-ministre-armenien-evoque-linteret-pour-la-proposition-nucleaire-de-rosatom/",
+          "title": "Le ministre arménien évoque l’intérêt pour la proposition nucléaire de Rosatom"
+        }
+      ]
+    },
+    {
+      "title": "Premierminister gratuliert zum Neuen Jahr",
+      "text": "Premierminister Nikol Pashinyan hat zum Jahreswechsel Gratulationen ausgesprochen. Er nutzte die Gelegenheit, um auf die Errungenschaften des vergangenen Jahres zurückzublicken und die Zukunftsvisionen der Nation zu skizzieren.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269683",
+          "title": "Message de vœux du Premier ministre Nikol Pashinyan à l’occasion du Nouvel An"
+        }
+      ]
+    },
+    {
+      "title": "Familienbesuche von Gefangenen",
+      "text": "Armenische Gefangene in Baku konnten ihre Familien treffen. Dies stellt einen wichtigen humanitären Aspekt im Kontext der aktuellen Beziehungen zwischen Jerewan und Baku dar.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/des-prisonniers-armeniens-detenus-a-bakou-rencontrent-leurs-familles/",
+          "title": "Des prisonniers arméniens détenus à Bakou rencontrent leurs familles"
+        }
+      ]
+    },
+    {
+      "title": "Wirtschaftliche Prognose für 2026",
+      "text": "Nach Einschätzung des Analysten Armen Petrosyan war 2026 durch starke regionale Unsicherheit geprägt. Dies habe Auswirkungen auf die Stabilität und die zukünftige wirtschaftliche Entwicklung des Landes.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/selon-lanalyste-armen-petrosyan-2026-a-ete-marquee-par-une-forte-incertitude-regionale/",
+          "title": "Selon l’analyste Armen Petrosyan, 2026 a été marquée par une forte incertitude régionale"
+        }
+      ]
+    },
+    {
+      "title": "Strompreise bleiben stabil",
+      "text": "Die Stromtarife bleiben auch im Jahr 2027 unverändert. Dies bietet planungssicherheit für Haushalte und Unternehmen im Energiesektor.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/les-tarifs-de-lelectricite-resteront-inchanges-en-2027/",
+          "title": "Les tarifs de l’électricité resteront inchangés en 2027"
+        }
+      ]
+    },
+    {
+      "title": "Tod von Levon Julfalakyan",
+      "text": "Levon Julfalakyan, olympischer Ringer-Sieger, ist verstorben. Das Olympische Komitee bezeichnete seinen Tod als unersetzlichen Verlust für den armenischen Sport.",
+      "rubric": "sports",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mort-de-levon-julfalakyan-champion-olympique-de-lutte-une-perte-irreparable-selon-le-comite-olympique/",
+          "title": "Mort de Levon Julfalakyan, champion olympique de lutte : « une perte irréparable », selon le Comité olympique"
+        }
+      ]
+    },
+    {
+      "title": "Gazprom-Lieferungen und Energiemarkt",
+      "text": "Gazprom vermeldet Rekordlieferungen an Gas nach Armenien, während die Exporte aus Iran zurückgehen. Dies wirft neue Fragen zur Energieversorgung und Diversifizierung auf.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/gazprom-annonce-des-livraisons-record-de-gaz-a-larmenie-alors-que-les-exportations-iraniennes-diminuent/",
+          "title": "Gazprom annonce des livraisons record de gaz à l’Arménie alors que les exportations iraniennes diminuent"
+        }
+      ]
+    }
+  ]
+}

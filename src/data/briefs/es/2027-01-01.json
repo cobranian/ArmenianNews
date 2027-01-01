@@ -1,0 +1,138 @@
+{
+  "date": "2027-01-01",
+  "lang": "es",
+  "generatedAt": "2027-01-01T03:30:39.823Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La prensa armenia destaca hoy los mensajes de Año Nuevo de las principales figuras políticas y religiosas, los avances legislativos en materia de ciudadanía y transparencia fiscal, la situación económica con récords bancarios y exportaciones, y los desafíos ambientales y humanitarios que enfrenta el país.",
+  "topics": [
+    {
+      "title": "Mensajes de Año Nuevo de Pashinyan y Karekin II marcan la agenda política",
+      "text": "El primer ministro Nikol Pashinyan calificó a 2027 como un año \"crucial y decisivo\" para Armenia y anticipó nuevas votaciones, mientras que el Catholicos Karekin II hizo un llamado a la unidad nacional y la defensa de los intereses del pueblo armenio. Ambos discursos delinean las prioridades internas y externas para el próximo año.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/nikol-pashinyan-afirmo-en-su-mensaje-de-ano-nuevo-que-2027-sera-un-ano-crucial-y-decisivo-para-armenia-y-anticipo-nuevas-votaciones/",
+          "title": "Nikol Pashinyan afirmó en su mensaje de Año Nuevo que 2027 será un año “crucial y decisivo” para Armenia y anticipó nuevas votaciones"
+        },
+        {
+          "source": "diarioarmenia",
+          "url": "https://www.diarioarmenia.org.ar/karekin-ii-llamo-a-la-unidad-del-pueblo-armenio-y-a-la-defensa-de-los-intereses-nacionales-en-su-mensaje-de-ano-nuevo/",
+          "title": "Karekin II llamó a la unidad del pueblo armenio y a la defensa de los intereses nacionales en su mensaje de Año Nuevo"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/pashinyan-hoja-ruta-2027-referendum/",
+          "title": "Nikol Pashinyan define su hoja de ruta para 2027: referéndum europeo, relación con Rusia y el dilema de la “Armenia real”"
+        }
+      ]
+    },
+    {
+      "title": "Nuevas reformas legales y registro para deducciones fiscales entran en vigor",
+      "text": "El gobierno aprobó la creación de un registro obligatorio para medios, ONG y partidos políticos que busquen recibir deducciones del impuesto sobre la renta. Además, cuatro reformas legales modifican desde el 1 de enero las normas para propietarios, arrendatarios y comerciantes en todo el territorio nacional.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-registro-medios-ong-partidos-impuesto-renta/",
+          "title": "Armenia creará un registro de medios, ONG y partidos para recibir deducciones del impuesto sobre la renta"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-reformas-legales-reglas-enero-2027/",
+          "title": "¿Tienes piso, alquilas o manejas un comercio en Armenia? Cuatro reformas legales cambian las reglas desde el 1 de enero de 2027"
+        }
+      ]
+    },
+    {
+      "title": "Avances en legislación de ciudadanía y recuperación de activos ilegales",
+      "text": "Armenia establecerá un requisito de residencia de dos años para otorgar la ciudadanía a armenios étnicos. Paralelamente, las autoridades informaron la recuperación de más de 900 millones de dólares en bienes y fondos de origen ilegal.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-requisito-ciudadania-armenios-etnicos/",
+          "title": "Armenia aprobará requisito de residencia de dos años para otorgar la ciudadanía a armenios étnicos"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-recupera-millones-bienes-fondos-ilegales/",
+          "title": "Armenia recupera más de US$900 millones de en bienes y fondos de origen ilegal"
+        }
+      ]
+    },
+    {
+      "title": "Sector bancario y exportaciones de vino impulsan la economía",
+      "text": "Los bancos armenios registraron ganancias récord desde el inicio de la guerra en Ucrania. Las exportaciones de vino alcanzaron los 3 millones de litros en los primeros once meses de 2026, mientras que las ventas de empresarios armenios en la plataforma Wildberries crecieron un 49% y las exportaciones un 59% durante el año.",
+      "rubric": "economie",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-exporto-3-millones-litros-vino/",
+          "title": "Armenia exportó 3 millones de litros de vino en los primeros 11 meses de 2026"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/ventas-empresarios-armenios-wildberries-2026/",
+          "title": "Las ventas de los empresarios armenios en Wildberries crecieron 49% y las exportaciones 59% durante 2026"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/bancos-armenia-ganancia-record-guerra-ucrania/",
+          "title": "Bancos de Armenia generan ganancia récord desde el inicio de la guerra en Ucrania"
+        }
+      ]
+    },
+    {
+      "title": "Alerta ambiental por plaga forestal y necesidades humanitarias infantiles",
+      "text": "Las autoridades advierten sobre la propagación de una plaga que seca pinos, enebros y cipreses en los bosques del país. UNICEF estima que 41.000 niños en Armenia requerirán asistencia humanitaria durante 2027.",
+      "rubric": "societe",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-plaga-pinos-enebros-cipreses-bosques/",
+          "title": "Alerta en Armenia: se extiende la plaga que seca pinos, enebros y cipreses en los bosques"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/unicef-41000-ninos-armenia-ayuda-humanitaria-2027/",
+          "title": "UNICEF estima que 41.000 niños en Armenia necesitarán ayuda humanitaria en 2027"
+        }
+      ]
+    },
+    {
+      "title": "Cooperación ferroviaria con Rusia y hitos diplomáticos de 2026",
+      "text": "Se llevó a cabo en Ereván la cuarta reunión del grupo de trabajo ferroviario entre Armenia y Rusia. Los medios resumen además los principales hitos diplomáticos internacionales de Armenia durante 2026.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/cuarta-reunion-grupo-trabajo-ferroviario-armenia-rusia/",
+          "title": "Se celebra en Ereván la cuarta reunión del grupo de trabajo ferroviario entre Armenia y Rusia"
+        },
+        {
+          "source": "soyarmenio",
+          "url": "https://soyarmenio.com/armenia-agenda-politica-internacional-eventos-2026/",
+          "title": "Armenia en la agenda política internacional: los hitos diplomáticos más importantes de 2026"
+        }
+      ]
+    },
+    {
+      "title": "Situación judicial de Robert Kocharyan y vigilancia de derechos humanos",
+      "text": "El expresidente Robert Kocharyan fue trasladado del hospital al centro penitenciario, mientras la Defensora de los Derechos Humanos monitorea de cerca la garantía de su derecho a la salud.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269677",
+          "title": "La Defensora de los Derechos Humanos sigue de cerca la garantía del derecho a la salud de Robert Kocharyan"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/es/article/1269675",
+          "title": "Robert Kocharyan fue trasladado del hospital al centro penitenciario"
+        }
+      ]
+    }
+  ]
+}
