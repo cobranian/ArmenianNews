@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:23:48.458Z",
+  "generatedAt": "2027-01-02T06:23:48.401Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -451,16 +451,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/au-fil-du-rail.jpeg.avif?itok=FLH27BSf"
         },
         {
-          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
-          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
-          "date": "2026-11-12T07:03:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
-        },
-        {
           "title": "Arménie-Russie : les perspectives de coopération culturelle et éducative au cœur d’une rencontre ministérielle",
           "url": "https://courrier.am/armenie-russie-les-perspectives-de-cooperation-culturelle-et-educative-au-coeur-dune-rencontre",
           "date": "2026-11-12T06:46:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/4G3A2931.jpg.avif?itok=5VXUDmay"
+        },
+        {
+          "title": "Arménie-Iran : de nouvelles perspectives de coopération culturelle",
+          "url": "https://courrier.am/armenie-iran-de-nouvelles-perspectives-de-cooperation-culturelle",
+          "date": "2026-11-12T07:03:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/d9d2c036-bc95-4411-9f7a-71f428fb07b6.jpg.avif?itok=2gEQSbpN"
         },
         {
           "title": "Ilham Aliyev ne participera pas au sommet de l’Organisation des États turcophones",
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "ԱՄՆ-ն և Իսրայելը վերսկսել են Իրանի ռմբակոծությունները",
+            "url": "https://hy.armradio.am/archives/780653",
+            "date": "2027-01-02T05:29:34.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/42a11660-066a-11f2-93a7-8d79acdf4fd6.jpg-768x432.webp",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Լիտվան ստանձնել է ԵՄ խորհրդի նախագահությունը",
             "url": "https://hy.armradio.am/archives/780634",
             "date": "2027-01-01T14:21:21.000Z",
@@ -1435,13 +1442,6 @@
             "url": "https://hy.armradio.am/archives/780541",
             "date": "2026-12-31T09:13:43.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/IMG_6874-768x432.jpeg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Թրամփը և Պուտինը հեռախոսազրույցի ընթացքում քննարկել են Ուկրաինայի պատերազմը",
-            "url": "https://hy.armradio.am/archives/780501",
-            "date": "2026-12-30T17:57:39.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2025/08/trump-putin-768x512.avif",
             "category": "Կարևոր"
           }
         ]
@@ -4339,6 +4339,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "ԱՄՆ-ն և Իսրայելը ավիահարվածներ են հասցրել Իրանին․ Թեհրանը պատասխանել է բալիստիկ հրթիռներով",
+            "url": "https://armenpress.am/hy/article/1269688",
+            "date": "2027-01-02T05:47:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/B3f9TqXkZWslF1RdPjeWRojanbtnYhg2w33XJkQA.webp"
+          },
+          {
             "title": "Իսպանիայում ձերբակալվել է երթևեկության վարչության դեմ ԱԲ-ի միջոցով կիբերհարձակում իրականացնելու մեջ կասկածվող անձը",
             "url": "https://armenpress.am/hy/article/1269665",
             "date": "2026-12-30T11:48:00.000Z",
@@ -4391,12 +4397,6 @@
             "url": "https://armenpress.am/hy/article/1269620",
             "date": "2026-12-30T08:13:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/30/cOEs9AbQaS0k4i6H27bnetkuFrZdGcy9KQRZiMHI.webp"
-          },
-          {
-            "title": "Չինաստանը վճռականորեն կոչ է արել ԱՄՆ-ին թույլ չտալ լարվածության հետագա սրում և վերադառնալ երկխոսության",
-            "url": "https://armenpress.am/hy/article/1269622",
-            "date": "2026-12-30T08:12:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/FyKoq6PJcc5s2OwLRpLGVhxSrwLMPy7p4gCuA5RR.webp"
           }
         ]
       },
@@ -6836,74 +6836,74 @@
         "label": "Վերջին Լուրեր",
         "articles": [
           {
-            "title": "ՀՅԴ-ն մուտք է գործում 2027 թուական. ազգային գոյատեւման հարց",
-            "url": "https://www.oragark.com/hy/the-arf-enters-2027-a-matter-of-national-survival-hy/",
-            "date": "2027-01-02T05:21:01.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/01-the-arf-enters-2027-a-matter-of-national-survival-hy-768x539.jpg",
-            "rubric": "politique"
+            "title": "ԱՄՆ-ն եւ Իսրայէլը լայնածաւալ հարուածներ են հասցրել Իրանին․ Թեհրանը պատասխանել է հրթիռներով",
+            "url": "https://www.oragark.com/hy/us-and-israel-launch-major-strikes-on-iran-tehran-retaliates-with-missiles/",
+            "date": "2027-01-02T06:10:13.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/01-us-and-israel-launch-major-strikes-on-iran-tehran-retaliates-with-missiles-768x432.png",
+            "rubric": "armenie"
           },
           {
-            "title": "Սա վկայում է Բաքուի վրայ գործադրուող միջազգային ճնշման մասին. Տաթեւիկ Հայրապետեան",
-            "url": "https://www.oragark.com/hy/this-shows-international-pressure-on-baku-tatevik-hayrapetyan/",
-            "date": "2026-12-30T07:09:34.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/08-this-shows-international-pressure-on-baku-tatevik-hayrapetyan-768x512.jpg",
-            "rubric": "politique"
+            "title": "Մեր ազգն անհրաժեշտութիւն ունի աշխարհի ժխորի մէջ ամուր կառչելու իր ինքնութեանը. Արամ Առաջին",
+            "url": "https://www.oragark.com/hy/our-nation-needs-to-hold-firmly-to-its-identity-amid-the-worlds-noise-aram-i/",
+            "date": "2027-01-02T05:49:44.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/02-our-nation-needs-to-hold-firmly-to-its-identity-amid-the-worlds-noise-aram-i-768x432.jpg",
+            "rubric": "opinion"
           },
           {
-            "title": "Լոյս է տեսել ՀՅԴ պաշտօնաթերթ «Դրօշակ»ի 2026 թ․ 12-րդ համարը",
-            "url": "https://www.oragark.com/hy/arf-official-organ-droshak-issue-12-of-2026-published/",
-            "date": "2026-12-30T07:07:35.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/07-arf-official-organ-droshak-issue-12-of-2026-published-768x462.jpg",
-            "rubric": "culture"
-          },
-          {
-            "title": "Թրամփ. «Պարտականութեանս մէջ թերացած պիտի նկատուէի, եթէ Քուպան հարուածելու որոշում չտայի»",
-            "url": "https://www.oragark.com/hy/trump-i-would-have-failed-in-my-duty-had-i-not-ordered-the-strike-on-cuba/",
-            "date": "2026-12-30T07:07:19.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/06-trump-i-would-have-failed-in-my-duty-had-i-not-ordered-the-strike-on-cuba-768x432.jpg",
-            "rubric": "politique"
-          },
-          {
-            "title": "Խաթարուած աւանդոյթ․ ինչո՞ւ են արգելում պատգամաւորների տօնական այցերը դիրքեր",
-            "url": "https://www.oragark.com/hy/broken-tradition-why-are-mps-holiday-visits-to-frontline-positions-banned/",
-            "date": "2026-12-30T07:06:53.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/05-broken-tradition-why-are-mps-holiday-visits-to-frontline-positions-banned-768x428.jpg",
+            "title": "Ամենայն Հայոց Կաթողիկոսի ամանորեայ ուղերձը",
+            "url": "https://www.oragark.com/hy/new-year-message-of-the-catholicos-of-all-armenians/",
+            "date": "2027-01-02T05:49:03.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/03-new-year-message-of-the-catholicos-of-all-armenians-768x487.png",
             "rubric": "societe"
           },
           {
-            "title": "Հ.Մ.Ը.Մ.ի Արեւմտեան Շրջանը կը սգայ Կարպիս Քէմանճեանի մահը",
-            "url": "https://www.oragark.com/hy/homenetmen-western-region-mourns-garbis-kemanjian/",
-            "date": "2026-12-30T07:06:27.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/04-homenetmen-western-region-mourns-garbis-kemanjian.png",
+            "title": "Հայաստան-Արցախ Հիմնադրամը 2026-ի ընթացքին 17.4 միլիոն տոլարի դեղորայք առաքած է Հայաստան",
+            "url": "https://www.oragark.com/hy/armenia-artsakh-fund-delivered-17-4-million-dollars-of-medicines-to-armenia-during-2026/",
+            "date": "2027-01-02T05:48:46.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2024/04/AAFARMENIA-ARTSAKH-FUND.jpg",
+            "rubric": "economie"
+          },
+          {
+            "title": "Արա Պուլուզեանի հարցազրոյցը «Ապառաժ»-ին. Արցախի հարցը փակուած չէ եւ շարունակելու է մնալ համահայկական օրակարգի առանցքում",
+            "url": "https://www.oragark.com/hy/ara-puluzian-interview-with-aparaj-the-artsakh-issue-is-not-closed/",
+            "date": "2027-01-02T05:47:15.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/05-ara-puluzian-interview-with-aparaj-the-artsakh-issue-is-not-closed.png",
             "rubric": "politique"
           },
           {
-            "title": "Ազրպէյճանական գերութեան մէջ եւս մէկ Նոր Տարի. հայ գերիները կը սպասեն ազատ արձակուելու",
-            "url": "https://www.oragark.com/hy/another-new-year-in-azerbaijani-captivity-as-armenian-prisoners-await-release/",
-            "date": "2026-12-30T07:06:03.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/03-another-new-year-in-azerbaijani-captivity-as-armenian-prisoners-await-release-768x576.jpg",
+            "title": "Ոգեկոչման մոմավառութիւն՝ Եռաբլուրում.",
+            "url": "https://www.oragark.com/hy/commemorative-candlelight-vigil-at-yerablur-video/",
+            "date": "2027-01-02T05:46:38.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/06-commemorative-candlelight-vigil-at-yerablur-video-768x512.jpg",
             "rubric": "societe"
           },
           {
-            "title": "AfD-ն կոչ է արել պաշտպանել Հայոց Եկեղեցին եւ փոխհատուցում տալ Արցախի հայերին",
-            "url": "https://www.oragark.com/hy/afd-calls-for-protecting-the-armenian-church-and-compensation-for-artsakh-armenians/",
-            "date": "2026-12-30T07:05:27.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/02-afd-calls-for-protecting-the-armenian-church-and-compensation-for-artsakh-armenians-768x572.jpg",
+            "title": "Լիլիթ Գալստեանը եւ Աղուան Վարդանեանն այցելել են «Կենտրոն» ՔԿՀ՝ տեսակցելու Ռոբերտ եւ Սեդրակ Քոչարեաններին, Գագիկ Ծառուկեանին եւ Անդրանիկ Թեւանեանին",
+            "url": "https://www.oragark.com/hy/lilit-galstyan-and-aghvan-vardanyan-visit-kentron-detention-center/",
+            "date": "2027-01-02T05:45:45.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/07-lilit-galstyan-and-aghvan-vardanyan-visit-kentron-detention-center-768x512.jpg",
+            "rubric": "societe"
+          },
+          {
+            "title": "ՀՀ ԱԺ «Հայաստան» դաշինքի ուղերձը՝ Ամանորի եւ Սուրբ Ծննդեան տօների առթիւ",
+            "url": "https://www.oragark.com/hy/armenia-alliance-message-on-new-year-and-christmas/",
+            "date": "2027-01-02T05:45:10.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/08-armenia-alliance-message-on-new-year-and-christmas-768x452.png",
             "rubric": "politique"
           },
           {
-            "title": "Ռուբէն Վարդանեանի կինը Բաքու մեկնելու հրաւէր ստացե՞լ է",
-            "url": "https://www.oragark.com/hy/did-ruben-vardanyans-wife-receive-an-invitation-to-travel-to-baku/",
-            "date": "2026-12-30T07:02:47.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/01-did-ruben-vardanyans-wife-receive-an-invitation-to-travel-to-baku-768x432.jpg",
-            "rubric": "societe"
+            "title": "Պաշտպանութիւնը համազգային պատասխանատուութիւն է, միայն բանակին պարտականութիւնը չէ. Յարութ Սասունեան",
+            "url": "https://www.oragark.com/hy/defense-is-a-shared-national-responsibility-harut-sassounian/",
+            "date": "2027-01-02T05:44:51.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/09-defense-is-a-shared-national-responsibility-harut-sassounian-768x463.jpg",
+            "rubric": "opinion"
           },
           {
-            "title": "Այսօր Վահան Յովհաննիսեանի յիշատակի օրն է",
-            "url": "https://www.oragark.com/hy/today-is-the-memorial-day-of-vahan-hovhannisyan/",
-            "date": "2026-12-29T05:56:47.000Z",
-            "image": "https://www.oragark.com/wp-content/uploads/2026/12/07-today-is-the-memorial-day-of-vahan-hovhannisyan.jpg",
-            "rubric": "culture"
+            "title": "Ռոբերտ Քոչարեանի ամանորեայ ուղերձը. «Պարտաւոր ենք անել հնարաւորն ու անհնարինը, որպէսզի յաջորդ Ամանորները դիմաւորենք ուղիղ մէջքով»",
+            "url": "https://www.oragark.com/hy/robert-kocharyans-new-year-message/",
+            "date": "2027-01-02T05:43:53.000Z",
+            "image": "https://www.oragark.com/wp-content/uploads/2027/01/10-robert-kocharyans-new-year-message-768x403.jpg",
+            "rubric": "politique"
           }
         ]
       }
@@ -11801,6 +11801,24 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Резаи: Иран нанесёт США удар, равного которому не было за всю историю",
+            "url": "https://news.am/ru/news/1084880",
+            "date": "2027-01-02T06:22:43.000Z",
+            "image": "https://news.am/storage/media/26/09/07/1xbKJG1e5MVVuGCJ.webp"
+          },
+          {
+            "title": "Иран потребовал экстренного заседания Совбеза ООН из-за ударов США и Израиля",
+            "url": "https://news.am/ru/news/1084878",
+            "date": "2027-01-02T06:09:49.000Z",
+            "image": "https://news.am/storage/media/26/05/31/wtMAFJBQ2uz7ZKYe.webp"
+          },
+          {
+            "title": "Конгресс США уведомили об ударах по Ирану, но демократы не удовлетворены объяснениями Трампа",
+            "url": "https://news.am/ru/news/1084876",
+            "date": "2027-01-02T05:55:37.000Z",
+            "image": "https://news.am/storage/media/26/11/26/4Yhy0zNqqoIadxZM.webp"
+          },
+          {
             "title": "Саудовская Аравия и ОАЭ сообщили об иранских ракетных атаках",
             "url": "https://news.am/ru/news/1084867",
             "date": "2027-01-02T05:02:15.000Z",
@@ -11841,24 +11859,6 @@
             "url": "https://news.am/ru/news/1084853",
             "date": "2027-01-02T03:38:59.000Z",
             "image": "https://news.am/storage/media/27/01/02/nF4O2U5RDE2I02KM.webp"
-          },
-          {
-            "title": "США и Израиль атаковали ядерный объект Фордо в Иране",
-            "url": "https://news.am/ru/news/1084851",
-            "date": "2027-01-02T03:27:01.000Z",
-            "image": "https://news.am/storage/media/27/01/02/17qWkbceN1L84oAX.webp"
-          },
-          {
-            "title": "WSJ: посредники пытаются в срочном порядке возобновить переговоры США с Ираном",
-            "url": "https://news.am/ru/news/1084850",
-            "date": "2027-01-02T03:23:52.000Z",
-            "image": "https://news.am/storage/media/26/09/30/XboeR273f0FPFXU1.webp"
-          },
-          {
-            "title": "В Иране заявили, что нанесут удар по интересам США",
-            "url": "https://news.am/ru/news/1084848",
-            "date": "2027-01-02T03:14:34.000Z",
-            "image": "https://news.am/storage/media/27/01/02/2YQjyENXRj6jIOFI.webp"
           }
         ]
       },
@@ -12263,6 +12263,24 @@
         "label": "Происшествия",
         "articles": [
           {
+            "title": "На британской авиабазе на Кипре звучали сирены воздушной тревоги после пролета иранских ракет над Сирией",
+            "url": "https://news.am/ru/news/1084881",
+            "date": "2027-01-02T06:30:03.000Z",
+            "image": "https://news.am/storage/media/27/01/02/VLPCCTS36Yo8eCCQ.webp"
+          },
+          {
+            "title": "В Дубае при падении обломков перехваченного объекта погиб гражданин Индии",
+            "url": "https://news.am/ru/news/1084877",
+            "date": "2027-01-02T06:03:25.000Z",
+            "image": "https://news.am/storage/media/26/08/21/vvy8OVFWEPwIZEf8.webp"
+          },
+          {
+            "title": "Reuters: Не менее 10 человек погибли при ударах по штабу Сил народной мобилизации в Ираке",
+            "url": "https://news.am/ru/news/1084875",
+            "date": "2027-01-02T05:50:36.000Z",
+            "image": "https://news.am/storage/media/26/05/13/Hpwhdce72AqrzlkE.webp"
+          },
+          {
             "title": "Ирак заявил о беспрецедентной волне атак на военные объекты",
             "url": "https://news.am/ru/news/1084862",
             "date": "2027-01-02T04:37:24.000Z",
@@ -12303,24 +12321,6 @@
             "url": "https://news.am/ru/news/1084800",
             "date": "2027-01-01T16:30:00.000Z",
             "image": "https://news.am/storage/media/27/01/01/gM3yA6QYOyO1ul05.webp"
-          },
-          {
-            "title": "В Ереване вспыхнул крупный пожар на складской территории",
-            "url": "https://news.am/ru/news/1084795",
-            "date": "2027-01-01T15:01:00.000Z",
-            "image": "https://news.am/storage/media/27/01/01/rD0DrTK4eAFcSKL4.webp"
-          },
-          {
-            "title": "Во время столкновений со сторонниками «Хезболлы» 24 военнослужащих армии Ливана получили ранения",
-            "url": "https://news.am/ru/news/1084794",
-            "date": "2027-01-01T14:03:53.000Z",
-            "image": "https://news.am/storage/media/27/01/01/GlAriN2jybm1YbmG.webp"
-          },
-          {
-            "title": "В новогоднюю ночь в Германии и Бельгии произошли массовые беспорядки",
-            "url": "https://news.am/ru/news/1084792",
-            "date": "2027-01-01T13:38:17.000Z",
-            "image": "https://news.am/storage/media/27/01/01/7IJRbxd1RjlGZAg7.webp"
           }
         ]
       },
