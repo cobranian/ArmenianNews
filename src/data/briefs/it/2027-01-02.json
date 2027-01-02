@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-02",
+  "lang": "it",
+  "generatedAt": "2027-01-02T12:31:18.322Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "La rassegna odierna evidenzia i messaggi istituzionali per il nuovo anno, le tensioni in Medio Oriente e le novità legislative su cittadinanza e politica estera.",
+  "topics": [
+    {
+      "title": "Messaggi di Capodanno del Primo ministro",
+      "text": "Il Primo ministro ha rivolto gli auguri di fine anno sottolineando che ogni cittadino è diventato artefice della storia nazionale. L'intervento ha richiamato la speranza di pace e la responsabilità collettiva verso lo Stato.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/chaque-citoyen-est-devenu-un-faiseur-dhistoire-les-voeux-du-nouvel-an-du-premier-ministre/",
+          "title": "« Chaque citoyen est devenu un faiseur d’histoire » : les vœux du Nouvel An du Premier ministre"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/nouvel-an-entre-espoir-de-paix-et-responsabilite-envers-letat/",
+          "title": "Nouvel An : entre espoir de paix et responsabilité envers l’État"
+        }
+      ]
+    },
+    {
+      "title": "Escalation militare tra Stati Uniti, Israele e Iran",
+      "text": "Washington e Tel Aviv hanno condotto raid aerei contro l'Iran, cui Teheran ha risposto con lanci di missili balistici. Il presidente iraniano ha promesso una ritorsione schiacciante, mentre fonti Reuters segnalano che le condizioni della Guida suprema restano ignote.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269690",
+          "title": "Le président iranien a promis une riposte écrasante aux attaques américaines et israéliennes"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269691",
+          "title": "Le sort du Guide suprême iranien reste inconnu après les frappes américaines et israéliennes, selon Reuters"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269688",
+          "title": "Les États-Unis et Israël ont mené des frappes aériennes contre l’Iran ; Téhéran a riposté par des tirs de missiles balistiques"
+        }
+      ]
+    },
+    {
+      "title": "Nuovi requisiti di residenza per la cittadinanza armena",
+      "text": "Erevan intende imporre un periodo di due anni di residenza effettiva agli armeni di origine che richiedono la cittadinanza. La misura mira a rafforzare il legame concreto con il paese.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/citoyennete-erevan-veut-imposer-deux-ans-de-residence-aux-armeniens-dorigine/",
+          "title": "Citoyenneté : Erevan veut imposer deux ans de résidence aux Arméniens d’origine"
+        }
+      ]
+    },
+    {
+      "title": "Prospettive internazionali dell'Armenia per il 2026",
+      "text": "Il prossimo anno si preannuncia rilevante per l'impegno globale dell'Armenia. Il Premier ha escluso lo svolgimento di referendum separati sulla Costituzione e sull'adesione all'Unione europea.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/2026-une-annee-marquante-pour-lengagement-international-de-larmenie/",
+          "title": "2026 : une année marquante pour l’engagement international de l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-exclut-des-referendums-separes-sur-la-constitution-et-ladhesion-a-lue/",
+          "title": "Le Premier ministre arménien exclut des référendums séparés sur la Constitution et l’adhésion à l’UE"
+        }
+      ]
+    },
+    {
+      "title": "Analisi russa sull'Armenia come possibile nuovo fronte",
+      "text": "Secondo un esperto citato dai media, Mosca presenterebbe l'Armenia come una potenziale \"Ucraina\" nel contesto geopolitico attuale. La valutazione riflette le tensioni regionali e le dinamiche di alleanza.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36951/",
+          "title": "Moscou présente l’Arménie comme une possible « Ukraine », selon un expert"
+        }
+      ]
+    },
+    {
+      "title": "Lavori di restauro al Memoriale del Genocidio",
+      "text": "La ministra della Cultura ha ispezionato i cantieri di rinnovamento del Memoriale del Genocidio a Erevan. Gli interventi proseguono per preservare il sito simbolico della memoria nazionale.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/memorial-du-genocide-a-erevan-la-ministre-de-la-culture-inspecte-les-travaux-de-renovation/",
+          "title": "Mémorial du Génocide à Erevan : la ministre de la Culture inspecte les travaux de rénovation"
+        }
+      ]
+    }
+  ]
+}

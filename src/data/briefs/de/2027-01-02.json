@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-02",
+  "lang": "de",
+  "generatedAt": "2027-01-02T12:31:18.322Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Zum Jahresbeginn dominieren die Neujahrsansprachen der armenischen Führung sowie die Eskalation zwischen den USA, Israel und Iran die Schlagzeilen.",
+  "topics": [
+    {
+      "title": "Neujahrsansprachen von Premierminister Paschinjan",
+      "text": "Premierminister Nikol Paschinjan betonte in seiner Neujahrsansprache, dass jeder Bürger zum Geschichtsschreiber geworden sei. Er verband dies mit der Hoffnung auf Frieden und der Verantwortung gegenüber dem Staat.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/chaque-citoyen-est-devenu-un-faiseur-dhistoire-les-voeux-du-nouvel-an-du-premier-ministre/",
+          "title": "« Chaque citoyen est devenu un faiseur d’histoire » : les vœux du Nouvel An du Premier ministre"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/nouvel-an-entre-espoir-de-paix-et-responsabilite-envers-letat/",
+          "title": "Nouvel An : entre espoir de paix et responsabilité envers l’État"
+        }
+      ]
+    },
+    {
+      "title": "US-amerikanisch-israelische Angriffe auf Iran und iranische Reaktion",
+      "text": "Die USA und Israel führten Luftangriffe gegen den Iran durch, woraufhin Teheran mit ballistischen Raketen reagierte. Der iranische Präsident kündigte eine vernichtende Vergeltung an, während der Verbleib des obersten Führers nach den Angriffen unklar bleibt.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269690",
+          "title": "Le président iranien a promis une riposte écrasante aux attaques américaines et israéliennes"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269691",
+          "title": "Le sort du Guide suprême iranien reste inconnu après les frappes américaines et israéliennes, selon Reuters"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269688",
+          "title": "Les États-Unis et Israël ont mené des frappes aériennes contre l’Iran ; Téhéran a riposté par des tirs de missiles balistiques"
+        }
+      ]
+    },
+    {
+      "title": "Armeniens internationale Ausrichtung 2026 und Verfassungsfragen",
+      "text": "Das Jahr 2026 wird als wichtiges Jahr für Armeniens internationales Engagement bezeichnet. Premierminister Paschinjan schloss separate Referenden über die Verfassung und einen EU-Beitritt aus.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/2026-une-annee-marquante-pour-lengagement-international-de-larmenie/",
+          "title": "2026 : une année marquante pour l’engagement international de l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-exclut-des-referendums-separes-sur-la-constitution-et-ladhesion-a-lue/",
+          "title": "Le Premier ministre arménien exclut des référendums séparés sur la Constitution et l’adhésion à l’UE"
+        }
+      ]
+    },
+    {
+      "title": "Neue Wohnsitzpflicht für die Einbürgerung von Diaspora-Armeniern",
+      "text": "Jerewan plant, für Armenier aus der Diaspora eine zweijährige Wohnsitzpflicht als Voraussetzung für die Staatsbürgerschaft einzuführen. Die Regelung betrifft Personen armenischer Herkunft.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/citoyennete-erevan-veut-imposer-deux-ans-de-residence-aux-armeniens-dorigine/",
+          "title": "Citoyenneté : Erevan veut imposer deux ans de résidence aux Arméniens d’origine"
+        }
+      ]
+    },
+    {
+      "title": "Experte warnt vor Vergleich Armeniens mit der Ukraine",
+      "text": "Ein Experte berichtet, dass Moskau Armenien als mögliches zweites Ukraine darstelle. Die Einschätzung erfolgt vor dem Hintergrund geopolitischer Spannungen in der Region.",
+      "rubric": "armenie",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/mer-oughin-36951/",
+          "title": "Moscou présente l’Arménie comme une possible « Ukraine », selon un expert"
+        }
+      ]
+    },
+    {
+      "title": "Renovierungsarbeiten am Völkermord-Memorial in Jerewan",
+      "text": "Kulturministerin inspizierte die laufenden Renovierungsarbeiten am Völkermord-Memorial in Jerewan. Die Arbeiten zielen auf die Erhaltung der Gedenkstätte ab.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/memorial-du-genocide-a-erevan-la-ministre-de-la-culture-inspecte-les-travaux-de-renovation/",
+          "title": "Mémorial du Génocide à Erevan : la ministre de la Culture inspecte les travaux de rénovation"
+        }
+      ]
+    }
+  ]
+}
