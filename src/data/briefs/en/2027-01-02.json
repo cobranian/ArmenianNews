@@ -1,0 +1,119 @@
+{
+  "date": "2027-01-02",
+  "lang": "en",
+  "generatedAt": "2027-01-02T04:32:36.694Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "Escalating military exchanges between Iran, Israel, and the United States dominate the headlines, alongside diplomatic efforts to restart nuclear talks and reports of casualties on multiple fronts.",
+  "topics": [
+    {
+      "title": "US and Israeli strikes target Iranian nuclear and military sites",
+      "text": "The US and Israel have attacked Iran's Fordow nuclear facility, with Israeli authorities stating they believe a bunker sheltering Supreme Leader Khamenei was also struck. The IDF has urged civilians to evacuate military and nuclear sites in Iran ahead of further operations.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084855",
+          "title": "Israeli authorities believe they struck bunker where Khamenei was sheltering"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084851",
+          "title": "US and Israel attack Iran’s Fordow nuclear facility"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084847",
+          "title": "IDF urges people to leave military and nuclear sites in Iran"
+        }
+      ]
+    },
+    {
+      "title": "Senior Iranian officials reported killed in attacks",
+      "text": "Iranian media report that Deputy Secretary of the National Security Council Ali Bagheri Kani was killed in the strikes, while former security council secretary Saeed Jalili and members of his family were also reportedly killed. Iran's Foreign Ministry confirmed the attacks occurred ahead of a scheduled security meeting.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084859",
+          "title": "Tasnim: Iranian National Security Council Deputy Secretary Ali Bagheri Kani Killed in US and Israeli Strikes"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084843",
+          "title": "Iran’s Foreign Ministry: US and Israel attacked Iran ahead of security meeting"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084840",
+          "title": "Iranian media report that former security council secretary Saeed Jalili and members of his family were killed"
+        }
+      ]
+    },
+    {
+      "title": "Iran vows retaliation against US interests",
+      "text": "Iran has declared it will strike US interests in response to the attacks, while the IRGC reportedly targeted US bases at Al Minhad in the UAE and Al Udeid in Qatar. Iranian Foreign Minister Araghchi stated the new strikes by the US and Israel will achieve nothing.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084854",
+          "title": "IRGC attacked US bases at Al Minhad in the UAE and Al Udeid in Qatar"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084853",
+          "title": "Araghchi: US and Israel will achieve nothing with new strikes on Iran"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084848",
+          "title": "Iran says it will strike U.S. interests"
+        }
+      ]
+    },
+    {
+      "title": "Casualties reported in Israel and Iraq",
+      "text": "Approximately 80 people were injured in Israel while seeking shelter from Iranian missile strikes, with the IDF reporting air raid alerts across Israeli cities. Separately, four people were killed in airstrikes on Karbala, Iraq.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084852",
+          "title": "About 80 injured in Israel while taking shelter from Iranian missile strikes"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084841",
+          "title": "IDF reports air raid alerts in Israeli cities"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084825",
+          "title": "As-Sumaria: Four killed in airstrikes on Karbala"
+        }
+      ]
+    },
+    {
+      "title": "Diplomatic efforts intensify to restart US-Iran talks",
+      "text": "Mediators are scrambling to restart negotiations between the US and Iran amid the escalation. President Trump stated he did not want to wait for sanctions on Iran to take effect, while an Iranian official warned the US of an unprecedented economic crisis.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084856",
+          "title": "Trump says he did not want to wait for sanctions on Iran to take effect"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084850",
+          "title": "WSJ: Mediators scramble to restart US-Iran talks"
+        },
+        {
+          "source": "newsam",
+          "url": "https://news.am/en/news/1084834",
+          "title": "Rezaei warns US of unprecedented economic crisis"
+        }
+      ]
+    }
+  ]
+}
