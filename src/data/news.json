@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:23:42.264Z",
+  "generatedAt": "2027-01-02T16:29:59.053Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -548,6 +548,20 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Armenia calls for diplomatic resolution amid renewed military operations in Iran and region",
+            "url": "https://en.armradio.am/2027/01/02/armenia-calls-for-diplomatic-resolution-qmid-renewed-military-operations-in-iran-and-region/",
+            "date": "2027-01-02T16:14:01.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2026/04/MFA-5-768x468.jpg",
+            "category": "Politics"
+          },
+          {
+            "title": "Prime Minister Nikol Pashinyan’s congratulatory message on New Year",
+            "url": "https://en.armradio.am/2027/01/01/prime-minister-nikol-pashinyans-congratulatory-message-on-new-year/",
+            "date": "2026-12-31T20:15:00.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2027/01/72937_b-768x512.webp",
+            "category": "Politics"
+          },
+          {
             "title": "Armenia’s potential EU membership incompatible with EAEU membership – Lavrov",
             "url": "https://en.armradio.am/2026/12/28/armenias-potential-eu-membership-incompatible-with-eaeu-membership-lavrov/",
             "date": "2026-12-28T08:07:09.000Z",
@@ -601,20 +615,6 @@
             "url": "https://en.armradio.am/2026/12/25/independent-statehood-requires-independent-revenue-generation-armenian-pm-says-during-visit-to-state-revenue-committee/",
             "date": "2026-12-25T09:56:40.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2026/12/72717_b-768x512.webp",
-            "category": "Politics"
-          },
-          {
-            "title": "New Constitution defines Armenia’s mission as building an independent, peaceful, secure and prosperous state – Pashinyan",
-            "url": "https://en.armradio.am/2026/12/25/new-constitution-defines-armenias-mission-as-building-an-independent-peaceful-secure-and-prosperous-state-pashinyan/",
-            "date": "2026-12-25T06:23:25.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/12/nikol-pashinyan-1536x1024-1-1-768x512.jpg",
-            "category": "Politics"
-          },
-          {
-            "title": "Armenian FM to pay official visit to Georgia",
-            "url": "https://en.armradio.am/2026/12/24/armenian-fm-to-pay-official-visit-to-georgia/",
-            "date": "2026-12-24T18:07:00.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/12/FB_IMG_1798139053777-768x532.jpg",
             "category": "Politics"
           }
         ]
@@ -698,13 +698,6 @@
         "categoryKey": "economics",
         "articles": [
           {
-            "title": "Prime Minister Nikol Pashinyan’s congratulatory message on New Year",
-            "url": "https://en.armradio.am/2027/01/01/prime-minister-nikol-pashinyans-congratulatory-message-on-new-year/",
-            "date": "2026-12-31T20:15:00.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2027/01/72937_b-768x512.webp",
-            "category": "Economics"
-          },
-          {
             "title": "Armenia to temporarily restrict exports of iron, steel, copper and aluminum",
             "url": "https://en.armradio.am/2026/12/30/armenia-to-temporarily-restrict-exports-of-iron-steel-copper-and-aluminum/",
             "date": "2026-12-30T12:02:50.000Z",
@@ -765,6 +758,13 @@
             "url": "https://en.armradio.am/2026/12/09/firebird-ai-infrastructure-project-one-of-the-most-positive-developments-in-armenias-tech-sector-minister/",
             "date": "2026-12-09T14:46:35.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2026/12/MHM0167603-768x512.jpg",
+            "category": "Economics"
+          },
+          {
+            "title": "Armenian wineries showcase their products to Swedish importers in Stockholm",
+            "url": "https://en.armradio.am/2026/12/08/armenian-wineries-showcase-their-products-to-swedish-importers-in-stockholm/",
+            "date": "2026-12-08T12:59:09.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2026/12/934422860_1653983716755904_3186252160785985154_n-1-768x559.jpg",
             "category": "Economics"
           }
         ]
@@ -1082,11 +1082,11 @@
             "category": "Կարևոր"
           },
           {
-            "title": "Երևանում Իրանի դեսպանություն հայտարարություն է տարածել ԱՄՆ-ի և Իսրայելի հարվածների վերաբերյալ",
+            "title": "Երևանում Իրանի դեսպանությունը հայտարարություն է տարածել ԱՄՆ-ի և Իսրայելի հարվածների վերաբերյալ",
             "url": "https://hy.armradio.am/archives/780686",
             "date": "2027-01-02T09:41:57.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2027/01/iran-768x432-1.jpeg",
-            "category": "Կարևոր"
+            "category": "Քաղաքական"
           },
           {
             "title": "Անավարտ առևտուր․ 2026-ի քաղաքական գործարքներն ու 6 ձայնի գինը",
@@ -1375,6 +1375,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "ԱՄՆ-ն կշարունակի Իրանի դեմ ռազմական գործողությունը․ Թրամփ",
+            "url": "https://hy.armradio.am/archives/780723",
+            "date": "2027-01-02T15:30:29.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/1750276347728161_ES3eBJnO.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Մերցն Այզենկոտին հորդորել է դադարեցնել Իրանի դեմ գործողություններն ու անցնել բանակցությունների",
             "url": "https://hy.armradio.am/archives/780718",
             "date": "2027-01-02T14:43:28.000Z",
@@ -1386,14 +1393,21 @@
             "url": "https://hy.armradio.am/archives/780715",
             "date": "2027-01-02T14:30:07.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2027/01/1137469.jpg",
-            "category": "Կարևոր"
+            "category": "Միջազգային"
           },
           {
             "title": "Մակրոնը կոչ է արել ԱՄՆ-ին և Իսրայելին դադարեցնել հարվածները, իսկ Իրանին՝ չընդլայնել պատերազմը",
             "url": "https://hy.armradio.am/archives/780712",
             "date": "2027-01-02T13:15:59.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2027/01/ed9f450_ftp-import-images-1-u6f5m83b9tff-5230496-01-06-768x512.avif",
-            "category": "Կարևոր"
+            "category": "Միջազգային"
+          },
+          {
+            "title": "Իսրայելը հաստատել է, որ հարվածների թիրախում եղել է Իրանի գերագույն առաջնորդ Մոջթաբա Խամենեին",
+            "url": "https://hy.armradio.am/archives/780709",
+            "date": "2027-01-02T12:56:15.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/8e0334b0-6d4e-4733-80b8-b402c188e890.jpg-768x431.webp",
+            "category": "Միջազգային"
           },
           {
             "title": "Թեհրանը հրապարակել է ԱՄՆ-ի և Իսրայելի հարվածների զոհերի ու վիրավորների թիվը",
@@ -1428,20 +1442,6 @@
             "url": "https://hy.armradio.am/archives/780363",
             "date": "2027-01-02T09:01:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/2qjDY4TX4yATJfxE3kzL0BSnb7hnKcowxHxdM5v1-768x512.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "ԱՄՆ Դեմոկրատական կուսակցությունը մտադիր է հասնել Իրանի դեմ պատերազմի դադարեցմանը",
-            "url": "https://hy.armradio.am/archives/780660",
-            "date": "2027-01-02T06:36:25.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/80333636_1004-768x336.webp",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "ԱՄՆ-ն և Իսրայելը վերսկսել են Իրանի ռմբակոծությունները",
-            "url": "https://hy.armradio.am/archives/780653",
-            "date": "2027-01-02T05:29:34.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/42a11660-066a-11f2-93a7-8d79acdf4fd6.jpg-768x432.webp",
             "category": "Կարևոր"
           }
         ]
@@ -4351,6 +4351,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Մակրոնը հրահանգել է ֆրանսիական «Ֆորբեն» ֆրեգատն ուղարկել Կիպրոսի ու Եվրոպայի պաշտպանությանն աջակցելու համար",
+            "url": "https://armenpress.am/hy/article/1269704",
+            "date": "2027-01-02T16:06:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/RwYWOZEO19gHosTtgJW3wjdYV35ZmSQn9fRZcu2l.webp"
+          },
+          {
             "title": "Մեծ Բրիտանիան չի մասնակցել Իրանի դեմ ԱՄՆ-ի և Իսրայելի հարվածներին և չի աջակցում դրանց. վարչապետ",
             "url": "https://armenpress.am/hy/article/1269702",
             "date": "2027-01-02T14:15:00.000Z",
@@ -4403,12 +4409,6 @@
             "url": "https://armenpress.am/hy/article/1269692",
             "date": "2027-01-02T09:18:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2027/01/02/gAkzB2apOx3lqrTLOxA1WK0YWmdcFMIIq0LY5RW3.webp"
-          },
-          {
-            "title": "ԱՄՆ-ի ու Իսրայելի հարվածներից հետո Իրանի հոգևոր առաջնորդի ճակատագիրն անհայտ է. Reuters",
-            "url": "https://armenpress.am/hy/article/1269691",
-            "date": "2027-01-02T09:02:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2027/01/02/9qecffvQe2IAkTNz7iKagxKo6hTxlSChMqvVDEMa.webp"
           }
         ]
       },
@@ -4698,6 +4698,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Министерство иностранных дел и международной торговли Республики Армения с обеспокоенностью следит за возобновлением военных действий в Иране и регионе: заявление",
+            "url": "https://armenpress.am/ru/article/1269703",
+            "date": "2027-01-02T16:09:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/WdTZtUceI2HCpRlRh1m6dgAUQGcKaX3pgwDdt1gp.webp"
+          },
+          {
             "title": "Посольства и генеральные консульства Республики Армения в Иране и странах Ближнего Востока продолжают работать в штатном режиме",
             "url": "https://armenpress.am/ru/article/1269694",
             "date": "2027-01-02T10:55:00.000Z",
@@ -4750,12 +4756,6 @@
             "url": "https://armenpress.am/ru/article/1269670",
             "date": "2026-12-30T13:21:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/30/Yebdy51lcCZrW1LBhH6CJoOFff16rmWfGSn5idjx.webp"
-          },
-          {
-            "title": "Владимир Путин поздравил Никола Пашиняна и Ваагна Хачатуряна с Новым годом и Рождеством",
-            "url": "https://armenpress.am/ru/article/1269656",
-            "date": "2026-12-30T10:29:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/63gEUGLZfwqVtyCrxAaUfpjKvp834rnG3oaSPtRj.webp"
           }
         ]
       },
@@ -4828,6 +4828,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Великобритания не участвовала в ударах США и Израиля по Ирану и не поддерживает их: премьер-министр",
+            "url": "https://armenpress.am/ru/article/1269702",
+            "date": "2027-01-02T15:41:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/Cn4no6sKfZD8GmTAPtcRp9CIz6uZd9OwLjNRKm2z.webp"
+          },
+          {
             "title": "Премьер-министр Израиля раскрыл цели атаки на Иран",
             "url": "https://armenpress.am/ru/article/1269701",
             "date": "2027-01-02T14:07:00.000Z",
@@ -4880,12 +4886,6 @@
             "url": "https://armenpress.am/ru/article/1269691",
             "date": "2027-01-02T09:24:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2027/01/02/9qecffvQe2IAkTNz7iKagxKo6hTxlSChMqvVDEMa.webp"
-          },
-          {
-            "title": "Президент Ирана обещает дать сокрушительный ответ на атаки со стороны США и Израиля",
-            "url": "https://armenpress.am/ru/article/1269690",
-            "date": "2027-01-02T08:32:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2027/01/02/K104OUDF0lBXeDDP1kz0sprRedjUTRHXi8kNErkK.webp"
           }
         ]
       },
@@ -7401,6 +7401,13 @@
       "label": "Armenia",
       "articles": [
         {
+          "title": "Armenia expresó su preocupación por los ataques de Estados Unidos e Israel contra Irán, mientras que Israel recomendó no viajar a Armenia",
+          "url": "https://www.diarioarmenia.org.ar/armenia-expreso-su-preocupacion-por-los-ataques-de-estados-unidos-e-israel-contra-iran-mientras-que-israel-recomendo-no-viajar-a-armenia/",
+          "date": "2027-01-02T16:02:34.000Z",
+          "image": "/da/337984422a666cea.webp",
+          "rubric": "politique"
+        },
+        {
           "title": "La juventud de la FRA realizó una vigilia con velas en homenaje a los mártires de Yerablur",
           "url": "https://www.diarioarmenia.org.ar/la-juventud-de-la-fra-realizo-una-vigilia-con-velas-en-homenaje-a-los-martires-de-yerablur/",
           "date": "2026-12-31T21:30:45.000Z",
@@ -7462,13 +7469,6 @@
           "date": "2026-12-21T16:56:18.000Z",
           "image": "/da/10f05c1f84668b70.webp",
           "rubric": "economie"
-        },
-        {
-          "title": "La OSCE documentó presiones sobre los votantes, falta de equidad electoral y un sesgo de la televisión pública a favor del partido de Pashinyan en las elecciones de Armenia",
-          "url": "https://www.diarioarmenia.org.ar/la-osce-documento-presiones-sobre-los-votantes-falta-de-equidad-electoral-y-un-sesgo-de-la-television-publica-a-favor-del-partido-de-pashinyan-en-las-elecciones-de-armenia/",
-          "date": "2026-12-20T18:31:34.000Z",
-          "image": "/da/dd03dbacd7b02c9d.webp",
-          "rubric": "politique"
         }
       ]
     },
@@ -11151,6 +11151,48 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Սպիտակ տունը հրաժարվել է հաստատել Իրանի գերագույն առաջնորդ Մոջթաբա Խամենեիի զոհվելու լուրը",
+            "url": "https://news.am/hy/news/1084983",
+            "date": "2027-01-02T16:25:00.000Z",
+            "image": "https://news.am/storage/media/27/01/02/Z311PYK2oqCIh9uG.webp"
+          },
+          {
+            "title": "Ռուբիո․ Իրանը 25 տարի չի դադարեցրել միջուկային զենքի ստեղծման աշխատանքը",
+            "url": "https://news.am/hy/news/1084982",
+            "date": "2027-01-02T16:17:33.000Z",
+            "image": "https://news.am/storage/media/26/12/03/ps8Fugy5hH4OP7et.webp"
+          },
+          {
+            "title": "Թուրքիայի նախկին նախագահը ԱՄՆ-ին մեղադրել է Մերձավոր Արևելքում նախկին սխալները կրկնելու մեջ",
+            "url": "https://news.am/hy/news/1084979",
+            "date": "2027-01-02T16:05:42.000Z",
+            "image": "https://news.am/storage/media/27/01/02/jbaNevUKQHUGmIa0.webp"
+          },
+          {
+            "title": "Լավրովն ու Արաղչին հեռախոսով քննարկել են Իրանի դեմ ԱՄՆ-ի և Իսրայելի հարվածները",
+            "url": "https://news.am/hy/news/1084977",
+            "date": "2027-01-02T16:00:24.000Z",
+            "image": "https://news.am/storage/media/27/01/02/CMBvsDrbbb4yKXl4.webp"
+          },
+          {
+            "title": "Կալասն Իրանի շուրջ իրավիճակի սրման պատճառով ԵՄ արտգործնախարարների արտահերթ նիստ է հրավիրել",
+            "url": "https://news.am/hy/news/1084975",
+            "date": "2027-01-02T15:45:18.000Z",
+            "image": "https://news.am/storage/media/26/10/16/XPMGEpSOijaWROgS.webp"
+          },
+          {
+            "title": "Պենտագոնի ղեկավարը մանրամասներ է հայտնել Իրանի դեմ գործողության մասին և գովել Թրամփին «խիզախության» համար",
+            "url": "https://news.am/hy/news/1084974",
+            "date": "2027-01-02T15:38:08.000Z",
+            "image": "https://news.am/storage/media/26/11/12/fW2kL2NMCf7CT0QO.webp"
+          },
+          {
+            "title": "ԱՄՆ-ն իր վերահսկողության տակ է վերցրել Վենեսուելան, Գրենլանդիան և համաշխարհային նավթի կեսից ավելին․ Թրամփ",
+            "url": "https://news.am/hy/news/1084972",
+            "date": "2027-01-02T15:28:50.000Z",
+            "image": "https://news.am/storage/media/26/12/28/gvvLThHRb6JIqIao.webp"
+          },
+          {
             "title": "Թրամփը դեմոկրատներին անվանել է ԱՄՆ-ի դեմ Իրանի «լավագույն զենքը»",
             "url": "https://news.am/hy/news/1084971",
             "date": "2027-01-02T15:13:14.000Z",
@@ -11167,48 +11209,6 @@
             "url": "https://news.am/hy/news/1084969",
             "date": "2027-01-02T14:56:34.000Z",
             "image": "https://news.am/storage/media/27/01/02/tpeeqbj5bpS5911C.webp"
-          },
-          {
-            "title": "Իրանին հասցված հարվածները ծավալով գերազանցել են «Էպիկական ցասում» գործողության սկզբնական հարվածները․ Թրամփ",
-            "url": "https://news.am/hy/news/1084968",
-            "date": "2027-01-02T14:53:05.000Z",
-            "image": "https://news.am/storage/media/27/01/02/pAaKHXtpjXhbamNT.webp"
-          },
-          {
-            "title": "Դեմոկրատները պետք է ընտրեն՝ աջակցել Իրանին, թե Թրամփին․ Իսրայելում ԱՄՆ դեսպան",
-            "url": "https://news.am/hy/news/1084967",
-            "date": "2027-01-02T14:34:19.000Z",
-            "image": "https://news.am/storage/media/27/01/02/qX4Z6lZq1e8VyauX.webp"
-          },
-          {
-            "title": "ԱՄՆ-ը չի կարողանա հաղթել Իրանին ո՛չ ռազմական միջոցներով, ո՛չ էլ պատժամիջոցներով․ Արաղչի",
-            "url": "https://news.am/hy/news/1084965",
-            "date": "2027-01-02T14:18:02.000Z",
-            "image": "https://news.am/storage/media/26/05/17/BsLqzhyz04dUjvCl.webp"
-          },
-          {
-            "title": "Լոնդոնը չի մասնակցել Իրանի դեմ ԱՄՆ-ի և Իսրայելի հարվածներին․ Մեծ Բրիտանիայի վարչապետ",
-            "url": "https://news.am/hy/news/1084962",
-            "date": "2027-01-02T14:01:43.000Z",
-            "image": "https://news.am/storage/media/26/10/31/VVdIZzidi0JkisJP.webp"
-          },
-          {
-            "title": "Իրանի դեմ պատերազմում Թրամփի գործողությունները սահմանափակելու համար դեմոկրատները սահմանադրական լիազորություններ կօգտագործեն․ Շումեր",
-            "url": "https://news.am/hy/news/1084961",
-            "date": "2027-01-02T13:53:07.000Z",
-            "image": "https://news.am/storage/media/26/06/11/rw6mLMd8thq8aEFK.webp"
-          },
-          {
-            "title": "Իրանի պաշտպանության նախարարի նախկին պաշտոնակատարը կնոջ հետ զոհվել է ԱՄՆ-ի և Իսրայելի հարվածից",
-            "url": "https://news.am/hy/news/1084954",
-            "date": "2027-01-02T13:22:37.000Z",
-            "image": "https://news.am/storage/media/27/01/02/G5I0ioU2gkkEWnuS.webp"
-          },
-          {
-            "title": "Ադրբեջանի պաշտպանության նախարարությունը հերքել է Իրանի դեմ գործողություններում երկրի օդային տարածքն օգտագործելու մասին տեղեկությունը",
-            "url": "https://news.am/hy/news/1084951",
-            "date": "2027-01-02T13:00:05.000Z",
-            "image": "https://news.am/storage/media/27/01/02/nqLbpaFh9aM7Kfu9.webp"
           }
         ]
       },
@@ -11547,6 +11547,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Ինչպես է ձևավորվում ողնաշարը. փորձը բացահայտել է հայտնի գեների անսպասելի գործառույթը",
+            "url": "https://med.news.am/hy/news/43523",
+            "date": "2027-01-02T16:32:00.000Z",
+            "image": "https://med.news.am/static/news/b/2022/09/33022.jpg"
+          },
+          {
             "title": "Սառնությունն ընդդեմ ինսուլտի հետևանքների․ ուղեղի սառեցումը վիրահատության ընթացքում օգնել է որոշ պացիենտների վերականգնվել",
             "url": "https://med.news.am/hy/news/43522",
             "date": "2027-01-02T14:47:00.000Z",
@@ -11599,12 +11605,6 @@
             "url": "https://med.news.am/hy/news/43514",
             "date": "2027-01-01T07:55:00.000Z",
             "image": "https://med.news.am/static/news/b/2020/01/24784.jpg"
-          },
-          {
-            "title": "Հակաուռուցքային դեղամիջոցը նվազեցրել է բուժառուների երկաթի կարիքը. The Lancet",
-            "url": "https://med.news.am/hy/news/43513",
-            "date": "2027-01-01T04:27:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/30/GKTDsuDGylU9cV1G.webp"
           }
         ]
       },
@@ -11612,6 +11612,24 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Իրանի ԻՀՊԿ-ն հայտարարել է Պարսից և Օմանի ծոցերում ութ նավթատար և գազատար նավերի հարվածելու մասին",
+            "url": "https://news.am/hy/news/1084981",
+            "date": "2027-01-02T16:10:45.000Z",
+            "image": "https://news.am/storage/media/26/12/24/6B87RpLj04TTN8qV.webp"
+          },
+          {
+            "title": "Սաուդյան Արաբիան Իրանին մեղադրել է երկրի խոշորագույն՝ «Ռաս Տանուրա» նավթավերամշակման գործարանի վրա հարձակվելու մեջ",
+            "url": "https://news.am/hy/news/1084976",
+            "date": "2027-01-02T15:53:34.000Z",
+            "image": "https://news.am/storage/media/26/10/26/c61tmpOKtS1YtuHA.webp"
+          },
+          {
+            "title": "Սաուդյան Արաբիայի Ջիզան նավահանգստի մոտ արկ է դիպել լցանավին",
+            "url": "https://news.am/hy/news/1084973",
+            "date": "2027-01-02T15:30:31.000Z",
+            "image": "https://news.am/storage/media/26/07/25/anVApQ2eKzOhpWAp.webp"
+          },
           {
             "title": "Սաուդյան Արաբիայում խոցված իրանական հրթիռների բեկորների ընկնելու հետևանքով առնվազն 12 մարդ է զոհվել",
             "url": "https://news.am/hy/news/1084959",
@@ -11653,24 +11671,6 @@
             "url": "https://news.am/hy/news/1084923",
             "date": "2027-01-02T10:14:48.000Z",
             "image": "https://news.am/storage/media/27/01/02/YfAgfC7fTVdwZVHw.webp"
-          },
-          {
-            "title": "Էր Ռիադում հարձակման է ենթարկվել ԱՄՆ դեսպանատունը․ շենքում հրդեհ է բռնկվել․ NYT",
-            "url": "https://news.am/hy/news/1084912",
-            "date": "2027-01-02T09:19:01.000Z",
-            "image": "https://news.am/storage/media/27/01/02/pRONhBj7ahp9XnG4.webp"
-          },
-          {
-            "title": "Երևան-Գյումրի ճանապարհին «Lada»-ն, մի քանի պտույտ գլխիվայր շրջվելով, հայտնվել է դաշտում. կա վիրավոր",
-            "url": "https://news.am/hy/news/1084910",
-            "date": "2027-01-02T09:10:28.000Z",
-            "image": "https://news.am/storage/media/27/01/02/2MMQhtKAuwplhX7S.webp"
-          },
-          {
-            "title": "Հինգ ԱԹՍ-ներ գրոհել են Բաղդադում ԱՄՆ դեսպանատան շենքը",
-            "url": "https://news.am/hy/news/1084906",
-            "date": "2027-01-02T08:47:43.000Z",
-            "image": "https://news.am/storage/media/27/01/02/r2PNVPZHBVgvnv2p.webp"
           }
         ]
       },
@@ -11813,6 +11813,54 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Белый дом заявил о повреждении посольств США в Бахрейне, Ираке и Саудовской Аравии",
+            "url": "https://news.am/ru/news/1084986",
+            "date": "2027-01-02T16:35:39.000Z",
+            "image": "https://news.am/storage/media/26/07/21/YUVsTFuP3afub81g.webp"
+          },
+          {
+            "title": "Уолтц: Операция США против Ирана будет продолжаться столько, сколько потребуется",
+            "url": "https://news.am/ru/news/1084985",
+            "date": "2027-01-02T16:30:05.000Z",
+            "image": "https://news.am/storage/media/26/06/01/dlgPv1Fg3i56P1dl.webp"
+          },
+          {
+            "title": "Белый дом отказался подтверждать гибель верховного лидера Ирана Моджтабы Хаменеи",
+            "url": "https://news.am/ru/news/1084983",
+            "date": "2027-01-02T16:25:00.000Z",
+            "image": "https://news.am/storage/media/27/01/02/Z311PYK2oqCIh9uG.webp"
+          },
+          {
+            "title": "Рубио: Иран 25 лет не прекращал работу над ядерным оружием",
+            "url": "https://news.am/ru/news/1084982",
+            "date": "2027-01-02T16:17:33.000Z",
+            "image": "https://news.am/storage/media/26/12/03/ps8Fugy5hH4OP7et.webp"
+          },
+          {
+            "title": "Экс-президент Турции обвинил США в повторении ошибок на Ближнем Востоке",
+            "url": "https://news.am/ru/news/1084979",
+            "date": "2027-01-02T16:05:42.000Z",
+            "image": "https://news.am/storage/media/27/01/02/jbaNevUKQHUGmIa0.webp"
+          },
+          {
+            "title": "Лавров и Арагчи обсудили по телефону удары США и Израиля по Ирану",
+            "url": "https://news.am/ru/news/1084977",
+            "date": "2027-01-02T16:00:24.000Z",
+            "image": "https://news.am/storage/media/27/01/02/CMBvsDrbbb4yKXl4.webp"
+          },
+          {
+            "title": "Каллас созвала экстренное заседание глав МИД ЕС из-за эскалации вокруг Ирана",
+            "url": "https://news.am/ru/news/1084975",
+            "date": "2027-01-02T15:45:18.000Z",
+            "image": "https://news.am/storage/media/26/10/16/XPMGEpSOijaWROgS.webp"
+          },
+          {
+            "title": "Глава Пентагона раскрыл детали операции против Ирана и похвалил Трампа за «мужество»",
+            "url": "https://news.am/ru/news/1084974",
+            "date": "2027-01-02T15:38:08.000Z",
+            "image": "https://news.am/storage/media/26/11/12/fW2kL2NMCf7CT0QO.webp"
+          },
+          {
             "title": "Трамп: США располагают Венесуэлой, Гренландией и более чем половиной мировой нефти",
             "url": "https://news.am/ru/news/1084972",
             "date": "2027-01-02T15:28:50.000Z",
@@ -11823,54 +11871,6 @@
             "url": "https://news.am/ru/news/1084971",
             "date": "2027-01-02T15:13:14.000Z",
             "image": "https://news.am/storage/media/26/12/31/2zlf3NmosBVrVbuO.webp"
-          },
-          {
-            "title": "МИД Армении: С обеспокоенностью следим за возобновлением боевых действий в Иране и регионе",
-            "url": "https://news.am/ru/news/1084970",
-            "date": "2027-01-02T15:05:40.000Z",
-            "image": "https://news.am/storage/media/27/01/02/7iiOzvUU4n4ChxzL.webp"
-          },
-          {
-            "title": "Трамп: США продолжат операцию против Ирана до выполнения всех военных целей",
-            "url": "https://news.am/ru/news/1084969",
-            "date": "2027-01-02T14:56:34.000Z",
-            "image": "https://news.am/storage/media/27/01/02/tpeeqbj5bpS5911C.webp"
-          },
-          {
-            "title": "Трамп: США нанесли по Ирану удары, превосходящие первоначальные атаки операции «Эпическая ярость»",
-            "url": "https://news.am/ru/news/1084968",
-            "date": "2027-01-02T14:53:05.000Z",
-            "image": "https://news.am/storage/media/27/01/02/pAaKHXtpjXhbamNT.webp"
-          },
-          {
-            "title": "Посол США в Израиле:Демократы должны выбрать — поддерживать Иран или Трампа",
-            "url": "https://news.am/ru/news/1084967",
-            "date": "2027-01-02T14:34:19.000Z",
-            "image": "https://news.am/storage/media/27/01/02/qX4Z6lZq1e8VyauX.webp"
-          },
-          {
-            "title": "Арагчи: США не смогут победить Иран ни военными средствами, ни санкциями",
-            "url": "https://news.am/ru/news/1084965",
-            "date": "2027-01-02T14:18:02.000Z",
-            "image": "https://news.am/storage/media/26/05/17/BsLqzhyz04dUjvCl.webp"
-          },
-          {
-            "title": "Премьер Британии: Лондон не участвовал в ударах США и Израиля по Ирану",
-            "url": "https://news.am/ru/news/1084962",
-            "date": "2027-01-02T14:01:43.000Z",
-            "image": "https://news.am/storage/media/26/10/31/VVdIZzidi0JkisJP.webp"
-          },
-          {
-            "title": "Шумер: Демократы используют конституционные полномочия, чтобы ограничить действия Трампа в войне с Ираном",
-            "url": "https://news.am/ru/news/1084961",
-            "date": "2027-01-02T13:53:07.000Z",
-            "image": "https://news.am/storage/media/26/06/11/rw6mLMd8thq8aEFK.webp"
-          },
-          {
-            "title": "Бывший и. о. министра обороны Ирана и его жена погибли при ударе США и Израиля",
-            "url": "https://news.am/ru/news/1084954",
-            "date": "2027-01-02T13:22:37.000Z",
-            "image": "https://news.am/storage/media/27/01/02/G5I0ioU2gkkEWnuS.webp"
           }
         ]
       },
@@ -12209,6 +12209,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Как формируется позвоночник: эксперимент раскрыл неожиданную функцию знаменитых генов",
+            "url": "https://med.news.am/ru/news/43523",
+            "date": "2027-01-02T16:32:00.000Z",
+            "image": "https://med.news.am/static/news/b/2022/09/33022.jpg"
+          },
+          {
             "title": "Холод против последствий инсульта: охлаждение мозга во время операции помогло части пациентов восстановиться",
             "url": "https://med.news.am/ru/news/43522",
             "date": "2027-01-02T14:47:00.000Z",
@@ -12261,12 +12267,6 @@
             "url": "https://med.news.am/ru/news/43514",
             "date": "2027-01-01T07:55:00.000Z",
             "image": "https://med.news.am/static/news/b/2020/01/24784.jpg"
-          },
-          {
-            "title": "The Lancet: противоопухолевый препарат сократил потребность пациентов в железе",
-            "url": "https://med.news.am/ru/news/43513",
-            "date": "2027-01-01T04:27:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/30/GKTDsuDGylU9cV1G.webp"
           }
         ]
       },
@@ -12274,6 +12274,18 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "КСИР Ирана заявил об ударах по восьми танкерам и газовозам в Персидском и Оманском заливах",
+            "url": "https://news.am/ru/news/1084981",
+            "date": "2027-01-02T16:10:45.000Z",
+            "image": "https://news.am/storage/media/26/12/24/6B87RpLj04TTN8qV.webp"
+          },
+          {
+            "title": "Саудовская Аравия обвинила Иран в атаке на крупнейший НПЗ страны Рас-Таннура",
+            "url": "https://news.am/ru/news/1084976",
+            "date": "2027-01-02T15:53:34.000Z",
+            "image": "https://news.am/storage/media/26/10/26/c61tmpOKtS1YtuHA.webp"
+          },
           {
             "title": "У порта Джизан в Саудовской Аравии в танкер попал снаряд",
             "url": "https://news.am/ru/news/1084973",
@@ -12321,18 +12333,6 @@
             "url": "https://news.am/ru/news/1084912",
             "date": "2027-01-02T09:19:01.000Z",
             "image": "https://news.am/storage/media/27/01/02/pRONhBj7ahp9XnG4.webp"
-          },
-          {
-            "title": "На трассе Ереван — Гюмри автомобиль Lada несколько раз перевернулся и оказался в поле: есть пострадавший",
-            "url": "https://news.am/ru/news/1084910",
-            "date": "2027-01-02T09:10:28.000Z",
-            "image": "https://news.am/storage/media/27/01/02/2MMQhtKAuwplhX7S.webp"
-          },
-          {
-            "title": "Посольство США в Багдаде подверглось атаке пяти дронов",
-            "url": "https://news.am/ru/news/1084906",
-            "date": "2027-01-02T08:47:43.000Z",
-            "image": "https://news.am/storage/media/27/01/02/r2PNVPZHBVgvnv2p.webp"
           }
         ]
       },
