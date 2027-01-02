@@ -1,10 +1,4 @@
 {
-  "https://armenieinfo.tv/1lurer-roubinian-discours-sommet-mondial-armenien/": {
-    "src": "Ruben Roubinian : « Nous voulons voir l’apport de la diaspora au développement de l’Arménie »",
-    "n": 1,
-    "de": "Ruben Roubinian: „Wir wollen den Beitrag der Diaspora zur Entwicklung Armeniens sehen“",
-    "it": "Ruben Roubinian: «Vogliamo vedere il contributo della diaspora allo sviluppo dell'Armenia»"
-  },
   "https://armenieinfo.tv/2026-une-annee-marquante-pour-lengagement-international-de-larmenie/": {
     "src": "2026 : une année marquante pour l’engagement international de l’Arménie",
     "n": 1,
@@ -238,6 +232,12 @@
     "n": 1,
     "de": "Startschuss für den Countdown zu den 10. Spielen der Frankophonie in Eriwan",
     "it": "Cerimonia di lancio del conto alla rovescia per i 10esimi Giochi della Francofonia a Erevan"
+  },
+  "https://armenieinfo.tv/citoyennete-erevan-veut-imposer-deux-ans-de-residence-aux-armeniens-dorigine/": {
+    "src": "Citoyenneté : Erevan veut imposer deux ans de résidence aux Arméniens d’origine",
+    "n": 1,
+    "de": "Staatsbürgerschaft: Jerewan will zweijährigen Wohnsitz für Armenier ausländischer Herkunft vorschreiben",
+    "it": "Cittadinanza: Erevan vuole imporre due anni di residenza agli armeni di origine"
   },
   "https://armenieinfo.tv/comment-guevorg-ghazarian-envisage-son-independance-vis-a-vis-de-samvel-karapetian-et-arman-sahakian-video/": {
     "src": "Comment Guevorg Ghazarian envisage son indépendance vis-à-vis de Samvel Karapetian et Arman Sahakian : vidéo",
@@ -2192,48 +2192,6 @@
     "n": 1,
     "de": "Konsulardienste sollen umgehend modernisiert werden und Anträge auf Pässe sowie Personalausweise annehmen, so die Behörden",
     "it": "I servizi consolari saranno aggiornati tempestivamente e accetteranno le richieste di passaporti e carte d'identità, affermano le autorità"
-  },
-  "https://armenpress.am/en/article/1267268": {
-    "src": "Kim Kardashian emphasizes importance of preserving Armenian identity and culture",
-    "n": 1,
-    "de": "Kim Kardashian betont die Bedeutung der Bewahrung der armenischen Identität und Kultur",
-    "it": "Kim Kardashian sottolinea l'importanza di preservare l'identità e la cultura armena"
-  },
-  "https://armenpress.am/en/article/1267270": {
-    "src": "Government launches support program for aspiring entrepreneurs meeting SME criteria",
-    "n": 1,
-    "de": "Regierung startet Förderprogramm für angehende Unternehmer, die KMU-Kriterien erfüllen",
-    "it": "Il governo avvia un programma di sostegno per gli aspiranti imprenditori che soddisfano i criteri delle PMI"
-  },
-  "https://armenpress.am/en/article/1267271": {
-    "src": "PM highlights decline in poverty in Armenia in 2025",
-    "n": 1,
-    "de": "Premierminister hebt Rückgang der Armut in Armenien im Jahr 2025 hervor",
-    "it": "Il primo ministro evidenzia il calo della povertà in Armenia nel 2025"
-  },
-  "https://armenpress.am/en/article/1267274": {
-    "src": "Armenia's welfare minister marks International Day of Persons with Disabilities, stresses equal opportunities",
-    "n": 1,
-    "de": "Armeniens Sozialminister begeht Internationalen Tag der Menschen mit Behinderungen und betont Chancengleichheit",
-    "it": "Il ministro del Welfare dell'Armenia celebra la Giornata internazionale delle persone con disabilità e sottolinea le pari opportunità"
-  },
-  "https://armenpress.am/en/article/1267275": {
-    "src": "Nobel Peace Prize body chief will not get new term, Norway's Labour Party says days before ceremony",
-    "n": 1,
-    "de": "Vorsitzender des Friedensnobelpreiskomitees erhält keine neue Amtszeit, erklärt Norwegens Arbeiterpartei wenige Tage vor der Verleihung",
-    "it": "Il capo dell'organo del Premio Nobel per la pace non otterrà un nuovo mandato, afferma il Partito Laburista norvegese a pochi giorni dalla cerimonia"
-  },
-  "https://armenpress.am/en/article/1267276": {
-    "src": "Government proposes new measure to protect state and community property interests",
-    "n": 1,
-    "de": "Regierung schlägt neue Massnahme zum Schutz der Eigentumsinteressen von Staat und Gemeinden vor",
-    "it": "Il governo propone una nuova misura per tutelare gli interessi della proprietà statale e comunale"
-  },
-  "https://armenpress.am/en/article/1267281": {
-    "src": "Government allocates AMD 905 million for education, culture and sports capital programs",
-    "n": 1,
-    "de": "Regierung stellt 905 Millionen AMD für Investitionsprogramme in Bildung, Kultur und Sport bereit",
-    "it": "Il governo stanzia 905 milioni di dram per programmi di investimento per istruzione, cultura e sport"
   },
   "https://armenpress.am/en/article/1267287": {
     "src": "OSCE foreign ministers to discuss chairmanship, Azerbaijan among candidates",
@@ -10751,29 +10709,11 @@
     "de": "Kim Kardashian: Die armenische Kultur war für mich schon immer sehr wichtig",
     "it": "Kim Kardashian: La cultura armena è sempre stata molto importante per me"
   },
-  "https://www.armenews.com/kremlin-la-russie-dispose-de-ressources-suffisantes-pour-faire-face-a-lotan/": {
-    "src": "Kremlin : la Russie dispose de ressources suffisantes pour faire face à l’OTAN",
-    "n": 1,
-    "de": "Kreml: Russland verfügt über ausreichende Ressourcen, um der NATO die Stirn zu bieten",
-    "it": "Cremlino: la Russia dispone di risorse sufficienti per far fronte alla NATO"
-  },
   "https://www.armenews.com/la-banque-europeenne-dinvestissement-veut-aider-les-petites-entreprises-darmenie/": {
     "src": "La Banque européenne d’investissement veut aider les petites entreprises d’Arménie",
     "n": 1,
     "de": "Europäische Investitionsbank will Kleinunternehmen in Armenien unterstützen",
     "it": "La Banca europea per gli investimenti vuole aiutare le piccole imprese dell'Armenia"
-  },
-  "https://www.armenews.com/la-cedh-condamne-lazerbaidjan-pour-larrestation-arbitraire-dun-opposant/": {
-    "src": "La CEDH condamne l’Azerbaïdjan pour l’arrestation arbitraire d’un opposant",
-    "n": 1,
-    "de": "EGMR verurteilt Aserbaidschan wegen willkürlicher Festnahme eines Oppositionellen",
-    "it": "La CEDU condanna l'Azerbaigian per l'arresto arbitrario di un oppositore"
-  },
-  "https://www.armenews.com/la-controverse-samplifie-autour-du-diplome-belge-du-rival-derdogan/": {
-    "src": "La controverse s’amplifie autour du diplôme belge du rival d’Erdogan",
-    "n": 1,
-    "de": "Kontroverse um belgischen Abschluss von Erdoğans Rivalen weitet sich aus",
-    "it": "Cresce la polemica attorno al diploma belga del rivale di Erdogan"
   },
   "https://www.armenews.com/la-famille-de-ruben-vardanyan-continue-de-soutenir-la-construction-dune-nouvelle-eglise-a-dilijan-dans-la-region-de-tavush-en-armenie/": {
     "src": "La famille de Ruben Vardanyan continue de soutenir la construction d’une nouvelle église à Dilijan dans la région de Tavush en Arménie",
@@ -10792,12 +10732,6 @@
     "n": 1,
     "de": "„Die Wiedergeburt Armeniens wird beginnen, wenn wir nicht mehr zulassen, dass man uns spaltet“ von Gagik Tsaroukian",
     "it": "«La rinascita dell’Armenia inizierà quando non permetteremo più che ci dividano» di Gagik Tsaroukian"
-  },
-  "https://www.armenews.com/la-syrie-rouvre-son-ambassade-a-ankara/": {
-    "src": "La Syrie rouvre son ambassade à Ankara",
-    "n": 1,
-    "de": "Syrien eröffnet seine Botschaft in Ankara wieder",
-    "it": "La Siria riapre la propria ambasciata ad Ankara"
   },
   "https://www.armenews.com/la-tradition-de-la-nuit-du-henne-est-lun-des-plus-anciens-heritages-de-la-culture-armenienne/": {
     "src": "La tradition de la nuit du henné est l’un des plus anciens héritages de la culture arménienne",
