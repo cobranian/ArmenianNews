@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:23:54.829Z",
+  "generatedAt": "2027-01-02T12:23:42.221Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -145,12 +145,6 @@
       "sectionKey": "economie",
       "articles": [
         {
-          "title": "L’entreprise française Egis International est chargée des avant-projets ferroviaires et routiers en Arménie.",
-          "url": "https://courrier.am/lentreprise-francaise-egis-international-est-chargee-des-avant-projets-ferroviaires-et-routiers-en",
-          "date": "2026-12-31T10:48:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_20.png.avif?itok=HcW-Ea3v"
-        },
-        {
           "title": "Zvartnots : un nouveau terminal de 330 millions de dollars pour moderniser l’aéroport d’Erevan",
           "url": "https://courrier.am/zvartnots-un-nouveau-terminal-de-330-millions-de-dollars-pour-moderniser-laeroport-derevan",
           "date": "2026-12-31T05:59:00.000Z",
@@ -163,22 +157,28 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_12.png.avif?itok=6qPeg--u"
         },
         {
+          "title": "L’entreprise française Egis International est chargée des avant-projets ferroviaires et routiers en Arménie.",
+          "url": "https://courrier.am/lentreprise-francaise-egis-international-est-chargee-des-avant-projets-ferroviaires-et-routiers-en",
+          "date": "2026-12-31T10:48:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_20.png.avif?itok=HcW-Ea3v"
+        },
+        {
           "title": "Moscou met en garde l’Arménie contre les conséquences de son rapprochement avec l’Union européenne",
           "url": "https://courrier.am/moscou-met-en-garde-larmenie-contre-les-consequences-de-son-rapprochement-avec-lunion-europeenne",
           "date": "2026-12-30T06:04:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_2_9.png.avif?itok=MxjJ4Jb1"
         },
         {
-          "title": "Le dram arménien atteint un niveau historique face à l’euro",
-          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
-          "date": "2026-12-15T12:24:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
-        },
-        {
           "title": "Le seuil du régime des micro-entreprises relevé à 50 millions de drams",
           "url": "https://courrier.am/le-seuil-du-regime-des-micro-entreprises-releve-50-millions-de-drams",
           "date": "2026-12-11T13:50:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Armenia-govt.jpg.avif?itok=Rw0Pwj2g"
+        },
+        {
+          "title": "Le dram arménien atteint un niveau historique face à l’euro",
+          "url": "https://courrier.am/le-dram-armenien-atteint-un-niveau-historique-face-leuro",
+          "date": "2026-12-15T12:24:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Image1_0.png.avif?itok=9EnTQtiH"
         },
         {
           "title": "Irina Belysheva : « Transformer l’Arménie d’un point de transit en une destination pour les capitaux »",
@@ -252,16 +252,16 @@
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/4G3A1251.JPG.avif?itok=ufZUd82w"
         },
         {
-          "title": "Le patrimoine de l’Arménie antique à l’honneur au musée de l’Acropole d’Athènes",
-          "url": "https://courrier.am/le-patrimoine-de-larmenie-antique-lhonneur-au-musee-de-lacropole-dathenes",
-          "date": "2026-12-02T13:17:00.000Z",
-          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/1000108674%20%281%29.jpg.avif?itok=yZNmQEee"
-        },
-        {
           "title": "Un nouveau souffle pour les grandes institutions culturelles de la capitale",
           "url": "https://courrier.am/un-nouveau-souffle-pour-les-grandes-institutions-culturelles-de-la-capitale",
           "date": "2026-12-10T11:48:00.000Z",
           "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-12/Screenshot_1_4.png.avif?itok=nLmr2Sg8"
+        },
+        {
+          "title": "Le patrimoine de l’Arménie antique à l’honneur au musée de l’Acropole d’Athènes",
+          "url": "https://courrier.am/le-patrimoine-de-larmenie-antique-lhonneur-au-musee-de-lacropole-dathenes",
+          "date": "2026-12-02T13:17:00.000Z",
+          "image": "https://courrier.am/sites/default/files/styles/original_webp/public/2026-11/1000108674%20%281%29.jpg.avif?itok=yZNmQEee"
         },
         {
           "title": "Un fil, de broderie, tendu entre la France et l’Arménie : l’histoire de Jacqueline, volontaire AVC",
@@ -848,6 +848,13 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "US-Israeli strikes target Iran supreme leader and nuclear sites as Tehran retaliates with regional attacks",
+            "url": "https://en.armradio.am/2027/01/02/us-israeli-strikes-target-iran-supreme-leader-and-nuclear-sites-as-tehran-retaliates-with-regional-attacks/",
+            "date": "2027-01-02T11:55:35.000Z",
+            "image": "https://en.armradio.am/wp-content/uploads/2027/01/800cd560-06a2-11f2-b95c-3b742ce37f43.jpg-768x431.webp",
+            "category": "World"
+          },
+          {
             "title": "Google says cutting-edge AI code stolen in Christmas hack",
             "url": "https://en.armradio.am/2026/12/30/google-says-cutting-edge-ai-code-stolen-in-christmas-hack/",
             "date": "2026-12-30T05:54:25.000Z",
@@ -908,13 +915,6 @@
             "url": "https://en.armradio.am/2026/12/24/musks-spacex-says-it-restricted-starlink-in-ukraine-over-drone-use/",
             "date": "2026-12-24T07:34:45.000Z",
             "image": "https://en.armradio.am/wp-content/uploads/2026/12/SpaceX-Ukraine-768x432.webp",
-            "category": "World"
-          },
-          {
-            "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
-            "url": "https://en.armradio.am/2026/12/24/two-day-christmas-ceasefire-between-ukraine-and-russia-appears-to-hold/",
-            "date": "2026-12-24T06:14:41.000Z",
-            "image": "https://en.armradio.am/wp-content/uploads/2026/12/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg-768x432.webp",
             "category": "World"
           }
         ]
@@ -1375,6 +1375,20 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Թեհրանը հրապարակել է ԱՄՆ-ի և Իսրայելի հարվածների զոհերի ու վիրավորների թիվը",
+            "url": "https://hy.armradio.am/archives/780705",
+            "date": "2027-01-02T11:48:28.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/1798888950194334_JYp92gdG-768x489.jpg",
+            "category": "Կարևոր"
+          },
+          {
+            "title": "ԱՄՆ-ի և Իսրայելի նոր հարվածներից հետո նավթը թանկացել է",
+            "url": "https://hy.armradio.am/archives/780702",
+            "date": "2027-01-02T11:30:33.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/983196639_1224597136906454_7955371436976642772_n-768x432.jpg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Թուրքիան հերքել է, որ իր օդային տարածքն օգտագործվել է Իրանի դեմ հարձակումների ժամանակ",
             "url": "https://hy.armradio.am/archives/780694",
             "date": "2027-01-02T10:26:35.000Z",
@@ -1428,20 +1442,6 @@
             "url": "https://hy.armradio.am/archives/780613",
             "date": "2027-01-01T08:09:00.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2027/01/IMG_6885-768x494.jpeg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Իրանի դեմ նոր հարձակումներ մոտ ապագայում չեն սպասվում․ Թրամփ",
-            "url": "https://hy.armradio.am/archives/780606",
-            "date": "2027-01-01T07:47:00.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/IMG_6884-768x512.webp",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Իրանի հետ լարվածությունը սրվում է․ Իսրայելը բարձրացրել է բանակի մարտական պատրաստվածությունը",
-            "url": "https://hy.armradio.am/archives/780602",
-            "date": "2027-01-01T06:37:50.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/IMG_6883-768x512.webp",
             "category": "Կարևոր"
           }
         ]
@@ -3089,6 +3089,12 @@
       "categoryKey": "politique",
       "articles": [
         {
+          "title": "« Chaque citoyen est devenu un faiseur d’histoire » : les vœux du Nouvel An du Premier ministre",
+          "url": "https://armenieinfo.tv/chaque-citoyen-est-devenu-un-faiseur-dhistoire-les-voeux-du-nouvel-an-du-premier-ministre/",
+          "date": "2027-01-02T11:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2027/01/visual-350678.jpg"
+        },
+        {
           "title": "Nouvel An : entre espoir de paix et responsabilité envers l’État",
           "url": "https://armenieinfo.tv/nouvel-an-entre-espoir-de-paix-et-responsabilite-envers-letat/",
           "date": "2027-01-02T10:30:00.000Z",
@@ -4345,6 +4351,24 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Իսրայելը հայտնել է Իրանում ուրանի հարստացման խոշորագույն օբյեկտին հարվածելու մասին. Թեհրանն էլ հարվածների նոր ալիք է սկսել Իսրայելի ուղղությամբ",
+            "url": "https://armenpress.am/hy/article/1269697",
+            "date": "2027-01-02T12:00:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/SFEdSym00nPllQVOT0uHjWx6TXwetAzo4AcJhyEZ.webp"
+          },
+          {
+            "title": "Իրանը հայտնել է 97 զոհի մասին ԱՄՆ-ի և Իսրայելի հարվածների հետևանքով",
+            "url": "https://armenpress.am/hy/article/1269696",
+            "date": "2027-01-02T11:37:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/WKfuc9nQc3ykzKA42ltJRC7EAzSUNOvIgJ6Hemh9.webp"
+          },
+          {
+            "title": "Իրանը հայտնել է, որ Մոջթաբա Խամենեին ողջ է. The Guardian",
+            "url": "https://armenpress.am/hy/article/1269695",
+            "date": "2027-01-02T11:25:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/YKTCv4qXHNaaGkZoNx1QUTuqdAxCDeQYBGslSNWI.webp"
+          },
+          {
             "title": "Իսրայելի պաշտպանության բանակը հաստատել է Իրանի հոգևոր առաջնորդին թիրախավորելու լուրը",
             "url": "https://armenpress.am/hy/article/1269692",
             "date": "2027-01-02T09:18:00.000Z",
@@ -4385,24 +4409,6 @@
             "url": "https://armenpress.am/hy/article/1269664",
             "date": "2026-12-30T11:35:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/30/KjlWwcXPezCFPNosfPU4ykK1ve3Vb4KYrTHSo99q.webp"
-          },
-          {
-            "title": "Հռոմի պապը կոչ է արել ԱՄՆ-ին ու Կուբային կառուցողական երկխոսություն սկսել",
-            "url": "https://armenpress.am/hy/article/1269658",
-            "date": "2026-12-30T10:29:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/NPe2XvKbMhvUdzZwYIp3sqNghBBisFXSFjMvEZSU.webp"
-          },
-          {
-            "title": "Ռուսաստանի պատվիրակությունը Ուկրաինայի հետ գերիների փոխանակման նպատակով Բելառուսում է",
-            "url": "https://armenpress.am/hy/article/1269653",
-            "date": "2026-12-30T10:17:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/OwdJdwAjoXCtktSKSiQQH4InA1LNTjIlwfXtotk3.webp"
-          },
-          {
-            "title": "Մեքսիկան անհրաժեշտության դեպքում պատրաստ է ապաստան տրամադրել Կուբայի պաշտոնյաներին. Reuters",
-            "url": "https://armenpress.am/hy/article/1269651",
-            "date": "2026-12-30T10:00:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/xX1uHqUGj5uxoYNqeRfG3MQUn1W3K9Fr8uwVLEXC.webp"
           }
         ]
       },
@@ -4822,6 +4828,18 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Иран сообщает о 97 погибших в результате ударов со стороны США и Израиля",
+            "url": "https://armenpress.am/ru/article/1269696",
+            "date": "2027-01-02T12:05:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/WKfuc9nQc3ykzKA42ltJRC7EAzSUNOvIgJ6Hemh9.webp"
+          },
+          {
+            "title": "Иран заявляет, что Моджтаба Хаменеи жив: The Guardian",
+            "url": "https://armenpress.am/ru/article/1269695",
+            "date": "2027-01-02T12:03:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/YKTCv4qXHNaaGkZoNx1QUTuqdAxCDeQYBGslSNWI.webp"
+          },
+          {
             "title": "Армия обороны Израиля подтвердила сообщения о попытке нанести удар по верховному лидеру Ирана",
             "url": "https://armenpress.am/ru/article/1269692",
             "date": "2027-01-02T10:15:00.000Z",
@@ -4868,18 +4886,6 @@
             "url": "https://armenpress.am/ru/article/1269592",
             "date": "2026-12-30T06:21:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/30/DU0vhMFRRHyUsdm3OtFhOPJB3el6HOf0ySliF0Tn.webp"
-          },
-          {
-            "title": "Трамп приветствует новое соглашение об обмене пленными между Россией и Украиной",
-            "url": "https://armenpress.am/ru/article/1269588",
-            "date": "2026-12-30T06:08:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/bLEssPCYo9TLTfpribNjBuzkSQmalZKqhWMUosxt.webp"
-          },
-          {
-            "title": "Министры иностранных дел ОАЭ и Ирана обсудили региональные процессы",
-            "url": "https://armenpress.am/ru/article/1269581",
-            "date": "2026-12-30T05:45:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/5nPLHGFGzdzmg0b8OWVeMchotZoxCCIh7S6MojPO.webp"
           }
         ]
       },
@@ -10483,64 +10489,64 @@
         "label": "Politics",
         "articles": [
           {
-            "title": "Trump releases map of strikes on Iran",
-            "url": "https://news.am/en/news/1084909",
-            "date": "2027-01-02T09:10:12.000Z",
-            "image": "https://news.am/storage/media/26/12/28/X1xhtHKHvyKPfolJ.webp"
+            "title": "Reuters: Turkey says it is ready to help resume talks with Iran",
+            "url": "https://news.am/en/news/1084944",
+            "date": "2027-01-02T12:17:02.000Z",
+            "image": "https://news.am/storage/media/26/08/17/gxnhalUoAtuLe09P.webp"
           },
           {
-            "title": "Israeli military confirms strike targeting Iran’s Supreme Leader Mojtaba Khamenei",
-            "url": "https://news.am/en/news/1084908",
-            "date": "2027-01-02T09:02:51.000Z",
-            "image": "https://news.am/storage/media/26/05/10/o7DS7Wi73OgNT5Lf.webp"
+            "title": "Russian Foreign Ministry condemns US and Israeli strikes on Iran, calls for an end to the war",
+            "url": "https://news.am/en/news/1084940",
+            "date": "2027-01-02T11:59:30.000Z",
+            "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp"
           },
           {
-            "title": "Iran’s IRGC: US and Israel will not be able to decide on their own how the war ends",
-            "url": "https://news.am/en/news/1084904",
-            "date": "2027-01-02T08:38:24.000Z",
-            "image": "https://news.am/storage/media/27/01/02/ppQzVizLzIZLz77A.webp"
+            "title": "Iran’s foreign minister urges Middle Eastern countries not to aid the US and Israel in call with Omani counterpart",
+            "url": "https://news.am/en/news/1084937",
+            "date": "2027-01-02T11:46:20.000Z",
+            "image": "https://news.am/storage/media/27/01/02/pbSmtBefMdRNvCfc.webp"
           },
           {
-            "title": "Iran says it struck U.S. military bases in the UAE, Kuwait, Qatar and Saudi Arabia, and military sites in Israel",
-            "url": "https://news.am/en/news/1084903",
-            "date": "2027-01-02T08:27:23.000Z",
-            "image": "https://news.am/storage/media/26/07/26/Rt2TmzWSTs7du8VI.webp"
+            "title": "Italian prime minister calls for emergency EU summit on Iran and Cuba",
+            "url": "https://news.am/en/news/1084935",
+            "date": "2027-01-02T11:34:46.000Z",
+            "image": "https://news.am/storage/media/26/10/19/iKBrOP15zURLBqgE.webp"
           },
           {
-            "title": "Pouya Hosseini: Iran carried out retaliatory strikes on 24 sites in 10 countries over the past nine hours",
-            "url": "https://news.am/en/news/1084897",
-            "date": "2027-01-02T08:01:10.000Z",
-            "image": "https://news.am/storage/media/26/09/10/2QMYbCfK9sX2CmjV.webp"
+            "title": "Iran reports US and Israeli strikes on nuclear facilities in Fordow and Natanz",
+            "url": "https://news.am/en/news/1084934",
+            "date": "2027-01-02T11:29:58.000Z",
+            "image": "https://news.am/storage/media/27/01/02/nBEqboYyUJStSAdy.webp"
           },
           {
-            "title": "Indian PM warns renewed US and Israeli strikes on Iran threaten regional stability",
-            "url": "https://news.am/en/news/1084893",
-            "date": "2027-01-02T07:54:00.000Z",
-            "image": "https://news.am/storage/media/27/01/02/8nGOOxVxmGrcidAx.webp"
+            "title": "Turkey denies reports that its airspace was used in strikes on Iran",
+            "url": "https://news.am/en/news/1084933",
+            "date": "2027-01-02T11:17:57.000Z",
+            "image": "https://news.am/storage/media/27/01/02/tEIrMMaviFn8AdUA.webp"
           },
           {
-            "title": "New White House press secretary says Iran is plotting to kill Trump, his family and U.S. officials",
-            "url": "https://news.am/en/news/1084884",
-            "date": "2027-01-02T06:55:18.000Z",
-            "image": "https://news.am/storage/media/27/01/02/sgI6uMvF9fPTJTAA.webp"
+            "title": "Former U.S. counterterrorism chief: Trump is using American troops as bait for Iran",
+            "url": "https://news.am/en/news/1084932",
+            "date": "2027-01-02T11:14:37.000Z",
+            "image": "https://news.am/storage/media/26/12/24/SFxm9qeVnEM1mGPY.webp"
           },
           {
-            "title": "Iran’s president vows crushing response to US and Israeli strikes",
-            "url": "https://news.am/en/news/1084882",
-            "date": "2027-01-02T06:36:30.000Z",
-            "image": "https://news.am/storage/media/26/12/24/6ofIlSvmoWyuLYI3.webp"
+            "title": "Former Iranian science minister Kamran Daneshjoo and his family killed in US and Israeli strikes",
+            "url": "https://news.am/en/news/1084931",
+            "date": "2027-01-02T11:00:25.000Z",
+            "image": "https://news.am/storage/media/27/01/02/98E6JOlqF2qipc6B.webp"
           },
           {
-            "title": "Rezaei: Iran will deal the US a blow unlike any in its history",
-            "url": "https://news.am/en/news/1084880",
-            "date": "2027-01-02T06:22:43.000Z",
-            "image": "https://news.am/storage/media/26/09/07/1xbKJG1e5MVVuGCJ.webp"
+            "title": "UN special rapporteur calls US and Israeli strikes on Iran unlawful",
+            "url": "https://news.am/en/news/1084928",
+            "date": "2027-01-02T10:46:54.000Z",
+            "image": "https://news.am/storage/media/26/10/16/DYeqt26kXv1xua2N.webp"
           },
           {
-            "title": "Iran demands emergency UN Security Council meeting over US and Israeli strikes",
-            "url": "https://news.am/en/news/1084878",
-            "date": "2027-01-02T06:09:49.000Z",
-            "image": "https://news.am/storage/media/26/05/31/wtMAFJBQ2uz7ZKYe.webp"
+            "title": "EU urges parties to the conflict to exercise restraint: “Iran must never have nuclear weapons”",
+            "url": "https://news.am/en/news/1084927",
+            "date": "2027-01-02T10:37:08.000Z",
+            "image": "https://news.am/storage/media/26/10/16/2ofQt8Hi3W7Fw0xD.webp"
           }
         ]
       },
@@ -10945,6 +10951,12 @@
         "label": "Incidents",
         "articles": [
           {
+            "title": "Drone attack damages U.S. Embassy building in Doha",
+            "url": "https://news.am/en/news/1084942",
+            "date": "2027-01-02T12:07:25.000Z",
+            "image": "https://news.am/storage/media/27/01/02/C2MS6Qq9GuIkCwVH.webp"
+          },
+          {
             "title": "NYT: U.S. Embassy in Riyadh attacked, fire breaks out in building",
             "url": "https://news.am/en/news/1084912",
             "date": "2027-01-02T09:19:01.000Z",
@@ -10997,12 +11009,6 @@
             "url": "https://news.am/en/news/1084862",
             "date": "2027-01-02T04:37:24.000Z",
             "image": "https://news.am/storage/media/26/06/03/WP9L7zKR3aK9qYgG.webp"
-          },
-          {
-            "title": "IRGC attacked US bases at Al Minhad in the UAE and Al Udeid in Qatar",
-            "url": "https://news.am/en/news/1084854",
-            "date": "2027-01-02T03:41:28.000Z",
-            "image": "https://news.am/storage/media/27/01/02/o5Fk8yPsc6Vjk5HW.webp"
           }
         ]
       },
@@ -11145,6 +11151,42 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Թուրքիան հայտարարել է Իրանի հետ բանակցությունների վերսկսմանը նպաստելու պատրաստակամության մասին․ Reuters",
+            "url": "https://news.am/hy/news/1084944",
+            "date": "2027-01-02T12:17:02.000Z",
+            "image": "https://news.am/storage/media/26/08/17/gxnhalUoAtuLe09P.webp"
+          },
+          {
+            "title": "ՌԴ ԱԳՆ-ն դատապարտել է Իրանին ԱՄՆ-ի և Իսրայելի հասցրած հարվածները և կոչ արել դադարեցնել պատերազմը",
+            "url": "https://news.am/hy/news/1084940",
+            "date": "2027-01-02T11:59:30.000Z",
+            "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp"
+          },
+          {
+            "title": "ԱՄՆ-ի և Իսրայելի նպատակը Իրանում վարչակարգի փոփոխությունն է, բայց դա սպառնում է քաղաքացիական պատերազմով և Հայաստանի սահմանների մոտ քաոսով․ Ստեփան Դանիելյան",
+            "url": "https://news.am/hy/news/1084939",
+            "date": "2027-01-02T11:59:15.000Z",
+            "image": "https://news.am/storage/media/27/01/02/pjFS331In3e3d7FR.webp"
+          },
+          {
+            "title": "Իրանի արտգործնախարարն օմանցի գործընկերոջ հետ զրույցում Մերձավոր Արևելքի երկրներին կոչ է արել չաջակցել ԱՄՆ-ին ու Իսրայելին",
+            "url": "https://news.am/hy/news/1084937",
+            "date": "2027-01-02T11:46:20.000Z",
+            "image": "https://news.am/storage/media/27/01/02/pbSmtBefMdRNvCfc.webp"
+          },
+          {
+            "title": "Իտալիայի վարչապետը կոչ է արել Իրանի և Կուբայի հարցերով ԵՄ արտահերթ գագաթնաժողով անցկացնել",
+            "url": "https://news.am/hy/news/1084935",
+            "date": "2027-01-02T11:34:46.000Z",
+            "image": "https://news.am/storage/media/26/10/19/iKBrOP15zURLBqgE.webp"
+          },
+          {
+            "title": "Իրանը հայտնել է Ֆորդոյի և Նաթանզի միջուկային օբյեկտներին ԱՄՆ-ի և Իսրայելի հասցրած հարվածների մասին",
+            "url": "https://news.am/hy/news/1084934",
+            "date": "2027-01-02T11:29:58.000Z",
+            "image": "https://news.am/storage/media/27/01/02/nBEqboYyUJStSAdy.webp"
+          },
+          {
             "title": "Թուրքիան հերքել է Իրանի դեմ հարվածների ժամանակ իր օդային տարածքն օգտագործելու մասին հաղորդումները",
             "url": "https://news.am/hy/news/1084933",
             "date": "2027-01-02T11:17:57.000Z",
@@ -11167,42 +11209,6 @@
             "url": "https://news.am/hy/news/1084928",
             "date": "2027-01-02T10:46:54.000Z",
             "image": "https://news.am/storage/media/26/10/16/DYeqt26kXv1xua2N.webp"
-          },
-          {
-            "title": "«Իրանը երբեք չպետք է միջուկային զենք ունենա»․ ԵՄ-ն զսպվածության կոչ է արել հակամարտության կողմերին",
-            "url": "https://news.am/hy/news/1084927",
-            "date": "2027-01-02T10:37:08.000Z",
-            "image": "https://news.am/storage/media/26/10/16/2ofQt8Hi3W7Fw0xD.webp"
-          },
-          {
-            "title": "Այաթոլլա Մոջթաբա Խամենեին ողջ է և չի զոհվել ԱՄՆ-ի հարվածից․ Իրանի արտգործնախարար",
-            "url": "https://news.am/hy/news/1084924",
-            "date": "2027-01-02T10:24:59.000Z",
-            "image": "https://news.am/storage/media/26/08/09/rY4gsjqjHkgJqZnN.webp"
-          },
-          {
-            "title": "Իրանի և Պակիստանի արտգործնախարարները քննարկել են Մերձավոր Արևելքում տիրող հակամարտության սրացումը",
-            "url": "https://news.am/hy/news/1084922",
-            "date": "2027-01-02T10:12:18.000Z",
-            "image": "https://news.am/storage/media/26/05/07/tu18ge08iVy7SeSt.webp"
-          },
-          {
-            "title": "Իրանի ԻՀՊԿ-ն հերքել է քիմիական զենք ստեղծելու և քաղաքական գործիչների սպանություն ծրագրելու մասին ԱՄՆ-ի մեղադրանքները",
-            "url": "https://news.am/hy/news/1084920",
-            "date": "2027-01-02T10:01:30.000Z",
-            "image": "https://news.am/storage/media/26/05/08/mcA0gGBkc7Gozm85.webp"
-          },
-          {
-            "title": "Իրանի գերագույն առաջնորդի խորհրդականը հայտարարել է, որ պատերազմը դուրս է եկել տարածաշրջանի սահմաններից",
-            "url": "https://news.am/hy/news/1084917",
-            "date": "2027-01-02T09:47:54.000Z",
-            "image": "https://news.am/storage/media/26/11/03/VRH0FePjUx6jcHwG.webp"
-          },
-          {
-            "title": "Իրանի շուրջ հակամարտության սրման ֆոնին Գերմանիան անվտանգության խորհրդի նիստ է հրավիրում",
-            "url": "https://news.am/hy/news/1084915",
-            "date": "2027-01-02T09:39:33.000Z",
-            "image": "https://news.am/storage/media/26/11/27/CRbFdipzQ8H49vSs.webp"
           }
         ]
       },
@@ -11541,6 +11547,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Կարո՞ղ է դպրոցներում սմարթֆոնների արգելքը պաշտպանել երեխաների հոգեկան աշխարհը․ հետազոտությունը հուսադրող պատասխան է տալիս",
+            "url": "https://med.news.am/hy/news/43521",
+            "date": "2027-01-02T12:23:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/01/40436.jpg"
+          },
+          {
             "title": "Երբ սեփական մարմինն օտար է թվում․ գիտնականները բացահայտել են կանեփի օգտագործման հետ կապված փսիխոզի առանձնահատկությունները",
             "url": "https://med.news.am/hy/news/43520",
             "date": "2027-01-02T10:19:00.000Z",
@@ -11593,12 +11605,6 @@
             "url": "https://med.news.am/hy/news/43512",
             "date": "2026-12-31T18:26:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/30/870q26huN1WhLWtv.webp"
-          },
-          {
-            "title": "Օրական 40 գրամ պինդ պանիր ուտելը նպաստում է սրտի հիվանդությունների վտանգինվազմանը. CRFSN",
-            "url": "https://med.news.am/hy/news/43511",
-            "date": "2026-12-31T16:18:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/30/SiPEClZuXOkOolcN.webp"
           }
         ]
       },
@@ -11606,6 +11612,18 @@
         "categoryKey": "incidents",
         "label": "Պատահարներ",
         "articles": [
+          {
+            "title": "Անօդաչու թռչող սարքը հարվածել է Դոհայում ԱՄՆ դեսպանատանը․ շենքը վնասվել է",
+            "url": "https://news.am/hy/news/1084942",
+            "date": "2027-01-02T12:07:25.000Z",
+            "image": "https://news.am/storage/media/27/01/02/C2MS6Qq9GuIkCwVH.webp"
+          },
+          {
+            "title": "Արցախի պողոտայի հանրակացարանային շենքում կրակը ոչնչացրել է 5 հոգանոց ընտանիքի ունեցվածքը",
+            "url": "https://news.am/hy/news/1084941",
+            "date": "2027-01-02T12:02:12.000Z",
+            "image": "https://news.am/storage/media/27/01/02/ttu09HzCM02SPehn.webp"
+          },
           {
             "title": "Մեր աչքի առաջ հրթիռները պայթացրեցին նոր, ծովում ընկան․ Տիգրան Արզաքանցյան",
             "url": "https://news.am/hy/news/1084923",
@@ -11653,18 +11671,6 @@
             "url": "https://news.am/hy/news/1084891",
             "date": "2027-01-02T07:36:00.000Z",
             "image": "https://news.am/storage/media/26/11/13/Dr2QJRlfQIX7gNGV.webp"
-          },
-          {
-            "title": "Սիրիայի վրայով իրանական հրթիռների անցումից հետո Կիպրոսի բրիտանական ավիաբազայում հնչել են օդային տագնապի ազդանշանները",
-            "url": "https://news.am/hy/news/1084881",
-            "date": "2027-01-02T06:30:03.000Z",
-            "image": "https://news.am/storage/media/27/01/02/VLPCCTS36Yo8eCCQ.webp"
-          },
-          {
-            "title": "Դուբայում խոցված օբյեկտի բեկորների ընկնելու հետևանքով Հնդկաստանի քաղաքացի է զոհվել",
-            "url": "https://news.am/hy/news/1084877",
-            "date": "2027-01-02T06:03:25.000Z",
-            "image": "https://news.am/storage/media/26/08/21/vvy8OVFWEPwIZEf8.webp"
           }
         ]
       },
@@ -11807,6 +11813,42 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Макрон призвал США и Израиль как можно скорее прекратить удары по Ирану",
+            "url": "https://news.am/ru/news/1084945",
+            "date": "2027-01-02T12:25:56.000Z",
+            "image": "https://news.am/storage/media/26/10/22/lbXZltI2ljN80ns7.webp"
+          },
+          {
+            "title": "Reuters: Турция заявила о готовности содействовать возобновлению переговоров с Ираном",
+            "url": "https://news.am/ru/news/1084944",
+            "date": "2027-01-02T12:17:02.000Z",
+            "image": "https://news.am/storage/media/26/08/17/gxnhalUoAtuLe09P.webp"
+          },
+          {
+            "title": "МИД России осудил удары США и Израиля по Ирану и призвал остановить войну",
+            "url": "https://news.am/ru/news/1084940",
+            "date": "2027-01-02T11:59:30.000Z",
+            "image": "https://news.am/storage/media/26/06/18/9AF6E4Cg5LQZHqiR.webp"
+          },
+          {
+            "title": "Политолог: Цель США и Израиля - смена режима в Иране, но это грозит гражданской войной и хаосом у границ Армении",
+            "url": "https://news.am/ru/news/1084939",
+            "date": "2027-01-02T11:59:15.000Z",
+            "image": "https://news.am/storage/media/27/01/02/pjFS331In3e3d7FR.webp"
+          },
+          {
+            "title": "Глава МИД Ирана в беседе с оманским коллегой призвал страны Ближнего Востока не помогать США и Израилю",
+            "url": "https://news.am/ru/news/1084937",
+            "date": "2027-01-02T11:46:20.000Z",
+            "image": "https://news.am/storage/media/27/01/02/pbSmtBefMdRNvCfc.webp"
+          },
+          {
+            "title": "Премьер-министр Италии призвала провести экстренный саммит ЕС по Ирану и Кубе",
+            "url": "https://news.am/ru/news/1084935",
+            "date": "2027-01-02T11:34:46.000Z",
+            "image": "https://news.am/storage/media/26/10/19/iKBrOP15zURLBqgE.webp"
+          },
+          {
             "title": "Иран сообщил об ударах США и Израиля по ядерным объектам в Фордо и Натанзе",
             "url": "https://news.am/ru/news/1084934",
             "date": "2027-01-02T11:29:58.000Z",
@@ -11829,42 +11871,6 @@
             "url": "https://news.am/ru/news/1084931",
             "date": "2027-01-02T11:00:25.000Z",
             "image": "https://news.am/storage/media/27/01/02/98E6JOlqF2qipc6B.webp"
-          },
-          {
-            "title": "Спецдокладчик ООН назвал удары США и Израиля по Ирану незаконными",
-            "url": "https://news.am/ru/news/1084928",
-            "date": "2027-01-02T10:46:54.000Z",
-            "image": "https://news.am/storage/media/26/10/16/DYeqt26kXv1xua2N.webp"
-          },
-          {
-            "title": "ЕС призвал стороны конфликта к сдержанности: «Иран никогда не должен иметь ядерное оружие»",
-            "url": "https://news.am/ru/news/1084927",
-            "date": "2027-01-02T10:37:08.000Z",
-            "image": "https://news.am/storage/media/26/10/16/2ofQt8Hi3W7Fw0xD.webp"
-          },
-          {
-            "title": "Глава МИД Ирана: аятолла Моджтаба Хаменеи жив и не погиб при ударе США",
-            "url": "https://news.am/ru/news/1084924",
-            "date": "2027-01-02T10:24:59.000Z",
-            "image": "https://news.am/storage/media/26/08/09/rY4gsjqjHkgJqZnN.webp"
-          },
-          {
-            "title": "Главы МИД Ирана и Пакистана обсудили эскалацию конфликта на Ближнем Востоке",
-            "url": "https://news.am/ru/news/1084922",
-            "date": "2027-01-02T10:12:18.000Z",
-            "image": "https://news.am/storage/media/26/05/07/tu18ge08iVy7SeSt.webp"
-          },
-          {
-            "title": "КСИР Ирана отверг обвинения США в создании химического оружия и планах убийства политиков",
-            "url": "https://news.am/ru/news/1084920",
-            "date": "2027-01-02T10:01:30.000Z",
-            "image": "https://news.am/storage/media/26/05/08/mcA0gGBkc7Gozm85.webp"
-          },
-          {
-            "title": "Советник верховного лидера Ирана заявил о выходе войны за пределы региона",
-            "url": "https://news.am/ru/news/1084917",
-            "date": "2027-01-02T09:47:54.000Z",
-            "image": "https://news.am/storage/media/26/11/03/VRH0FePjUx6jcHwG.webp"
           }
         ]
       },
@@ -12203,6 +12209,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Могут ли школьные запреты на смартфоны защитить психику детей? Исследование даёт обнадёживающий ответ",
+            "url": "https://med.news.am/ru/news/43521",
+            "date": "2027-01-02T12:23:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/01/40436.jpg"
+          },
+          {
             "title": "Когда собственное тело кажется чужим: учёные выявили особенности психоза, связанного с каннабисом",
             "url": "https://med.news.am/ru/news/43520",
             "date": "2027-01-02T10:19:00.000Z",
@@ -12255,12 +12267,6 @@
             "url": "https://med.news.am/ru/news/43512",
             "date": "2026-12-31T18:26:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/30/870q26huN1WhLWtv.webp"
-          },
-          {
-            "title": "CRFSN: 40 граммов твердого сыра в день связаны со снижением риска болезней сердца",
-            "url": "https://med.news.am/ru/news/43511",
-            "date": "2026-12-31T16:18:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/30/SiPEClZuXOkOolcN.webp"
           }
         ]
       },
@@ -12268,6 +12274,18 @@
         "categoryKey": "incidents",
         "label": "Происшествия",
         "articles": [
+          {
+            "title": "Беспилотник атаковал посольство США в Дохе: здание получило повреждения",
+            "url": "https://news.am/ru/news/1084942",
+            "date": "2027-01-02T12:07:25.000Z",
+            "image": "https://news.am/storage/media/27/01/02/C2MS6Qq9GuIkCwVH.webp"
+          },
+          {
+            "title": "Пожар в общежитии на проспекте Арцах уничтожил имущество семьи из пяти человек",
+            "url": "https://news.am/ru/news/1084941",
+            "date": "2027-01-02T12:02:12.000Z",
+            "image": "https://news.am/storage/media/27/01/02/ttu09HzCM02SPehn.webp"
+          },
           {
             "title": "NYT: В Эр-Рияде атаковали посольство США, в здании начался пожар",
             "url": "https://news.am/ru/news/1084912",
@@ -12315,18 +12333,6 @@
             "url": "https://news.am/ru/news/1084877",
             "date": "2027-01-02T06:03:25.000Z",
             "image": "https://news.am/storage/media/26/08/21/vvy8OVFWEPwIZEf8.webp"
-          },
-          {
-            "title": "Reuters: Не менее 10 человек погибли при ударах по штабу Сил народной мобилизации в Ираке",
-            "url": "https://news.am/ru/news/1084875",
-            "date": "2027-01-02T05:50:36.000Z",
-            "image": "https://news.am/storage/media/26/05/13/Hpwhdce72AqrzlkE.webp"
-          },
-          {
-            "title": "Ирак заявил о беспрецедентной волне атак на военные объекты",
-            "url": "https://news.am/ru/news/1084862",
-            "date": "2027-01-02T04:37:24.000Z",
-            "image": "https://news.am/storage/media/26/06/03/WP9L7zKR3aK9qYgG.webp"
           }
         ]
       },

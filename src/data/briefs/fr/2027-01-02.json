@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "lang": "fr",
+  "generatedAt": "2027-01-02T12:31:18.322Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "intro": "L'actualité est marquée par les vœux du Premier ministre arménien pour la nouvelle année et par la forte escalade militaire entre l'Iran, les États-Unis et Israël.",
+  "topics": [
+    {
+      "title": "Vœux du Nouvel An du Premier ministre arménien",
+      "text": "Le Premier ministre a adressé ses vœux pour la nouvelle année en soulignant que chaque citoyen est devenu un faiseur d'histoire. Il a également évoqué un contexte d'espoir de paix mêlé de responsabilité envers l'État.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/chaque-citoyen-est-devenu-un-faiseur-dhistoire-les-voeux-du-nouvel-an-du-premier-ministre/",
+          "title": "« Chaque citoyen est devenu un faiseur d’histoire » : les vœux du Nouvel An du Premier ministre"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/nouvel-an-entre-espoir-de-paix-et-responsabilite-envers-letat/",
+          "title": "Nouvel An : entre espoir de paix et responsabilité envers l’État"
+        }
+      ]
+    },
+    {
+      "title": "Escalade militaire entre l'Iran, les États-Unis et Israël",
+      "text": "Les États-Unis et Israël ont mené des frappes aériennes contre l'Iran, qui a riposté par des tirs de missiles balistiques. Le président iranien a promis une riposte écrasante, tandis que le sort du Guide suprême reste inconnu selon Reuters.",
+      "rubric": "monde",
+      "sources": [
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269690",
+          "title": "Le président iranien a promis une riposte écrasante aux attaques américaines et israéliennes"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269691",
+          "title": "Le sort du Guide suprême iranien reste inconnu après les frappes américaines et israéliennes, selon Reuters"
+        },
+        {
+          "source": "armenpress",
+          "url": "https://armenpress.am/fr/article/1269688",
+          "title": "Les États-Unis et Israël ont mené des frappes aériennes contre l’Iran ; Téhéran a riposté par des tirs de missiles balistiques"
+        }
+      ]
+    },
+    {
+      "title": "Projet de résidence obligatoire pour la citoyenneté des Arméniens d'origine",
+      "text": "Erevan souhaite imposer une résidence de deux ans en Arménie aux Arméniens d'origine souhaitant obtenir la citoyenneté. Cette mesure concerne directement la diaspora.",
+      "rubric": "diaspora",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/citoyennete-erevan-veut-imposer-deux-ans-de-residence-aux-armeniens-dorigine/",
+          "title": "Citoyenneté : Erevan veut imposer deux ans de résidence aux Arméniens d’origine"
+        }
+      ]
+    },
+    {
+      "title": "Perspectives internationales de l'Arménie pour 2026",
+      "text": "L'année 2026 est présentée comme une année marquante pour l'engagement international de l'Arménie. Le Premier ministre a par ailleurs exclu l'organisation de référendums séparés sur la Constitution et l'adhésion à l'Union européenne.",
+      "rubric": "politique",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/2026-une-annee-marquante-pour-lengagement-international-de-larmenie/",
+          "title": "2026 : une année marquante pour l’engagement international de l’Arménie"
+        },
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/le-premier-ministre-armenien-exclut-des-referendums-separes-sur-la-constitution-et-ladhesion-a-lue/",
+          "title": "Le Premier ministre arménien exclut des référendums séparés sur la Constitution et l’adhésion à l’UE"
+        }
+      ]
+    },
+    {
+      "title": "Rénovation du Mémorial du Génocide à Erevan",
+      "text": "La ministre de la Culture a inspecté les travaux de rénovation en cours au Mémorial du Génocide à Erevan. Le suivi de ce chantier patrimonial se poursuit.",
+      "rubric": "culture",
+      "sources": [
+        {
+          "source": "armenieinfotv",
+          "url": "https://armenieinfo.tv/memorial-du-genocide-a-erevan-la-ministre-de-la-culture-inspecte-les-travaux-de-renovation/",
+          "title": "Mémorial du Génocide à Erevan : la ministre de la Culture inspecte les travaux de rénovation"
+        }
+      ]
+    }
+  ]
+}
