@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:23:54.771Z",
+  "generatedAt": "2027-01-02T10:24:03.812Z",
   "courrier": [
     {
       "sectionKey": "actualite",
@@ -1075,6 +1075,13 @@
         "categoryKey": "politics",
         "articles": [
           {
+            "title": "Երևանում Իրանի դեսպանություն հայտարարություն է տարածել ԱՄՆ-ի և Իսրայելի հարվածների վերաբերյալ",
+            "url": "https://hy.armradio.am/archives/780686",
+            "date": "2027-01-02T09:41:57.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/iran-768x432-1.jpeg",
+            "category": "Կարևոր"
+          },
+          {
             "title": "Անավարտ առևտուր․ 2026-ի քաղաքական գործարքներն ու 6 ձայնի գինը",
             "url": "https://hy.armradio.am/archives/780382",
             "date": "2027-01-01T10:12:00.000Z",
@@ -1136,19 +1143,19 @@
             "date": "2026-12-27T06:52:59.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2026/12/%D0%95%D1%80%D0%B5%D0%B2%D0%B0%D0%BD-%D0%BD%D0%BE%D1%87%D1%8C%D1%8E_-%D0%90%D1%80%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%B5%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82-%D0%B2-%D0%9E%D0%91%D0%A1%D0%95-768x439.png",
             "category": "Կարևոր"
-          },
-          {
-            "title": "Ներողություն՝ Սանկտ Պետերբուրգից, գաղտնազերծման առաջարկ՝ Երևանից, Սուրբծննդյան ահազանգ՝ Վատիկանից․ 2026-ի վերջին շաբաթը",
-            "url": "https://hy.armradio.am/archives/779463",
-            "date": "2026-12-26T16:20:08.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/ScreenShot-3991-768x399.jpeg",
-            "category": "Կարևոր"
           }
         ]
       },
       {
         "categoryKey": "society",
         "articles": [
+          {
+            "title": "ՀՀ դեսպանություններն ու հյուպատոսությունները Մերձավոր Արևելքում ապահովում են հյուպատոսական գործառույթները",
+            "url": "https://hy.armradio.am/archives/780690",
+            "date": "2027-01-02T10:15:56.000Z",
+            "image": "https://hy.armradio.am/wp-content/uploads/2027/01/VHv13UTGXmtwFaIB-768x401.webp",
+            "category": "Կարևոր"
+          },
           {
             "title": "ՆԳՆ-ն աշխատում է ուժեղացված ռեժիմով․ արգելափակումից դուրս է բերվել 297 մեքենա",
             "url": "https://hy.armradio.am/archives/780680",
@@ -1210,13 +1217,6 @@
             "url": "https://hy.armradio.am/archives/780594",
             "date": "2026-12-31T20:17:18.000Z",
             "image": "https://hy.armradio.am/wp-content/uploads/2027/01/IMG_0272-768x423.jpg",
-            "category": "Կարևոր"
-          },
-          {
-            "title": "Վարչապետ Նիկոլ Փաշինյանի Ամանորյա ուղերձը",
-            "url": "https://hy.armradio.am/archives/780584",
-            "date": "2026-12-31T19:50:46.000Z",
-            "image": "https://hy.armradio.am/wp-content/uploads/2026/12/13A1011-768x512.jpg",
             "category": "Կարևոր"
           }
         ]
@@ -2735,6 +2735,12 @@
       "categoryKey": "armenie",
       "articles": [
         {
+          "title": "Moscou présente l’Arménie comme une possible « Ukraine », selon un expert",
+          "url": "https://armenieinfo.tv/mer-oughin-36951/",
+          "date": "2027-01-02T09:30:00.000Z",
+          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36951.jpg"
+        },
+        {
           "title": "La ministre Galyan : la Constitution ne prévoit pas que le Parlement élise les juges",
           "url": "https://armenieinfo.tv/mer-oughin-36864/",
           "date": "2026-12-30T16:30:00.000Z",
@@ -2787,12 +2793,6 @@
           "url": "https://armenieinfo.tv/mer-oughin-36846/",
           "date": "2026-12-28T10:30:00.000Z",
           "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36846.jpg"
-        },
-        {
-          "title": "Selon le journaliste Bagrat Estoukian, Ankara reste guidée par les intérêts de Bakou envers l’Arménie",
-          "url": "https://armenieinfo.tv/mer-oughin-36853/",
-          "date": "2026-12-28T09:30:00.000Z",
-          "image": "https://armenieinfo.tv/wp-content/uploads/2026/12/mer-oughin-36853.jpg"
         }
       ]
     },
@@ -3385,6 +3385,24 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Le président iranien a promis une riposte écrasante aux attaques américaines et israéliennes",
+            "url": "https://armenpress.am/fr/article/1269690",
+            "date": "2027-01-02T10:19:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/K104OUDF0lBXeDDP1kz0sprRedjUTRHXi8kNErkK.webp"
+          },
+          {
+            "title": "Le sort du Guide suprême iranien reste inconnu après les frappes américaines et israéliennes, selon Reuters",
+            "url": "https://armenpress.am/fr/article/1269691",
+            "date": "2027-01-02T09:15:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/9qecffvQe2IAkTNz7iKagxKo6hTxlSChMqvVDEMa.webp"
+          },
+          {
+            "title": "Les États-Unis et Israël ont mené des frappes aériennes contre l’Iran ; Téhéran a riposté par des tirs de missiles balistiques",
+            "url": "https://armenpress.am/fr/article/1269688",
+            "date": "2027-01-02T06:54:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/B3f9TqXkZWslF1RdPjeWRojanbtnYhg2w33XJkQA.webp"
+          },
+          {
             "title": "Le secrétaire général de l’ONU a condamné les frappes américaines contre Cuba",
             "url": "https://armenpress.am/fr/article/1269493",
             "date": "2026-12-28T18:36:00.000Z",
@@ -3425,24 +3443,6 @@
             "url": "https://armenpress.am/fr/article/1269238",
             "date": "2026-12-24T18:05:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/10/15/ul0HdKMBkyLKuPlVeR6lCDVQ7x4XkRGjf92wW20Q.webp"
-          },
-          {
-            "title": "En France, l’élection présidentielle se tiendra les 11 et 25 avril",
-            "url": "https://armenpress.am/fr/article/1269097",
-            "date": "2026-12-23T17:44:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/23/6anpc4FwP4ThBzM3i7ydp6p35hrgiGntxrDo9FQk.webp"
-          },
-          {
-            "title": "Décès de Clint Eastwood, acteur hollywoodien et réalisateur oscarisé",
-            "url": "https://armenpress.am/fr/article/1269009",
-            "date": "2026-12-23T05:22:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/23/uC1GTBOlsCKND5ZSpu7OndDwQoyJOWaNxrEu5YKe.webp"
-          },
-          {
-            "title": "La Russie et l’Azerbaïdjan ont signé une feuille de route pour leur coopération sur la période 2027-2029",
-            "url": "https://armenpress.am/fr/article/1268766",
-            "date": "2026-12-19T12:41:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/19/367V2853e9NN35o7mh7X55zcUoFXY1CiqrBHYrGg.webp"
           }
         ]
       },
@@ -4209,6 +4209,12 @@
         "categoryKey": "armenia",
         "articles": [
           {
+            "title": "Իրանում և Մերձավոր Արևելքի երկրներում ՀՀ դեսպանություններն ու գլխավոր հյուպատոսությունները շարունակում են բնականոն գործունեությունը",
+            "url": "https://armenpress.am/hy/article/1269694",
+            "date": "2027-01-02T10:24:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/m0qzikADYB4MURZMlFGsdabd8IHMmc9wZHLONvLL.webp"
+          },
+          {
             "title": "Օդի ջերմաստիճանը կնվազի ևս 2-4 աստիճանով",
             "url": "https://armenpress.am/hy/article/1269687",
             "date": "2027-01-01T13:04:00.000Z",
@@ -4261,12 +4267,6 @@
             "url": "https://armenpress.am/hy/article/1269678",
             "date": "2026-12-31T07:34:14.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/31/61Wb8jhdBjLjJPdjL2G3BAtxGZXj5qub73xsyXQU.webp"
-          },
-          {
-            "title": "Ռոբերտ Քոչարյանի առողջության պահպանման իրավունքի ապահովման հարցը ՄԻՊ-ի ուշադրության ներքո է",
-            "url": "https://armenpress.am/hy/article/1269677",
-            "date": "2026-12-30T19:32:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/30/Mm2uuI8KKsSISACf69LlYYAyV28ftNHE7XIZxKRn.webp"
           }
         ]
       },
@@ -4816,6 +4816,12 @@
         "categoryKey": "world",
         "articles": [
           {
+            "title": "Армия обороны Израиля подтвердила сообщения о попытке нанести удар по верховному лидеру Ирана",
+            "url": "https://armenpress.am/ru/article/1269692",
+            "date": "2027-01-02T10:15:00.000Z",
+            "image": "https://armenpress.am/storage/images/articles/2027/01/02/gAkzB2apOx3lqrTLOxA1WK0YWmdcFMIIq0LY5RW3.webp"
+          },
+          {
             "title": "Судьба верховного лидера Ирана остается неизвестной после ударов со стороны США и Израиля: Reuters",
             "url": "https://armenpress.am/ru/article/1269691",
             "date": "2027-01-02T09:24:00.000Z",
@@ -4868,12 +4874,6 @@
             "url": "https://armenpress.am/ru/article/1269581",
             "date": "2026-12-30T05:45:00.000Z",
             "image": "https://armenpress.am/storage/images/articles/2026/12/30/5nPLHGFGzdzmg0b8OWVeMchotZoxCCIh7S6MojPO.webp"
-          },
-          {
-            "title": "Google сообщила о похищении хакером программного кода ИИ-модели Gemini",
-            "url": "https://armenpress.am/ru/article/1269576",
-            "date": "2026-12-29T17:10:00.000Z",
-            "image": "https://armenpress.am/storage/images/articles/2026/12/29/QQ9JmFoRwTudWUlJBkt0vNeraPbH0ODEL7VvvGBa.webp"
           }
         ]
       },
@@ -9593,6 +9593,12 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Կտրեցին քվեաթերթիկները, գտան «թուրք նախապապ»․ 2026-ի թոփ կեղծիքները",
+            "url": "https://civilnet.am/hy/news/1016314",
+            "date": "2027-01-02T10:00:00.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/29/wqOs3Z2U68sjOXwf.webp"
+          },
+          {
             "title": "Մեծ Բրիտանիայում արգելվել է 2009-ից ծնված անձանց ծխախոտ վաճառելը",
             "url": "https://civilnet.am/hy/news/1016358",
             "date": "2027-01-01T12:19:25.000Z",
@@ -9645,12 +9651,6 @@
             "url": "https://civilnet.am/hy/news/1016322",
             "date": "2026-12-30T07:40:35.000Z",
             "image": "https://civilnet.am/storage/media/26/12/30/qfBbty1qug5Yqpo8.webp"
-          },
-          {
-            "title": "TRIPP-ը ապաշրջափակում չէ, քայլ է դրա ճանապարհին. զրույց Դավիթ Պետրոսյանի հետ",
-            "url": "https://civilnet.am/hy/news/1016321",
-            "date": "2026-12-30T07:23:01.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/30/nKYBvBSIP8DE7qiF.webp"
           }
         ]
       },
@@ -9857,6 +9857,13 @@
         "label": "CivilNetCheck",
         "articles": [
           {
+            "title": "Կտրեցին քվեաթերթիկները, գտան «թուրք նախապապ»․ 2026-ի թոփ կեղծիքները",
+            "url": "https://civilnet.am/hy/news/1016314",
+            "date": "2027-01-02T10:00:00.000Z",
+            "image": "https://civilnet.am/storage/media/26/12/29/wqOs3Z2U68sjOXwf.webp",
+            "rubric": "politique"
+          },
+          {
             "title": "«Աղետաբեր պատերազմի» մասին Փաշինյանի կանխատեսումը՝ 2026-ի ամենամեծ սուտ",
             "url": "https://civilnet.am/hy/news/1016338",
             "date": "2026-12-31T10:00:00.000Z",
@@ -9918,13 +9925,6 @@
             "date": "2026-12-15T14:17:34.000Z",
             "image": "https://civilnet.am/storage/media/26/12/15/PPhbxH6CaZVY4VUy.webp",
             "rubric": "economie"
-          },
-          {
-            "title": "Ո՞վ է «Անդրանիկ Վարդանյանը»․ հորինված մեկնաբանն ու նրա քաղաքական ուղերձները",
-            "url": "https://civilnet.am/hy/news/1015903",
-            "date": "2026-12-11T06:02:00.000Z",
-            "image": "https://civilnet.am/storage/media/26/12/11/F5PwiKn4jckoPwHQ.webp",
-            "rubric": "politique"
           }
         ]
       },
@@ -11139,6 +11139,30 @@
         "label": "Քաղաքականություն",
         "articles": [
           {
+            "title": "Իրանի և Պակիստանի արտգործնախարարները քննարկել են Մերձավոր Արևելքում տիրող հակամարտության սրացումը",
+            "url": "https://news.am/hy/news/1084922",
+            "date": "2027-01-02T10:12:18.000Z",
+            "image": "https://news.am/storage/media/26/05/07/tu18ge08iVy7SeSt.webp"
+          },
+          {
+            "title": "Իրանի ԻՀՊԿ-ն հերքել է քիմիական զենք ստեղծելու և քաղաքական գործիչների սպանություն ծրագրելու մասին ԱՄՆ-ի մեղադրանքները",
+            "url": "https://news.am/hy/news/1084920",
+            "date": "2027-01-02T10:01:30.000Z",
+            "image": "https://news.am/storage/media/26/05/08/mcA0gGBkc7Gozm85.webp"
+          },
+          {
+            "title": "Իրանի գերագույն առաջնորդի խորհրդականը հայտարարել է, որ պատերազմը դուրս է եկել տարածաշրջանի սահմաններից",
+            "url": "https://news.am/hy/news/1084917",
+            "date": "2027-01-02T09:47:54.000Z",
+            "image": "https://news.am/storage/media/26/11/03/VRH0FePjUx6jcHwG.webp"
+          },
+          {
+            "title": "Իրանի շուրջ հակամարտության սրման ֆոնին Գերմանիան անվտանգության խորհրդի նիստ է հրավիրում",
+            "url": "https://news.am/hy/news/1084915",
+            "date": "2027-01-02T09:39:33.000Z",
+            "image": "https://news.am/storage/media/26/11/27/CRbFdipzQ8H49vSs.webp"
+          },
+          {
             "title": "Թրամփը հրապարակել է Իրանին հասցված հարվածների քարտեզը",
             "url": "https://news.am/hy/news/1084909",
             "date": "2027-01-02T09:10:12.000Z",
@@ -11173,30 +11197,6 @@
             "url": "https://news.am/hy/news/1084897",
             "date": "2027-01-02T08:01:10.000Z",
             "image": "https://news.am/storage/media/26/09/10/2QMYbCfK9sX2CmjV.webp"
-          },
-          {
-            "title": "Հնդկաստանի վարչապետը զգուշացրել է, որ Իրանի վրա ԱՄՆ-ի և Իսրայելի նոր հարվածներն սպառնում են տարածաշրջանի կայունությանը",
-            "url": "https://news.am/hy/news/1084893",
-            "date": "2027-01-02T07:54:00.000Z",
-            "image": "https://news.am/storage/media/27/01/02/8nGOOxVxmGrcidAx.webp"
-          },
-          {
-            "title": "Չինաստանն Իրանի դեմ ԱՄՆ-ի նոր հարվածները որակել է որպես միջազգային իրավունքի կոպիտ խախտում",
-            "url": "https://news.am/hy/news/1084887",
-            "date": "2027-01-02T07:11:59.000Z",
-            "image": "https://news.am/storage/media/26/09/10/12bGiEsciWCJnYZe.webp"
-          },
-          {
-            "title": "Իրանը սպառնում է սպանել Թրամփին, նրա ընտանիքին և ԱՄՆ պաշտոնյաներին․ Սպիտակ տան մամուլի քարտուղար",
-            "url": "https://news.am/hy/news/1084884",
-            "date": "2027-01-02T06:55:18.000Z",
-            "image": "https://news.am/storage/media/27/01/02/sgI6uMvF9fPTJTAA.webp"
-          },
-          {
-            "title": "Իրանի նախագահը խոստացել է ջախջախիչ պատասխան տալ ԱՄՆ-ին և Իսրայելին՝ երկրին հասցված հարվածների համար",
-            "url": "https://news.am/hy/news/1084882",
-            "date": "2027-01-02T06:36:30.000Z",
-            "image": "https://news.am/storage/media/26/12/24/6ofIlSvmoWyuLYI3.webp"
           }
         ]
       },
@@ -11601,6 +11601,12 @@
         "label": "Պատահարներ",
         "articles": [
           {
+            "title": "Մեր աչքի առաջ հրթիռները պայթացրեցին նոր, ծովում ընկան․ Տիգրան Արզաքանցյան",
+            "url": "https://news.am/hy/news/1084923",
+            "date": "2027-01-02T10:14:48.000Z",
+            "image": "https://news.am/storage/media/27/01/02/YfAgfC7fTVdwZVHw.webp"
+          },
+          {
             "title": "Էր Ռիադում հարձակման է ենթարկվել ԱՄՆ դեսպանատունը․ շենքում հրդեհ է բռնկվել․ NYT",
             "url": "https://news.am/hy/news/1084912",
             "date": "2027-01-02T09:19:01.000Z",
@@ -11653,12 +11659,6 @@
             "url": "https://news.am/hy/news/1084877",
             "date": "2027-01-02T06:03:25.000Z",
             "image": "https://news.am/storage/media/26/08/21/vvy8OVFWEPwIZEf8.webp"
-          },
-          {
-            "title": "Reuters. Իրաքում Ժողովրդական համախմբման ուժերի շտաբին հասցված հարվածների հետևանքով առնվազն 10 մարդ է զոհվել",
-            "url": "https://news.am/hy/news/1084875",
-            "date": "2027-01-02T05:50:36.000Z",
-            "image": "https://news.am/storage/media/26/05/13/Hpwhdce72AqrzlkE.webp"
           }
         ]
       },
@@ -11801,6 +11801,36 @@
         "label": "Политика",
         "articles": [
           {
+            "title": "Глава МИД Ирана: аятолла Моджтаба Хаменеи жив и не погиб при ударе США",
+            "url": "https://news.am/ru/news/1084924",
+            "date": "2027-01-02T10:24:59.000Z",
+            "image": "https://news.am/storage/media/26/08/09/rY4gsjqjHkgJqZnN.webp"
+          },
+          {
+            "title": "Главы МИД Ирана и Пакистана обсудили эскалацию конфликта на Ближнем Востоке",
+            "url": "https://news.am/ru/news/1084922",
+            "date": "2027-01-02T10:12:18.000Z",
+            "image": "https://news.am/storage/media/26/05/07/tu18ge08iVy7SeSt.webp"
+          },
+          {
+            "title": "КСИР Ирана отверг обвинения США в создании химического оружия и планах убийства политиков",
+            "url": "https://news.am/ru/news/1084920",
+            "date": "2027-01-02T10:01:30.000Z",
+            "image": "https://news.am/storage/media/26/05/08/mcA0gGBkc7Gozm85.webp"
+          },
+          {
+            "title": "Советник верховного лидера Ирана заявил о выходе войны за пределы региона",
+            "url": "https://news.am/ru/news/1084917",
+            "date": "2027-01-02T09:47:54.000Z",
+            "image": "https://news.am/storage/media/26/11/03/VRH0FePjUx6jcHwG.webp"
+          },
+          {
+            "title": "Германия созывает заседание совета безопасности на фоне обострения конфликта вокруг Ирана",
+            "url": "https://news.am/ru/news/1084915",
+            "date": "2027-01-02T09:39:33.000Z",
+            "image": "https://news.am/storage/media/26/11/27/CRbFdipzQ8H49vSs.webp"
+          },
+          {
             "title": "Трамп обнародовал карту ударов по Ирану",
             "url": "https://news.am/ru/news/1084909",
             "date": "2027-01-02T09:10:12.000Z",
@@ -11829,36 +11859,6 @@
             "url": "https://news.am/ru/news/1084900",
             "date": "2027-01-02T08:16:49.000Z",
             "image": "https://news.am/storage/media/27/01/02/qAcRX5apDawcd3Ow.webp"
-          },
-          {
-            "title": "Пуйя Хоссейни: Иран нанёс ответные удары по 24 объектам в 10 странах за последние девять часов",
-            "url": "https://news.am/ru/news/1084897",
-            "date": "2027-01-02T08:01:10.000Z",
-            "image": "https://news.am/storage/media/26/09/10/2QMYbCfK9sX2CmjV.webp"
-          },
-          {
-            "title": "Премьер Индии предупредил об угрозе региональной стабильности из-за новых ударов США и Израиля по Ирану",
-            "url": "https://news.am/ru/news/1084893",
-            "date": "2027-01-02T07:54:00.000Z",
-            "image": "https://news.am/storage/media/27/01/02/8nGOOxVxmGrcidAx.webp"
-          },
-          {
-            "title": "Китай назвал новые удары США по Ирану грубым нарушением международного права",
-            "url": "https://news.am/ru/news/1084887",
-            "date": "2027-01-02T07:11:59.000Z",
-            "image": "https://news.am/storage/media/26/09/10/12bGiEsciWCJnYZe.webp"
-          },
-          {
-            "title": "Новый пресс-секретарь Белого дома заявил об угрозах убийства Трампа, его семьи и чиновников США со стороны Ирана",
-            "url": "https://news.am/ru/news/1084884",
-            "date": "2027-01-02T06:55:18.000Z",
-            "image": "https://news.am/storage/media/27/01/02/sgI6uMvF9fPTJTAA.webp"
-          },
-          {
-            "title": "Президент Ирана пообещал США и Израилю сокрушительный ответ на удары по стране",
-            "url": "https://news.am/ru/news/1084882",
-            "date": "2027-01-02T06:36:30.000Z",
-            "image": "https://news.am/storage/media/26/12/24/6ofIlSvmoWyuLYI3.webp"
           }
         ]
       },
@@ -12197,6 +12197,12 @@
         "label": "NEWS.am Medicine",
         "articles": [
           {
+            "title": "Когда собственное тело кажется чужим: учёные выявили особенности психоза, связанного с каннабисом",
+            "url": "https://med.news.am/ru/news/43520",
+            "date": "2027-01-02T10:19:00.000Z",
+            "image": "https://med.news.am/static/news/b/2026/07/41475.jpg"
+          },
+          {
             "title": "Ophthalmology: Особенность строения глаза может повышать риск внезапной потери зрения в 46 раз",
             "url": "https://med.news.am/ru/news/43519",
             "date": "2027-01-02T08:41:00.000Z",
@@ -12249,12 +12255,6 @@
             "url": "https://med.news.am/ru/news/43511",
             "date": "2026-12-31T16:18:00.000Z",
             "image": "https://med.news.am/storage/media/26/12/30/SiPEClZuXOkOolcN.webp"
-          },
-          {
-            "title": "Cell Metab: соединение из выдержанного чеснока усилило хват у старых мышей",
-            "url": "https://med.news.am/ru/news/43510",
-            "date": "2026-12-31T14:41:00.000Z",
-            "image": "https://med.news.am/storage/media/26/12/30/HfqzDFIoMQU8nY9G.webp"
           }
         ]
       },
